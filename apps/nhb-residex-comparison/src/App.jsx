@@ -1,12 +1,43 @@
 import { useEffect, useMemo, useState } from 'react';
 import { alignSeries, HOUSING_SERIES } from './utils/alignSeries.js';
 import { loadBenchmark, loadCity, loadManifest } from './utils/dataClient.js';
+import {
+  buildReturnSeries,
+  calculateFullPeriodReturns,
+  calculateSelectionReturns,
+  EMPTY_SELECTION,
+} from './utils/returns.js';
+import { BENCHMARK_COLOR } from './components/chartOptions.js';
 import RawSeriesChart from './components/RawSeriesChart.jsx';
 import RelativeSeriesChart from './components/RelativeSeriesChart.jsx';
 import RebasedSeriesChart from './components/RebasedSeriesChart.jsx';
+import ReturnAnalysisPanel from './components/ReturnAnalysisPanel.jsx';
 import './App.css';
 
 const dataBaseUrl = import.meta.env.VITE_NHB_DATA_BASE_URL || '/nhb-residex/';
+
+const refreshDateFormatter = new Intl.DateTimeFormat('en-IN', {
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  hour: 'numeric',
+  minute: '2-digit',
+  timeZone: 'Asia/Kolkata',
+});
+
+function formatRefreshTime(value) {
+  const normalized = typeof value === 'string'
+    ? value.replace(/(\.\d{3})\d+/, '$1')
+    : value;
+  const date = new Date(normalized);
+  if (Number.isNaN(date.getTime())) {
+    return null;
+  }
+  const formatted = refreshDateFormatter
+    .format(date)
+    .replace(/\b(am|pm)\b/i, (match) => match.toUpperCase());
+  return `${formatted} IST`;
+}
 
 export default function App() {
   const [manifest, setManifest] = useState(null);
@@ -19,6 +50,8 @@ export default function App() {
   const [seriesError, setSeriesError] = useState('');
   const [loadingManifest, setLoadingManifest] = useState(true);
   const [loadingSeries, setLoadingSeries] = useState(false);
+  const [selection, setSelection] = useState(EMPTY_SELECTION);
+  const [rangeMode, setRangeMode] = useState(false);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -70,6 +103,28 @@ export default function App() {
   const availableSeries = selectedSeries.filter((item) => (
     series?.aligned.some((point) => point[`price_${item.id}`] !== null)
   ));
+  const returnSeries = buildReturnSeries(
+    availableSeries,
+    selectedBenchmark?.name,
+    BENCHMARK_COLOR,
+  );
+  const returnAnalysis = calculateSelectionReturns(
+    series?.aligned ?? [],
+    selection,
+    returnSeries,
+  ) ?? calculateFullPeriodReturns(
+    series?.aligned ?? [],
+    returnSeries,
+  );
+  const refreshLabel = manifest?.generatedAt ? formatRefreshTime(manifest.generatedAt) : null;
+  const hasSelection = selection.mode === 'range'
+    ? selection.startIndex !== null
+    : selection.index !== null;
+
+  useEffect(() => {
+    setSelection(EMPTY_SELECTION);
+    setRangeMode(false);
+  }, [cityFile, benchmarkId, selectedSeriesIds]);
 
   useEffect(() => {
     if (!selectedCity || !selectedBenchmark) {
@@ -122,6 +177,64 @@ export default function App() {
     ));
   }
 
+  function selectChartIndex(index) {
+    const parsed = Number(index);
+    if (
+      !series?.aligned.length
+      || !Number.isInteger(parsed)
+      || parsed < 0
+      || parsed >= series.aligned.length
+    ) {
+      return;
+    }
+
+    if (!rangeMode) {
+      setSelection({
+        mode: 'point',
+        index: parsed,
+        startIndex: null,
+        endIndex: null,
+      });
+      return;
+    }
+
+    setSelection((current) => {
+      if (
+        current.mode !== 'range'
+        || current.startIndex === null
+        || current.endIndex !== null
+      ) {
+        return {
+          mode: 'range',
+          index: null,
+          startIndex: parsed,
+          endIndex: null,
+        };
+      }
+
+      return {
+        mode: 'range',
+        index: null,
+        startIndex: Math.min(current.startIndex, parsed),
+        endIndex: Math.max(current.startIndex, parsed),
+      };
+    });
+  }
+
+  function toggleRangeMode() {
+    const nextRangeMode = !rangeMode;
+    setRangeMode(nextRangeMode);
+    setSelection(nextRangeMode
+      ? { mode: 'range', index: null, startIndex: null, endIndex: null }
+      : EMPTY_SELECTION);
+  }
+
+  function clearSelection() {
+    setSelection(rangeMode
+      ? { mode: 'range', index: null, startIndex: null, endIndex: null }
+      : EMPTY_SELECTION);
+  }
+
   return (
     <div className="site-page nhb-page">
       <header className="nhb-heading">
@@ -132,6 +245,17 @@ export default function App() {
           Each quarter uses the latest benchmark value on or before its end date.
         </p>
       </header>
+
+      {refreshLabel && (
+        <p className="nhb-data-status">
+          <span className="nhb-chip nhb-chip-refresh">
+            Data refreshed:{' '}
+            <time dateTime={manifest.generatedAt} title={manifest.generatedAt}>
+              {refreshLabel}
+            </time>
+          </span>
+        </p>
+      )}
 
       {loadingManifest && <p className="nhb-notice" role="status">Loading available cities and benchmarks…</p>}
       {manifestError && <p className="nhb-notice nhb-error" role="alert">Could not load comparison data: {manifestError}</p>}
@@ -192,6 +316,11 @@ export default function App() {
                       checked={selectedSeriesIds.includes(item.id)}
                       onChange={() => toggleSeries(item.id)}
                     />
+                    <span
+                      className="nhb-series-color"
+                      style={{ '--series-color': item.color }}
+                      aria-hidden="true"
+                    />
                     <span>{item.label}</span>
                   </label>
                 ))}
@@ -220,10 +349,40 @@ export default function App() {
 
           {series?.aligned.length > 0 && availableSeries.length > 0 && (
             <>
-              <p className="nhb-muted">
-                {selectedCity.cityName}, {selectedCity.stateName} · {selectedBenchmark.name}
+              <p className="nhb-muted nhb-chart-summary">
+                <strong>{selectedCity.cityName}</strong>, {selectedCity.stateName} ·{' '}
+                <strong>{selectedBenchmark.name}</strong>
                 {' · '}Relative comparison starts {series.aligned[0].quarterEnd}
               </p>
+
+              <div className="nhb-chart-toolbar">
+                <p className="nhb-chart-instructions">
+                  <strong>{rangeMode ? 'Range selection' : 'Point selection'}</strong>
+                  {rangeMode
+                    ? ' Click or tap the start quarter, then the end quarter on the Raw or Rebased chart.'
+                    : ' Full-period returns are shown by default. Click or tap any quarter on the Raw or Rebased chart to compare inception and latest returns.'}
+                </p>
+                <div className="nhb-chart-actions">
+                  <button
+                    type="button"
+                    className="nhb-action-button"
+                    aria-pressed={rangeMode}
+                    onClick={toggleRangeMode}
+                  >
+                    {rangeMode ? 'Range mode on' : 'Select range'}
+                  </button>
+                  {hasSelection && (
+                    <button
+                      type="button"
+                      className="nhb-action-button nhb-action-button-secondary"
+                      onClick={clearSelection}
+                    >
+                      Clear
+                    </button>
+                  )}
+                </div>
+              </div>
+
               <div className="nhb-chart-grid">
                 <section className="nhb-chart-card" aria-labelledby="relative-chart-heading">
                   <h2 id="relative-chart-heading">Relative performance</h2>
@@ -252,6 +411,8 @@ export default function App() {
                     data={series.aligned}
                     housingSeries={availableSeries}
                     benchmarkName={selectedBenchmark.name}
+                    selection={selection}
+                    onSelectIndex={selectChartIndex}
                   />
                 </section>
                 <section className="nhb-chart-card" aria-labelledby="rebased-chart-heading">
@@ -264,9 +425,16 @@ export default function App() {
                     data={series.aligned}
                     housingSeries={availableSeries}
                     benchmarkName={selectedBenchmark.name}
+                    selection={selection}
+                    onSelectIndex={selectChartIndex}
                   />
                 </section>
               </div>
+
+              <ReturnAnalysisPanel
+                analysis={returnAnalysis}
+                onClear={hasSelection ? clearSelection : undefined}
+              />
             </>
           )}
         </>

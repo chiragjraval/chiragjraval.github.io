@@ -2,6 +2,12 @@ export const CHART_MARGIN = { top: 8, right: 8, bottom: 8, left: 0 };
 
 export const Y_AXIS_TICK = { fontSize: 10 };
 
+export const BENCHMARK_COLOR = '#334155';
+
+export const SELECTION_COLOR = '#145da0';
+
+export const SELECTION_FILL = 'rgba(20, 93, 160, 0.12)';
+
 export const TOOLTIP_POSITION = { y: 0 };
 
 export const TOOLTIP_CONTENT_STYLE = {

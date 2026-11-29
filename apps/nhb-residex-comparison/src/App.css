@@ -1,4 +1,9 @@
 .nhb-page {
+  --nhb-positive: #0f7a52;
+  --nhb-positive-bg: #e8f6ef;
+  --nhb-negative: #b42318;
+  --nhb-negative-bg: #fdecea;
+  --nhb-neutral-bg: #eef3f7;
   max-width: none;
   overflow-wrap: anywhere;
 }
@@ -12,6 +17,30 @@
 .nhb-heading h1 {
   font-size: clamp(1.45rem, 3vw, 2rem);
   margin: 0 0 0.5rem;
+}
+
+.nhb-data-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: -0.25rem 0 1rem;
+}
+
+.nhb-chip {
+  align-items: center;
+  background: #eef6fb;
+  border: 1px solid #cfe2f2;
+  border-radius: 999px;
+  color: var(--fdl-color-brand-strong);
+  display: inline-flex;
+  font-size: 0.78rem;
+  gap: 0.3rem;
+  line-height: 1.3;
+  padding: 0.28rem 0.65rem;
+}
+
+.nhb-chip time {
+  font-weight: 650;
 }
 
 .nhb-muted {
@@ -72,6 +101,85 @@
   margin-top: 0.2rem;
 }
 
+.nhb-series-color {
+  background: var(--series-color);
+  border-radius: 50%;
+  flex: 0 0 auto;
+  height: 0.6rem;
+  margin-top: 0.3rem;
+  width: 0.6rem;
+}
+
+.nhb-chart-summary strong {
+  color: var(--fdl-color-brand-strong);
+}
+
+.nhb-chart-toolbar {
+  align-items: center;
+  background: #f8fbfe;
+  border: 1px solid var(--fdl-color-border);
+  border-radius: 0.55rem;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding: 0.65rem 0.75rem;
+}
+
+.nhb-chart-instructions {
+  color: var(--fdl-color-muted);
+  font-size: 0.82rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.nhb-chart-instructions strong {
+  color: var(--fdl-color-brand-strong);
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.nhb-chart-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.nhb-action-button {
+  background: var(--fdl-color-surface);
+  border: 1px solid var(--fdl-color-border);
+  border-radius: 999px;
+  color: var(--fdl-color-brand-strong);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 650;
+  padding: 0.34rem 0.7rem;
+  white-space: nowrap;
+}
+
+.nhb-action-button:hover {
+  background: #f2f8fd;
+  border-color: var(--fdl-color-brand);
+}
+
+.nhb-action-button[aria-pressed="true"] {
+  background: var(--fdl-color-brand);
+  border-color: var(--fdl-color-brand);
+  color: #fff;
+}
+
+.nhb-action-button-secondary {
+  color: var(--fdl-color-muted);
+}
+
+.nhb-action-button:focus-visible {
+  outline: 2px solid var(--fdl-color-accent);
+  outline-offset: 2px;
+}
+
 .nhb-chart-grid {
   display: grid;
   gap: 1rem;
@@ -104,6 +212,157 @@
   width: 100%;
 }
 
+.nhb-return-card {
+  background: var(--fdl-color-surface);
+  border: 1px solid var(--fdl-color-border);
+  border-radius: 0.55rem;
+  margin-top: 1rem;
+  padding: 0.75rem;
+}
+
+.nhb-return-header {
+  align-items: flex-start;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: space-between;
+  margin-bottom: 0.65rem;
+}
+
+.nhb-return-header h2 {
+  color: var(--fdl-color-brand-strong);
+  font-size: 1rem;
+  margin: 0 0 0.2rem;
+}
+
+.nhb-return-header p {
+  font-size: 0.82rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.nhb-return-header p strong {
+  color: var(--fdl-color-text);
+}
+
+.nhb-return-table-wrap {
+  overflow-x: auto;
+}
+
+.nhb-return-table {
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  width: 100%;
+}
+
+.nhb-return-table th,
+.nhb-return-table td {
+  border-bottom: 1px solid var(--fdl-color-border);
+  padding: 0.55rem 0.45rem;
+  text-align: right;
+  vertical-align: middle;
+}
+
+.nhb-return-table thead th {
+  color: var(--fdl-color-muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.nhb-return-table th:first-child,
+.nhb-return-table td:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+
+.nhb-return-table th:last-child,
+.nhb-return-table td:last-child {
+  padding-right: 0;
+}
+
+.nhb-return-table tbody tr:last-child th,
+.nhb-return-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.nhb-return-series {
+  align-items: flex-start;
+  display: flex;
+  gap: 0.45rem;
+  font-weight: 400;
+}
+
+.nhb-return-series-name {
+  color: var(--fdl-color-text);
+  display: block;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.nhb-return-series-copy {
+  min-width: 0;
+}
+
+.nhb-return-series-meta {
+  color: var(--fdl-color-muted);
+  display: block;
+  font-size: 0.7rem;
+  margin-top: 0.1rem;
+}
+
+.nhb-series-swatch {
+  background: var(--swatch-color);
+  border-radius: 50%;
+  flex: 0 0 auto;
+  height: 0.65rem;
+  margin-top: 0.2rem;
+  width: 0.65rem;
+}
+
+.nhb-series-swatch.is-benchmark {
+  border-radius: 1px;
+  height: 0.18rem;
+  margin-top: 0.42rem;
+  width: 1rem;
+}
+
+.nhb-return-pill {
+  align-items: center;
+  border-radius: 999px;
+  display: inline-flex;
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  gap: 0.2rem;
+  padding: 0.18rem 0.5rem;
+  white-space: nowrap;
+}
+
+.nhb-return-pill.is-positive {
+  background: var(--nhb-positive-bg);
+  color: var(--nhb-positive);
+}
+
+.nhb-return-pill.is-negative {
+  background: var(--nhb-negative-bg);
+  color: var(--nhb-negative);
+}
+
+.nhb-return-pill.is-neutral,
+.nhb-return-pill.is-na {
+  background: var(--nhb-neutral-bg);
+  color: var(--fdl-color-muted);
+  font-weight: 600;
+}
+
+.nhb-return-note {
+  color: var(--fdl-color-muted);
+  font-size: 0.72rem;
+  line-height: 1.4;
+  margin: 0.65rem 0 0;
+}
+
 .nhb-notice {
   background: #fff;
   border: 1px solid var(--fdl-color-border);
@@ -116,8 +375,42 @@
   border-left-color: #b42318;
 }
 
+@media (max-width: 640px) {
+  .nhb-chart-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .nhb-chart-actions {
+    justify-content: flex-start;
+  }
+
+  .nhb-return-header {
+    flex-direction: column;
+  }
+
+  .nhb-return-table {
+    font-size: 0.78rem;
+  }
+
+  .nhb-return-table thead th {
+    font-size: 0.62rem;
+  }
+
+  .nhb-return-table th,
+  .nhb-return-table td {
+    padding: 0.5rem 0.3rem;
+  }
+
+  .nhb-return-pill {
+    font-size: 0.7rem;
+    padding: 0.16rem 0.38rem;
+  }
+}
+
 @media (max-width: 480px) {
-  .nhb-chart-card {
+  .nhb-chart-card,
+  .nhb-return-card {
     padding: 0.35rem;
   }
 

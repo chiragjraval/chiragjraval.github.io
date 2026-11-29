@@ -9,7 +9,9 @@ import {
   YAxis,
 } from 'recharts';
 import ChartFrame from './ChartFrame.jsx';
+import ChartSelectionOverlay from './ChartSelectionOverlay.jsx';
 import {
+  BENCHMARK_COLOR,
   CHART_MARGIN,
   TOOLTIP_CONTENT_STYLE,
   TOOLTIP_POSITION,
@@ -19,7 +21,24 @@ import {
 
 const SYNC_ID = 'nhb-residex-date';
 
-export default function RebasedSeriesChart({ data, housingSeries, benchmarkName }) {
+export default function RebasedSeriesChart({
+  data,
+  housingSeries,
+  benchmarkName,
+  selection,
+  onSelectIndex,
+}) {
+  function handleChartClick(state, event) {
+    const target = event?.target;
+    if (target?.closest?.('.recharts-legend-wrapper, .recharts-tooltip-wrapper')) {
+      return;
+    }
+    if (state?.activeTooltipIndex === null || state?.activeTooltipIndex === undefined) {
+      return;
+    }
+    onSelectIndex(state.activeTooltipIndex);
+  }
+
   return (
     <ChartFrame
       label="Rebased (first available value = 100)"
@@ -31,8 +50,10 @@ export default function RebasedSeriesChart({ data, housingSeries, benchmarkName 
           margin={CHART_MARGIN}
           syncId={SYNC_ID}
           syncMethod="value"
+          onClick={onSelectIndex ? handleChartClick : undefined}
         >
           <CartesianGrid strokeDasharray="3 3" />
+          <ChartSelectionOverlay data={data} selection={selection} />
           <XAxis
             dataKey="quarterEnd"
             tickFormatter={formatQuarter}
@@ -70,7 +91,7 @@ export default function RebasedSeriesChart({ data, housingSeries, benchmarkName 
             type="monotone"
             dataKey="benchmarkRebased"
             name={`${benchmarkName} (rebased)`}
-            stroke="#d07824"
+            stroke={BENCHMARK_COLOR}
             strokeDasharray="5 3"
             dot={{ r: 1.5 }}
             activeDot={{ r: 4 }}
