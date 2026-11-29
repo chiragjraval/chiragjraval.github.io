@@ -51,7 +51,6 @@ export default function App() {
   const [loadingManifest, setLoadingManifest] = useState(true);
   const [loadingSeries, setLoadingSeries] = useState(false);
   const [selection, setSelection] = useState(EMPTY_SELECTION);
-  const [rangeMode, setRangeMode] = useState(false);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -123,7 +122,6 @@ export default function App() {
 
   useEffect(() => {
     setSelection(EMPTY_SELECTION);
-    setRangeMode(false);
   }, [cityFile, benchmarkId, selectedSeriesIds]);
 
   useEffect(() => {
@@ -188,51 +186,40 @@ export default function App() {
       return;
     }
 
-    if (!rangeMode) {
-      setSelection({
-        mode: 'point',
-        index: parsed,
-        startIndex: null,
-        endIndex: null,
-      });
-      return;
-    }
-
-    setSelection((current) => {
-      if (
-        current.mode !== 'range'
-        || current.startIndex === null
-        || current.endIndex !== null
-      ) {
-        return {
-          mode: 'range',
-          index: null,
-          startIndex: parsed,
-          endIndex: null,
-        };
-      }
-
-      return {
-        mode: 'range',
-        index: null,
-        startIndex: Math.min(current.startIndex, parsed),
-        endIndex: Math.max(current.startIndex, parsed),
-      };
+    setSelection({
+      mode: 'point',
+      index: parsed,
+      startIndex: null,
+      endIndex: null,
     });
   }
 
-  function toggleRangeMode() {
-    const nextRangeMode = !rangeMode;
-    setRangeMode(nextRangeMode);
-    setSelection(nextRangeMode
-      ? { mode: 'range', index: null, startIndex: null, endIndex: null }
-      : EMPTY_SELECTION);
+  function selectChartRange(startIndex, endIndex) {
+    const parsedStart = Number(startIndex);
+    const parsedEnd = Number(endIndex);
+    const length = series?.aligned.length ?? 0;
+    if (
+      length === 0
+      || !Number.isInteger(parsedStart)
+      || !Number.isInteger(parsedEnd)
+      || parsedStart < 0
+      || parsedStart >= length
+      || parsedEnd < 0
+      || parsedEnd >= length
+    ) {
+      return;
+    }
+
+    setSelection({
+      mode: 'range',
+      index: null,
+      startIndex: Math.min(parsedStart, parsedEnd),
+      endIndex: Math.max(parsedStart, parsedEnd),
+    });
   }
 
   function clearSelection() {
-    setSelection(rangeMode
-      ? { mode: 'range', index: null, startIndex: null, endIndex: null }
-      : EMPTY_SELECTION);
+    setSelection(EMPTY_SELECTION);
   }
 
   return (
@@ -357,21 +344,13 @@ export default function App() {
 
               <div className="nhb-chart-toolbar">
                 <p className="nhb-chart-instructions">
-                  <strong>{rangeMode ? 'Range selection' : 'Point selection'}</strong>
-                  {rangeMode
-                    ? ' Click or tap the start quarter, then the end quarter on the Raw or Rebased chart.'
-                    : ' Full-period returns are shown by default. Click or tap any quarter on the Raw or Rebased chart to compare inception and latest returns.'}
+                  <strong>Point or range</strong>
+                  Full-period returns are shown by default. Click a quarter for point
+                  returns, or drag across quarters for a range. On touch screens, use two
+                  fingers to select a range.
                 </p>
-                <div className="nhb-chart-actions">
-                  <button
-                    type="button"
-                    className="nhb-action-button"
-                    aria-pressed={rangeMode}
-                    onClick={toggleRangeMode}
-                  >
-                    {rangeMode ? 'Range mode on' : 'Select range'}
-                  </button>
-                  {hasSelection && (
+                {hasSelection && (
+                  <div className="nhb-chart-actions">
                     <button
                       type="button"
                       className="nhb-action-button nhb-action-button-secondary"
@@ -379,9 +358,14 @@ export default function App() {
                     >
                       Clear
                     </button>
-                  )}
-                </div>
+                  </div>
+                )}
               </div>
+
+              <ReturnAnalysisPanel
+                analysis={returnAnalysis}
+                onClear={hasSelection ? clearSelection : undefined}
+              />
 
               <div className="nhb-chart-grid">
                 <section className="nhb-chart-card" aria-labelledby="relative-chart-heading">
@@ -413,6 +397,7 @@ export default function App() {
                     benchmarkName={selectedBenchmark.name}
                     selection={selection}
                     onSelectIndex={selectChartIndex}
+                    onSelectRange={selectChartRange}
                   />
                 </section>
                 <section className="nhb-chart-card" aria-labelledby="rebased-chart-heading">
@@ -427,14 +412,10 @@ export default function App() {
                     benchmarkName={selectedBenchmark.name}
                     selection={selection}
                     onSelectIndex={selectChartIndex}
+                    onSelectRange={selectChartRange}
                   />
                 </section>
               </div>
-
-              <ReturnAnalysisPanel
-                analysis={returnAnalysis}
-                onClear={hasSelection ? clearSelection : undefined}
-              />
             </>
           )}
         </>

@@ -18,6 +18,10 @@ import {
   TOOLTIP_WRAPPER_STYLE,
   Y_AXIS_TICK,
 } from './chartOptions.js';
+import {
+  ChartInteractionBridge,
+  useChartRangeInteraction,
+} from './useChartRangeInteraction.js';
 
 const SYNC_ID = 'nhb-residex-date';
 
@@ -27,17 +31,20 @@ export default function RebasedSeriesChart({
   benchmarkName,
   selection,
   onSelectIndex,
+  onSelectRange,
 }) {
-  function handleChartClick(state, event) {
-    const target = event?.target;
-    if (target?.closest?.('.recharts-legend-wrapper, .recharts-tooltip-wrapper')) {
-      return;
-    }
-    if (state?.activeTooltipIndex === null || state?.activeTooltipIndex === undefined) {
-      return;
-    }
-    onSelectIndex(state.activeTooltipIndex);
-  }
+  const {
+    apiRef,
+    previewSelection,
+    handleClick,
+    handleMouseDown,
+    handleMouseMove,
+    handleMouseUp,
+    handleTouchStart,
+    handleTouchMove,
+    handleTouchEnd,
+  } = useChartRangeInteraction({ data, onSelectIndex, onSelectRange });
+  const overlaySelection = previewSelection ?? selection;
 
   return (
     <ChartFrame
@@ -46,14 +53,22 @@ export default function RebasedSeriesChart({
     >
       <ResponsiveContainer width="100%" height="100%">
         <LineChart
+          className="nhb-selectable-chart"
           data={data}
           margin={CHART_MARGIN}
           syncId={SYNC_ID}
           syncMethod="value"
-          onClick={onSelectIndex ? handleChartClick : undefined}
+          onClick={handleClick}
+          onMouseDown={handleMouseDown}
+          onMouseMove={handleMouseMove}
+          onMouseUp={handleMouseUp}
+          onTouchStart={handleTouchStart}
+          onTouchMove={handleTouchMove}
+          onTouchEnd={handleTouchEnd}
         >
           <CartesianGrid strokeDasharray="3 3" />
-          <ChartSelectionOverlay data={data} selection={selection} />
+          <ChartInteractionBridge apiRef={apiRef} />
+          <ChartSelectionOverlay data={data} selection={overlaySelection} />
           <XAxis
             dataKey="quarterEnd"
             tickFormatter={formatQuarter}
