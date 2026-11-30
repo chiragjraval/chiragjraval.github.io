@@ -502,8 +502,8 @@ export default function MultiPaneChart({
             <thead>
               <tr>
                 <th scope="col">Series</th>
-                <th scope="col">Rebased</th>
                 <th scope="col">Ratio</th>
+                <th scope="col">Rebased</th>
                 <th scope="col">Raw</th>
               </tr>
             </thead>
@@ -518,8 +518,8 @@ export default function MultiPaneChart({
                     />
                     {series.label}
                   </th>
-                  <td>{formatTooltipValue(Number(hoveredPoint[`rebased_${series.id}`]), 1)}</td>
                   <td>{formatTooltipValue(Number(hoveredPoint[`ratio_${series.id}`]), 4)}</td>
+                  <td>{formatTooltipValue(Number(hoveredPoint[`rebased_${series.id}`]), 1)}</td>
                   <td>{formatTooltipValue(Number(hoveredPoint[`price_${series.id}`]), 0)}</td>
                 </tr>
               ))}
@@ -532,8 +532,8 @@ export default function MultiPaneChart({
                   />
                   {benchmarkName}
                 </th>
-                <td>{formatTooltipValue(Number(hoveredPoint.benchmarkRebased), 1)}</td>
                 <td>—</td>
+                <td>{formatTooltipValue(Number(hoveredPoint.benchmarkRebased), 1)}</td>
                 <td>{formatTooltipValue(Number(hoveredPoint.benchmarkValue), 0)}</td>
               </tr>
             </tbody>
