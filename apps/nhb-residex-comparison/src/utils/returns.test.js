@@ -91,7 +91,11 @@ test('calculates range returns and normalizes reversed endpoints', () => {
   assert.equal(forward.startDate, '2013-06-30');
   assert.equal(forward.endDate, '2020-06-30');
   assert.equal(forward.rows[0].returnPct, 100);
+  assert.equal(forward.rows[0].fullPeriodReturnPct, 100);
+  assert.equal(forward.rows[0].firstDate, '2013-06-30');
+  assert.equal(forward.rows[0].latestDate, '2020-06-30');
   assert.equal(forward.rows[1].returnPct, 50);
+  assert.equal(forward.rows[1].fullPeriodReturnPct, 50);
   assert.equal(reversed.startIndex, forward.startIndex);
   assert.equal(reversed.endIndex, forward.endIndex);
   assert.deepEqual(reversed.rows[0].returnPct, forward.rows[0].returnPct);

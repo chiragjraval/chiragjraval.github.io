@@ -8,9 +8,8 @@ import {
   EMPTY_SELECTION,
 } from './utils/returns.js';
 import { BENCHMARK_COLOR } from './components/chartOptions.js';
-import RawSeriesChart from './components/RawSeriesChart.jsx';
-import RelativeSeriesChart from './components/RelativeSeriesChart.jsx';
-import RebasedSeriesChart from './components/RebasedSeriesChart.jsx';
+import HousingSeriesSelect from './components/HousingSeriesSelect.jsx';
+import MultiPaneChart from './components/MultiPaneChart.jsx';
 import ReturnAnalysisPanel from './components/ReturnAnalysisPanel.jsx';
 import './App.css';
 
@@ -277,6 +276,11 @@ export default function App() {
                 ))}
               </select>
             </div>
+            <HousingSeriesSelect
+              options={HOUSING_SERIES}
+              selectedIds={selectedSeriesIds}
+              onToggle={toggleSeries}
+            />
             <div>
               <label className="form-label" htmlFor="nhb-benchmark">Index to Compare</label>
               <select
@@ -290,29 +294,6 @@ export default function App() {
                 ))}
               </select>
             </div>
-            <fieldset className="nhb-series-picker">
-              <legend className="form-label">Housing price series</legend>
-              <p className="nhb-muted">
-                Select one or more carpet-area price series. All values are in INR per sq. ft.
-              </p>
-              <div className="nhb-series-options">
-                {HOUSING_SERIES.map((item) => (
-                  <label className="nhb-series-option" key={item.id}>
-                    <input
-                      type="checkbox"
-                      checked={selectedSeriesIds.includes(item.id)}
-                      onChange={() => toggleSeries(item.id)}
-                    />
-                    <span
-                      className="nhb-series-color"
-                      style={{ '--series-color': item.color }}
-                      aria-hidden="true"
-                    />
-                    <span>{item.label}</span>
-                  </label>
-                ))}
-              </div>
-            </fieldset>
           </section>
 
           {loadingSeries && <p className="nhb-notice" role="status">Loading selected series…</p>}
@@ -346,8 +327,8 @@ export default function App() {
                 <p className="nhb-chart-instructions">
                   <strong>Point or range</strong>
                   Full-period returns are shown by default. Click a quarter for point
-                  returns, or drag across quarters for a range. On touch screens, use two
-                  fingers to select a range.
+                  returns, or drag across any pane for a range. On touch screens, drag with
+                  one finger to select a range.
                 </p>
                 {hasSelection && (
                   <div className="nhb-chart-actions">
@@ -367,55 +348,26 @@ export default function App() {
                 onClear={hasSelection ? clearSelection : undefined}
               />
 
-              <div className="nhb-chart-grid">
-                <section className="nhb-chart-card" aria-labelledby="relative-chart-heading">
-                  <h2 id="relative-chart-heading">Relative performance</h2>
-                  <p className="nhb-muted">
-                    A rising ratio means housing prices are outperforming the selected market
-                    index; a falling ratio means the market index is outperforming housing.
-                  </p>
-                  <p className="nhb-muted">
-                    Each selected housing price series is divided by the matched index value.
-                    No rebasing is applied.
-                  </p>
-                  <RelativeSeriesChart
-                    data={series.aligned}
-                    housingSeries={availableSeries}
-                    benchmarkName={selectedBenchmark.name}
-                  />
-                </section>
-                <section className="nhb-chart-card" aria-labelledby="raw-chart-heading">
-                  <h2 id="raw-chart-heading">Raw values</h2>
-                  <p className="nhb-muted">
-                    Selected NHB prices and matched index values share one raw-value axis.
-                    Units differ, so use the line labels and tooltips; housing labels include
-                    each area range.
-                  </p>
-                  <RawSeriesChart
-                    data={series.aligned}
-                    housingSeries={availableSeries}
-                    benchmarkName={selectedBenchmark.name}
-                    selection={selection}
-                    onSelectIndex={selectChartIndex}
-                    onSelectRange={selectChartRange}
-                  />
-                </section>
-                <section className="nhb-chart-card" aria-labelledby="rebased-chart-heading">
-                  <h2 id="rebased-chart-heading">Rebased values</h2>
-                  <p className="nhb-muted">
-                    Each selected housing series and the selected index starts at 100 at its
-                    first available quarter.
-                  </p>
-                  <RebasedSeriesChart
-                    data={series.aligned}
-                    housingSeries={availableSeries}
-                    benchmarkName={selectedBenchmark.name}
-                    selection={selection}
-                    onSelectIndex={selectChartIndex}
-                    onSelectRange={selectChartRange}
-                  />
-                </section>
-              </div>
+              <section className="nhb-chart-card nhb-comparison-card" aria-labelledby="comparison-chart-heading">
+                <div className="nhb-comparison-heading">
+                  <div>
+                    <h2 id="comparison-chart-heading">Housing versus index</h2>
+                    <p className="nhb-muted">
+                      All three views share one quarter axis. Hover for a combined tooltip, drag
+                      across any pane to select a window, and use the pane controls to hide or
+                      maximize a view.
+                    </p>
+                  </div>
+                </div>
+                <MultiPaneChart
+                  data={series.aligned}
+                  housingSeries={availableSeries}
+                  benchmarkName={selectedBenchmark.name}
+                  selection={selection}
+                  onSelectIndex={selectChartIndex}
+                  onSelectRange={selectChartRange}
+                />
+              </section>
             </>
           )}
         </>

@@ -14,6 +14,36 @@ function formatQuarter(value) {
   return `${year} Q${Math.ceil(Number(month) / 3)}`;
 }
 
+function formatQuarterShort(value) {
+  if (!value) {
+    return '';
+  }
+  const [year, month] = value.split('-');
+  return `${year.slice(-2)} Q${Math.ceil(Number(month) / 3)}`;
+}
+
+function formatQuarterRange(start, end) {
+  if (!start || !end) {
+    return 'Selected window';
+  }
+  return `${formatQuarterShort(start)} → ${formatQuarterShort(end)}`;
+}
+
+function earliestDate(rows, key) {
+  return rows
+    .map((row) => row[key])
+    .filter(Boolean)
+    .sort()[0] ?? null;
+}
+
+function latestDate(rows, key) {
+  return rows
+    .map((row) => row[key])
+    .filter(Boolean)
+    .sort()
+    .at(-1) ?? null;
+}
+
 function formatPercent(value) {
   return Math.abs(value).toLocaleString('en-IN', {
     minimumFractionDigits: 2,
@@ -70,6 +100,14 @@ export default function ReturnAnalysisPanel({ analysis, onClear }) {
 
   const isPoint = analysis.mode === 'point';
   const isFull = analysis.mode === 'full';
+  const inceptionDate = earliestDate(analysis.rows, 'firstDate');
+  const latestObservationDate = latestDate(analysis.rows, 'latestDate')
+    ?? analysis.latestDate
+    ?? analysis.endDate;
+  const toLatestHeader = formatQuarterRange(analysis.selectedDate, latestObservationDate);
+  const fromInceptionHeader = formatQuarterRange(inceptionDate, analysis.selectedDate);
+  const windowHeader = formatQuarterRange(analysis.startDate, analysis.endDate);
+  const fullPeriodHeader = formatQuarterRange(inceptionDate, latestObservationDate);
 
   return (
     <section
@@ -116,11 +154,14 @@ export default function ReturnAnalysisPanel({ analysis, onClear }) {
               <th scope="col">Series</th>
               {isPoint ? (
                 <>
-                  <th scope="col">Inception → selected</th>
-                  <th scope="col">Selected → latest</th>
+                  <th scope="col">{fromInceptionHeader}</th>
+                  <th scope="col">{toLatestHeader}</th>
                 </>
               ) : (
-                <th scope="col">{isFull ? 'Full-period return' : 'Window return'}</th>
+                <>
+                  {!isFull && <th scope="col">{windowHeader}</th>}
+                  <th scope="col">{fullPeriodHeader}</th>
+                </>
               )}
             </tr>
           </thead>
@@ -130,17 +171,24 @@ export default function ReturnAnalysisPanel({ analysis, onClear }) {
                 <SeriesLabel row={row} isFull={isFull} />
                 {isPoint ? (
                   <>
-                    <td data-label="Inception → selected">
+                    <td data-label={fromInceptionHeader}>
                       <ReturnPill value={row.inceptionToSelected} />
                     </td>
-                    <td data-label="Selected → latest">
+                    <td data-label={toLatestHeader}>
                       <ReturnPill value={row.selectedToLatest} />
                     </td>
                   </>
                 ) : (
-                  <td data-label={isFull ? 'Full-period return' : 'Window return'}>
-                    <ReturnPill value={row.returnPct} />
-                  </td>
+                  <>
+                    {!isFull && (
+                      <td data-label={windowHeader}>
+                        <ReturnPill value={row.returnPct} />
+                      </td>
+                    )}
+                    <td data-label={fullPeriodHeader}>
+                      <ReturnPill value={isFull ? row.returnPct : row.fullPeriodReturnPct} />
+                    </td>
+                  </>
                 )}
               </tr>
             ))}
@@ -151,7 +199,9 @@ export default function ReturnAnalysisPanel({ analysis, onClear }) {
       <p className="nhb-return-note">
         {isFull
           ? 'Default view compares each series’ first and last available observation. N/A means the series has no usable observations.'
-          : 'Returns use the first available value for each series. “Latest” is the last plotted quarter. N/A means no observation is available at that quarter.'}
+          : isPoint
+            ? 'Returns use the first available value for each series. “Latest” is the last plotted quarter. N/A means no observation is available at that quarter.'
+            : 'The window column covers the selected quarters; the full-period column compares each series’ first and last available observation. N/A means no observation is available at that quarter.'}
       </p>
     </section>
   );

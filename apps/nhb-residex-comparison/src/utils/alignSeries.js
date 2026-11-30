@@ -30,24 +30,28 @@ export const HOUSING_SERIES = Object.freeze([
     id: 'composite',
     field: 'weightedAverageComposite',
     label: 'Composite price',
+    shortLabel: 'Composite',
     color: '#145da0',
   },
   {
     id: 'upTo646',
     field: 'weightedAverageLessThan60',
     label: '<=60 sq. m. (<=646 sq. ft.)',
+    shortLabel: '≤646 sq. ft.',
     color: '#b04a8b',
   },
   {
     id: '646To1184',
     field: 'weightedAverage60To110',
     label: '>60 to <=110 sq. m. (646-1,184 sq. ft.)',
+    shortLabel: '646–1,184 sq. ft.',
     color: '#d07824',
   },
   {
     id: 'over1184',
     field: 'weightedAverageGreaterThan110',
     label: '>110 sq. m. (>1,184 sq. ft.)',
+    shortLabel: '>1,184 sq. ft.',
     color: '#147d70',
   },
 ]);

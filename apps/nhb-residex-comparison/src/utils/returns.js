@@ -143,6 +143,8 @@ export function calculateRangeReturns(data, startIndex, endIndex, seriesDefiniti
       const key = keyFor(series, basis);
       const startValue = valueAt(data[fromIndex], key);
       const endValue = valueAt(data[toIndex], key);
+      const first = firstValue(data, key);
+      const last = lastValue(data, key);
 
       return {
         ...series,
@@ -151,6 +153,11 @@ export function calculateRangeReturns(data, startIndex, endIndex, seriesDefiniti
         startValue,
         endValue,
         returnPct: calculateReturn(startValue, endValue),
+        firstDate: first === null ? null : data[first.index].quarterEnd,
+        latestDate: last === null ? null : data[last.index].quarterEnd,
+        firstValue: first?.value ?? null,
+        latestValue: last?.value ?? null,
+        fullPeriodReturnPct: calculateReturn(first?.value ?? null, last?.value ?? null),
       };
     }),
   };
