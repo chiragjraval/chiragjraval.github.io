@@ -42,9 +42,9 @@ pipelines/nhb-residex/          Java 25 / Maven collection and normalization
   `data/stock-screener/{test,prod}`. `pipelines/nhb-residex/` writes its
   manifest, city series, and four NIFTY index series to
   `data/nhb-residex/{test,dev,prod}`. Pipelines do not commit or publish data.
-- **Deployment:** `.github/workflows/stock-screener.yml` builds site and data
-  artifacts independently. `.github/workflows/deploy.yml` overlays only the
-  selected paths onto `gh-pages`.
+- **Deployment:** `.github/workflows/stock-screener.yml.disabled` is retained
+  but disabled. `.github/workflows/deploy.yml` overlays only the selected paths
+  onto `gh-pages`.
 
 ## Data interface
 

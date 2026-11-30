@@ -469,17 +469,83 @@ export default function MultiPaneChart({
   const hoverX = tooltipIndex !== null ? xAt(tooltipIndex) : null;
   const mobileTooltip = width < 640;
   const tooltipOnLeft = hoverX !== null && hoverX > width * 0.55;
-  const tooltipStyle = mobileTooltip
-    ? { left: '0.5rem', right: '0.5rem', top: '8px', width: 'auto' }
-    : tooltipOnLeft
-      ? { right: `${width - hoverX + 12}px`, top: '8px' }
-      : { left: `${hoverX + 12}px`, top: '8px' };
+  const tooltipStyle = tooltipOnLeft
+    ? { right: `${width - hoverX + 12}px`, top: '8px' }
+    : { left: `${hoverX + 12}px`, top: '8px' };
 
   const paneTitles = {
     rebased: `Rebased values · 100 = ${formatQuarterShort(baseQuarter)}`,
     relative: 'Relative performance ratio · INR/sq. ft. ÷ index',
     raw: 'Raw values · INR/sq. ft. and index points (shared axis)',
   };
+
+  function renderTooltipBody() {
+    if (!hoveredPoint) {
+      return null;
+    }
+
+    return (
+      <>
+        <div className="nhb-tooltip-head">
+          <div>
+            <strong>{formatQuarterFull(hoveredPoint.quarterEnd)}</strong>
+            <span className="nhb-tooltip-sub">Q end {formatDate(hoveredPoint.quarterEnd)}</span>
+          </div>
+          {hoveredPoint.benchmarkDate && (
+            <span className="nhb-tooltip-sub">
+              {benchmarkName}: {formatDate(hoveredPoint.benchmarkDate)}
+            </span>
+          )}
+        </div>
+        <div className="nhb-tooltip-scroll">
+          <table className="nhb-tooltip-table">
+            <thead>
+              <tr>
+                <th scope="col">Series</th>
+                <th scope="col">Rebased</th>
+                <th scope="col">Ratio</th>
+                <th scope="col">Raw</th>
+              </tr>
+            </thead>
+            <tbody>
+              {housingSeries.map((series) => (
+                <tr key={series.id}>
+                  <th scope="row">
+                    <span
+                      className="nhb-series-swatch"
+                      style={{ '--swatch-color': series.color }}
+                      aria-hidden="true"
+                    />
+                    {series.label}
+                  </th>
+                  <td>{formatTooltipValue(Number(hoveredPoint[`rebased_${series.id}`]), 1)}</td>
+                  <td>{formatTooltipValue(Number(hoveredPoint[`ratio_${series.id}`]), 4)}</td>
+                  <td>{formatTooltipValue(Number(hoveredPoint[`price_${series.id}`]), 0)}</td>
+                </tr>
+              ))}
+              <tr>
+                <th scope="row">
+                  <span
+                    className="nhb-series-swatch is-benchmark"
+                    style={{ '--swatch-color': BENCHMARK_COLOR }}
+                    aria-hidden="true"
+                  />
+                  {benchmarkName}
+                </th>
+                <td>{formatTooltipValue(Number(hoveredPoint.benchmarkRebased), 1)}</td>
+                <td>—</td>
+                <td>{formatTooltipValue(Number(hoveredPoint.benchmarkValue), 0)}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="nhb-tooltip-note">
+          Rebased base {formatQuarterShort(baseQuarter)} = 100 · Raw: INR/sq. ft.
+          for housing, index points for {benchmarkName}.
+        </p>
+      </>
+    );
+  }
 
   if (paneCount === 0) {
     return (
@@ -527,6 +593,12 @@ export default function MultiPaneChart({
           </span>
         </div>
       </div>
+
+      {mobileTooltip && hoveredPoint && !dragRef.current && (
+        <div className="nhb-shared-tooltip is-inline" role="status">
+          {renderTooltipBody()}
+        </div>
+      )}
 
       <div className="nhb-chart-stage">
         <svg
@@ -835,69 +907,13 @@ export default function MultiPaneChart({
           })}
         </svg>
 
-        {hoveredPoint && hoverX !== null && !dragRef.current && (
+        {!mobileTooltip && hoveredPoint && hoverX !== null && !dragRef.current && (
           <div
-            className={`nhb-shared-tooltip ${mobileTooltip ? 'is-mobile' : tooltipOnLeft ? 'is-left' : 'is-right'}`}
+            className={`nhb-shared-tooltip ${tooltipOnLeft ? 'is-left' : 'is-right'}`}
             style={tooltipStyle}
             role="status"
           >
-            <div className="nhb-tooltip-head">
-              <div>
-                <strong>{formatQuarterFull(hoveredPoint.quarterEnd)}</strong>
-                <span className="nhb-tooltip-sub">Q end {formatDate(hoveredPoint.quarterEnd)}</span>
-              </div>
-              {hoveredPoint.benchmarkDate && (
-                <span className="nhb-tooltip-sub">
-                  {benchmarkName}: {formatDate(hoveredPoint.benchmarkDate)}
-                </span>
-              )}
-            </div>
-            <div className="nhb-tooltip-scroll">
-              <table className="nhb-tooltip-table">
-                <thead>
-                  <tr>
-                    <th scope="col">Series</th>
-                    <th scope="col">Rebased</th>
-                    <th scope="col">Ratio</th>
-                    <th scope="col">Raw</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {housingSeries.map((series) => (
-                    <tr key={series.id}>
-                      <th scope="row">
-                        <span
-                          className="nhb-series-swatch"
-                          style={{ '--swatch-color': series.color }}
-                          aria-hidden="true"
-                        />
-                        {series.label}
-                      </th>
-                      <td>{formatTooltipValue(Number(hoveredPoint[`rebased_${series.id}`]), 1)}</td>
-                      <td>{formatTooltipValue(Number(hoveredPoint[`ratio_${series.id}`]), 4)}</td>
-                      <td>{formatTooltipValue(Number(hoveredPoint[`price_${series.id}`]), 0)}</td>
-                    </tr>
-                  ))}
-                  <tr>
-                    <th scope="row">
-                      <span
-                        className="nhb-series-swatch is-benchmark"
-                        style={{ '--swatch-color': BENCHMARK_COLOR }}
-                        aria-hidden="true"
-                      />
-                      {benchmarkName}
-                    </th>
-                    <td>{formatTooltipValue(Number(hoveredPoint.benchmarkRebased), 1)}</td>
-                    <td>—</td>
-                    <td>{formatTooltipValue(Number(hoveredPoint.benchmarkValue), 0)}</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="nhb-tooltip-note">
-              Rebased base {formatQuarterShort(baseQuarter)} = 100 · Raw: INR/sq. ft.
-              for housing, index points for {benchmarkName}.
-            </p>
+            {renderTooltipBody()}
           </div>
         )}
       </div>

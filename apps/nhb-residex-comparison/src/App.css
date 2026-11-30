@@ -687,8 +687,11 @@
   z-index: 10;
 }
 
-.nhb-shared-tooltip.is-mobile {
+.nhb-shared-tooltip.is-inline {
+  max-height: none;
   max-width: none;
+  position: static;
+  width: auto;
 }
 
 .nhb-tooltip-head {

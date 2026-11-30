@@ -20,8 +20,10 @@ that a source change has moved the live site.
 
 ## Workflows
 
-[`stock-screener.yml`](../.github/workflows/stock-screener.yml) is scheduled
-daily at 18:00 UTC and supports manual dispatch.
+[`stock-screener.yml`](../.github/workflows/stock-screener.yml.disabled) is
+retained for reference but is currently disabled (renamed with a `.disabled`
+suffix so GitHub Actions does not run it). The workflow behavior below applies
+if it is re-enabled.
 
 - A push to `main` that changes app/portal/theme files builds the site artifact.
   A pipeline-code change runs Maven tests. A production-data-only change

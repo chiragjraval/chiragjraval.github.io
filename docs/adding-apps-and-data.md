@@ -7,7 +7,7 @@ Keep application assets, generated data, and pipeline code in separate paths. Av
 1. Create `apps/<app-id>/` with an independently buildable frontend and an app-scoped build output.
 2. Add the route to `shared/config/site.js` and keep navigation labels and paths in that shared configuration.
 3. Use the `fdl-site-shell` Web Component from `shared/ui/site-shell.js` and import `shared/theme/tokens.css` for the common site experience.
-4. Add the app's source paths to `.github/workflows/stock-screener.yml`, build it independently, and place the build under its own artifact path.
+4. Add the app's source paths to the site build workflow (currently retained as `.github/workflows/stock-screener.yml.disabled`), build it independently, and place the build under its own artifact path.
 5. Add a precise path scope to `.github/workflows/deploy.yml`. Replace only that app's published directory; do not clear the Pages root or another app's content.
 
 Current app routes include `/financial-data-lab/stock-screeners/` and
