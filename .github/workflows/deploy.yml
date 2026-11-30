@@ -16,6 +16,11 @@ on:
         required: false
         type: boolean
         default: false
+      include-nhb-site:
+        description: Download and replace the static site and NHB Residex app
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -50,6 +55,11 @@ jobs:
         with:
           name: nhb-residex-data-prod
           path: incoming/nhb-data
+      - uses: actions/download-artifact@v4
+        if: inputs.include-nhb-site
+        with:
+          name: nhb-site
+          path: incoming/nhb-site
       - name: Replace only the selected Pages paths
         run: |
           if [[ "${{ inputs.include-site }}" == "true" ]]; then
@@ -71,6 +81,14 @@ jobs:
           if [[ "${{ inputs.include-nhb-data }}" == "true" ]]; then
             test -f incoming/nhb-data/data/nhb-residex/prod/manifest.json
             jq -e '.schemaVersion == 1 and (.cities | type == "array" and length > 0) and (.benchmarks | type == "array" and length == 4)' incoming/nhb-data/data/nhb-residex/prod/manifest.json > /dev/null
+          fi
+          if [[ "${{ inputs.include-nhb-site }}" == "true" ]]; then
+            test -f incoming/nhb-site/index.html
+            test -f incoming/nhb-site/financial-data-lab/index.html
+            test -f incoming/nhb-site/financial-data-lab/nhb-residex/index.html
+            test -f incoming/nhb-site/shared/config/site.js
+            test -f incoming/nhb-site/shared/theme/tokens.css
+            test -f incoming/nhb-site/shared/ui/site-shell.js
           fi
           if [[ "${{ inputs.include-site }}" == "true" ]]; then
             rm -rf gh-pages/shared gh-pages/financial-data-lab/stock-screeners gh-pages/stock-screeners
@@ -95,12 +113,25 @@ jobs:
             mkdir -p gh-pages/data/nhb-residex
             cp -a incoming/nhb-data/data/nhb-residex/prod gh-pages/data/nhb-residex/
           fi
+          if [[ "${{ inputs.include-nhb-site }}" == "true" ]]; then
+            rm -rf gh-pages/shared
+            rm -f gh-pages/index.html
+            mkdir -p gh-pages/shared gh-pages/financial-data-lab
+            cp -a incoming/nhb-site/shared/. gh-pages/shared/
+            cp incoming/nhb-site/index.html gh-pages/index.html
+            cp incoming/nhb-site/financial-data-lab/index.html gh-pages/financial-data-lab/index.html
+            rm -rf gh-pages/financial-data-lab/nhb-residex
+            cp -a incoming/nhb-site/financial-data-lab/nhb-residex gh-pages/financial-data-lab/
+            rm -rf gh-pages/daily_custom_stock_screener gh-pages/stock-screeners
+            cp -a incoming/nhb-site/daily_custom_stock_screener gh-pages/
+            cp -a incoming/nhb-site/stock-screeners gh-pages/
+          fi
           git -C gh-pages config user.name "github-actions[bot]"
           git -C gh-pages config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C gh-pages add -A
           if git -C gh-pages diff --cached --quiet; then
             echo "No Pages changes to publish."
           else
-            git -C gh-pages commit -m "Deploy stock-screener artifacts from $GITHUB_SHA"
+            git -C gh-pages commit -m "Deploy Pages artifacts from $GITHUB_SHA"
             git -C gh-pages push origin HEAD:gh-pages
           fi

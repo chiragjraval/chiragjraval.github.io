@@ -1,0 +1,73 @@
+name: NHB Site
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/nhb-site.yml
+      - .github/workflows/deploy.yml
+      - apps/nhb-residex-comparison/**
+      - public/**
+      - shared/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nhb-site-build
+  cancel-in-progress: true
+
+jobs:
+  build-site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24.11.1'
+          cache: npm
+          cache-dependency-path: apps/nhb-residex-comparison/package-lock.json
+      - name: Build NHB comparison app
+        working-directory: apps/nhb-residex-comparison
+        env:
+          VITE_BASE_PATH: /financial-data-lab/nhb-residex/
+          VITE_NHB_DATA_BASE_URL: /data/nhb-residex/prod/
+        run: |
+          npm ci
+          npm test
+          npm run build
+      - name: Assemble site artifact
+        run: |
+          mkdir -p artifact/site/shared/theme artifact/site/shared/config artifact/site/shared/ui artifact/site/financial-data-lab/nhb-residex
+          cp -a public/. artifact/site/
+          cp shared/theme/tokens.css artifact/site/shared/theme/tokens.css
+          cp shared/config/site.js artifact/site/shared/config/site.js
+          cp shared/ui/site-shell.js artifact/site/shared/ui/site-shell.js
+          cp -a apps/nhb-residex-comparison/build/. artifact/site/financial-data-lab/nhb-residex/
+          test -f artifact/site/index.html
+          test -f artifact/site/financial-data-lab/index.html
+          test -f artifact/site/financial-data-lab/nhb-residex/index.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nhb-site
+          path: artifact/site/
+          if-no-files-found: error
+          retention-days: 7
+
+  deploy:
+    needs: build-site
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+      vars.PAGES_DEPLOYMENT_ENABLED == 'true')
+    permissions:
+      contents: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      include-site: false
+      include-data: false
+      include-nhb-data: false
+      include-nhb-site: true

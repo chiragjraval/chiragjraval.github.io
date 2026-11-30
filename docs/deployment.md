@@ -20,23 +20,23 @@ that a source change has moved the live site.
 
 ## Workflows
 
+[`nhb-site.yml`](../.github/workflows/nhb-site.yml) builds the static site and
+the NHB Residex app. It runs on pushes to `main` that change `public/`,
+`shared/`, or `apps/nhb-residex-comparison/`, and supports manual dispatch.
+Push-triggered deployment requires `PAGES_DEPLOYMENT_ENABLED=true`; a manual
+dispatch deploys without that gate.
+
+- The workflow publishes the home page, Financial Data Lab landing page, NHB
+  Residex app, shared assets, and legacy redirects. It does not rebuild the
+  stock-screener app or overwrite its existing `gh-pages` content.
+- [`deploy.yml`](../.github/workflows/deploy.yml) downloads the requested
+  artifacts and overlays only the selected `gh-pages` paths. It preserves
+  unrelated content and serializes branch updates.
+
 [`stock-screener.yml`](../.github/workflows/stock-screener.yml.disabled) is
 retained for reference but is currently disabled (renamed with a `.disabled`
-suffix so GitHub Actions does not run it). The workflow behavior below applies
-if it is re-enabled.
-
-- A push to `main` that changes app/portal/theme files builds the site artifact.
-  A pipeline-code change runs Maven tests. A production-data-only change
-  assembles a data artifact without rebuilding the frontend.
-- The scheduled job builds production data only; it does not rebuild the
-  frontend. It runs only when the repository Actions variable
-  `PAGES_DEPLOYMENT_ENABLED=true`.
-- A manual dispatch always builds the site. `publish_site=true` publishes the
-  site without scraping production data. `publish=true` explicitly approves a
-  production scrape and publishes both site and data artifacts.
-- Push-triggered publishing is gated by `PAGES_DEPLOYMENT_ENABLED=true`. With
-  the variable unset or false, scheduled runs do not scrape production and
-  push events do not publish to Pages.
+suffix so GitHub Actions does not run it). Its scheduled data refresh and
+site/data publishing behavior applies only if it is re-enabled.
 
 [`nhb-residex.yml`](../.github/workflows/nhb-residex.yml) is manual-only. It
 collects and publishes all-city production data only when dispatched from
@@ -44,11 +44,7 @@ collects and publishes all-city production data only when dispatched from
 is not scheduled until its refresh behavior and request limits are confirmed.
 The workflow builds no frontend and overlays only `/data/nhb-residex/prod/`.
 
-[`deploy.yml`](../.github/workflows/deploy.yml) downloads the requested
-artifacts and overlays the root home, Financial Data Lab route, screener route,
-NHB comparison route, shared assets, and/or production-data paths. It preserves
-unrelated `gh-pages` content and serializes branch updates. Only the reusable
-deployment job receives `contents: write`.
+Only the reusable deployment job receives `contents: write`.
 
 ## First user-site rollout checklist
 
@@ -61,12 +57,12 @@ checks are complete and the repository owner approves the cutover.
    Confirm Actions can write repository contents and branch protection permits
    the publisher.
 3. Update the local `origin` URL after the rename if needed.
-4. Publish the site with `publish_site=true` to retain the current production
-   dataset without running a production scrape. Verify the summary endpoint
-   and all target routes before enabling any automatic publishing.
-5. If daily refreshes are desired, set the Actions variable
-   `PAGES_DEPLOYMENT_ENABLED=true`. This enables scheduled data refreshes and
-   push-triggered publishing; it does not itself trigger a run.
+4. Dispatch the **NHB Site** workflow from `main` to publish the static site
+   and NHB app without running a production scrape. Verify the home page,
+   Financial Data Lab landing page, and NHB comparison route.
+5. If automatic push-triggered publishing is desired, set the Actions variable
+   `PAGES_DEPLOYMENT_ENABLED=true`. This enables push-triggered NHB site
+   publishing; it does not itself trigger a run or schedule data collection.
 
 If GitHub settings or a workflow run cannot be verified locally, verify them
 in GitHub before enabling the variable. Do not run a local production scrape as

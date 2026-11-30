@@ -14,7 +14,7 @@ are gated on local validation and user approval.
   `apps/nhb-residex-comparison`.
 - `public/`: personal home page, Financial Data Lab landing page, and legacy-route redirects.
 - `shared/ui/site-shell.js`, `shared/config/site.js`, and `shared/theme/`: common navigation, page routes, and design tokens.
-- `.github/workflows/stock-screener.yml.disabled` (currently disabled) and `deploy.yml`: path-aware builds and serialized Pages deployment.
+- `.github/workflows/nhb-site.yml`: builds and deploys the static site and NHB Residex app. `.github/workflows/deploy.yml` handles serialized Pages overlays. The stock-screener workflow is retained as `stock-screener.yml.disabled`.
 
 Target routes after the approved cutover:
 
