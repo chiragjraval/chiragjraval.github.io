@@ -127,8 +127,11 @@ export default function MultiPaneChart({
   const svgRef = useRef(null);
   const dragRef = useRef(null);
   const touchModeRef = useRef(false);
+  const touchPointersRef = useRef(new Map());
+  const touchGestureRef = useRef(null);
   const [width, setWidth] = useState(760);
   const [hoverIndex, setHoverIndex] = useState(null);
+  const [touchAnchorY, setTouchAnchorY] = useState(null);
   const [previewSelection, setPreviewSelection] = useState(null);
   const [visiblePanes, setVisiblePanes] = useState({
     rebased: true,
@@ -169,6 +172,18 @@ export default function MultiPaneChart({
     }
   }, [focusedPane, visiblePanes]);
 
+  useEffect(() => {
+    function handleDocumentPointerDown(event) {
+      if (!containerRef.current || containerRef.current.contains(event.target)) {
+        return;
+      }
+      setHoverIndex(null);
+    }
+
+    document.addEventListener('pointerdown', handleDocumentPointerDown, true);
+    return () => document.removeEventListener('pointerdown', handleDocumentPointerDown, true);
+  }, []);
+
   const baseQuarter = data[0]?.quarterEnd;
   const availablePanes = PANE_DEFS.filter((pane) => visiblePanes[pane.id]);
   const renderPanes = focusedPane
@@ -193,6 +208,10 @@ export default function MultiPaneChart({
       + axisHeight
       + bottomMargin
     : 220;
+
+  const seriesStrokeWidth = width < 640 ? 2.6 : 2.25;
+  const markerRadius = width < 640 ? 3.1 : 2.5;
+  const activeMarkerRadius = width < 640 ? 4.4 : 3.5;
 
   const plotLeft = leftMargin;
   const plotRight = width - rightMargin;
@@ -317,10 +336,10 @@ export default function MultiPaneChart({
           key={`${key}-${point.quarterEnd}`}
           cx={xAt(index)}
           cy={yFor(value, domain, pane)}
-          r={2.5}
+          r={markerRadius}
           fill={color}
           stroke="#fff"
-          strokeWidth={0.7}
+          strokeWidth={0.8}
           pointerEvents="none"
         />
       );
@@ -342,7 +361,7 @@ export default function MultiPaneChart({
     setFocusedPane((current) => (current === paneId ? null : paneId));
   }
 
-  function indexFromClientX(clientX) {
+  function indexFromClientX(clientX, clamp = false) {
     const svg = svgRef.current;
     if (!svg || data.length === 0) {
       return null;
@@ -350,7 +369,7 @@ export default function MultiPaneChart({
 
     const bounds = svg.getBoundingClientRect();
     const x = clientX - bounds.left;
-    if (x < plotLeft - 4 || x > plotRight + 4) {
+    if (!clamp && (x < plotLeft - 4 || x > plotRight + 4)) {
       return null;
     }
     if (data.length === 1) {
@@ -358,7 +377,17 @@ export default function MultiPaneChart({
     }
 
     const ratio = (x - plotLeft) / plotWidth;
-    return Math.max(0, Math.min(data.length - 1, Math.round(ratio * (data.length - 1))));
+    const index = Math.round(ratio * (data.length - 1));
+    return Math.max(0, Math.min(data.length - 1, index));
+  }
+
+  function clampTouchAnchorY(clientY) {
+    const svg = svgRef.current;
+    if (!svg || !Number.isFinite(clientY)) {
+      return null;
+    }
+    const bounds = svg.getBoundingClientRect();
+    return Math.max(0, Math.min(totalHeight, clientY - bounds.top));
   }
 
   function handlePointerDown(event) {
@@ -366,83 +395,260 @@ export default function MultiPaneChart({
       return;
     }
 
-    touchModeRef.current = event.pointerType !== 'mouse';
     const index = indexFromClientX(event.clientX);
     if (index === null) {
       return;
     }
 
-    dragRef.current = {
+    if (event.pointerType === 'mouse') {
+      touchModeRef.current = false;
+      dragRef.current = {
+        pointerId: event.pointerId,
+        startIndex: index,
+        lastIndex: index,
+        startClientX: event.clientX,
+        active: false,
+      };
+      event.currentTarget.setPointerCapture?.(event.pointerId);
+      setHoverIndex(index);
+      return;
+    }
+
+    touchModeRef.current = true;
+    const gesture = touchGestureRef.current;
+    if (gesture?.type === 'range' || touchPointersRef.current.size >= 2) {
+      return;
+    }
+
+    event.currentTarget.setPointerCapture?.(event.pointerId);
+    const pointer = {
       pointerId: event.pointerId,
       startIndex: index,
       lastIndex: index,
       startClientX: event.clientX,
-      active: false,
+      startClientY: event.clientY,
     };
-    event.currentTarget.setPointerCapture?.(event.pointerId);
-    setHoverIndex(index);
-  }
+    touchPointersRef.current.set(event.pointerId, pointer);
+    setTouchAnchorY(clampTouchAnchorY(event.clientY));
 
-  function handlePointerMove(event) {
-    const drag = dragRef.current;
-    if (!drag) {
-      if (event.pointerType === 'mouse') {
-        touchModeRef.current = false;
+    if (!gesture) {
+      touchGestureRef.current = {
+        type: 'point',
+        pointerId: event.pointerId,
+        startIndex: index,
+        lastIndex: index,
+        startClientX: event.clientX,
+        startClientY: event.clientY,
+      };
+      setHoverIndex(index);
+      return;
+    }
+
+    if (gesture.type === 'point' && gesture.pointerId !== event.pointerId) {
+      const first = touchPointersRef.current.get(gesture.pointerId);
+      if (!first) {
+        return;
       }
-      setHoverIndex(indexFromClientX(event.clientX));
-      return;
-    }
 
-    if (drag.pointerId !== event.pointerId) {
-      return;
-    }
-
-    const index = indexFromClientX(event.clientX);
-    if (index === null) {
-      return;
-    }
-
-    drag.lastIndex = index;
-    if (!drag.active && Math.abs(event.clientX - drag.startClientX) >= DRAG_THRESHOLD_PX) {
-      drag.active = true;
-    }
-
-    if (drag.active) {
+      const startIndex = Math.min(first.lastIndex, index);
+      const endIndex = Math.max(first.lastIndex, index);
+      const left = first.lastIndex <= index ? first : pointer;
+      const right = first.lastIndex <= index ? pointer : first;
+      touchGestureRef.current = {
+        type: 'range',
+        leftPointerId: left.pointerId,
+        rightPointerId: right.pointerId,
+        leftIndex: startIndex,
+        rightIndex: endIndex,
+      };
       setHoverIndex(null);
       setPreviewSelection({
         mode: 'range',
         index: null,
-        startIndex: Math.min(drag.startIndex, index),
-        endIndex: Math.max(drag.startIndex, index),
+        startIndex,
+        endIndex,
       });
     }
   }
 
-  function endPointer(event) {
-    const drag = dragRef.current;
-    if (!drag) {
+  function handlePointerMove(event) {
+    const isMouse = event.pointerType === 'mouse';
+    const index = indexFromClientX(event.clientX, !isMouse);
+
+    if (isMouse) {
+      const drag = dragRef.current;
+      if (!drag) {
+        touchModeRef.current = false;
+        setHoverIndex(index);
+        return;
+      }
+
+      if (drag.pointerId !== event.pointerId || index === null) {
+        return;
+      }
+
+      drag.lastIndex = index;
+      if (!drag.active && Math.abs(event.clientX - drag.startClientX) >= DRAG_THRESHOLD_PX) {
+        drag.active = true;
+      }
+
+      if (drag.active) {
+        setHoverIndex(null);
+        setPreviewSelection({
+          mode: 'range',
+          index: null,
+          startIndex: Math.min(drag.startIndex, index),
+          endIndex: Math.max(drag.startIndex, index),
+        });
+      }
       return;
     }
 
-    const index = indexFromClientX(event?.clientX) ?? drag.lastIndex;
-    dragRef.current = null;
-    setPreviewSelection(null);
-    event?.currentTarget?.releasePointerCapture?.(drag.pointerId);
-
-    if (drag.active) {
-      const startIndex = Math.min(drag.startIndex, index);
-      const endIndex = Math.max(drag.startIndex, index);
-      if (startIndex !== endIndex) {
-        onSelectRange(startIndex, endIndex);
-        return;
-      }
+    const pointer = touchPointersRef.current.get(event.pointerId);
+    if (!pointer || index === null) {
+      return;
     }
 
-    onSelectIndex(drag.startIndex);
+    pointer.lastIndex = index;
+    setTouchAnchorY(clampTouchAnchorY(event.clientY));
+    const gesture = touchGestureRef.current;
+    if (!gesture) {
+      return;
+    }
+
+    if (gesture.type === 'point' && gesture.pointerId === event.pointerId) {
+      gesture.lastIndex = index;
+      setHoverIndex(index);
+      return;
+    }
+
+    if (gesture.type !== 'range') {
+      return;
+    }
+
+    if (event.pointerId === gesture.leftPointerId) {
+      gesture.leftIndex = Math.min(index, gesture.rightIndex);
+    } else if (event.pointerId === gesture.rightPointerId) {
+      gesture.rightIndex = Math.max(index, gesture.leftIndex);
+    } else {
+      return;
+    }
+
+    setHoverIndex(null);
+    setPreviewSelection({
+      mode: 'range',
+      index: null,
+      startIndex: gesture.leftIndex,
+      endIndex: gesture.rightIndex,
+    });
   }
 
-  function handlePointerLeave() {
-    if (!dragRef.current) {
+  function endPointer(event) {
+    if (event?.pointerType === 'mouse') {
+      const drag = dragRef.current;
+      if (!drag) {
+        return;
+      }
+
+      const index = indexFromClientX(event.clientX) ?? drag.lastIndex;
+      dragRef.current = null;
+      setPreviewSelection(null);
+      event.currentTarget.releasePointerCapture?.(drag.pointerId);
+
+      if (drag.active) {
+        const startIndex = Math.min(drag.startIndex, index);
+        const endIndex = Math.max(drag.startIndex, index);
+        if (startIndex !== endIndex) {
+          onSelectRange(startIndex, endIndex);
+          return;
+        }
+      }
+
+      onSelectIndex(drag.startIndex);
+      return;
+    }
+
+    if (!event) {
+      return;
+    }
+
+    const pointer = touchPointersRef.current.get(event.pointerId);
+    if (!pointer) {
+      return;
+    }
+
+    event.currentTarget.releasePointerCapture?.(event.pointerId);
+    const gesture = touchGestureRef.current;
+
+    if (gesture?.type === 'point' && gesture.pointerId === event.pointerId) {
+      touchPointersRef.current.delete(event.pointerId);
+      touchGestureRef.current = null;
+      setPreviewSelection(null);
+      setHoverIndex(null);
+      onSelectIndex(pointer.lastIndex);
+      return;
+    }
+
+    if (gesture?.type === 'range') {
+      if (
+        event.pointerId !== gesture.leftPointerId
+        && event.pointerId !== gesture.rightPointerId
+      ) {
+        touchPointersRef.current.delete(event.pointerId);
+        return;
+      }
+
+      touchPointersRef.current.delete(event.pointerId);
+      const remaining = [gesture.leftPointerId, gesture.rightPointerId]
+        .filter((pointerId) => touchPointersRef.current.has(pointerId));
+      if (remaining.length === 0) {
+        const startIndex = Math.min(gesture.leftIndex, gesture.rightIndex);
+        const endIndex = Math.max(gesture.leftIndex, gesture.rightIndex);
+        touchGestureRef.current = null;
+        setPreviewSelection(null);
+        setHoverIndex(null);
+        if (startIndex === endIndex) {
+          onSelectIndex(startIndex);
+        } else {
+          onSelectRange(startIndex, endIndex);
+        }
+      }
+      return;
+    }
+
+    touchPointersRef.current.delete(event.pointerId);
+  }
+
+  function cancelPointer(event) {
+    if (event?.pointerType === 'mouse') {
+      if (dragRef.current?.pointerId === event.pointerId) {
+        dragRef.current = null;
+        setPreviewSelection(null);
+      }
+      return;
+    }
+
+    if (!event) {
+      return;
+    }
+
+    touchPointersRef.current.delete(event.pointerId);
+    const gesture = touchGestureRef.current;
+    if (
+      gesture
+      && (gesture.pointerId === event.pointerId
+        || gesture.leftPointerId === event.pointerId
+        || gesture.rightPointerId === event.pointerId)
+    ) {
+      touchGestureRef.current = null;
+      touchPointersRef.current.clear();
+      setPreviewSelection(null);
+      setHoverIndex(null);
+    }
+  }
+
+  function handlePointerLeave(event) {
+    if (event?.pointerType === 'mouse' && !dragRef.current) {
       setHoverIndex(null);
     }
   }
@@ -469,9 +675,23 @@ export default function MultiPaneChart({
   const hoverX = tooltipIndex !== null ? xAt(tooltipIndex) : null;
   const mobileTooltip = width < 640;
   const tooltipOnLeft = hoverX !== null && hoverX > width * 0.55;
-  const tooltipStyle = tooltipOnLeft
-    ? { right: `${width - hoverX + 12}px`, top: '8px' }
-    : { left: `${hoverX + 12}px`, top: '8px' };
+  const tooltipAnchorY = touchAnchorY ?? Math.round(totalHeight * 0.2);
+  const tooltipAbove = mobileTooltip && tooltipAnchorY > totalHeight * 0.5;
+  const mobileTooltipWidth = Math.min(216, Math.round(width * 0.62));
+  const mobileTooltipLeft = hoverX === null
+    ? 8
+    : Math.max(8, Math.min(hoverX + 10, width - mobileTooltipWidth - 8));
+  const tooltipStyle = mobileTooltip
+    ? {
+        left: `${mobileTooltipLeft}px`,
+        width: `${mobileTooltipWidth}px`,
+        ...(tooltipAbove
+          ? { bottom: `${totalHeight - tooltipAnchorY + 10}px` }
+          : { top: `${tooltipAnchorY + 10}px` }),
+      }
+    : tooltipOnLeft
+      ? { right: `${width - hoverX + 12}px`, top: '8px' }
+      : { left: `${hoverX + 12}px`, top: '8px' };
 
   const paneTitles = {
     rebased: `Rebased values · 100 = ${formatQuarterShort(baseQuarter)}`,
@@ -516,7 +736,7 @@ export default function MultiPaneChart({
                       style={{ '--swatch-color': series.color }}
                       aria-hidden="true"
                     />
-                    {series.label}
+                    {mobileTooltip && series.shortLabel ? series.shortLabel : series.label}
                   </th>
                   <td>{formatTooltipValue(Number(hoveredPoint[`ratio_${series.id}`]), 4)}</td>
                   <td>{formatTooltipValue(Number(hoveredPoint[`rebased_${series.id}`]), 1)}</td>
@@ -594,12 +814,6 @@ export default function MultiPaneChart({
         </div>
       </div>
 
-      {mobileTooltip && hoveredPoint && !dragRef.current && (
-        <div className="nhb-shared-tooltip is-inline" role="status">
-          {renderTooltipBody()}
-        </div>
-      )}
-
       <div className="nhb-chart-stage">
         <svg
           ref={svgRef}
@@ -612,7 +826,7 @@ export default function MultiPaneChart({
           onPointerDown={handlePointerDown}
           onPointerMove={handlePointerMove}
           onPointerUp={endPointer}
-          onPointerCancel={endPointer}
+          onPointerCancel={cancelPointer}
           onPointerLeave={handlePointerLeave}
         >
           <title>Housing prices versus {benchmarkName}</title>
@@ -743,7 +957,7 @@ export default function MultiPaneChart({
                     d={linePath(buildSegments(pane, `rebased_${series.id}`, domains.rebased))}
                     fill="none"
                     stroke={series.color}
-                    strokeWidth={2}
+                    strokeWidth={seriesStrokeWidth}
                     strokeLinejoin="round"
                     strokeLinecap="round"
                   />
@@ -754,7 +968,7 @@ export default function MultiPaneChart({
                 d={linePath(buildSegments(pane, 'benchmarkRebased', domains.rebased))}
                 fill="none"
                 stroke={BENCHMARK_COLOR}
-                strokeWidth={2}
+                strokeWidth={seriesStrokeWidth}
                 strokeDasharray="5 3"
                 strokeLinejoin="round"
               />
@@ -770,7 +984,7 @@ export default function MultiPaneChart({
                     d={linePath(buildSegments(pane, `ratio_${series.id}`, domains.relative))}
                     fill="none"
                     stroke={series.color}
-                    strokeWidth={2}
+                    strokeWidth={seriesStrokeWidth}
                     strokeLinejoin="round"
                     strokeLinecap="round"
                   />
@@ -788,7 +1002,7 @@ export default function MultiPaneChart({
                     d={linePath(buildSegments(pane, `price_${series.id}`, domains.raw))}
                     fill="none"
                     stroke={series.color}
-                    strokeWidth={2}
+                    strokeWidth={seriesStrokeWidth}
                     strokeLinejoin="round"
                     strokeLinecap="round"
                   />
@@ -799,7 +1013,7 @@ export default function MultiPaneChart({
                 d={linePath(buildSegments(pane, 'benchmarkValue', domains.raw))}
                 fill="none"
                 stroke={BENCHMARK_COLOR}
-                strokeWidth={2}
+                strokeWidth={seriesStrokeWidth}
                 strokeDasharray="5 3"
                 strokeLinejoin="round"
               />
@@ -816,7 +1030,7 @@ export default function MultiPaneChart({
                     key={`active-rebased-${series.id}`}
                     cx={hoverX}
                     cy={yFor(value, domains.rebased, pane)}
-                    r={3.5}
+                    r={activeMarkerRadius}
                     fill={series.color}
                     stroke="#fff"
                     strokeWidth={1}
@@ -827,7 +1041,7 @@ export default function MultiPaneChart({
                 <circle
                   cx={hoverX}
                   cy={yFor(hoveredPoint.benchmarkRebased, domains.rebased, pane)}
-                  r={3.5}
+                  r={activeMarkerRadius}
                   fill={BENCHMARK_COLOR}
                   stroke="#fff"
                   strokeWidth={1}
@@ -840,7 +1054,7 @@ export default function MultiPaneChart({
                     key={`active-relative-${series.id}`}
                     cx={hoverX}
                     cy={yFor(value, domains.relative, pane)}
-                    r={3.5}
+                    r={activeMarkerRadius}
                     fill={series.color}
                     stroke="#fff"
                     strokeWidth={1}
@@ -854,7 +1068,7 @@ export default function MultiPaneChart({
                     key={`active-raw-${series.id}`}
                     cx={hoverX}
                     cy={yFor(value, domains.raw, pane)}
-                    r={3.5}
+                    r={activeMarkerRadius}
                     fill={series.color}
                     stroke="#fff"
                     strokeWidth={1}
@@ -865,7 +1079,7 @@ export default function MultiPaneChart({
                 <circle
                   cx={hoverX}
                   cy={yFor(hoveredPoint.benchmarkValue, domains.raw, pane)}
-                  r={3.5}
+                  r={activeMarkerRadius}
                   fill={BENCHMARK_COLOR}
                   stroke="#fff"
                   strokeWidth={1}
@@ -907,9 +1121,9 @@ export default function MultiPaneChart({
           })}
         </svg>
 
-        {!mobileTooltip && hoveredPoint && hoverX !== null && !dragRef.current && (
+        {hoveredPoint && hoverX !== null && !dragRef.current && (
           <div
-            className={`nhb-shared-tooltip ${tooltipOnLeft ? 'is-left' : 'is-right'}`}
+            className={`nhb-shared-tooltip${mobileTooltip ? ' is-mobile' : ''}`}
             style={tooltipStyle}
             role="status"
           >

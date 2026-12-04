@@ -165,6 +165,14 @@
   border-color: var(--fdl-color-brand);
 }
 
+.nhb-action-button:disabled,
+.nhb-action-button:disabled:hover {
+  background: var(--fdl-color-surface);
+  border-color: var(--fdl-color-border);
+  cursor: default;
+  opacity: 0.45;
+}
+
 .nhb-action-button[aria-pressed="true"] {
   background: var(--fdl-color-brand);
   border-color: var(--fdl-color-brand);
@@ -687,11 +695,46 @@
   z-index: 10;
 }
 
-.nhb-shared-tooltip.is-inline {
-  max-height: none;
-  max-width: none;
-  position: static;
-  width: auto;
+.nhb-shared-tooltip.is-mobile {
+  background: rgba(255, 255, 255, 0.52);
+  border-color: rgba(129, 156, 178, 0.75);
+  box-shadow: 0 6px 18px rgba(23, 50, 77, 0.14);
+  font-size: 0.64rem;
+  max-height: 58%;
+  max-width: min(18rem, 72vw);
+  padding: 0.35rem 0.4rem;
+}
+
+.nhb-shared-tooltip.is-mobile .nhb-tooltip-head {
+  margin-bottom: 0.2rem;
+  padding-bottom: 0.2rem;
+}
+
+.nhb-shared-tooltip.is-mobile .nhb-tooltip-head strong {
+  font-size: 0.72rem;
+}
+
+.nhb-shared-tooltip.is-mobile .nhb-tooltip-sub {
+  font-size: 0.58rem;
+}
+
+.nhb-shared-tooltip.is-mobile .nhb-tooltip-table {
+  font-size: 0.61rem;
+}
+
+.nhb-shared-tooltip.is-mobile .nhb-tooltip-table th,
+.nhb-shared-tooltip.is-mobile .nhb-tooltip-table td {
+  padding: 0.14rem 0.15rem;
+}
+
+.nhb-shared-tooltip.is-mobile .nhb-tooltip-table th:first-child,
+.nhb-shared-tooltip.is-mobile .nhb-tooltip-table td:first-child {
+  max-width: 7.6rem;
+  white-space: normal;
+}
+
+.nhb-shared-tooltip.is-mobile .nhb-tooltip-note {
+  display: none;
 }
 
 .nhb-tooltip-head {
@@ -787,22 +830,48 @@
     flex-direction: column;
   }
 
+  .nhb-return-header p {
+    min-height: 3.5rem;
+  }
+
   .nhb-return-table {
-    font-size: 0.78rem;
+    font-size: 0.72rem;
+    table-layout: fixed;
   }
 
   .nhb-return-table thead th {
-    font-size: 0.62rem;
+    font-size: 0.58rem;
+    height: 3.2em;
+    line-height: 1.2;
+    vertical-align: bottom;
+    white-space: normal;
+  }
+
+  .nhb-return-table th:first-child,
+  .nhb-return-table td:first-child {
+    width: 34%;
   }
 
   .nhb-return-table th,
   .nhb-return-table td {
-    padding: 0.5rem 0.3rem;
+    padding: 0.4rem 0.2rem;
+  }
+
+  .nhb-return-series-name {
+    font-size: 0.72rem;
+  }
+
+  .nhb-return-series-meta {
+    display: none;
   }
 
   .nhb-return-pill {
-    font-size: 0.7rem;
-    padding: 0.16rem 0.38rem;
+    font-size: 0.62rem;
+    padding: 0.1rem 0.25rem;
+  }
+
+  .nhb-return-note {
+    min-height: 3.2rem;
   }
 }
 

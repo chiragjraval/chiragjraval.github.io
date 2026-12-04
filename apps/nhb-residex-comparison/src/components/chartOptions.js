@@ -2,7 +2,7 @@ export const CHART_MARGIN = { top: 8, right: 8, bottom: 8, left: 0 };
 
 export const Y_AXIS_TICK = { fontSize: 10 };
 
-export const BENCHMARK_COLOR = '#334155';
+export const BENCHMARK_COLOR = '#1f2937';
 
 export const SELECTION_COLOR = '#145da0';
 

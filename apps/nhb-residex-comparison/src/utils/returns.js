@@ -103,6 +103,7 @@ export function calculatePointReturns(data, index, seriesDefinitions, basis = 'r
     rows: seriesDefinitions.map((series) => {
       const key = keyFor(series, basis);
       const first = firstValue(data, key);
+      const last = lastValue(data, key);
       const selectedValue = valueAt(data[selectedIndex], key);
       const latestValue = valueAt(data[latestIndex], key);
 
@@ -111,11 +112,13 @@ export function calculatePointReturns(data, index, seriesDefinitions, basis = 'r
         firstDate: first === null ? null : data[first.index].quarterEnd,
         selectedDate,
         latestDate,
+        fullPeriodLatestDate: last === null ? null : data[last.index].quarterEnd,
         firstValue: first?.value ?? null,
         selectedValue,
         latestValue,
         inceptionToSelected: calculateReturn(first?.value ?? null, selectedValue),
         selectedToLatest: calculateReturn(selectedValue, latestValue),
+        fullPeriodReturnPct: calculateReturn(first?.value ?? null, last?.value ?? null),
       };
     }),
   };

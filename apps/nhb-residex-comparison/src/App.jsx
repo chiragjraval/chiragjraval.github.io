@@ -120,6 +120,26 @@ export default function App() {
     : selection.index !== null;
 
   useEffect(() => {
+    if (!hasSelection) {
+      return undefined;
+    }
+
+    function handlePointerDown(event) {
+      const target = event.target;
+      if (!(target instanceof Element)) {
+        return;
+      }
+      if (target.closest('.nhb-comparison-card') || target.closest('.nhb-return-card')) {
+        return;
+      }
+      setSelection(EMPTY_SELECTION);
+    }
+
+    document.addEventListener('pointerdown', handlePointerDown, true);
+    return () => document.removeEventListener('pointerdown', handlePointerDown, true);
+  }, [hasSelection]);
+
+  useEffect(() => {
     setSelection(EMPTY_SELECTION);
   }, [cityFile, benchmarkId, selectedSeriesIds]);
 
@@ -327,25 +347,25 @@ export default function App() {
                 <p className="nhb-chart-instructions">
                   <strong>Point or range</strong>
                   Full-period returns are shown by default. Click a quarter for point
-                  returns, or drag across any pane for a range. On touch screens, drag with
-                  one finger to select a range.
+                  returns, or drag across any pane for a range. On touch screens, tap a
+                  quarter, or touch two quarters at the same time to select a range and drag
+                  either finger to adjust that side.
                 </p>
-                {hasSelection && (
-                  <div className="nhb-chart-actions">
-                    <button
-                      type="button"
-                      className="nhb-action-button nhb-action-button-secondary"
-                      onClick={clearSelection}
-                    >
-                      Clear
-                    </button>
-                  </div>
-                )}
+                <div className="nhb-chart-actions">
+                  <button
+                    type="button"
+                    className="nhb-action-button nhb-action-button-secondary"
+                    onClick={clearSelection}
+                    disabled={!hasSelection}
+                  >
+                    Clear
+                  </button>
+                </div>
               </div>
 
               <ReturnAnalysisPanel
                 analysis={returnAnalysis}
-                onClear={hasSelection ? clearSelection : undefined}
+                onClear={clearSelection}
               />
 
               <section className="nhb-chart-card nhb-comparison-card" aria-labelledby="comparison-chart-heading">
@@ -353,8 +373,9 @@ export default function App() {
                   <div>
                     <h2 id="comparison-chart-heading">Housing versus index</h2>
                     <p className="nhb-muted">
-                      All three views share one quarter axis. Hover for a combined tooltip, drag
-                      across any pane to select a window, and use the pane controls to hide or
+                      All three views share one quarter axis. Hover or tap for a combined
+                      tooltip. Drag across any pane on desktop, or use two fingers on a touch
+                      screen to select and adjust a range. Use the pane controls to hide or
                       maximize a view.
                     </p>
                   </div>

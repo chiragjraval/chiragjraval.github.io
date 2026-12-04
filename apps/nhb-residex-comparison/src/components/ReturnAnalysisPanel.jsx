@@ -108,6 +108,9 @@ export default function ReturnAnalysisPanel({ analysis, onClear }) {
   const fromInceptionHeader = formatQuarterRange(inceptionDate, analysis.selectedDate);
   const windowHeader = formatQuarterRange(analysis.startDate, analysis.endDate);
   const fullPeriodHeader = formatQuarterRange(inceptionDate, latestObservationDate);
+  const pointFullPeriodLatestDate = latestDate(analysis.rows, 'fullPeriodLatestDate')
+    ?? latestObservationDate;
+  const pointFullPeriodHeader = formatQuarterRange(inceptionDate, pointFullPeriodLatestDate);
 
   return (
     <section
@@ -141,7 +144,12 @@ export default function ReturnAnalysisPanel({ analysis, onClear }) {
           </p>
         </div>
         {onClear && (
-          <button type="button" className="nhb-action-button" onClick={onClear}>
+          <button
+            type="button"
+            className="nhb-action-button"
+            onClick={onClear}
+            disabled={isFull}
+          >
             Clear selection
           </button>
         )}
@@ -156,6 +164,7 @@ export default function ReturnAnalysisPanel({ analysis, onClear }) {
                 <>
                   <th scope="col">{fromInceptionHeader}</th>
                   <th scope="col">{toLatestHeader}</th>
+                  <th scope="col">{pointFullPeriodHeader}</th>
                 </>
               ) : (
                 <>
@@ -176,6 +185,9 @@ export default function ReturnAnalysisPanel({ analysis, onClear }) {
                     </td>
                     <td data-label={toLatestHeader}>
                       <ReturnPill value={row.selectedToLatest} />
+                    </td>
+                    <td data-label={pointFullPeriodHeader}>
+                      <ReturnPill value={row.fullPeriodReturnPct} />
                     </td>
                   </>
                 ) : (
@@ -198,10 +210,10 @@ export default function ReturnAnalysisPanel({ analysis, onClear }) {
 
       <p className="nhb-return-note">
         {isFull
-          ? 'Default view compares each series’ first and last available observation. N/A means the series has no usable observations.'
+          ? 'Full period compares each series’ first and last available observation. N/A means no usable observation.'
           : isPoint
-            ? 'Returns use the first available value for each series. “Latest” is the last plotted quarter. N/A means no observation is available at that quarter.'
-            : 'The window column covers the selected quarters; the full-period column compares each series’ first and last available observation. N/A means no observation is available at that quarter.'}
+            ? 'Columns show inception→selected, selected→latest, and inception→latest. N/A means no observation.'
+            : 'Window covers selected quarters; full period compares first and latest. N/A means no observation.'}
       </p>
     </section>
   );

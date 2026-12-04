@@ -61,7 +61,10 @@ test('calculates point returns from inception and to the latest quarter', () => 
   assert.equal(result.rows[0].firstDate, '2013-06-30');
   assert.equal(result.rows[0].inceptionToSelected, 50);
   assert.equal(result.rows[0].selectedToLatest, (200 / 150 - 1) * 100);
+  assert.equal(result.rows[0].fullPeriodReturnPct, 100);
+  assert.equal(result.rows[0].fullPeriodLatestDate, '2020-06-30');
   assert.equal(result.rows[1].inceptionToSelected, 25);
+  assert.equal(result.rows[1].fullPeriodReturnPct, 50);
 });
 
 test('uses the first available value for a series that starts later', () => {
@@ -82,6 +85,7 @@ test('uses the first available value for a series that starts later', () => {
   assert.equal(result.rows[0].firstDate, '2015-06-30');
   assert.equal(result.rows[0].inceptionToSelected, 0);
   assert.equal(result.rows[0].selectedToLatest, 50);
+  assert.equal(result.rows[0].fullPeriodReturnPct, 50);
 });
 
 test('calculates range returns and normalizes reversed endpoints', () => {
@@ -112,6 +116,7 @@ test('returns null instead of inventing data for missing observations', () => {
 
   assert.equal(result.rows[0].inceptionToSelected, null);
   assert.equal(result.rows[0].selectedToLatest, null);
+  assert.equal(result.rows[0].fullPeriodReturnPct, 100);
 });
 
 test('calculates full-period returns using each series own first and last values', () => {
