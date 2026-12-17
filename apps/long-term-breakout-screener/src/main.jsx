@@ -1,5 +1,6 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import '../../../shared/theme/tokens.css';
+import '@common-screener/styles/common-screener.css';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import '../../../shared/ui/site-shell.js';

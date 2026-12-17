@@ -15,6 +15,7 @@ export default function FilterPills({
   onChange,
   allLabel = 'All',
   allowAll = true,
+  disabled = false,
   ariaLabel = 'Filter options',
   className = '',
 }) {
@@ -41,6 +42,7 @@ export default function FilterPills({
           type="button"
           className={`fdl-pill${allActive ? ' is-active' : ''}`}
           aria-pressed={allActive}
+          disabled={disabled}
           onClick={handleAll}
         >
           {allLabel}
@@ -54,6 +56,7 @@ export default function FilterPills({
             type="button"
             className={`fdl-pill${active ? ' is-active' : ''}`}
             aria-pressed={active}
+            disabled={disabled}
             onClick={() => handleToggle(option.value)}
           >
             {option.label}

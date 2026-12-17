@@ -1,18 +1,114 @@
-import React from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
+import { ErrorState, LoadingState } from '@common-screener';
+import { ltbDataBaseUrl } from './config/data.js';
+import { createLtbDataClient } from './utils/detailClient.js';
+import AppHeader from './components/AppHeader.jsx';
+import ThisWeekTab from './components/ThisWeekTab.jsx';
+import BreakoutAnalysisTab from './components/BreakoutAnalysisTab.jsx';
+import IndicesTab from './components/IndicesTab.jsx';
+
+const TABS = [
+  { id: 'this-week', label: "This Week's Breakouts" },
+  { id: 'analysis', label: 'Breakout Analysis' },
+  { id: 'indices', label: 'Indices' },
+];
+
+const dataClient = createLtbDataClient(ltbDataBaseUrl);
 
 export default function App() {
+  const [activeTab, setActiveTab] = useState('this-week');
+  const [requestKey, setRequestKey] = useState(0);
+  const [state, setState] = useState({
+    status: 'loading',
+    summary: null,
+    breakouts: null,
+    error: null,
+  });
+
+  useEffect(() => {
+    const controller = new AbortController();
+    let active = true;
+    setState((previous) => ({
+      ...previous,
+      status: 'loading',
+      error: null,
+    }));
+
+    Promise.all([
+      dataClient.loadSummary({ signal: controller.signal }),
+      dataClient.loadBreakouts({ signal: controller.signal }),
+    ])
+      .then(([summary, breakouts]) => {
+        if (!active) {
+          return;
+        }
+        setState({
+          status: 'ready',
+          summary,
+          breakouts,
+          error: null,
+        });
+      })
+      .catch((error) => {
+        if (!active || error?.name === 'AbortError') {
+          return;
+        }
+        setState({
+          status: 'error',
+          summary: null,
+          breakouts: null,
+          error,
+        });
+      });
+
+    return () => {
+      active = false;
+      controller.abort();
+    };
+  }, [requestKey]);
+
+  const retry = useCallback(() => {
+    setRequestKey((key) => key + 1);
+  }, []);
+
   return (
     <div className="site-page ltb-page">
-      <header className="page-heading ltb-heading">
-        <p className="page-eyebrow">Stock Screeners</p>
-        <h1>Long-Term Breakout Screener</h1>
-        <p className="page-intro">
-          Weekly peak breakout candidates with momentum and fundamental durability context.
-        </p>
-      </header>
-      <section className="ltb-placeholder" aria-label="Implementation status">
-        <p className="mb-0">Screener implementation in progress.</p>
-      </section>
+      <AppHeader
+        summary={state.summary}
+        tabs={state.status === 'ready' ? TABS : []}
+        activeTab={activeTab}
+        onTabChange={setActiveTab}
+      />
+
+      {state.status === 'loading' && (
+        <LoadingState message="Loading breakout screener data…" />
+      )}
+
+      {state.status === 'error' && (
+        <ErrorState
+          title="Could not load breakout screener data"
+          message={state.error?.message || 'Unknown error while loading summary and breakout files.'}
+          onRetry={retry}
+        />
+      )}
+
+      {state.status === 'ready' && (
+        <div
+          id={`ltb-panel-${activeTab}`}
+          role="tabpanel"
+          aria-labelledby={`ltb-tab-${activeTab}`}
+        >
+          {activeTab === 'this-week' && (
+            <ThisWeekTab summary={state.summary} dataClient={dataClient} />
+          )}
+          {activeTab === 'analysis' && (
+            <BreakoutAnalysisTab breakouts={state.breakouts.breakouts} />
+          )}
+          {activeTab === 'indices' && (
+            <IndicesTab summary={state.summary} dataClient={dataClient} />
+          )}
+        </div>
+      )}
     </div>
   );
 }

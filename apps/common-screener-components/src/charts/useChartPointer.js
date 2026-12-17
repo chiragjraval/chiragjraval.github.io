@@ -67,7 +67,11 @@ export function useChartPointer(options = {}) {
     pointerTypeRef.current = event.pointerType || 'mouse';
     activePointerIdRef.current = event.pointerId;
     if (pointerTypeRef.current !== 'mouse') {
-      event.currentTarget?.setPointerCapture?.(event.pointerId);
+      try {
+        event.currentTarget?.setPointerCapture?.(event.pointerId);
+      } catch {
+        // Synthetic or already-released pointer events may not support capture.
+      }
       updateFromEvent(event, true);
     } else {
       updateFromEvent(event, false);
@@ -94,7 +98,11 @@ export function useChartPointer(options = {}) {
     }
     if (activePointerIdRef.current === event.pointerId) {
       activePointerIdRef.current = null;
-      event.currentTarget?.releasePointerCapture?.(event.pointerId);
+      try {
+        event.currentTarget?.releasePointerCapture?.(event.pointerId);
+      } catch {
+        // Ignore capture release failures for synthetic or already-released pointers.
+      }
       if (event.pointerType === 'mouse') {
         updateFromEvent(event, false);
       }
@@ -107,7 +115,11 @@ export function useChartPointer(options = {}) {
     }
     if (activePointerIdRef.current === event.pointerId) {
       activePointerIdRef.current = null;
-      event.currentTarget?.releasePointerCapture?.(event.pointerId);
+      try {
+        event.currentTarget?.releasePointerCapture?.(event.pointerId);
+      } catch {
+        // Ignore capture release failures for synthetic or already-released pointers.
+      }
       if (event.pointerType !== 'mouse') {
         onActiveDateChange?.(null);
         onLeave?.();

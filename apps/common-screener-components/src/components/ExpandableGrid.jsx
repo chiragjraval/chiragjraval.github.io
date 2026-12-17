@@ -183,7 +183,9 @@ export default function ExpandableGrid({
                 {hasExpansion && isExpanded && (
                   <tr className="fdl-grid-expanded-row">
                     <td colSpan={Math.max(1, columnCount)}>
-                      {renderExpanded(row, { columns, rowIndex })}
+                      <div className="fdl-grid-expanded-content">
+                        {renderExpanded(row, { columns, rowIndex })}
+                      </div>
                     </td>
                   </tr>
                 )}

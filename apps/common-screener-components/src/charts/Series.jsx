@@ -175,6 +175,23 @@ export function PointMarker({
   if (!Number.isFinite(x) || !Number.isFinite(y)) {
     return null;
   }
+  if (shape === 'triangle-up' || shape === 'triangle-down') {
+    const height = size * 2.1;
+    const half = size * 1.05;
+    const points = shape === 'triangle-up'
+      ? `${x},${y - height * 0.62} ${x - half},${y + height * 0.48} ${x + half},${y + height * 0.48}`
+      : `${x},${y + height * 0.62} ${x - half},${y - height * 0.48} ${x + half},${y - height * 0.48}`;
+    return (
+      <polygon
+        className={`fdl-series fdl-point-marker ${className}`.trim()}
+        points={points}
+        fill={fill}
+        stroke={stroke}
+        strokeWidth={strokeWidth}
+        opacity={opacity}
+      />
+    );
+  }
   const transform = shape === 'diamond'
     ? `translate(${x} ${y}) rotate(45)`
     : undefined;

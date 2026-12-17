@@ -11,7 +11,10 @@ export default defineConfig(({ command }) => ({
   resolve: {
     alias: {
       '@common-screener': resolve(appRoot, '../common-screener-components/src'),
+      react: resolve(appRoot, 'node_modules/react'),
+      'react-dom': resolve(appRoot, 'node_modules/react-dom'),
     },
+    dedupe: ['react', 'react-dom'],
   },
   base: process.env.VITE_BASE_PATH || (command === 'build'
     ? '/financial-data-lab/long-term-breakout-screener/'
