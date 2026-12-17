@@ -1,0 +1,30 @@
+{
+  "meta": { "is_weekly": true },
+  "datasets": [
+    {
+      "metric": "Price",
+      "label": "Price on NSE",
+      "values": [
+        ["2026-11-20", "100.50"],
+        ["2026-12-04", "102.25"],
+        ["2026-11-27", 101],
+        ["2026-12-11", "103.00"]
+      ]
+    },
+    {
+      "metric": "DMA50",
+      "label": "50 DMA",
+      "values": []
+    },
+    {
+      "metric": "Volume",
+      "label": "Volume",
+      "values": [
+        ["2026-11-20", 1000, { "delivery": 40 }],
+        ["2026-12-04", null, { "delivery": 0 }],
+        ["2026-11-27", "2,500", { "delivery": 45 }],
+        ["2026-12-11", 3000, { "delivery": 50 }]
+      ]
+    }
+  ]
+}

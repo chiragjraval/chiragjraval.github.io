@@ -66,6 +66,14 @@
             <version>5.12.2</version>
             <scope>test</scope>
         </dependency>
+
+        <!-- Local mock HTTP server for HTTP client retry/pacing tests -->
+        <dependency>
+            <groupId>com.squareup.okhttp3</groupId>
+            <artifactId>mockwebserver</artifactId>
+            <version>4.11.0</version>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
 
     <build>
