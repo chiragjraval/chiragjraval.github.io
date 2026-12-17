@@ -1,0 +1,20 @@
+{
+  "meta": { "is_weekly": true },
+  "datasets": [
+    {
+      "metric": "Index Price",
+      "label": "Index value",
+      "values": [
+        ["2026-11-20", "17000.00"],
+        ["2026-11-27", "17250.30"],
+        ["2026-12-04", "17100.10"],
+        ["2026-12-11", "17500.90"]
+      ]
+    },
+    {
+      "metric": "Index DMA50",
+      "label": "50 DMA",
+      "values": []
+    }
+  ]
+}

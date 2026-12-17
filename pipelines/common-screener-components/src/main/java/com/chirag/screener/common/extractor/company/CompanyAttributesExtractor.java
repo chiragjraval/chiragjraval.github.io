@@ -1,6 +1,6 @@
 package com.chirag.screener.common.extractor.company;
 
-import com.chirag.screener.common.http.HttpClientUtil;
+import com.chirag.screener.common.http.HttpTransport;
 import com.chirag.screener.common.model.CompanyAttributes;
 import com.chirag.screener.common.model.ScreenerEntityRef;
 import org.jsoup.Jsoup;
@@ -15,11 +15,11 @@ import java.util.OptionalDouble;
  */
 public class CompanyAttributesExtractor {
 
-    private final HttpClientUtil httpClientUtil;
+    private final HttpTransport httpClientUtil;
     private final CompanyNumericAttributeExtractor numericAttributeExtractor;
     private final CompanyDescriptionExtractor descriptionExtractor;
 
-    public CompanyAttributesExtractor(HttpClientUtil httpClientUtil) {
+    public CompanyAttributesExtractor(HttpTransport httpClientUtil) {
         this.httpClientUtil = Objects.requireNonNull(httpClientUtil, "httpClientUtil");
         this.numericAttributeExtractor = new CompanyNumericAttributeExtractor();
         this.descriptionExtractor = new CompanyDescriptionExtractor();

@@ -1,6 +1,6 @@
 package com.chirag.screener.common.extractor.query;
 
-import com.chirag.screener.common.http.HttpClientUtil;
+import com.chirag.screener.common.http.HttpTransport;
 import com.chirag.screener.common.model.ScreenerEntityRef;
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;
@@ -39,12 +39,12 @@ public class QueryResultsExtractor implements Function<String, QueryResultsExtra
         }
     }
 
-    private final HttpClientUtil httpClientUtil;
+    private final HttpTransport httpClientUtil;
     private final int maxPagesToScan;
     private final TotalResultsMetadataExtractor totalResultsMetadataExtractor;
     private final CompanyMetadataExtractor companyMetadataExtractor;
 
-    public QueryResultsExtractor(HttpClientUtil httpClientUtil, int maxPagesToScan) {
+    public QueryResultsExtractor(HttpTransport httpClientUtil, int maxPagesToScan) {
         this.httpClientUtil = Objects.requireNonNull(httpClientUtil, "httpClientUtil");
         if (maxPagesToScan < 1) {
             throw new IllegalArgumentException("maxPagesToScan must be positive");

@@ -18,7 +18,7 @@ import java.util.concurrent.locks.LockSupport;
  * Shared Screener HTTP client with pacing, retries for transient failures
  * (429/5xx/network errors) and exponential backoff with jitter.
  */
-public class HttpClientUtil implements AutoCloseable {
+public class HttpClientUtil implements HttpTransport {
 
     public static final String DEFAULT_USER_AGENT =
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -79,6 +79,7 @@ public class HttpClientUtil implements AutoCloseable {
      *
      * @throws IOException if the request fails after all retry attempts or gets a non-retryable status
      */
+    @Override
     public String fetch(String url) throws IOException {
         return fetch(url, Map.of());
     }
@@ -88,6 +89,7 @@ public class HttpClientUtil implements AutoCloseable {
      *
      * @throws IOException if the request fails after all retry attempts or gets a non-retryable status
      */
+    @Override
     public String fetch(String url, Map<String, String> headers) throws IOException {
         Objects.requireNonNull(url, "url");
         Request.Builder builder = new Request.Builder()
