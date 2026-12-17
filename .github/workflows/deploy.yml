@@ -21,6 +21,16 @@ on:
         required: false
         type: boolean
         default: false
+      include-ltb-data:
+        description: Download and replace the production Long-Term Breakout Screener dataset
+        required: false
+        type: boolean
+        default: false
+      include-ltb-site:
+        description: Download and replace the Long-Term Breakout Screener app
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -60,6 +70,16 @@ jobs:
         with:
           name: nhb-site
           path: incoming/nhb-site
+      - uses: actions/download-artifact@v4
+        if: inputs.include-ltb-site
+        with:
+          name: ltb-site
+          path: incoming/ltb-site
+      - uses: actions/download-artifact@v4
+        if: inputs.include-ltb-data
+        with:
+          name: ltb-data-prod
+          path: incoming/ltb-data
       - name: Replace only the selected Pages paths
         run: |
           if [[ "${{ inputs.include-site }}" == "true" ]]; then
@@ -89,6 +109,15 @@ jobs:
             test -f incoming/nhb-site/shared/config/site.js
             test -f incoming/nhb-site/shared/theme/tokens.css
             test -f incoming/nhb-site/shared/ui/site-shell.js
+          fi
+          if [[ "${{ inputs.include-ltb-site }}" == "true" ]]; then
+            test -f incoming/ltb-site/financial-data-lab/long-term-breakout-screener/index.html
+          fi
+          if [[ "${{ inputs.include-ltb-data }}" == "true" ]]; then
+            test -f incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json
+            test -f incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json
+            jq -e '.schemaVersion == 1 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0)' incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json > /dev/null
+            jq -e '.schemaVersion == 1 and (.breakouts | type == "array")' incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json > /dev/null
           fi
           if [[ "${{ inputs.include-site }}" == "true" ]]; then
             rm -rf gh-pages/shared gh-pages/financial-data-lab/stock-screeners gh-pages/stock-screeners
@@ -125,6 +154,16 @@ jobs:
             rm -rf gh-pages/daily_custom_stock_screener gh-pages/stock-screeners
             cp -a incoming/nhb-site/daily_custom_stock_screener gh-pages/
             cp -a incoming/nhb-site/stock-screeners gh-pages/
+          fi
+          if [[ "${{ inputs.include-ltb-site }}" == "true" ]]; then
+            rm -rf gh-pages/financial-data-lab/long-term-breakout-screener
+            mkdir -p gh-pages/financial-data-lab
+            cp -a incoming/ltb-site/financial-data-lab/long-term-breakout-screener gh-pages/financial-data-lab/
+          fi
+          if [[ "${{ inputs.include-ltb-data }}" == "true" ]]; then
+            rm -rf gh-pages/data/long-term-breakout-screener/prod
+            mkdir -p gh-pages/data/long-term-breakout-screener
+            cp -a incoming/ltb-data/data/long-term-breakout-screener/prod gh-pages/data/long-term-breakout-screener/
           fi
           git -C gh-pages config user.name "github-actions[bot]"
           git -C gh-pages config user.email "41898282+github-actions[bot]@users.noreply.github.com"

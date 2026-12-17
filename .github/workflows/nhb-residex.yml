@@ -2,7 +2,7 @@ name: NHB Residex Data
 
 on:
   schedule:
-    - cron: '0 1 * * 6'
+    - cron: '30 15 * * 5'
   workflow_dispatch:
     inputs:
       publish:

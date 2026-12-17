@@ -72,8 +72,9 @@ publishes all-city NHB production data. It runs on a Friday 21:00 IST schedule
 `PAGES_DEPLOYMENT_ENABLED=true`, `--live -e PROD --confirm-prod`, and
 `jq` validation of the manifest before publication. The Long-Term Breakout
 Screener workflow uses the same Friday 21:00 IST schedule (`30 15 * * 5` UTC)
-and safety gates. The NHB workflow builds no frontend and overlays only
-`/data/nhb-residex/prod/`.
+and live/confirm-prod safety gates; scheduled collection and push-triggered
+site deployment require `PAGES_DEPLOYMENT_ENABLED=true`. The NHB workflow
+builds no frontend and overlays only `/data/nhb-residex/prod/`.
 
 Only the reusable deployment job receives `contents: write`.
 
