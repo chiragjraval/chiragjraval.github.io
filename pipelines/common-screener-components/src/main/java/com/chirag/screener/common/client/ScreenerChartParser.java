@@ -27,10 +27,10 @@ public final class ScreenerChartParser {
 
     public static List<WeeklyPricePoint> parseWeeklyStockResponse(String json) {
         JsonNode root = readTree(json, "stock price");
-        JsonNode meta = root.path("meta");
-        if (!meta.path("is_weekly").asBoolean(false)) {
-            throw new ScreenerParseException(
-                    "Screener stock price response is not weekly or is missing meta.is_weekly=true");
+        JsonNode weeklyMetadataNode = root.path("meta").get("is_weekly");
+        boolean hasWeeklyMetadata = weeklyMetadataNode != null && !weeklyMetadataNode.isNull();
+        if (hasWeeklyMetadata && !weeklyMetadataNode.asBoolean(false)) {
+            throw new ScreenerParseException("Screener stock price response is not weekly");
         }
 
         JsonNode datasets = root.path("datasets");
@@ -66,6 +66,10 @@ public final class ScreenerChartParser {
         }
         if (prices.isEmpty()) {
             throw new ScreenerParseException("Screener returned no weekly Price values");
+        }
+        if (!hasWeeklyMetadata && prices.size() < 2) {
+            throw new ScreenerParseException(
+                    "Screener returned too few dated values to verify weekly cadence");
         }
 
         TreeMap<LocalDate, Double> volumes = new TreeMap<>();

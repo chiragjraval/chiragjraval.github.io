@@ -38,9 +38,10 @@ class IndexDataCollectorTest {
         assertEquals(
                 List.of("nifty-500", "nifty-50", "nifty-midcap-150", "nifty-smallcap-250"),
                 indices.stream().map(index -> index.definition().id()).toList());
-        assertEquals(4, indices.get(0).weeklyPoints().size());
-        assertEquals("2026-12-11", indices.get(0).weeklyPoints().get(3).date().toString());
-        assertEquals(25500.75, indices.get(0).weeklyPoints().get(3).price(), 0.001);
+        assertEquals(140, indices.get(0).weeklyPoints().size());
+        assertEquals("2024-04-12", indices.get(0).weeklyPoints().get(0).date().toString());
+        assertEquals("2026-12-11", indices.get(0).weeklyPoints().get(139).date().toString());
+        assertEquals(1704.72, indices.get(0).weeklyPoints().get(139).price(), 0.01);
 
         Map<String, String> benchmarkHeaders = transport.headersByUrl.get(config.benchmark().indexPriceUrl());
         assertEquals("https://www.screener.in/company/CNX500/", benchmarkHeaders.get("Referer"));

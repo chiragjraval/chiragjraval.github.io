@@ -36,6 +36,15 @@ class ScreenerChartParserTest {
     }
 
     @Test
+    void acceptsWeeklyDataWithoutMetaWhenCadenceIsVerifiable() {
+        List<WeeklyPricePoint> points = ScreenerChartParser.parseWeeklyStockResponse("""
+                {"datasets":[{"metric":"Price","values":[["2026-11-20",100],["2026-11-27",101]]}]}
+                """);
+        assertEquals(2, points.size());
+        assertEquals(101.0, points.get(1).price(), 0.001);
+    }
+
+    @Test
     void rejectsDailyMissingMetaAndConflictingResponses() {
         assertThrows(ScreenerParseException.class, () -> ScreenerChartParser.parseWeeklyStockResponse("""
                 {"meta":{"is_weekly":false},"datasets":[{"metric":"Price","values":[["2026-11-20",100]]}]}

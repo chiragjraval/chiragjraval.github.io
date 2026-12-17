@@ -39,9 +39,13 @@ class StockDataCollectorTest {
         assertEquals(1000.0, data.attributes().marketCap(), 0.001);
         assertEquals(25.5, data.attributes().peRatio(), 0.001);
         assertTrue(data.attributes().description().contains("XYZ Ltd manufactures widgets"));
-        assertEquals(4, data.weeklyPrices().size());
-        assertEquals(115.0, data.weeklyPrices().get(3).price(), 0.001);
-        assertEquals(4, data.quarterlyResults().size());
+        assertEquals(140, data.weeklyPrices().size());
+        assertEquals("2024-04-12", data.weeklyPrices().get(0).date().toString());
+        assertEquals("2026-12-11", data.weeklyPrices().get(139).date().toString());
+        assertEquals(160.0, data.weeklyPrices().get(139).price(), 0.001);
+        assertEquals(12, data.quarterlyResults().size());
+        assertEquals("2023-12-31", data.quarterlyResults().get(0).date().toString());
+        assertEquals("2026-09-30", data.quarterlyResults().get(11).date().toString());
         assertFalse(data.hasMissingFundamentals());
         assertTrue(dataQuality.skippedStocks().isEmpty());
         assertEquals(0, dataQuality.stocksWithMissingFundamentals());
@@ -59,8 +63,8 @@ class StockDataCollectorTest {
         assertTrue(collected.isPresent());
         StockData data = collected.orElseThrow();
         assertNull(data.attributes());
-        assertEquals(4, data.weeklyPrices().size());
-        assertEquals(4, data.quarterlyResults().size());
+        assertEquals(140, data.weeklyPrices().size());
+        assertEquals(12, data.quarterlyResults().size());
         assertTrue(dataQuality.skippedStocks().isEmpty());
         assertEquals(0, dataQuality.stocksWithMissingFundamentals());
     }
@@ -111,7 +115,7 @@ class StockDataCollectorTest {
 
         assertTrue(collected.isPresent());
         StockData data = collected.orElseThrow();
-        assertEquals(4, data.weeklyPrices().size());
+        assertEquals(140, data.weeklyPrices().size());
         assertTrue(data.quarterlyResults().isEmpty());
         assertTrue(data.hasMissingFundamentals());
         assertTrue(dataQuality.skippedStocks().isEmpty());

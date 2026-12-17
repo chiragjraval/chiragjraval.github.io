@@ -7,6 +7,9 @@ import com.chirag.longtermbreakout.fixture.FixtureHttpTransport;
 import com.chirag.longtermbreakout.model.DataQuality;
 import com.chirag.longtermbreakout.model.IndexData;
 import com.chirag.longtermbreakout.model.StockData;
+import com.chirag.longtermbreakout.output.LtbJsonOutputService;
+import com.chirag.longtermbreakout.service.DatasetAssembler;
+import com.chirag.longtermbreakout.service.DatasetValidator;
 import com.chirag.longtermbreakout.service.IndexDataCollector;
 import com.chirag.longtermbreakout.service.StockDataCollector;
 import com.chirag.longtermbreakout.service.UniverseCollector;
@@ -15,18 +18,30 @@ import com.chirag.screener.common.http.HttpTransport;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import java.time.Clock;
+import java.time.Instant;
 import java.util.ArrayList;
 import java.util.List;
 
 /**
  * CLI entry point for the long-term breakout screener pipeline.
  *
- * <p>Phase 2 collects and validates source data. Analytics and JSON assembly
- * are added in Phase 3.</p>
+ * <p>Collects Screener data, computes indicators and breakout analytics,
+ * validates the dataset contracts, and writes JSON output atomically.</p>
  */
 public final class LongTermBreakoutApplication {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(LongTermBreakoutApplication.class);
+
+    private final Clock clock;
+
+    public LongTermBreakoutApplication() {
+        this(Clock.systemUTC());
+    }
+
+    public LongTermBreakoutApplication(Clock clock) {
+        this.clock = clock;
+    }
 
     public static void main(String[] args) {
         int exitCode = new LongTermBreakoutApplication().run(args);
@@ -78,17 +93,36 @@ public final class LongTermBreakoutApplication {
             StockDataCollector stockCollector = new StockDataCollector(transport);
             List<StockData> stocks = stockCollector.collectAll(universe.entities(), dataQuality);
 
+            Instant runAt = clock.instant();
+            DatasetAssembler assembler = new DatasetAssembler();
+            DatasetAssembler.AssembledDataset dataset = assembler.assemble(
+                    indicesConfig, indices, stocks, dataQuality, runAt);
+            new DatasetValidator().validate(dataset);
+            new LtbJsonOutputService().write(config.getOutputDirectory(), dataset);
+
+            long thisWeekBreakouts = dataset.summary().stocks().stream()
+                    .mapToLong(stock -> stock.thisWeekBreakouts().size())
+                    .sum();
+            long thisWeekLongTerm = dataset.summary().stocks().stream()
+                    .filter(stock -> stock.isLongTermBreakoutThisWeek())
+                    .count();
             long durationMillis = (System.nanoTime() - startedAt) / 1_000_000L;
             LOGGER.info(
-                    "Data collection complete: indices={}, universeTotal={}, entities={}, stocksFetched={}, "
-                            + "skippedStocks={}, stocksWithMissingFundamentals={}, asOfWeek={}, durationMs={}",
-                    indices.size(),
+                    "Pipeline complete: indices={}, universeTotal={}, entities={}, stocksAnalyzed={}, "
+                            + "skippedStocks={}, stocksWithMissingFundamentals={}, asOfWeek={}, "
+                            + "thisWeekBreakouts={}, stocksWithLongTermBreakoutThisWeek={}, longTermBreakouts={}, "
+                            + "outputDir={}, durationMs={}",
+                    dataset.summary().totalIndices(),
                     universe.totalResults().totalCompanies(),
                     universe.entities().size(),
-                    stocks.size(),
+                    dataset.summary().totalStocks(),
                     dataQuality.skippedStocks().size(),
                     dataQuality.stocksWithMissingFundamentals(),
-                    benchmark.weeklyPoints().get(benchmark.weeklyPoints().size() - 1).date(),
+                    dataset.summary().asOfWeek(),
+                    thisWeekBreakouts,
+                    thisWeekLongTerm,
+                    dataset.breakouts().breakouts().size(),
+                    config.getOutputDirectory(),
                     durationMillis);
             return 0;
         } catch (Exception exception) {

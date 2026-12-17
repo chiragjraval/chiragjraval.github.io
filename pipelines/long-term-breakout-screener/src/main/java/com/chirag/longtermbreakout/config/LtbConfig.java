@@ -218,8 +218,9 @@ public final class LtbConfig {
                   --fixture-dir       Fixture root for --fixtures mode
                   -h, --help          Show this help
 
-                Local live example:
-                  mvn -B -pl pipelines/long-term-breakout-screener -am compile exec:java \\
+                Local live example (install modules first; exec:java must run only on the app module):
+                  mvn -B -pl pipelines/long-term-breakout-screener -am install -DskipTests
+                  mvn -B -pl pipelines/long-term-breakout-screener exec:java \\
                     -Dexec.args="--live -e TEST --max-pages 1"
                 """;
     }
