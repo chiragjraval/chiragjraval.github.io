@@ -10,10 +10,8 @@ rename and cutover are:
 | Financial Data Lab | `/financial-data-lab/` |
 | Long-Term Breakout Screener | `/financial-data-lab/long-term-breakout-screener/` |
 | NHB Residex Comparison | `/financial-data-lab/nhb-residex/` |
-| Legacy stock screeners (until Phase 8 cleanup) | `/financial-data-lab/stock-screeners/` |
 | Long-Term Breakout production data | `/data/long-term-breakout-screener/prod/` |
 | NHB and NIFTY production data | `/data/nhb-residex/prod/` |
-| Legacy stock screener production data (until Phase 8 cleanup) | `/data/stock-screener/prod/` |
 
 Until cutover, the live site remains at
 `https://chiragjraval.github.io/daily_custom_stock_screener/`. The repository
@@ -30,19 +28,20 @@ dispatch deploys without that gate.
 
 - The workflow publishes the home page, Financial Data Lab landing page
   (including the Long-Term Breakout Screener card), NHB Residex app, shared
-  assets, and legacy redirects. It does not rebuild the stock-screener app or
+  assets, and legacy redirect pages. It does not rebuild the LTB app or
   overwrite existing `gh-pages` app/data directories. In particular,
-  `include-nhb-site` replaces only the static site and NHB app paths and does
-  not remove `/financial-data-lab/long-term-breakout-screener/`.
+  `include-nhb-site` replaces only the static site and NHB app paths (plus
+  transition redirect pages) and does not remove
+  `/financial-data-lab/long-term-breakout-screener/`.
 - [`deploy.yml`](../.github/workflows/deploy.yml) downloads the requested
   artifacts and overlays only the selected `gh-pages` paths. It preserves
-  unrelated content and serializes branch updates. New optional inputs
+  unrelated content and serializes branch updates. Scoped inputs
   `include-ltb-site` and `include-ltb-data` replace only
   `/financial-data-lab/long-term-breakout-screener/` and
   `/data/long-term-breakout-screener/prod/` respectively.
 
 [`long-term-breakout-screener.yml`](../.github/workflows/long-term-breakout-screener.yml)
-is the dedicated workflow for the new app and dataset:
+is the dedicated workflow for the app and dataset:
 
 - It validates the Java library/pipeline with fixture-only tests
   (`mvn -B -pl pipelines/common-screener-components,pipelines/long-term-breakout-screener -am test`),
@@ -54,29 +53,20 @@ is the dedicated workflow for the new app and dataset:
   `--live -e PROD --confirm-prod` and validates `summary.json` and
   `breakouts.json` with `jq` before uploading artifacts.
 - Its deploy job receives `contents: write` only there, calls `deploy.yml`
-  with the LTB-specific inputs, and never deletes NHB, shared landing, legacy
-  stock screener, or unrelated data paths.
-- Manual dispatch supports `publish` (production data scrape and publication)
+  with the LTB-specific inputs, and never deletes NHB, shared landing, or
+  unrelated data paths.
+- Manual dispatch supports `publish` (production data scrape and deployment)
   and `publish_site` (build and deploy the app only). Push-triggered site
-  deployment requires `PAGES_DEPLOYMENT_ENABLED=true`.
-
-[`stock-screener.yml`](../.github/workflows/stock-screener.yml.disabled) is
-retained for reference but is currently disabled (renamed with a `.disabled`
-suffix so GitHub Actions does not run it). Its scheduled data refresh and
-site/data publishing behavior applies only if it is re-enabled. The legacy
-stock screener app and pipeline remain until Phase 8 cleanup.
+  deployment and scheduled collection require `PAGES_DEPLOYMENT_ENABLED=true`.
+- The workflow is scheduled Friday 21:00 IST (`30 15 * * 5` UTC) and uses the
+  same live/confirm-prod safety gates as the other data workflows.
 
 [`nhb-residex.yml`](../.github/workflows/nhb-residex.yml) collects and
-publishes all-city NHB production data. It runs on a Friday 21:00 IST schedule
-(`30 15 * * 5` UTC) and on manual dispatch with `publish=true`. It requires
-`PAGES_DEPLOYMENT_ENABLED=true`, `--live -e PROD --confirm-prod`, and
-`jq` validation of the manifest before publication. The Long-Term Breakout
-Screener workflow uses the same Friday 21:00 IST schedule (`30 15 * * 5` UTC)
-and live/confirm-prod safety gates; scheduled collection and push-triggered
-site deployment require `PAGES_DEPLOYMENT_ENABLED=true`. The NHB workflow
-builds no frontend and overlays only `/data/nhb-residex/prod/`.
-
-Only the reusable deployment job receives `contents: write`.
+publishes all-city NHB production data. It runs on the Friday 21:00 IST
+schedule (`30 15 * * 5` UTC) and on manual dispatch with `publish=true`. It
+requires `PAGES_DEPLOYMENT_ENABLED=true`, `--live -e PROD --confirm-prod`, and
+`jq` validation of the manifest before publication. The NHB workflow builds no
+frontend and overlays only `/data/nhb-residex/prod/`.
 
 ## First user-site rollout checklist
 
@@ -102,5 +92,6 @@ checks are complete and the repository owner approves the cutover.
 
 If GitHub settings or a workflow run cannot be verified locally, verify them
 in GitHub before enabling the variable. Do not run a local production scrape as
-a substitute. The old project-site routes receive static transition pages where
-possible; direct links to its former data paths are not duplicated.
+a substitute. Legacy `/stock-screeners/` and
+`/daily_custom_stock_screener/stock-screeners/` URLs redirect to the new LTB
+route; direct links to former stock-screener data paths are not duplicated.

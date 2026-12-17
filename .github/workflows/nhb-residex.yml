@@ -56,6 +56,4 @@ jobs:
       contents: write
     uses: ./.github/workflows/deploy.yml
     with:
-      include-site: false
-      include-data: false
       include-nhb-data: true

@@ -146,8 +146,6 @@ jobs:
       contents: write
     uses: ./.github/workflows/deploy.yml
     with:
-      include-site: false
-      include-data: false
       include-nhb-data: false
       include-nhb-site: false
       include-ltb-site: ${{ needs.build_site.result == 'success' }}

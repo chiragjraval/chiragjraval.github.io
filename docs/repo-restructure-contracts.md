@@ -1,5 +1,11 @@
 # Build and data artifact contract
 
+> **Historical record:** This document describes the earlier stock-screener
+> repository restructure. The legacy stock screener was replaced by the
+> Long-Term Breakout Screener, NHB Residex, and shared screener components. See
+> [architecture](architecture.md) and [deployment](deployment.md) for the
+> current layout and workflow contracts.
+
 This contract separates website assets, generated datasets, and pipeline code
 so independent jobs can build and publish them without replacing unrelated
 content.

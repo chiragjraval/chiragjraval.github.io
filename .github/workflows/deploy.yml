@@ -3,14 +3,6 @@ name: Deploy Pages artifact
 on:
   workflow_call:
     inputs:
-      include-site:
-        description: Download and replace the personal site and stock-screener app
-        required: true
-        type: boolean
-      include-data:
-        description: Download and replace the production stock-screener dataset
-        required: true
-        type: boolean
       include-nhb-data:
         description: Download and replace the production NHB Residex dataset
         required: false
@@ -51,16 +43,6 @@ jobs:
           path: gh-pages
           fetch-depth: 0
       - uses: actions/download-artifact@v4
-        if: inputs.include-site
-        with:
-          name: stock-screener-site
-          path: incoming/site
-      - uses: actions/download-artifact@v4
-        if: inputs.include-data
-        with:
-          name: stock-screener-data-prod
-          path: incoming/data
-      - uses: actions/download-artifact@v4
         if: inputs.include-nhb-data
         with:
           name: nhb-residex-data-prod
@@ -82,22 +64,6 @@ jobs:
           path: incoming/ltb-data
       - name: Replace only the selected Pages paths
         run: |
-          if [[ "${{ inputs.include-site }}" == "true" ]]; then
-            test -f incoming/site/index.html
-            test -f incoming/site/financial-data-lab/index.html
-            test -f incoming/site/financial-data-lab/stock-screeners/index.html
-            test -f incoming/site/financial-data-lab/nhb-residex/index.html
-            test -f incoming/site/shared/config/site.js
-            test -f incoming/site/shared/theme/tokens.css
-            test -f incoming/site/shared/ui/site-shell.js
-            test -f incoming/site/daily_custom_stock_screener/index.html
-            test -f incoming/site/daily_custom_stock_screener/stock-screeners/index.html
-            test -f incoming/site/stock-screeners/index.html
-          fi
-          if [[ "${{ inputs.include-data }}" == "true" ]]; then
-            test -f incoming/data/data/stock-screener/prod/summary.json
-            jq -e '.companies | type == "array"' incoming/data/data/stock-screener/prod/summary.json > /dev/null
-          fi
           if [[ "${{ inputs.include-nhb-data }}" == "true" ]]; then
             test -f incoming/nhb-data/data/nhb-residex/prod/manifest.json
             jq -e '.schemaVersion == 1 and (.cities | type == "array" and length > 0) and (.benchmarks | type == "array" and length == 4)' incoming/nhb-data/data/nhb-residex/prod/manifest.json > /dev/null
@@ -118,24 +84,6 @@ jobs:
             test -f incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json
             jq -e '.schemaVersion == 1 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0)' incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json > /dev/null
             jq -e '.schemaVersion == 1 and (.breakouts | type == "array")' incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json > /dev/null
-          fi
-          if [[ "${{ inputs.include-site }}" == "true" ]]; then
-            rm -rf gh-pages/shared gh-pages/financial-data-lab/stock-screeners gh-pages/stock-screeners
-            rm -f gh-pages/index.html gh-pages/portal.js
-            mkdir -p gh-pages/shared gh-pages/financial-data-lab
-            cp -a incoming/site/shared/. gh-pages/shared/
-            cp incoming/site/index.html gh-pages/index.html
-            cp incoming/site/financial-data-lab/index.html gh-pages/financial-data-lab/index.html
-            cp -a incoming/site/financial-data-lab/stock-screeners gh-pages/financial-data-lab/
-            rm -rf gh-pages/financial-data-lab/nhb-residex
-            cp -a incoming/site/financial-data-lab/nhb-residex gh-pages/financial-data-lab/
-            rm -rf gh-pages/daily_custom_stock_screener gh-pages/stock-screeners
-            cp -a incoming/site/daily_custom_stock_screener gh-pages/
-            cp -a incoming/site/stock-screeners gh-pages/
-          fi
-          if [[ "${{ inputs.include-data }}" == "true" ]]; then
-            rm -rf gh-pages/data/stock-screener/prod gh-pages/screener-data/prod gh-pages/stock-screener/prod
-            cp -a incoming/data/. gh-pages/
           fi
           if [[ "${{ inputs.include-nhb-data }}" == "true" ]]; then
             rm -rf gh-pages/data/nhb-residex/prod

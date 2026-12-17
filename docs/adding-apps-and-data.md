@@ -11,11 +11,9 @@ Keep application assets, generated data, and pipeline code in separate paths. Av
 5. Add a dedicated `.github/workflows/<app-id>.yml` (or narrow path filters in an existing workflow) to test, build, and upload an app artifact under its own path. Keep `deploy.yml` scopes explicit and replace only that app's published directory; do not clear the Pages root or another app's content.
 6. Support local development by copying the ignored TEST dataset into the app's ignored public folder via a `prepare-local-data` script (run by `npm run predev`), and document the production data URL.
 
-Current app routes include `/financial-data-lab/long-term-breakout-screener/`,
-`/financial-data-lab/nhb-residex/`, and the legacy
-`/financial-data-lab/stock-screeners/` route until Phase 8 cleanup. The public
-user-site root is not available until the repository rename and approved Pages
-cutover.
+Current app routes are `/financial-data-lab/long-term-breakout-screener/`
+and `/financial-data-lab/nhb-residex/`. The public user-site root is not
+available until the repository rename and approved Pages cutover.
 
 ## Add a pipeline and dataset
 
@@ -29,4 +27,4 @@ cutover.
 The Long-Term Breakout Screener and NHB Residex implementations are examples
 of this separation: a Java pipeline writes static JSON, a React/Vite app reads
 it, and a scoped workflow publishes only the app and production data paths.
-The scheduled workflows run Friday 21:00 IST (`30 15 * * 5` UTC).
+The scheduled data workflows run Friday 21:00 IST (`30 15 * * 5` UTC).

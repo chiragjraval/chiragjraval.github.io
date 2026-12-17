@@ -1,5 +1,10 @@
 # Repository restructure summary
 
+> **Historical record:** This summary documents the earlier stock-screener
+> restructure and personal-site migration. The legacy stock screener has since
+> been replaced by the Long-Term Breakout Screener and shared screener
+> components; see [architecture](architecture.md) for the current structure.
+
 ## Goal
 
 Evolve the single stock-screener site into a home for independent financial analytics applications while preserving the existing screener UI and JSON interface. The repository remains static-site oriented; no backend, database, or second application was introduced.

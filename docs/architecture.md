@@ -7,16 +7,9 @@ in place until the manual rename and cutover are approved.
 
 ```text
 public/                                Personal home and Financial Data Lab pages
-shared/config/site.js                  Site identity and global navigation
+shared/config/site.js                  Site identity, navigation, and route registry
 shared/ui/site-shell.js                Framework-neutral navigation shell
 shared/theme/tokens.css                Shared colors, typography, and content styles
-apps/stock-screener/                   Legacy React/Vite stock screener (until Phase 8 cleanup)
-data/stock-screener/{test,prod}        Legacy screener JSON
-pipelines/stock-screener/              Legacy Java 25 / Maven scraper
-apps/nhb-residex-comparison/           React/Vite NHB and NIFTY comparison interface
-  |                                    Fetches static JSON; no application backend
-data/nhb-residex/{test,dev,prod}       City and weekly benchmark JSON
-pipelines/nhb-residex/                 Java 25 / Maven collection and normalization
 apps/common-screener-components/       Source-only shared React components and SVG chart primitives
 apps/long-term-breakout-screener/      React/Vite long-term breakout screener interface
   |                                    Fetches static JSON; no application backend
@@ -26,24 +19,27 @@ pipelines/long-term-breakout-screener/ Java 25 / Maven executable collector and 
   |
 pipelines/common-screener-components/  Java library shared by screener pipelines
   |                                    HTTP pacing/retry, Screener parsers, indicators, JSON I/O
+apps/nhb-residex-comparison/           React/Vite NHB and NIFTY comparison interface
+  |                                    Fetches static JSON; no application backend
+data/nhb-residex/{test,dev,prod}       City and weekly benchmark JSON
+pipelines/nhb-residex/                 Java 25 / Maven collection and normalization
 ```
 
 ## Responsibilities
 
-- **Personal site:** `public/` provides the home page, Financial Data Lab
+- **Personal site:** `public/` provides the home page, the Financial Data Lab
   landing page, and legacy-route transition pages. The Financial Data Lab page
   links to `/financial-data-lab/long-term-breakout-screener/` and
   `/financial-data-lab/nhb-residex/`.
 - **Shared shell:** `shared/ui/site-shell.js` provides the accessible,
-  responsive left navigation to both the static pages and React apps.
+  responsive left navigation to both static pages and React apps.
   `shared/config/site.js` is the route registry; `shared/theme/tokens.css`
   defines shared colors, typography, compact spacing, and page-card styles.
 - **Applications:** `apps/long-term-breakout-screener/` owns its React
-  components, charts, npm dependencies, and Vite build. Its route is
-  `/financial-data-lab/long-term-breakout-screener/`. The NHB comparison app
-  is independently built from `apps/nhb-residex-comparison/` and lives at
-  `/financial-data-lab/nhb-residex/`. The legacy `apps/stock-screener/` remains
-  at `/financial-data-lab/stock-screeners/` until the final cutover cleanup.
+  components, custom SVG charts, npm dependencies, and Vite build. Its route is
+  `/financial-data-lab/long-term-breakout-screener/`. The NHB comparison app is
+  independently built from `apps/nhb-residex-comparison/` and lives at
+  `/financial-data-lab/nhb-residex/`.
 - **Shared frontend components:** `apps/common-screener-components/` is a
   source-only React library providing the `--fdl-*` theme CSS, data client,
   formatting/scales/path helpers, synced custom SVG chart primitives
@@ -59,14 +55,14 @@ pipelines/common-screener-components/  Java library shared by screener pipelines
   computes weekly peaks, breakouts, trailing Supertrend exits, returns, dual
   momentum, and TTM fundamental durability, then writes static JSON under
   `data/long-term-breakout-screener/{test,prod}`. Pipelines do not commit or
-  publish data. The legacy `pipelines/stock-screener/` and NHB pipeline remain
-  in place until their planned cleanup/cutover steps.
+  publish data. `pipelines/nhb-residex/` independently collects and normalizes
+  NHB city and benchmark series.
 - **Deployment:** `.github/workflows/nhb-site.yml` builds the static site and
-  NHB app, while `.github/workflows/deploy.yml` overlays only the selected paths
+  NHB app, while `.github/workflows/deploy.yml` overlays only selected paths
   onto `gh-pages`. `.github/workflows/long-term-breakout-screener.yml` builds
-  and publishes the new app and/or production data using `include-ltb-site`
-  and `include-ltb-data` scopes. The legacy stock-screener workflow is retained
-  as `stock-screener.yml.disabled` until Phase 8 cleanup.
+  and publishes the LTB app and/or production data using `include-ltb-site` and
+  `include-ltb-data` scopes. `.github/workflows/nhb-residex.yml` publishes NHB
+  production data only.
 
 ## Data interface
 
@@ -101,10 +97,10 @@ weighted composite price divided by the matched index-point value.
 
 ## Build boundaries
 
-- Targeted Maven test command:
-  `mvn -B -pl pipelines/common-screener-components,pipelines/long-term-breakout-screener -am test`
-  runs fixture-only Java tests for the new library and pipeline. The root
-  `mvn test` still includes legacy modules until Phase 8 cleanup.
+- `mvn test` runs fixture-only tests for all Maven modules (`common-screener-components`,
+  `long-term-breakout-screener`, and `nhb-residex`) without live network
+  requests. The targeted screener test command is
+  `mvn -B -pl pipelines/common-screener-components,pipelines/long-term-breakout-screener -am test`.
 - New pipeline live runs use two steps because `exec:java` with `-am` executes
   on parent/common modules: first
   `mvn -B -pl pipelines/long-term-breakout-screener -am install -DskipTests`,
@@ -114,7 +110,7 @@ weighted composite price divided by the matched index-point value.
   `-e PROD --confirm-prod`.
 - `npm test` / `npm run build` in `apps/long-term-breakout-screener` run the
   frontend independently; `npm test` in `apps/common-screener-components` runs
-  pure shared-module tests.
+  pure shared-module tests. Neither test command requires a browser.
 - `mvn -pl pipelines/nhb-residex test` runs fixture-only tests. Running the
   NHB pipeline uses synthetic fixtures by default; `--live` is required for
   source requests, and production additionally requires `--confirm-prod`.
