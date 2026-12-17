@@ -1,0 +1,600 @@
+/* Shared screener UI built on the Financial Data Lab --fdl-* theme tokens. */
+.fdl-visually-hidden {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.fdl-button {
+  align-items: center;
+  border: 1px solid var(--fdl-color-border, #d7e2ec);
+  border-radius: 0.4rem;
+  background: var(--fdl-color-surface, #fff);
+  color: var(--fdl-color-text, #17324d);
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  gap: var(--fdl-space-1, 0.25rem);
+  justify-content: center;
+  min-height: 2.1rem;
+  padding: 0.35rem 0.75rem;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.fdl-button:hover {
+  border-color: var(--fdl-color-brand, #145da0);
+  background: #f8fbfe;
+}
+
+.fdl-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.fdl-button-primary {
+  background: var(--fdl-color-brand, #145da0);
+  border-color: var(--fdl-color-brand, #145da0);
+  color: #fff;
+}
+
+.fdl-button-primary:hover {
+  background: var(--fdl-color-brand-strong, #0b3c70);
+  border-color: var(--fdl-color-brand-strong, #0b3c70);
+  color: #fff;
+}
+
+.fdl-button-subtle {
+  background: transparent;
+  border-color: transparent;
+  color: var(--fdl-color-brand, #145da0);
+  min-height: 1.9rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.fdl-input {
+  background: var(--fdl-color-surface, #fff);
+  border: 1px solid var(--fdl-color-border, #d7e2ec);
+  border-radius: 0.4rem;
+  color: var(--fdl-color-text, #17324d);
+  font: inherit;
+  font-size: 0.85rem;
+  min-height: 2.1rem;
+  padding: 0.35rem 0.55rem;
+  width: 100%;
+}
+
+.fdl-input:focus {
+  border-color: var(--fdl-color-brand, #145da0);
+  outline: 2px solid color-mix(in srgb, var(--fdl-color-accent, #38a3a5) 45%, transparent);
+  outline-offset: 1px;
+}
+
+.fdl-field {
+  display: grid;
+  gap: var(--fdl-space-1, 0.25rem);
+  min-width: 0;
+}
+
+.fdl-field > label {
+  color: var(--fdl-color-muted, #587086);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.fdl-field-error {
+  color: var(--fdl-color-danger, #b42318);
+  font-size: 0.78rem;
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+/* Tabs */
+.fdl-tab-bar {
+  border-bottom: 1px solid var(--fdl-color-border, #d7e2ec);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--fdl-space-1, 0.25rem);
+  margin-bottom: var(--fdl-space-4, 1rem);
+}
+
+.fdl-tab {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: var(--fdl-color-muted, #587086);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: -1px;
+  padding: 0.6rem 0.85rem;
+}
+
+.fdl-tab:hover {
+  color: var(--fdl-color-brand-strong, #0b3c70);
+}
+
+.fdl-tab[aria-selected="true"],
+.fdl-tab.is-active {
+  border-bottom-color: var(--fdl-color-brand, #145da0);
+  color: var(--fdl-color-brand-strong, #0b3c70);
+}
+
+/* Grid */
+.fdl-grid-wrap {
+  background: var(--fdl-color-surface, #fff);
+  border: 1px solid var(--fdl-color-border, #d7e2ec);
+  border-radius: 0.55rem;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.fdl-grid {
+  border-collapse: collapse;
+  color: var(--fdl-color-text, #17324d);
+  font-size: 0.82rem;
+  min-width: 100%;
+  width: max-content;
+}
+
+.fdl-grid-caption {
+  caption-side: top;
+  color: var(--fdl-color-muted, #587086);
+  font-size: 0.8rem;
+  padding: var(--fdl-space-2, 0.5rem) var(--fdl-space-3, 0.75rem);
+  text-align: left;
+}
+
+.fdl-grid th,
+.fdl-grid td {
+  border-bottom: 1px solid var(--fdl-color-border, #d7e2ec);
+  padding: 0.55rem 0.65rem;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.fdl-grid thead th {
+  background: var(--fdl-color-canvas, #f3f7fb);
+  color: var(--fdl-color-muted, #587086);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  position: sticky;
+  text-transform: uppercase;
+  top: 0;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.fdl-grid th.is-right,
+.fdl-grid td.is-right {
+  text-align: right;
+}
+
+.fdl-grid th.is-center,
+.fdl-grid td.is-center {
+  text-align: center;
+}
+
+.fdl-grid th.has-width {
+  white-space: normal;
+}
+
+.fdl-grid-sort-button {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  gap: 0.25rem;
+  letter-spacing: inherit;
+  padding: 0;
+  text-transform: inherit;
+}
+
+.fdl-grid-sort-button:hover {
+  color: var(--fdl-color-brand-strong, #0b3c70);
+}
+
+.fdl-grid-sort-indicator {
+  font-size: 0.62rem;
+  opacity: 0.7;
+}
+
+.fdl-grid tbody tr.fdl-grid-row:hover {
+  background: #f8fbfe;
+}
+
+.fdl-grid-row.is-expanded {
+  background: #f4f9fd;
+}
+
+.fdl-grid-expand-header,
+.fdl-grid-expand-cell {
+  padding-right: 0.25rem !important;
+  width: 2.2rem;
+}
+
+.fdl-grid-expand-button {
+  align-items: center;
+  background: var(--fdl-color-surface, #fff);
+  border: 1px solid var(--fdl-color-border, #d7e2ec);
+  border-radius: 0.35rem;
+  color: var(--fdl-color-brand, #145da0);
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  height: 1.65rem;
+  justify-content: center;
+  line-height: 1;
+  padding: 0;
+  width: 1.65rem;
+}
+
+.fdl-grid-expand-button:hover {
+  border-color: var(--fdl-color-brand, #145da0);
+}
+
+.fdl-grid-empty-row td {
+  color: var(--fdl-color-muted, #587086);
+  padding: var(--fdl-space-4, 1rem);
+  text-align: center;
+  white-space: normal;
+}
+
+.fdl-grid-expanded-row > td {
+  background: #f4f9fd;
+  border-bottom: 2px solid var(--fdl-color-border, #d7e2ec);
+  padding: var(--fdl-space-3, 0.75rem) var(--fdl-space-4, 1rem) var(--fdl-space-4, 1rem);
+  white-space: normal;
+}
+
+/* Pills */
+.fdl-pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--fdl-space-2, 0.5rem);
+}
+
+.fdl-pill {
+  background: var(--fdl-color-surface, #fff);
+  border: 1px solid var(--fdl-color-border, #d7e2ec);
+  border-radius: 999px;
+  color: var(--fdl-color-text, #17324d);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.2;
+  min-height: 2rem;
+  padding: 0.3rem 0.75rem;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.fdl-pill:hover {
+  border-color: var(--fdl-color-brand, #145da0);
+}
+
+.fdl-pill.is-active {
+  background: var(--fdl-color-brand, #145da0);
+  border-color: var(--fdl-color-brand, #145da0);
+  color: #fff;
+}
+
+/* Date range */
+.fdl-date-range {
+  align-items: end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--fdl-space-2, 0.5rem);
+}
+
+.fdl-date-range .fdl-field {
+  flex: 1 1 9rem;
+}
+
+.fdl-date-range-clear {
+  margin-bottom: 0.15rem;
+}
+
+/* Threshold slider */
+.fdl-threshold {
+  display: grid;
+  gap: var(--fdl-space-2, 0.5rem);
+}
+
+.fdl-threshold-head {
+  align-items: baseline;
+  display: flex;
+  gap: var(--fdl-space-2, 0.5rem);
+  justify-content: space-between;
+}
+
+.fdl-threshold-head label {
+  color: var(--fdl-color-text, #17324d);
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+
+.fdl-threshold-value {
+  color: var(--fdl-color-brand-strong, #0b3c70);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.fdl-threshold-controls {
+  align-items: center;
+  display: grid;
+  gap: var(--fdl-space-2, 0.5rem);
+  grid-template-columns: minmax(0, 1fr) 5rem;
+}
+
+.fdl-threshold-controls input[type="range"] {
+  accent-color: var(--fdl-color-brand, #145da0);
+  width: 100%;
+}
+
+.fdl-threshold-number {
+  min-height: 1.9rem;
+  text-align: right;
+}
+
+.fdl-threshold-description {
+  color: var(--fdl-color-muted, #587086);
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+/* Stat cards */
+.fdl-stat-card {
+  background: var(--fdl-color-surface, #fff);
+  border: 1px solid var(--fdl-color-border, #d7e2ec);
+  border-radius: 0.55rem;
+  border-top: 3px solid var(--fdl-color-brand, #145da0);
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+  padding: var(--fdl-space-3, 0.75rem) var(--fdl-space-4, 1rem);
+}
+
+.fdl-stat-card.is-positive {
+  border-top-color: var(--fdl-color-success, #1b8a5a);
+}
+
+.fdl-stat-card.is-negative {
+  border-top-color: var(--fdl-color-danger, #b42318);
+}
+
+.fdl-stat-card.is-warning {
+  border-top-color: var(--fdl-color-warning, #b45309);
+}
+
+.fdl-stat-label {
+  color: var(--fdl-color-muted, #587086);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.fdl-stat-value {
+  color: var(--fdl-color-text, #17324d);
+  font-size: 1.35rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.fdl-stat-helper {
+  color: var(--fdl-color-muted, #587086);
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+/* Badges */
+.fdl-badge {
+  background: #eef2f6;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--fdl-color-muted, #587086);
+  display: inline-flex;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  padding: 0.18rem 0.5rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.fdl-badge.is-positive {
+  background: #e6f4ec;
+  color: #166534;
+}
+
+.fdl-badge.is-negative {
+  background: #fdeceb;
+  color: #991b1b;
+}
+
+.fdl-badge.is-warning {
+  background: #fdf1dd;
+  color: #92400e;
+}
+
+.fdl-badge.is-brand,
+.fdl-badge.is-info {
+  background: #e8f1f8;
+  color: var(--fdl-color-brand-strong, #0b3c70);
+}
+
+.fdl-badge.is-neutral {
+  background: #eef2f6;
+  color: var(--fdl-color-muted, #587086);
+}
+
+/* States */
+.fdl-state {
+  align-items: center;
+  background: var(--fdl-color-surface, #fff);
+  border: 1px solid var(--fdl-color-border, #d7e2ec);
+  border-radius: 0.55rem;
+  color: var(--fdl-color-text, #17324d);
+  display: grid;
+  gap: var(--fdl-space-2, 0.5rem);
+  justify-items: center;
+  padding: var(--fdl-space-6, 1.5rem) var(--fdl-space-4, 1rem);
+  text-align: center;
+}
+
+.fdl-state-title {
+  font-weight: 650;
+  margin: 0;
+}
+
+.fdl-state-message {
+  color: var(--fdl-color-muted, #587086);
+  font-size: 0.82rem;
+  margin: 0;
+  max-width: 32rem;
+}
+
+.fdl-loading-state {
+  display: flex;
+  justify-content: center;
+}
+
+.fdl-spinner {
+  animation: fdl-spin 0.8s linear infinite;
+  border: 2px solid var(--fdl-color-border, #d7e2ec);
+  border-radius: 50%;
+  border-top-color: var(--fdl-color-brand, #145da0);
+  height: 1rem;
+  width: 1rem;
+}
+
+.fdl-error-state {
+  border-color: #efc7c3;
+}
+
+@keyframes fdl-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Charts */
+.fdl-synced-chart-group {
+  min-width: 0;
+  position: relative;
+}
+
+.fdl-chart-frame {
+  min-width: 0;
+  position: relative;
+  width: 100%;
+}
+
+.fdl-chart-frame-label {
+  color: var(--fdl-color-text, #17324d);
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin: 0 0 var(--fdl-space-1, 0.25rem);
+}
+
+.fdl-chart-svg {
+  display: block;
+  max-width: 100%;
+  user-select: none;
+}
+
+.fdl-grid-line {
+  stroke: var(--fdl-color-chart-grid, #e3ebf2);
+  stroke-width: 1;
+}
+
+.fdl-axis-line {
+  stroke: var(--fdl-color-chart-axis, #9fb3c5);
+  stroke-width: 1;
+}
+
+.fdl-axis-tick {
+  fill: var(--fdl-color-muted, #587086);
+  font-size: 0.66rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.fdl-pane-title {
+  fill: var(--fdl-color-text, #17324d);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.fdl-chart-crosshair {
+  stroke: var(--fdl-color-chart-crosshair, #587086);
+}
+
+.fdl-chart-tooltip {
+  background: var(--fdl-color-surface, #fff);
+  border: 1px solid var(--fdl-color-border, #d7e2ec);
+  border-radius: 0.5rem;
+  box-shadow: 0 8px 24px rgba(23, 50, 77, 0.16);
+  color: var(--fdl-color-text, #17324d);
+  font-size: 0.76rem;
+  line-height: 1.4;
+  max-height: min(22rem, 60vh);
+  overflow: auto;
+  padding: var(--fdl-space-2, 0.5rem) var(--fdl-space-3, 0.75rem);
+  pointer-events: none;
+  width: max-content;
+  z-index: 5;
+}
+
+.fdl-chart-tooltip p {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .fdl-stat-card {
+    padding: var(--fdl-space-2, 0.5rem) var(--fdl-space-3, 0.75rem);
+  }
+
+  .fdl-stat-value {
+    font-size: 1.1rem;
+  }
+
+  .fdl-grid-expanded-row > td {
+    padding: var(--fdl-space-2, 0.5rem);
+  }
+
+  .fdl-chart-tooltip {
+    font-size: 0.72rem;
+    max-height: 45vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fdl-spinner {
+    animation-duration: 2s;
+  }
+}
