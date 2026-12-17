@@ -1,0 +1,14 @@
+{
+  "name": "common-screener-components",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Source-only shared React components, chart primitives and utilities for screener apps.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

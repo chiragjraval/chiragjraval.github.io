@@ -1,10 +1,17 @@
+# future plans
+plans/
+
 # npm node directories
 apps/stock-screener/node/
 apps/stock-screener/node_modules/
 apps/nhb-residex-comparison/node_modules/
+apps/common-screener-components/node_modules/
+apps/long-term-breakout-screener/node/
+apps/long-term-breakout-screener/node_modules/
 
 # npm build directories
 apps/stock-screener/build/
+apps/long-term-breakout-screener/build/
 
 # generated test environment files
 data/stock-screener/test/
@@ -12,6 +19,9 @@ apps/stock-screener/public/screener-data/
 data/nhb-residex/test/
 data/nhb-residex/dev/
 apps/nhb-residex-comparison/public/nhb-residex/
+data/long-term-breakout-screener/test/
+data/long-term-breakout-screener/dev/
+apps/long-term-breakout-screener/public/ltb-data/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
