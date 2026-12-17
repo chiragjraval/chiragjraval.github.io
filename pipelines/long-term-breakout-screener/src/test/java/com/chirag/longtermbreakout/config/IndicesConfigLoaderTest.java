@@ -25,9 +25,31 @@ class IndicesConfigLoaderTest {
 
         assertEquals("nifty-500", config.momentumBenchmarkId());
         assertEquals("nifty-500", config.benchmark().id());
-        assertEquals(4, config.indices().size());
+        assertEquals(22, config.indices().size());
         assertEquals(
-                List.of("nifty-50", "nifty-500", "nifty-midcap-150", "nifty-smallcap-250"),
+                List.of(
+                        "nifty-50",
+                        "nifty-500",
+                        "nifty-midcap-150",
+                        "nifty-smallcap-250",
+                        "nifty-bank",
+                        "nifty-private-bank",
+                        "nifty-psu-bank",
+                        "nifty-financial-services",
+                        "nifty-financial-services-25-50",
+                        "nifty-pharma",
+                        "nifty-healthcare",
+                        "nifty-fmcg",
+                        "nifty-consumer-durables",
+                        "nifty-auto",
+                        "nifty-metal",
+                        "nifty-chemicals",
+                        "nifty-cement",
+                        "nifty-oil-and-gas",
+                        "nifty-it",
+                        "nifty-media",
+                        "nifty-realty",
+                        "nifty-reits-and-realty"),
                 config.indices().stream().map(IndexDefinition::id).toList());
         IndexDefinition benchmark = config.benchmark();
         assertEquals("NIFTY 500", benchmark.name());
