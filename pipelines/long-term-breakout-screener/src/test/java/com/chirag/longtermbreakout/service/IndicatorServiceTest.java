@@ -18,7 +18,7 @@ class IndicatorServiceTest {
     private final IndicatorService service = new IndicatorService();
 
     @Test
-    void computesEmaSupertrendWindowsAndMomentumHelpers() {
+    void computesEmaWindowsAndMomentumHelpers() {
         int size = 60;
         List<LocalDate> dates = dates(size);
         List<Double> closes = new ArrayList<>();
@@ -41,8 +41,6 @@ class IndicatorServiceTest {
         IndicatorRow first = series.row(0);
         assertNull(first.ema50());
         assertNull(first.volumeEma50());
-        assertNull(first.supertrend());
-        assertEquals(0, first.trend());
         assertNull(first.roc13w());
         assertNull(first.roc26w());
         assertNull(first.roc52w());
@@ -61,12 +59,6 @@ class IndicatorServiceTest {
         }
         expectedVolumeSeed /= 50.0;
         assertEquals(expectedVolumeSeed, series.row(49).volumeEma50(), 1e-9);
-
-        IndicatorRow supertrendWarmup = series.row(9);
-        assertNull(supertrendWarmup.supertrend());
-        assertEquals(0, supertrendWarmup.trend());
-        assertNotNull(series.row(10).supertrend());
-        assertTrue(series.row(10).trend() == 1 || series.row(10).trend() == -1);
 
         assertNotNull(series.row(13).roc13w());
         assertNull(series.row(25).roc26w());

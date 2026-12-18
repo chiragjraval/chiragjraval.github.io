@@ -57,7 +57,7 @@ class DurabilityServiceTest {
     }
 
     @Test
-    void durabilityUsesStrictlyLowerPriorTtmValueAndCombinesSalesAndNetProfit() {
+    void durabilityUsesStrictConsecutiveTtmIncreasesAndCombinesSalesAndNetProfit() {
         List<QuarterlyResult> quarters = List.of(
                 quarter(2024, 3, 31, 100, 20, 15, 10),
                 quarter(2024, 6, 30, 100, 20, 15, 10),
@@ -75,19 +75,76 @@ class DurabilityServiceTest {
         assertEquals(430.0, rows.get(5).salesTtm(), 1e-9);
         assertEquals(500.0, rows.get(6).salesTtm(), 1e-9);
 
-        assertEquals(0.0, rows.get(4).salesDurability(), 1e-9); // equal prior is not strictly lower
+        assertEquals(0.0, rows.get(4).salesDurability(), 1e-9); // equal prior is not an increase
         assertEquals(0.0, rows.get(4).netProfitDurability(), 1e-9);
         assertEquals(0.0, rows.get(4).fundamentalsScore(), 1e-9);
         assertEquals(1, rows.get(4).priorQuarterCount());
 
-        assertEquals(100.0, rows.get(5).salesDurability(), 1e-9); // 400,400 both < 430
-        assertEquals(100.0, rows.get(5).netProfitDurability(), 1e-9);
-        assertEquals(100.0, rows.get(5).fundamentalsScore(), 1e-9);
+        // One of two consecutive steps (400->400, 400->430) increased.
+        assertEquals(50.0, rows.get(5).salesDurability(), 1e-9);
+        assertEquals(50.0, rows.get(5).netProfitDurability(), 1e-9);
+        assertEquals(50.0, rows.get(5).fundamentalsScore(), 1e-9);
         assertEquals(2, rows.get(5).priorQuarterCount());
 
-        assertEquals(100.0, rows.get(6).salesDurability(), 1e-9); // all three prior < 500
-        assertEquals(100.0, rows.get(6).netProfitDurability(), 1e-9);
+        // Two of three consecutive steps (400->400, 400->430, 430->500) increased.
+        assertEquals(200.0 / 3.0, rows.get(6).salesDurability(), 1e-9);
+        assertEquals(200.0 / 3.0, rows.get(6).netProfitDurability(), 1e-9);
+        assertEquals(200.0 / 3.0, rows.get(6).fundamentalsScore(), 1e-9);
         assertEquals(3, rows.get(6).priorQuarterCount());
+    }
+
+    @Test
+    void currentHighAfterDipDoesNotScoreHundred() {
+        List<QuarterlyResult> quarters = List.of(
+                quarter(2024, 3, 31, 100, 20, 15, 10),
+                quarter(2024, 6, 30, 100, 20, 15, 10),
+                quarter(2024, 9, 30, 100, 20, 15, 10),
+                quarter(2024, 12, 31, 100, 20, 15, 10),
+                quarter(2025, 3, 31, 0, 20, 15, 10),
+                quarter(2025, 6, 30, 0, 20, 15, 10),
+                quarter(2025, 9, 30, 400, 20, 15, 10));
+
+        List<QuarterlyDurabilityRow> rows = service.compute(quarters);
+
+        // TTM sales: 400, 300, 200, 500. The last value exceeds all earlier values,
+        // but only the final consecutive step increased.
+        assertEquals(400.0, rows.get(3).salesTtm(), 1e-9);
+        assertEquals(300.0, rows.get(4).salesTtm(), 1e-9);
+        assertEquals(200.0, rows.get(5).salesTtm(), 1e-9);
+        assertEquals(500.0, rows.get(6).salesTtm(), 1e-9);
+        assertEquals(100.0 / 3.0, rows.get(6).salesDurability(), 1e-9);
+        assertEquals(100.0 / 3.0, rows.get(6).netProfitDurability(), 1e-9);
+        assertEquals(100.0 / 3.0, rows.get(6).fundamentalsScore(), 1e-9);
+        assertTrue(rows.get(6).fundamentalsScore() < 100.0);
+    }
+
+    @Test
+    void nullTtmGapBreaksConsecutivePair() {
+        List<QuarterlyResult> quarters = List.of(
+                quarter(2024, 3, 31, 100, 20, 15, 10),
+                quarter(2024, 6, 30, 100, 20, 15, 10),
+                quarter(2024, 9, 30, 100, 20, 15, 10),
+                quarter(2024, 12, 31, 100, 20, 15, 10),
+                new QuarterlyResult(LocalDate.of(2025, 3, 31), null, 20.0, 15.0, 10.0, null, null, null),
+                quarter(2025, 6, 30, 100, 20, 15, 10),
+                quarter(2025, 9, 30, 100, 20, 15, 10),
+                quarter(2025, 12, 31, 100, 20, 15, 10),
+                quarter(2026, 3, 31, 100, 20, 15, 10),
+                quarter(2026, 6, 30, 120, 20, 15, 10));
+
+        List<QuarterlyDurabilityRow> rows = service.compute(quarters);
+
+        assertEquals(400.0, rows.get(3).salesTtm(), 1e-9);
+        assertNull(rows.get(4).salesTtm());
+        assertNull(rows.get(7).salesTtm()); // window still includes the null quarter
+        assertEquals(400.0, rows.get(8).salesTtm(), 1e-9);
+        // No valid adjacent pair exists before the resumed TTM row.
+        assertNull(rows.get(8).salesDurability());
+        assertEquals(1, rows.get(8).priorQuarterCount());
+        // The next valid adjacent pair (400 -> 420) is an increase.
+        assertEquals(420.0, rows.get(9).salesTtm(), 1e-9);
+        assertEquals(100.0, rows.get(9).salesDurability(), 1e-9);
+        assertEquals(2, rows.get(9).priorQuarterCount());
     }
 
     @Test

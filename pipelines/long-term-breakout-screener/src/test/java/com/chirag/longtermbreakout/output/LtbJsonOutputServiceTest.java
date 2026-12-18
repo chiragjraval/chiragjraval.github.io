@@ -48,11 +48,11 @@ class LtbJsonOutputServiceTest {
         JsonNode summary = MAPPER.readTree(summaryPath.toFile());
         JsonNode breakouts = MAPPER.readTree(breakoutsPath.toFile());
         JsonNode stockDetail = MAPPER.readTree(root.resolve("details/stocks/2726.json").toFile());
-        assertEquals(1, summary.get("schemaVersion").asInt());
+        assertEquals(2, summary.get("schemaVersion").asInt());
         assertEquals(FixtureDatasetSupport.GENERATED_AT, summary.get("generatedAt").asText());
-        assertEquals(1, breakouts.get("schemaVersion").asInt());
-        assertEquals(2, breakouts.get("breakouts").size());
-        assertEquals(1, stockDetail.get("schemaVersion").asInt());
+        assertEquals(2, breakouts.get("schemaVersion").asInt());
+        assertEquals(3, breakouts.get("breakouts").size());
+        assertEquals(2, stockDetail.get("schemaVersion").asInt());
 
         try (var stream = Files.walk(root)) {
             assertTrue(stream.filter(Files::isRegularFile)

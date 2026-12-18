@@ -26,9 +26,10 @@ class DatasetValidatorTest {
         DatasetAssembler.AssembledDataset dataset = FixtureDatasetSupport.assembleFixtureDataset();
         SummaryDocument base = dataset.summary();
         SummaryDocument invalidSummary = new SummaryDocument(
-                2,
+                1,
                 base.generatedAt(),
                 base.asOfWeek(),
+                base.weeklyDates(),
                 base.benchmark(),
                 base.totalStocks(),
                 base.totalIndices(),
@@ -64,6 +65,7 @@ class DatasetValidatorTest {
                 base.schemaVersion(),
                 base.generatedAt(),
                 base.asOfWeek(),
+                base.weeklyDates(),
                 base.benchmark(),
                 base.totalStocks(),
                 1,
