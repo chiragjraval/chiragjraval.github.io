@@ -7,6 +7,7 @@ public record SummaryDocument(
         int schemaVersion,
         String generatedAt,
         LocalDate asOfWeek,
+        List<LocalDate> weeklyDates,
         BenchmarkSummary benchmark,
         int totalStocks,
         int totalIndices,
@@ -15,6 +16,7 @@ public record SummaryDocument(
         List<IndexSummary> indices) {
 
     public SummaryDocument {
+        weeklyDates = weeklyDates == null ? List.of() : List.copyOf(weeklyDates);
         stocks = stocks == null ? List.of() : List.copyOf(stocks);
         indices = indices == null ? List.of() : List.copyOf(indices);
     }

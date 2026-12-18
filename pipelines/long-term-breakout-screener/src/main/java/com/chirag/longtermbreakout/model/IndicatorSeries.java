@@ -33,10 +33,6 @@ public record IndicatorSeries(List<IndicatorRow> rows) {
         return rows.stream().map(IndicatorRow::price).toList();
     }
 
-    public List<Double> supertrends() {
-        return rows.stream().map(IndicatorRow::supertrend).toList();
-    }
-
     public List<Double> momentumScores() {
         return rows.stream().map(IndicatorRow::momentumScore).toList();
     }

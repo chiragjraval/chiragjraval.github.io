@@ -11,8 +11,9 @@ import java.util.Objects;
 import java.util.Optional;
 
 /**
- * Computes rolling four-quarter TTM values, durability percentages, and the
- * composite fundamentals score on the quarterly series.
+ * Computes rolling four-quarter TTM values, consecutive quarter-over-quarter
+ * durability percentages, and the composite fundamentals score on the
+ * quarterly series.
  */
 public final class DurabilityService {
 
@@ -54,26 +55,23 @@ public final class DurabilityService {
 
         for (int p = 0; p < ttmSeries.length; p++) {
             Double[] series = ttmSeries[p];
+            int validPairCount = 0;
+            int increasingPairCount = 0;
+            int priorNonNullCount = 0;
             for (int i = 0; i < size; i++) {
                 Double current = series[i];
-                if (current == null) {
-                    continue;
-                }
-                int priorCount = 0;
-                int lowerCount = 0;
-                for (int j = 0; j < i; j++) {
-                    Double prior = series[j];
-                    if (prior == null) {
-                        continue;
-                    }
-                    priorCount++;
-                    if (prior < current) {
-                        lowerCount++;
+                if (i > 0 && series[i - 1] != null && current != null) {
+                    validPairCount++;
+                    if (current > series[i - 1]) {
+                        increasingPairCount++;
                     }
                 }
-                priorCounts[p][i] = priorCount;
-                if (priorCount > 0) {
-                    durabilitySeries[p][i] = 100.0 * lowerCount / priorCount;
+                if (current != null) {
+                    priorCounts[p][i] = priorNonNullCount;
+                    priorNonNullCount++;
+                    if (validPairCount > 0) {
+                        durabilitySeries[p][i] = 100.0 * increasingPairCount / validPairCount;
+                    }
                 }
             }
         }

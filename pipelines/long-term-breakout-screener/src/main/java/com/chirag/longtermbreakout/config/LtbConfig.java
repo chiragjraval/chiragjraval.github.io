@@ -14,8 +14,7 @@ import java.util.Objects;
 public final class LtbConfig {
 
     public static final int EMA_PERIOD = 50;
-    public static final int SUPERTREND_ATR_PERIOD = 10;
-    public static final double SUPERTREND_MULTIPLIER = 3.0;
+    public static final double BREAKOUT_MIN_PCT = 2.0;
     public static final int PEAK_NEIGHBOR_WEEKS = 5;
     public static final int LONG_TERM_MIN_WEEKS = 50;
     public static final List<Integer> MOMENTUM_WINDOWS = List.of(13, 26, 52);

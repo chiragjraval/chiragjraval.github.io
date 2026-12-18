@@ -13,10 +13,12 @@ import java.util.Objects;
 import java.util.Optional;
 
 /**
- * Detects strict local peaks, first-cross breakouts, trailing Supertrend exits,
- * and long-term return/CAGR figures.
+ * Detects strict local peaks, buffered breakouts above the 50-week EMA,
+ * EMA50 trail exits, and return/CAGR figures for all events.
  */
 public final class PeakBreakoutAnalyzer {
+
+    private static final double THRESHOLD_EPSILON = 1e-9;
 
     private final DurabilityService durabilityService;
 
@@ -46,6 +48,7 @@ public final class PeakBreakoutAnalyzer {
             double entryPrice,
             int weeksToBreak,
             boolean isLongTerm,
+            boolean isAth,
             String status,
             LocalDate exitDate,
             Double exitPrice,
@@ -96,9 +99,19 @@ public final class PeakBreakoutAnalyzer {
                 continue;
             }
 
+            double priorAthAtPeak = Double.NEGATIVE_INFINITY;
+            for (int k = 0; k <= i; k++) {
+                priorAthAtPeak = Math.max(priorAthAtPeak, series.row(k).price());
+            }
+            boolean isAth = peakPrice >= priorAthAtPeak - THRESHOLD_EPSILON;
+
+            double breakoutThreshold = peakPrice * (1.0 + LtbConfig.BREAKOUT_MIN_PCT / 100.0);
             int breakoutIndex = -1;
             for (int j = i + 1; j < size; j++) {
-                if (series.row(j).price() > peakPrice) {
+                IndicatorRow row = series.row(j);
+                boolean clearedPeakBuffer = row.price() - breakoutThreshold >= -THRESHOLD_EPSILON;
+                boolean aboveEma50 = row.ema50() != null && row.price() > row.ema50();
+                if (clearedPeakBuffer && aboveEma50) {
                     breakoutIndex = j;
                     break;
                 }
@@ -119,34 +132,25 @@ public final class PeakBreakoutAnalyzer {
             int exitIndex = -1;
             for (int j = breakoutIndex + 1; j < size; j++) {
                 IndicatorRow row = series.row(j);
-                if (row.supertrend() != null && row.price() < row.supertrend()) {
+                if (row.ema50() != null && row.price() < row.ema50()) {
                     exitIndex = j;
                     break;
                 }
             }
             String status = exitIndex >= 0 ? "CLOSED" : "OPEN";
             int latestIndex = size - 1;
-            LocalDate rawExitDate = exitIndex >= 0 ? series.row(exitIndex).date() : asOfWeek;
-            double rawExitPrice = exitIndex >= 0 ? series.row(exitIndex).price() : series.row(latestIndex).price();
-            int rawHoldWeeks = exitIndex >= 0 ? exitIndex - breakoutIndex : latestIndex - breakoutIndex;
+            LocalDate exitDate = exitIndex >= 0 ? series.row(exitIndex).date() : asOfWeek;
+            double exitPrice = exitIndex >= 0 ? series.row(exitIndex).price() : series.row(latestIndex).price();
+            int holdWeeks = exitIndex >= 0 ? exitIndex - breakoutIndex : latestIndex - breakoutIndex;
 
-            LocalDate exitDate = null;
-            Double exitPrice = null;
-            Integer holdWeeks = null;
-            Double returnPct = null;
+            double ratio = exitPrice / entryPrice;
+            double returnPct = (ratio - 1.0) * 100.0;
             Double cagrPct = null;
-            if (isLongTerm) {
-                exitDate = rawExitDate;
-                exitPrice = rawExitPrice;
-                holdWeeks = rawHoldWeeks;
-                double ratio = rawExitPrice / entryPrice;
-                returnPct = (ratio - 1.0) * 100.0;
-                long days = ChronoUnit.DAYS.between(breakoutDate, exitDate);
-                if (days > 0 && ratio > 0) {
-                    double years = days / 365.25;
-                    if (years > 0) {
-                        cagrPct = (Math.pow(ratio, 1.0 / years) - 1.0) * 100.0;
-                    }
+            long days = ChronoUnit.DAYS.between(breakoutDate, exitDate);
+            if (days > 0 && ratio > 0) {
+                double years = days / 365.25;
+                if (years > 0) {
+                    cagrPct = (Math.pow(ratio, 1.0 / years) - 1.0) * 100.0;
                 }
             }
 
@@ -175,6 +179,7 @@ public final class PeakBreakoutAnalyzer {
                     entryPrice,
                     weeksToBreak,
                     isLongTerm,
+                    isAth,
                     status,
                     exitDate,
                     exitPrice,

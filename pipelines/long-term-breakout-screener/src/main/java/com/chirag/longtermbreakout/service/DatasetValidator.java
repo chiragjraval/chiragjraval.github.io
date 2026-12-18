@@ -36,12 +36,12 @@ import java.util.Set;
  */
 public final class DatasetValidator {
 
-    public static final int SCHEMA_VERSION = 1;
+    public static final int SCHEMA_VERSION = 2;
 
     private static final List<String> STOCK_WEEKLY_COLUMNS = List.of(
-            "date", "price", "ema50", "volume", "volumeEma50", "supertrend", "trend", "momentumScore");
+            "date", "price", "ema50", "volume", "volumeEma50", "momentumScore");
     private static final List<String> INDEX_WEEKLY_COLUMNS = List.of(
-            "date", "price", "ema50", "supertrend", "trend", "momentumScore");
+            "date", "price", "ema50", "momentumScore");
     private static final List<String> QUARTERLY_COLUMNS = List.of(
             "date", "sales", "gpm", "opm", "npm",
             "grossProfit", "operatingProfit", "netProfit",
@@ -59,9 +59,22 @@ public final class DatasetValidator {
 
     private void validateSummary(DatasetAssembler.AssembledDataset dataset, SummaryDocument summary) {
         require(summary != null, "summary must not be null");
-        require(summary.schemaVersion() == SCHEMA_VERSION, "summary.schemaVersion must be 1");
+        require(summary.schemaVersion() == SCHEMA_VERSION, "summary.schemaVersion must be 2");
         requireNonBlank(summary.generatedAt(), "summary.generatedAt");
         require(summary.asOfWeek() != null, "summary.asOfWeek must not be null");
+        require(summary.weeklyDates() != null && !summary.weeklyDates().isEmpty(),
+                "summary.weeklyDates must not be empty");
+        LocalDate previousWeeklyDate = null;
+        for (LocalDate weeklyDate : summary.weeklyDates()) {
+            require(weeklyDate != null, "summary.weeklyDates must not contain null");
+            if (previousWeeklyDate != null) {
+                require(weeklyDate.isAfter(previousWeeklyDate),
+                        "summary.weeklyDates must be strictly ascending");
+            }
+            previousWeeklyDate = weeklyDate;
+        }
+        require(summary.weeklyDates().get(summary.weeklyDates().size() - 1).equals(summary.asOfWeek()),
+                "summary.weeklyDates must end at asOfWeek");
         BenchmarkSummary benchmark = summary.benchmark();
         require(benchmark != null, "summary.benchmark must not be null");
         requireNonBlank(benchmark.id(), "summary.benchmark.id");
@@ -130,7 +143,12 @@ public final class DatasetValidator {
             require(event.isLongTerm() == (event.weeksToBreak() >= LtbConfig.LONG_TERM_MIN_WEEKS),
                     ctx + ".thisWeekBreakouts.isLongTerm inconsistent with weeksToBreak");
             requireOpenOrClosed(event.status(), ctx + ".thisWeekBreakouts.status");
-            requireFiniteOrNull(event.returnPct(), ctx + ".thisWeekBreakouts.returnPct");
+            require(event.exitDate() != null, ctx + ".thisWeekBreakouts.exitDate must not be null");
+            requireFinitePositive(event.exitPrice(), ctx + ".thisWeekBreakouts.exitPrice");
+            require(event.holdWeeks() != null && event.holdWeeks() >= 0,
+                    ctx + ".thisWeekBreakouts.holdWeeks must be non-negative");
+            require(event.returnPct() != null && Double.isFinite(event.returnPct()),
+                    ctx + ".thisWeekBreakouts.returnPct must be finite");
             requireFiniteOrNull(event.cagrPct(), ctx + ".thisWeekBreakouts.cagrPct");
             requireScoreOrNull(event.momentumScore(), ctx + ".thisWeekBreakouts.momentumScore");
             requireScoreOrNull(event.fundamentalsScore(), ctx + ".thisWeekBreakouts.fundamentalsScore");
@@ -156,7 +174,7 @@ public final class DatasetValidator {
                 ctx + " latestDate does not match last weekly row");
         requireNearlyEqual(stock.latestPrice(), number(lastWeeklyRow.get(1), ctx + " last weekly price"),
                 ctx + " latestPrice does not match last weekly row");
-        requireScoresEqual(stock.latestMomentumScore(), nullableNumber(lastWeeklyRow.get(7), ctx + " last momentum"),
+        requireScoresEqual(stock.latestMomentumScore(), nullableNumber(lastWeeklyRow.get(5), ctx + " last momentum"),
                 ctx + " latestMomentumScore does not match last weekly row");
 
         long expectedLongTerm = detail.breakouts().stream().filter(BreakoutEvent::isLongTerm).count();
@@ -206,7 +224,7 @@ public final class DatasetValidator {
                 ctx + " latestDate does not match last weekly row");
         requireNearlyEqual(index.latestPrice(), number(lastWeeklyRow.get(1), ctx + " last weekly price"),
                 ctx + " latestPrice does not match last weekly row");
-        requireScoresEqual(index.latestMomentumScore(), nullableNumber(lastWeeklyRow.get(5), ctx + " last momentum"),
+        requireScoresEqual(index.latestMomentumScore(), nullableNumber(lastWeeklyRow.get(3), ctx + " last momentum"),
                 ctx + " latestMomentumScore does not match last weekly row");
         require(index.breakoutCount() == detail.breakouts().size(),
                 ctx + " breakoutCount does not match detail breakouts");
@@ -218,7 +236,7 @@ public final class DatasetValidator {
     private void validateBreakoutsDocument(DatasetAssembler.AssembledDataset dataset, SummaryDocument summary) {
         BreakoutsDocument breakouts = dataset.breakouts();
         require(breakouts != null, "breakouts document must not be null");
-        require(breakouts.schemaVersion() == SCHEMA_VERSION, "breakouts.schemaVersion must be 1");
+        require(breakouts.schemaVersion() == SCHEMA_VERSION, "breakouts.schemaVersion must be 2");
         requireNonBlank(breakouts.generatedAt(), "breakouts.generatedAt");
         require(breakouts.generatedAt().equals(summary.generatedAt()),
                 "breakouts.generatedAt must match summary.generatedAt");
@@ -238,8 +256,9 @@ public final class DatasetValidator {
             require(event.breakoutDate() != null, ctx + ".breakoutDate");
             require(event.breakoutYear() == event.breakoutDate().getYear(), ctx + ".breakoutYear mismatch");
             requireFinitePositive(event.entryPrice(), ctx + ".entryPrice");
-            require(event.weeksToBreak() >= LtbConfig.LONG_TERM_MIN_WEEKS,
-                    ctx + ".weeksToBreak must be >= 50 for breakouts.json");
+            require(event.weeksToBreak() > 0, ctx + ".weeksToBreak must be positive");
+            require(event.isLongTerm() == (event.weeksToBreak() >= LtbConfig.LONG_TERM_MIN_WEEKS),
+                    ctx + ".isLongTerm inconsistent with weeksToBreak");
             requireOpenOrClosed(event.status(), ctx + ".status");
             require(event.exitDate() != null, ctx + ".exitDate must not be null");
             requireFinitePositive(event.exitPrice(), ctx + ".exitPrice");
@@ -253,10 +272,22 @@ public final class DatasetValidator {
             requireScoreOrNull(event.salesDurability(), ctx + ".salesDurability");
             requireScoreOrNull(event.netProfitDurability(), ctx + ".netProfitDurability");
         }
+        Set<String> detailEventIds = new HashSet<>();
+        for (StockDetailDocument detail : dataset.stockDetails().values()) {
+            for (BreakoutEvent event : detail.breakouts()) {
+                detailEventIds.add(event.eventId());
+            }
+        }
+        Set<String> flatEventIds = new HashSet<>();
+        for (AnalysisBreakoutEvent event : breakouts.breakouts()) {
+            flatEventIds.add(event.eventId());
+        }
+        require(detailEventIds.equals(flatEventIds),
+                "breakouts.json must include every stock breakout from detail documents (short-term and long-term)");
     }
 
     private void validateStockDetail(StockDetailDocument detail, String ctx, String expectedId) {
-        require(detail.schemaVersion() == SCHEMA_VERSION, ctx + ".schemaVersion must be 1");
+        require(detail.schemaVersion() == SCHEMA_VERSION, ctx + ".schemaVersion must be 2");
         requireNonBlank(detail.generatedAt(), ctx + ".generatedAt");
         require(detail.asOfWeek() != null, ctx + ".asOfWeek must not be null");
         require(detail.entity() != null, ctx + ".entity must not be null");
@@ -276,7 +307,7 @@ public final class DatasetValidator {
     }
 
     private void validateIndexDetail(IndexDetailDocument detail, String ctx, String expectedId) {
-        require(detail.schemaVersion() == SCHEMA_VERSION, ctx + ".schemaVersion must be 1");
+        require(detail.schemaVersion() == SCHEMA_VERSION, ctx + ".schemaVersion must be 2");
         requireNonBlank(detail.generatedAt(), ctx + ".generatedAt");
         require(detail.asOfWeek() != null, ctx + ".asOfWeek must not be null");
         require(detail.entity() != null, ctx + ".entity must not be null");
@@ -295,7 +326,7 @@ public final class DatasetValidator {
         require(weekly != null, ctx + " must not be null");
         require(expectedColumns.equals(weekly.columns()), ctx + ".columns do not match contract");
         require(!weekly.rows().isEmpty(), ctx + ".rows must not be empty");
-        boolean stockColumns = expectedColumns.size() == STOCK_WEEKLY_COLUMNS.size();
+        boolean stockColumns = STOCK_WEEKLY_COLUMNS.equals(expectedColumns);
         LocalDate previousDate = null;
         for (List<Object> row : weekly.rows()) {
             require(row.size() == expectedColumns.size(), ctx + " row width mismatch");
@@ -308,8 +339,6 @@ public final class DatasetValidator {
             requireFinitePositive(number(row.get(1), ctx + ".price"), ctx + ".price");
             Double ema = nullableNumber(row.get(2), ctx + ".ema50");
             requireFiniteOrNull(ema, ctx + ".ema50");
-            int supertrendIndex;
-            int trendIndex;
             int momentumIndex;
             if (stockColumns) {
                 Double volume = nullableNumber(row.get(3), ctx + ".volume");
@@ -317,17 +346,10 @@ public final class DatasetValidator {
                     require(Double.isFinite(volume) && volume >= 0, ctx + ".volume must be finite and non-negative");
                 }
                 requireFiniteOrNull(nullableNumber(row.get(4), ctx + ".volumeEma50"), ctx + ".volumeEma50");
-                supertrendIndex = 5;
-                trendIndex = 6;
-                momentumIndex = 7;
-            } else {
-                supertrendIndex = 3;
-                trendIndex = 4;
                 momentumIndex = 5;
+            } else {
+                momentumIndex = 3;
             }
-            requireFiniteOrNull(nullableNumber(row.get(supertrendIndex), ctx + ".supertrend"), ctx + ".supertrend");
-            int trend = integer(row.get(trendIndex), ctx + ".trend");
-            require(trend >= -1 && trend <= 1, ctx + ".trend must be -1, 0, or 1");
             requireScoreOrNull(nullableNumber(row.get(momentumIndex), ctx + ".momentumScore"), ctx + ".momentumScore");
         }
     }
@@ -390,23 +412,15 @@ public final class DatasetValidator {
             require(event.isLongTerm() == (event.weeksToBreak() >= LtbConfig.LONG_TERM_MIN_WEEKS),
                     eventCtx + ".isLongTerm inconsistent with weeksToBreak");
             requireOpenOrClosed(event.status(), eventCtx + ".status");
+            require(event.exitDate() != null, eventCtx + ".exitDate must not be null");
+            requireFinitePositive(event.exitPrice(), eventCtx + ".exitPrice");
+            require(event.holdWeeks() != null && event.holdWeeks() >= 0,
+                    eventCtx + ".holdWeeks must be non-negative");
+            require(event.returnPct() != null && Double.isFinite(event.returnPct()),
+                    eventCtx + ".returnPct must be finite");
+            requireFiniteOrNull(event.cagrPct(), eventCtx + ".cagrPct");
             requireScoreOrNull(event.momentumScore(), eventCtx + ".momentumScore");
             requireScoreOrNull(event.fundamentalsScore(), eventCtx + ".fundamentalsScore");
-            if (event.isLongTerm()) {
-                require(event.exitDate() != null, eventCtx + ".exitDate must be present for long-term events");
-                requireFinitePositive(event.exitPrice(), eventCtx + ".exitPrice");
-                require(event.holdWeeks() != null && event.holdWeeks() >= 0,
-                        eventCtx + ".holdWeeks must be non-negative");
-                require(event.returnPct() != null && Double.isFinite(event.returnPct()),
-                        eventCtx + ".returnPct must be finite");
-                requireFiniteOrNull(event.cagrPct(), eventCtx + ".cagrPct");
-            } else {
-                require(event.exitDate() == null, eventCtx + ".exitDate must be null for non-long-term events");
-                require(event.exitPrice() == null, eventCtx + ".exitPrice must be null for non-long-term events");
-                require(event.holdWeeks() == null, eventCtx + ".holdWeeks must be null for non-long-term events");
-                require(event.returnPct() == null, eventCtx + ".returnPct must be null for non-long-term events");
-                require(event.cagrPct() == null, eventCtx + ".cagrPct must be null for non-long-term events");
-            }
         }
     }
 

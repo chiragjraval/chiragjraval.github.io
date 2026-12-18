@@ -56,9 +56,9 @@ public final class DatasetAssembler {
     private static final Logger LOGGER = LoggerFactory.getLogger(DatasetAssembler.class);
 
     private static final List<String> STOCK_WEEKLY_COLUMNS = List.of(
-            "date", "price", "ema50", "volume", "volumeEma50", "supertrend", "trend", "momentumScore");
+            "date", "price", "ema50", "volume", "volumeEma50", "momentumScore");
     private static final List<String> INDEX_WEEKLY_COLUMNS = List.of(
-            "date", "price", "ema50", "supertrend", "trend", "momentumScore");
+            "date", "price", "ema50", "momentumScore");
     private static final List<String> QUARTERLY_COLUMNS = List.of(
             "date", "sales", "gpm", "opm", "npm",
             "grossProfit", "operatingProfit", "netProfit",
@@ -168,7 +168,7 @@ public final class DatasetAssembler {
                     definition.name(),
                     definition.screenerCompanyId());
             indexDetails.put(definition.id(), new IndexDetailDocument(
-                    1, generatedAt, entity, asOfWeek, weeklySeries, peaks, breakouts));
+                    2, generatedAt, entity, asOfWeek, weeklySeries, peaks, breakouts));
 
             IndicatorRow latest = series.row(series.size() - 1);
             boolean isBreakoutThisWeek = analysis.breakouts().stream()
@@ -244,7 +244,7 @@ public final class DatasetAssembler {
                     peRatio,
                     description);
             stockDetails.put(companyId, new StockDetailDocument(
-                    1, generatedAt, detailEntity, asOfWeek, weeklySeries, quarterlySeries, peaks, detailBreakouts));
+                    2, generatedAt, detailEntity, asOfWeek, weeklySeries, quarterlySeries, peaks, detailBreakouts));
 
             List<SummaryBreakoutEvent> thisWeekBreakouts = analysis.breakouts().stream()
                     .filter(event -> event.breakoutDate().equals(asOfWeek))
@@ -256,7 +256,11 @@ public final class DatasetAssembler {
                             event.entryPrice(),
                             event.weeksToBreak(),
                             event.isLongTerm(),
+                            event.isAth(),
                             event.status(),
+                            event.exitDate(),
+                            event.exitPrice(),
+                            event.holdWeeks(),
                             event.returnPct(),
                             event.cagrPct(),
                             event.momentumScore(),
@@ -294,9 +298,6 @@ public final class DatasetAssembler {
                     openTradeCount));
 
             for (PeakBreakoutAnalyzer.AnalyzedBreakout event : analysis.breakouts()) {
-                if (!event.isLongTerm()) {
-                    continue;
-                }
                 flatBreakouts.add(new AnalysisBreakoutEvent(
                         event.eventId(),
                         companyId,
@@ -309,6 +310,8 @@ public final class DatasetAssembler {
                         event.breakoutDate().getYear(),
                         event.entryPrice(),
                         event.weeksToBreak(),
+                        event.isLongTerm(),
+                        event.isAth(),
                         event.status(),
                         event.exitDate(),
                         event.exitPrice(),
@@ -335,9 +338,10 @@ public final class DatasetAssembler {
         DataQualitySummary dataQualitySummary = new DataQualitySummary(
                 dataQuality.skippedStocks(), dataQuality.stocksWithMissingFundamentals());
         SummaryDocument summary = new SummaryDocument(
-                1,
+                2,
                 generatedAt,
                 asOfWeek,
+                benchmarkDates,
                 benchmarkSummary,
                 stockSummaries.size(),
                 indexSummaries.size(),
@@ -345,7 +349,7 @@ public final class DatasetAssembler {
                 stockSummaries,
                 indexSummaries);
         BreakoutsDocument breakoutsDocument = new BreakoutsDocument(
-                1, generatedAt, asOfWeek, flatBreakouts);
+                2, generatedAt, asOfWeek, flatBreakouts);
         return new AssembledDataset(summary, breakoutsDocument, stockDetails, indexDetails);
     }
 
@@ -358,6 +362,7 @@ public final class DatasetAssembler {
                 event.entryPrice(),
                 event.weeksToBreak(),
                 event.isLongTerm(),
+                event.isAth(),
                 event.status(),
                 event.exitDate(),
                 event.exitPrice(),
@@ -378,8 +383,6 @@ public final class DatasetAssembler {
                     row.ema50(),
                     volumeCell(row.volume()),
                     row.volumeEma50(),
-                    row.supertrend(),
-                    row.trend(),
                     row.momentumScore()));
         }
         return new WeeklySeries(STOCK_WEEKLY_COLUMNS, rows);
@@ -392,8 +395,6 @@ public final class DatasetAssembler {
                     row.date().toString(),
                     row.price(),
                     row.ema50(),
-                    row.supertrend(),
-                    row.trend(),
                     row.momentumScore()));
         }
         return new WeeklySeries(INDEX_WEEKLY_COLUMNS, rows);

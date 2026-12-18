@@ -5,7 +5,6 @@ import com.chirag.longtermbreakout.model.IndicatorRow;
 import com.chirag.longtermbreakout.model.IndicatorSeries;
 import com.chirag.screener.common.analytics.EmaCalculator;
 import com.chirag.screener.common.analytics.PercentileCalculator;
-import com.chirag.screener.common.analytics.SupertrendCalculator;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -13,8 +12,8 @@ import java.util.List;
 import java.util.Objects;
 
 /**
- * Computes price/volume EMA(50), close-only Supertrend, and dual momentum
- * indicators for a stock or index weekly series.
+ * Computes price/volume EMA(50) and dual momentum indicators for a stock or
+ * index weekly series.
  */
 public final class IndicatorService {
 
@@ -54,8 +53,6 @@ public final class IndicatorService {
             volumeEma50 = EmaCalculator.calculate(numericVolumes, LtbConfig.EMA_PERIOD);
         }
 
-        SupertrendCalculator.SupertrendResult supertrend = SupertrendCalculator.calculate(
-                closes, LtbConfig.SUPERTREND_ATR_PERIOD, LtbConfig.SUPERTREND_MULTIPLIER);
         List<Double> benchRoc26 = calculateRocSeries(benchmarkCloses, LtbConfig.RELATIVE_MOMENTUM_WINDOW);
 
         List<IndicatorRow> rows = new ArrayList<>(dates.size());
@@ -112,8 +109,6 @@ public final class IndicatorService {
                     ema50.get(i),
                     volume,
                     volumeEma,
-                    supertrend.supertrend().get(i),
-                    supertrend.trend().get(i),
                     roc13,
                     roc26,
                     roc52,

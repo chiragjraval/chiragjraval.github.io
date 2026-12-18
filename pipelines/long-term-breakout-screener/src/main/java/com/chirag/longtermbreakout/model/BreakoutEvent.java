@@ -13,6 +13,7 @@ public record BreakoutEvent(
         double entryPrice,
         int weeksToBreak,
         boolean isLongTerm,
+        boolean isAth,
         String status,
         LocalDate exitDate,
         Double exitPrice,

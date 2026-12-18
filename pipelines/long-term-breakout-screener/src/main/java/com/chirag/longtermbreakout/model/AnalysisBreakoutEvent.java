@@ -3,7 +3,8 @@ package com.chirag.longtermbreakout.model;
 import java.time.LocalDate;
 
 /**
- * Flat long-term stock breakout row in {@code breakouts.json}.
+ * Flat stock breakout row in {@code breakouts.json} (all short-term and
+ * long-term events).
  */
 public record AnalysisBreakoutEvent(
         String eventId,
@@ -17,6 +18,8 @@ public record AnalysisBreakoutEvent(
         int breakoutYear,
         double entryPrice,
         int weeksToBreak,
+        boolean isLongTerm,
+        boolean isAth,
         String status,
         LocalDate exitDate,
         Double exitPrice,

@@ -11,8 +11,6 @@ public record IndicatorRow(
         Double ema50,
         Double volume,
         Double volumeEma50,
-        Double supertrend,
-        int trend,
         Double roc13w,
         Double roc26w,
         Double roc52w,
@@ -28,9 +26,6 @@ public record IndicatorRow(
         }
         if (!Double.isFinite(price) || price <= 0) {
             throw new IllegalArgumentException("price must be finite and positive for " + date);
-        }
-        if (trend < -1 || trend > 1) {
-            throw new IllegalArgumentException("trend must be -1, 0, or 1 for " + date);
         }
     }
 }
