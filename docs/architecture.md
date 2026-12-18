@@ -14,7 +14,7 @@ apps/common-screener-components/       Source-only shared React components and S
 apps/long-term-breakout-screener/      React/Vite long-term breakout screener interface
   |                                    Fetches static JSON; no application backend
 data/long-term-breakout-screener/{test,prod}
-  ^                                    Weekly summary, long-term breakouts, and detail JSON
+  ^                                    Weekly summary, stock breakouts, and detail JSON
 pipelines/long-term-breakout-screener/ Java 25 / Maven executable collector and analyzer
   |
 pipelines/common-screener-components/  Java library shared by screener pipelines
@@ -48,15 +48,16 @@ pipelines/nhb-residex/                 Java 25 / Maven collection and normalizat
   independently deployed; apps consume it through a Vite source alias.
 - **Pipelines and data:** `pipelines/common-screener-components/` is a Maven
   library aggregator module used by screener collectors. It provides HTTP
-  pacing and retry, Screener query/chart/attribute extractors, EMA/ATR/
-  Supertrend/percentile utilities, and JSON mapper/atomic writer helpers.
+  pacing and retry, Screener query/chart/attribute extractors, EMA/percentile
+  utilities, and JSON mapper/atomic writer helpers.
   `pipelines/long-term-breakout-screener/` is an executable Maven app that
   collects the configured universe and indices (`config/indices.json`),
-  computes weekly peaks, breakouts, trailing Supertrend exits, returns, dual
-  momentum, and TTM fundamental durability, then writes static JSON under
-  `data/long-term-breakout-screener/{test,prod}`. Pipelines do not commit or
-  publish data. `pipelines/nhb-residex/` independently collects and normalizes
-  NHB city and benchmark series.
+  computes weekly peaks, 2% breakouts that close above the 50-week EMA, trailing
+  50-week EMA exits, returns for all breakout events, ATH classification,
+  dual momentum, and sequential TTM fundamental durability, then writes static
+  JSON under `data/long-term-breakout-screener/{test,prod}`. Pipelines do not
+  commit or publish data. `pipelines/nhb-residex/` independently collects and
+  normalizes NHB city and benchmark series.
 - **Deployment:** `.github/workflows/nhb-site.yml` builds the static site and
   NHB app, while `.github/workflows/deploy.yml` overlays only selected paths
   onto `gh-pages`. `.github/workflows/long-term-breakout-screener.yml` builds
@@ -66,23 +67,27 @@ pipelines/nhb-residex/                 Java 25 / Maven collection and normalizat
 
 ## Data interface
 
-The Long-Term Breakout Screener reads:
+The Long-Term Breakout Screener reads schema version 2 JSON:
 
 - `summary.json`: dataset metadata (`schemaVersion`, `asOfWeek`, `generatedAt`,
-  `benchmark`), analyzed stocks with latest price/momentum/fundamentals/status
-  and this-week/long-term counts, and configured indices.
-- `breakouts.json`: stock-only long-term breakout events (indices excluded),
-  sorted by `breakoutDate` descending, `weeksToBreak` descending, then
-  `eventId`, for the Analysis tab.
+  `benchmark`, and `weeklyDates` covering all calendar weeks), analyzed stocks
+  with latest price/momentum/fundamentals/status and this-week/long-term
+  counts, and configured indices.
+- `breakouts.json`: all stock breakout events (long-term and short-term;
+  indices excluded), with `isLongTerm`, `isAth`, `holdWeeks`, `returnPct`, and
+  `cagrPct` for every event. Events are sorted by `breakoutDate` descending,
+  `weeksToBreak` descending, then `eventId`, for the Weekly Breakouts and
+  Analysis tabs.
 - `details/stocks/<screenerCompanyId>.json` and
-  `details/indices/<indexId>.json`: columnar weekly price/volume/momentum and
-  quarterly fundamental series, peaks, and breakout summaries for lazy
-  row-expansion charts.
+  `details/indices/<indexId>.json`: columnar weekly price/EMA50/volume/momentum
+  and quarterly fundamental series, peaks, and breakout summaries for lazy
+  row-expansion charts. Only those weekly columns are produced.
 
 Stock and index detail rows load on demand through the common data client;
 the summary and breakouts payloads are validated before rendering. Indices are
-shown in their own tab and are excluded from This Week, Analysis, and return
-summaries.
+shown in their own tab and are excluded from Weekly Breakouts, Analysis, and
+return summaries. The desktop left navigation can be collapsed and restored;
+the price chart scale defaults to logarithmic with a persisted linear toggle.
 
 Development uses `apps/long-term-breakout-screener/scripts/prepare-local-data.mjs`
 (also run by `npm run predev`) to copy the ignored TEST dataset into

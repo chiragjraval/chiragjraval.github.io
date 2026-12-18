@@ -171,6 +171,7 @@ export default function ThisWeekTab({
             selected={athFilter === 'all' ? [] : [athFilter]}
             onChange={(values) => setAthFilter(values[0] || 'all')}
             allLabel="All"
+            singleSelect
             ariaLabel="ATH breakout filter"
           />
         </div>

@@ -56,6 +56,7 @@ export default function FilterPanel({
           selected={!filters.athFilter || filters.athFilter === 'all' ? [] : [filters.athFilter]}
           onChange={(selected) => update({ athFilter: selected[0] || 'all' })}
           allLabel="All"
+          singleSelect
           ariaLabel="Filter breakouts by ATH status"
         />
         <p className="ltb-filter-note">

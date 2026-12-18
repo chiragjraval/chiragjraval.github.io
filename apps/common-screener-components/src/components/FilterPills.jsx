@@ -15,6 +15,7 @@ export default function FilterPills({
   onChange,
   allLabel = 'All',
   allowAll = true,
+  singleSelect = false,
   disabled = false,
   ariaLabel = 'Filter options',
   className = '',
@@ -28,6 +29,10 @@ export default function FilterPills({
   }
 
   function handleToggle(value) {
+    if (singleSelect) {
+      onChange?.(activeValues.includes(value) ? [] : [value]);
+      return;
+    }
     onChange?.(toggleFilterValue(activeValues, value));
   }
 
