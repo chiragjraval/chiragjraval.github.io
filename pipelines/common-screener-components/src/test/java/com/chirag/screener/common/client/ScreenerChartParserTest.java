@@ -66,4 +66,58 @@ class ScreenerChartParserTest {
                 {"meta":{"is_weekly":true},"datasets":[]}
                 """));
     }
+
+    @Test
+    void normalizesOccasionalShortGapsInMostlyWeeklySeries() {
+        List<WeeklyPricePoint> points = ScreenerChartParser.parseWeeklyStockResponse("""
+                {"meta":{"is_weekly":true},"datasets":[
+                  {"metric":"Price","values":[
+                    ["2026-11-06",100],
+                    ["2026-11-09",101],
+                    ["2026-11-13",102],
+                    ["2026-11-20",103],
+                    ["2026-11-21",104],
+                    ["2026-11-27",105],
+                    ["2026-12-04",106]
+                  ]},
+                  {"metric":"Volume","values":[
+                    ["2026-11-06",1000],
+                    ["2026-11-09",1100],
+                    ["2026-11-13",1200],
+                    ["2026-11-20",1300],
+                    ["2026-11-21",1400],
+                    ["2026-11-27",1500],
+                    ["2026-12-04",1600]
+                  ]}
+                ]}
+                """);
+
+        assertEquals(5, points.size());
+        assertEquals(List.of(
+                "2026-11-06",
+                "2026-11-13",
+                "2026-11-20",
+                "2026-11-27",
+                "2026-12-04"), points.stream().map(point -> point.date().toString()).toList());
+        assertEquals(1000.0, points.get(0).volume(), 0.001);
+        assertEquals(1500.0, points.get(3).volume(), 0.001);
+    }
+
+    @Test
+    void rejectsBroadlyDailySeries() {
+        assertThrows(ScreenerParseException.class, () -> ScreenerChartParser.parseWeeklyStockResponse("""
+                {"meta":{"is_weekly":true},"datasets":[{"metric":"Price","values":[
+                  ["2026-11-02",100],
+                  ["2026-11-03",101],
+                  ["2026-11-04",102],
+                  ["2026-11-05",103],
+                  ["2026-11-06",104],
+                  ["2026-11-07",105],
+                  ["2026-11-08",106],
+                  ["2026-11-09",107],
+                  ["2026-11-10",108],
+                  ["2026-11-11",109]
+                ]}]}
+                """));
+    }
 }

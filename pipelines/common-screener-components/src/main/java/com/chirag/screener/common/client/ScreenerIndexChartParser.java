@@ -5,7 +5,6 @@ import com.chirag.screener.common.model.IndexWeeklyPoint;
 import com.fasterxml.jackson.databind.JsonNode;
 
 import java.time.LocalDate;
-import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -16,8 +15,6 @@ import java.util.TreeMap;
  * (Index Price-Index DMA50-Index DMA200).
  */
 public final class ScreenerIndexChartParser {
-
-    private static final int MIN_WEEKLY_GAP_DAYS = 5;
 
     private ScreenerIndexChartParser() {
     }
@@ -87,18 +84,10 @@ public final class ScreenerIndexChartParser {
                     "Screener returned too few dated values to verify weekly cadence");
         }
 
-        LocalDate previousDate = null;
-        for (LocalDate date : byDate.keySet()) {
-            if (previousDate != null
-                    && ChronoUnit.DAYS.between(previousDate, date) < MIN_WEEKLY_GAP_DAYS) {
-                throw new ScreenerParseException(
-                        "Screener index observations are not weekly: " + previousDate + " -> " + date);
-            }
-            previousDate = date;
-        }
+        TreeMap<LocalDate, Double> normalized = WeeklyCadenceNormalizer.normalize(byDate, "index");
 
-        List<IndexWeeklyPoint> points = new ArrayList<>(byDate.size());
-        for (Map.Entry<LocalDate, Double> entry : byDate.entrySet()) {
+        List<IndexWeeklyPoint> points = new ArrayList<>(normalized.size());
+        for (Map.Entry<LocalDate, Double> entry : normalized.entrySet()) {
             points.add(new IndexWeeklyPoint(entry.getKey(), entry.getValue()));
         }
         return List.copyOf(points);

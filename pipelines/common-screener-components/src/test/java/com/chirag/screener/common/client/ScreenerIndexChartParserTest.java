@@ -63,4 +63,38 @@ class ScreenerIndexChartParserTest {
         assertThrows(ScreenerParseException.class, () -> ScreenerIndexChartParser.parse(
                 "{\"meta\":{\"is_weekly\":true},\"datasets\":[]}"));
     }
+
+    @Test
+    void normalizesOccasionalShortGapsAndRejectsBroadlyDailySeries() {
+        List<IndexWeeklyPoint> points = ScreenerIndexChartParser.parse("""
+                {"meta":{"is_weekly":true},"datasets":[{"metric":"Index Price","values":[
+                  ["2026-11-06","25000"],
+                  ["2026-11-09","25100"],
+                  ["2026-11-13","25200"],
+                  ["2026-11-20","25300"],
+                  ["2026-11-21","25400"],
+                  ["2026-11-27","25500"],
+                  ["2026-12-04","25600"]
+                ]}]}
+                """);
+
+        assertEquals(5, points.size());
+        assertEquals("2026-11-13", points.get(1).date().toString());
+        assertEquals(25500.0, points.get(3).price(), 0.001);
+
+        assertThrows(ScreenerParseException.class, () -> ScreenerIndexChartParser.parse("""
+                {"meta":{"is_weekly":true},"datasets":[{"metric":"Index Price","values":[
+                  ["2026-11-02","25000"],
+                  ["2026-11-03","25100"],
+                  ["2026-11-04","25200"],
+                  ["2026-11-05","25300"],
+                  ["2026-11-06","25400"],
+                  ["2026-11-07","25500"],
+                  ["2026-11-08","25600"],
+                  ["2026-11-09","25700"],
+                  ["2026-11-10","25800"],
+                  ["2026-11-11","25900"]
+                ]}]}
+                """));
+    }
 }

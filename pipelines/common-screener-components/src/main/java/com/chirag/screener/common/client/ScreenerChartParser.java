@@ -6,7 +6,6 @@ import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
 import java.time.LocalDate;
-import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -20,7 +19,6 @@ import java.util.TreeMap;
 public final class ScreenerChartParser {
 
     private static final ObjectMapper MAPPER = new ObjectMapper();
-    private static final int MIN_WEEKLY_GAP_DAYS = 5;
 
     private ScreenerChartParser() {
     }
@@ -92,24 +90,14 @@ public final class ScreenerChartParser {
             }
         }
 
-        validateWeeklyCadence(prices);
+        TreeMap<LocalDate, Double> normalizedPrices =
+                WeeklyCadenceNormalizer.normalize(prices, "stock");
 
-        List<WeeklyPricePoint> points = new ArrayList<>(prices.size());
-        for (Map.Entry<LocalDate, Double> entry : prices.entrySet()) {
+        List<WeeklyPricePoint> points = new ArrayList<>(normalizedPrices.size());
+        for (Map.Entry<LocalDate, Double> entry : normalizedPrices.entrySet()) {
             points.add(new WeeklyPricePoint(entry.getKey(), entry.getValue(), volumes.get(entry.getKey())));
         }
         return List.copyOf(points);
-    }
-
-    private static void validateWeeklyCadence(TreeMap<LocalDate, Double> prices) {
-        LocalDate previousDate = null;
-        for (LocalDate date : prices.keySet()) {
-            if (previousDate != null
-                    && ChronoUnit.DAYS.between(previousDate, date) < MIN_WEEKLY_GAP_DAYS) {
-                throw new ScreenerParseException("Screener stock observations are not weekly: " + previousDate + " -> " + date);
-            }
-            previousDate = date;
-        }
     }
 
     private static DateValue parseDateValueRow(JsonNode row, String context) {

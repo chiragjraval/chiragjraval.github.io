@@ -82,8 +82,8 @@ jobs:
           if [[ "${{ inputs.include-ltb-data }}" == "true" ]]; then
             test -f incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json
             test -f incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json
-            jq -e '.schemaVersion == 1 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0)' incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json > /dev/null
-            jq -e '.schemaVersion == 1 and (.breakouts | type == "array")' incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json > /dev/null
+            jq -e 'if .schemaVersion == 2 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) then true else error("Invalid LTB summary artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json > /dev/null
+            jq -e 'if .schemaVersion == 2 and (.breakouts | type == "array") then true else error("Invalid LTB breakouts artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json > /dev/null
           fi
           if [[ "${{ inputs.include-nhb-data }}" == "true" ]]; then
             rm -rf gh-pages/data/nhb-residex/prod
