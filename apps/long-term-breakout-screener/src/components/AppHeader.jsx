@@ -6,14 +6,11 @@ export default function AppHeader({
   tabs = [],
   activeTab,
   onTabChange,
-  priceScaleMode = 'log',
-  onPriceScaleChange,
+  controls,
 }) {
   const benchmark = summary?.benchmark?.name;
   const asOfWeek = summary?.asOfWeek ? formatDate(summary.asOfWeek) : null;
   const refreshed = summary?.generatedAt ? formatDateTime(summary.generatedAt) : null;
-  const isLog = priceScaleMode !== 'linear';
-
   return (
     <header className="page-heading ltb-heading">
       <p className="page-eyebrow">Stock Screeners</p>
@@ -46,27 +43,7 @@ export default function AppHeader({
         </div>
       )}
 
-      <div className="ltb-price-scale" role="group" aria-label="Price chart scale">
-        <span className="ltb-price-scale-label">Price scale</span>
-        <div className="ltb-segmented-control">
-          <button
-            type="button"
-            className={`ltb-segment-button${isLog ? ' is-active' : ''}`}
-            aria-pressed={isLog}
-            onClick={() => onPriceScaleChange?.('log')}
-          >
-            Logarithmic
-          </button>
-          <button
-            type="button"
-            className={`ltb-segment-button${!isLog ? ' is-active' : ''}`}
-            aria-pressed={!isLog}
-            onClick={() => onPriceScaleChange?.('linear')}
-          >
-            Linear
-          </button>
-        </div>
-      </div>
+      {controls}
 
       {summary && tabs.length > 0 && (
         <div className="fdl-tab-bar ltb-tabs" role="tablist" aria-label="Screener views">

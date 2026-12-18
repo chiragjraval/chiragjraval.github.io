@@ -13,7 +13,12 @@ import {
 } from '../utils/formatting.js';
 import { StockDetailLoader } from './StockDetailPanel.jsx';
 
-export default function StocksTab({ summary, dataClient, priceScaleMode = 'log' }) {
+export default function StocksTab({
+  summary,
+  dataClient,
+  priceScaleMode = 'log',
+  sharedFilters,
+}) {
   const idPrefix = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const [search, setSearch] = useState('');
   const stocks = useMemo(
@@ -29,7 +34,18 @@ export default function StocksTab({ summary, dataClient, priceScaleMode = 'log' 
       accessor: (row) => row.companyName || row.companyCode,
       render: (row) => (
         <div className="ltb-company-cell">
-          <span className="ltb-company-name">{row.companyName || row.companyCode}</span>
+          {row.screenerCompanyLink ? (
+            <a
+              className="ltb-company-link"
+              href={row.screenerCompanyLink}
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              {row.companyName || row.companyCode}
+            </a>
+          ) : (
+            <span className="ltb-company-name">{row.companyName || row.companyCode}</span>
+          )}
           <span className="ltb-muted ltb-company-code">{row.companyCode}</span>
         </div>
       ),
@@ -127,6 +143,7 @@ export default function StocksTab({ summary, dataClient, priceScaleMode = 'log' 
             summaryStock={row}
             thisWeekEvents={row.thisWeekBreakouts}
             priceScaleMode={priceScaleMode}
+            sharedFilters={sharedFilters}
           />
         )}
         defaultSort={{ key: 'company', direction: 'asc' }}

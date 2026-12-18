@@ -13,6 +13,7 @@ import {
   buildBreakoutMatches,
   buildChartData,
 } from '../utils/detailData.js';
+import { filterBreakouts } from '../utils/breakoutFilters.js';
 import {
   formatCrore,
   formatDate,
@@ -312,8 +313,21 @@ export default function StockDetailPanel({
   summaryStock,
   thisWeekEvents,
   priceScaleMode = 'log',
+  sharedFilters,
 }) {
   const chartData = useMemo(() => buildChartData(detail), [detail]);
+  const visibleBreakouts = useMemo(
+    () => (sharedFilters
+      ? filterBreakouts(chartData.breakouts, sharedFilters)
+      : chartData.breakouts),
+    [chartData.breakouts, sharedFilters],
+  );
+  const visibleThisWeekEvents = useMemo(
+    () => (Array.isArray(thisWeekEvents) && sharedFilters
+      ? filterBreakouts(thisWeekEvents, sharedFilters)
+      : thisWeekEvents),
+    [thisWeekEvents, sharedFilters],
+  );
   const entity = detail?.entity || summaryStock || {};
   const latestRow = chartData.weekly[chartData.weekly.length - 1] || null;
   const latestQuarter = chartData.quarterly[chartData.quarterly.length - 1] || null;
@@ -362,11 +376,11 @@ export default function StockDetailPanel({
         </div>
       </div>
 
-      {Array.isArray(thisWeekEvents) && thisWeekEvents.length > 0 && (
+      {Array.isArray(visibleThisWeekEvents) && visibleThisWeekEvents.length > 0 && (
         <div className="ltb-week-events">
           <p className="ltb-subheading">Breakouts this week</p>
           <div className="ltb-week-event-list">
-            {thisWeekEvents.map((event, index) => (
+            {visibleThisWeekEvents.map((event, index) => (
               <div key={event.eventId || index} className="ltb-week-event">
                 <StatusBadge
                   label={event.isLongTerm ? 'Long-term' : 'Short-term'}
@@ -404,7 +418,7 @@ export default function StockDetailPanel({
               weeklyDates={chartData.weeklyDates}
               quarterly={chartData.quarterly}
               quarterlyDates={chartData.quarterlyDates}
-              breakouts={chartData.breakouts}
+              breakouts={visibleBreakouts}
             />
           )}
           className="ltb-synced-charts"
@@ -420,6 +434,7 @@ export default function StockDetailPanel({
           <StockPriceVolumeMomentumChart
             detail={detail}
             weekly={chartData.weekly}
+            breakouts={visibleBreakouts}
             priceScaleMode={priceScaleMode}
           />
           <div className="ltb-chart-legend ltb-chart-legend-fundamentals" aria-label="Fundamentals chart legend">
@@ -437,7 +452,7 @@ export default function StockDetailPanel({
         <p className="ltb-subheading">Past breakouts</p>
         <ExpandableGrid
           columns={columns}
-          rows={chartData.breakouts}
+          rows={visibleBreakouts}
           getRowId={(row, index) => row.eventId || index}
           defaultSort={{ key: 'breakoutDate', direction: 'desc' }}
           ariaLabel={`${companyName} past breakouts`}
@@ -454,6 +469,7 @@ export function StockDetailLoader({
   summaryStock,
   thisWeekEvents,
   priceScaleMode = 'log',
+  sharedFilters,
 }) {
   const cached = detailFile ? dataClient?.peekDetail?.(detailFile) : null;
   const [state, setState] = useState(() => (
@@ -511,6 +527,7 @@ export function StockDetailLoader({
       summaryStock={summaryStock}
       thisWeekEvents={thisWeekEvents}
       priceScaleMode={priceScaleMode}
+      sharedFilters={sharedFilters}
     />
   );
 }

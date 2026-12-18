@@ -11,7 +11,12 @@ import {
 } from '../utils/formatting.js';
 import { IndexDetailLoader } from './IndexDetailPanel.jsx';
 
-export default function IndicesTab({ summary, dataClient, priceScaleMode = 'log' }) {
+export default function IndicesTab({
+  summary,
+  dataClient,
+  priceScaleMode = 'log',
+  sharedFilters,
+}) {
   const indices = Array.isArray(summary?.indices) ? summary.indices : [];
 
   const columns = useMemo(() => [
@@ -21,7 +26,18 @@ export default function IndicesTab({ summary, dataClient, priceScaleMode = 'log'
       accessor: (row) => row.name || row.indexId,
       render: (row) => (
         <div className="ltb-company-cell">
-          <span className="ltb-company-name">{row.name || row.indexId}</span>
+          {row.screenerCompanyLink ? (
+            <a
+              className="ltb-company-link"
+              href={row.screenerCompanyLink}
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              {row.name || row.indexId}
+            </a>
+          ) : (
+            <span className="ltb-company-name">{row.name || row.indexId}</span>
+          )}
           <span className="ltb-muted ltb-company-code">{row.indexId}</span>
         </div>
       ),
@@ -81,6 +97,7 @@ export default function IndicesTab({ summary, dataClient, priceScaleMode = 'log'
             dataClient={dataClient}
             summaryIndex={row}
             priceScaleMode={priceScaleMode}
+            sharedFilters={sharedFilters}
           />
         )}
         defaultSort={{ key: 'name', direction: 'asc' }}

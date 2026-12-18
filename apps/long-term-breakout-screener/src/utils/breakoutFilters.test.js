@@ -17,6 +17,18 @@ import {
   filterStocks,
   buildStockLookup,
   findStockForBreakout,
+  SHARED_FILTER_DEFAULTS,
+  createDefaultSharedFilters,
+  normalizeSharedFilters,
+  selectAllSharedFilters,
+  toggleSharedAthFilter,
+  toggleSharedTermFilter,
+  updateSharedMinWeeks,
+  updateSharedMinMomentum,
+  updateSharedMinFundamentals,
+  readSharedFilters,
+  writeSharedFilters,
+  SHARED_FILTERS_STORAGE_KEY,
 } from './breakoutFilters.js';
 
 const events = [
@@ -82,15 +94,84 @@ test('default filters and distinct years/max weeks', () => {
   assert.deepEqual(createDefaultFilters(), {
     years: [],
     dateRange: { start: '', end: '' },
-    minWeeks: 50,
-    minFundamentals: 0,
-    minMomentum: 0,
-    athFilter: 'all',
   });
+  assert.deepEqual(createDefaultSharedFilters(), SHARED_FILTER_DEFAULTS);
   assert.deepEqual(getDistinctBreakoutYears(events), [2026, 2025, 2024]);
   assert.equal(getMaxWeeksToBreak(events), 81);
   assert.equal(getMaxWeeksToBreak([]), 0);
   assert.equal(getDistinctBreakoutYears([{ breakoutDate: '2024-05-01' }])[0], 2024);
+});
+
+test('shared filters preserve ATH, term, and duration invariants across transitions', () => {
+  const defaults = createDefaultSharedFilters();
+  assert.deepEqual(defaults, {
+    athFilter: 'ath',
+    termFilter: 'long-term',
+    minWeeks: 50,
+    minMomentum: 0,
+    minFundamentals: 0,
+  });
+  assert.deepEqual(selectAllSharedFilters(defaults), {
+    ...defaults,
+    athFilter: 'all',
+    termFilter: 'all',
+    minWeeks: 1,
+  });
+
+  const all = selectAllSharedFilters(defaults);
+  assert.deepEqual(updateSharedMinWeeks(all, 35), {
+    ...all,
+    termFilter: 'short-term',
+    minWeeks: 35,
+  });
+  assert.deepEqual(updateSharedMinWeeks(all, 50), {
+    ...all,
+    termFilter: 'long-term',
+    minWeeks: 50,
+  });
+  assert.equal(toggleSharedTermFilter(updateSharedMinWeeks(all, 35), 'long-term').minWeeks, 50);
+  assert.equal(toggleSharedTermFilter(defaults, 'short-term').minWeeks, 49);
+  assert.equal(toggleSharedTermFilter(defaults, 'long-term').minWeeks, 1);
+  assert.equal(toggleSharedAthFilter(defaults, 'non-ath').athFilter, 'non-ath');
+  assert.equal(toggleSharedAthFilter(defaults, 'ath').athFilter, 'all');
+  assert.deepEqual(normalizeSharedFilters({
+    athFilter: 'invalid',
+    termFilter: 'all',
+    minWeeks: 75,
+    minMomentum: 120,
+    minFundamentals: -1,
+  }), {
+    athFilter: 'ath',
+    termFilter: 'all',
+    minWeeks: 1,
+    minMomentum: 100,
+    minFundamentals: 0,
+  });
+});
+
+test('shared score thresholds update independently and persisted state is normalized', () => {
+  const initial = createDefaultSharedFilters();
+  const scored = updateSharedMinFundamentals(
+    updateSharedMinMomentum(initial, 72),
+    55,
+  );
+  assert.deepEqual(scored, {
+    ...initial,
+    minMomentum: 72,
+    minFundamentals: 55,
+  });
+
+  const values = new Map();
+  const storage = {
+    getItem: (key) => values.get(key) ?? null,
+    setItem: (key, value) => values.set(key, value),
+  };
+  assert.deepEqual(readSharedFilters(storage), initial);
+  writeSharedFilters(scored, storage);
+  assert.equal(values.has(SHARED_FILTERS_STORAGE_KEY), true);
+  assert.deepEqual(readSharedFilters(storage), scored);
+  values.set(SHARED_FILTERS_STORAGE_KEY, '{bad json');
+  assert.deepEqual(readSharedFilters(storage), initial);
 });
 
 test('filterBreakouts handles year pills, inclusive custom ranges and thresholds', () => {
@@ -166,6 +247,41 @@ test('threshold filters exclude nulls only when minimum is above zero', () => {
   );
   assert.deepEqual(
     filterBreakouts(events, { ...defaults, athFilter: 'non-ath' }).map((event) => event.eventId),
+    ['b', 'd'],
+  );
+});
+
+test('shared filters combine type, duration, and scores, excluding index events without fundamentals', () => {
+  const typedEvents = [
+    { ...events[0], isLongTerm: true },
+    { ...events[1], isLongTerm: false },
+    { ...events[2], isLongTerm: true },
+    { ...events[3], isLongTerm: false },
+    {
+      eventId: 'index',
+      isAth: true,
+      isLongTerm: true,
+      weeksToBreak: 80,
+      momentumScore: 90,
+      fundamentalsScore: null,
+    },
+  ];
+  assert.deepEqual(
+    filterBreakouts(typedEvents, {
+      ...createDefaultSharedFilters(),
+      minMomentum: 60,
+      minFundamentals: 50,
+    }).map((event) => event.eventId),
+    ['a'],
+  );
+  assert.deepEqual(
+    filterBreakouts(typedEvents, {
+      athFilter: 'all',
+      termFilter: 'short-term',
+      minWeeks: 1,
+      minMomentum: 0,
+      minFundamentals: 0,
+    }).map((event) => event.eventId),
     ['b', 'd'],
   );
 });

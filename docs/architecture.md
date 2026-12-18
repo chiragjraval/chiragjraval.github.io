@@ -67,15 +67,16 @@ pipelines/nhb-residex/                 Java 25 / Maven collection and normalizat
 
 ## Data interface
 
-The Long-Term Breakout Screener reads schema version 2 JSON:
+The Long-Term Breakout Screener reads schema version 3 JSON:
 
 - `summary.json`: dataset metadata (`schemaVersion`, `asOfWeek`, `generatedAt`,
   `benchmark`, and `weeklyDates` covering all calendar weeks), analyzed stocks
   with latest price/momentum/fundamentals/status and this-week/long-term
   counts, and configured indices.
 - `breakouts.json`: all stock breakout events (long-term and short-term;
-  indices excluded), with `isLongTerm`, `isAth`, `holdWeeks`, `returnPct`, and
-  `cagrPct` for every event. Events are sorted by `breakoutDate` descending,
+  indices excluded), with `isLongTerm`, `isAth`, `holdWeeks`, and `returnPct`.
+  Same-date, same-price breakout events are deduplicated per entity. Events are
+  sorted by `breakoutDate` descending,
   `weeksToBreak` descending, then `eventId`, for the Weekly Breakouts and
   Analysis tabs.
 - `details/stocks/<screenerCompanyId>.json` and

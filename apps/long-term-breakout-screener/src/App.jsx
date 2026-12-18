@@ -2,7 +2,13 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { ErrorState, LoadingState } from '@common-screener';
 import { ltbDataBaseUrl } from './config/data.js';
 import { createLtbDataClient } from './utils/detailClient.js';
+import {
+  getMaxWeeksToBreak,
+  readSharedFilters,
+  writeSharedFilters,
+} from './utils/breakoutFilters.js';
 import AppHeader from './components/AppHeader.jsx';
+import SharedFilterPanel from './components/SharedFilterPanel.jsx';
 import ThisWeekTab from './components/ThisWeekTab.jsx';
 import BreakoutAnalysisTab from './components/BreakoutAnalysisTab.jsx';
 import StocksTab from './components/StocksTab.jsx';
@@ -40,6 +46,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState('this-week');
   const [requestKey, setRequestKey] = useState(0);
   const [priceScaleMode, setPriceScaleMode] = useState(() => readPriceScaleMode());
+  const [sharedFilters, setSharedFilters] = useState(() => readSharedFilters());
   const [state, setState] = useState({
     status: 'loading',
     summary: null,
@@ -99,6 +106,13 @@ export default function App() {
     writePriceScaleMode(next);
   }, []);
 
+  const handleSharedFiltersChange = useCallback((filters) => {
+    const normalized = writeSharedFilters(filters);
+    setSharedFilters(normalized);
+  }, []);
+
+  const maxWeeks = getMaxWeeksToBreak(state.breakouts?.breakouts);
+
   return (
     <div className="site-page ltb-page">
       <AppHeader
@@ -106,8 +120,15 @@ export default function App() {
         tabs={state.status === 'ready' ? TABS : []}
         activeTab={activeTab}
         onTabChange={setActiveTab}
-        priceScaleMode={priceScaleMode}
-        onPriceScaleChange={handlePriceScaleChange}
+        controls={state.status === 'ready' ? (
+          <SharedFilterPanel
+            filters={sharedFilters}
+            onChange={handleSharedFiltersChange}
+            maxWeeks={maxWeeks}
+            priceScaleMode={priceScaleMode}
+            onPriceScaleChange={handlePriceScaleChange}
+          />
+        ) : null}
       />
 
       {state.status === 'loading' && (
@@ -134,6 +155,7 @@ export default function App() {
               breakouts={state.breakouts.breakouts}
               dataClient={dataClient}
               priceScaleMode={priceScaleMode}
+              sharedFilters={sharedFilters}
             />
           )}
           {activeTab === 'analysis' && (
@@ -142,6 +164,7 @@ export default function App() {
               summary={state.summary}
               dataClient={dataClient}
               priceScaleMode={priceScaleMode}
+              sharedFilters={sharedFilters}
             />
           )}
           {activeTab === 'stocks' && (
@@ -149,6 +172,7 @@ export default function App() {
               summary={state.summary}
               dataClient={dataClient}
               priceScaleMode={priceScaleMode}
+              sharedFilters={sharedFilters}
             />
           )}
           {activeTab === 'indices' && (
@@ -156,6 +180,7 @@ export default function App() {
               summary={state.summary}
               dataClient={dataClient}
               priceScaleMode={priceScaleMode}
+              sharedFilters={sharedFilters}
             />
           )}
         </div>

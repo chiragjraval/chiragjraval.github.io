@@ -81,7 +81,6 @@ class FixturePipelineEndToEndTest {
         assertEquals(160.0, xyzThisWeek.get("exitPrice").asDouble(), 1e-9);
         assertEquals(0, xyzThisWeek.get("holdWeeks").asInt());
         assertEquals(0.0, xyzThisWeek.get("returnPct").asDouble(), 1e-9);
-        assertFalse(xyzThisWeek.has("cagrPct"));
         assertTrue(xyzThisWeek.get("fundamentalsScore").isNumber());
 
         JsonNode abcSummary = findSummaryStock(summary, "100");
@@ -99,7 +98,6 @@ class FixturePipelineEndToEndTest {
         assertEquals(103.0, abcThisWeek.get("exitPrice").asDouble(), 1e-9);
         assertEquals(0, abcThisWeek.get("holdWeeks").asInt());
         assertEquals(0.0, abcThisWeek.get("returnPct").asDouble(), 1e-9);
-        assertFalse(abcThisWeek.has("cagrPct"));
 
         assertEquals(3, breakouts.get("schemaVersion").asInt());
         assertEquals(FixtureDatasetSupport.GENERATED_AT, breakouts.get("generatedAt").asText());
@@ -146,7 +144,6 @@ class FixturePipelineEndToEndTest {
         assertEquals("2026-12-11", earlierXyzFlat.get("exitDate").asText());
         assertEquals(160.0, earlierXyzFlat.get("exitPrice").asDouble(), 1e-9);
         assertTrue(earlierXyzFlat.get("returnPct").asDouble() > 0);
-        assertFalse(earlierXyzFlat.has("cagrPct"));
         JsonNode abcFlat = findFlatBreakoutByEventId(flat, "stock:100:2026-10-02:2026-12-11");
         assertNotNull(abcFlat);
         assertEquals("OPEN", abcFlat.get("status").asText());
@@ -197,7 +194,6 @@ class FixturePipelineEndToEndTest {
         assertEquals(103.0, abcDetailEvent.get("exitPrice").asDouble(), 1e-9);
         assertEquals(0, abcDetailEvent.get("holdWeeks").asInt());
         assertEquals(0.0, abcDetailEvent.get("returnPct").asDouble(), 1e-9);
-        assertFalse(abcDetailEvent.has("cagrPct"));
         assertEquals("2026-09-30", abcDetailEvent.get("fundamentalsQuarter").asText());
 
         assertEquals(List.of("date", "price", "ema50", "momentumScore"),

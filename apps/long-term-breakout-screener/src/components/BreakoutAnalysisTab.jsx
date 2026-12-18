@@ -6,7 +6,6 @@ import {
   filterBreakouts,
   findStockForBreakout,
   getDistinctBreakoutYears,
-  getMaxWeeksToBreak,
   summarizeBreakouts,
 } from '../utils/breakoutFilters.js';
 import {
@@ -57,6 +56,7 @@ export default function BreakoutAnalysisTab({
   summary,
   dataClient,
   priceScaleMode = 'log',
+  sharedFilters,
 }) {
   const events = useMemo(
     () => (Array.isArray(breakouts) ? breakouts : []),
@@ -67,9 +67,15 @@ export default function BreakoutAnalysisTab({
     [summary],
   );
   const years = useMemo(() => getDistinctBreakoutYears(events), [events]);
-  const maxWeeks = useMemo(() => getMaxWeeksToBreak(events), [events]);
   const [filters, setFilters] = useState(() => createDefaultFilters());
-  const filtered = useMemo(() => filterBreakouts(events, filters), [events, filters]);
+  const activeFilters = useMemo(
+    () => ({ ...sharedFilters, ...filters }),
+    [sharedFilters, filters],
+  );
+  const filtered = useMemo(
+    () => filterBreakouts(events, activeFilters),
+    [events, activeFilters],
+  );
   const stats = useMemo(() => summarizeBreakouts(filtered), [filtered]);
 
   const columns = useMemo(() => [
@@ -77,12 +83,27 @@ export default function BreakoutAnalysisTab({
       key: 'companyName',
       header: 'Company',
       accessor: (row) => row.companyName || row.companyCode,
-      render: (row) => (
-        <div className="ltb-company-cell">
-          <span className="ltb-company-name">{row.companyName || row.companyCode}</span>
-          <span className="ltb-muted ltb-company-code">{row.companyCode}</span>
-        </div>
-      ),
+      render: (row) => {
+        const screenerCompanyLink = findStockForBreakout(row, stockLookup)?.screenerCompanyLink
+          || row.screenerCompanyLink;
+        return (
+          <div className="ltb-company-cell">
+            {screenerCompanyLink ? (
+              <a
+                className="ltb-company-link"
+                href={screenerCompanyLink}
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                {row.companyName || row.companyCode}
+              </a>
+            ) : (
+              <span className="ltb-company-name">{row.companyName || row.companyCode}</span>
+            )}
+            <span className="ltb-muted ltb-company-code">{row.companyCode}</span>
+          </div>
+        );
+      },
     },
     {
       key: 'breakoutDate',
@@ -151,7 +172,7 @@ export default function BreakoutAnalysisTab({
       align: 'right',
       render: (row) => valueCell(row.returnPct, (value) => formatSignedPercent(value)),
     },
-  ], []);
+  ], [stockLookup]);
 
   return (
     <section className="ltb-tab-panel ltb-analysis" aria-label="Breakout analysis">
@@ -165,7 +186,6 @@ export default function BreakoutAnalysisTab({
         years={years}
         filters={filters}
         onChange={setFilters}
-        maxWeeks={maxWeeks}
       />
 
       <ResultsSummary stats={stats} />
@@ -189,9 +209,11 @@ export default function BreakoutAnalysisTab({
                 summaryStock={summaryStock || {
                   companyName: row.companyName,
                   companyCode: row.companyCode,
+                  screenerCompanyLink: row.screenerCompanyLink,
                 }}
                 thisWeekEvents={summaryStock?.thisWeekBreakouts}
                 priceScaleMode={priceScaleMode}
+                sharedFilters={activeFilters}
               />
             );
           }}

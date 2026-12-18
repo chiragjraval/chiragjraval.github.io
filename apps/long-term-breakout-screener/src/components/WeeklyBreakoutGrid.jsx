@@ -56,6 +56,7 @@ export default function WeeklyBreakoutGrid({
   dataClient,
   emptyMessage,
   priceScaleMode = 'log',
+  sharedFilters,
 }) {
   const columns = useMemo(() => [
     {
@@ -190,6 +191,7 @@ export default function WeeklyBreakoutGrid({
           summaryStock={row.stock}
           thisWeekEvents={row.allEvents}
           priceScaleMode={priceScaleMode}
+          sharedFilters={sharedFilters}
         />
       )}
       defaultSort={{ key: 'weeksToBreak', direction: 'desc' }}

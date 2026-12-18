@@ -1,7 +1,7 @@
 import React, { useId, useMemo, useState } from 'react';
-import { FilterPills } from '@common-screener';
 import {
   buildWeekRows,
+  filterBreakouts,
   getEarlierWeeks,
   getRecentWeeks,
   groupBreakoutsByWeek,
@@ -14,10 +14,10 @@ export default function ThisWeekTab({
   breakouts = [],
   dataClient,
   priceScaleMode = 'log',
+  sharedFilters,
 }) {
   const idPrefix = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const [selectedWeek, setSelectedWeek] = useState('');
-  const [selectedFilters, setSelectedFilters] = useState(['long-term']);
 
   const stocks = useMemo(
     () => (Array.isArray(summary?.stocks) ? summary.stocks : []),
@@ -31,12 +31,16 @@ export default function ThisWeekTab({
     () => (Array.isArray(breakouts) ? breakouts : []),
     [breakouts],
   );
+  const filteredBreakoutEvents = useMemo(
+    () => filterBreakouts(breakoutEvents, sharedFilters),
+    [breakoutEvents, sharedFilters],
+  );
   const recentWeeks = useMemo(() => getRecentWeeks(weeklyDates, 12), [weeklyDates]);
   const recentWeeksNewestFirst = useMemo(() => [...recentWeeks].reverse(), [recentWeeks]);
   const earlierWeeks = useMemo(() => getEarlierWeeks(weeklyDates, 12), [weeklyDates]);
   const groupedByWeek = useMemo(
-    () => groupBreakoutsByWeek(breakoutEvents),
-    [breakoutEvents],
+    () => groupBreakoutsByWeek(filteredBreakoutEvents),
+    [filteredBreakoutEvents],
   );
 
   const latestWeek = recentWeeks.length > 0
@@ -46,36 +50,18 @@ export default function ThisWeekTab({
     ? selectedWeek
     : latestWeek;
   const weekEvents = groupedByWeek[activeWeek] || [];
-  const athFilter = selectedFilters.includes('ath')
-    ? 'ath'
-    : (selectedFilters.includes('non-ath') ? 'non-ath' : 'all');
-  const termFilter = selectedFilters.includes('long-term')
-    ? 'long-term'
-    : (selectedFilters.includes('short-term') ? 'short-term' : 'all');
-
-  function handleFilterChange(nextFilters) {
-    setSelectedFilters((previousFilters) => {
-      const added = nextFilters.find((value) => !previousFilters.includes(value));
-      if (added === 'ath' || added === 'non-ath') {
-        return [added, ...nextFilters.filter((value) => value !== 'ath' && value !== 'non-ath')];
-      }
-      if (added === 'long-term' || added === 'short-term') {
-        return [
-          added,
-          ...nextFilters.filter((value) => value !== 'long-term' && value !== 'short-term'),
-        ];
-      }
-      return nextFilters;
-    });
-  }
+  const allWeekEvents = useMemo(
+    () => groupBreakoutsByWeek(breakoutEvents)[activeWeek] || [],
+    [breakoutEvents, activeWeek],
+  );
 
   const rows = useMemo(
-    () => buildWeekRows(stocks, breakoutEvents, {
+    () => buildWeekRows(stocks, filteredBreakoutEvents, {
       week: activeWeek,
-      termFilter,
-      athFilter,
+      termFilter: 'all',
+      athFilter: 'all',
     }),
-    [stocks, breakoutEvents, activeWeek, termFilter, athFilter],
+    [stocks, filteredBreakoutEvents, activeWeek],
   );
 
   const stocksWithBreakoutsInWeek = useMemo(() => {
@@ -92,23 +78,11 @@ export default function ThisWeekTab({
   const skippedCount = summary?.dataQuality?.skippedStocks?.length || 0;
   const missingFundamentals = summary?.dataQuality?.stocksWithMissingFundamentals || 0;
   const totalStocks = Number.isFinite(summary?.totalStocks) ? summary.totalStocks : stocks.length;
-  const filterLabels = {
-    ath: 'ATH',
-    'non-ath': 'Non-ATH',
-    'long-term': 'Long-Term',
-    'short-term': 'Short-Term',
-  };
-
   let emptyMessage = 'No stocks matched the current filters for this week.';
   if (weekEvents.length === 0) {
-    emptyMessage = `No stock breakouts in the week of ${formatDate(activeWeek)}.`;
-  } else if (selectedFilters.length > 0) {
-    const activeLabels = selectedFilters
-      .map((filter) => filterLabels[filter])
-      .filter(Boolean);
-    if (activeLabels.length > 0) {
-      emptyMessage = `No breakouts matched the selected filters (${activeLabels.join(' + ')}) for this week.`;
-    }
+    emptyMessage = allWeekEvents.length > 0
+      ? `No breakouts matched the shared filters for the week of ${formatDate(activeWeek)}.`
+      : `No stock breakouts in the week of ${formatDate(activeWeek)}.`;
   }
 
   const earlierSelectValue = recentWeeks.includes(activeWeek) ? '' : activeWeek;
@@ -173,24 +147,6 @@ export default function ThisWeekTab({
         </div>
       </div>
 
-      <div className="ltb-toolbar">
-        <div className="ltb-filter-group">
-          <span className="ltb-filter-label">Breakout filters</span>
-          <FilterPills
-            options={[
-              { value: 'ath', label: 'ATH' },
-              { value: 'non-ath', label: 'Non-ATH' },
-              { value: 'long-term', label: 'Long-Term' },
-              { value: 'short-term', label: 'Short-Term' },
-            ]}
-            selected={selectedFilters}
-            onChange={handleFilterChange}
-            allLabel="All"
-            ariaLabel="Breakout filters"
-          />
-        </div>
-      </div>
-
       <p className="ltb-result-line">
         Showing <strong>{formatInteger(rows.length)}</strong>{' '}
         {rows.length === 1 ? 'stock' : 'stocks'} of{' '}
@@ -203,6 +159,7 @@ export default function ThisWeekTab({
         rows={rows}
         dataClient={dataClient}
         priceScaleMode={priceScaleMode}
+        sharedFilters={sharedFilters}
         emptyMessage={emptyMessage}
       />
 

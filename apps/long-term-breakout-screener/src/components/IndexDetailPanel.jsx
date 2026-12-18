@@ -12,6 +12,7 @@ import {
   buildBreakoutMatches,
   buildChartData,
 } from '../utils/detailData.js';
+import { filterBreakouts } from '../utils/breakoutFilters.js';
 import {
   formatDate,
   formatPrice,
@@ -239,12 +240,20 @@ export default function IndexDetailPanel({
   detail,
   summaryIndex,
   priceScaleMode = 'log',
+  sharedFilters,
 }) {
   const chartData = useMemo(() => buildChartData(detail), [detail]);
+  const visibleBreakouts = useMemo(
+    () => (sharedFilters
+      ? filterBreakouts(chartData.breakouts, sharedFilters)
+      : chartData.breakouts),
+    [chartData.breakouts, sharedFilters],
+  );
   const entity = detail?.entity || summaryIndex || {};
   const latestRow = chartData.weekly[chartData.weekly.length - 1] || null;
   const name = entity.name || summaryIndex?.name || entity.indexId || 'Index';
   const indexId = entity.indexId || summaryIndex?.indexId || '';
+  const screenerLink = entity.screenerCompanyLink || summaryIndex?.screenerCompanyLink || null;
   const columns = useMemo(() => indexBreakoutColumns(), []);
 
   return (
@@ -259,6 +268,16 @@ export default function IndexDetailPanel({
             Index price and momentum history with peak breakout markers and EMA 50W trail exits.
             Fundamentals and volume are not shown for indices.
           </p>
+          {screenerLink && (
+            <a
+              className="ltb-company-link"
+              href={screenerLink}
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              View on Screener.in
+            </a>
+          )}
         </div>
         <div className="ltb-detail-stats">
           <span className="ltb-chip">
@@ -289,7 +308,7 @@ export default function IndexDetailPanel({
               activeDate={activeDate}
               weekly={chartData.weekly}
               weeklyDates={chartData.weeklyDates}
-              breakouts={chartData.breakouts}
+              breakouts={visibleBreakouts}
             />
           )}
           className="ltb-synced-charts"
@@ -304,6 +323,7 @@ export default function IndexDetailPanel({
           <IndexPriceMomentumChart
             detail={detail}
             weekly={chartData.weekly}
+            breakouts={visibleBreakouts}
             priceScaleMode={priceScaleMode}
           />
         </SyncedChartGroup>
@@ -313,7 +333,7 @@ export default function IndexDetailPanel({
         <p className="ltb-subheading">Past breakout summary</p>
         <ExpandableGrid
           columns={columns}
-          rows={chartData.breakouts}
+          rows={visibleBreakouts}
           getRowId={(row, index) => row.eventId || index}
           defaultSort={{ key: 'breakoutDate', direction: 'desc' }}
           ariaLabel={`${name} past breakouts`}
@@ -329,6 +349,7 @@ export function IndexDetailLoader({
   dataClient,
   summaryIndex,
   priceScaleMode = 'log',
+  sharedFilters,
 }) {
   const cached = detailFile ? dataClient?.peekDetail?.(detailFile) : null;
   const [state, setState] = useState(() => (
@@ -385,6 +406,7 @@ export function IndexDetailLoader({
       detail={state.detail}
       summaryIndex={summaryIndex}
       priceScaleMode={priceScaleMode}
+      sharedFilters={sharedFilters}
     />
   );
 }

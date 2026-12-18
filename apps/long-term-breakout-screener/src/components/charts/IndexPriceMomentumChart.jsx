@@ -34,12 +34,22 @@ function indexPriceTickFormatter(value) {
 export default function IndexPriceMomentumChart({
   detail,
   weekly: weeklyProp,
+  breakouts: breakoutsProp,
   priceScaleMode = 'log',
 }) {
   const weekly = useMemo(() => weeklyProp || parseWeekly(detail), [weeklyProp, detail]);
   const weeklyDates = useMemo(() => weekly.map((row) => row.date).filter(Boolean), [weekly]);
-  const peaks = Array.isArray(detail?.peaks) ? detail.peaks : [];
-  const breakouts = Array.isArray(detail?.breakouts) ? detail.breakouts : [];
+  const breakouts = Array.isArray(breakoutsProp)
+    ? breakoutsProp
+    : (Array.isArray(detail?.breakouts) ? detail.breakouts : []);
+  const breakoutPeakKeys = new Set(
+    breakouts.map((event) => `${event?.peakDate || ''}|${event?.breakoutDate || ''}`),
+  );
+  const peaks = (Array.isArray(detail?.peaks) ? detail.peaks : [])
+    .filter((peak) => (
+      peak?.status !== 'BROKEN'
+      || breakoutPeakKeys.has(`${peak?.peakDate || ''}|${peak?.breakoutDate || ''}`)
+    ));
   const entity = detail?.entity || {};
   const asOfWeek = detail?.asOfWeek || weeklyDates[weeklyDates.length - 1] || null;
 

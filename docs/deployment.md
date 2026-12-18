@@ -58,7 +58,7 @@ is the dedicated workflow for the app and dataset:
 - Manual dispatch supports `publish` (production data scrape and deployment)
   and `publish_site` (build and deploy the app only). Push-triggered site
   deployment and scheduled collection require `PAGES_DEPLOYMENT_ENABLED=true`.
-- The workflow is scheduled Saturday 09:00 IST (`30 3 * * 6` UTC) and uses the
+- The workflow is scheduled Friday 21:00 IST (`30 15 * * 5` UTC) and uses the
   same live/confirm-prod safety gates as the other data workflows.
 
 [`nhb-residex.yml`](../.github/workflows/nhb-residex.yml) collects and

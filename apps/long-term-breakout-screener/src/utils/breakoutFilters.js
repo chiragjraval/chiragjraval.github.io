@@ -13,10 +13,6 @@ export function createDefaultFilters(overrides = {}) {
   const { dateRange, ...rest } = overrides || {};
   return {
     years: [],
-    minWeeks: 50,
-    minFundamentals: 0,
-    minMomentum: 0,
-    athFilter: 'all',
     ...rest,
     dateRange: {
       start: '',
@@ -27,6 +23,213 @@ export function createDefaultFilters(overrides = {}) {
 }
 
 export const DEFAULT_FILTERS = createDefaultFilters();
+
+export const SHARED_FILTERS_STORAGE_KEY = 'fdl.ltb.sharedFilters';
+
+export const SHARED_FILTER_DEFAULTS = Object.freeze({
+  athFilter: 'ath',
+  termFilter: 'long-term',
+  minWeeks: 50,
+  minMomentum: 0,
+  minFundamentals: 0,
+});
+
+const ATH_FILTER_VALUES = new Set(['all', 'ath', 'non-ath']);
+const TERM_FILTER_VALUES = new Set(['all', 'long-term', 'short-term']);
+
+function clampThreshold(value, fallback = 0) {
+  if (!isFiniteNumber(value)) {
+    return fallback;
+  }
+  return Math.min(100, Math.max(0, Math.round(value)));
+}
+
+export function normalizeSharedFilters(filters = {}) {
+  const source = filters && typeof filters === 'object' ? filters : {};
+  const athFilter = ATH_FILTER_VALUES.has(source.athFilter)
+    ? source.athFilter
+    : SHARED_FILTER_DEFAULTS.athFilter;
+
+  let termFilter;
+  if (TERM_FILTER_VALUES.has(source.termFilter)) {
+    termFilter = source.termFilter;
+  } else if (isFiniteNumber(source.minWeeks)) {
+    termFilter = source.minWeeks >= 50 ? 'long-term' : 'short-term';
+  } else {
+    termFilter = SHARED_FILTER_DEFAULTS.termFilter;
+  }
+
+  let minWeeks = isFiniteNumber(source.minWeeks)
+    ? Math.max(1, Math.round(source.minWeeks))
+    : SHARED_FILTER_DEFAULTS.minWeeks;
+  if (termFilter === 'all') {
+    minWeeks = 1;
+  } else if (termFilter === 'long-term') {
+    minWeeks = Math.max(50, minWeeks);
+  } else if (termFilter === 'short-term') {
+    minWeeks = Math.min(49, Math.max(1, minWeeks));
+  }
+
+  return {
+    athFilter,
+    termFilter,
+    minWeeks,
+    minMomentum: clampThreshold(source.minMomentum),
+    minFundamentals: clampThreshold(source.minFundamentals),
+  };
+}
+
+export function createDefaultSharedFilters(overrides = {}) {
+  return normalizeSharedFilters({
+    ...SHARED_FILTER_DEFAULTS,
+    ...(overrides || {}),
+  });
+}
+
+function defaultStorage() {
+  try {
+    return typeof window !== 'undefined' ? window.localStorage : null;
+  } catch {
+    return null;
+  }
+}
+
+export function readSharedFilters(storage = defaultStorage()) {
+  if (!storage || typeof storage.getItem !== 'function') {
+    return createDefaultSharedFilters();
+  }
+  try {
+    const raw = storage.getItem(SHARED_FILTERS_STORAGE_KEY);
+    if (!raw) {
+      return createDefaultSharedFilters();
+    }
+    const parsed = JSON.parse(raw);
+    return normalizeSharedFilters(parsed);
+  } catch {
+    return createDefaultSharedFilters();
+  }
+}
+
+export function writeSharedFilters(filters, storage = defaultStorage()) {
+  const normalized = normalizeSharedFilters(filters);
+  if (!storage || typeof storage.setItem !== 'function') {
+    return normalized;
+  }
+  try {
+    storage.setItem(SHARED_FILTERS_STORAGE_KEY, JSON.stringify(normalized));
+  } catch {
+    // Ignore unavailable storage (private mode, blocked storage, etc.).
+  }
+  return normalized;
+}
+
+export function sharedFiltersToTypeSelection(filters) {
+  const normalized = normalizeSharedFilters(filters);
+  const selected = [];
+  if (normalized.athFilter !== 'all') {
+    selected.push(normalized.athFilter);
+  }
+  if (normalized.termFilter !== 'all') {
+    selected.push(normalized.termFilter);
+  }
+  return selected;
+}
+
+export function selectAllSharedFilters(filters = {}) {
+  const normalized = normalizeSharedFilters(filters);
+  return normalizeSharedFilters({
+    ...normalized,
+    athFilter: 'all',
+    termFilter: 'all',
+    minWeeks: 1,
+  });
+}
+
+export function toggleSharedAthFilter(filters = {}, value) {
+  const normalized = normalizeSharedFilters(filters);
+  if (value !== 'ath' && value !== 'non-ath') {
+    return normalized;
+  }
+  const athFilter = normalized.athFilter === value ? 'all' : value;
+  return normalizeSharedFilters({ ...normalized, athFilter });
+}
+
+export function toggleSharedTermFilter(filters = {}, value) {
+  const normalized = normalizeSharedFilters(filters);
+  if (value !== 'long-term' && value !== 'short-term') {
+    return normalized;
+  }
+  if (normalized.termFilter === value) {
+    return normalizeSharedFilters({
+      ...normalized,
+      termFilter: 'all',
+      minWeeks: 1,
+    });
+  }
+  if (value === 'long-term') {
+    return normalizeSharedFilters({
+      ...normalized,
+      termFilter: 'long-term',
+      minWeeks: Math.max(normalized.minWeeks, 50),
+    });
+  }
+  return normalizeSharedFilters({
+    ...normalized,
+    termFilter: 'short-term',
+    minWeeks: normalized.minWeeks >= 50 ? 49 : normalized.minWeeks,
+  });
+}
+
+export function updateSharedMinWeeks(filters = {}, value) {
+  const normalized = normalizeSharedFilters(filters);
+  if (!isFiniteNumber(value)) {
+    return normalized;
+  }
+  const minWeeks = Math.max(1, Math.round(value));
+  return normalizeSharedFilters({
+    ...normalized,
+    minWeeks,
+    termFilter: minWeeks >= 50 ? 'long-term' : 'short-term',
+  });
+}
+
+export function updateSharedMinMomentum(filters = {}, value) {
+  return normalizeSharedFilters({
+    ...normalizeSharedFilters(filters),
+    minMomentum: clampThreshold(value),
+  });
+}
+
+export function updateSharedMinFundamentals(filters = {}, value) {
+  return normalizeSharedFilters({
+    ...normalizeSharedFilters(filters),
+    minFundamentals: clampThreshold(value),
+  });
+}
+
+export function applySharedTypeSelection(filters = {}, nextSelected = []) {
+  const normalized = normalizeSharedFilters(filters);
+  const currentSelected = sharedFiltersToTypeSelection(normalized);
+  const next = Array.isArray(nextSelected) ? nextSelected : [];
+  if (next.length === 0) {
+    return selectAllSharedFilters(normalized);
+  }
+  const added = next.find((value) => !currentSelected.includes(value));
+  if (added === 'ath' || added === 'non-ath') {
+    return toggleSharedAthFilter(normalized, added);
+  }
+  if (added === 'long-term' || added === 'short-term') {
+    return toggleSharedTermFilter(normalized, added);
+  }
+  const removed = currentSelected.find((value) => !next.includes(value));
+  if (removed === 'ath' || removed === 'non-ath') {
+    return toggleSharedAthFilter(normalized, removed);
+  }
+  if (removed === 'long-term' || removed === 'short-term') {
+    return toggleSharedTermFilter(normalized, removed);
+  }
+  return normalized;
+}
 
 export function getBreakoutYear(event) {
   if (isFiniteNumber(event?.breakoutYear)) {
@@ -80,10 +283,11 @@ function passesThreshold(value, minimum) {
 
 export function filterBreakouts(breakouts, filters = {}) {
   const events = Array.isArray(breakouts) ? breakouts : [];
-  const minWeeks = isFiniteNumber(filters.minWeeks) ? filters.minWeeks : 50;
+  const minWeeks = isFiniteNumber(filters.minWeeks) ? filters.minWeeks : 1;
   const minFundamentals = isFiniteNumber(filters.minFundamentals) ? filters.minFundamentals : 0;
   const minMomentum = isFiniteNumber(filters.minMomentum) ? filters.minMomentum : 0;
   const athFilter = filters.athFilter || 'all';
+  const termFilter = filters.termFilter || 'all';
   const range = filters.dateRange || { start: '', end: '' };
   const customRange = isCustomRangeActive(range);
   if (customRange && !isValidCustomRange(range)) {
@@ -99,7 +303,7 @@ export function filterBreakouts(breakouts, filters = {}) {
     if (!event) {
       return false;
     }
-    if (!isFiniteNumber(event.weeksToBreak) || event.weeksToBreak < minWeeks) {
+    if (minWeeks > 1 && (!isFiniteNumber(event.weeksToBreak) || event.weeksToBreak < minWeeks)) {
       return false;
     }
     if (!passesThreshold(event.fundamentalsScore, minFundamentals)) {
@@ -108,10 +312,10 @@ export function filterBreakouts(breakouts, filters = {}) {
     if (!passesThreshold(event.momentumScore, minMomentum)) {
       return false;
     }
-    if (athFilter === 'ath' && event.isAth !== true) {
+    if (!matchesAthFilter(event, athFilter)) {
       return false;
     }
-    if (athFilter === 'non-ath' && event.isAth === true) {
+    if (!matchesTermFilter(event, termFilter)) {
       return false;
     }
 
