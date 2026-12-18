@@ -86,8 +86,9 @@ The Long-Term Breakout Screener reads schema version 2 JSON:
 Stock and index detail rows load on demand through the common data client;
 the summary and breakouts payloads are validated before rendering. Indices are
 shown in their own tab and are excluded from Weekly Breakouts, Analysis, and
-return summaries. The desktop left navigation can be collapsed and restored;
-the price chart scale defaults to logarithmic with a persisted linear toggle.
+return summaries. A shared top-bar Menu control toggles the desktop left
+navigation (persisted in local storage) and opens the mobile drawer; the price
+chart scale defaults to logarithmic with a persisted linear toggle.
 
 Development uses `apps/long-term-breakout-screener/scripts/prepare-local-data.mjs`
 (also run by `npm run predev`) to copy the ignored TEST dataset into

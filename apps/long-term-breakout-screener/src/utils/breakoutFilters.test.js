@@ -434,6 +434,37 @@ test('buildWeekRows selects a week, joins stocks and applies long-term, ATH and 
   assert.deepEqual(nonAth.map((row) => row.stock.companyCode), ['HAL']);
   assert.deepEqual(nonAth[0].events.map((event) => event.eventId), ['s2']);
 
+  const longTermAth = buildWeekRows(stocks, weekBreakouts, {
+    week: '2026-12-11',
+    termFilter: 'long-term',
+    athFilter: 'ath',
+  });
+  assert.deepEqual(longTermAth.map((row) => row.stock.companyCode), ['HAL']);
+  assert.deepEqual(longTermAth[0].events.map((event) => event.eventId), ['l1']);
+
+  const shortTermAth = buildWeekRows(stocks, weekBreakouts, {
+    week: '2026-12-11',
+    termFilter: 'short-term',
+    athFilter: 'ath',
+  });
+  assert.deepEqual(shortTermAth.map((row) => row.stock.companyCode), ['HCLTECH']);
+  assert.deepEqual(shortTermAth[0].events.map((event) => event.eventId), ['s1']);
+
+  const shortTermAll = buildWeekRows(stocks, weekBreakouts, {
+    week: '2026-12-11',
+    termFilter: 'short-term',
+    athFilter: 'all',
+  });
+  assert.deepEqual(shortTermAll.map((row) => row.stock.companyCode), ['HCLTECH', 'HAL']);
+  assert.deepEqual(shortTermAll[1].events.map((event) => event.eventId), ['s2']);
+
+  const impossibleCombo = buildWeekRows(stocks, weekBreakouts, {
+    week: '2026-12-11',
+    termFilter: 'long-term',
+    athFilter: 'non-ath',
+  });
+  assert.deepEqual(impossibleCombo, []);
+
   const searched = buildWeekRows(stocks, weekBreakouts, {
     week: '2026-12-11',
     longTermOnly: false,

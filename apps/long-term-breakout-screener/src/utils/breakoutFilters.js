@@ -301,10 +301,21 @@ function matchesAthFilter(event, athFilter) {
   return true;
 }
 
+function matchesTermFilter(event, termFilter) {
+  if (termFilter === 'long-term') {
+    return event?.isLongTerm === true;
+  }
+  if (termFilter === 'short-term') {
+    return event?.isLongTerm !== true;
+  }
+  return true;
+}
+
 export function buildWeekRows(stocks, breakouts, options = {}) {
   const {
     week = '',
     longTermOnly = true,
+    termFilter = longTermOnly ? 'long-term' : 'all',
     athFilter = 'all',
     search = '',
   } = options;
@@ -342,7 +353,7 @@ export function buildWeekRows(stocks, breakouts, options = {}) {
     }
     const entry = rowsByStock.get(key);
     entry.allEvents.push(event);
-    if (longTermOnly && event.isLongTerm !== true) {
+    if (!matchesTermFilter(event, termFilter)) {
       continue;
     }
     if (!matchesAthFilter(event, athFilter)) {

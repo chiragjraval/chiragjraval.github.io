@@ -17,9 +17,7 @@ export default function ThisWeekTab({
 }) {
   const idPrefix = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const [selectedWeek, setSelectedWeek] = useState('');
-  const [longTermOnly, setLongTermOnly] = useState(true);
-  const [athFilter, setAthFilter] = useState('all');
-  const [search, setSearch] = useState('');
+  const [selectedFilters, setSelectedFilters] = useState(['long-term']);
 
   const stocks = useMemo(
     () => (Array.isArray(summary?.stocks) ? summary.stocks : []),
@@ -34,6 +32,7 @@ export default function ThisWeekTab({
     [breakouts],
   );
   const recentWeeks = useMemo(() => getRecentWeeks(weeklyDates, 12), [weeklyDates]);
+  const recentWeeksNewestFirst = useMemo(() => [...recentWeeks].reverse(), [recentWeeks]);
   const earlierWeeks = useMemo(() => getEarlierWeeks(weeklyDates, 12), [weeklyDates]);
   const groupedByWeek = useMemo(
     () => groupBreakoutsByWeek(breakoutEvents),
@@ -47,15 +46,36 @@ export default function ThisWeekTab({
     ? selectedWeek
     : latestWeek;
   const weekEvents = groupedByWeek[activeWeek] || [];
+  const athFilter = selectedFilters.includes('ath')
+    ? 'ath'
+    : (selectedFilters.includes('non-ath') ? 'non-ath' : 'all');
+  const termFilter = selectedFilters.includes('long-term')
+    ? 'long-term'
+    : (selectedFilters.includes('short-term') ? 'short-term' : 'all');
+
+  function handleFilterChange(nextFilters) {
+    setSelectedFilters((previousFilters) => {
+      const added = nextFilters.find((value) => !previousFilters.includes(value));
+      if (added === 'ath' || added === 'non-ath') {
+        return [added, ...nextFilters.filter((value) => value !== 'ath' && value !== 'non-ath')];
+      }
+      if (added === 'long-term' || added === 'short-term') {
+        return [
+          added,
+          ...nextFilters.filter((value) => value !== 'long-term' && value !== 'short-term'),
+        ];
+      }
+      return nextFilters;
+    });
+  }
 
   const rows = useMemo(
     () => buildWeekRows(stocks, breakoutEvents, {
       week: activeWeek,
-      longTermOnly,
+      termFilter,
       athFilter,
-      search,
     }),
-    [stocks, breakoutEvents, activeWeek, longTermOnly, athFilter, search],
+    [stocks, breakoutEvents, activeWeek, termFilter, athFilter],
   );
 
   const stocksWithBreakoutsInWeek = useMemo(() => {
@@ -72,17 +92,23 @@ export default function ThisWeekTab({
   const skippedCount = summary?.dataQuality?.skippedStocks?.length || 0;
   const missingFundamentals = summary?.dataQuality?.stocksWithMissingFundamentals || 0;
   const totalStocks = Number.isFinite(summary?.totalStocks) ? summary.totalStocks : stocks.length;
-  const hasLongTermInWeek = weekEvents.some((event) => event?.isLongTerm === true);
+  const filterLabels = {
+    ath: 'ATH',
+    'non-ath': 'Non-ATH',
+    'long-term': 'Long-Term',
+    'short-term': 'Short-Term',
+  };
 
   let emptyMessage = 'No stocks matched the current filters for this week.';
   if (weekEvents.length === 0) {
     emptyMessage = `No stock breakouts in the week of ${formatDate(activeWeek)}.`;
-  } else if (longTermOnly && !hasLongTermInWeek) {
-    emptyMessage = 'No long-term breakouts in this week. Turn off “Long-term only” to see all candidate breakouts.';
-  } else if (search.trim()) {
-    emptyMessage = 'No stocks matched the current search.';
-  } else if (athFilter !== 'all') {
-    emptyMessage = `No ${athFilter === 'ath' ? 'ATH' : 'non-ATH'} breakouts matched the current filters for this week.`;
+  } else if (selectedFilters.length > 0) {
+    const activeLabels = selectedFilters
+      .map((filter) => filterLabels[filter])
+      .filter(Boolean);
+    if (activeLabels.length > 0) {
+      emptyMessage = `No breakouts matched the selected filters (${activeLabels.join(' + ')}) for this week.`;
+    }
   }
 
   const earlierSelectValue = recentWeeks.includes(activeWeek) ? '' : activeWeek;
@@ -100,7 +126,7 @@ export default function ThisWeekTab({
             role="group"
             aria-label="Recent weekly breakout dates"
           >
-            {recentWeeks.map((week) => {
+            {recentWeeksNewestFirst.map((week) => {
               const count = (groupedByWeek[week] || []).length;
               const active = week === activeWeek;
               return (
@@ -148,43 +174,19 @@ export default function ThisWeekTab({
       </div>
 
       <div className="ltb-toolbar">
-        <label className="ltb-toggle" htmlFor={`${idPrefix}-longterm`}>
-          <input
-            id={`${idPrefix}-longterm`}
-            type="checkbox"
-            checked={longTermOnly}
-            onChange={(event) => setLongTermOnly(event.target.checked)}
-          />
-          <span className="ltb-toggle-text">
-            <strong>Long-term only</strong>
-            <span>At least 50 weeks from peak to breakout</span>
-          </span>
-        </label>
-
         <div className="ltb-filter-group">
-          <span className="ltb-filter-label">ATH filter</span>
+          <span className="ltb-filter-label">Breakout filters</span>
           <FilterPills
             options={[
               { value: 'ath', label: 'ATH' },
               { value: 'non-ath', label: 'Non-ATH' },
+              { value: 'long-term', label: 'Long-Term' },
+              { value: 'short-term', label: 'Short-Term' },
             ]}
-            selected={athFilter === 'all' ? [] : [athFilter]}
-            onChange={(values) => setAthFilter(values[0] || 'all')}
+            selected={selectedFilters}
+            onChange={handleFilterChange}
             allLabel="All"
-            singleSelect
-            ariaLabel="ATH breakout filter"
-          />
-        </div>
-
-        <div className="fdl-field ltb-search-field">
-          <label htmlFor={`${idPrefix}-search`}>Search company</label>
-          <input
-            id={`${idPrefix}-search`}
-            type="search"
-            className="fdl-input"
-            value={search}
-            placeholder="Company name or code"
-            onChange={(event) => setSearch(event.target.value)}
+            ariaLabel="Breakout filters"
           />
         </div>
       </div>
