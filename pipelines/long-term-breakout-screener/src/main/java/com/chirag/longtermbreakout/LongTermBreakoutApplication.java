@@ -15,11 +15,13 @@ import com.chirag.longtermbreakout.service.StockDataCollector;
 import com.chirag.longtermbreakout.service.UniverseCollector;
 import com.chirag.screener.common.http.HttpClientUtil;
 import com.chirag.screener.common.http.HttpTransport;
+import com.chirag.screener.common.util.WeekDates;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.time.Clock;
 import java.time.Instant;
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -97,6 +99,14 @@ public final class LongTermBreakoutApplication {
             DatasetAssembler assembler = new DatasetAssembler();
             DatasetAssembler.AssembledDataset dataset = assembler.assemble(
                     indicesConfig, indices, stocks, dataQuality, runAt);
+            LocalDate expectedCutoff = WeekDates.completedWeekCutoff(runAt);
+            if (dataset.summary().asOfWeek().isBefore(expectedCutoff)) {
+                LOGGER.warn(
+                        "Weekly source data is stale: asOfWeek={} is before the latest completed week cutoff={}. "
+                                + "The run will publish data through the last available weekly point.",
+                        dataset.summary().asOfWeek(),
+                        expectedCutoff);
+            }
             new DatasetValidator().validate(dataset);
             new LtbJsonOutputService().write(config.getOutputDirectory(), dataset);
 

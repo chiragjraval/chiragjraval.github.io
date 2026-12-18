@@ -27,4 +27,5 @@ available until the repository rename and approved Pages cutover.
 The Long-Term Breakout Screener and NHB Residex implementations are examples
 of this separation: a Java pipeline writes static JSON, a React/Vite app reads
 it, and a scoped workflow publishes only the app and production data paths.
-The scheduled data workflows run Friday 21:00 IST (`30 15 * * 5` UTC).
+The Long-Term Breakout Screener runs Saturday 09:00 IST (`30 3 * * 6` UTC).
+The NHB Residex workflow runs Friday 21:00 IST (`30 15 * * 5` UTC).
