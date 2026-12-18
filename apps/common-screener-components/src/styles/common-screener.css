@@ -590,13 +590,13 @@
   margin: 0;
 }
 
-/* Chart date-range zoom */
+/* Chart date-range zoom (rendered above chart panes) */
 .fdl-chart-range {
-  border-top: 1px solid var(--fdl-color-border, #d7e2ec);
+  border-bottom: 1px solid var(--fdl-color-border, #d7e2ec);
   display: grid;
   gap: 0.35rem;
-  margin-top: 0.35rem;
-  padding-top: 0.65rem;
+  margin-bottom: 0.35rem;
+  padding-bottom: 0.65rem;
 }
 
 .fdl-chart-range-head {

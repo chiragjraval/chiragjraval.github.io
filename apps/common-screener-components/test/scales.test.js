@@ -3,7 +3,9 @@ import assert from 'node:assert/strict';
 import {
   paddedExtent,
   linearScale,
+  logScale,
   niceTicks,
+  logTicks,
   toTimestamp,
   createTimeScale,
   sortUniqueDates,
@@ -55,6 +57,67 @@ test('niceTicks returns readable ticks inside the domain', () => {
   assert.ok(ticks.every((tick) => tick >= -3.2 && tick <= 7.8));
   assert.deepEqual(niceTicks(NaN, 10), [0, 1]);
   assert.deepEqual(niceTicks(5, 5), [5, 5]);
+});
+
+test('logScale maps positive values logarithmically, inverts and clamps', () => {
+  const scale = logScale([1, 1000], [0, 300]);
+  assert.equal(scale.isLog, true);
+  assert.equal(scale(1), 0);
+  assert.ok(Math.abs(scale(10) - 100) < 1e-9);
+  assert.ok(Math.abs(scale(100) - 200) < 1e-9);
+  assert.equal(scale(1000), 300);
+  assert.ok(Math.abs(scale.invert(100) - 10) < 1e-9);
+  assert.ok(Math.abs(scale.invert(200) - 100) < 1e-9);
+
+  const clamped = logScale([1, 100], [0, 100], { clamp: true });
+  assert.equal(clamped(0.1), 0);
+  assert.equal(clamped(1000), 100);
+
+  const wide = logScale([1, 1e6], [0, 100]);
+  assert.ok(Math.abs(wide(1000) - 50) < 1e-9);
+
+  const narrow = logScale([100, 110], [0, 100]);
+  assert.ok(narrow(100) < narrow(105));
+  assert.ok(narrow(105) < narrow(110));
+});
+
+test('logScale falls back safely to linear for invalid domains', () => {
+  const nonPositive = logScale([0, 10], [0, 100]);
+  assert.equal(nonPositive.isLog, false);
+  assert.equal(nonPositive(5), 50);
+  assert.equal(nonPositive.invert(50), 5);
+
+  const negative = logScale([-10, 10], [0, 100]);
+  assert.equal(negative.isLog, false);
+  assert.equal(negative(0), 50);
+
+  const equal = logScale([10, 10], [0, 100]);
+  assert.equal(equal.isLog, false);
+  assert.equal(equal(10), 50);
+
+  const missing = logScale(null, [0, 100]);
+  assert.equal(missing.isLog, false);
+});
+
+test('logTicks returns ordered 1/2/5 ticks inside positive domains', () => {
+  const ticks = logTicks(10, 1000, 5);
+  assert.deepEqual(ticks, [10, 20, 50, 100, 200, 500, 1000]);
+  assert.deepEqual(ticks, [...ticks].sort((a, b) => a - b));
+
+  const narrow = logTicks(100, 110, 5);
+  assert.ok(narrow.length >= 2);
+  assert.ok(narrow.every((tick) => tick >= 100 && tick <= 110));
+  assert.deepEqual(narrow, [...narrow].sort((a, b) => a - b));
+
+  const large = logTicks(0.01, 10000, 5);
+  assert.ok(large.length >= 2);
+  assert.ok(large.every((tick) => tick >= 0.01 && tick <= 10000));
+  assert.equal(large[0], 0.01);
+  assert.equal(large[large.length - 1], 10000);
+
+  assert.deepEqual(logTicks(0, 100, 5), niceTicks(0, 100, 5));
+  assert.deepEqual(logTicks(-5, 10, 5), niceTicks(-5, 10, 5));
+  assert.deepEqual(logTicks(10, 10, 5), niceTicks(10, 10, 5));
 });
 
 test('date scales parse ISO dates in UTC and map ratios', () => {

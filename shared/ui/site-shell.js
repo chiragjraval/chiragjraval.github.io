@@ -20,6 +20,10 @@ const shellStyles = `
     min-height: 100vh;
   }
 
+  .layout.is-sidebar-collapsed {
+    grid-template-columns: 0 minmax(0, 1fr);
+  }
+
   .sidebar {
     background: var(--fdl-color-surface, #fff);
     border-right: 1px solid var(--fdl-color-border, #d7e2ec);
@@ -53,6 +57,64 @@ const shellStyles = `
     justify-content: center;
     letter-spacing: 0.02em;
     width: 1.75rem;
+  }
+
+  .sidebar-head {
+    align-items: center;
+    display: flex;
+    gap: 0.35rem;
+    justify-content: space-between;
+    margin: 0 0 1.25rem;
+  }
+
+  .sidebar-head .brand {
+    margin: 0;
+    min-width: 0;
+  }
+
+  .sidebar-toggle,
+  .sidebar-restore {
+    align-items: center;
+    background: var(--fdl-color-surface, #fff);
+    border: 1px solid var(--fdl-color-border, #d7e2ec);
+    border-radius: 0.4rem;
+    color: var(--fdl-color-text, #17324d);
+    cursor: pointer;
+    display: inline-flex;
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 600;
+    gap: 0.25rem;
+    min-height: 2rem;
+    padding: 0.3rem 0.55rem;
+    white-space: nowrap;
+  }
+
+  .sidebar-toggle:hover,
+  .sidebar-restore:hover {
+    background: var(--fdl-color-canvas, #f3f7fb);
+    border-color: var(--fdl-color-brand, #145da0);
+  }
+
+  .sidebar-toggle {
+    flex: 0 0 auto;
+  }
+
+  .sidebar-restore {
+    display: none;
+    margin-bottom: 0.75rem;
+  }
+
+  .layout.is-sidebar-collapsed .sidebar {
+    border-right: 0;
+    overflow: hidden;
+    padding-left: 0;
+    padding-right: 0;
+    visibility: hidden;
+  }
+
+  .layout.is-sidebar-collapsed .sidebar-restore {
+    display: inline-flex;
   }
 
   .nav-label {
@@ -113,6 +175,11 @@ const shellStyles = `
   @media (max-width: 760px) {
     .layout {
       display: block;
+    }
+
+    .sidebar-toggle,
+    .sidebar-restore {
+      display: none !important;
     }
 
     .mobile-header {
@@ -180,6 +247,17 @@ const shellStyles = `
       visibility: visible;
     }
 
+    .layout.is-sidebar-collapsed .sidebar {
+      border-right: 1px solid var(--fdl-color-border, #d7e2ec);
+      overflow-y: auto;
+      padding: 1rem 0.75rem;
+    }
+
+    .layout.is-sidebar-collapsed .sidebar.is-open {
+      transform: translateX(0);
+      visibility: visible;
+    }
+
     .backdrop {
       background: #10243b66;
       border: 0;
@@ -216,6 +294,24 @@ function normalizePath(path) {
   }
 
   return `/${path.replace(/^\/+|\/+$/g, "")}/`;
+}
+
+const SIDEBAR_COLLAPSED_KEY = "fdl.sidebar.collapsed";
+
+function readSidebarCollapsed() {
+  try {
+    return window.localStorage.getItem(SIDEBAR_COLLAPSED_KEY) === "true";
+  } catch {
+    return false;
+  }
+}
+
+function writeSidebarCollapsed(collapsed) {
+  try {
+    window.localStorage.setItem(SIDEBAR_COLLAPSED_KEY, String(Boolean(collapsed)));
+  } catch {
+    // Ignore unavailable storage (private mode, blocked storage, etc.).
+  }
 }
 
 class FdlSiteShell extends HTMLElement {
@@ -279,6 +375,19 @@ class FdlSiteShell extends HTMLElement {
     brandName.textContent = siteConfig.name;
     brand.append(mark, brandName);
 
+    const hideButton = document.createElement("button");
+    hideButton.className = "sidebar-toggle";
+    hideButton.type = "button";
+    hideButton.textContent = "Hide";
+    hideButton.title = "Hide navigation";
+    hideButton.setAttribute("aria-label", "Hide navigation");
+    hideButton.setAttribute("aria-expanded", "true");
+    hideButton.setAttribute("aria-controls", "site-navigation");
+
+    const sidebarHead = document.createElement("div");
+    sidebarHead.className = "sidebar-head";
+    sidebarHead.append(brand, hideButton);
+
     const navLabel = document.createElement("p");
     navLabel.className = "nav-label";
     navLabel.textContent = "Workspace";
@@ -302,7 +411,7 @@ class FdlSiteShell extends HTMLElement {
       nav.append(link);
     }
 
-    sidebar.append(brand, navLabel, nav);
+    sidebar.append(sidebarHead, navLabel, nav);
 
     const backdrop = document.createElement("button");
     backdrop.className = "backdrop";
@@ -313,8 +422,15 @@ class FdlSiteShell extends HTMLElement {
 
     const content = document.createElement("main");
     content.className = "content";
+    const restoreButton = document.createElement("button");
+    restoreButton.className = "sidebar-restore";
+    restoreButton.type = "button";
+    restoreButton.textContent = "Show navigation";
+    restoreButton.title = "Show navigation";
+    restoreButton.setAttribute("aria-controls", "site-navigation");
+    restoreButton.setAttribute("aria-expanded", "false");
     const slot = document.createElement("slot");
-    content.append(slot);
+    content.append(restoreButton, slot);
 
     layout.append(mobileHeader, sidebar, backdrop, content);
     this.shadowRoot.append(style, layout);
@@ -326,11 +442,40 @@ class FdlSiteShell extends HTMLElement {
         this.openMenu();
       }
     });
+    hideButton.addEventListener("click", () => this.collapseSidebar());
+    restoreButton.addEventListener("click", () => this.expandSidebar());
 
     this.shadowRoot.addEventListener("keydown", this.handleKeyDown);
+    this.layout = layout;
     this.menuButton = menuButton;
     this.sidebar = sidebar;
     this.backdrop = backdrop;
+    this.hideButton = hideButton;
+    this.restoreButton = restoreButton;
+    this.setSidebarCollapsed(readSidebarCollapsed(), { persist: false });
+  }
+
+  setSidebarCollapsed(collapsed, options = {}) {
+    const next = Boolean(collapsed);
+    const { persist = true } = options;
+    this.sidebarCollapsed = next;
+    this.layout?.classList.toggle("is-sidebar-collapsed", next);
+    this.hideButton?.setAttribute("aria-expanded", String(!next));
+    this.restoreButton?.setAttribute("aria-expanded", String(!next));
+    if (persist) {
+      writeSidebarCollapsed(next);
+    }
+  }
+
+  collapseSidebar() {
+    this.closeMenu();
+    this.setSidebarCollapsed(true);
+    this.restoreButton?.focus();
+  }
+
+  expandSidebar() {
+    this.setSidebarCollapsed(false);
+    this.hideButton?.focus();
   }
 
   handleKeyDown(event) {

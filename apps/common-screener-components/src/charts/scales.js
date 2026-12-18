@@ -63,6 +63,105 @@ export function linearScale(domain, range, options = {}) {
   return scale;
 }
 
+export function logScale(domain, range, options = {}) {
+  const [d0, d1] = domain || [];
+  const [r0, r1] = range || [];
+  const hasPositiveDomain =
+    Number.isFinite(d0) &&
+    Number.isFinite(d1) &&
+    d0 > 0 &&
+    d1 > 0 &&
+    d1 !== d0;
+
+  if (!hasPositiveDomain) {
+    const fallback = linearScale(domain, range, options);
+    fallback.isLog = false;
+    return fallback;
+  }
+
+  const inner = linearScale([Math.log10(d0), Math.log10(d1)], [r0, r1], options);
+  const safeR0 = Number.isFinite(r0) ? r0 : 0;
+  const safeR1 = Number.isFinite(r1) ? r1 : 1;
+
+  function scale(value) {
+    if (!Number.isFinite(value) || value <= 0) {
+      return (safeR0 + safeR1) / 2;
+    }
+    return inner(Math.log10(value));
+  }
+
+  scale.invert = (pixel) => {
+    const logValue = inner.invert(pixel);
+    if (!Number.isFinite(logValue)) {
+      return d0;
+    }
+    return 10 ** logValue;
+  };
+  scale.domain = [d0, d1];
+  scale.range = inner.range;
+  scale.isLog = true;
+  return scale;
+}
+
+export function logTicks(min, max, count = 5) {
+  if (
+    !Number.isFinite(min) ||
+    !Number.isFinite(max) ||
+    min <= 0 ||
+    max <= 0 ||
+    max <= min
+  ) {
+    return niceTicks(min, max, count);
+  }
+
+  const safeCount = Math.max(2, Math.floor(count));
+  const startExp = Math.floor(Math.log10(min));
+  const endExp = Math.ceil(Math.log10(max));
+  const candidates = [];
+  for (let exp = startExp; exp <= endExp; exp += 1) {
+    for (const multiplier of [1, 2, 5]) {
+      const value = Number((multiplier * 10 ** exp).toPrecision(12));
+      if (
+        value >= min - 1e-9 &&
+        value <= max + 1e-9 &&
+        !candidates.includes(value)
+      ) {
+        candidates.push(value);
+      }
+    }
+  }
+  candidates.sort((a, b) => a - b);
+
+  if (candidates.length >= 2) {
+    const maxTicks = Math.max(safeCount * 2, 8);
+    if (candidates.length <= maxTicks) {
+      return candidates;
+    }
+    const stride = Math.ceil(candidates.length / safeCount);
+    const thinned = [];
+    for (let index = 0; index < candidates.length; index += stride) {
+      thinned.push(candidates[index]);
+    }
+    const last = candidates[candidates.length - 1];
+    if (thinned[thinned.length - 1] !== last) {
+      thinned.push(last);
+    }
+    return thinned;
+  }
+
+  const logMin = Math.log10(min);
+  const logMax = Math.log10(max);
+  const ticks = [];
+  for (let index = 0; index < safeCount; index += 1) {
+    const value = 10 ** (logMin + ((logMax - logMin) * index) / (safeCount - 1));
+    const rounded = Math.min(max, Math.max(min, Number(value.toPrecision(6))));
+    if (!ticks.includes(rounded)) {
+      ticks.push(rounded);
+    }
+  }
+  return ticks;
+}
+
 export function niceStep(span, count = 5) {
   const safeCount = Math.max(1, Math.floor(count));
   if (!Number.isFinite(span) || span <= 0) {

@@ -152,7 +152,6 @@ export default function SyncedChartGroup({
         ref={containerRef}
         className={`fdl-synced-chart-group ${className}`.trim()}
       >
-        {children}
         {canZoom && (
           <div className="fdl-chart-range" role="group" aria-label="Chart date range zoom">
             <div className="fdl-chart-range-head">
@@ -212,6 +211,7 @@ export default function SyncedChartGroup({
             </div>
           </div>
         )}
+        {children}
         {showTooltip && (
           <ChartTooltip
             anchorX={anchorX}
