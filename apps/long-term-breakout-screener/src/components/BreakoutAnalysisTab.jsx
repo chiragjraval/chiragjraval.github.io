@@ -151,12 +151,6 @@ export default function BreakoutAnalysisTab({
       align: 'right',
       render: (row) => valueCell(row.returnPct, (value) => formatSignedPercent(value)),
     },
-    {
-      key: 'cagrPct',
-      header: 'CAGR %',
-      align: 'right',
-      render: (row) => valueCell(row.cagrPct, (value) => formatSignedPercent(value)),
-    },
   ], []);
 
   return (

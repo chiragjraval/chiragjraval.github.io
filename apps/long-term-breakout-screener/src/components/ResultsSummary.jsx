@@ -10,11 +10,9 @@ export default function ResultsSummary({ stats }) {
   const count = stats?.count ?? 0;
   const athCount = stats?.athCount ?? 0;
   const avgReturn = stats?.avgReturn;
-  const avgCagr = stats?.avgCagr;
   const winRate = stats?.winRate;
   const emptyHelper = 'No events match the current filters';
   const returnTone = avgReturn == null ? 'neutral' : avgReturn > 0 ? 'positive' : avgReturn < 0 ? 'negative' : 'neutral';
-  const cagrTone = avgCagr == null ? 'neutral' : avgCagr > 0 ? 'positive' : avgCagr < 0 ? 'negative' : 'neutral';
   const winTone = winRate == null ? 'neutral' : winRate >= 50 ? 'positive' : 'neutral';
 
   return (
@@ -37,12 +35,6 @@ export default function ResultsSummary({ stats }) {
         value={avgReturn == null ? '—' : formatSignedPercent(avgReturn)}
         helper={count > 0 ? 'Arithmetic mean of non-null returns' : emptyHelper}
         tone={returnTone}
-      />
-      <StatCard
-        label="Average CAGR"
-        value={avgCagr == null ? '—' : formatSignedPercent(avgCagr)}
-        helper={count > 0 ? 'Arithmetic mean of non-null CAGR values' : emptyHelper}
-        tone={cagrTone}
       />
       <StatCard
         label="Win rate"

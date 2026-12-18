@@ -8,6 +8,7 @@ public record IndexSummary(
         String indexId,
         String name,
         String screenerCompanyId,
+        String screenerCompanyLink,
         String detailFile,
         LocalDate latestDate,
         double latestPrice,

@@ -40,7 +40,7 @@ class FixturePipelineEndToEndTest {
 
         assertFilesNoTemporaryLeftovers(outputDirectory);
 
-        assertEquals(2, summary.get("schemaVersion").asInt());
+        assertEquals(3, summary.get("schemaVersion").asInt());
         assertEquals(FixtureDatasetSupport.GENERATED_AT, summary.get("generatedAt").asText());
         assertEquals(FixtureDatasetSupport.AS_OF_WEEK, summary.get("asOfWeek").asText());
         assertTrue(summary.get("weeklyDates").isArray());
@@ -81,7 +81,7 @@ class FixturePipelineEndToEndTest {
         assertEquals(160.0, xyzThisWeek.get("exitPrice").asDouble(), 1e-9);
         assertEquals(0, xyzThisWeek.get("holdWeeks").asInt());
         assertEquals(0.0, xyzThisWeek.get("returnPct").asDouble(), 1e-9);
-        assertTrue(xyzThisWeek.get("cagrPct").isNull());
+        assertFalse(xyzThisWeek.has("cagrPct"));
         assertTrue(xyzThisWeek.get("fundamentalsScore").isNumber());
 
         JsonNode abcSummary = findSummaryStock(summary, "100");
@@ -99,9 +99,9 @@ class FixturePipelineEndToEndTest {
         assertEquals(103.0, abcThisWeek.get("exitPrice").asDouble(), 1e-9);
         assertEquals(0, abcThisWeek.get("holdWeeks").asInt());
         assertEquals(0.0, abcThisWeek.get("returnPct").asDouble(), 1e-9);
-        assertTrue(abcThisWeek.get("cagrPct").isNull());
+        assertFalse(abcThisWeek.has("cagrPct"));
 
-        assertEquals(2, breakouts.get("schemaVersion").asInt());
+        assertEquals(3, breakouts.get("schemaVersion").asInt());
         assertEquals(FixtureDatasetSupport.GENERATED_AT, breakouts.get("generatedAt").asText());
         assertEquals(FixtureDatasetSupport.AS_OF_WEEK, breakouts.get("asOfWeek").asText());
         JsonNode flat = breakouts.get("breakouts");
@@ -146,13 +146,13 @@ class FixturePipelineEndToEndTest {
         assertEquals("2026-12-11", earlierXyzFlat.get("exitDate").asText());
         assertEquals(160.0, earlierXyzFlat.get("exitPrice").asDouble(), 1e-9);
         assertTrue(earlierXyzFlat.get("returnPct").asDouble() > 0);
-        assertTrue(earlierXyzFlat.get("cagrPct").asDouble() > 0);
+        assertFalse(earlierXyzFlat.has("cagrPct"));
         JsonNode abcFlat = findFlatBreakoutByEventId(flat, "stock:100:2026-10-02:2026-12-11");
         assertNotNull(abcFlat);
         assertEquals("OPEN", abcFlat.get("status").asText());
         assertEquals("2026-12-11", abcFlat.get("breakoutDate").asText());
 
-        assertEquals(2, stockXyz.get("schemaVersion").asInt());
+        assertEquals(3, stockXyz.get("schemaVersion").asInt());
         assertEquals(FixtureDatasetSupport.GENERATED_AT, stockXyz.get("generatedAt").asText());
         assertEquals("stock:2726", stockXyz.get("entity").get("id").asText());
         assertEquals("stock", stockXyz.get("entity").get("type").asText());
@@ -197,7 +197,7 @@ class FixturePipelineEndToEndTest {
         assertEquals(103.0, abcDetailEvent.get("exitPrice").asDouble(), 1e-9);
         assertEquals(0, abcDetailEvent.get("holdWeeks").asInt());
         assertEquals(0.0, abcDetailEvent.get("returnPct").asDouble(), 1e-9);
-        assertTrue(abcDetailEvent.get("cagrPct").isNull());
+        assertFalse(abcDetailEvent.has("cagrPct"));
         assertEquals("2026-09-30", abcDetailEvent.get("fundamentalsQuarter").asText());
 
         assertEquals(List.of("date", "price", "ema50", "momentumScore"),
@@ -206,6 +206,8 @@ class FixturePipelineEndToEndTest {
         assertEquals(4, indexNifty50.get("weekly").get("rows").get(0).size());
         assertEquals("index:nifty-50", indexNifty50.get("entity").get("id").asText());
         assertEquals("nifty-50", indexNifty50.get("entity").get("indexId").asText());
+        assertEquals("https://www.screener.in/company/NIFTY/",
+                indexNifty50.get("entity").get("screenerCompanyLink").asText());
         assertEquals(2, indexNifty50.get("peaks").size());
         assertEquals(2, indexNifty50.get("breakouts").size());
         assertFalse(indexNifty50.has("quarterly"));
@@ -220,10 +222,14 @@ class FixturePipelineEndToEndTest {
 
         JsonNode nifty50Summary = findSummaryIndex(summary, "nifty-50");
         assertNotNull(nifty50Summary);
+        assertEquals("https://www.screener.in/company/NIFTY/",
+                nifty50Summary.get("screenerCompanyLink").asText());
         assertTrue(nifty50Summary.get("isBreakoutThisWeek").asBoolean());
         assertEquals(2, nifty50Summary.get("breakoutCount").asInt());
         JsonNode nifty500Summary = findSummaryIndex(summary, "nifty-500");
         assertNotNull(nifty500Summary);
+        assertEquals("https://www.screener.in/company/CNX500/",
+                nifty500Summary.get("screenerCompanyLink").asText());
         assertFalse(nifty500Summary.get("isBreakoutThisWeek").asBoolean());
         assertEquals(0, nifty500Summary.get("breakoutCount").asInt());
     }

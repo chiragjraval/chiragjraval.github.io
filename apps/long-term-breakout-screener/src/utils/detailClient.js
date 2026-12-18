@@ -1,7 +1,7 @@
 import { createDataClient } from '../../../common-screener-components/src/data/createDataClient.js';
 
 export function validateSummary(payload) {
-  if (!payload || payload.schemaVersion !== 2) {
+  if (!payload || payload.schemaVersion !== 3) {
     throw new Error('Unsupported summary.json schema version');
   }
   if (
@@ -16,7 +16,7 @@ export function validateSummary(payload) {
 }
 
 export function validateBreakouts(payload) {
-  if (!payload || payload.schemaVersion !== 2) {
+  if (!payload || payload.schemaVersion !== 3) {
     throw new Error('Unsupported breakouts.json schema version');
   }
   if (!Array.isArray(payload.breakouts)) {
@@ -26,7 +26,7 @@ export function validateBreakouts(payload) {
 }
 
 export function validateDetail(payload) {
-  if (!payload || payload.schemaVersion !== 2) {
+  if (!payload || payload.schemaVersion !== 3) {
     throw new Error('Unsupported detail schema version');
   }
   if (!payload.entity || typeof payload.entity !== 'object') {

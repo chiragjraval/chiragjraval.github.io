@@ -26,7 +26,7 @@ class DatasetValidatorTest {
         DatasetAssembler.AssembledDataset dataset = FixtureDatasetSupport.assembleFixtureDataset();
         SummaryDocument base = dataset.summary();
         SummaryDocument invalidSummary = new SummaryDocument(
-                1,
+                2,
                 base.generatedAt(),
                 base.asOfWeek(),
                 base.weeklyDates(),
@@ -55,6 +55,7 @@ class DatasetValidatorTest {
                 original.indexId(),
                 original.name(),
                 original.screenerCompanyId(),
+                original.screenerCompanyLink(),
                 original.detailFile(),
                 original.latestDate(),
                 Double.NaN,
@@ -78,6 +79,43 @@ class DatasetValidatorTest {
                 () -> validator.validate(new DatasetAssembler.AssembledDataset(
                         invalidSummary, dataset.breakouts(), dataset.stockDetails(), dataset.indexDetails())));
         assertTrue(exception.getMessage().contains("latestPrice"));
+    }
+
+    @Test
+    void rejectsMissingIndexScreenerLink() throws Exception {
+        DatasetAssembler.AssembledDataset dataset = FixtureDatasetSupport.assembleFixtureDataset();
+        SummaryDocument base = dataset.summary();
+        IndexSummary original = base.indices().get(0);
+        IndexSummary invalidIndex = new IndexSummary(
+                original.id(),
+                original.type(),
+                original.indexId(),
+                original.name(),
+                original.screenerCompanyId(),
+                " ",
+                original.detailFile(),
+                original.latestDate(),
+                original.latestPrice(),
+                original.latestMomentumScore(),
+                original.isBreakoutThisWeek(),
+                original.breakoutCount());
+        SummaryDocument invalidSummary = new SummaryDocument(
+                base.schemaVersion(),
+                base.generatedAt(),
+                base.asOfWeek(),
+                base.weeklyDates(),
+                base.benchmark(),
+                base.totalStocks(),
+                1,
+                base.dataQuality(),
+                base.stocks(),
+                List.of(invalidIndex));
+
+        DatasetValidationException exception = assertThrows(
+                DatasetValidationException.class,
+                () -> validator.validate(new DatasetAssembler.AssembledDataset(
+                        invalidSummary, dataset.breakouts(), dataset.stockDetails(), dataset.indexDetails())));
+        assertTrue(exception.getMessage().contains("screenerCompanyLink"));
     }
 
     @Test

@@ -6,15 +6,16 @@ import com.chirag.longtermbreakout.model.IndicatorSeries;
 import com.chirag.longtermbreakout.model.QuarterlyDurabilityRow;
 
 import java.time.LocalDate;
-import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
 
 /**
  * Detects strict local peaks, buffered breakouts above the 50-week EMA,
- * EMA50 trail exits, and return/CAGR figures for all events.
+ * EMA50 trail exits, and return figures for all events.
  */
 public final class PeakBreakoutAnalyzer {
 
@@ -54,7 +55,6 @@ public final class PeakBreakoutAnalyzer {
             Double exitPrice,
             Integer holdWeeks,
             Double returnPct,
-            Double cagrPct,
             Double momentumScore,
             Double fundamentalsScore,
             LocalDate fundamentalsQuarter,
@@ -145,14 +145,6 @@ public final class PeakBreakoutAnalyzer {
 
             double ratio = exitPrice / entryPrice;
             double returnPct = (ratio - 1.0) * 100.0;
-            Double cagrPct = null;
-            long days = ChronoUnit.DAYS.between(breakoutDate, exitDate);
-            if (days > 0 && ratio > 0) {
-                double years = days / 365.25;
-                if (years > 0) {
-                    cagrPct = (Math.pow(ratio, 1.0 / years) - 1.0) * 100.0;
-                }
-            }
 
             Double fundamentalsScore = null;
             LocalDate fundamentalsQuarter = null;
@@ -185,13 +177,34 @@ public final class PeakBreakoutAnalyzer {
                     exitPrice,
                     holdWeeks,
                     returnPct,
-                    cagrPct,
                     momentumScore,
                     fundamentalsScore,
                     fundamentalsQuarter,
                     salesDurability,
                     netProfitDurability));
         }
-        return new AnalysisResult(peaks, breakouts);
+
+        Map<BreakoutKey, AnalyzedBreakout> uniqueBreakouts = new LinkedHashMap<>();
+        for (AnalyzedBreakout breakout : breakouts) {
+            BreakoutKey key = new BreakoutKey(breakout.breakoutDate(), breakout.entryPrice());
+            uniqueBreakouts.merge(key, breakout, PeakBreakoutAnalyzer::preferOldestPeak);
+        }
+        return new AnalysisResult(peaks, new ArrayList<>(uniqueBreakouts.values()));
+    }
+
+    private static AnalyzedBreakout preferOldestPeak(
+            AnalyzedBreakout existing, AnalyzedBreakout candidate) {
+        int byWeeks = Integer.compare(candidate.weeksToBreak(), existing.weeksToBreak());
+        if (byWeeks != 0) {
+            return byWeeks > 0 ? candidate : existing;
+        }
+        int byPeakDate = candidate.peakDate().compareTo(existing.peakDate());
+        if (byPeakDate != 0) {
+            return byPeakDate < 0 ? candidate : existing;
+        }
+        return candidate.eventId().compareTo(existing.eventId()) < 0 ? candidate : existing;
+    }
+
+    private record BreakoutKey(LocalDate breakoutDate, double entryPrice) {
     }
 }

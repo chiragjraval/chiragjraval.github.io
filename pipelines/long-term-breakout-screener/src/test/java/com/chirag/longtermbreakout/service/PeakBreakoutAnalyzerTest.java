@@ -119,8 +119,6 @@ class PeakBreakoutAnalyzerTest {
         assertEquals(113.0, closed.exitPrice(), 1e-9);
         assertEquals(2, closed.holdWeeks());
         assertEquals((113.0 / 110.0 - 1.0) * 100.0, closed.returnPct(), 1e-9);
-        double years = 14.0 / 365.25;
-        assertEquals((Math.pow(113.0 / 110.0, 1.0 / years) - 1.0) * 100.0, closed.cagrPct(), 1e-9);
         assertNull(closed.fundamentalsScore());
         assertEquals(78.5, closed.momentumScore(), 1e-9);
 
@@ -132,8 +130,6 @@ class PeakBreakoutAnalyzerTest {
         assertEquals(120.0, open.exitPrice(), 1e-9);
         assertEquals(4, open.holdWeeks());
         assertEquals((120.0 / 110.0 - 1.0) * 100.0, open.returnPct(), 1e-9);
-        double openYears = 28.0 / 365.25;
-        assertEquals((Math.pow(120.0 / 110.0, 1.0 / openYears) - 1.0) * 100.0, open.cagrPct(), 1e-9);
     }
 
     @Test
@@ -167,8 +163,7 @@ class PeakBreakoutAnalyzerTest {
         assertEquals(105.0, event.exitPrice(), 1e-9);
         assertEquals(1, event.holdWeeks());
         assertEquals((105.0 / 110.0 - 1.0) * 100.0, event.returnPct(), 1e-9);
-        assertNotNull(event.cagrPct());
-        assertTrue(event.cagrPct() < 0);
+        assertTrue(event.returnPct() < 0);
     }
 
     @Test
@@ -321,7 +316,7 @@ class PeakBreakoutAnalyzerTest {
     }
 
     @Test
-    void zeroDayOpenLongTermTradeHasZeroReturnAndNullCagr() {
+    void zeroDayOpenLongTermTradeHasZeroReturn() {
         List<Double> closes = new ArrayList<>();
         for (int i = 0; i < 70; i++) {
             if (i < 5) {
@@ -350,11 +345,10 @@ class PeakBreakoutAnalyzerTest {
         assertEquals(110.0, event.exitPrice(), 1e-9);
         assertEquals(0, event.holdWeeks());
         assertEquals(0.0, event.returnPct(), 1e-9);
-        assertNull(event.cagrPct());
     }
 
     @Test
-    void closedNegativeReturnComputesNegativeReturnAndCagr() {
+    void closedNegativeReturnComputesNegativeReturn() {
         List<Double> closes = new ArrayList<>();
         for (int i = 0; i < 70; i++) {
             if (i < 5) {
@@ -385,9 +379,46 @@ class PeakBreakoutAnalyzerTest {
         assertEquals(1, event.holdWeeks());
         assertEquals((100.0 / 110.0 - 1.0) * 100.0, event.returnPct(), 1e-9);
         assertTrue(event.returnPct() < 0);
-        assertTrue(event.cagrPct() < 0);
-        double years = 7.0 / 365.25;
-        assertEquals((Math.pow(100.0 / 110.0, 1.0 / years) - 1.0) * 100.0, event.cagrPct(), 1e-9);
+    }
+
+    @Test
+    void deduplicatesSameDaySamePriceBreakoutsAndKeepsOldestPeak() {
+        List<Double> closes = new ArrayList<>();
+        for (int i = 0; i < 30; i++) {
+            if (i <= 4 || i >= 19) {
+                closes.add(90.0);
+            } else if (i <= 11) {
+                closes.add(95.0);
+            } else if (i <= 17) {
+                closes.add(96.0);
+            } else {
+                closes.add(95.0);
+            }
+        }
+        closes.set(5, 100.0);
+        closes.set(12, 110.0);
+        closes.set(18, 120.0);
+        Map<Integer, Double> ema50s = new java.util.HashMap<>();
+        for (int i = 6; i <= 17; i++) {
+            ema50s.put(i, 200.0);
+        }
+        ema50s.put(18, 100.0);
+        IndicatorSeries series = series(closes, ema50s, Map.of());
+
+        PeakBreakoutAnalyzer.AnalysisResult result = analyzer.analyze(
+                series, series.row(29).date(), "stock:1", List.of());
+
+        assertEquals(3, result.peaks().size());
+        assertEquals("BROKEN", result.peaks().get(0).status());
+        assertEquals("BROKEN", result.peaks().get(1).status());
+        assertEquals(series.row(18).date(), result.peaks().get(0).breakoutDate());
+        assertEquals(series.row(18).date(), result.peaks().get(1).breakoutDate());
+        assertEquals(1, result.breakouts().size());
+        PeakBreakoutAnalyzer.AnalyzedBreakout event = result.breakouts().get(0);
+        assertEquals(5, event.peakIndex());
+        assertEquals(13, event.weeksToBreak());
+        assertEquals(120.0, event.entryPrice(), 1e-9);
+        assertEquals("stock:1:" + series.row(5).date() + ":" + series.row(18).date(), event.eventId());
     }
 
     @Test

@@ -36,7 +36,7 @@ import java.util.Set;
  */
 public final class DatasetValidator {
 
-    public static final int SCHEMA_VERSION = 2;
+    public static final int SCHEMA_VERSION = 3;
 
     private static final List<String> STOCK_WEEKLY_COLUMNS = List.of(
             "date", "price", "ema50", "volume", "volumeEma50", "momentumScore");
@@ -59,7 +59,7 @@ public final class DatasetValidator {
 
     private void validateSummary(DatasetAssembler.AssembledDataset dataset, SummaryDocument summary) {
         require(summary != null, "summary must not be null");
-        require(summary.schemaVersion() == SCHEMA_VERSION, "summary.schemaVersion must be 2");
+        require(summary.schemaVersion() == SCHEMA_VERSION, "summary.schemaVersion must be 3");
         requireNonBlank(summary.generatedAt(), "summary.generatedAt");
         require(summary.asOfWeek() != null, "summary.asOfWeek must not be null");
         require(summary.weeklyDates() != null && !summary.weeklyDates().isEmpty(),
@@ -149,7 +149,6 @@ public final class DatasetValidator {
                     ctx + ".thisWeekBreakouts.holdWeeks must be non-negative");
             require(event.returnPct() != null && Double.isFinite(event.returnPct()),
                     ctx + ".thisWeekBreakouts.returnPct must be finite");
-            requireFiniteOrNull(event.cagrPct(), ctx + ".thisWeekBreakouts.cagrPct");
             requireScoreOrNull(event.momentumScore(), ctx + ".thisWeekBreakouts.momentumScore");
             requireScoreOrNull(event.fundamentalsScore(), ctx + ".thisWeekBreakouts.fundamentalsScore");
             anyLongTerm |= event.isLongTerm();
@@ -205,6 +204,7 @@ public final class DatasetValidator {
         requireNonBlank(index.indexId(), ctx + ".indexId");
         requireNonBlank(index.name(), ctx + ".name");
         requireNonBlank(index.screenerCompanyId(), ctx + ".screenerCompanyId");
+        requireNonBlank(index.screenerCompanyLink(), ctx + ".screenerCompanyLink");
         require(index.detailFile().equals("details/indices/" + index.indexId() + ".json"),
                 ctx + ".detailFile does not match contract path");
         require(index.latestDate() != null, ctx + ".latestDate must not be null");
@@ -219,6 +219,8 @@ public final class DatasetValidator {
         require(index.name().equals(detail.entity().name()), ctx + " detail name mismatch");
         require(index.screenerCompanyId().equals(detail.entity().screenerCompanyId()),
                 ctx + " detail screenerCompanyId mismatch");
+        require(index.screenerCompanyLink().equals(detail.entity().screenerCompanyLink()),
+                ctx + " detail link mismatch");
         List<Object> lastWeeklyRow = detail.weekly().rows().get(detail.weekly().rows().size() - 1);
         require(index.latestDate().toString().equals(lastWeeklyRow.get(0)),
                 ctx + " latestDate does not match last weekly row");
@@ -236,7 +238,7 @@ public final class DatasetValidator {
     private void validateBreakoutsDocument(DatasetAssembler.AssembledDataset dataset, SummaryDocument summary) {
         BreakoutsDocument breakouts = dataset.breakouts();
         require(breakouts != null, "breakouts document must not be null");
-        require(breakouts.schemaVersion() == SCHEMA_VERSION, "breakouts.schemaVersion must be 2");
+        require(breakouts.schemaVersion() == SCHEMA_VERSION, "breakouts.schemaVersion must be 3");
         requireNonBlank(breakouts.generatedAt(), "breakouts.generatedAt");
         require(breakouts.generatedAt().equals(summary.generatedAt()),
                 "breakouts.generatedAt must match summary.generatedAt");
@@ -266,7 +268,6 @@ public final class DatasetValidator {
                     ctx + ".holdWeeks must be non-negative");
             require(event.returnPct() != null && Double.isFinite(event.returnPct()),
                     ctx + ".returnPct must be finite");
-            requireFiniteOrNull(event.cagrPct(), ctx + ".cagrPct");
             requireScoreOrNull(event.momentumScore(), ctx + ".momentumScore");
             requireScoreOrNull(event.fundamentalsScore(), ctx + ".fundamentalsScore");
             requireScoreOrNull(event.salesDurability(), ctx + ".salesDurability");
@@ -287,7 +288,7 @@ public final class DatasetValidator {
     }
 
     private void validateStockDetail(StockDetailDocument detail, String ctx, String expectedId) {
-        require(detail.schemaVersion() == SCHEMA_VERSION, ctx + ".schemaVersion must be 2");
+        require(detail.schemaVersion() == SCHEMA_VERSION, ctx + ".schemaVersion must be 3");
         requireNonBlank(detail.generatedAt(), ctx + ".generatedAt");
         require(detail.asOfWeek() != null, ctx + ".asOfWeek must not be null");
         require(detail.entity() != null, ctx + ".entity must not be null");
@@ -307,7 +308,7 @@ public final class DatasetValidator {
     }
 
     private void validateIndexDetail(IndexDetailDocument detail, String ctx, String expectedId) {
-        require(detail.schemaVersion() == SCHEMA_VERSION, ctx + ".schemaVersion must be 2");
+        require(detail.schemaVersion() == SCHEMA_VERSION, ctx + ".schemaVersion must be 3");
         requireNonBlank(detail.generatedAt(), ctx + ".generatedAt");
         require(detail.asOfWeek() != null, ctx + ".asOfWeek must not be null");
         require(detail.entity() != null, ctx + ".entity must not be null");
@@ -317,6 +318,7 @@ public final class DatasetValidator {
         require(("index:" + expectedId).equals(entity.id()), ctx + ".entity.id mismatch");
         requireNonBlank(entity.name(), ctx + ".entity.name");
         requireNonBlank(entity.screenerCompanyId(), ctx + ".entity.screenerCompanyId");
+        requireNonBlank(entity.screenerCompanyLink(), ctx + ".entity.screenerCompanyLink");
         validateWeekly(detail.weekly(), INDEX_WEEKLY_COLUMNS, ctx + ".weekly");
         validatePeaks(detail.peaks(), ctx + ".peaks");
         validateBreakouts(detail.breakouts(), ctx + ".breakouts");
@@ -418,7 +420,6 @@ public final class DatasetValidator {
                     eventCtx + ".holdWeeks must be non-negative");
             require(event.returnPct() != null && Double.isFinite(event.returnPct()),
                     eventCtx + ".returnPct must be finite");
-            requireFiniteOrNull(event.cagrPct(), eventCtx + ".cagrPct");
             requireScoreOrNull(event.momentumScore(), eventCtx + ".momentumScore");
             requireScoreOrNull(event.fundamentalsScore(), eventCtx + ".fundamentalsScore");
         }

@@ -232,21 +232,6 @@ function indexBreakoutColumns() {
         );
       },
     },
-    {
-      key: 'cagrPct',
-      header: 'CAGR %',
-      align: 'right',
-      render: (row) => {
-        if (!Number.isFinite(row.cagrPct)) {
-          return '—';
-        }
-        return (
-          <span className={row.cagrPct < 0 ? 'ltb-negative' : row.cagrPct > 0 ? 'ltb-positive' : ''}>
-            {formatSignedPercent(row.cagrPct)}
-          </span>
-        );
-      },
-    },
   ];
 }
 

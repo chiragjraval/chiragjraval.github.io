@@ -166,9 +166,10 @@ public final class DatasetAssembler {
                     "index",
                     definition.id(),
                     definition.name(),
-                    definition.screenerCompanyId());
+                    definition.screenerCompanyId(),
+                    definition.refererUrl());
             indexDetails.put(definition.id(), new IndexDetailDocument(
-                    2, generatedAt, entity, asOfWeek, weeklySeries, peaks, breakouts));
+                    3, generatedAt, entity, asOfWeek, weeklySeries, peaks, breakouts));
 
             IndicatorRow latest = series.row(series.size() - 1);
             boolean isBreakoutThisWeek = analysis.breakouts().stream()
@@ -179,6 +180,7 @@ public final class DatasetAssembler {
                     definition.id(),
                     definition.name(),
                     definition.screenerCompanyId(),
+                    definition.refererUrl(),
                     "details/indices/" + definition.id() + ".json",
                     latest.date(),
                     latest.price(),
@@ -244,7 +246,7 @@ public final class DatasetAssembler {
                     peRatio,
                     description);
             stockDetails.put(companyId, new StockDetailDocument(
-                    2, generatedAt, detailEntity, asOfWeek, weeklySeries, quarterlySeries, peaks, detailBreakouts));
+                    3, generatedAt, detailEntity, asOfWeek, weeklySeries, quarterlySeries, peaks, detailBreakouts));
 
             List<SummaryBreakoutEvent> thisWeekBreakouts = analysis.breakouts().stream()
                     .filter(event -> event.breakoutDate().equals(asOfWeek))
@@ -262,7 +264,6 @@ public final class DatasetAssembler {
                             event.exitPrice(),
                             event.holdWeeks(),
                             event.returnPct(),
-                            event.cagrPct(),
                             event.momentumScore(),
                             event.fundamentalsScore()))
                     .toList();
@@ -317,7 +318,6 @@ public final class DatasetAssembler {
                         event.exitPrice(),
                         event.holdWeeks(),
                         event.returnPct(),
-                        event.cagrPct(),
                         event.momentumScore(),
                         event.fundamentalsScore(),
                         event.fundamentalsQuarter(),
@@ -338,7 +338,7 @@ public final class DatasetAssembler {
         DataQualitySummary dataQualitySummary = new DataQualitySummary(
                 dataQuality.skippedStocks(), dataQuality.stocksWithMissingFundamentals());
         SummaryDocument summary = new SummaryDocument(
-                2,
+                3,
                 generatedAt,
                 asOfWeek,
                 benchmarkDates,
@@ -349,7 +349,7 @@ public final class DatasetAssembler {
                 stockSummaries,
                 indexSummaries);
         BreakoutsDocument breakoutsDocument = new BreakoutsDocument(
-                2, generatedAt, asOfWeek, flatBreakouts);
+                3, generatedAt, asOfWeek, flatBreakouts);
         return new AssembledDataset(summary, breakoutsDocument, stockDetails, indexDetails);
     }
 
@@ -368,7 +368,6 @@ public final class DatasetAssembler {
                 event.exitPrice(),
                 event.holdWeeks(),
                 event.returnPct(),
-                event.cagrPct(),
                 event.momentumScore(),
                 event.fundamentalsScore(),
                 event.fundamentalsQuarter());

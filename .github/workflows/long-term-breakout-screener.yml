@@ -111,8 +111,8 @@ jobs:
           mvn -B -pl pipelines/long-term-breakout-screener exec:java -Dexec.args="--live -e PROD --confirm-prod"
           test -f data/long-term-breakout-screener/prod/summary.json
           test -f data/long-term-breakout-screener/prod/breakouts.json
-          jq -e 'if .schemaVersion == 2 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) then true else error("Invalid LTB summary artifact") end' data/long-term-breakout-screener/prod/summary.json > /dev/null
-          jq -e 'if .schemaVersion == 2 and (.breakouts | type == "array") then true else error("Invalid LTB breakouts artifact") end' data/long-term-breakout-screener/prod/breakouts.json > /dev/null
+          jq -e 'if .schemaVersion == 3 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) then true else error("Invalid LTB summary artifact") end' data/long-term-breakout-screener/prod/summary.json > /dev/null
+          jq -e 'if .schemaVersion == 3 and (.breakouts | type == "array") then true else error("Invalid LTB breakouts artifact") end' data/long-term-breakout-screener/prod/breakouts.json > /dev/null
           test -d data/long-term-breakout-screener/prod/details
           find data/long-term-breakout-screener/prod/details -type f | grep -q .
       - name: Assemble LTB data artifact

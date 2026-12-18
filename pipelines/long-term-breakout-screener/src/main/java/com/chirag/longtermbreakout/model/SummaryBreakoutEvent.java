@@ -19,7 +19,6 @@ public record SummaryBreakoutEvent(
         Double exitPrice,
         Integer holdWeeks,
         Double returnPct,
-        Double cagrPct,
         Double momentumScore,
         Double fundamentalsScore) {
 }

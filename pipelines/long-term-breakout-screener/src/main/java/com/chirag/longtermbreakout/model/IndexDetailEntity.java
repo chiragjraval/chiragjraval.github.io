@@ -5,5 +5,6 @@ public record IndexDetailEntity(
         String type,
         String indexId,
         String name,
-        String screenerCompanyId) {
+        String screenerCompanyId,
+        String screenerCompanyLink) {
 }

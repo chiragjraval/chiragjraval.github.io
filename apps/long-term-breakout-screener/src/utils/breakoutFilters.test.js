@@ -32,7 +32,6 @@ const events = [
     fundamentalsScore: 80,
     isAth: true,
     returnPct: 20,
-    cagrPct: 40,
     status: 'CLOSED',
   },
   {
@@ -47,7 +46,6 @@ const events = [
     fundamentalsScore: null,
     isAth: false,
     returnPct: -5,
-    cagrPct: -10,
     status: 'CLOSED',
   },
   {
@@ -62,7 +60,6 @@ const events = [
     fundamentalsScore: 95,
     isAth: true,
     returnPct: 0.6,
-    cagrPct: null,
     status: 'OPEN',
   },
   {
@@ -77,7 +74,6 @@ const events = [
     fundamentalsScore: 50,
     isAth: false,
     returnPct: null,
-    cagrPct: null,
     status: 'OPEN',
   },
 ];
@@ -174,12 +170,11 @@ test('threshold filters exclude nulls only when minimum is above zero', () => {
   );
 });
 
-test('summarizeBreakouts averages non-null returns and camp; handles empty sets', () => {
+test('summarizeBreakouts averages non-null returns; handles empty sets', () => {
   const summary = summarizeBreakouts(events);
   assert.equal(summary.count, 4);
   assert.equal(summary.uniqueCompanies, 3);
   assert.equal(summary.avgReturn, (20 - 5 + 0.6) / 3);
-  assert.equal(summary.avgCagr, (40 - 10) / 2);
   assert.equal(summary.returnsCount, 3);
   assert.equal(summary.wins, 2);
   assert.ok(Math.abs(summary.winRate - (2 / 3) * 100) < 1e-9);
@@ -191,7 +186,6 @@ test('summarizeBreakouts averages non-null returns and camp; handles empty sets'
     count: 0,
     uniqueCompanies: 0,
     avgReturn: null,
-    avgCagr: null,
     winRate: null,
     wins: 0,
     returnsCount: 0,

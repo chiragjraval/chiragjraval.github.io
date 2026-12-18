@@ -139,7 +139,6 @@ export function filterBreakouts(breakouts, filters = {}) {
 export function summarizeBreakouts(events) {
   const list = Array.isArray(events) ? events : [];
   const returns = list.map((event) => event?.returnPct).filter(isFiniteNumber);
-  const cagrs = list.map((event) => event?.cagrPct).filter(isFiniteNumber);
   const wins = returns.filter((value) => value > 0).length;
   const companies = new Set();
   let openCount = 0;
@@ -164,7 +163,6 @@ export function summarizeBreakouts(events) {
     count: list.length,
     uniqueCompanies: companies.size,
     avgReturn: average(returns),
-    avgCagr: average(cagrs),
     winRate: returns.length > 0 ? (wins / returns.length) * 100 : null,
     wins,
     returnsCount: returns.length,

@@ -128,7 +128,6 @@ test('LTB formatting helpers handle nulls and labels', () => {
       isLongTerm: false,
       status: 'OPEN',
       returnPct: 10,
-      cagrPct: 20,
     }),
     'OPEN · Total +10.00%',
   );
@@ -137,7 +136,6 @@ test('LTB formatting helpers handle nulls and labels', () => {
       isLongTerm: true,
       status: 'CLOSED',
       returnPct: 25.5,
-      cagrPct: 12.25,
     }),
     'Total +25.50%',
   );
@@ -146,7 +144,6 @@ test('LTB formatting helpers handle nulls and labels', () => {
       isLongTerm: true,
       status: 'OPEN',
       returnPct: 0.6,
-      cagrPct: 36.36,
     }),
     'OPEN · Total +0.60%',
   );

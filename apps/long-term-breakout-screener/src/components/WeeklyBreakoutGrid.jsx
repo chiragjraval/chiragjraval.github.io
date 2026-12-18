@@ -175,13 +175,6 @@ export default function WeeklyBreakoutGrid({
       accessor: (row) => row.primaryEvent?.returnPct,
       render: (row) => <ReturnValue event={row.primaryEvent} field="returnPct" />,
     },
-    {
-      key: 'cagrPct',
-      header: 'CAGR %',
-      align: 'right',
-      accessor: (row) => row.primaryEvent?.cagrPct,
-      render: (row) => <ReturnValue event={row.primaryEvent} field="cagrPct" />,
-    },
   ], []);
 
   return (
