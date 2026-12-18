@@ -1,17 +1,22 @@
 import { createDataClient } from '../../../common-screener-components/src/data/createDataClient.js';
 
 export function validateSummary(payload) {
-  if (!payload || payload.schemaVersion !== 1) {
+  if (!payload || payload.schemaVersion !== 2) {
     throw new Error('Unsupported summary.json schema version');
   }
-  if (!payload.asOfWeek || !Array.isArray(payload.stocks) || !Array.isArray(payload.indices)) {
+  if (
+    !payload.asOfWeek
+    || !Array.isArray(payload.weeklyDates)
+    || !Array.isArray(payload.stocks)
+    || !Array.isArray(payload.indices)
+  ) {
     throw new Error('summary.json has an unsupported shape');
   }
   return payload;
 }
 
 export function validateBreakouts(payload) {
-  if (!payload || payload.schemaVersion !== 1) {
+  if (!payload || payload.schemaVersion !== 2) {
     throw new Error('Unsupported breakouts.json schema version');
   }
   if (!Array.isArray(payload.breakouts)) {
@@ -21,18 +26,24 @@ export function validateBreakouts(payload) {
 }
 
 export function validateDetail(payload) {
-  if (!payload || payload.schemaVersion !== 1) {
+  if (!payload || payload.schemaVersion !== 2) {
     throw new Error('Unsupported detail schema version');
   }
   if (!payload.entity || typeof payload.entity !== 'object') {
     throw new Error('Detail file is missing an entity');
   }
   const weekly = payload.weekly;
+  const weeklyColumns = Array.isArray(weekly?.columns) ? weekly.columns : [];
+  const hasRequiredWeeklyColumns =
+    weeklyColumns.includes('date') && weeklyColumns.includes('price');
+  const hasRetiredWeeklyColumns =
+    weeklyColumns.includes('supertrend') || weeklyColumns.includes('trend');
   if (
     !weekly
     || !Array.isArray(weekly.columns)
     || !Array.isArray(weekly.rows)
-    || !weekly.columns.includes('date')
+    || !hasRequiredWeeklyColumns
+    || hasRetiredWeeklyColumns
   ) {
     throw new Error('Detail file is missing weekly columns/rows');
   }

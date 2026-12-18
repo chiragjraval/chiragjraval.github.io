@@ -9,17 +9,37 @@ import StocksTab from './components/StocksTab.jsx';
 import IndicesTab from './components/IndicesTab.jsx';
 
 const TABS = [
-  { id: 'this-week', label: "This Week's Breakouts" },
+  { id: 'this-week', label: 'Weekly Breakouts' },
   { id: 'analysis', label: 'Breakout Analysis' },
   { id: 'stocks', label: 'Stocks' },
   { id: 'indices', label: 'Indices' },
 ];
+
+const PRICE_SCALE_STORAGE_KEY = 'fdl.ltb.priceScaleMode';
+
+function readPriceScaleMode() {
+  try {
+    const stored = window.localStorage.getItem(PRICE_SCALE_STORAGE_KEY);
+    return stored === 'linear' ? 'linear' : 'log';
+  } catch {
+    return 'log';
+  }
+}
+
+function writePriceScaleMode(mode) {
+  try {
+    window.localStorage.setItem(PRICE_SCALE_STORAGE_KEY, mode === 'linear' ? 'linear' : 'log');
+  } catch {
+    // Ignore unavailable storage (private mode, blocked storage, etc.).
+  }
+}
 
 const dataClient = createLtbDataClient(ltbDataBaseUrl);
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('this-week');
   const [requestKey, setRequestKey] = useState(0);
+  const [priceScaleMode, setPriceScaleMode] = useState(() => readPriceScaleMode());
   const [state, setState] = useState({
     status: 'loading',
     summary: null,
@@ -73,6 +93,12 @@ export default function App() {
     setRequestKey((key) => key + 1);
   }, []);
 
+  const handlePriceScaleChange = useCallback((mode) => {
+    const next = mode === 'linear' ? 'linear' : 'log';
+    setPriceScaleMode(next);
+    writePriceScaleMode(next);
+  }, []);
+
   return (
     <div className="site-page ltb-page">
       <AppHeader
@@ -80,6 +106,8 @@ export default function App() {
         tabs={state.status === 'ready' ? TABS : []}
         activeTab={activeTab}
         onTabChange={setActiveTab}
+        priceScaleMode={priceScaleMode}
+        onPriceScaleChange={handlePriceScaleChange}
       />
 
       {state.status === 'loading' && (
@@ -101,20 +129,34 @@ export default function App() {
           aria-labelledby={`ltb-tab-${activeTab}`}
         >
           {activeTab === 'this-week' && (
-            <ThisWeekTab summary={state.summary} dataClient={dataClient} />
+            <ThisWeekTab
+              summary={state.summary}
+              breakouts={state.breakouts.breakouts}
+              dataClient={dataClient}
+              priceScaleMode={priceScaleMode}
+            />
           )}
           {activeTab === 'analysis' && (
             <BreakoutAnalysisTab
               breakouts={state.breakouts.breakouts}
               summary={state.summary}
               dataClient={dataClient}
+              priceScaleMode={priceScaleMode}
             />
           )}
           {activeTab === 'stocks' && (
-            <StocksTab summary={state.summary} dataClient={dataClient} />
+            <StocksTab
+              summary={state.summary}
+              dataClient={dataClient}
+              priceScaleMode={priceScaleMode}
+            />
           )}
           {activeTab === 'indices' && (
-            <IndicesTab summary={state.summary} dataClient={dataClient} />
+            <IndicesTab
+              summary={state.summary}
+              dataClient={dataClient}
+              priceScaleMode={priceScaleMode}
+            />
           )}
         </div>
       )}

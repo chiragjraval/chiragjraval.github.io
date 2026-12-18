@@ -10,6 +10,10 @@ import {
   summarizeBreakouts,
   primaryBreakoutEvent,
   buildThisWeekRows,
+  getRecentWeeks,
+  getEarlierWeeks,
+  groupBreakoutsByWeek,
+  buildWeekRows,
   filterStocks,
   buildStockLookup,
   findStockForBreakout,
@@ -26,6 +30,7 @@ const events = [
     weeksToBreak: 60,
     momentumScore: 70,
     fundamentalsScore: 80,
+    isAth: true,
     returnPct: 20,
     cagrPct: 40,
     status: 'CLOSED',
@@ -40,6 +45,7 @@ const events = [
     weeksToBreak: 72,
     momentumScore: 55,
     fundamentalsScore: null,
+    isAth: false,
     returnPct: -5,
     cagrPct: -10,
     status: 'CLOSED',
@@ -54,6 +60,7 @@ const events = [
     weeksToBreak: 81,
     momentumScore: null,
     fundamentalsScore: 95,
+    isAth: true,
     returnPct: 0.6,
     cagrPct: null,
     status: 'OPEN',
@@ -68,6 +75,7 @@ const events = [
     weeksToBreak: 52,
     momentumScore: 65,
     fundamentalsScore: 50,
+    isAth: false,
     returnPct: null,
     cagrPct: null,
     status: 'OPEN',
@@ -81,6 +89,7 @@ test('default filters and distinct years/max weeks', () => {
     minWeeks: 50,
     minFundamentals: 0,
     minMomentum: 0,
+    athFilter: 'all',
   });
   assert.deepEqual(getDistinctBreakoutYears(events), [2026, 2025, 2024]);
   assert.equal(getMaxWeeksToBreak(events), 81);
@@ -154,6 +163,14 @@ test('threshold filters exclude nulls only when minimum is above zero', () => {
       minMomentum: 0,
     }).map((event) => event.eventId),
     ['a', 'b', 'c', 'd'],
+  );
+  assert.deepEqual(
+    filterBreakouts(events, { ...defaults, athFilter: 'ath' }).map((event) => event.eventId),
+    ['a', 'c'],
+  );
+  assert.deepEqual(
+    filterBreakouts(events, { ...defaults, athFilter: 'non-ath' }).map((event) => event.eventId),
+    ['b', 'd'],
   );
 });
 
@@ -263,6 +280,174 @@ test('buildThisWeekRows filters long-term only, searches names/codes and keeps o
   const byCode = buildThisWeekRows(stocks, { longTermOnly: false, search: 'hal' });
   assert.equal(byCode.length, 1);
   assert.equal(byCode[0].stock.companyCode, 'HAL');
+});
+
+test('weekly date helpers split latest pills from earlier dropdown weeks newest first', () => {
+  const weeklyDates = [
+    '2026-01-02',
+    '2026-01-09',
+    '2026-01-16',
+    '2026-01-23',
+    '2026-01-30',
+    '2026-02-06',
+    '2026-02-13',
+    '2026-02-20',
+    '2026-02-27',
+    '2026-03-06',
+    '2026-03-13',
+    '2026-03-20',
+    '2026-03-27',
+    '2026-04-03',
+    '2026-04-10',
+  ];
+  assert.deepEqual(getRecentWeeks(weeklyDates, 12), weeklyDates.slice(-12));
+  assert.deepEqual(
+    getEarlierWeeks(weeklyDates, 12),
+    ['2026-01-16', '2026-01-09', '2026-01-02'],
+  );
+  assert.deepEqual(getRecentWeeks([...weeklyDates].reverse(), 12), weeklyDates.slice(-12));
+  assert.deepEqual(getRecentWeeks(['2026-01-02', '2026-01-02', null, ''], 1), ['2026-01-02']);
+  assert.deepEqual(
+    getEarlierWeeks(['2026-01-02', '2026-01-02', null, '', '2026-01-09'], 1),
+    ['2026-01-02'],
+  );
+  assert.deepEqual(getRecentWeeks(weeklyDates, 0), []);
+  assert.deepEqual(getEarlierWeeks(weeklyDates, 0), [...weeklyDates].reverse());
+});
+
+test('groupBreakoutsByWeek groups events by breakoutDate and ignores invalid events', () => {
+  const grouped = groupBreakoutsByWeek([
+    { eventId: 'a', breakoutDate: '2026-12-11' },
+    { eventId: 'b', breakoutDate: '2026-12-04' },
+    { eventId: 'c', breakoutDate: '2026-12-11' },
+    { eventId: 'd' },
+    null,
+  ]);
+  assert.deepEqual(grouped['2026-12-11'].map((event) => event.eventId), ['a', 'c']);
+  assert.deepEqual(grouped['2026-12-04'].map((event) => event.eventId), ['b']);
+  assert.equal(grouped['2026-11-27'], undefined);
+});
+
+test('buildWeekRows selects a week, joins stocks and applies long-term, ATH and search filters', () => {
+  const stocks = [
+    {
+      id: 'stock:1',
+      screenerCompanyId: '1',
+      companyCode: 'HCLTECH',
+      companyName: 'HCL Technologies',
+      detailFile: 'details/stocks/1.json',
+    },
+    {
+      id: 'stock:2',
+      screenerCompanyId: '2',
+      companyCode: 'HAL',
+      companyName: 'Hindustan Aeronautics',
+      detailFile: 'details/stocks/2.json',
+    },
+  ];
+  const weekBreakouts = [
+    {
+      eventId: 's1',
+      screenerCompanyId: '1',
+      companyCode: 'HCLTECH',
+      companyName: 'HCL Technologies',
+      breakoutDate: '2026-12-11',
+      isLongTerm: false,
+      isAth: true,
+      weeksToBreak: 35,
+      peakDate: '2026-04-10',
+      status: 'OPEN',
+    },
+    {
+      eventId: 'l1',
+      screenerCompanyId: '2',
+      companyCode: 'HAL',
+      companyName: 'Hindustan Aeronautics',
+      breakoutDate: '2026-12-11',
+      isLongTerm: true,
+      isAth: true,
+      weeksToBreak: 81,
+      peakDate: '2025-05-16',
+      status: 'OPEN',
+    },
+    {
+      eventId: 's2',
+      screenerCompanyId: '2',
+      companyCode: 'HAL',
+      companyName: 'Hindustan Aeronautics',
+      breakoutDate: '2026-12-11',
+      isLongTerm: false,
+      isAth: false,
+      weeksToBreak: 40,
+      peakDate: '2026-02-06',
+      status: 'OPEN',
+    },
+    {
+      eventId: 'old',
+      screenerCompanyId: '1',
+      companyCode: 'HCLTECH',
+      companyName: 'HCL Technologies',
+      breakoutDate: '2026-12-04',
+      isLongTerm: true,
+      isAth: false,
+      weeksToBreak: 60,
+      peakDate: '2025-10-10',
+      status: 'CLOSED',
+    },
+  ];
+
+  const all = buildWeekRows(stocks, weekBreakouts, {
+    week: '2026-12-11',
+    longTermOnly: false,
+    athFilter: 'all',
+  });
+  assert.deepEqual(all.map((row) => row.stock.companyCode), ['HCLTECH', 'HAL']);
+  assert.equal(all[0].stock.detailFile, 'details/stocks/1.json');
+  assert.deepEqual(all[0].events.map((event) => event.eventId), ['s1']);
+  assert.equal(all[1].events.length, 2);
+  assert.equal(all[1].allEvents.length, 2);
+  assert.equal(all[1].primaryEvent.eventId, 'l1');
+
+  const longTermOnly = buildWeekRows(stocks, weekBreakouts, {
+    week: '2026-12-11',
+    longTermOnly: true,
+    athFilter: 'all',
+  });
+  assert.deepEqual(longTermOnly.map((row) => row.stock.companyCode), ['HAL']);
+  assert.deepEqual(longTermOnly[0].events.map((event) => event.eventId), ['l1']);
+
+  const athOnly = buildWeekRows(stocks, weekBreakouts, {
+    week: '2026-12-11',
+    longTermOnly: false,
+    athFilter: 'ath',
+  });
+  assert.deepEqual(athOnly.map((row) => row.stock.companyCode), ['HCLTECH', 'HAL']);
+  assert.deepEqual(athOnly[1].events.map((event) => event.eventId), ['l1']);
+
+  const nonAth = buildWeekRows(stocks, weekBreakouts, {
+    week: '2026-12-11',
+    longTermOnly: false,
+    athFilter: 'non-ath',
+  });
+  assert.deepEqual(nonAth.map((row) => row.stock.companyCode), ['HAL']);
+  assert.deepEqual(nonAth[0].events.map((event) => event.eventId), ['s2']);
+
+  const searched = buildWeekRows(stocks, weekBreakouts, {
+    week: '2026-12-11',
+    longTermOnly: false,
+    athFilter: 'all',
+    search: 'hcl',
+  });
+  assert.deepEqual(searched.map((row) => row.stock.companyCode), ['HCLTECH']);
+
+  assert.deepEqual(buildWeekRows(stocks, weekBreakouts, {
+    week: '2026-11-27',
+    longTermOnly: false,
+  }), []);
+  assert.deepEqual(buildWeekRows(stocks, weekBreakouts, {
+    week: '',
+    longTermOnly: false,
+  }), []);
 });
 
 test('filterStocks searches names/codes and ignores empty values', () => {

@@ -16,21 +16,22 @@ function response(body, status = 200) {
 }
 
 const summary = {
-  schemaVersion: 1,
+  schemaVersion: 2,
   asOfWeek: '2026-12-11',
+  weeklyDates: ['2026-12-04', '2026-12-11'],
   stocks: [{ id: 'stock:1' }],
   indices: [],
 };
 const breakouts = {
-  schemaVersion: 1,
+  schemaVersion: 2,
   breakouts: [],
 };
 const detail = {
-  schemaVersion: 1,
+  schemaVersion: 2,
   entity: { id: 'stock:1' },
   weekly: {
-    columns: ['date', 'price'],
-    rows: [['2026-12-11', 100]],
+    columns: ['date', 'price', 'ema50'],
+    rows: [['2026-12-11', 100, 95]],
   },
 };
 
@@ -39,12 +40,22 @@ test('validators accept supported payloads and reject malformed ones', () => {
   assert.equal(validateBreakouts(breakouts), breakouts);
   assert.equal(validateDetail(detail), detail);
 
-  assert.throws(() => validateSummary({ schemaVersion: 2 }), /schema version/);
-  assert.throws(() => validateSummary({ schemaVersion: 1, stocks: [] }), /unsupported shape/);
-  assert.throws(() => validateBreakouts({ schemaVersion: 1 }), /unsupported shape/);
-  assert.throws(() => validateDetail({ schemaVersion: 1, entity: {}, weekly: { columns: [], rows: [] } }), /weekly columns/);
+  assert.throws(() => validateSummary({ schemaVersion: 1 }), /schema version/);
+  assert.throws(() => validateSummary({ schemaVersion: 2, asOfWeek: '2026-12-11', stocks: [], indices: [] }), /unsupported shape/);
+  assert.throws(() => validateBreakouts({ schemaVersion: 1 }), /schema version/);
+  assert.throws(() => validateBreakouts({ schemaVersion: 2 }), /unsupported shape/);
+  assert.throws(() => validateDetail({ schemaVersion: 1, entity: {}, weekly: { columns: ['date', 'price'], rows: [] } }), /schema version/);
+  assert.throws(() => validateDetail({ schemaVersion: 2, entity: {}, weekly: { columns: ['date'], rows: [] } }), /weekly columns/);
   assert.throws(
-    () => validateDetail({ schemaVersion: 1, entity: {}, weekly: { columns: ['date'], rows: [] }, quarterly: { columns: [], rows: [] } }),
+    () => validateDetail({
+      schemaVersion: 2,
+      entity: {},
+      weekly: { columns: ['date', 'price', 'supertrend', 'trend'], rows: [] },
+    }),
+    /weekly columns/,
+  );
+  assert.throws(
+    () => validateDetail({ schemaVersion: 2, entity: {}, weekly: { columns: ['date', 'price'], rows: [] }, quarterly: { columns: [], rows: [] } }),
     /quarterly shape/,
   );
 });

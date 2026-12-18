@@ -14,10 +14,10 @@ import {
 import { StockDetailLoader } from './StockDetailPanel.jsx';
 
 function ReturnValue({ event, field }) {
-  if (!event?.isLongTerm || !Number.isFinite(event[field])) {
+  const value = event?.[field];
+  if (!Number.isFinite(value)) {
     return '—';
   }
-  const value = event[field];
   return (
     <span className={value < 0 ? 'ltb-negative' : value > 0 ? 'ltb-positive' : ''}>
       {formatSignedPercent(value)}
@@ -25,7 +25,38 @@ function ReturnValue({ event, field }) {
   );
 }
 
-export default function WeeklyBreakoutGrid({ rows, dataClient, emptyMessage }) {
+function HoldValue({ event }) {
+  if (!event || !Number.isFinite(event.holdWeeks)) {
+    return '—';
+  }
+  const status = event.status === 'OPEN' ? 'Open' : 'Closed';
+  const label = `${status} trade held for ${event.holdWeeks} ${event.holdWeeks === 1 ? 'week' : 'weeks'}`;
+  return (
+    <span className="ltb-hold-value" title={label} aria-label={label}>
+      {formatWeeks(event.holdWeeks)}
+    </span>
+  );
+}
+
+function AthBadge({ event }) {
+  if (!event?.isAth) {
+    return <span className="ltb-muted">—</span>;
+  }
+  return (
+    <StatusBadge
+      label="ATH"
+      tone="info"
+      title="All-time-high breakout"
+    />
+  );
+}
+
+export default function WeeklyBreakoutGrid({
+  rows,
+  dataClient,
+  emptyMessage,
+  priceScaleMode = 'log',
+}) {
   const columns = useMemo(() => [
     {
       key: 'company',
@@ -102,6 +133,13 @@ export default function WeeklyBreakoutGrid({ rows, dataClient, emptyMessage }) {
       ),
     },
     {
+      key: 'isAth',
+      header: 'ATH',
+      align: 'center',
+      accessor: (row) => Boolean(row.primaryEvent?.isAth),
+      render: (row) => <AthBadge event={row.primaryEvent} />,
+    },
+    {
       key: 'momentumScore',
       header: 'Momentum',
       align: 'right',
@@ -122,6 +160,13 @@ export default function WeeklyBreakoutGrid({ rows, dataClient, emptyMessage }) {
       render: (row) => (
         <StatusBadge status={row.primaryEvent?.status} />
       ),
+    },
+    {
+      key: 'holdWeeks',
+      header: 'Hold',
+      align: 'right',
+      accessor: (row) => row.primaryEvent?.holdWeeks,
+      render: (row) => <HoldValue event={row.primaryEvent} />,
     },
     {
       key: 'returnPct',
@@ -151,11 +196,12 @@ export default function WeeklyBreakoutGrid({ rows, dataClient, emptyMessage }) {
           dataClient={dataClient}
           summaryStock={row.stock}
           thisWeekEvents={row.allEvents}
+          priceScaleMode={priceScaleMode}
         />
       )}
       defaultSort={{ key: 'weeksToBreak', direction: 'desc' }}
       emptyMessage={emptyMessage}
-      ariaLabel="This week's breakouts"
+      ariaLabel="Weekly breakouts"
     />
   );
 }

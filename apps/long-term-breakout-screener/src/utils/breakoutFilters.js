@@ -16,6 +16,7 @@ export function createDefaultFilters(overrides = {}) {
     minWeeks: 50,
     minFundamentals: 0,
     minMomentum: 0,
+    athFilter: 'all',
     ...rest,
     dateRange: {
       start: '',
@@ -82,6 +83,7 @@ export function filterBreakouts(breakouts, filters = {}) {
   const minWeeks = isFiniteNumber(filters.minWeeks) ? filters.minWeeks : 50;
   const minFundamentals = isFiniteNumber(filters.minFundamentals) ? filters.minFundamentals : 0;
   const minMomentum = isFiniteNumber(filters.minMomentum) ? filters.minMomentum : 0;
+  const athFilter = filters.athFilter || 'all';
   const range = filters.dateRange || { start: '', end: '' };
   const customRange = isCustomRangeActive(range);
   if (customRange && !isValidCustomRange(range)) {
@@ -104,6 +106,12 @@ export function filterBreakouts(breakouts, filters = {}) {
       return false;
     }
     if (!passesThreshold(event.momentumScore, minMomentum)) {
+      return false;
+    }
+    if (athFilter === 'ath' && event.isAth !== true) {
+      return false;
+    }
+    if (athFilter === 'non-ath' && event.isAth === true) {
       return false;
     }
 
@@ -236,6 +244,130 @@ export function findStockForBreakout(event, lookup) {
     }
   }
   return null;
+}
+
+function normalizeWeeklyDates(weeklyDates) {
+  const unique = new Set();
+  for (const value of weeklyDates || []) {
+    if (typeof value === 'string' && value.trim()) {
+      unique.add(value.trim());
+    }
+  }
+  return [...unique].sort((left, right) => left.localeCompare(right));
+}
+
+export function getRecentWeeks(weeklyDates, count = 12) {
+  const dates = normalizeWeeklyDates(weeklyDates);
+  const safeCount = Math.max(0, Math.floor(count));
+  if (safeCount === 0) {
+    return [];
+  }
+  return dates.slice(-safeCount);
+}
+
+export function getEarlierWeeks(weeklyDates, count = 12) {
+  const dates = normalizeWeeklyDates(weeklyDates);
+  const safeCount = Math.max(0, Math.floor(count));
+  const earlier = safeCount === 0 ? dates : dates.slice(0, Math.max(0, dates.length - safeCount));
+  return earlier.reverse();
+}
+
+export function groupBreakoutsByWeek(breakouts) {
+  const grouped = {};
+  for (const event of breakouts || []) {
+    if (!event || typeof event.breakoutDate !== 'string' || !event.breakoutDate) {
+      continue;
+    }
+    if (!grouped[event.breakoutDate]) {
+      grouped[event.breakoutDate] = [];
+    }
+    grouped[event.breakoutDate].push(event);
+  }
+  return grouped;
+}
+
+function matchesAthFilter(event, athFilter) {
+  if (athFilter === 'ath') {
+    return event?.isAth === true;
+  }
+  if (athFilter === 'non-ath') {
+    return event?.isAth !== true;
+  }
+  return true;
+}
+
+export function buildWeekRows(stocks, breakouts, options = {}) {
+  const {
+    week = '',
+    longTermOnly = true,
+    athFilter = 'all',
+    search = '',
+  } = options;
+  if (!week) {
+    return [];
+  }
+
+  const grouped = groupBreakoutsByWeek(breakouts);
+  const weekEvents = grouped[week] || [];
+  if (weekEvents.length === 0) {
+    return [];
+  }
+
+  const lookup = buildStockLookup(stocks);
+  const query = String(search || '').trim().toLowerCase();
+  const rowsByStock = new Map();
+
+  for (const event of weekEvents) {
+    const matchedStock = findStockForBreakout(event, lookup);
+    const stock = matchedStock || {
+      id: `stock:${event.screenerCompanyId ?? event.companyCode ?? event.eventId}`,
+      screenerCompanyId: event.screenerCompanyId,
+      companyCode: event.companyCode,
+      companyName: event.companyName,
+      marketCap: event.marketCap,
+    };
+    const key = stock.id ?? stock.screenerCompanyId ?? stock.companyCode;
+    if (!rowsByStock.has(key)) {
+      rowsByStock.set(key, {
+        id: key,
+        stock,
+        allEvents: [],
+        events: [],
+      });
+    }
+    const entry = rowsByStock.get(key);
+    entry.allEvents.push(event);
+    if (longTermOnly && event.isLongTerm !== true) {
+      continue;
+    }
+    if (!matchesAthFilter(event, athFilter)) {
+      continue;
+    }
+    entry.events.push(event);
+  }
+
+  const rows = [];
+  for (const entry of rowsByStock.values()) {
+    if (entry.events.length === 0) {
+      continue;
+    }
+    const { stock } = entry;
+    if (query) {
+      const haystack = `${stock.companyName || ''} ${stock.companyCode || ''} ${stock.screenerCompanyId || ''}`.toLowerCase();
+      if (!haystack.includes(query)) {
+        continue;
+      }
+    }
+    const primaryEvent = primaryBreakoutEvent(entry.events);
+    const hasLongTerm = entry.allEvents.some((event) => event.isLongTerm === true);
+    rows.push({
+      ...entry,
+      primaryEvent,
+      hasLongTerm,
+      isLongTermThisWeek: hasLongTerm,
+    });
+  }
+  return rows;
 }
 
 export function buildThisWeekRows(stocks, options = {}) {
