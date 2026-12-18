@@ -11,7 +11,7 @@ import {
 } from '../utils/formatting.js';
 import { IndexDetailLoader } from './IndexDetailPanel.jsx';
 
-export default function IndicesTab({ summary, dataClient }) {
+export default function IndicesTab({ summary, dataClient, priceScaleMode = 'log' }) {
   const indices = Array.isArray(summary?.indices) ? summary.indices : [];
 
   const columns = useMemo(() => [
@@ -80,6 +80,7 @@ export default function IndicesTab({ summary, dataClient }) {
             detailFile={row.detailFile}
             dataClient={dataClient}
             summaryIndex={row}
+            priceScaleMode={priceScaleMode}
           />
         )}
         defaultSort={{ key: 'name', direction: 'asc' }}

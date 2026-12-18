@@ -16,7 +16,7 @@ import {
   formatDate,
   formatPrice,
   formatScore,
-  formatTrend,
+  formatSignedPercent,
   formatWeeks,
 } from '../utils/formatting.js';
 import IndexPriceMomentumChart from './charts/IndexPriceMomentumChart.jsx';
@@ -56,6 +56,26 @@ function TooltipRow({ label, value }) {
   );
 }
 
+function AthBadge({ event }) {
+  if (!event?.isAth) {
+    return <span className="ltb-muted">—</span>;
+  }
+  return <StatusBadge label="ATH" tone="info" title="All-time-high breakout" />;
+}
+
+function HoldWeeksCell({ event }) {
+  if (!event || !Number.isFinite(event.holdWeeks)) {
+    return '—';
+  }
+  const status = event.status === 'OPEN' ? 'Open' : 'Closed';
+  const label = `${status} trade held for ${event.holdWeeks} ${event.holdWeeks === 1 ? 'week' : 'weeks'}`;
+  return (
+    <span className="ltb-hold-value" title={label} aria-label={label}>
+      {formatWeeks(event.holdWeeks)}
+    </span>
+  );
+}
+
 function IndexTooltip({ activeDate, weekly, weeklyDates, breakouts }) {
   const weeklyIndex = nearestIndex(weeklyDates, activeDate);
   const row = weeklyIndex >= 0 ? weekly[weeklyIndex] : null;
@@ -70,13 +90,7 @@ function IndexTooltip({ activeDate, weekly, weeklyDates, breakouts }) {
       {row && (
         <div className="ltb-tooltip-grid">
           <TooltipRow label="Price" value={formatPrice(row.price)} />
-          <TooltipRow label="EMA 50W" value={formatPrice(row.ema50)} />
-          <TooltipRow
-            label="Supertrend"
-            value={row.supertrend == null
-              ? '—'
-              : `${formatPrice(row.supertrend)} (${formatTrend(row.trend)})`}
-          />
+          <TooltipRow label="EMA 50W trail" value={formatPrice(row.ema50)} />
           <TooltipRow label="Momentum score" value={formatScore(row.momentumScore)} />
         </div>
       )}
@@ -105,6 +119,9 @@ function IndexTooltip({ activeDate, weekly, weeklyDates, breakouts }) {
                     label={event.isLongTerm ? 'Long-term' : 'Short-term'}
                     tone={event.isLongTerm ? 'brand' : 'neutral'}
                   />
+                  {event.isAth && (
+                    <StatusBadge label="ATH" tone="info" title="All-time-high breakout" />
+                  )}
                   <StatusBadge status={event.status} />
                   {flags.length > 0 && <span className="ltb-tooltip-muted">{flags.join(' · ')}</span>}
                 </div>
@@ -112,6 +129,10 @@ function IndexTooltip({ activeDate, weekly, weeklyDates, breakouts }) {
                   <TooltipRow label="Peak" value={`${formatDate(event.peakDate)} @ ${formatPrice(event.peakPrice)}`} />
                   <TooltipRow label="Entry" value={`${formatDate(event.breakoutDate)} @ ${formatPrice(event.entryPrice)}`} />
                   <TooltipRow label="Weeks to break" value={formatWeeks(event.weeksToBreak)} />
+                  <TooltipRow label="Hold" value={formatWeeks(event.holdWeeks)} />
+                  {Number.isFinite(event.returnPct) && (
+                    <TooltipRow label="Total return" value={formatSignedPercent(event.returnPct)} />
+                  )}
                 </div>
               </div>
             );
@@ -157,6 +178,12 @@ function indexBreakoutColumns() {
       ),
     },
     {
+      key: 'isAth',
+      header: 'ATH',
+      align: 'center',
+      render: (row) => <AthBadge event={row} />,
+    },
+    {
       key: 'momentumScore',
       header: 'Momentum',
       align: 'right',
@@ -184,10 +211,50 @@ function indexBreakoutColumns() {
       header: 'Status',
       render: (row) => <StatusBadge status={row.status} />,
     },
+    {
+      key: 'holdWeeks',
+      header: 'Hold',
+      align: 'right',
+      render: (row) => <HoldWeeksCell event={row} />,
+    },
+    {
+      key: 'returnPct',
+      header: 'Return %',
+      align: 'right',
+      render: (row) => {
+        if (!Number.isFinite(row.returnPct)) {
+          return '—';
+        }
+        return (
+          <span className={row.returnPct < 0 ? 'ltb-negative' : row.returnPct > 0 ? 'ltb-positive' : ''}>
+            {formatSignedPercent(row.returnPct)}
+          </span>
+        );
+      },
+    },
+    {
+      key: 'cagrPct',
+      header: 'CAGR %',
+      align: 'right',
+      render: (row) => {
+        if (!Number.isFinite(row.cagrPct)) {
+          return '—';
+        }
+        return (
+          <span className={row.cagrPct < 0 ? 'ltb-negative' : row.cagrPct > 0 ? 'ltb-positive' : ''}>
+            {formatSignedPercent(row.cagrPct)}
+          </span>
+        );
+      },
+    },
   ];
 }
 
-export default function IndexDetailPanel({ detail, summaryIndex }) {
+export default function IndexDetailPanel({
+  detail,
+  summaryIndex,
+  priceScaleMode = 'log',
+}) {
   const chartData = useMemo(() => buildChartData(detail), [detail]);
   const entity = detail?.entity || summaryIndex || {};
   const latestRow = chartData.weekly[chartData.weekly.length - 1] || null;
@@ -204,8 +271,8 @@ export default function IndexDetailPanel({ detail, summaryIndex }) {
             {indexId && <span className="ltb-muted"> · {indexId}</span>}
           </p>
           <p className="ltb-detail-description">
-            Index price and momentum history with peak breakout markers. No fundamentals, volume or
-            stock return analysis is shown for indices.
+            Index price and momentum history with peak breakout markers and EMA 50W trail exits.
+            Fundamentals and volume are not shown for indices.
           </p>
         </div>
         <div className="ltb-detail-stats">
@@ -244,14 +311,16 @@ export default function IndexDetailPanel({ detail, summaryIndex }) {
         >
           <div className="ltb-chart-legend" aria-label="Index chart legend">
             <LegendLine color={COLORS.price} label="Price" />
-            <LegendLine color={COLORS.ema50} label="EMA 50W" dashed />
-            <LegendLine color={COLORS.supertrendUp} label="Supertrend up" />
-            <LegendLine color={COLORS.supertrendDown} label="Supertrend down" />
+            <LegendLine color={COLORS.ema50} label="EMA 50W trail" dashed />
             <LegendLine color={COLORS.peak} label="Broken peak to breakout" dashed />
             <LegendMarker color={COLORS.entry} label="Breakout entry" direction="up" />
             <LegendMarker color={COLORS.exit} label="Exit" direction="down" />
           </div>
-          <IndexPriceMomentumChart detail={detail} weekly={chartData.weekly} />
+          <IndexPriceMomentumChart
+            detail={detail}
+            weekly={chartData.weekly}
+            priceScaleMode={priceScaleMode}
+          />
         </SyncedChartGroup>
       </div>
 
@@ -270,7 +339,12 @@ export default function IndexDetailPanel({ detail, summaryIndex }) {
   );
 }
 
-export function IndexDetailLoader({ detailFile, dataClient, summaryIndex }) {
+export function IndexDetailLoader({
+  detailFile,
+  dataClient,
+  summaryIndex,
+  priceScaleMode = 'log',
+}) {
   const cached = detailFile ? dataClient?.peekDetail?.(detailFile) : null;
   const [state, setState] = useState(() => (
     cached
@@ -321,5 +395,11 @@ export function IndexDetailLoader({ detailFile, dataClient, summaryIndex }) {
       />
     );
   }
-  return <IndexDetailPanel detail={state.detail} summaryIndex={summaryIndex} />;
+  return (
+    <IndexDetailPanel
+      detail={state.detail}
+      summaryIndex={summaryIndex}
+      priceScaleMode={priceScaleMode}
+    />
+  );
 }

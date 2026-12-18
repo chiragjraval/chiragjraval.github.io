@@ -37,13 +37,30 @@ export default function FilterPanel({
           onChange={(selectedYears) => update({ years: selectedYears })}
           allLabel="All"
           disabled={customRangeActive}
-          ariaLabel="Filter long-term breakouts by year"
+          ariaLabel="Filter stock breakouts by year"
         />
         {customRangeActive && (
           <p className="ltb-filter-note">
             The custom date range below overrides year pills. Clear the range to use year selection again.
           </p>
         )}
+      </div>
+
+      <div className="ltb-filter-section">
+        <h2>ATH breakout</h2>
+        <FilterPills
+          options={[
+            { value: 'ath', label: 'ATH' },
+            { value: 'non-ath', label: 'Non-ATH' },
+          ]}
+          selected={!filters.athFilter || filters.athFilter === 'all' ? [] : [filters.athFilter]}
+          onChange={(selected) => update({ athFilter: selected[0] || 'all' })}
+          allLabel="All"
+          ariaLabel="Filter breakouts by ATH status"
+        />
+        <p className="ltb-filter-note">
+          ATH breakouts broke a peak that was an all-time high when the peak formed.
+        </p>
       </div>
 
       <div className="ltb-filter-section">
@@ -65,12 +82,12 @@ export default function FilterPanel({
           id={`${idPrefix}-weeks`}
           label="Minimum duration (weeks)"
           value={filters.minWeeks}
-          min={50}
+          min={1}
           max={maxDuration}
           step={1}
           onChange={(minWeeks) => update({ minWeeks })}
           formatValue={(value) => `${formatInteger(value)} weeks`}
-          description="Weeks from peak to breakout. Long-term events require at least 50 weeks."
+          description="Weeks from peak to breakout. Default is 50 weeks for long-term events; lower it to include short-term events."
         />
         <ThresholdSlider
           id={`${idPrefix}-fundamentals`}

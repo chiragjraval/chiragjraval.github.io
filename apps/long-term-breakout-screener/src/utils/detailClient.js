@@ -36,14 +36,11 @@ export function validateDetail(payload) {
   const weeklyColumns = Array.isArray(weekly?.columns) ? weekly.columns : [];
   const hasRequiredWeeklyColumns =
     weeklyColumns.includes('date') && weeklyColumns.includes('price');
-  const hasRetiredWeeklyColumns =
-    weeklyColumns.includes('supertrend') || weeklyColumns.includes('trend');
   if (
     !weekly
     || !Array.isArray(weekly.columns)
     || !Array.isArray(weekly.rows)
     || !hasRequiredWeeklyColumns
-    || hasRetiredWeeklyColumns
   ) {
     throw new Error('Detail file is missing weekly columns/rows');
   }

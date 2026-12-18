@@ -32,7 +32,32 @@ function valueCell(value, formatter) {
   );
 }
 
-export default function BreakoutAnalysisTab({ breakouts, summary, dataClient }) {
+function AthBadge({ event }) {
+  if (!event?.isAth) {
+    return <span className="ltb-muted">—</span>;
+  }
+  return <StatusBadge label="ATH" tone="info" title="All-time-high breakout" />;
+}
+
+function HoldWeeksCell({ event }) {
+  if (!event || !Number.isFinite(event.holdWeeks)) {
+    return '—';
+  }
+  const status = event.status === 'OPEN' ? 'Open' : 'Closed';
+  const label = `${status} trade held for ${event.holdWeeks} ${event.holdWeeks === 1 ? 'week' : 'weeks'}`;
+  return (
+    <span className="ltb-hold-value" title={label} aria-label={label}>
+      {formatWeeks(event.holdWeeks)}
+    </span>
+  );
+}
+
+export default function BreakoutAnalysisTab({
+  breakouts,
+  summary,
+  dataClient,
+  priceScaleMode = 'log',
+}) {
   const events = useMemo(
     () => (Array.isArray(breakouts) ? breakouts : []),
     [breakouts],
@@ -76,6 +101,22 @@ export default function BreakoutAnalysisTab({ breakouts, summary, dataClient }) 
       render: (row) => formatWeeks(row.weeksToBreak),
     },
     {
+      key: 'isLongTerm',
+      header: 'Term',
+      render: (row) => (
+        <StatusBadge
+          label={row.isLongTerm ? 'Long-term' : 'Short-term'}
+          tone={row.isLongTerm ? 'brand' : 'neutral'}
+        />
+      ),
+    },
+    {
+      key: 'isAth',
+      header: 'ATH',
+      align: 'center',
+      render: (row) => <AthBadge event={row} />,
+    },
+    {
       key: 'entryPrice',
       header: 'Entry',
       align: 'right',
@@ -99,6 +140,12 @@ export default function BreakoutAnalysisTab({ breakouts, summary, dataClient }) 
       render: (row) => <StatusBadge status={row.status} />,
     },
     {
+      key: 'holdWeeks',
+      header: 'Hold',
+      align: 'right',
+      render: (row) => <HoldWeeksCell event={row} />,
+    },
+    {
       key: 'returnPct',
       header: 'Return %',
       align: 'right',
@@ -115,8 +162,9 @@ export default function BreakoutAnalysisTab({ breakouts, summary, dataClient }) 
   return (
     <section className="ltb-tab-panel ltb-analysis" aria-label="Breakout analysis">
       <p className="ltb-result-line">
-        <strong>{formatInteger(events.length)}</strong> long-term stock breakouts (≥50 weeks) across{' '}
-        {formatInteger(years.length)} breakout years. Indices are excluded from this analysis.
+        <strong>{formatInteger(events.length)}</strong> stock breakouts across{' '}
+        {formatInteger(years.length)} breakout years. The default minimum duration is 50 weeks;
+        lower the duration filter to include short-term events. Indices are excluded from this analysis.
       </p>
 
       <FilterPanel
@@ -149,12 +197,13 @@ export default function BreakoutAnalysisTab({ breakouts, summary, dataClient }) 
                   companyCode: row.companyCode,
                 }}
                 thisWeekEvents={summaryStock?.thisWeekBreakouts}
+                priceScaleMode={priceScaleMode}
               />
             );
           }}
           defaultSort={{ key: 'breakoutDate', direction: 'desc' }}
-          ariaLabel="Matching long-term breakouts"
-          emptyMessage="No long-term breakouts match the current filters."
+          ariaLabel="Matching stock breakouts"
+          emptyMessage="No stock breakouts match the current filters."
         />
       </div>
     </section>

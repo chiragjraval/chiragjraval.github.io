@@ -48,27 +48,6 @@ export function buildChartData(detail) {
   };
 }
 
-export function buildTrendRuns(weekly) {
-  const runs = [];
-  let current = null;
-  (weekly || []).forEach((row, index) => {
-    if (!row || row.supertrend == null || row.trend == null) {
-      current = null;
-      return;
-    }
-    if (!current || current.trend !== row.trend) {
-      const previous = weekly[index - 1];
-      current = { trend: row.trend, rows: [] };
-      if (previous && previous.supertrend != null && previous.trend != null) {
-        current.rows.push(previous);
-      }
-      runs.push(current);
-    }
-    current.rows.push(row);
-  });
-  return runs;
-}
-
 export function buildBreakoutMatches(breakouts, activeDate) {
   if (!activeDate) {
     return [];

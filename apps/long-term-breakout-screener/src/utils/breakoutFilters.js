@@ -144,6 +144,7 @@ export function summarizeBreakouts(events) {
   const companies = new Set();
   let openCount = 0;
   let closedCount = 0;
+  let athCount = 0;
   for (const event of list) {
     const companyKey = event?.screenerCompanyId ?? event?.companyCode ?? event?.companyName;
     if (companyKey != null) {
@@ -153,6 +154,9 @@ export function summarizeBreakouts(events) {
       openCount += 1;
     } else if (event?.status === 'CLOSED') {
       closedCount += 1;
+    }
+    if (event?.isAth === true) {
+      athCount += 1;
     }
   }
 
@@ -166,6 +170,7 @@ export function summarizeBreakouts(events) {
     returnsCount: returns.length,
     openCount,
     closedCount,
+    athCount,
   };
 }
 

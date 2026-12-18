@@ -46,19 +46,6 @@ export function formatWeeks(value) {
   return isFiniteNumber(value) ? `${formatInteger(value)}w` : '—';
 }
 
-export function formatTrend(trend) {
-  if (trend === 1) {
-    return 'Uptrend';
-  }
-  if (trend === -1) {
-    return 'Downtrend';
-  }
-  if (trend === 0) {
-    return 'Neutral';
-  }
-  return '—';
-}
-
 export function formatDateTime(value) {
   if (!value) {
     return '—';
@@ -93,13 +80,9 @@ export function formatMonthYear(value) {
 }
 
 export function formatExitLabel(event) {
-  if (!event || !event.isLongTerm) {
+  if (!event || !isFiniteNumber(event.returnPct)) {
     return null;
   }
   const statusPrefix = event.status === 'OPEN' ? 'OPEN · Total ' : 'Total ';
-  const total = formatSignedPercent(event.returnPct);
-  const cagr = isFiniteNumber(event.cagrPct)
-    ? ` · CAGR ${formatSignedPercent(event.cagrPct)}`
-    : '';
-  return `${statusPrefix}${total}${cagr}`;
+  return `${statusPrefix}${formatSignedPercent(event.returnPct)}`;
 }

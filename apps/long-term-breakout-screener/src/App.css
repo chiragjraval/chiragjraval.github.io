@@ -40,9 +40,145 @@
   margin-top: 1rem;
 }
 
+.ltb-price-scale {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.ltb-price-scale-label {
+  color: var(--fdl-color-muted);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.ltb-segmented-control {
+  background: var(--fdl-color-surface);
+  border: 1px solid var(--fdl-color-border);
+  border-radius: 0.45rem;
+  display: inline-flex;
+  overflow: hidden;
+}
+
+.ltb-segment-button {
+  background: transparent;
+  border: 0;
+  border-right: 1px solid var(--fdl-color-border);
+  color: var(--fdl-color-text);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 650;
+  padding: 0.35rem 0.65rem;
+}
+
+.ltb-segment-button:last-child {
+  border-right: 0;
+}
+
+.ltb-segment-button:hover,
+.ltb-segment-button:focus-visible {
+  background: var(--fdl-color-canvas);
+}
+
+.ltb-segment-button.is-active {
+  background: var(--fdl-color-brand);
+  color: #fff;
+}
+
 .ltb-tab-panel {
   display: grid;
   gap: var(--fdl-space-4);
+}
+
+.ltb-week-nav {
+  align-items: end;
+  background: var(--fdl-color-surface);
+  border: 1px solid var(--fdl-color-border);
+  border-radius: 0.55rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--fdl-space-3);
+  justify-content: space-between;
+  padding: 0.75rem;
+}
+
+.ltb-week-pills-wrap {
+  display: grid;
+  flex: 1 1 30rem;
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.ltb-week-nav-head {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: space-between;
+}
+
+.ltb-week-nav-label {
+  color: var(--fdl-color-brand-strong);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ltb-week-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.ltb-week-pill {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.35rem;
+}
+
+.ltb-week-pill-count {
+  background: rgba(23, 50, 77, 0.1);
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 1.4;
+  min-width: 1.2rem;
+  padding: 0 0.3rem;
+  text-align: center;
+}
+
+.ltb-week-pill.is-active .ltb-week-pill-count {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.ltb-week-select {
+  flex: 0 1 18rem;
+  min-width: min(100%, 15rem);
+}
+
+.ltb-filter-group {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.ltb-filter-label {
+  color: var(--fdl-color-muted);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ltb-hold-value {
+  cursor: help;
+  font-variant-numeric: tabular-nums;
 }
 
 .ltb-toolbar {
@@ -496,6 +632,24 @@
   .ltb-toolbar {
     align-items: stretch;
     flex-direction: column;
+  }
+
+  .ltb-week-nav {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .ltb-week-pills-wrap,
+  .ltb-week-select {
+    flex: 1 1 auto;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .ltb-price-scale {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.3rem;
   }
 
   .ltb-search-field {

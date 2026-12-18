@@ -185,6 +185,7 @@ test('summarizeBreakouts averages non-null returns and camp; handles empty sets'
   assert.ok(Math.abs(summary.winRate - (2 / 3) * 100) < 1e-9);
   assert.equal(summary.openCount, 2);
   assert.equal(summary.closedCount, 2);
+  assert.equal(summary.athCount, 2);
 
   assert.deepEqual(summarizeBreakouts([]), {
     count: 0,
@@ -196,6 +197,7 @@ test('summarizeBreakouts averages non-null returns and camp; handles empty sets'
     returnsCount: 0,
     openCount: 0,
     closedCount: 0,
+    athCount: 0,
   });
 });
 

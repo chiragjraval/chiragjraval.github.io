@@ -47,14 +47,6 @@ test('validators accept supported payloads and reject malformed ones', () => {
   assert.throws(() => validateDetail({ schemaVersion: 1, entity: {}, weekly: { columns: ['date', 'price'], rows: [] } }), /schema version/);
   assert.throws(() => validateDetail({ schemaVersion: 2, entity: {}, weekly: { columns: ['date'], rows: [] } }), /weekly columns/);
   assert.throws(
-    () => validateDetail({
-      schemaVersion: 2,
-      entity: {},
-      weekly: { columns: ['date', 'price', 'supertrend', 'trend'], rows: [] },
-    }),
-    /weekly columns/,
-  );
-  assert.throws(
     () => validateDetail({ schemaVersion: 2, entity: {}, weekly: { columns: ['date', 'price'], rows: [] }, quarterly: { columns: [], rows: [] } }),
     /quarterly shape/,
   );

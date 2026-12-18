@@ -22,7 +22,6 @@ import {
   formatQuarter,
   formatScore,
   formatSignedPercent,
-  formatTrend,
   formatWeeks,
 } from '../utils/formatting.js';
 import StockPriceVolumeMomentumChart from './charts/StockPriceVolumeMomentumChart.jsx';
@@ -76,6 +75,26 @@ function TooltipRow({ label, value }) {
   );
 }
 
+function AthBadge({ event }) {
+  if (!event?.isAth) {
+    return <span className="ltb-muted">—</span>;
+  }
+  return <StatusBadge label="ATH" tone="info" title="All-time-high breakout" />;
+}
+
+function HoldWeeksCell({ event }) {
+  if (!event || !Number.isFinite(event.holdWeeks)) {
+    return '—';
+  }
+  const status = event.status === 'OPEN' ? 'Open' : 'Closed';
+  const label = `${status} trade held for ${event.holdWeeks} ${event.holdWeeks === 1 ? 'week' : 'weeks'}`;
+  return (
+    <span className="ltb-hold-value" title={label} aria-label={label}>
+      {formatWeeks(event.holdWeeks)}
+    </span>
+  );
+}
+
 function StockCombinedTooltip({
   activeDate,
   weekly,
@@ -100,13 +119,7 @@ function StockCombinedTooltip({
       {weeklyRow && (
         <div className="ltb-tooltip-grid">
           <TooltipRow label="Price" value={formatPrice(weeklyRow.price)} />
-          <TooltipRow label="EMA 50W" value={formatPrice(weeklyRow.ema50)} />
-          <TooltipRow
-            label="Supertrend"
-            value={weeklyRow.supertrend == null
-              ? '—'
-              : `${formatPrice(weeklyRow.supertrend)} (${formatTrend(weeklyRow.trend)})`}
-          />
+          <TooltipRow label="EMA 50W trail" value={formatPrice(weeklyRow.ema50)} />
           <TooltipRow
             label="Volume"
             value={weeklyRow.volume == null ? '—' : formatNumber(weeklyRow.volume, 0)}
@@ -172,6 +185,9 @@ function StockCombinedTooltip({
                     label={event.isLongTerm ? 'Long-term' : 'Short-term'}
                     tone={event.isLongTerm ? 'brand' : 'neutral'}
                   />
+                  {event.isAth && (
+                    <StatusBadge label="ATH" tone="info" title="All-time-high breakout" />
+                  )}
                   <StatusBadge status={event.status} />
                   {flags.length > 0 && <span className="ltb-tooltip-muted">{flags.join(' · ')}</span>}
                 </div>
@@ -179,14 +195,9 @@ function StockCombinedTooltip({
                   <TooltipRow label="Peak" value={`${formatDate(event.peakDate)} @ ${formatPrice(event.peakPrice)}`} />
                   <TooltipRow label="Entry" value={`${formatDate(event.breakoutDate)} @ ${formatPrice(event.entryPrice)}`} />
                   <TooltipRow label="Weeks to break" value={formatWeeks(event.weeksToBreak)} />
-                  {event.isLongTerm && Number.isFinite(event.returnPct) && (
+                  <TooltipRow label="Hold" value={formatWeeks(event.holdWeeks)} />
+                  {Number.isFinite(event.returnPct) && (
                     <TooltipRow label="Total return" value={formatSignedPercent(event.returnPct)} />
-                  )}
-                  {event.isLongTerm && Number.isFinite(event.cagrPct) && (
-                    <TooltipRow label="CAGR" value={formatSignedPercent(event.cagrPct)} />
-                  )}
-                  {!event.isLongTerm && (
-                    <TooltipRow label="Return metrics" value="Not applicable (<50 weeks)" />
                   )}
                 </div>
               </div>
@@ -233,6 +244,12 @@ function breakoutColumns() {
       ),
     },
     {
+      key: 'isAth',
+      header: 'ATH',
+      align: 'center',
+      render: (row) => <AthBadge event={row} />,
+    },
+    {
       key: 'momentumScore',
       header: 'Momentum',
       align: 'right',
@@ -267,11 +284,17 @@ function breakoutColumns() {
       render: (row) => <StatusBadge status={row.status} />,
     },
     {
+      key: 'holdWeeks',
+      header: 'Hold',
+      align: 'right',
+      render: (row) => <HoldWeeksCell event={row} />,
+    },
+    {
       key: 'returnPct',
       header: 'Return %',
       align: 'right',
       render: (row) => {
-        if (!row.isLongTerm || !Number.isFinite(row.returnPct)) {
+        if (!Number.isFinite(row.returnPct)) {
           return '—';
         }
         return (
@@ -286,7 +309,7 @@ function breakoutColumns() {
       header: 'CAGR %',
       align: 'right',
       render: (row) => {
-        if (!row.isLongTerm || !Number.isFinite(row.cagrPct)) {
+        if (!Number.isFinite(row.cagrPct)) {
           return '—';
         }
         return (
@@ -299,7 +322,12 @@ function breakoutColumns() {
   ];
 }
 
-export default function StockDetailPanel({ detail, summaryStock, thisWeekEvents }) {
+export default function StockDetailPanel({
+  detail,
+  summaryStock,
+  thisWeekEvents,
+  priceScaleMode = 'log',
+}) {
   const chartData = useMemo(() => buildChartData(detail), [detail]);
   const entity = detail?.entity || summaryStock || {};
   const latestRow = chartData.weekly[chartData.weekly.length - 1] || null;
@@ -359,13 +387,17 @@ export default function StockDetailPanel({ detail, summaryStock, thisWeekEvents 
                   label={event.isLongTerm ? 'Long-term' : 'Short-term'}
                   tone={event.isLongTerm ? 'brand' : 'neutral'}
                 />
+                {event.isAth && (
+                  <StatusBadge label="ATH" tone="info" title="All-time-high breakout" />
+                )}
                 <span>
                   Peak {formatDate(event.peakDate)} @ {formatPrice(event.peakPrice)} · broke{' '}
                   {formatDate(event.breakoutDate)} @ {formatPrice(event.entryPrice)} ·{' '}
                   {formatWeeks(event.weeksToBreak)}
+                  {Number.isFinite(event.holdWeeks) && ` · Hold ${formatWeeks(event.holdWeeks)}`}
                 </span>
                 <StatusBadge status={event.status} />
-                {event.isLongTerm && Number.isFinite(event.returnPct) && (
+                {Number.isFinite(event.returnPct) && (
                   <span className={event.returnPct < 0 ? 'ltb-negative' : 'ltb-positive'}>
                     {formatSignedPercent(event.returnPct)}
                   </span>
@@ -394,15 +426,17 @@ export default function StockDetailPanel({ detail, summaryStock, thisWeekEvents 
         >
           <div className="ltb-chart-legend" aria-label="Price chart legend">
             <LegendLine color={COLORS.price} label="Price" />
-            <LegendLine color={COLORS.ema50} label="EMA 50W" dashed />
-            <LegendLine color={COLORS.supertrendUp} label="Supertrend up" />
-            <LegendLine color={COLORS.supertrendDown} label="Supertrend down" />
+            <LegendLine color={COLORS.ema50} label="EMA 50W trail" dashed />
             <LegendLine color={COLORS.peak} label="Broken peak to breakout" dashed />
             <LegendLine color={COLORS.peakUnbroken} label="Unbroken peak" dashed />
             <LegendMarker color={COLORS.entry} label="Entry" direction="up" />
             <LegendMarker color={COLORS.exit} label="Exit / latest" direction="down" />
           </div>
-          <StockPriceVolumeMomentumChart detail={detail} weekly={chartData.weekly} />
+          <StockPriceVolumeMomentumChart
+            detail={detail}
+            weekly={chartData.weekly}
+            priceScaleMode={priceScaleMode}
+          />
           <div className="ltb-chart-legend ltb-chart-legend-fundamentals" aria-label="Fundamentals chart legend">
             <LegendBar color={COLORS.revenue} label="Revenue TTM" />
             <LegendBar color={COLORS.netProfit} label="Net profit TTM" />
@@ -434,6 +468,7 @@ export function StockDetailLoader({
   dataClient,
   summaryStock,
   thisWeekEvents,
+  priceScaleMode = 'log',
 }) {
   const cached = detailFile ? dataClient?.peekDetail?.(detailFile) : null;
   const [state, setState] = useState(() => (
@@ -490,6 +525,7 @@ export function StockDetailLoader({
       detail={state.detail}
       summaryStock={summaryStock}
       thisWeekEvents={thisWeekEvents}
+      priceScaleMode={priceScaleMode}
     />
   );
 }

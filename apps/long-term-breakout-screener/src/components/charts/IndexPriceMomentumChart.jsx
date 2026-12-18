@@ -8,26 +8,36 @@ import {
   PointMarker,
   Segment,
   linearScale,
+  logScale,
+  logTicks,
   nearestIndex,
   niceTicks,
   paddedExtent,
 } from '@common-screener';
-import { buildTrendRuns, parseWeekly } from '../../utils/detailData.js';
+import { parseWeekly } from '../../utils/detailData.js';
 import {
   INDEX_CHART_MARGINS,
   buildDateTicks,
+  clampLabelPosition,
   splitPlotHeight,
 } from '../../utils/chartLayout.js';
-import { formatMonthYear, formatNumber } from '../../utils/formatting.js';
+import {
+  formatExitLabel,
+  formatMonthYear,
+  formatNumber,
+} from '../../utils/formatting.js';
 
 function indexPriceTickFormatter(value) {
   return formatNumber(value, Math.abs(value) >= 1000 ? 0 : 1);
 }
 
-export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp }) {
+export default function IndexPriceMomentumChart({
+  detail,
+  weekly: weeklyProp,
+  priceScaleMode = 'log',
+}) {
   const weekly = useMemo(() => weeklyProp || parseWeekly(detail), [weeklyProp, detail]);
   const weeklyDates = useMemo(() => weekly.map((row) => row.date).filter(Boolean), [weekly]);
-  const trendRuns = useMemo(() => buildTrendRuns(weekly), [weekly]);
   const peaks = Array.isArray(detail?.peaks) ? detail.peaks : [];
   const breakouts = Array.isArray(detail?.breakouts) ? detail.breakouts : [];
   const entity = detail?.entity || {};
@@ -58,7 +68,6 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp }) 
         for (const row of scaleRows) {
           if (Number.isFinite(row.price)) priceValues.push(row.price);
           if (Number.isFinite(row.ema50)) priceValues.push(row.ema50);
-          if (Number.isFinite(row.supertrend)) priceValues.push(row.supertrend);
         }
         for (const peak of peaks) {
           if (!Number.isFinite(peak?.peakPrice) || !peak?.peakDate) {
@@ -73,9 +82,31 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp }) 
             priceValues.push(peak.peakPrice);
           }
         }
-        const priceDomain = paddedExtent(priceValues, 0.06);
-        const priceTicks = niceTicks(priceDomain[0], priceDomain[1], 4);
-        const yPrice = linearScale(priceDomain, [pricePane.bottom, pricePane.top]);
+        for (const event of breakouts) {
+          if (Number.isFinite(event?.entryPrice) && isInDomain(event.breakoutDate)) {
+            priceValues.push(event.entryPrice);
+          }
+          if (Number.isFinite(event?.exitPrice) && isInDomain(event.exitDate)) {
+            priceValues.push(event.exitPrice);
+          }
+        }
+        const canUseLogPriceScale = priceScaleMode === 'log'
+          && priceValues.length > 0
+          && priceValues.every((value) => value > 0);
+        let priceDomain;
+        let priceTicks;
+        let yPrice;
+        if (canUseLogPriceScale) {
+          const logValues = priceValues.map((value) => Math.log10(value));
+          const [logMin, logMax] = paddedExtent(logValues, 0.06);
+          priceDomain = [10 ** logMin, 10 ** logMax];
+          priceTicks = logTicks(priceDomain[0], priceDomain[1], 4);
+          yPrice = logScale(priceDomain, [pricePane.bottom, pricePane.top]);
+        } else {
+          priceDomain = paddedExtent(priceValues, 0.06);
+          priceTicks = niceTicks(priceDomain[0], priceDomain[1], 4);
+          yPrice = linearScale(priceDomain, [pricePane.bottom, pricePane.top]);
+        }
         const yMomentum = linearScale([0, 100], [momentumPane.bottom, momentumPane.top]);
 
         const xTicks = buildDateTicks(
@@ -164,16 +195,6 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp }) 
                 strokeDasharray="4 3"
                 opacity={0.92}
               />
-              {trendRuns.map((run, index) => (
-                <LineSeries
-                  key={`trend-${run.trend}-${index}`}
-                  data={run.rows}
-                  x={(row) => frame.xForDate(row.date)}
-                  y={(row) => (row.supertrend == null ? null : yPrice(row.supertrend))}
-                  stroke={run.trend === 1 ? COLORS.supertrendUp : COLORS.supertrendDown}
-                  strokeWidth={1.9}
-                />
-              ))}
 
               {breakouts.map((event, index) => {
                 if (!event?.breakoutDate || !Number.isFinite(event.entryPrice)) {
@@ -199,25 +220,54 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp }) 
                 );
               })}
               {breakouts.map((event, index) => {
-                if (!event?.exitDate || !Number.isFinite(event.exitPrice)) {
+                if (
+                  !event?.exitDate
+                  || !Number.isFinite(event.exitPrice)
+                  || !isInDomain(event.exitDate)
+                ) {
                   return null;
                 }
                 const x = frame.xForDate(event.exitDate);
                 const y = yPrice(event.exitPrice);
+                const label = formatExitLabel(event);
                 if (![x, y].every(Number.isFinite)) {
                   return null;
                 }
+                const anchor = x > plot.right - 110
+                  ? 'end'
+                  : x < plot.left + 110
+                    ? 'start'
+                    : 'middle';
+                const textX = clampLabelPosition(x, plot.left + 2, plot.right - 2);
+                const preferredY = y - 9;
+                const labelY = clampLabelPosition(
+                  preferredY < pricePane.top + 12 ? y + 17 : preferredY,
+                  pricePane.top + 11,
+                  pricePane.bottom - 5,
+                );
                 return (
-                  <PointMarker
-                    key={`exit-${event.eventId || index}`}
-                    x={x}
-                    y={y}
-                    shape="triangle-down"
-                    size={event.isLongTerm ? 4 : 3}
-                    fill={COLORS.exit}
-                    stroke={COLORS.surface}
-                    strokeWidth={0.85}
-                  />
+                  <React.Fragment key={`exit-${event.eventId || index}`}>
+                    <PointMarker
+                      x={x}
+                      y={y}
+                      shape="triangle-down"
+                      size={event.isLongTerm ? 4 : 3}
+                      fill={COLORS.exit}
+                      stroke={COLORS.surface}
+                      strokeWidth={0.85}
+                      opacity={event.isLongTerm ? 1 : 0.78}
+                    />
+                    {label && (
+                      <text
+                        className={`ltb-exit-label ${event.returnPct < 0 ? 'is-negative' : 'is-positive'}`}
+                        x={textX}
+                        y={labelY}
+                        textAnchor={anchor}
+                      >
+                        {label}
+                      </text>
+                    )}
+                  </React.Fragment>
                 );
               })}
 

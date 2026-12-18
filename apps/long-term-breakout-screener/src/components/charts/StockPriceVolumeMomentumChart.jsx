@@ -9,11 +9,13 @@ import {
   PointMarker,
   Segment,
   linearScale,
+  logScale,
+  logTicks,
   nearestIndex,
   niceTicks,
   paddedExtent,
 } from '@common-screener';
-import { buildTrendRuns, parseWeekly } from '../../utils/detailData.js';
+import { parseWeekly } from '../../utils/detailData.js';
 import {
   STOCK_CHART_MARGINS,
   buildDateTicks,
@@ -32,10 +34,13 @@ function priceTickFormatter(value) {
   return formatNumber(value, Math.abs(value) >= 1000 ? 0 : 1);
 }
 
-export default function StockPriceVolumeMomentumChart({ detail, weekly: weeklyProp }) {
+export default function StockPriceVolumeMomentumChart({
+  detail,
+  weekly: weeklyProp,
+  priceScaleMode = 'log',
+}) {
   const weekly = useMemo(() => weeklyProp || parseWeekly(detail), [weeklyProp, detail]);
   const weeklyDates = useMemo(() => weekly.map((row) => row.date).filter(Boolean), [weekly]);
-  const trendRuns = useMemo(() => buildTrendRuns(weekly), [weekly]);
   const peaks = Array.isArray(detail?.peaks) ? detail.peaks : [];
   const breakouts = Array.isArray(detail?.breakouts) ? detail.breakouts : [];
   const entity = detail?.entity || {};
@@ -71,7 +76,6 @@ export default function StockPriceVolumeMomentumChart({ detail, weekly: weeklyPr
         for (const row of scaleRows) {
           if (Number.isFinite(row.price)) priceValues.push(row.price);
           if (Number.isFinite(row.ema50)) priceValues.push(row.ema50);
-          if (Number.isFinite(row.supertrend)) priceValues.push(row.supertrend);
           if (Number.isFinite(row.volume)) volumeValues.push(row.volume);
         }
         for (const peak of peaks) {
@@ -87,10 +91,32 @@ export default function StockPriceVolumeMomentumChart({ detail, weekly: weeklyPr
             priceValues.push(peak.peakPrice);
           }
         }
+        for (const event of breakouts) {
+          if (Number.isFinite(event?.entryPrice) && isInDomain(event.breakoutDate)) {
+            priceValues.push(event.entryPrice);
+          }
+          if (Number.isFinite(event?.exitPrice) && isInDomain(event.exitDate)) {
+            priceValues.push(event.exitPrice);
+          }
+        }
 
-        const priceDomain = paddedExtent(priceValues, 0.06);
-        const priceTicks = niceTicks(priceDomain[0], priceDomain[1], 4);
-        const yPrice = linearScale(priceDomain, [pricePane.bottom, pricePane.top]);
+        const canUseLogPriceScale = priceScaleMode === 'log'
+          && priceValues.length > 0
+          && priceValues.every((value) => value > 0);
+        let priceDomain;
+        let priceTicks;
+        let yPrice;
+        if (canUseLogPriceScale) {
+          const logValues = priceValues.map((value) => Math.log10(value));
+          const [logMin, logMax] = paddedExtent(logValues, 0.06);
+          priceDomain = [10 ** logMin, 10 ** logMax];
+          priceTicks = logTicks(priceDomain[0], priceDomain[1], 4);
+          yPrice = logScale(priceDomain, [pricePane.bottom, pricePane.top]);
+        } else {
+          priceDomain = paddedExtent(priceValues, 0.06);
+          priceTicks = niceTicks(priceDomain[0], priceDomain[1], 4);
+          yPrice = linearScale(priceDomain, [pricePane.bottom, pricePane.top]);
+        }
 
         const maxVolume = volumeValues.length > 0 ? Math.max(...volumeValues) : 1;
         const volumeDomain = [0, Math.max(1, maxVolume * 1.12)];
@@ -199,16 +225,6 @@ export default function StockPriceVolumeMomentumChart({ detail, weekly: weeklyPr
                 strokeDasharray="4 3"
                 opacity={0.92}
               />
-              {trendRuns.map((run, index) => (
-                <LineSeries
-                  key={`trend-${run.trend}-${index}`}
-                  data={run.rows}
-                  x={(row) => frame.xForDate(row.date)}
-                  y={(row) => (row.supertrend == null ? null : yPrice(row.supertrend))}
-                  stroke={run.trend === 1 ? COLORS.supertrendUp : COLORS.supertrendDown}
-                  strokeWidth={1.9}
-                />
-              ))}
 
               {breakouts.map((event, index) => {
                 if (!event?.breakoutDate || !Number.isFinite(event.entryPrice)) {
@@ -236,8 +252,7 @@ export default function StockPriceVolumeMomentumChart({ detail, weekly: weeklyPr
 
               {breakouts.map((event, index) => {
                 if (
-                  !event?.isLongTerm
-                  || !event.exitDate
+                  !event?.exitDate
                   || !Number.isFinite(event.exitPrice)
                   || !isInDomain(event.exitDate)
                 ) {
@@ -261,16 +276,18 @@ export default function StockPriceVolumeMomentumChart({ detail, weekly: weeklyPr
                   pricePane.top + 11,
                   pricePane.bottom - 5,
                 );
+                const exitSize = event.isLongTerm ? 4.2 : 3.4;
                 return (
                   <React.Fragment key={`exit-${event.eventId || index}`}>
                     <PointMarker
                       x={x}
                       y={y}
                       shape="triangle-down"
-                      size={4.2}
+                      size={exitSize}
                       fill={COLORS.exit}
                       stroke={COLORS.surface}
                       strokeWidth={0.85}
+                      opacity={event.isLongTerm ? 1 : 0.78}
                     />
                     {label && (
                       <text

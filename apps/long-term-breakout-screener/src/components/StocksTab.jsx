@@ -13,7 +13,7 @@ import {
 } from '../utils/formatting.js';
 import { StockDetailLoader } from './StockDetailPanel.jsx';
 
-export default function StocksTab({ summary, dataClient }) {
+export default function StocksTab({ summary, dataClient, priceScaleMode = 'log' }) {
   const idPrefix = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const [search, setSearch] = useState('');
   const stocks = useMemo(
@@ -126,6 +126,7 @@ export default function StocksTab({ summary, dataClient }) {
             dataClient={dataClient}
             summaryStock={row}
             thisWeekEvents={row.thisWeekBreakouts}
+            priceScaleMode={priceScaleMode}
           />
         )}
         defaultSort={{ key: 'company', direction: 'asc' }}

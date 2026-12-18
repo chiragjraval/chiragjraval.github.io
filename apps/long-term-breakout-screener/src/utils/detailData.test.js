@@ -4,7 +4,6 @@ import {
   parseWeekly,
   parseQuarterly,
   buildChartData,
-  buildTrendRuns,
   buildBreakoutMatches,
 } from './detailData.js';
 import {
@@ -17,7 +16,6 @@ import {
   formatScore,
   formatDateTime,
   formatMonthYear,
-  formatTrend,
   formatExitLabel,
 } from './formatting.js';
 
@@ -26,10 +24,10 @@ test('columnar detail parsing maps columns to objects and nulls', () => {
     entity: { companyCode: 'ABC' },
     asOfWeek: '2026-01-15',
     weekly: {
-      columns: ['date', 'price', 'ema50', 'volume', 'volumeEma50', 'supertrend', 'trend', 'momentumScore'],
+      columns: ['date', 'price', 'ema50', 'volume', 'volumeEma50', 'momentumScore'],
       rows: [
-        ['2026-01-08', 100.5, null, 1000, 900.5, null, 0, null],
-        ['2026-01-15', 110, 105.2, null, null, 101.5, 1, 72.3],
+        ['2026-01-08', 100.5, null, 1000, 900.5, null],
+        ['2026-01-15', 110, 105.2, null, null, 72.3],
       ],
     },
     quarterly: {
@@ -49,13 +47,12 @@ test('columnar detail parsing maps columns to objects and nulls', () => {
     ema50: null,
     volume: 1000,
     volumeEma50: 900.5,
-    supertrend: null,
-    trend: 0,
     momentumScore: null,
   });
   assert.equal(weekly[1].price, 110);
   assert.equal(weekly[1].ema50, 105.2);
   assert.equal(weekly[1].volume, null);
+  assert.equal(weekly[1].momentumScore, 72.3);
 
   const quarterly = parseQuarterly(detail);
   assert.deepEqual(quarterly, [{
@@ -72,22 +69,6 @@ test('columnar detail parsing maps columns to objects and nulls', () => {
   assert.deepEqual(chart.quarterlyDates, ['2025-09-30']);
   assert.equal(chart.peaks.length, 1);
   assert.deepEqual(parseQuarterly({}), []);
-});
-
-test('trend runs split contiguous supertrend directions and include boundary continuity', () => {
-  const weekly = [
-    { date: '1', supertrend: 10, trend: 1 },
-    { date: '2', supertrend: 11, trend: 1 },
-    { date: '3', supertrend: 12, trend: -1 },
-    { date: '4', supertrend: 13, trend: -1 },
-    { date: '5', supertrend: null, trend: 0 },
-    { date: '6', supertrend: 14, trend: 1 },
-  ];
-  const runs = buildTrendRuns(weekly);
-  assert.equal(runs.length, 3);
-  assert.deepEqual(runs[0].rows.map((row) => row.date), ['1', '2']);
-  assert.deepEqual(runs[1].rows.map((row) => row.date), ['2', '3', '4']);
-  assert.deepEqual(runs[2].rows.map((row) => row.date), ['6']);
 });
 
 test('breakout matches include entry/exit dates and dates inside a trade', () => {
@@ -142,11 +123,15 @@ test('LTB formatting helpers handle nulls and labels', () => {
   assert.equal(formatDateTime(''), '—');
   assert.equal(formatMonthYear('2026-12-11'), 'Dec 2026');
   assert.equal(formatMonthYear(''), '—');
-  assert.equal(formatTrend(1), 'Uptrend');
-  assert.equal(formatTrend(-1), 'Downtrend');
-  assert.equal(formatTrend(0), 'Neutral');
-  assert.equal(formatTrend(null), '—');
-  assert.equal(formatExitLabel({ isLongTerm: false, returnPct: 10 }), null);
+  assert.equal(
+    formatExitLabel({
+      isLongTerm: false,
+      status: 'OPEN',
+      returnPct: 10,
+      cagrPct: 20,
+    }),
+    'OPEN · Total +10.00%',
+  );
   assert.equal(
     formatExitLabel({
       isLongTerm: true,
@@ -154,7 +139,7 @@ test('LTB formatting helpers handle nulls and labels', () => {
       returnPct: 25.5,
       cagrPct: 12.25,
     }),
-    'Total +25.50% · CAGR +12.25%',
+    'Total +25.50%',
   );
   assert.equal(
     formatExitLabel({
@@ -163,6 +148,8 @@ test('LTB formatting helpers handle nulls and labels', () => {
       returnPct: 0.6,
       cagrPct: 36.36,
     }),
-    'OPEN · Total +0.60% · CAGR +36.36%',
+    'OPEN · Total +0.60%',
   );
+  assert.equal(formatExitLabel({ status: 'OPEN', returnPct: null }), null);
+  assert.equal(formatExitLabel(null), null);
 });
