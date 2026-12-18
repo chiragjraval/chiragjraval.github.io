@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useMemo, useRef } from 'react';
+import React, { createContext, useContext, useId, useMemo, useRef } from 'react';
 import Crosshair from './Crosshair.jsx';
 import { useSyncedChart } from './SyncedChartGroup.jsx';
 import { clamp, dateDomain, toTimestamp } from './scales.js';
@@ -39,6 +39,8 @@ export default function ChartFrame({
   const synced = useSyncedChart();
   const [containerRef, width] = useContainerWidth({ minWidth: 260, fallbackWidth: 760 });
   const svgRef = useRef(null);
+  const clipId = `fdl-plot-clip-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  const plotClipPath = `url(#${clipId})`;
   const resolvedHeight = Math.max(1, typeof height === 'function' ? height(width) : height);
   const resolvedMargins = resolveMargins(margins, width);
   const plot = useMemo(() => {
@@ -78,7 +80,9 @@ export default function ChartFrame({
     if (startTime === endTime) {
       return plot.left + plot.width / 2;
     }
-    const ratio = clamp((time - startTime) / (endTime - startTime), 0, 1);
+    // Keep out-of-domain points off-plot so clipping can cut series cleanly at
+    // the visible edges instead of stacking them on the axis boundary.
+    const ratio = (time - startTime) / (endTime - startTime);
     return plot.left + ratio * plot.width;
   };
   const xForDate = (value) => xForTime(toTimestamp(value));
@@ -97,7 +101,9 @@ export default function ChartFrame({
   });
 
   const activeDate = synced?.activeDate ?? null;
-  const activeX = activeDate != null ? xForDate(activeDate) : null;
+  const activeX = activeDate != null
+    ? clamp(xForDate(activeDate), plot.left, plot.right)
+    : null;
   const frame = useMemo(() => ({
     width,
     height: resolvedHeight,
@@ -108,6 +114,8 @@ export default function ChartFrame({
     activeIndex: synced?.activeIndex ?? -1,
     xForDate,
     xForTime,
+    plotClipId: clipId,
+    plotClipPath,
   }), [
     width,
     resolvedHeight,
@@ -118,6 +126,8 @@ export default function ChartFrame({
     synced?.activeIndex,
     startTime,
     endTime,
+    clipId,
+    plotClipPath,
   ]);
 
   const content = typeof children === 'function' ? children(frame) : children;
@@ -136,6 +146,16 @@ export default function ChartFrame({
         style={{ touchAction: 'pan-y' }}
         {...pointerHandlers}
       >
+        <defs>
+          <clipPath id={clipId}>
+            <rect
+              x={plot.left}
+              y={plot.top}
+              width={plot.width}
+              height={plot.height}
+            />
+          </clipPath>
+        </defs>
         <ChartFrameContext.Provider value={frame}>
           {content}
           {showCrosshair && activeDate != null && activeX != null && (

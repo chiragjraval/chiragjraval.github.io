@@ -41,8 +41,18 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp }) 
     >
       {(frame) => {
         const { plot } = frame;
+        const domainStart = frame.domain?.[0];
+        const domainEnd = frame.domain?.[1];
+        const isInDomain = (date) => (
+          date != null
+          && (!domainStart || date >= domainStart)
+          && (!domainEnd || date <= domainEnd)
+        );
+        const quarterlyInDomain = quarterly.filter((row) => isInDomain(row.date));
+        const scaleQuarterly = quarterlyInDomain.length > 0 ? quarterlyInDomain : quarterly;
+        const tickDates = frame.dates.filter(isInDomain);
         const moneyValues = [];
-        for (const row of quarterly) {
+        for (const row of scaleQuarterly) {
           if (Number.isFinite(row.salesTtm)) moneyValues.push(row.salesTtm);
           if (Number.isFinite(row.netProfitTtm)) moneyValues.push(row.netProfitTtm);
         }
@@ -64,12 +74,13 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp }) 
 
         const yRight = linearScale([0, 100], [plot.bottom, plot.top]);
 
-        const xPositions = quarterly.map((row) => frame.xForDate(row.date));
+        const barRows = quarterlyInDomain.length > 1 ? quarterlyInDomain : quarterly;
+        const xPositions = barRows.map((row) => frame.xForDate(row.date));
         const barWidth = computeBarWidth(xPositions, { min: 0.8, max: 5, ratio: 0.3 });
         const offset = barWidth * 0.58;
 
         const xTicks = buildDateTicks(
-          frame.dates,
+          tickDates.length > 0 ? tickDates : frame.dates,
           frame.xForDate,
           frame.width < 480 ? 4 : 7,
         ).map((tick) => ({ ...tick, label: formatMonthYear(tick.date) }));
@@ -127,87 +138,89 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp }) 
               })}
             </g>
 
-            <BarSeries
-              data={quarterly}
-              x={(row) => frame.xForDate(row.date) - offset}
-              y={(row) => (row.salesTtm == null ? null : yLeft(row.salesTtm))}
-              value={(row) => row.salesTtm}
-              baselineY={baselineY}
-              width={barWidth}
-              fill={COLORS.revenue}
-              opacity={0.82}
-              getKey={(row, index) => `sales-${row.date || index}`}
-            />
-            <BarSeries
-              data={quarterly}
-              x={(row) => frame.xForDate(row.date) + offset}
-              y={(row) => (row.netProfitTtm == null ? null : yLeft(row.netProfitTtm))}
-              value={(row) => row.netProfitTtm}
-              baselineY={baselineY}
-              width={barWidth}
-              fill={COLORS.netProfit}
-              opacity={0.82}
-              getKey={(row, index) => `profit-${row.date || index}`}
-            />
+            <g clipPath={frame.plotClipPath}>
+              <BarSeries
+                data={quarterly}
+                x={(row) => frame.xForDate(row.date) - offset}
+                y={(row) => (row.salesTtm == null ? null : yLeft(row.salesTtm))}
+                value={(row) => row.salesTtm}
+                baselineY={baselineY}
+                width={barWidth}
+                fill={COLORS.revenue}
+                opacity={0.82}
+                getKey={(row, index) => `sales-${row.date || index}`}
+              />
+              <BarSeries
+                data={quarterly}
+                x={(row) => frame.xForDate(row.date) + offset}
+                y={(row) => (row.netProfitTtm == null ? null : yLeft(row.netProfitTtm))}
+                value={(row) => row.netProfitTtm}
+                baselineY={baselineY}
+                width={barWidth}
+                fill={COLORS.netProfit}
+                opacity={0.82}
+                getKey={(row, index) => `profit-${row.date || index}`}
+              />
 
-            <LineSeries
-              data={quarterly}
-              x={(row) => frame.xForDate(row.date)}
-              y={(row) => (row.salesDurability == null ? null : yRight(row.salesDurability))}
-              stroke={COLORS.salesDurability}
-              strokeWidth={1.75}
-            />
-            <LineSeries
-              data={quarterly}
-              x={(row) => frame.xForDate(row.date)}
-              y={(row) => (row.netProfitDurability == null ? null : yRight(row.netProfitDurability))}
-              stroke={COLORS.netProfitDurability}
-              strokeWidth={1.55}
-            />
-            <LineSeries
-              data={quarterly}
-              x={(row) => frame.xForDate(row.date)}
-              y={(row) => (row.fundamentalsScore == null ? null : yRight(row.fundamentalsScore))}
-              stroke={COLORS.fundamentalsScore}
-              strokeWidth={1.25}
-              strokeDasharray="4 3"
-              opacity={0.9}
-            />
+              <LineSeries
+                data={quarterly}
+                x={(row) => frame.xForDate(row.date)}
+                y={(row) => (row.salesDurability == null ? null : yRight(row.salesDurability))}
+                stroke={COLORS.salesDurability}
+                strokeWidth={1.75}
+              />
+              <LineSeries
+                data={quarterly}
+                x={(row) => frame.xForDate(row.date)}
+                y={(row) => (row.netProfitDurability == null ? null : yRight(row.netProfitDurability))}
+                stroke={COLORS.netProfitDurability}
+                strokeWidth={1.55}
+              />
+              <LineSeries
+                data={quarterly}
+                x={(row) => frame.xForDate(row.date)}
+                y={(row) => (row.fundamentalsScore == null ? null : yRight(row.fundamentalsScore))}
+                stroke={COLORS.fundamentalsScore}
+                strokeWidth={1.25}
+                strokeDasharray="4 3"
+                opacity={0.9}
+              />
 
-            {activeQuarter && Number.isFinite(activeQuarterX) && (
-              <>
-                {Number.isFinite(activeQuarter.salesDurability) && (
-                  <PointMarker
-                    x={activeQuarterX}
-                    y={yRight(activeQuarter.salesDurability)}
-                    size={3.6}
-                    fill={COLORS.salesDurability}
-                    stroke={COLORS.surface}
-                    strokeWidth={1}
-                  />
-                )}
-                {Number.isFinite(activeQuarter.netProfitDurability) && (
-                  <PointMarker
-                    x={activeQuarterX}
-                    y={yRight(activeQuarter.netProfitDurability)}
-                    size={3.6}
-                    fill={COLORS.netProfitDurability}
-                    stroke={COLORS.surface}
-                    strokeWidth={1}
-                  />
-                )}
-                {Number.isFinite(activeQuarter.fundamentalsScore) && (
-                  <PointMarker
-                    x={activeQuarterX}
-                    y={yRight(activeQuarter.fundamentalsScore)}
-                    size={3.2}
-                    fill={COLORS.fundamentalsScore}
-                    stroke={COLORS.surface}
-                    strokeWidth={1}
-                  />
-                )}
-              </>
-            )}
+              {activeQuarter && Number.isFinite(activeQuarterX) && (
+                <>
+                  {Number.isFinite(activeQuarter.salesDurability) && (
+                    <PointMarker
+                      x={activeQuarterX}
+                      y={yRight(activeQuarter.salesDurability)}
+                      size={3.6}
+                      fill={COLORS.salesDurability}
+                      stroke={COLORS.surface}
+                      strokeWidth={1}
+                    />
+                  )}
+                  {Number.isFinite(activeQuarter.netProfitDurability) && (
+                    <PointMarker
+                      x={activeQuarterX}
+                      y={yRight(activeQuarter.netProfitDurability)}
+                      size={3.6}
+                      fill={COLORS.netProfitDurability}
+                      stroke={COLORS.surface}
+                      strokeWidth={1}
+                    />
+                  )}
+                  {Number.isFinite(activeQuarter.fundamentalsScore) && (
+                    <PointMarker
+                      x={activeQuarterX}
+                      y={yRight(activeQuarter.fundamentalsScore)}
+                      size={3.2}
+                      fill={COLORS.fundamentalsScore}
+                      stroke={COLORS.surface}
+                      strokeWidth={1}
+                    />
+                  )}
+                </>
+              )}
+            </g>
           </>
         );
       }}

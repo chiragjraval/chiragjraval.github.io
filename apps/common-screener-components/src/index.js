@@ -86,6 +86,8 @@ export {
   indexFromRatio,
 } from './charts/scales.js';
 
+export { resolveVisibleDateRange } from './charts/dateRange.js';
+
 export {
   buildSegments,
   linePath,

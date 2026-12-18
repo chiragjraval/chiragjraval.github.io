@@ -590,6 +590,154 @@
   margin: 0;
 }
 
+/* Chart date-range zoom */
+.fdl-chart-range {
+  border-top: 1px solid var(--fdl-color-border, #d7e2ec);
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.35rem;
+  padding-top: 0.65rem;
+}
+
+.fdl-chart-range-head {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: space-between;
+}
+
+.fdl-chart-range-summary {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.fdl-chart-range-label {
+  color: var(--fdl-color-muted, #587086);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.fdl-chart-range-value {
+  color: var(--fdl-color-text, #17324d);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+
+.fdl-chart-range-reset {
+  font-size: 0.74rem;
+  min-height: 1.8rem;
+  padding: 0.2rem 0.6rem;
+}
+
+.fdl-chart-range-slider {
+  height: 1.6rem;
+  margin: 0 0.55rem;
+  position: relative;
+}
+
+.fdl-chart-range-track,
+.fdl-chart-range-selection {
+  border-radius: 999px;
+  height: 0.28rem;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.fdl-chart-range-track {
+  background: var(--fdl-color-border, #d7e2ec);
+  left: 0;
+  right: 0;
+}
+
+.fdl-chart-range-selection {
+  background: var(--fdl-color-brand, #145da0);
+}
+
+.fdl-chart-range-input {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  height: 1.6rem;
+  left: 0;
+  margin: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.fdl-chart-range-start {
+  z-index: 2;
+}
+
+.fdl-chart-range-end {
+  z-index: 3;
+}
+
+.fdl-chart-range-input::-webkit-slider-runnable-track {
+  background: transparent;
+  height: 1.6rem;
+}
+
+.fdl-chart-range-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--fdl-color-surface, #fff);
+  border: 2px solid var(--fdl-color-brand, #145da0);
+  border-radius: 50%;
+  box-sizing: border-box;
+  cursor: grab;
+  height: 1rem;
+  margin-top: 0.3rem;
+  pointer-events: auto;
+  width: 1rem;
+}
+
+.fdl-chart-range-input::-moz-range-track {
+  background: transparent;
+  border: 0;
+  height: 1.6rem;
+}
+
+.fdl-chart-range-input::-moz-range-thumb {
+  background: var(--fdl-color-surface, #fff);
+  border: 2px solid var(--fdl-color-brand, #145da0);
+  border-radius: 50%;
+  box-sizing: border-box;
+  cursor: grab;
+  height: 1rem;
+  pointer-events: auto;
+  width: 1rem;
+}
+
+.fdl-chart-range-input:focus-visible {
+  outline: none;
+}
+
+.fdl-chart-range-input:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 3px rgba(56, 163, 165, 0.35);
+}
+
+.fdl-chart-range-input:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 3px rgba(56, 163, 165, 0.35);
+}
+
+.fdl-chart-range-bounds {
+  color: var(--fdl-color-muted, #587086);
+  display: flex;
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+  justify-content: space-between;
+  padding: 0 0.55rem;
+}
+
 @media (max-width: 640px) {
   .fdl-stat-card {
     padding: var(--fdl-space-2, 0.5rem) var(--fdl-space-3, 0.75rem);

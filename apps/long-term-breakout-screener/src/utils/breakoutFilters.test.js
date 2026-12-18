@@ -10,6 +10,9 @@ import {
   summarizeBreakouts,
   primaryBreakoutEvent,
   buildThisWeekRows,
+  filterStocks,
+  buildStockLookup,
+  findStockForBreakout,
 } from './breakoutFilters.js';
 
 const events = [
@@ -260,4 +263,48 @@ test('buildThisWeekRows filters long-term only, searches names/codes and keeps o
   const byCode = buildThisWeekRows(stocks, { longTermOnly: false, search: 'hal' });
   assert.equal(byCode.length, 1);
   assert.equal(byCode[0].stock.companyCode, 'HAL');
+});
+
+test('filterStocks searches names/codes and ignores empty values', () => {
+  const stocks = [
+    { screenerCompanyId: '1', companyCode: 'HAL', companyName: 'Hindustan Aeronautics' },
+    { screenerCompanyId: '2', companyCode: 'HCLTECH', companyName: 'HCL Technologies' },
+    { screenerCompanyId: '3', companyCode: 'INFY', companyName: 'Infosys' },
+    null,
+  ];
+
+  assert.equal(filterStocks(stocks).length, 3);
+  assert.equal(filterStocks(stocks, '   ').length, 3);
+  assert.deepEqual(
+    filterStocks(stocks, 'tech hcl').map((stock) => stock.companyCode),
+    ['HCLTECH'],
+  );
+  assert.deepEqual(
+    filterStocks(stocks, 'aero').map((stock) => stock.companyCode),
+    ['HAL'],
+  );
+  assert.deepEqual(
+    filterStocks(stocks, '3').map((stock) => stock.companyCode),
+    ['INFY'],
+  );
+  assert.deepEqual(filterStocks(stocks, 'missing'), []);
+});
+
+test('buildStockLookup/findStockForBreakout resolves by company id then code', () => {
+  const stocks = [
+    { id: 'stock:1', screenerCompanyId: '1', companyCode: 'AAA', detailFile: 'details/stocks/1.json' },
+    { id: 'stock:2', screenerCompanyId: '2', companyCode: 'BBB', detailFile: 'details/stocks/2.json' },
+  ];
+  const lookup = buildStockLookup(stocks);
+  assert.equal(
+    findStockForBreakout({ screenerCompanyId: '2', companyCode: 'WRONG' }, lookup).detailFile,
+    'details/stocks/2.json',
+  );
+  assert.equal(
+    findStockForBreakout({ screenerCompanyId: '999', companyCode: 'bbb' }, lookup).detailFile,
+    'details/stocks/2.json',
+  );
+  assert.equal(findStockForBreakout({ companyCode: 'ZZZ' }, lookup), null);
+  assert.equal(findStockForBreakout(null, lookup), null);
+  assert.equal(findStockForBreakout({ screenerCompanyId: '1' }, null), null);
 });

@@ -5,11 +5,13 @@ import { createLtbDataClient } from './utils/detailClient.js';
 import AppHeader from './components/AppHeader.jsx';
 import ThisWeekTab from './components/ThisWeekTab.jsx';
 import BreakoutAnalysisTab from './components/BreakoutAnalysisTab.jsx';
+import StocksTab from './components/StocksTab.jsx';
 import IndicesTab from './components/IndicesTab.jsx';
 
 const TABS = [
   { id: 'this-week', label: "This Week's Breakouts" },
   { id: 'analysis', label: 'Breakout Analysis' },
+  { id: 'stocks', label: 'Stocks' },
   { id: 'indices', label: 'Indices' },
 ];
 
@@ -102,7 +104,14 @@ export default function App() {
             <ThisWeekTab summary={state.summary} dataClient={dataClient} />
           )}
           {activeTab === 'analysis' && (
-            <BreakoutAnalysisTab breakouts={state.breakouts.breakouts} />
+            <BreakoutAnalysisTab
+              breakouts={state.breakouts.breakouts}
+              summary={state.summary}
+              dataClient={dataClient}
+            />
+          )}
+          {activeTab === 'stocks' && (
+            <StocksTab summary={state.summary} dataClient={dataClient} />
           )}
           {activeTab === 'indices' && (
             <IndicesTab summary={state.summary} dataClient={dataClient} />

@@ -1,8 +1,10 @@
 import React, { useMemo, useState } from 'react';
 import { ExpandableGrid, StatusBadge } from '@common-screener';
 import {
+  buildStockLookup,
   createDefaultFilters,
   filterBreakouts,
+  findStockForBreakout,
   getDistinctBreakoutYears,
   getMaxWeeksToBreak,
   summarizeBreakouts,
@@ -17,6 +19,7 @@ import {
 } from '../utils/formatting.js';
 import FilterPanel from './FilterPanel.jsx';
 import ResultsSummary from './ResultsSummary.jsx';
+import { StockDetailLoader } from './StockDetailPanel.jsx';
 
 function valueCell(value, formatter) {
   if (!Number.isFinite(value)) {
@@ -29,10 +32,14 @@ function valueCell(value, formatter) {
   );
 }
 
-export default function BreakoutAnalysisTab({ breakouts }) {
+export default function BreakoutAnalysisTab({ breakouts, summary, dataClient }) {
   const events = useMemo(
     () => (Array.isArray(breakouts) ? breakouts : []),
     [breakouts],
+  );
+  const stockLookup = useMemo(
+    () => buildStockLookup(summary?.stocks),
+    [summary],
   );
   const years = useMemo(() => getDistinctBreakoutYears(events), [events]);
   const maxWeeks = useMemo(() => getMaxWeeksToBreak(events), [events]);
@@ -127,6 +134,24 @@ export default function BreakoutAnalysisTab({ breakouts }) {
           columns={columns}
           rows={filtered}
           getRowId={(row, index) => row.eventId || index}
+          getRowLabel={(row) => `${row.companyName || row.companyCode || 'Stock'} breakout ${formatDate(row.breakoutDate)}`}
+          renderExpanded={(row) => {
+            const summaryStock = findStockForBreakout(row, stockLookup);
+            const fallbackDetailFile = row.screenerCompanyId != null
+              ? `details/stocks/${row.screenerCompanyId}.json`
+              : undefined;
+            return (
+              <StockDetailLoader
+                detailFile={summaryStock?.detailFile || fallbackDetailFile}
+                dataClient={dataClient}
+                summaryStock={summaryStock || {
+                  companyName: row.companyName,
+                  companyCode: row.companyCode,
+                }}
+                thisWeekEvents={summaryStock?.thisWeekBreakouts}
+              />
+            );
+          }}
           defaultSort={{ key: 'breakoutDate', direction: 'desc' }}
           ariaLabel="Matching long-term breakouts"
           emptyMessage="No long-term breakouts match the current filters."

@@ -379,6 +379,7 @@ export default function StockDetailPanel({ detail, summaryStock, thisWeekEvents 
       <div className="ltb-charts-card">
         <SyncedChartGroup
           dates={chartData.weeklyDates}
+          zoomable
           renderTooltip={({ activeDate }) => (
             <StockCombinedTooltip
               activeDate={activeDate}

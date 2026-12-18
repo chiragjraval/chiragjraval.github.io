@@ -231,6 +231,7 @@ export default function IndexDetailPanel({ detail, summaryIndex }) {
       <div className="ltb-charts-card">
         <SyncedChartGroup
           dates={chartData.weeklyDates}
+          zoomable
           renderTooltip={({ activeDate }) => (
             <IndexTooltip
               activeDate={activeDate}

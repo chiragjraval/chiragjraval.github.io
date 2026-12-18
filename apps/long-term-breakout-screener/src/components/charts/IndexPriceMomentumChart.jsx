@@ -42,15 +42,36 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp }) 
       {(frame) => {
         const { plot } = frame;
         const [pricePane, momentumPane] = splitPlotHeight(plot, [0.66, 0.34], 22);
+        const domainStart = frame.domain?.[0];
+        const domainEnd = frame.domain?.[1];
+        const isInDomain = (date) => (
+          date != null
+          && (!domainStart || date >= domainStart)
+          && (!domainEnd || date <= domainEnd)
+        );
+        const visibleWeekly = weekly.filter((row) => isInDomain(row.date));
+        const scaleRows = visibleWeekly.length > 0 ? visibleWeekly : weekly;
+        const visibleDates = weeklyDates.filter(isInDomain);
+        const tickDates = visibleDates.length > 0 ? visibleDates : weeklyDates;
 
         const priceValues = [];
-        for (const row of weekly) {
+        for (const row of scaleRows) {
           if (Number.isFinite(row.price)) priceValues.push(row.price);
           if (Number.isFinite(row.ema50)) priceValues.push(row.ema50);
           if (Number.isFinite(row.supertrend)) priceValues.push(row.supertrend);
         }
         for (const peak of peaks) {
-          if (Number.isFinite(peak?.peakPrice)) priceValues.push(peak.peakPrice);
+          if (!Number.isFinite(peak?.peakPrice) || !peak?.peakDate) {
+            continue;
+          }
+          const peakEnd = peak.status === 'BROKEN' && peak.breakoutDate
+            ? peak.breakoutDate
+            : asOfWeek;
+          const overlapsDomain = (!domainEnd || peak.peakDate <= domainEnd)
+            && (!domainStart || !peakEnd || peakEnd >= domainStart);
+          if (overlapsDomain) {
+            priceValues.push(peak.peakPrice);
+          }
         }
         const priceDomain = paddedExtent(priceValues, 0.06);
         const priceTicks = niceTicks(priceDomain[0], priceDomain[1], 4);
@@ -58,7 +79,7 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp }) 
         const yMomentum = linearScale([0, 100], [momentumPane.bottom, momentumPane.top]);
 
         const xTicks = buildDateTicks(
-          weeklyDates,
+          tickDates,
           frame.xForDate,
           frame.width < 480 ? 4 : 7,
         ).map((tick) => ({ ...tick, label: formatMonthYear(tick.date) }));
@@ -81,123 +102,6 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp }) 
               formatTick={indexPriceTickFormatter}
               title="Price"
             />
-
-            {peaks.map((peak, index) => {
-              if (!peak?.peakDate || !Number.isFinite(peak.peakPrice)) {
-                return null;
-              }
-              const endDate = peak.status === 'BROKEN' && peak.breakoutDate
-                ? peak.breakoutDate
-                : asOfWeek || weeklyDates[weeklyDates.length - 1];
-              if (!endDate) {
-                return null;
-              }
-              const x1 = frame.xForDate(peak.peakDate);
-              const x2 = frame.xForDate(endDate);
-              const y = yPrice(peak.peakPrice);
-              if (![x1, x2, y].every(Number.isFinite)) {
-                return null;
-              }
-              const broken = peak.status === 'BROKEN';
-              return (
-                <Segment
-                  key={`peak-${peak.peakDate}-${index}`}
-                  x1={x1}
-                  y1={y}
-                  x2={Math.max(x1, x2)}
-                  y2={y}
-                  stroke={broken ? COLORS.peak : COLORS.peakUnbroken}
-                  strokeWidth={broken ? 1.1 : 1}
-                  strokeDasharray={broken ? '5 4' : '2 4'}
-                  opacity={broken ? 0.42 : 0.3}
-                />
-              );
-            })}
-
-            <LineSeries
-              data={weekly}
-              x={(row) => frame.xForDate(row.date)}
-              y={(row) => (row.price == null ? null : yPrice(row.price))}
-              stroke={COLORS.price}
-              strokeWidth={1.7}
-            />
-            <LineSeries
-              data={weekly}
-              x={(row) => frame.xForDate(row.date)}
-              y={(row) => (row.ema50 == null ? null : yPrice(row.ema50))}
-              stroke={COLORS.ema50}
-              strokeWidth={1.25}
-              strokeDasharray="4 3"
-              opacity={0.92}
-            />
-            {trendRuns.map((run, index) => (
-              <LineSeries
-                key={`trend-${run.trend}-${index}`}
-                data={run.rows}
-                x={(row) => frame.xForDate(row.date)}
-                y={(row) => (row.supertrend == null ? null : yPrice(row.supertrend))}
-                stroke={run.trend === 1 ? COLORS.supertrendUp : COLORS.supertrendDown}
-                strokeWidth={1.9}
-              />
-            ))}
-
-            {breakouts.map((event, index) => {
-              if (!event?.breakoutDate || !Number.isFinite(event.entryPrice)) {
-                return null;
-              }
-              const x = frame.xForDate(event.breakoutDate);
-              const y = yPrice(event.entryPrice);
-              if (![x, y].every(Number.isFinite)) {
-                return null;
-              }
-              return (
-                <PointMarker
-                  key={`entry-${event.eventId || index}`}
-                  x={x}
-                  y={y}
-                  shape="triangle-up"
-                  size={event.isLongTerm ? 4 : 3}
-                  fill={event.isLongTerm ? COLORS.entry : COLORS.muted}
-                  stroke={COLORS.surface}
-                  strokeWidth={0.85}
-                  opacity={event.isLongTerm ? 1 : 0.72}
-                />
-              );
-            })}
-            {breakouts.map((event, index) => {
-              if (!event?.exitDate || !Number.isFinite(event.exitPrice)) {
-                return null;
-              }
-              const x = frame.xForDate(event.exitDate);
-              const y = yPrice(event.exitPrice);
-              if (![x, y].every(Number.isFinite)) {
-                return null;
-              }
-              return (
-                <PointMarker
-                  key={`exit-${event.eventId || index}`}
-                  x={x}
-                  y={y}
-                  shape="triangle-down"
-                  size={event.isLongTerm ? 4 : 3}
-                  fill={COLORS.exit}
-                  stroke={COLORS.surface}
-                  strokeWidth={0.85}
-                />
-              );
-            })}
-
-            {activeRow && Number.isFinite(activeX) && activeRow.price != null && (
-              <PointMarker
-                x={activeX}
-                y={yPrice(activeRow.price)}
-                size={3.2}
-                fill={COLORS.price}
-                stroke={COLORS.surface}
-                strokeWidth={1}
-              />
-            )}
-
             <Pane
               top={momentumPane.top}
               bottom={momentumPane.bottom}
@@ -210,30 +114,149 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp }) 
               showXAxis
               xTicks={xTicks}
             />
-            <AreaSeries
-              data={weekly}
-              x={(row) => frame.xForDate(row.date)}
-              y={(row) => (row.momentumScore == null ? null : yMomentum(row.momentumScore))}
-              baselineY={momentumPane.bottom}
-              fill={COLORS.momentumFill}
-            />
-            <LineSeries
-              data={weekly}
-              x={(row) => frame.xForDate(row.date)}
-              y={(row) => (row.momentumScore == null ? null : yMomentum(row.momentumScore))}
-              stroke={COLORS.momentum}
-              strokeWidth={1.5}
-            />
-            {activeRow && Number.isFinite(activeX) && activeRow.momentumScore != null && (
-              <PointMarker
-                x={activeX}
-                y={yMomentum(activeRow.momentumScore)}
-                size={3.2}
-                fill={COLORS.momentum}
-                stroke={COLORS.surface}
-                strokeWidth={1}
+
+            <g clipPath={frame.plotClipPath}>
+              {peaks.map((peak, index) => {
+                if (!peak?.peakDate || !Number.isFinite(peak.peakPrice)) {
+                  return null;
+                }
+                const endDate = peak.status === 'BROKEN' && peak.breakoutDate
+                  ? peak.breakoutDate
+                  : asOfWeek || weeklyDates[weeklyDates.length - 1];
+                if (!endDate) {
+                  return null;
+                }
+                const x1 = frame.xForDate(peak.peakDate);
+                const x2 = frame.xForDate(endDate);
+                const y = yPrice(peak.peakPrice);
+                if (![x1, x2, y].every(Number.isFinite)) {
+                  return null;
+                }
+                const broken = peak.status === 'BROKEN';
+                return (
+                  <Segment
+                    key={`peak-${peak.peakDate}-${index}`}
+                    x1={x1}
+                    y1={y}
+                    x2={Math.max(x1, x2)}
+                    y2={y}
+                    stroke={broken ? COLORS.peak : COLORS.peakUnbroken}
+                    strokeWidth={broken ? 1.1 : 1}
+                    strokeDasharray={broken ? '5 4' : '2 4'}
+                    opacity={broken ? 0.42 : 0.3}
+                  />
+                );
+              })}
+
+              <LineSeries
+                data={weekly}
+                x={(row) => frame.xForDate(row.date)}
+                y={(row) => (row.price == null ? null : yPrice(row.price))}
+                stroke={COLORS.price}
+                strokeWidth={1.7}
               />
-            )}
+              <LineSeries
+                data={weekly}
+                x={(row) => frame.xForDate(row.date)}
+                y={(row) => (row.ema50 == null ? null : yPrice(row.ema50))}
+                stroke={COLORS.ema50}
+                strokeWidth={1.25}
+                strokeDasharray="4 3"
+                opacity={0.92}
+              />
+              {trendRuns.map((run, index) => (
+                <LineSeries
+                  key={`trend-${run.trend}-${index}`}
+                  data={run.rows}
+                  x={(row) => frame.xForDate(row.date)}
+                  y={(row) => (row.supertrend == null ? null : yPrice(row.supertrend))}
+                  stroke={run.trend === 1 ? COLORS.supertrendUp : COLORS.supertrendDown}
+                  strokeWidth={1.9}
+                />
+              ))}
+
+              {breakouts.map((event, index) => {
+                if (!event?.breakoutDate || !Number.isFinite(event.entryPrice)) {
+                  return null;
+                }
+                const x = frame.xForDate(event.breakoutDate);
+                const y = yPrice(event.entryPrice);
+                if (![x, y].every(Number.isFinite)) {
+                  return null;
+                }
+                return (
+                  <PointMarker
+                    key={`entry-${event.eventId || index}`}
+                    x={x}
+                    y={y}
+                    shape="triangle-up"
+                    size={event.isLongTerm ? 4 : 3}
+                    fill={event.isLongTerm ? COLORS.entry : COLORS.muted}
+                    stroke={COLORS.surface}
+                    strokeWidth={0.85}
+                    opacity={event.isLongTerm ? 1 : 0.72}
+                  />
+                );
+              })}
+              {breakouts.map((event, index) => {
+                if (!event?.exitDate || !Number.isFinite(event.exitPrice)) {
+                  return null;
+                }
+                const x = frame.xForDate(event.exitDate);
+                const y = yPrice(event.exitPrice);
+                if (![x, y].every(Number.isFinite)) {
+                  return null;
+                }
+                return (
+                  <PointMarker
+                    key={`exit-${event.eventId || index}`}
+                    x={x}
+                    y={y}
+                    shape="triangle-down"
+                    size={event.isLongTerm ? 4 : 3}
+                    fill={COLORS.exit}
+                    stroke={COLORS.surface}
+                    strokeWidth={0.85}
+                  />
+                );
+              })}
+
+              {activeRow && Number.isFinite(activeX) && activeRow.price != null && (
+                <PointMarker
+                  x={activeX}
+                  y={yPrice(activeRow.price)}
+                  size={3.2}
+                  fill={COLORS.price}
+                  stroke={COLORS.surface}
+                  strokeWidth={1}
+                />
+              )}
+
+              <AreaSeries
+                data={weekly}
+                x={(row) => frame.xForDate(row.date)}
+                y={(row) => (row.momentumScore == null ? null : yMomentum(row.momentumScore))}
+                baselineY={momentumPane.bottom}
+                fill={COLORS.momentumFill}
+              />
+              <LineSeries
+                data={weekly}
+                x={(row) => frame.xForDate(row.date)}
+                y={(row) => (row.momentumScore == null ? null : yMomentum(row.momentumScore))}
+                stroke={COLORS.momentum}
+                strokeWidth={1.5}
+              />
+              {activeRow && Number.isFinite(activeX) && activeRow.momentumScore != null && (
+                <PointMarker
+                  x={activeX}
+                  y={yMomentum(activeRow.momentumScore)}
+                  size={3.2}
+                  fill={COLORS.momentum}
+                  stroke={COLORS.surface}
+                  strokeWidth={1}
+                />
+              )}
+            </g>
           </>
         );
       }}

@@ -183,6 +183,61 @@ export function primaryBreakoutEvent(events) {
   return [...list].sort(comparePrimaryEvents)[0];
 }
 
+export function filterStocks(stocks, search = '') {
+  const list = Array.isArray(stocks) ? stocks.filter(Boolean) : [];
+  const query = String(search || '').trim().toLowerCase();
+  if (!query) {
+    return list;
+  }
+  const tokens = query.split(/\s+/).filter(Boolean);
+  return list.filter((stock) => {
+    const haystack = [
+      stock.companyName,
+      stock.companyCode,
+      stock.screenerCompanyId,
+    ]
+      .filter((value) => value != null && value !== '')
+      .join(' ')
+      .toLowerCase();
+    return tokens.every((token) => haystack.includes(token));
+  });
+}
+
+export function buildStockLookup(stocks) {
+  const lookup = new Map();
+  for (const stock of stocks || []) {
+    if (!stock) {
+      continue;
+    }
+    if (stock.screenerCompanyId != null) {
+      lookup.set(`id:${stock.screenerCompanyId}`, stock);
+    }
+    if (stock.companyCode) {
+      lookup.set(`code:${String(stock.companyCode).trim().toUpperCase()}`, stock);
+    }
+  }
+  return lookup;
+}
+
+export function findStockForBreakout(event, lookup) {
+  if (!event || !lookup) {
+    return null;
+  }
+  if (event.screenerCompanyId != null) {
+    const byId = lookup.get(`id:${event.screenerCompanyId}`);
+    if (byId) {
+      return byId;
+    }
+  }
+  if (event.companyCode) {
+    const byCode = lookup.get(`code:${String(event.companyCode).trim().toUpperCase()}`);
+    if (byCode) {
+      return byCode;
+    }
+  }
+  return null;
+}
+
 export function buildThisWeekRows(stocks, options = {}) {
   const { longTermOnly = true, search = '' } = options;
   const query = String(search || '').trim().toLowerCase();
