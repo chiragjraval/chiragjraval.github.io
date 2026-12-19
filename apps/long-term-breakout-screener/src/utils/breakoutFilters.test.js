@@ -108,9 +108,12 @@ test('shared filters preserve ATH, term, and duration invariants across transiti
     athFilter: 'ath',
     termFilter: 'long-term',
     minWeeks: 50,
-    minMomentum: 0,
-    minFundamentals: 0,
+    minMomentum: 90,
+    minFundamentals: 60,
   });
+  assert.deepEqual(normalizeSharedFilters({ minWeeks: 50 }), defaults);
+  assert.equal(updateSharedMinMomentum(defaults, 0).minMomentum, 0);
+  assert.equal(updateSharedMinFundamentals(defaults, 0).minFundamentals, 0);
   assert.deepEqual(selectAllSharedFilters(defaults), {
     ...defaults,
     athFilter: 'all',

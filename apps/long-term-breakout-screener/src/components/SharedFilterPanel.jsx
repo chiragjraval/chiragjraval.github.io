@@ -70,7 +70,7 @@ export default function SharedFilterPanel({
           ariaLabel="Shared breakout filters"
         />
         <p className="ltb-filter-note">
-          Filters apply across every tab. Defaults are ATH + Long-Term with a 50-week minimum duration.
+          Filters apply across every tab. Defaults are ATH + Long-Term with a 50-week minimum duration, 90+ momentum, and 60+ fundamentals.
         </p>
       </div>
 

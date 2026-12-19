@@ -30,8 +30,8 @@ export const SHARED_FILTER_DEFAULTS = Object.freeze({
   athFilter: 'ath',
   termFilter: 'long-term',
   minWeeks: 50,
-  minMomentum: 0,
-  minFundamentals: 0,
+  minMomentum: 90,
+  minFundamentals: 60,
 });
 
 const ATH_FILTER_VALUES = new Set(['all', 'ath', 'non-ath']);
@@ -74,8 +74,8 @@ export function normalizeSharedFilters(filters = {}) {
     athFilter,
     termFilter,
     minWeeks,
-    minMomentum: clampThreshold(source.minMomentum),
-    minFundamentals: clampThreshold(source.minFundamentals),
+    minMomentum: clampThreshold(source.minMomentum, SHARED_FILTER_DEFAULTS.minMomentum),
+    minFundamentals: clampThreshold(source.minFundamentals, SHARED_FILTER_DEFAULTS.minFundamentals),
   };
 }
 
