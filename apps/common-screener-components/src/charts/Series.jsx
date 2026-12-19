@@ -112,6 +112,7 @@ export function BarSeries({
   if (bars.length === 0) {
     return null;
   }
+  const resolveFill = typeof fill === 'function' ? fill : () => fill;
   return (
     <g className={`fdl-series fdl-bar-series ${className}`.trim()} clipPath={clipPath}>
       {bars.map((bar) => (
@@ -122,7 +123,7 @@ export function BarSeries({
           width={bar.width}
           height={Math.max(0, bar.height)}
           rx={rx}
-          fill={fill}
+          fill={resolveFill(bar.datum, bar.index)}
           opacity={opacity}
         />
       ))}

@@ -161,7 +161,9 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp }) 
                 value={(row) => row.netProfitTtm}
                 baselineY={baselineY}
                 width={barWidth}
-                fill={COLORS.netProfit}
+                fill={(row) => (
+                  row.netProfitTtm < 0 ? COLORS.netProfitNegative : COLORS.netProfit
+                )}
                 opacity={0.95}
                 getKey={(row, index) => `profit-${row.date || index}`}
               />

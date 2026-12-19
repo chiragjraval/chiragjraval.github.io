@@ -440,6 +440,7 @@ export default function StockDetailPanel({
           <div className="ltb-chart-legend ltb-chart-legend-fundamentals" aria-label="Fundamentals chart legend">
             <LegendBar color={COLORS.revenue} label="Revenue TTM" />
             <LegendBar color={COLORS.netProfit} label="Net profit TTM" />
+            <LegendBar color={COLORS.netProfitNegative} label="Net loss TTM" />
             <LegendLine color={COLORS.salesDurability} label="Sales durability" />
             <LegendLine color={COLORS.netProfitDurability} label="Net profit durability" />
             <LegendLine color={COLORS.fundamentalsScore} label="Composite score" dashed />
