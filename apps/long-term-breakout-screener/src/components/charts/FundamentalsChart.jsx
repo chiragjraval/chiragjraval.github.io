@@ -76,8 +76,12 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp }) 
 
         const barRows = quarterlyInDomain.length > 1 ? quarterlyInDomain : quarterly;
         const xPositions = barRows.map((row) => frame.xForDate(row.date));
-        const barWidth = computeBarWidth(xPositions, { min: 0.8, max: 5, ratio: 0.3 });
-        const offset = barWidth * 0.58;
+        const barWidth = computeBarWidth(xPositions, {
+          min: 3,
+          max: 18,
+          ratio: 0.62,
+          maxGapRatio: 0.78,
+        });
 
         const xTicks = buildDateTicks(
           tickDates.length > 0 ? tickDates : frame.dates,
@@ -141,7 +145,7 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp }) 
             <g clipPath={frame.plotClipPath}>
               <BarSeries
                 data={quarterly}
-                x={(row) => frame.xForDate(row.date) - offset}
+                x={(row) => frame.xForDate(row.date)}
                 y={(row) => (row.salesTtm == null ? null : yLeft(row.salesTtm))}
                 value={(row) => row.salesTtm}
                 baselineY={baselineY}
@@ -152,13 +156,13 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp }) 
               />
               <BarSeries
                 data={quarterly}
-                x={(row) => frame.xForDate(row.date) + offset}
+                x={(row) => frame.xForDate(row.date)}
                 y={(row) => (row.netProfitTtm == null ? null : yLeft(row.netProfitTtm))}
                 value={(row) => row.netProfitTtm}
                 baselineY={baselineY}
                 width={barWidth}
                 fill={COLORS.netProfit}
-                opacity={0.82}
+                opacity={0.95}
                 getKey={(row, index) => `profit-${row.date || index}`}
               />
 

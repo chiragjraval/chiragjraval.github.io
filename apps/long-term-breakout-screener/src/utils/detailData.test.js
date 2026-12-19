@@ -111,6 +111,15 @@ test('chart layout helpers split panes, place date ticks and size bars', () => {
   assert.equal(computeBarWidth([0, 10, 20], { min: 1, max: 6, ratio: 0.5 }), 5);
   assert.equal(computeBarWidth([0, 2], { min: 1, max: 6, ratio: 0.5 }), 1);
   assert.equal(computeBarWidth([], { min: 1, max: 6 }), 6);
+  assert.ok(Math.abs(
+    computeBarWidth([0, 20, 40], { min: 3, max: 18, ratio: 0.62 }) - 12.4,
+  ) < 1e-9);
+  assert.ok(Math.abs(
+    computeBarWidth([0, 6, 12], { min: 3, max: 18, ratio: 0.62, maxGapRatio: 0.78 }) - 3.72,
+  ) < 1e-9);
+  assert.ok(Math.abs(
+    computeBarWidth([0, 2, 4], { min: 3, max: 18, ratio: 0.62, maxGapRatio: 0.78 }) - 1.56,
+  ) < 1e-9);
   assert.equal(clampLabelPosition(5, 0, 10), 5);
   assert.equal(clampLabelPosition(-5, 0, 10), 0);
   assert.equal(clampLabelPosition(15, 0, 10), 10);

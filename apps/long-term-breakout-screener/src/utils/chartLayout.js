@@ -52,6 +52,7 @@ export function computeBarWidth(xPositions, options = {}) {
     min = 0.6,
     max = 6,
     ratio = 0.7,
+    maxGapRatio,
   } = options;
   const sorted = (xPositions || []).filter(Number.isFinite).sort((left, right) => left - right);
   let minGap = Infinity;
@@ -64,7 +65,11 @@ export function computeBarWidth(xPositions, options = {}) {
   if (!Number.isFinite(minGap)) {
     return max;
   }
-  return Math.max(min, Math.min(max, minGap * ratio));
+  const width = Math.max(min, Math.min(max, minGap * ratio));
+  if (Number.isFinite(maxGapRatio)) {
+    return Math.min(width, minGap * maxGapRatio);
+  }
+  return width;
 }
 
 export function clampLabelPosition(value, min, max) {
