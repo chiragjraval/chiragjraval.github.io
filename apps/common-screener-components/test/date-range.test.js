@@ -114,6 +114,12 @@ test('default chart range prefers five years and falls back to full history', ()
     presetId: 'all',
     isFullRange: true,
   });
+  assert.deepEqual(resolveDefaultChartRange(historyDates, 'all'), {
+    startIndex: 0,
+    endIndex: 6,
+    presetId: 'all',
+    isFullRange: true,
+  });
   assert.equal(resolveDefaultChartRange([], 5).presetId, 'all');
 });
 

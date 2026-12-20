@@ -265,6 +265,7 @@ export default function AnalysisAlignedCharts({
       ) : (
         <SyncedChartGroup
           dates={chartDates}
+          defaultRangeYears="all"
           renderTooltip={renderTooltip}
           tooltipMaxWidth={360}
           className="ltb-analysis-synced-charts"
