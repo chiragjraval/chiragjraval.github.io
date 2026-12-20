@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { ExpandableGrid, StatusBadge } from '@common-screener';
 import {
   buildStockLookup,
@@ -8,6 +8,14 @@ import {
   getDistinctBreakoutYears,
   summarizeBreakouts,
 } from '../utils/breakoutFilters.js';
+import { parseWeekly } from '../utils/detailData.js';
+import {
+  buildAlignedAnalysisTimeDomain,
+  buildWeeklyOpenTradeSeries,
+  filterAnalysisWeeklyDates,
+  findBenchmarkIndexSummary,
+  getAnalysisYearDomain,
+} from '../utils/analysisMetrics.js';
 import {
   formatDate,
   formatInteger,
@@ -16,8 +24,8 @@ import {
   formatSignedPercent,
   formatWeeks,
 } from '../utils/formatting.js';
+import AnalysisAlignedCharts from './AnalysisAlignedCharts.jsx';
 import FilterPanel from './FilterPanel.jsx';
-import ResultsSummary from './ResultsSummary.jsx';
 import { StockDetailLoader } from './StockDetailPanel.jsx';
 
 function valueCell(value, formatter) {
@@ -77,6 +85,88 @@ export default function BreakoutAnalysisTab({
     [events, activeFilters],
   );
   const stats = useMemo(() => summarizeBreakouts(filtered), [filtered]);
+  const allWeeklyDates = useMemo(
+    () => (Array.isArray(summary?.weeklyDates) ? summary.weeklyDates : []),
+    [summary],
+  );
+  const analysisYearDomain = useMemo(
+    () => getAnalysisYearDomain(events, filters),
+    [events, filters],
+  );
+  const analysisWeeklyDates = useMemo(
+    () => filterAnalysisWeeklyDates(allWeeklyDates, filters),
+    [allWeeklyDates, filters],
+  );
+  const alignedTimeAxis = useMemo(
+    () => buildAlignedAnalysisTimeDomain(analysisWeeklyDates, analysisYearDomain),
+    [analysisWeeklyDates, analysisYearDomain],
+  );
+  const weeklyOpen = useMemo(
+    () => buildWeeklyOpenTradeSeries(filtered, analysisWeeklyDates),
+    [filtered, analysisWeeklyDates],
+  );
+
+  const benchmarkIndex = useMemo(
+    () => findBenchmarkIndexSummary(summary),
+    [summary],
+  );
+  const benchmarkDetailFile = benchmarkIndex?.detailFile || '';
+  const benchmarkName = summary?.benchmark?.name || benchmarkIndex?.name || 'NIFTY 500';
+  const [benchmarkState, setBenchmarkState] = useState({
+    status: 'idle',
+    weekly: [],
+    detailFile: '',
+  });
+
+  useEffect(() => {
+    if (!benchmarkDetailFile || typeof dataClient?.loadDetail !== 'function') {
+      setBenchmarkState({ status: 'unavailable', weekly: [], detailFile: benchmarkDetailFile });
+      return undefined;
+    }
+    const cached = dataClient.peekDetail?.(benchmarkDetailFile);
+    if (cached) {
+      setBenchmarkState({
+        status: 'ready',
+        weekly: parseWeekly(cached),
+        detailFile: benchmarkDetailFile,
+      });
+      return undefined;
+    }
+
+    const controller = new AbortController();
+    let cancelled = false;
+    setBenchmarkState({
+      status: 'loading',
+      weekly: [],
+      detailFile: benchmarkDetailFile,
+    });
+    dataClient.loadDetail(benchmarkDetailFile, { signal: controller.signal })
+      .then((detail) => {
+        if (cancelled) {
+          return;
+        }
+        setBenchmarkState({
+          status: 'ready',
+          weekly: parseWeekly(detail),
+          detailFile: benchmarkDetailFile,
+        });
+      })
+      .catch((error) => {
+        if (cancelled || error?.name === 'AbortError') {
+          return;
+        }
+        setBenchmarkState({
+          status: 'unavailable',
+          weekly: [],
+          detailFile: benchmarkDetailFile,
+        });
+      });
+
+    return () => {
+      cancelled = true;
+      controller.abort();
+    };
+  }, [benchmarkDetailFile, dataClient]);
 
   const columns = useMemo(() => [
     {
@@ -188,7 +278,27 @@ export default function BreakoutAnalysisTab({
         onChange={setFilters}
       />
 
-      <ResultsSummary stats={stats} />
+      <p className="ltb-analysis-totals" aria-label="Filtered breakout summary">
+        Showing <strong>{formatInteger(stats.count)}</strong> matching breakouts across{' '}
+        <strong>{formatInteger(analysisYearDomain.length)}</strong>{' '}
+        {analysisYearDomain.length === 1 ? 'year' : 'years'}
+        <span aria-hidden="true"> · </span>
+        <strong>{formatInteger(stats.openCount)}</strong> open
+        <span aria-hidden="true"> · </span>
+        Peak parallel: <strong>{formatInteger(weeklyOpen.peakOpenCount)}</strong>
+      </p>
+
+      <AnalysisAlignedCharts
+        events={filtered}
+        yearDomain={analysisYearDomain}
+        weeklyDates={analysisWeeklyDates}
+        chartDates={alignedTimeAxis.dates}
+        weeklyOpen={weeklyOpen}
+        benchmarkWeekly={benchmarkState.weekly}
+        benchmarkName={benchmarkName}
+        benchmarkStatus={benchmarkState.status}
+        emptyMessage="No stock breakouts match the current filters."
+      />
 
       <div className="ltb-analysis-table">
         <p className="ltb-subheading">Matching breakouts</p>

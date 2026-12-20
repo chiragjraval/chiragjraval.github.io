@@ -1,5 +1,6 @@
 export const STOCK_CHART_MARGINS = { top: 28, right: 48, bottom: 28, left: 62 };
 export const INDEX_CHART_MARGINS = { top: 28, right: 20, bottom: 28, left: 60 };
+export const ANALYSIS_CHART_MARGINS = { top: 28, right: 28, bottom: 42, left: 66 };
 
 export function splitPlotHeight(plot, weights, gap = 22) {
   const safeWeights = (weights || []).filter((weight) => Number.isFinite(weight) && weight > 0);

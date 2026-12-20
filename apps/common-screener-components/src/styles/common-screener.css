@@ -635,6 +635,24 @@
   padding: 0.2rem 0.6rem;
 }
 
+.fdl-chart-range-presets {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: space-between;
+}
+
+.fdl-chart-range-pills {
+  gap: 0.35rem;
+}
+
+.fdl-chart-range-pills .fdl-pill {
+  font-size: 0.72rem;
+  min-height: 1.75rem;
+  padding: 0.2rem 0.6rem;
+}
+
 .fdl-chart-range-slider {
   height: 1.6rem;
   margin: 0 0.55rem;

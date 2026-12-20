@@ -30,9 +30,45 @@ export const SHARED_FILTER_DEFAULTS = Object.freeze({
   athFilter: 'ath',
   termFilter: 'long-term',
   minWeeks: 50,
-  minMomentum: 90,
-  minFundamentals: 60,
+  minMomentum: 0,
+  minFundamentals: 0,
 });
+
+export const SHARED_FILTER_PRESETS = Object.freeze([
+  Object.freeze({
+    id: 'all',
+    label: 'All',
+    filters: Object.freeze({
+      athFilter: 'all',
+      termFilter: 'all',
+      minWeeks: 1,
+      minMomentum: 0,
+      minFundamentals: 0,
+    }),
+  }),
+  Object.freeze({
+    id: 'chirags-screener',
+    label: "Chirag's Screener",
+    filters: Object.freeze({
+      athFilter: 'ath',
+      termFilter: 'long-term',
+      minWeeks: 50,
+      minMomentum: 0,
+      minFundamentals: 0,
+    }),
+  }),
+  Object.freeze({
+    id: 'chirags-filter',
+    label: "Chirag's Filter",
+    filters: Object.freeze({
+      athFilter: 'ath',
+      termFilter: 'long-term',
+      minWeeks: 50,
+      minMomentum: 90,
+      minFundamentals: 70,
+    }),
+  }),
+]);
 
 const ATH_FILTER_VALUES = new Set(['all', 'ath', 'non-ath']);
 const TERM_FILTER_VALUES = new Set(['all', 'long-term', 'short-term']);
@@ -83,6 +119,118 @@ export function createDefaultSharedFilters(overrides = {}) {
   return normalizeSharedFilters({
     ...SHARED_FILTER_DEFAULTS,
     ...(overrides || {}),
+  });
+}
+
+export function getSharedFilterPreset(presetId) {
+  return SHARED_FILTER_PRESETS.find((preset) => preset.id === presetId) || null;
+}
+
+export function matchSharedFilterPreset(filters = {}) {
+  const normalized = normalizeSharedFilters(filters);
+  const match = SHARED_FILTER_PRESETS.find((preset) => {
+    const candidate = normalizeSharedFilters(preset.filters);
+    return (
+      normalized.athFilter === candidate.athFilter
+      && normalized.termFilter === candidate.termFilter
+      && normalized.minWeeks === candidate.minWeeks
+      && normalized.minMomentum === candidate.minMomentum
+      && normalized.minFundamentals === candidate.minFundamentals
+    );
+  });
+  return match ? match.id : null;
+}
+
+export function applySharedFilterPreset(filters = {}, presetId) {
+  const preset = getSharedFilterPreset(presetId);
+  if (!preset) {
+    return normalizeSharedFilters(filters);
+  }
+  return normalizeSharedFilters(preset.filters);
+}
+
+function thresholdGroupState(value) {
+  if (!isFiniteNumber(value) || value <= 0) {
+    return 'all';
+  }
+  if (value >= 90) {
+    return 'high';
+  }
+  if (value >= 70) {
+    return 'medium';
+  }
+  return 'custom';
+}
+
+export function getSharedFilterGroupState(filters = {}) {
+  const normalized = normalizeSharedFilters(filters);
+  return {
+    type: normalized.athFilter,
+    duration: normalized.termFilter,
+    momentum: thresholdGroupState(normalized.minMomentum),
+    fundamentals: thresholdGroupState(normalized.minFundamentals),
+  };
+}
+
+export function setSharedAthFilter(filters = {}, value) {
+  const normalized = normalizeSharedFilters(filters);
+  if (!ATH_FILTER_VALUES.has(value)) {
+    return normalized;
+  }
+  return normalizeSharedFilters({ ...normalized, athFilter: value });
+}
+
+export function setSharedTermFilter(filters = {}, value) {
+  const normalized = normalizeSharedFilters(filters);
+  if (!TERM_FILTER_VALUES.has(value)) {
+    return normalized;
+  }
+  if (value === 'all') {
+    return normalizeSharedFilters({
+      ...normalized,
+      termFilter: 'all',
+      minWeeks: 1,
+    });
+  }
+  if (value === 'long-term') {
+    return normalizeSharedFilters({
+      ...normalized,
+      termFilter: 'long-term',
+      minWeeks: Math.max(normalized.minWeeks, 50),
+    });
+  }
+  return normalizeSharedFilters({
+    ...normalized,
+    termFilter: 'short-term',
+    minWeeks: normalized.minWeeks >= 50 ? 49 : normalized.minWeeks,
+  });
+}
+
+const THRESHOLD_PRESET_VALUES = Object.freeze({
+  all: 0,
+  medium: 70,
+  high: 90,
+});
+
+export function setSharedMomentumPreset(filters = {}, preset) {
+  const normalized = normalizeSharedFilters(filters);
+  if (!(preset in THRESHOLD_PRESET_VALUES)) {
+    return normalized;
+  }
+  return normalizeSharedFilters({
+    ...normalized,
+    minMomentum: THRESHOLD_PRESET_VALUES[preset],
+  });
+}
+
+export function setSharedFundamentalsPreset(filters = {}, preset) {
+  const normalized = normalizeSharedFilters(filters);
+  if (!(preset in THRESHOLD_PRESET_VALUES)) {
+    return normalized;
+  }
+  return normalizeSharedFilters({
+    ...normalized,
+    minFundamentals: THRESHOLD_PRESET_VALUES[preset],
   });
 }
 

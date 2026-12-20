@@ -18,9 +18,18 @@ import {
   buildStockLookup,
   findStockForBreakout,
   SHARED_FILTER_DEFAULTS,
+  SHARED_FILTER_PRESETS,
+  applySharedFilterPreset,
+  getSharedFilterGroupState,
+  getSharedFilterPreset,
+  matchSharedFilterPreset,
   createDefaultSharedFilters,
   normalizeSharedFilters,
   selectAllSharedFilters,
+  setSharedAthFilter,
+  setSharedFundamentalsPreset,
+  setSharedMomentumPreset,
+  setSharedTermFilter,
   toggleSharedAthFilter,
   toggleSharedTermFilter,
   updateSharedMinWeeks,
@@ -108,8 +117,8 @@ test('shared filters preserve ATH, term, and duration invariants across transiti
     athFilter: 'ath',
     termFilter: 'long-term',
     minWeeks: 50,
-    minMomentum: 90,
-    minFundamentals: 60,
+    minMomentum: 0,
+    minFundamentals: 0,
   });
   assert.deepEqual(normalizeSharedFilters({ minWeeks: 50 }), defaults);
   assert.equal(updateSharedMinMomentum(defaults, 0).minMomentum, 0);
@@ -149,6 +158,78 @@ test('shared filters preserve ATH, term, and duration invariants across transiti
     minWeeks: 1,
     minMomentum: 100,
     minFundamentals: 0,
+  });
+});
+
+test('shared filter presets apply and match exact canonical state', () => {
+  assert.deepEqual(SHARED_FILTER_PRESETS.map((preset) => preset.id), [
+    'all',
+    'chirags-screener',
+    'chirags-filter',
+  ]);
+  assert.deepEqual(getSharedFilterPreset('chirags-filter').filters, {
+    athFilter: 'ath',
+    termFilter: 'long-term',
+    minWeeks: 50,
+    minMomentum: 90,
+    minFundamentals: 70,
+  });
+  assert.equal(matchSharedFilterPreset(createDefaultSharedFilters()), 'chirags-screener');
+  assert.equal(matchSharedFilterPreset(applySharedFilterPreset(createDefaultSharedFilters(), 'all')), 'all');
+  assert.equal(matchSharedFilterPreset(applySharedFilterPreset(createDefaultSharedFilters(), 'chirags-filter')), 'chirags-filter');
+  assert.equal(
+    matchSharedFilterPreset(applySharedFilterPreset(createDefaultSharedFilters(), 'missing')),
+    'chirags-screener',
+  );
+  assert.deepEqual(applySharedFilterPreset({}, 'all'), {
+    athFilter: 'all',
+    termFilter: 'all',
+    minWeeks: 1,
+    minMomentum: 0,
+    minFundamentals: 0,
+  });
+  assert.equal(matchSharedFilterPreset({ ...createDefaultSharedFilters(), minMomentum: 90 }), null);
+  assert.equal(matchSharedFilterPreset({ ...createDefaultSharedFilters(), minFundamentals: 60 }), null);
+});
+
+test('shared filter group helpers derive active groups and apply transitions', () => {
+  const defaults = createDefaultSharedFilters();
+  assert.deepEqual(getSharedFilterGroupState(defaults), {
+    type: 'ath',
+    duration: 'long-term',
+    momentum: 'all',
+    fundamentals: 'all',
+  });
+  assert.deepEqual(getSharedFilterGroupState({ minMomentum: 69, minFundamentals: 90 }), {
+    type: 'ath',
+    duration: 'long-term',
+    momentum: 'custom',
+    fundamentals: 'high',
+  });
+  assert.equal(getSharedFilterGroupState({ minMomentum: 70 }).momentum, 'medium');
+  assert.equal(getSharedFilterGroupState({ minFundamentals: 89 }).fundamentals, 'medium');
+
+  const nonAth = setSharedAthFilter(defaults, 'non-ath');
+  assert.equal(nonAth.athFilter, 'non-ath');
+  assert.equal(setSharedAthFilter(defaults, 'invalid').athFilter, 'ath');
+
+  assert.equal(setSharedTermFilter(defaults, 'all').minWeeks, 1);
+  assert.equal(setSharedTermFilter(defaults, 'short-term').minWeeks, 49);
+  assert.equal(setSharedTermFilter({ ...defaults, minWeeks: 35 }, 'long-term').minWeeks, 50);
+
+  assert.equal(setSharedMomentumPreset(defaults, 'medium').minMomentum, 70);
+  assert.equal(setSharedMomentumPreset(defaults, 'high').minMomentum, 90);
+  assert.equal(setSharedMomentumPreset(defaults, 'all').minMomentum, 0);
+  assert.equal(setSharedFundamentalsPreset(defaults, 'medium').minFundamentals, 70);
+  assert.equal(setSharedFundamentalsPreset(defaults, 'high').minFundamentals, 90);
+  assert.equal(setSharedFundamentalsPreset(defaults, 'all').minFundamentals, 0);
+
+  const filterPreset = applySharedFilterPreset(defaults, 'chirags-filter');
+  assert.deepEqual(getSharedFilterGroupState(filterPreset), {
+    type: 'ath',
+    duration: 'long-term',
+    momentum: 'high',
+    fundamentals: 'medium',
   });
 });
 

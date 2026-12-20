@@ -45,14 +45,7 @@ export default function StockPriceVolumeMomentumChart({
   const breakouts = Array.isArray(breakoutsProp)
     ? breakoutsProp
     : (Array.isArray(detail?.breakouts) ? detail.breakouts : []);
-  const breakoutPeakKeys = new Set(
-    breakouts.map((event) => `${event?.peakDate || ''}|${event?.breakoutDate || ''}`),
-  );
-  const peaks = (Array.isArray(detail?.peaks) ? detail.peaks : [])
-    .filter((peak) => (
-      peak?.status !== 'BROKEN'
-      || breakoutPeakKeys.has(`${peak?.peakDate || ''}|${peak?.breakoutDate || ''}`)
-    ));
+  const peaks = Array.isArray(detail?.peaks) ? detail.peaks : [];
   const entity = detail?.entity || {};
   const asOfWeek = detail?.asOfWeek || weeklyDates[weeklyDates.length - 1] || null;
 

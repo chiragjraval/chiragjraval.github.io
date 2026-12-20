@@ -8,7 +8,17 @@ import React, {
   useState,
 } from 'react';
 import ChartTooltip from './ChartTooltip.jsx';
-import { resolveVisibleDateRange } from './dateRange.js';
+import {
+  CHART_RANGE_PRESETS,
+  DEFAULT_CHART_RANGE_YEARS,
+  deriveRangePreset,
+  getChartRangePresetRange,
+  getDateRangeSpanYears,
+  isChartRangePresetAvailable,
+  parseRangePresetId,
+  resolveDefaultChartRange,
+  resolveVisibleDateRange,
+} from './dateRange.js';
 import { formatDate } from './format.js';
 import { dateToRatio, nearestIndex, sortUniqueDates } from './scales.js';
 import useContainerWidth from './useContainerWidth.js';
@@ -27,20 +37,29 @@ export default function SyncedChartGroup({
   renderTooltip,
   tooltipMaxWidth = 340,
   zoomable = false,
+  rangePresets = CHART_RANGE_PRESETS,
+  defaultRangeYears = DEFAULT_CHART_RANGE_YEARS,
   className = '',
   children,
 }) {
   const normalizedDates = useMemo(() => sortUniqueDates(dates), [dates]);
   const rangeId = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const lastIndex = Math.max(0, normalizedDates.length - 1);
-  const [range, setRange] = useState(() => ({
-    startIndex: 0,
-    endIndex: lastIndex,
-  }));
+  const [range, setRange] = useState(() => {
+    const initial = resolveDefaultChartRange(normalizedDates, defaultRangeYears);
+    return {
+      startIndex: initial?.startIndex ?? 0,
+      endIndex: initial?.endIndex ?? lastIndex,
+    };
+  });
 
   useEffect(() => {
-    setRange({ startIndex: 0, endIndex: Math.max(0, normalizedDates.length - 1) });
-  }, [normalizedDates]);
+    const initial = resolveDefaultChartRange(normalizedDates, defaultRangeYears);
+    setRange({
+      startIndex: initial?.startIndex ?? 0,
+      endIndex: initial?.endIndex ?? Math.max(0, normalizedDates.length - 1),
+    });
+  }, [normalizedDates, defaultRangeYears]);
 
   const resolvedRange = useMemo(
     () => resolveVisibleDateRange(normalizedDates, range.startIndex, range.endIndex),
@@ -78,6 +97,34 @@ export default function SyncedChartGroup({
   }, [normalizedDates, clearActiveDate]);
 
   const canZoom = zoomable && normalizedDates.length > 2;
+  const activePreset = deriveRangePreset(
+    normalizedDates,
+    resolvedRange.startIndex,
+    resolvedRange.endIndex,
+  );
+  const availableSpanYears = useMemo(
+    () => getDateRangeSpanYears(normalizedDates),
+    [normalizedDates],
+  );
+  const availableSpanLabel = availableSpanYears > 0 ? availableSpanYears.toFixed(1) : '0';
+  const presetOptions = useMemo(() => {
+    const configured = Array.isArray(rangePresets) ? rangePresets : [];
+    return configured
+      .map((preset) => {
+        const parsed = parseRangePresetId(preset);
+        if (!parsed) {
+          return null;
+        }
+        const value = parsed === 'all' ? 'all' : `${parsed}Y`;
+        return {
+          value,
+          label: parsed === 'all' ? 'All' : `${parsed}Y`,
+          available: isChartRangePresetAvailable(normalizedDates, parsed),
+        };
+      })
+      .filter(Boolean);
+  }, [rangePresets, normalizedDates]);
+
   const handleStartChange = useCallback((event) => {
     const nextStart = Number(event.target.value);
     const maxStart = Math.max(0, resolvedRange.endIndex - 1);
@@ -93,6 +140,14 @@ export default function SyncedChartGroup({
   const resetRange = useCallback(() => {
     updateVisibleRange(0, lastIndex);
   }, [lastIndex, updateVisibleRange]);
+
+  const selectRangePreset = useCallback((presetId) => {
+    const next = getChartRangePresetRange(normalizedDates, presetId);
+    if (!next) {
+      return;
+    }
+    updateVisibleRange(next.startIndex, next.endIndex);
+  }, [normalizedDates, updateVisibleRange]);
 
   const updatePointerFromClient = useCallback((clientX, clientY) => {
     const element = containerRef.current;
@@ -170,6 +225,37 @@ export default function SyncedChartGroup({
                 Reset range
               </button>
             </div>
+            {presetOptions.length > 0 && (
+              <div className="fdl-chart-range-presets">
+                <div
+                  className="fdl-pill-group fdl-chart-range-pills"
+                  role="group"
+                  aria-label="Chart date range shortcuts"
+                >
+                  {presetOptions.map((option) => {
+                    const active = activePreset === option.value;
+                    return (
+                      <button
+                        key={option.value}
+                        type="button"
+                        className={`fdl-pill${active ? ' is-active' : ''}`}
+                        aria-pressed={active}
+                        disabled={!option.available}
+                        title={!option.available
+                          ? `Only ${availableSpanLabel} years of history available.`
+                          : undefined}
+                        onClick={() => selectRangePreset(option.value)}
+                      >
+                        {option.label}
+                      </button>
+                    );
+                  })}
+                </div>
+                {activePreset === 'custom' && (
+                  <span className="fdl-badge is-warning">Custom</span>
+                )}
+              </div>
+            )}
             <div className="fdl-chart-range-slider">
               <div className="fdl-chart-range-track" aria-hidden="true" />
               <div
