@@ -1,7 +1,6 @@
 package com.chirag.longtermbreakout.service;
 
 import com.chirag.longtermbreakout.config.IndicesConfig;
-import com.chirag.longtermbreakout.config.LtbConfig;
 import com.chirag.longtermbreakout.model.AnalysisBreakoutEvent;
 import com.chirag.longtermbreakout.model.BenchmarkSummary;
 import com.chirag.longtermbreakout.model.BreakoutEvent;
@@ -45,7 +44,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
-import java.util.Optional;
 
 /**
  * Assembles summary, flat breakout analysis data, and per-entity detail

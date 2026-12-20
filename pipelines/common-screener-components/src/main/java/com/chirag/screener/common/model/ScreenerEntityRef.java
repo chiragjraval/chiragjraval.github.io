@@ -1,7 +1,5 @@
 package com.chirag.screener.common.model;
 
-import java.util.Objects;
-
 /**
  * Basic Screener entity reference extracted from a screener query page.
  */

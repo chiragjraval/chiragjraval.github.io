@@ -89,20 +89,21 @@ class StockDataCollectorTest {
 
     @Test
     void invalidWeeklyResponseIsTreatedAsSkippedStock() {
-        FixtureHttpTransport fixture = new FixtureHttpTransport(TestPaths.fixtureRoot());
-        HttpTransport invalidWeekly = (url, headers) -> {
-            if (url.contains("Price-DMA")) {
-                return "{\"meta\":{\"is_weekly\":false},\"datasets\":[]}";
-            }
-            return fixture.fetch(url, headers);
-        };
-        DataQuality dataQuality = new DataQuality();
+        try (FixtureHttpTransport fixture = new FixtureHttpTransport(TestPaths.fixtureRoot())) {
+            HttpTransport invalidWeekly = (url, headers) -> {
+                if (url.contains("Price-DMA")) {
+                    return "{\"meta\":{\"is_weekly\":false},\"datasets\":[]}";
+                }
+                return fixture.fetch(url, headers);
+            };
+            DataQuality dataQuality = new DataQuality();
 
-        Optional<StockData> collected = new StockDataCollector(invalidWeekly).collect(XYZ, dataQuality);
+            Optional<StockData> collected = new StockDataCollector(invalidWeekly).collect(XYZ, dataQuality);
 
-        assertTrue(collected.isEmpty());
-        assertEquals(1, dataQuality.skippedStocks().size());
-        assertTrue(dataQuality.skippedStocks().get(0).reason().contains("not weekly"));
+            assertTrue(collected.isEmpty());
+            assertEquals(1, dataQuality.skippedStocks().size());
+            assertTrue(dataQuality.skippedStocks().get(0).reason().contains("not weekly"));
+        }
     }
 
     @Test
