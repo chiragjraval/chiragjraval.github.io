@@ -44,7 +44,8 @@ pipelines/nhb-residex/                 Java 25 / Maven collection and normalizat
   source-only React library providing the `--fdl-*` theme CSS, data client,
   formatting/scales/path helpers, synced custom SVG chart primitives
   (`SyncedChartGroup`, `ChartFrame`, `Pane`, `Series`, `Crosshair`,
-  `ChartTooltip`), and reusable grid/filter/stat/status components. It is not
+  `ChartTooltip`) with quick range presets and a dual-handle custom range
+  slider, and reusable grid/filter/stat/status components. It is not
   independently deployed; apps consume it through a Vite source alias.
 - **Pipelines and data:** `pipelines/common-screener-components/` is a Maven
   library aggregator module used by screener collectors. It provides HTTP
@@ -71,14 +72,16 @@ The Long-Term Breakout Screener reads schema version 3 JSON:
 
 - `summary.json`: dataset metadata (`schemaVersion`, `asOfWeek`, `generatedAt`,
   `benchmark`, and `weeklyDates` covering all calendar weeks), analyzed stocks
-  with latest price/momentum/fundamentals/status and this-week/long-term
-  counts, and configured indices.
+  with latest price/momentum/fundamentals/status, this-week/long-term counts,
+  and configured indices. Stock and index entries include valid
+  `screenerCompanyLink` URLs.
 - `breakouts.json`: all stock breakout events (long-term and short-term;
-  indices excluded), with `isLongTerm`, `isAth`, `holdWeeks`, and `returnPct`.
-  Same-date, same-price breakout events are deduplicated per entity. Events are
-  sorted by `breakoutDate` descending,
-  `weeksToBreak` descending, then `eventId`, for the Weekly Breakouts and
-  Analysis tabs.
+  indices excluded), with `weeksToBreak`, `isLongTerm`, `isAth`, `status`,
+  exit/hold fields, `returnPct`, `momentumScore`, `fundamentalsScore`, and
+  durability metrics; CAGR fields are not published. Same-date, same-price
+  breakout events are deduplicated per entity. Events are sorted by
+  `breakoutDate` descending, `weeksToBreak` descending, then `eventId`, for the
+  Weekly Breakouts and Analysis tabs.
 - `details/stocks/<screenerCompanyId>.json` and
   `details/indices/<indexId>.json`: columnar weekly price/EMA50/volume/momentum
   and quarterly fundamental series, peaks, and breakout summaries for lazy
@@ -87,9 +90,51 @@ The Long-Term Breakout Screener reads schema version 3 JSON:
 Stock and index detail rows load on demand through the common data client;
 the summary and breakouts payloads are validated before rendering. Indices are
 shown in their own tab and are excluded from Weekly Breakouts, Analysis, and
-return summaries. A shared top-bar Menu control toggles the desktop left
-navigation (persisted in local storage) and opens the mobile drawer; the price
-chart scale defaults to logarithmic with a persisted linear toggle.
+return summaries.
+
+## Long-Term Breakout Screener interface
+
+The app has four tabs: Weekly Breakouts, Breakout Analysis, Stocks, and Indices.
+A shared controls panel above the tabs persists its state in `localStorage`:
+
+- **Presets:** `All`, `Chirag's Screener` (default: ATH + Long-Term + 50 weeks
+  with momentum and fundamentals thresholds at `0`), and `Chirag's Filter` (ATH
+  + Long-Term + 50 weeks, momentum `>= 90`, fundamentals `>= 70`). Any
+  non-matching custom state is marked `Custom`.
+- **Filter groups:** Type (`All`, `ATH`, `Non-ATH`), Breakout Duration (`All`,
+  `Long-Term`, `Short-Term` plus a minimum-weeks slider), Momentum and
+  Fundamentals (`All`, `Medium >= 70`, `High >= 90` plus custom sliders).
+- **Price chart scale:** `Logarithmic` (default) or `Linear`, plus a shared
+  filter reset action.
+
+Shared filters apply to Weekly Breakouts, Breakout Analysis, and expanded
+stock/index detail charts and tables; Stocks and Indices directory lists remain
+complete. Weekly Breakouts provides pills for the latest 12 calendar weeks and
+an earlier-weeks dropdown driven by `summary.weeklyDates`. The top-bar Menu
+control toggles the desktop left navigation (persisted in local storage) and
+opens the mobile drawer.
+
+Expanded stock/index charts provide quick range pills (`1Y`, `3Y`, `5Y`, `10Y`,
+`All`) alongside the dual-handle custom slider. The default range is the last 5
+years or the full available history when shorter; `Reset range` returns to
+`All`. Breakout markers and detail tables follow the shared filters, while all
+horizontal peak lines from detail `peaks` remain visible.
+
+Breakout Analysis combines year pills and compact `From`/`To` date inputs in one
+row; a custom date range overrides the year pills. A compact totals line
+precedes four vertically stacked charts sharing one time axis over the full
+selected analysis range:
+
+1. Yearly stacked ATH and Non-ATH breakout counts (ATH bottom, Non-ATH top).
+2. Yearly average breakout return versus NIFTY 500 calendar-year return.
+3. Yearly win rate.
+4. Weekly open trades as a line/area chart.
+
+Open trades count from breakout week through exit week inclusive. NIFTY 500
+calendar-year returns are derived on demand from the matching benchmark index
+detail (`summary.benchmark.id` matched against `summary.indices`). The
+comparison is labeled indicative, omits years without a prior-year benchmark
+close, and hides the benchmark line with a notice when the detail is unavailable.
 
 Development uses `apps/long-term-breakout-screener/scripts/prepare-local-data.mjs`
 (also run by `npm run predev`) to copy the ignored TEST dataset into

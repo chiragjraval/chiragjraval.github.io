@@ -50,8 +50,9 @@ is the dedicated workflow for the app and dataset:
   collection only when scheduled with `PAGES_DEPLOYMENT_ENABLED=true` or
   manually dispatched with `publish=true`.
 - The production collection uses
-  `--live -e PROD --confirm-prod` and validates `summary.json` and
-  `breakouts.json` with `jq` before uploading artifacts.
+  `--live -e PROD --confirm-prod`, validates schema version 3
+  `summary.json` and `breakouts.json` with `jq`, and checks that detail JSON
+  files exist before uploading artifacts.
 - Its deploy job receives `contents: write` only there, calls `deploy.yml`
   with the LTB-specific inputs, and never deletes NHB, shared landing, or
   unrelated data paths.
