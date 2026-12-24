@@ -337,6 +337,7 @@ class CollectedStock:
     selected_symbol: str | None = None
     selected_exchange: str | None = None
     applied_overrides: tuple[dict[str, Any], ...] = ()
+    daily_bars: tuple[DailyBar, ...] = ()
 
     def __post_init__(self) -> None:
         bars = tuple(self.weekly_bars)
@@ -345,6 +346,7 @@ class CollectedStock:
         object.__setattr__(self, "weekly_bars", bars)
         object.__setattr__(self, "quarterly_results", tuple(self.quarterly_results))
         object.__setattr__(self, "applied_overrides", tuple(self.applied_overrides))
+        object.__setattr__(self, "daily_bars", tuple(self.daily_bars))
 
     @property
     def has_missing_fundamentals(self) -> bool:

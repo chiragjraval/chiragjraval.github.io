@@ -17,6 +17,7 @@ from .dataset import (
     PRICE_SOURCE,
     QUARTERLY_COLUMNS,
     SCHEMA_VERSION,
+    STOCK_DAILY_COLUMNS,
     STOCK_WEEKLY_COLUMNS,
     AssembledDataset,
 )
@@ -162,6 +163,112 @@ def _validate_weekly(
         _score_or_none(row[momentum_index], f"{ctx}.momentumScore")
 
 
+def _validate_applied_overrides(applied_overrides: Any, ctx: str) -> None:
+    _require(isinstance(applied_overrides, list), f"{ctx} must be an array")
+    for index, item in enumerate(applied_overrides):
+        item_ctx = f"{ctx}[{index}]"
+        _require(isinstance(item, dict), f"{item_ctx} must be an object")
+        _nonblank(item.get("id"), f"{item_ctx}.id")
+        _positive(item.get("priceFactor"), f"{item_ctx}.priceFactor")
+        _positive(item.get("volumeFactor"), f"{item_ctx}.volumeFactor")
+        affected_bars = _integer(item.get("affectedBars"), f"{item_ctx}.affectedBars")
+        _require(affected_bars >= 0, f"{item_ctx}.affectedBars must be non-negative")
+        first_date = item.get("firstAffectedDate")
+        last_date = item.get("lastAffectedDate")
+        if affected_bars == 0:
+            _require(
+                first_date is None and last_date is None,
+                f"{item_ctx} zero affected bars require null affected dates",
+            )
+        else:
+            first_parsed = _date_text(first_date, f"{item_ctx}.firstAffectedDate")
+            last_parsed = _date_text(last_date, f"{item_ctx}.lastAffectedDate")
+            _require(
+                first_parsed <= last_parsed,
+                f"{item_ctx}.firstAffectedDate must be on or before lastAffectedDate",
+            )
+
+
+def _validate_stock_entity(entity: Any, ctx: str, expected_id: str, *, type_name: str) -> None:
+    _require(isinstance(entity, dict), f"{ctx} must not be null")
+    if type_name == "stock":
+        _require(entity.get("type") == "stock", f"{ctx}.type must be 'stock'")
+        _require(entity.get("screenerCompanyId") == expected_id, f"{ctx}.screenerCompanyId mismatch")
+        _require(entity.get("id") == f"stock:{expected_id}", f"{ctx}.id mismatch")
+        _nonblank(entity.get("companyCode"), f"{ctx}.companyCode")
+        _nonblank(entity.get("companyName"), f"{ctx}.companyName")
+        _nonblank(entity.get("screenerCompanyLink"), f"{ctx}.screenerCompanyLink")
+        _finite_or_none(entity.get("marketCap"), f"{ctx}.marketCap")
+        _finite_or_none(entity.get("peRatio"), f"{ctx}.peRatio")
+    else:
+        _require(entity.get("type") == "index", f"{ctx}.type must be 'index'")
+        _require(entity.get("indexId") == expected_id, f"{ctx}.indexId mismatch")
+        _require(entity.get("id") == f"index:{expected_id}", f"{ctx}.id mismatch")
+        _nonblank(entity.get("name"), f"{ctx}.name")
+        _nonblank(entity.get("screenerCompanyId"), f"{ctx}.screenerCompanyId")
+        _nonblank(entity.get("screenerCompanyLink"), f"{ctx}.screenerCompanyLink")
+
+
+def _validate_stock_daily_document(daily_document: Any, ctx: str, expected_id: str) -> None:
+    _require(isinstance(daily_document, dict), f"{ctx} must not be null")
+    _require(daily_document.get("schemaVersion") == SCHEMA_VERSION, f"{ctx}.schemaVersion must be 3")
+    _nonblank(daily_document.get("generatedAt"), f"{ctx}.generatedAt")
+    as_of_week = _date_text(daily_document.get("asOfWeek"), f"{ctx}.asOfWeek")
+    _validate_stock_entity(daily_document.get("entity"), f"{ctx}.entity", expected_id, type_name="stock")
+    _require(
+        daily_document.get("priceSource") == PRICE_SOURCE,
+        f"{ctx}.priceSource must be {PRICE_SOURCE!r}",
+    )
+    _require(
+        daily_document.get("adjustmentMode") == ADJUSTMENT_MODE,
+        f"{ctx}.adjustmentMode must be {ADJUSTMENT_MODE!r}",
+    )
+    _require(
+        daily_document.get("generatedBy") == GENERATED_BY,
+        f"{ctx}.generatedBy must be {GENERATED_BY!r}",
+    )
+    _nonblank(daily_document.get("selectedSymbol"), f"{ctx}.selectedSymbol")
+    _require(
+        daily_document.get("selectedExchange") in {"NSE", "BSE"},
+        f"{ctx}.selectedExchange must be NSE or BSE",
+    )
+    _validate_applied_overrides(daily_document.get("appliedOverrides"), f"{ctx}.appliedOverrides")
+
+    daily = daily_document.get("daily")
+    _require(isinstance(daily, dict), f"{ctx}.daily must not be null")
+    _require(
+        daily.get("columns") == list(STOCK_DAILY_COLUMNS),
+        f"{ctx}.daily.columns do not match contract",
+    )
+    rows = daily.get("rows")
+    _require(isinstance(rows, list) and len(rows) > 0, f"{ctx}.daily.rows must not be empty")
+    previous_date: date | None = None
+    for row in rows:
+        _require(
+            isinstance(row, list) and len(row) == len(STOCK_DAILY_COLUMNS),
+            f"{ctx}.daily row width mismatch",
+        )
+        current_date = _date_text(row[0], f"{ctx}.daily.date")
+        _require(current_date <= as_of_week, f"{ctx}.daily.date must be on or before asOfWeek")
+        if previous_date is not None:
+            _require(current_date > previous_date, f"{ctx}.daily dates must be strictly ascending")
+        previous_date = current_date
+        open_price = _positive(row[1], f"{ctx}.daily.open")
+        high_price = _positive(row[2], f"{ctx}.daily.high")
+        low_price = _positive(row[3], f"{ctx}.daily.low")
+        close_price = _positive(row[4], f"{ctx}.daily.close")
+        _require(
+            high_price >= max(open_price, low_price, close_price) - 1e-6,
+            f"{ctx}.daily.high must be >= max(open, low, close)",
+        )
+        _require(
+            low_price <= min(open_price, high_price, close_price) + 1e-6,
+            f"{ctx}.daily.low must be <= min(open, high, close)",
+        )
+        volume = _number(row[5], f"{ctx}.daily.volume")
+        _require(volume >= 0, f"{ctx}.daily.volume must be non-negative")
+
+
 def _validate_quarterly(quarterly: Any, ctx: str) -> None:
     _require(isinstance(quarterly, dict), f"{ctx} must not be null")
     _require(quarterly.get("columns") == list(QUARTERLY_COLUMNS), f"{ctx}.columns do not match contract")
@@ -250,24 +357,7 @@ def _validate_stock_detail(detail: Any, ctx: str, expected_id: str) -> None:
     _require(detail.get("generatedBy") == GENERATED_BY, f"{ctx}.generatedBy must be {GENERATED_BY!r}")
     _nonblank(detail.get("selectedSymbol"), f"{ctx}.selectedSymbol")
     _require(detail.get("selectedExchange") in {"NSE", "BSE"}, f"{ctx}.selectedExchange must be NSE or BSE")
-    applied_overrides = detail.get("appliedOverrides")
-    _require(isinstance(applied_overrides, list), f"{ctx}.appliedOverrides must be an array")
-    for index, item in enumerate(applied_overrides):
-        item_ctx = f"{ctx}.appliedOverrides[{index}]"
-        _require(isinstance(item, dict), f"{item_ctx} must be an object")
-        _nonblank(item.get("id"), f"{item_ctx}.id")
-        _positive(item.get("priceFactor"), f"{item_ctx}.priceFactor")
-        _positive(item.get("volumeFactor"), f"{item_ctx}.volumeFactor")
-        affected_bars = _integer(item.get("affectedBars"), f"{item_ctx}.affectedBars")
-        _require(affected_bars >= 0, f"{item_ctx}.affectedBars must be non-negative")
-        first_date = item.get("firstAffectedDate")
-        last_date = item.get("lastAffectedDate")
-        if affected_bars == 0:
-            _require(first_date is None and last_date is None, f"{item_ctx} zero affected bars require null affected dates")
-        else:
-            first_parsed = _date_text(first_date, f"{item_ctx}.firstAffectedDate")
-            last_parsed = _date_text(last_date, f"{item_ctx}.lastAffectedDate")
-            _require(first_parsed <= last_parsed, f"{item_ctx}.firstAffectedDate must be on or before lastAffectedDate")
+    _validate_applied_overrides(detail.get("appliedOverrides"), f"{ctx}.appliedOverrides")
 
 
 def _validate_index_detail(detail: Any, ctx: str, expected_id: str) -> None:
@@ -322,6 +412,7 @@ def _validate_stock_summary(dataset: AssembledDataset, as_of_week: date, stock: 
     _nonblank(stock.get("companyName"), f"{ctx}.companyName")
     _nonblank(stock.get("screenerCompanyLink"), f"{ctx}.screenerCompanyLink")
     _require(stock.get("detailFile") == f"details/stocks/{company_id}.json", f"{ctx}.detailFile does not match contract path")
+    _require(stock.get("dailyFile") == f"daily/stocks/{company_id}.json", f"{ctx}.dailyFile does not match contract path")
     _finite_or_none(stock.get("marketCap"), f"{ctx}.marketCap")
     _finite_or_none(stock.get("peRatio"), f"{ctx}.peRatio")
     _date_text(stock.get("latestDate"), f"{ctx}.latestDate")
@@ -348,6 +439,31 @@ def _validate_stock_summary(dataset: AssembledDataset, as_of_week: date, stock: 
     _require(stock["screenerCompanyLink"] == entity["screenerCompanyLink"], f"{ctx} detail link mismatch")
     _require(stock.get("marketCap") == entity.get("marketCap"), f"{ctx} detail marketCap mismatch")
     _require(stock.get("peRatio") == entity.get("peRatio"), f"{ctx} detail peRatio mismatch")
+
+    daily_document = dataset.stock_daily_details.get(company_id)
+    _require(daily_document is not None, f"{ctx} daily document is missing")
+    _validate_stock_daily_document(daily_document, f"{ctx} daily", company_id)
+    _require(
+        daily_document["asOfWeek"] == as_of_week.isoformat(),
+        f"{ctx} daily asOfWeek does not match summary",
+    )
+    _require(
+        daily_document["generatedAt"] == detail["generatedAt"],
+        f"{ctx} daily generatedAt does not match detail",
+    )
+    _require(daily_document["entity"] == entity, f"{ctx} daily entity does not match detail entity")
+    _require(
+        daily_document["selectedSymbol"] == detail["selectedSymbol"],
+        f"{ctx} daily selectedSymbol does not match detail",
+    )
+    _require(
+        daily_document["selectedExchange"] == detail["selectedExchange"],
+        f"{ctx} daily selectedExchange does not match detail",
+    )
+    _require(
+        daily_document["appliedOverrides"] == detail["appliedOverrides"],
+        f"{ctx} daily appliedOverrides do not match detail",
+    )
 
     weekly = detail["weekly"]
     rows = weekly["rows"]
@@ -539,6 +655,8 @@ def validate_dataset(dataset: AssembledDataset) -> None:
         json.dumps(dataset.breakouts, allow_nan=False)
         for detail in dataset.stock_details.values():
             json.dumps(detail, allow_nan=False)
+        for daily_detail in dataset.stock_daily_details.values():
+            json.dumps(daily_detail, allow_nan=False)
         for detail in dataset.index_details.values():
             json.dumps(detail, allow_nan=False)
     except (TypeError, ValueError) as exc:

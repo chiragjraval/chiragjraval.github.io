@@ -8,7 +8,7 @@ import json
 import math
 import os
 import tempfile
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Mapping, Sequence
@@ -44,6 +44,7 @@ STOCK_WEEKLY_COLUMNS = [
     "volumeEma50",
     "momentumScore",
 ]
+STOCK_DAILY_COLUMNS = ["date", "open", "high", "low", "close", "volume"]
 INDEX_WEEKLY_COLUMNS = ["date", "price", "ema50", "momentumScore"]
 QUARTERLY_COLUMNS = [
     "date",
@@ -77,6 +78,7 @@ class AssembledDataset:
     breakouts: dict[str, Any]
     stock_details: dict[str, dict[str, Any]]
     index_details: dict[str, dict[str, Any]]
+    stock_daily_details: dict[str, dict[str, Any]] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -85,6 +87,7 @@ class RetryStockUpdate:
     summary: dict[str, Any]
     detail: dict[str, Any]
     flat_breakouts: tuple[dict[str, Any], ...]
+    daily_detail: dict[str, Any]
 
 
 def _json_ready(value: Any) -> Any:
@@ -136,6 +139,22 @@ def _sort_flat_breakouts(events: list[dict[str, Any]]) -> list[dict[str, Any]]:
             str(event["eventId"]),
         ),
     )
+
+
+def _daily_stock_rows(bars: Sequence[Any]) -> list[list[Any]]:
+    rows: list[list[Any]] = []
+    for bar in bars:
+        rows.append(
+            [
+                bar.date.isoformat(),
+                _json_ready(bar.open),
+                _json_ready(bar.high),
+                _json_ready(bar.low),
+                _json_ready(bar.close),
+                _volume_cell(bar.volume),
+            ]
+        )
+    return rows
 
 
 def _weekly_stock_rows(series: IndicatorSeries, bars: Sequence[Any]) -> list[list[Any]]:
@@ -360,6 +379,7 @@ def build_stock_outputs(
         "companyName": stock.entity.company_name,
         "screenerCompanyLink": stock.entity.company_link,
         "detailFile": f"details/stocks/{company_id}.json",
+        "dailyFile": f"daily/stocks/{company_id}.json",
         "marketCap": _json_ready(market_cap),
         "peRatio": _json_ready(pe_ratio),
         "latestDate": latest.date.isoformat(),
@@ -373,6 +393,48 @@ def build_stock_outputs(
     }
     flat_breakouts = [_flat_breakout_dict(stock, event, market_cap) for event in analysis.breakouts]
     return summary, detail, flat_breakouts
+
+
+def build_stock_daily_output(
+    stock: CollectedStock,
+    as_of_week: date,
+    generated_at: str,
+) -> dict[str, Any]:
+    """Build the persisted adjusted daily OHLCV document for one stock."""
+    daily_bars = [bar for bar in stock.daily_bars if bar.date <= as_of_week]
+    if not daily_bars:
+        raise NoWeeklyDataError(
+            f"no daily prices on or before asOfWeek {as_of_week.isoformat()}"
+        )
+    attributes = stock.attributes
+    company_id = stock.entity.screener_company_id
+    entity = {
+        "id": f"stock:{company_id}",
+        "type": "stock",
+        "screenerCompanyId": company_id,
+        "companyCode": stock.entity.company_code,
+        "companyName": stock.entity.company_name,
+        "screenerCompanyLink": stock.entity.company_link,
+        "marketCap": _json_ready(attributes.market_cap if attributes is not None else None),
+        "peRatio": _json_ready(attributes.pe_ratio if attributes is not None else None),
+        "description": attributes.description if attributes is not None else None,
+    }
+    return {
+        "schemaVersion": SCHEMA_VERSION,
+        "generatedAt": generated_at,
+        "entity": entity,
+        "asOfWeek": as_of_week.isoformat(),
+        "daily": {
+            "columns": list(STOCK_DAILY_COLUMNS),
+            "rows": _daily_stock_rows(daily_bars),
+        },
+        "priceSource": PRICE_SOURCE,
+        "adjustmentMode": ADJUSTMENT_MODE,
+        "generatedBy": GENERATED_BY,
+        "selectedSymbol": stock.selected_symbol,
+        "selectedExchange": stock.selected_exchange,
+        "appliedOverrides": [dict(item) for item in stock.applied_overrides],
+    }
 
 
 def build_index_outputs(
@@ -499,6 +561,7 @@ def assemble_dataset(
     )
     stock_summaries: list[dict[str, Any]] = []
     stock_details: dict[str, dict[str, Any]] = {}
+    stock_daily_details: dict[str, dict[str, Any]] = {}
     flat_breakouts: list[dict[str, Any]] = []
     for stock in sorted_stocks:
         try:
@@ -509,12 +572,14 @@ def assemble_dataset(
                 as_of_week,
                 generated_at,
             )
+            stock_daily_detail = build_stock_daily_output(stock, as_of_week, generated_at)
         except NoWeeklyDataError as exc:
             data_quality.record_skipped_stock(stock.entity, stock.entity.company_code, str(exc))
             continue
         company_id = stock.entity.screener_company_id
         stock_summaries.append(stock_summary)
         stock_details[company_id] = stock_detail
+        stock_daily_details[company_id] = stock_daily_detail
         flat_breakouts.extend(stock_breakouts)
         if not stock.quarterly_results:
             data_quality.record_missing_fundamentals()
@@ -550,7 +615,7 @@ def assemble_dataset(
         "adjustmentMode": ADJUSTMENT_MODE,
         "generatedBy": GENERATED_BY,
     }
-    return AssembledDataset(summary, breakouts, stock_details, index_details)
+    return AssembledDataset(summary, breakouts, stock_details, index_details, stock_daily_details)
 
 
 def _write_json_atomic(path: str | Path, payload: Any) -> None:
@@ -583,15 +648,23 @@ def write_dataset(output_dir: str | Path, dataset: AssembledDataset, *, stale_cl
     root = Path(output_dir)
     stock_dir = root / "details" / "stocks"
     index_dir = root / "details" / "indices"
+    daily_dir = root / "daily" / "stocks"
     stock_dir.mkdir(parents=True, exist_ok=True)
     index_dir.mkdir(parents=True, exist_ok=True)
+    daily_dir.mkdir(parents=True, exist_ok=True)
     for company_id, detail in dataset.stock_details.items():
         _write_json_atomic(stock_dir / f"{company_id}.json", detail)
     for index_id, detail in dataset.index_details.items():
         _write_json_atomic(index_dir / f"{index_id}.json", detail)
+    for company_id, daily_detail in dataset.stock_daily_details.items():
+        _write_json_atomic(daily_dir / f"{company_id}.json", daily_detail)
     if stale_cleanup:
         _cleanup_stale_details(stock_dir, [f"{company_id}.json" for company_id in dataset.stock_details])
         _cleanup_stale_details(index_dir, [f"{index_id}.json" for index_id in dataset.index_details])
+        _cleanup_stale_details(
+            daily_dir,
+            [f"{company_id}.json" for company_id in dataset.stock_daily_details],
+        )
     _write_json_atomic(root / "breakouts.json", dataset.breakouts)
     _write_json_atomic(root / "summary.json", dataset.summary)
 
@@ -605,10 +678,14 @@ def write_retry_dataset(
     """Write only updated stock details plus summary/breakouts; leave others untouched."""
     root = Path(output_dir)
     stock_dir = root / "details" / "stocks"
+    daily_dir = root / "daily" / "stocks"
     stock_dir.mkdir(parents=True, exist_ok=True)
+    daily_dir.mkdir(parents=True, exist_ok=True)
     for company_id in updated_stock_ids:
         if company_id in dataset.stock_details:
             _write_json_atomic(stock_dir / f"{company_id}.json", dataset.stock_details[company_id])
+        if company_id in dataset.stock_daily_details:
+            _write_json_atomic(daily_dir / f"{company_id}.json", dataset.stock_daily_details[company_id])
     _write_json_atomic(root / "breakouts.json", dataset.breakouts)
     _write_json_atomic(root / "summary.json", dataset.summary)
 
@@ -618,16 +695,19 @@ def load_dataset(output_dir: str | Path) -> AssembledDataset:
     summary = json.loads((root / "summary.json").read_text(encoding="utf-8"))
     breakouts = json.loads((root / "breakouts.json").read_text(encoding="utf-8"))
     stock_details: dict[str, dict[str, Any]] = {}
+    stock_daily_details: dict[str, dict[str, Any]] = {}
     for stock in summary.get("stocks", []):
         company_id = stock["screenerCompanyId"]
         path = root / stock["detailFile"]
         stock_details[company_id] = json.loads(path.read_text(encoding="utf-8"))
+        daily_path = root / stock.get("dailyFile", f"daily/stocks/{company_id}.json")
+        stock_daily_details[company_id] = json.loads(daily_path.read_text(encoding="utf-8"))
     index_details: dict[str, dict[str, Any]] = {}
     for index in summary.get("indices", []):
         index_id = index["indexId"]
         path = root / index["detailFile"]
         index_details[index_id] = json.loads(path.read_text(encoding="utf-8"))
-    return AssembledDataset(summary, breakouts, stock_details, index_details)
+    return AssembledDataset(summary, breakouts, stock_details, index_details, stock_daily_details)
 
 
 def apply_retry_merge(
@@ -641,6 +721,7 @@ def apply_retry_merge(
     breakouts = copy.deepcopy(existing.breakouts)
     stock_details = dict(existing.stock_details)
     index_details = dict(existing.index_details)
+    stock_daily_details = dict(existing.stock_daily_details)
 
     stocks_by_id = {str(item["screenerCompanyId"]): item for item in summary.get("stocks", [])}
     existing_details = stock_details
@@ -665,6 +746,7 @@ def apply_retry_merge(
         missing_count += (1 if new_missing else 0) - (1 if old_missing else 0)
         stocks_by_id[company_id] = update.summary
         stock_details[company_id] = update.detail
+        stock_daily_details[company_id] = update.daily_detail
         flat_events.extend(update.flat_breakouts)
 
     summary["stocks"] = _sort_stock_summaries(list(stocks_by_id.values()))
@@ -679,4 +761,4 @@ def apply_retry_merge(
     breakouts["generatedAt"] = generated_at
     breakouts["asOfWeek"] = summary.get("asOfWeek")
     breakouts["breakouts"] = _sort_flat_breakouts(flat_events)
-    return AssembledDataset(summary, breakouts, stock_details, index_details)
+    return AssembledDataset(summary, breakouts, stock_details, index_details, stock_daily_details)

@@ -93,6 +93,7 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(t
     assert xyz["id"] == "stock:2726"
     assert xyz["companyCode"] == "XYZ"
     assert xyz["detailFile"] == "details/stocks/2726.json"
+    assert xyz["dailyFile"] == "daily/stocks/2726.json"
     assert xyz["latestDate"] == "2026-12-11"
     assert xyz["latestPrice"] == pytest.approx(160.0)
     assert xyz["isLongTermBreakoutThisWeek"] is True
@@ -109,6 +110,8 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(t
     assert xyz_week["returnPct"] == pytest.approx(0.0)
 
     abc = stocks["100"]
+    assert abc["detailFile"] == "details/stocks/100.json"
+    assert abc["dailyFile"] == "daily/stocks/100.json"
     assert abc["isLongTermBreakoutThisWeek"] is False
     assert len(abc["thisWeekBreakouts"]) == 1
     assert abc["longTermBreakoutCount"] == 0
@@ -169,10 +172,39 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(t
     assert xyz_detail["selectedExchange"] == "NSE"
     assert xyz_detail["appliedOverrides"] == []
 
+    xyz_daily = _read_json(output_dir / "daily/stocks/2726.json")
+    assert xyz_daily["schemaVersion"] == 3
+    assert xyz_daily["generatedAt"] == "2026-12-18T21:00:00"
+    assert xyz_daily["asOfWeek"] == "2026-12-11"
+    assert xyz_daily["entity"] == xyz_detail["entity"]
+    assert xyz_daily["selectedSymbol"] == "XYZ.NS"
+    assert xyz_daily["selectedExchange"] == "NSE"
+    assert xyz_daily["priceSource"] == "yfinance"
+    assert xyz_daily["adjustmentMode"] == "yfinance_auto_adjust_false"
+    assert xyz_daily["generatedBy"] == "ltb-yfinance"
+    assert xyz_daily["appliedOverrides"] == []
+    assert xyz_daily["daily"]["columns"] == ["date", "open", "high", "low", "close", "volume"]
+    assert len(xyz_daily["daily"]["rows"]) == 140
+    assert xyz_daily["daily"]["rows"][0] == [
+        "2024-04-12",
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        100000,
+    ]
+    assert xyz_daily["daily"]["rows"][-1][0] == "2026-12-11"
+    assert xyz_daily["daily"]["rows"][-1][4] == pytest.approx(160.0)
+
     abc_detail = _read_json(output_dir / "details/stocks/100.json")
     assert len(abc_detail["breakouts"]) == 1
     assert abc_detail["breakouts"][0]["fundamentalsQuarter"] == "2026-09-30"
     assert abc_detail["selectedSymbol"] == "ABC.NS"
+    abc_daily = _read_json(output_dir / "daily/stocks/100.json")
+    assert abc_daily["entity"] == abc_detail["entity"]
+    assert abc_daily["selectedSymbol"] == "ABC.NS"
+    assert len(abc_daily["daily"]["rows"]) == 140
+    assert not (output_dir / "daily/stocks/nifty-50.json").exists()
 
     assert breakouts["schemaVersion"] == 3
     assert breakouts["generatedAt"] == "2026-12-18T21:00:00"
@@ -238,11 +270,15 @@ def test_fixture_pipeline_stale_cleanup_and_cli_run(tmp_path: Path, capsys) -> N
     run_pipeline(config)
     (output_dir / "details/stocks/stale.json").write_text("{}", encoding="utf-8")
     (output_dir / "details/indices/stale.json").write_text("{}", encoding="utf-8")
+    (output_dir / "daily/stocks/stale.json").write_text("{}", encoding="utf-8")
     run_pipeline(config)
     assert not (output_dir / "details/stocks/stale.json").exists()
     assert not (output_dir / "details/indices/stale.json").exists()
+    assert not (output_dir / "daily/stocks/stale.json").exists()
     assert (output_dir / "details/stocks/2726.json").is_file()
     assert (output_dir / "details/stocks/100.json").is_file()
+    assert (output_dir / "daily/stocks/2726.json").is_file()
+    assert (output_dir / "daily/stocks/100.json").is_file()
     _no_temp_files(output_dir)
 
     cli_output = tmp_path / "cli-out"
@@ -372,8 +408,10 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
         "lastRetryableCount": 1,
     }
     assert not (output_dir / "details/stocks/100.json").exists()
+    assert not (output_dir / "daily/stocks/100.json").exists()
 
     before_xyz_detail = (output_dir / "details/stocks/2726.json").read_bytes()
+    before_xyz_daily = (output_dir / "daily/stocks/2726.json").read_bytes()
     before_index_details = {
         path.name: path.read_bytes() for path in (output_dir / "details/indices").glob("*.json")
     }
@@ -415,8 +453,9 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
     assert merged_stocks["100"]["companyCode"] == "ABC"
     assert merged_stocks["100"]["thisWeekBreakouts"][0]["weeksToBreak"] == 10
 
-    # Untouched stock/index details must remain byte-for-byte unchanged.
+    # Untouched stock/index details and daily files must remain byte-for-byte unchanged.
     assert (output_dir / "details/stocks/2726.json").read_bytes() == before_xyz_detail
+    assert (output_dir / "daily/stocks/2726.json").read_bytes() == before_xyz_daily
     for name, content in before_index_details.items():
         assert (output_dir / "details/indices" / name).read_bytes() == content
 
@@ -424,6 +463,11 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
     assert abc_detail["generatedAt"] == "2026-12-18T21:30:00"
     assert abc_detail["selectedSymbol"] == "ABC.NS"
     assert abc_detail["weekly"]["columns"][:6] == ["date", "price", "open", "high", "low", "close"]
+    abc_daily = _read_json(output_dir / "daily/stocks/100.json")
+    assert abc_daily["generatedAt"] == "2026-12-18T21:30:00"
+    assert abc_daily["selectedSymbol"] == "ABC.NS"
+    assert abc_daily["entity"] == abc_detail["entity"]
+    assert len(abc_daily["daily"]["rows"]) == 140
 
     merged_breakouts = _read_json(output_dir / "breakouts.json")
     assert merged_breakouts["generatedAt"] == "2026-12-18T21:30:00"
@@ -511,6 +555,168 @@ def test_validation_rejects_corrupted_contract_fields(tmp_path: Path) -> None:
     bad.summary["stocks"][0]["latestFundamentalsScore"] = 12.0
     with pytest.raises(DatasetValidationError, match="latestFundamentalsScore"):
         validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.summary["stocks"][0]["dailyFile"] = "daily/stocks/wrong.json"
+    with pytest.raises(DatasetValidationError, match="dailyFile"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    del bad.stock_daily_details["2726"]
+    with pytest.raises(DatasetValidationError, match="daily document is missing"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["daily"]["columns"].pop()
+    with pytest.raises(DatasetValidationError, match="daily.columns"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["daily"]["rows"][0][1] = None
+    with pytest.raises(DatasetValidationError, match="daily.open"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["daily"]["rows"][0][2] = 1.0
+    with pytest.raises(DatasetValidationError, match="daily.high"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["daily"]["rows"][1][0] = "2024-04-12"
+    with pytest.raises(DatasetValidationError, match="daily dates must be strictly ascending"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["daily"]["rows"][-1][0] = "2026-12-18"
+    with pytest.raises(DatasetValidationError, match="on or before asOfWeek"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["asOfWeek"] = "2026-12-18"
+    with pytest.raises(DatasetValidationError, match="daily asOfWeek"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["generatedAt"] = "2026-12-18T21:00:01"
+    with pytest.raises(DatasetValidationError, match="daily generatedAt"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["selectedSymbol"] = "OTHER.NS"
+    with pytest.raises(DatasetValidationError, match="daily selectedSymbol"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["entity"]["companyCode"] = "OTHER"
+    with pytest.raises(DatasetValidationError, match="daily entity"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["appliedOverrides"] = [
+        {
+            "id": "x",
+            "priceFactor": 0.5,
+            "volumeFactor": 2.0,
+            "affectedBars": 0,
+            "firstAffectedDate": None,
+            "lastAffectedDate": None,
+        }
+    ]
+    with pytest.raises(DatasetValidationError, match="daily appliedOverrides"):
+        validate_dataset(bad)
+
+    bad_output_dir = tmp_path / "missing-daily"
+    shutil.copytree(output_dir, bad_output_dir)
+    (bad_output_dir / "daily/stocks/100.json").unlink()
+    with pytest.raises(DatasetValidationError, match="Unable to load dataset"):
+        validate_output_directory(bad_output_dir)
+
+
+def test_daily_persistence_uses_overridden_bars_and_as_of_week_cutoff(tmp_path: Path) -> None:
+    yfinance_fixtures = tmp_path / "yfinance-fixtures"
+    shutil.copytree(DEFAULT_YFINANCE_FIXTURE_DIR, yfinance_fixtures)
+    with (yfinance_fixtures / "ABC.NS.csv").open("a", encoding="utf-8") as handle:
+        handle.write("2026-12-18,110.0,110.0,110.0,110.0,110.0,300000\n")
+
+    overrides_path = tmp_path / "overrides.json"
+    overrides_path.write_text(
+        json.dumps(
+            {
+                "schemaVersion": 1,
+                "overrides": [
+                    {
+                        "id": "abc-test-split",
+                        "screenerCompanyId": "100",
+                        "companyCode": "ABC",
+                        "type": "split",
+                        "exDate": "2026-12-10",
+                        "priceFactor": 0.5,
+                        "volumeFactor": 2.0,
+                        "source": "test",
+                        "confidence": "high",
+                        "notes": "test split for daily persistence",
+                    }
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    output_dir = tmp_path / "out"
+    run_pipeline(
+        _fixture_config(
+            output_dir,
+            yfinance_fixture_dir=yfinance_fixtures,
+            overrides_file=overrides_path,
+        )
+    )
+    validate_output_directory(output_dir)
+
+    abc_daily = _read_json(output_dir / "daily/stocks/100.json")
+    abc_detail = _read_json(output_dir / "details/stocks/100.json")
+    rows_by_date = {row[0]: row for row in abc_daily["daily"]["rows"]}
+    assert set(rows_by_date) == {row[0] for row in abc_detail["weekly"]["rows"]}
+    assert "2026-12-18" not in rows_by_date
+    assert abc_daily["daily"]["rows"][-1][0] == "2026-12-11"
+    assert len(abc_daily["daily"]["rows"]) == 140
+
+    # Bars strictly before exDate are adjusted; bars on/after exDate are unchanged.
+    assert rows_by_date["2026-12-04"] == [
+        "2026-12-04",
+        47.5,
+        47.5,
+        47.5,
+        47.5,
+        479000,
+    ]
+    assert rows_by_date["2026-12-11"] == [
+        "2026-12-11",
+        103.0,
+        103.0,
+        103.0,
+        103.0,
+        241000,
+    ]
+    assert rows_by_date["2024-04-12"][4] == pytest.approx(45.0)
+    assert rows_by_date["2024-04-12"][5] == 200000
+
+    assert abc_daily["appliedOverrides"] == abc_detail["appliedOverrides"]
+    assert len(abc_daily["appliedOverrides"]) == 1
+    audit = abc_daily["appliedOverrides"][0]
+    assert audit["id"] == "abc-test-split"
+    assert audit["affectedBars"] == 139
+    assert audit["firstAffectedDate"] == "2024-04-12"
+    assert audit["lastAffectedDate"] == "2026-12-04"
+
+    weekly_by_date = {row[0]: row for row in abc_detail["weekly"]["rows"]}
+    assert weekly_by_date["2026-12-04"][5] == pytest.approx(47.5)
+    assert weekly_by_date["2026-12-04"][7] == 479000
+    assert weekly_by_date["2026-12-11"][5] == pytest.approx(103.0)
+
+    # XYZ had no override: daily bars remain raw and unchanged.
+    xyz_daily = _read_json(output_dir / "daily/stocks/2726.json")
+    assert xyz_daily["appliedOverrides"] == []
+    assert xyz_daily["daily"]["rows"][0][4] == pytest.approx(60.0)
+    assert xyz_daily["daily"]["rows"][0][5] == 100000
 
 
 def test_cli_validation_defaults_and_help(capsys) -> None:

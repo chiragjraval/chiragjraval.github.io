@@ -15,6 +15,7 @@ from .dataset import (
     RetryStockUpdate,
     apply_retry_merge,
     assemble_dataset,
+    build_stock_daily_output,
     build_stock_outputs,
     load_dataset,
     write_dataset,
@@ -210,6 +211,7 @@ def collect_stock_for_entity(
             selected_symbol=outcome.selected.symbol,
             selected_exchange=selected_exchange,
             applied_overrides=override_audit,
+            daily_bars=tuple(overridden_bars),
         ),
         None,
     )
@@ -417,6 +419,7 @@ def run_retry_pipeline(
                 as_of_week,
                 generated_at,
             )
+            daily_detail = build_stock_daily_output(stock, as_of_week, generated_at)
         except NoWeeklyDataError as exc:
             failed_targets.append((company_id, str(exc)))
             continue
@@ -428,6 +431,7 @@ def run_retry_pipeline(
             summary=summary_row,
             detail=detail,
             flat_breakouts=tuple(flat_breakouts),
+            daily_detail=daily_detail,
         )
 
     mapping_stats = summarize_mapping(mapping_store)
