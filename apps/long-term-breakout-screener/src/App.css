@@ -35,6 +35,46 @@
   text-transform: uppercase;
 }
 
+.ltb-source-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 0.12rem 0.5rem;
+  text-transform: none;
+}
+
+.ltb-data-source-control {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.ltb-mapping-warning {
+  align-items: center;
+  background: #fdf1dd;
+  border: 1px solid #f5d08a;
+  border-left: 3px solid #b45309;
+  border-radius: 0.4rem;
+  color: #92400e;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 0.76rem;
+  gap: 0.35rem 0.5rem;
+  line-height: 1.45;
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.ltb-mapping-warning-message {
+  font-weight: 650;
+}
+
+.ltb-mapping-warning-detail {
+  color: #a16207;
+}
+
 .ltb-tabs {
   margin-bottom: 0;
   margin-top: 0.75rem;

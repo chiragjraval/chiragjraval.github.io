@@ -3,6 +3,11 @@ import { formatDate, formatDateTime } from '../utils/formatting.js';
 
 export default function AppHeader({
   summary,
+  dataSource = null,
+  dataSources = [],
+  showDataSourceToggle = false,
+  onDataSourceChange,
+  mappingFailureNotice = null,
   tabs = [],
   activeTab,
   onTabChange,
@@ -40,6 +45,46 @@ export default function AppHeader({
               {benchmark}
             </span>
           )}
+          {dataSource && (
+            <span className="ltb-meta-item">
+              <span className="ltb-meta-label">Data source</span>
+              <span className={`fdl-badge ltb-source-badge${dataSource.id === 'yfinance' ? ' is-info' : ''}`}>
+                {dataSource.label}
+              </span>
+            </span>
+          )}
+        </div>
+      )}
+
+      {mappingFailureNotice && (
+        <div className="ltb-mapping-warning" role="status" aria-live="polite">
+          <span className="fdl-badge is-warning">Mapping warning</span>
+          <span className="ltb-mapping-warning-message">{mappingFailureNotice.message}</span>
+          {mappingFailureNotice.detail && (
+            <span className="ltb-mapping-warning-detail">{mappingFailureNotice.detail}</span>
+          )}
+        </div>
+      )}
+
+      {showDataSourceToggle && dataSources.length > 1 && (
+        <div className="ltb-data-source-control">
+          <span className="ltb-price-scale-label">Data source</span>
+          <div className="ltb-segmented-control" role="group" aria-label="Data source">
+            {dataSources.map((source) => {
+              const active = source.id === dataSource?.id;
+              return (
+                <button
+                  key={source.id}
+                  type="button"
+                  className={`ltb-segment-button${active ? ' is-active' : ''}`}
+                  aria-pressed={active}
+                  onClick={() => onDataSourceChange?.(source.id)}
+                >
+                  {source.label}
+                </button>
+              );
+            })}
+          </div>
         </div>
       )}
 

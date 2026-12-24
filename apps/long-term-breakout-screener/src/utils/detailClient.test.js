@@ -89,3 +89,42 @@ test('createLtbDataClient validates, caches detail data and honors abort signals
 
   await assert.rejects(client.loadDetail(''), /detailFile path is required/);
 });
+
+test('source-specific clients keep separate base URLs and independent detail caches', async () => {
+  const calls = [];
+  const fetchImplementation = async (url) => {
+    calls.push(url);
+    if (url.endsWith('details/stocks/1.json')) {
+      return response(detail);
+    }
+    if (url.endsWith('summary.json')) {
+      return response(summary);
+    }
+    if (url.endsWith('breakouts.json')) {
+      return response(breakouts);
+    }
+    return response({}, 404);
+  };
+  const screener = createLtbDataClient('https://example.test/screener/', { fetchImplementation });
+  const yfinance = createLtbDataClient('https://example.test/yfinance/', { fetchImplementation });
+
+  await screener.loadSummary();
+  await yfinance.loadSummary();
+  await screener.loadDetail('details/stocks/1.json');
+  await yfinance.loadDetail('details/stocks/1.json');
+
+  assert.equal(screener.baseUrl, 'https://example.test/screener/');
+  assert.equal(yfinance.baseUrl, 'https://example.test/yfinance/');
+  assert.deepEqual(calls, [
+    'https://example.test/screener/summary.json',
+    'https://example.test/yfinance/summary.json',
+    'https://example.test/screener/details/stocks/1.json',
+    'https://example.test/yfinance/details/stocks/1.json',
+  ]);
+
+  screener.clearDetailCache();
+  assert.equal(screener.peekDetail('details/stocks/1.json'), null);
+  assert.equal(yfinance.peekDetail('details/stocks/1.json'), detail);
+  await yfinance.loadDetail('details/stocks/1.json');
+  assert.equal(calls.filter((url) => url.endsWith('details/stocks/1.json')).length, 2);
+});

@@ -1,7 +1,13 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { ErrorState, LoadingState } from '@common-screener';
-import { ltbDataBaseUrl } from './config/data.js';
+import { ltbDataSources, ltbShowSourceToggle } from './config/data.js';
 import { createLtbDataClient } from './utils/detailClient.js';
+import {
+  getMappingFailureNotice,
+  normalizeDataSourceId,
+  readDataSource,
+  writeDataSource,
+} from './utils/dataSource.js';
 import {
   getMaxWeeksToBreak,
   readSharedFilters,
@@ -40,10 +46,13 @@ function writePriceScaleMode(mode) {
   }
 }
 
-const dataClient = createLtbDataClient(ltbDataBaseUrl);
+const DATA_SOURCES = Object.values(ltbDataSources);
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('this-week');
+  const [activeDataSourceId, setActiveDataSourceId] = useState(() => (
+    ltbShowSourceToggle ? readDataSource() : 'screener'
+  ));
   const [requestKey, setRequestKey] = useState(0);
   const [priceScaleMode, setPriceScaleMode] = useState(() => readPriceScaleMode());
   const [sharedFilters, setSharedFilters] = useState(() => readSharedFilters());
@@ -54,14 +63,21 @@ export default function App() {
     error: null,
   });
 
+  const activeDataSource = ltbDataSources[activeDataSourceId] || ltbDataSources.screener;
+  const dataClient = useMemo(
+    () => createLtbDataClient(activeDataSource.baseUrl),
+    [activeDataSource.baseUrl],
+  );
+
   useEffect(() => {
     const controller = new AbortController();
     let active = true;
-    setState((previous) => ({
-      ...previous,
+    setState({
       status: 'loading',
+      summary: null,
+      breakouts: null,
       error: null,
-    }));
+    });
 
     Promise.all([
       dataClient.loadSummary({ signal: controller.signal }),
@@ -94,11 +110,25 @@ export default function App() {
       active = false;
       controller.abort();
     };
-  }, [requestKey]);
+  }, [dataClient, requestKey]);
+
+  useEffect(() => () => {
+    dataClient.clearDetailCache();
+  }, [dataClient]);
 
   const retry = useCallback(() => {
     setRequestKey((key) => key + 1);
   }, []);
+
+  const handleDataSourceChange = useCallback((sourceId) => {
+    const nextId = normalizeDataSourceId(sourceId);
+    if (!ltbShowSourceToggle || nextId === activeDataSourceId) {
+      return;
+    }
+    dataClient.clearDetailCache();
+    writeDataSource(nextId);
+    setActiveDataSourceId(nextId);
+  }, [activeDataSourceId, dataClient]);
 
   const handlePriceScaleChange = useCallback((mode) => {
     const next = mode === 'linear' ? 'linear' : 'log';
@@ -112,11 +142,17 @@ export default function App() {
   }, []);
 
   const maxWeeks = getMaxWeeksToBreak(state.breakouts?.breakouts);
+  const mappingFailureNotice = getMappingFailureNotice(state.summary, activeDataSourceId);
 
   return (
     <div className="site-page ltb-page">
       <AppHeader
         summary={state.summary}
+        dataSource={activeDataSource}
+        dataSources={DATA_SOURCES}
+        showDataSourceToggle={ltbShowSourceToggle}
+        onDataSourceChange={handleDataSourceChange}
+        mappingFailureNotice={mappingFailureNotice}
         tabs={state.status === 'ready' ? TABS : []}
         activeTab={activeTab}
         onTabChange={setActiveTab}
@@ -145,6 +181,7 @@ export default function App() {
 
       {state.status === 'ready' && (
         <div
+          key={activeDataSourceId}
           id={`ltb-panel-${activeTab}`}
           role="tabpanel"
           aria-labelledby={`ltb-tab-${activeTab}`}
