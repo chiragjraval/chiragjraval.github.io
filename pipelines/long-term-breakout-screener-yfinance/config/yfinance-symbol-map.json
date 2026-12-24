@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "stocks": {
+    "2726": {
+      "companyCode": "RELIANCE",
+      "companyName": "Reliance Industries Ltd",
+      "yfinanceSymbols": {
+        "NSE": "RELIANCE.NS",
+        "BSE": "RELIANCE.BO"
+      },
+      "selectedSymbol": "RELIANCE.NS",
+      "selectedExchange": "NSE",
+      "candidateHistory": {
+        "NSE": {
+          "start": "1996-01-01",
+          "end": "2026-12-23",
+          "bars": 7771
+        },
+        "BSE": {
+          "start": "2026-11-13",
+          "end": "2026-12-23",
+          "bars": 28
+        }
+      },
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Both exchanges fetched in Phase 0; NSE history is much longer."
+    },
+    "1274695": {
+      "companyCode": "360ONE",
+      "companyName": "360 ONE WAM Ltd",
+      "yfinanceSymbols": {
+        "NSE": "360ONE.NS",
+        "BSE": "360ONE.BO"
+      },
+      "selectedSymbol": "360ONE.NS",
+      "selectedExchange": "NSE",
+      "candidateHistory": {
+        "NSE": {
+          "start": "2019-09-19",
+          "end": "2026-12-23",
+          "bars": 1796
+        },
+        "BSE": {
+          "start": "2019-09-19",
+          "end": "2026-12-23",
+          "bars": 1794
+        }
+      },
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Both exchanges fetched in Phase 0; NSE has 2 more valid bars and wins the tie-break."
+    },
+    "834": {
+      "companyCode": "DISAQ",
+      "companyName": "Disa India Ltd",
+      "yfinanceSymbols": {
+        "NSE": "DISAQ.NS",
+        "BSE": "DISAQ.BO"
+      },
+      "selectedSymbol": "DISAQ.BO",
+      "selectedExchange": "BSE",
+      "candidateHistory": {
+        "NSE": {
+          "start": "2026-04-21",
+          "end": "2026-12-24",
+          "bars": 170
+        },
+        "BSE": {
+          "start": "2000-11-03",
+          "end": "2026-12-23",
+          "bars": 6507
+        }
+      },
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Screener code 500068 redirects to DISAQ; BSE history is much longer (Phase 0 spike)."
+    }
+  },
+  "indices": {
+    "nifty-50": {
+      "name": "NIFTY 50",
+      "screenerCompanyId": "1272594",
+      "source": "screener",
+      "yfinanceSymbol": "^NSEI",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-500": {
+      "name": "NIFTY 500",
+      "screenerCompanyId": "1272615",
+      "source": "screener",
+      "yfinanceSymbol": "^CRSLDX",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-midcap-150": {
+      "name": "NIFTY MIDCAP 150",
+      "screenerCompanyId": "1275143",
+      "source": "screener",
+      "yfinanceSymbol": "NIFTYMIDCAP150.NS",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-smallcap-250": {
+      "name": "NIFTY SMALLCAP 250",
+      "screenerCompanyId": "1275142",
+      "source": "screener",
+      "yfinanceSymbol": "NIFTYSMLCAP250.NS",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-bank": {
+      "name": "NIFTY Bank",
+      "screenerCompanyId": "1272670",
+      "source": "screener",
+      "yfinanceSymbol": "^NSEBANK",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-private-bank": {
+      "name": "NIFTY Private Bank",
+      "screenerCompanyId": "1274024",
+      "source": "screener",
+      "yfinanceSymbol": "NIFTY_PVT_BANK.NS",
+      "status": "unresolved",
+      "lastRunStatus": "failed",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": null,
+      "lastError": "Yahoo daily history unavailable: 1 valid bar as of 2026-12-25. Pipeline uses Screener index source.",
+      "failureCount": 1,
+      "notes": "YFinance index mapping audit only; not used for pipeline index data."
+    },
+    "nifty-psu-bank": {
+      "name": "NIFTY PSU Bank",
+      "screenerCompanyId": "1272693",
+      "source": "screener",
+      "yfinanceSymbol": "^CNXPSUBANK",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-financial-services": {
+      "name": "NIFTY Financial Services",
+      "screenerCompanyId": "1272803",
+      "source": "screener",
+      "yfinanceSymbol": "NIFTY_FIN_SERVICE.NS",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-financial-services-25-50": {
+      "name": "NIFTY Financial Services 25/50",
+      "screenerCompanyId": "1275140",
+      "source": "screener",
+      "yfinanceSymbol": null,
+      "status": "unresolved",
+      "lastRunStatus": "failed",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": null,
+      "lastError": "No matching Yahoo symbol found as of 2026-12-25. Pipeline uses Screener index source.",
+      "failureCount": 1,
+      "notes": "YFinance index mapping audit only; not used for pipeline index data."
+    },
+    "nifty-pharma": {
+      "name": "NIFTY Pharma",
+      "screenerCompanyId": "1272672",
+      "source": "screener",
+      "yfinanceSymbol": "^CNXPHARMA",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-healthcare": {
+      "name": "NIFTY Healthcare",
+      "screenerCompanyId": "1275139",
+      "source": "screener",
+      "yfinanceSymbol": "NIFTY_HEALTHCARE.NS",
+      "status": "unresolved",
+      "lastRunStatus": "failed",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": null,
+      "lastError": "Yahoo daily history unavailable: 1 valid bar as of 2026-12-25. Pipeline uses Screener index source.",
+      "failureCount": 1,
+      "notes": "YFinance index mapping audit only; not used for pipeline index data."
+    },
+    "nifty-fmcg": {
+      "name": "NIFTY FMCG",
+      "screenerCompanyId": "1272711",
+      "source": "screener",
+      "yfinanceSymbol": "^CNXFMCG",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-consumer-durables": {
+      "name": "NIFTY Consumer Durables",
+      "screenerCompanyId": "1275138",
+      "source": "screener",
+      "yfinanceSymbol": null,
+      "status": "unresolved",
+      "lastRunStatus": "failed",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": null,
+      "lastError": "No correct Yahoo symbol found; ^CNXCONSUM is NIFTY CONSUMPTION, not Consumer Durables. Pipeline uses Screener index source.",
+      "failureCount": 1,
+      "notes": "YFinance index mapping audit only; not used for pipeline index data."
+    },
+    "nifty-auto": {
+      "name": "NIFTY Auto",
+      "screenerCompanyId": "1272796",
+      "source": "screener",
+      "yfinanceSymbol": "^CNXAUTO",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-metal": {
+      "name": "NIFTY Metal",
+      "screenerCompanyId": "1272797",
+      "source": "screener",
+      "yfinanceSymbol": "^CNXMETAL",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-chemicals": {
+      "name": "NIFTY Chemicals",
+      "screenerCompanyId": "1285958",
+      "source": "screener",
+      "yfinanceSymbol": "NIFTY_CHEMICALS.NS",
+      "status": "unresolved",
+      "lastRunStatus": "failed",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": null,
+      "lastError": "Yahoo daily history unavailable: 1 valid bar as of 2026-12-25. Pipeline uses Screener index source.",
+      "failureCount": 1,
+      "notes": "YFinance index mapping audit only; not used for pipeline index data."
+    },
+    "nifty-cement": {
+      "name": "NIFTY Cement",
+      "screenerCompanyId": "1286007",
+      "source": "screener",
+      "yfinanceSymbol": "NIFTY_CEMENT.NS",
+      "status": "unresolved",
+      "lastRunStatus": "failed",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": null,
+      "lastError": "Yahoo daily history unavailable: 1 valid bar as of 2026-12-25; Screener index chart is also currently empty. Pipeline uses Screener index source.",
+      "failureCount": 1,
+      "notes": "YFinance index mapping audit only; not used for pipeline index data."
+    },
+    "nifty-oil-and-gas": {
+      "name": "NIFTY Oil & Gas",
+      "screenerCompanyId": "1275137",
+      "source": "screener",
+      "yfinanceSymbol": "NIFTY_OIL_AND_GAS.NS",
+      "status": "unresolved",
+      "lastRunStatus": "failed",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": null,
+      "lastError": "Yahoo daily history unavailable: 1 valid bar as of 2026-12-25; ^CNXENERGY is NIFTY ENERGY, not Oil & Gas. Pipeline uses Screener index source.",
+      "failureCount": 1,
+      "notes": "YFinance index mapping audit only; not used for pipeline index data."
+    },
+    "nifty-it": {
+      "name": "NIFTY IT",
+      "screenerCompanyId": "1272649",
+      "source": "screener",
+      "yfinanceSymbol": "^CNXIT",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-media": {
+      "name": "NIFTY Media",
+      "screenerCompanyId": "1272799",
+      "source": "screener",
+      "yfinanceSymbol": "^CNXMEDIA",
+      "status": "unresolved",
+      "lastRunStatus": "failed",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": null,
+      "lastError": "Yahoo daily history unavailable: 1 valid bar as of 2026-12-25; underlying history is sparse monthly only. Pipeline uses Screener index source.",
+      "failureCount": 1,
+      "notes": "YFinance index mapping audit only; not used for pipeline index data."
+    },
+    "nifty-realty": {
+      "name": "NIFTY Realty",
+      "screenerCompanyId": "1272692",
+      "source": "screener",
+      "yfinanceSymbol": "^CNXREALTY",
+      "status": "verified",
+      "lastRunStatus": "ok",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": "2026-12-25T00:00:00+05:30",
+      "lastError": null,
+      "failureCount": 0,
+      "notes": "Verified against Screener index levels in Phase 0; pipeline uses Screener index source."
+    },
+    "nifty-reits-and-realty": {
+      "name": "NIFTY REITs & Realty",
+      "screenerCompanyId": "1286006",
+      "source": "screener",
+      "yfinanceSymbol": "NIFTY_REITS_REALTY.NS",
+      "status": "unresolved",
+      "lastRunStatus": "failed",
+      "lastCheckedAt": "2026-12-25T00:00:00+05:30",
+      "lastSuccessAt": null,
+      "lastError": "Yahoo daily history unavailable: 1 valid bar as of 2026-12-25; Screener index chart is also currently empty. Pipeline uses Screener index source.",
+      "failureCount": 1,
+      "notes": "YFinance index mapping audit only; not used for pipeline index data."
+    }
+  }
+}
