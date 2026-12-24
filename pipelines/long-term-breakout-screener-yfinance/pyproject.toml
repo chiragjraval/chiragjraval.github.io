@@ -7,7 +7,12 @@ name = "ltb-yfinance"
 version = "0.1.0"
 description = "Parallel yfinance OHLCV pipeline for the Long-Term Breakout Screener"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "yfinance>=0.2.50",
+]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]

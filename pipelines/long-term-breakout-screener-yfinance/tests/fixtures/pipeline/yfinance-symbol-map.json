@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "stocks": {
+    "2726": {
+      "companyCode": "XYZ",
+      "companyName": "XYZ Ltd",
+      "yfinanceSymbols": {
+        "NSE": "XYZ.NS"
+      },
+      "status": "candidate",
+      "lastRunStatus": "not_run",
+      "lastError": null,
+      "failureCount": 0
+    },
+    "100": {
+      "companyCode": "ABC",
+      "companyName": "ABC & Co",
+      "yfinanceSymbols": {
+        "NSE": "ABC.NS"
+      },
+      "status": "candidate",
+      "lastRunStatus": "not_run",
+      "lastError": null,
+      "failureCount": 0
+    }
+  },
+  "indices": {}
+}

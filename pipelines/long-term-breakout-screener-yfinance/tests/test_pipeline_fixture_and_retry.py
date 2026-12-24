@@ -1,0 +1,536 @@
+from __future__ import annotations
+
+import copy
+import json
+import shutil
+from datetime import datetime, timezone
+from pathlib import Path
+
+import pytest
+
+from ltb_yfinance.cli import main, parse_args
+from ltb_yfinance.config import (
+    DEFAULT_FIXTURE_MAPPING_FILE,
+    DEFAULT_INDICES_FILE,
+    DEFAULT_MAPPING_FILE,
+    DEFAULT_OVERRIDES_FILE,
+    DEFAULT_SCREENER_FIXTURE_DIR,
+    DEFAULT_YFINANCE_FIXTURE_DIR,
+    PipelineConfig,
+)
+from ltb_yfinance.dataset import load_dataset
+from ltb_yfinance.mapping import load_mapping
+from ltb_yfinance.pipeline import run, run_pipeline
+from ltb_yfinance.validation import DatasetValidationError, validate_dataset, validate_output_directory
+
+ROOT = Path(__file__).resolve().parents[1]
+FIXED_NOW = datetime(2026, 12, 18, 15, 30, tzinfo=timezone.utc)
+
+
+def _fixture_config(output_dir: Path, **overrides) -> PipelineConfig:
+    values = {
+        "mode": "fixtures",
+        "environment": "TEST",
+        "output_dir": output_dir,
+        "indices_file": DEFAULT_INDICES_FILE,
+        "mapping_file": DEFAULT_FIXTURE_MAPPING_FILE,
+        "overrides_file": DEFAULT_OVERRIDES_FILE,
+        "fixture_dir": DEFAULT_SCREENER_FIXTURE_DIR,
+        "yfinance_fixture_dir": DEFAULT_YFINANCE_FIXTURE_DIR,
+        "fixed_now": FIXED_NOW,
+        "request_delay_ms": 0,
+        "save_mapping": False,
+    }
+    values.update(overrides)
+    return PipelineConfig(**values)
+
+
+def _no_temp_files(root: Path) -> None:
+    leftovers = [path for path in root.rglob("*") if path.is_file() and path.name.endswith(".tmp")]
+    assert leftovers == []
+
+
+def _read_json(path: Path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(tmp_path: Path) -> None:
+    output_dir = tmp_path / "out"
+    result = run_pipeline(_fixture_config(output_dir))
+    validate_output_directory(output_dir)
+    _no_temp_files(output_dir)
+
+    summary = _read_json(output_dir / "summary.json")
+    breakouts = _read_json(output_dir / "breakouts.json")
+    assert summary["schemaVersion"] == 3
+    assert summary["generatedAt"] == "2026-12-18T21:00:00"
+    assert summary["asOfWeek"] == "2026-12-11"
+    assert len(summary["weeklyDates"]) == 140
+    assert summary["weeklyDates"][-1] == "2026-12-11"
+    assert summary["benchmark"] == {
+        "id": "nifty-500",
+        "name": "NIFTY 500",
+        "screenerCompanyId": "1272615",
+    }
+    assert summary["totalStocks"] == 2
+    assert summary["totalIndices"] == 4
+    assert summary["dataQuality"]["skippedStocks"] == []
+    assert summary["dataQuality"]["stocksWithMissingFundamentals"] == 0
+    assert summary["dataQuality"]["mapping"] == {
+        "total": 2,
+        "verified": 2,
+        "failed": 0,
+        "failureRate": 0.0,
+        "lastRetryableCount": 0,
+    }
+    assert summary["priceSource"] == "yfinance"
+    assert summary["indexPriceSource"] == "screener"
+    assert summary["adjustmentMode"] == "yfinance_auto_adjust_false"
+    assert summary["generatedBy"] == "ltb-yfinance"
+
+    stocks = {stock["screenerCompanyId"]: stock for stock in summary["stocks"]}
+    xyz = stocks["2726"]
+    assert xyz["id"] == "stock:2726"
+    assert xyz["companyCode"] == "XYZ"
+    assert xyz["detailFile"] == "details/stocks/2726.json"
+    assert xyz["latestDate"] == "2026-12-11"
+    assert xyz["latestPrice"] == pytest.approx(160.0)
+    assert xyz["isLongTermBreakoutThisWeek"] is True
+    assert len(xyz["thisWeekBreakouts"]) == 1
+    assert xyz["longTermBreakoutCount"] == 2
+    assert xyz["openTradeCount"] == 2
+    xyz_week = xyz["thisWeekBreakouts"][0]
+    assert xyz_week["eventId"] == "stock:2726:2025-09-19:2026-12-11"
+    assert xyz_week["weeksToBreak"] == 64
+    assert xyz_week["isLongTerm"] is True
+    assert xyz_week["status"] == "OPEN"
+    assert xyz_week["entryPrice"] == pytest.approx(160.0)
+    assert xyz_week["holdWeeks"] == 0
+    assert xyz_week["returnPct"] == pytest.approx(0.0)
+
+    abc = stocks["100"]
+    assert abc["isLongTermBreakoutThisWeek"] is False
+    assert len(abc["thisWeekBreakouts"]) == 1
+    assert abc["longTermBreakoutCount"] == 0
+    assert abc["openTradeCount"] == 0
+    assert abc["thisWeekBreakouts"][0]["weeksToBreak"] == 10
+    assert abc["thisWeekBreakouts"][0]["isAth"] is True
+    assert abc["thisWeekBreakouts"][0]["exitPrice"] == pytest.approx(103.0)
+
+    xyz_detail = _read_json(output_dir / "details/stocks/2726.json")
+    assert xyz_detail["schemaVersion"] == 3
+    assert xyz_detail["generatedAt"] == "2026-12-18T21:00:00"
+    assert xyz_detail["entity"]["id"] == "stock:2726"
+    assert "XYZ Ltd manufactures widgets" in xyz_detail["entity"]["description"]
+    assert xyz_detail["asOfWeek"] == "2026-12-11"
+    assert xyz_detail["weekly"]["columns"] == [
+        "date",
+        "price",
+        "open",
+        "high",
+        "low",
+        "close",
+        "ema50",
+        "volume",
+        "volumeEma50",
+        "momentumScore",
+    ]
+    assert len(xyz_detail["weekly"]["rows"]) == 140
+    first_xyz_row = xyz_detail["weekly"]["rows"][0]
+    assert first_xyz_row[:6] == ["2024-04-12", 60.0, 60.0, 60.0, 60.0, 60.0]
+    assert len(first_xyz_row) == 10
+    assert xyz_detail["quarterly"]["columns"] == [
+        "date",
+        "sales",
+        "gpm",
+        "opm",
+        "npm",
+        "grossProfit",
+        "operatingProfit",
+        "netProfit",
+        "salesTtm",
+        "grossProfitTtm",
+        "operatingProfitTtm",
+        "netProfitTtm",
+        "salesDurability",
+        "grossProfitDurability",
+        "operatingProfitDurability",
+        "netProfitDurability",
+        "fundamentalsScore",
+        "priorQuarterCount",
+    ]
+    assert len(xyz_detail["quarterly"]["rows"]) == 12
+    assert len(xyz_detail["peaks"]) == 2
+    assert len(xyz_detail["breakouts"]) == 2
+    assert xyz_detail["priceSource"] == "yfinance"
+    assert xyz_detail["adjustmentMode"] == "yfinance_auto_adjust_false"
+    assert xyz_detail["generatedBy"] == "ltb-yfinance"
+    assert xyz_detail["selectedSymbol"] == "XYZ.NS"
+    assert xyz_detail["selectedExchange"] == "NSE"
+    assert xyz_detail["appliedOverrides"] == []
+
+    abc_detail = _read_json(output_dir / "details/stocks/100.json")
+    assert len(abc_detail["breakouts"]) == 1
+    assert abc_detail["breakouts"][0]["fundamentalsQuarter"] == "2026-09-30"
+    assert abc_detail["selectedSymbol"] == "ABC.NS"
+
+    assert breakouts["schemaVersion"] == 3
+    assert breakouts["generatedAt"] == "2026-12-18T21:00:00"
+    assert breakouts["asOfWeek"] == "2026-12-11"
+    assert breakouts["priceSource"] == "yfinance"
+    assert breakouts["indexPriceSource"] == "screener"
+    assert breakouts["adjustmentMode"] == "yfinance_auto_adjust_false"
+    assert breakouts["generatedBy"] == "ltb-yfinance"
+    flat = breakouts["breakouts"]
+    assert len(flat) == 3
+    assert flat[0]["eventId"] == "stock:2726:2025-09-19:2026-12-11"
+    assert flat[0]["weeksToBreak"] == 64
+    assert flat[0]["salesDurability"] is not None
+    assert flat[0]["netProfitDurability"] is not None
+    assert flat[1]["screenerCompanyId"] == "100"
+    assert flat[1]["weeksToBreak"] == 10
+    assert flat[1]["breakoutYear"] == 2026
+    earlier = next(event for event in flat if event["breakoutYear"] == 2025)
+    assert earlier["weeksToBreak"] >= 50
+    assert earlier["isLongTerm"] is True
+    assert earlier["holdWeeks"] == 69
+    assert earlier["exitPrice"] == pytest.approx(160.0)
+
+    indices = {index["indexId"]: index for index in summary["indices"]}
+    assert set(indices) == {"nifty-50", "nifty-500", "nifty-midcap-150", "nifty-smallcap-250"}
+    assert indices["nifty-50"]["isBreakoutThisWeek"] is True
+    assert indices["nifty-50"]["breakoutCount"] == 2
+    assert indices["nifty-500"]["isBreakoutThisWeek"] is False
+    assert indices["nifty-500"]["breakoutCount"] == 0
+    assert indices["nifty-50"]["screenerCompanyLink"] == "https://www.screener.in/company/NIFTY/"
+    assert indices["nifty-500"]["screenerCompanyLink"] == "https://www.screener.in/company/CNX500/"
+    nifty50_detail = _read_json(output_dir / "details/indices/nifty-50.json")
+    assert nifty50_detail["weekly"]["columns"] == ["date", "price", "ema50", "momentumScore"]
+    assert len(nifty50_detail["weekly"]["rows"]) == 140
+    assert len(nifty50_detail["weekly"]["rows"][0]) == 4
+    assert nifty50_detail["entity"]["id"] == "index:nifty-50"
+    assert nifty50_detail["entity"]["screenerCompanyLink"] == "https://www.screener.in/company/NIFTY/"
+    assert len(nifty50_detail["peaks"]) == 2
+    assert len(nifty50_detail["breakouts"]) == 2
+    assert "quarterly" not in nifty50_detail
+    assert nifty50_detail["priceSource"] == "screener"
+    assert nifty50_detail["generatedBy"] == "ltb-yfinance"
+    nifty500_detail = _read_json(output_dir / "details/indices/nifty-500.json")
+    assert nifty500_detail["weekly"]["columns"] == ["date", "price", "ema50", "momentumScore"]
+    assert nifty500_detail["peaks"] == []
+    assert nifty500_detail["breakouts"] == []
+
+    # Fixture mode defaults to not persisting mapping updates.
+    saved_mapping = load_mapping(DEFAULT_FIXTURE_MAPPING_FILE)
+    assert saved_mapping.stocks["2726"]["status"] == "candidate"
+    assert saved_mapping.stocks["100"]["status"] == "candidate"
+
+    # Config correctness check.
+    assert result.output_dir == output_dir
+    assert result.entity_count == 2
+    assert result.failed_targets == []
+    assert result.dataset.summary["totalStocks"] == 2
+
+
+def test_fixture_pipeline_stale_cleanup_and_cli_run(tmp_path: Path, capsys) -> None:
+    output_dir = tmp_path / "out"
+    config = _fixture_config(output_dir)
+    run_pipeline(config)
+    (output_dir / "details/stocks/stale.json").write_text("{}", encoding="utf-8")
+    (output_dir / "details/indices/stale.json").write_text("{}", encoding="utf-8")
+    run_pipeline(config)
+    assert not (output_dir / "details/stocks/stale.json").exists()
+    assert not (output_dir / "details/indices/stale.json").exists()
+    assert (output_dir / "details/stocks/2726.json").is_file()
+    assert (output_dir / "details/stocks/100.json").is_file()
+    _no_temp_files(output_dir)
+
+    cli_output = tmp_path / "cli-out"
+    exit_code = main(
+        [
+            "--fixtures",
+            "-e",
+            "TEST",
+            "--output-dir",
+            str(cli_output),
+            "--request-delay-ms",
+            "0",
+            "--now",
+            "2026-12-18T15:30:00Z",
+        ]
+    )
+    captured = capsys.readouterr()
+    assert exit_code == 0
+    assert "Pipeline complete (fixtures, TEST)" in captured.out
+    assert "totalStocks=2" in captured.out
+    assert "totalIndices=4" in captured.out
+    assert "Warning:" not in captured.err
+    validate_output_directory(cli_output)
+
+
+def test_missing_quarterly_fundamentals_is_reported_not_fatal(tmp_path: Path) -> None:
+    fixture_copy = tmp_path / "screener-fixtures"
+    shutil.copytree(DEFAULT_SCREENER_FIXTURE_DIR, fixture_copy)
+    (fixture_copy / "companies" / "100" / "quarterly.json").unlink()
+    output_dir = tmp_path / "out"
+    result = run_pipeline(_fixture_config(output_dir, fixture_dir=fixture_copy))
+    validate_output_directory(output_dir)
+    summary = result.dataset.summary
+    assert summary["totalStocks"] == 2
+    assert summary["totalIndices"] == 4
+    assert summary["dataQuality"]["skippedStocks"] == []
+    assert summary["dataQuality"]["stocksWithMissingFundamentals"] == 1
+    stocks = {stock["screenerCompanyId"]: stock for stock in summary["stocks"]}
+    assert stocks["100"]["latestFundamentalsScore"] is None
+    abc_detail = _read_json(output_dir / "details/stocks/100.json")
+    assert abc_detail["quarterly"]["rows"] == []
+    assert abc_detail["breakouts"][0]["fundamentalsScore"] is None
+    assert abc_detail["breakouts"][0]["fundamentalsQuarter"] is None
+
+
+def test_benchmark_index_failure_is_mandatory(tmp_path: Path) -> None:
+    empty_fixtures = tmp_path / "empty"
+    empty_fixtures.mkdir()
+    with pytest.raises(RuntimeError, match="momentum benchmark index 'nifty-500'"):
+        run_pipeline(_fixture_config(tmp_path / "out", fixture_dir=empty_fixtures))
+
+
+def test_empty_universe_fails_fast_and_max_entities_uses_numeric_id_order(tmp_path: Path) -> None:
+    fixture_copy = tmp_path / "screener-fixtures"
+    shutil.copytree(DEFAULT_SCREENER_FIXTURE_DIR, fixture_copy)
+    shutil.rmtree(fixture_copy / "query")
+    with pytest.raises(RuntimeError, match="returned zero companies"):
+        run_pipeline(_fixture_config(tmp_path / "empty-universe-out", fixture_dir=fixture_copy))
+
+    capped_output = tmp_path / "capped-out"
+    result = run_pipeline(_fixture_config(capped_output, max_entities=1))
+    validate_output_directory(capped_output)
+    summary = result.dataset.summary
+    assert summary["totalStocks"] == 1
+    assert [stock["screenerCompanyId"] for stock in summary["stocks"]] == ["100"]
+    assert result.entity_count == 1
+
+
+def test_new_universe_company_auto_creates_candidate_mapping_and_saves_it(tmp_path: Path) -> None:
+    mapping_path = tmp_path / "mapping.json"
+    mapping = _read_json(DEFAULT_FIXTURE_MAPPING_FILE)
+    del mapping["stocks"]["100"]
+    mapping_path.write_text(json.dumps(mapping), encoding="utf-8")
+    output_dir = tmp_path / "out"
+    result = run_pipeline(
+        _fixture_config(
+            output_dir,
+            mapping_file=mapping_path,
+            save_mapping=True,
+        )
+    )
+    validate_output_directory(output_dir)
+    saved = load_mapping(mapping_path)
+    assert set(saved.stocks) == {"2726", "100"}
+    created = saved.stocks["100"]
+    assert created["status"] == "verified"
+    assert created["lastRunStatus"] == "ok"
+    assert created["selectedSymbol"] == "ABC.NS"
+    assert created["selectedExchange"] == "NSE"
+    assert created["yfinanceSymbols"] == {"NSE": "ABC.NS", "BSE": "ABC.BO"}
+    assert result.dataset.summary["totalStocks"] == 2
+
+
+def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(tmp_path: Path) -> None:
+    mapping_path = tmp_path / "mapping.json"
+    mapping = _read_json(DEFAULT_FIXTURE_MAPPING_FILE)
+    mapping["stocks"]["100"] = {
+        "companyCode": "ABC",
+        "companyName": "ABC & Co",
+        "yfinanceSymbols": {"NSE": "ABC.NS", "BSE": "ABC.BO"},
+        "status": "unresolved",
+        "lastRunStatus": "failed",
+        "lastCheckedAt": "2026-12-18T00:00:00+05:30",
+        "lastError": "offline mapping correction required",
+        "failureCount": 1,
+    }
+    mapping_path.write_text(json.dumps(mapping, indent=2) + "\n", encoding="utf-8")
+
+    output_dir = tmp_path / "out"
+    initial_config = _fixture_config(
+        output_dir,
+        mapping_file=mapping_path,
+        save_mapping=True,
+    )
+    initial_result = run_pipeline(initial_config)
+    validate_output_directory(output_dir)
+    initial_summary = _read_json(output_dir / "summary.json")
+    assert initial_summary["totalStocks"] == 1
+    assert [stock["screenerCompanyId"] for stock in initial_summary["stocks"]] == ["2726"]
+    assert len(initial_summary["dataQuality"]["skippedStocks"]) == 1
+    assert initial_summary["dataQuality"]["skippedStocks"][0]["screenerCompanyId"] == "100"
+    assert initial_summary["dataQuality"]["mapping"] == {
+        "total": 2,
+        "verified": 1,
+        "failed": 1,
+        "failureRate": 0.5,
+        "lastRetryableCount": 1,
+    }
+    assert not (output_dir / "details/stocks/100.json").exists()
+
+    before_xyz_detail = (output_dir / "details/stocks/2726.json").read_bytes()
+    before_index_details = {
+        path.name: path.read_bytes() for path in (output_dir / "details/indices").glob("*.json")
+    }
+    before_xyz_summary = copy.deepcopy(initial_summary["stocks"][0])
+    before_breakouts = _read_json(output_dir / "breakouts.json")["breakouts"]
+    before_xyz_events = [copy.deepcopy(event) for event in before_breakouts if event["screenerCompanyId"] == "2726"]
+    assert len(before_xyz_events) == 2
+
+    retry_now = datetime(2026, 12, 18, 16, 0, tzinfo=timezone.utc)
+    retry_config = _fixture_config(
+        output_dir,
+        mapping_file=mapping_path,
+        save_mapping=True,
+        retry_failed=True,
+        fixed_now=retry_now,
+    )
+    retry_result = run(retry_config)
+    validate_output_directory(output_dir)
+    assert retry_result.retry_mode is True
+    assert retry_result.updated_stock_ids == ["100"]
+
+    merged_summary = _read_json(output_dir / "summary.json")
+    assert merged_summary["generatedAt"] == "2026-12-18T21:30:00"
+    assert merged_summary["asOfWeek"] == "2026-12-11"
+    assert merged_summary["totalStocks"] == 2
+    assert merged_summary["totalIndices"] == 4
+    assert merged_summary["dataQuality"]["skippedStocks"] == []
+    assert merged_summary["dataQuality"]["stocksWithMissingFundamentals"] == 0
+    assert merged_summary["dataQuality"]["mapping"] == {
+        "total": 2,
+        "verified": 2,
+        "failed": 0,
+        "failureRate": 0.0,
+        "lastRetryableCount": 0,
+    }
+    merged_stocks = {stock["screenerCompanyId"]: stock for stock in merged_summary["stocks"]}
+    assert set(merged_stocks) == {"2726", "100"}
+    assert merged_stocks["2726"] == before_xyz_summary
+    assert merged_stocks["100"]["companyCode"] == "ABC"
+    assert merged_stocks["100"]["thisWeekBreakouts"][0]["weeksToBreak"] == 10
+
+    # Untouched stock/index details must remain byte-for-byte unchanged.
+    assert (output_dir / "details/stocks/2726.json").read_bytes() == before_xyz_detail
+    for name, content in before_index_details.items():
+        assert (output_dir / "details/indices" / name).read_bytes() == content
+
+    abc_detail = _read_json(output_dir / "details/stocks/100.json")
+    assert abc_detail["generatedAt"] == "2026-12-18T21:30:00"
+    assert abc_detail["selectedSymbol"] == "ABC.NS"
+    assert abc_detail["weekly"]["columns"][:6] == ["date", "price", "open", "high", "low", "close"]
+
+    merged_breakouts = _read_json(output_dir / "breakouts.json")
+    assert merged_breakouts["generatedAt"] == "2026-12-18T21:30:00"
+    assert len(merged_breakouts["breakouts"]) == 3
+    merged_xyz_events = [
+        event for event in merged_breakouts["breakouts"] if event["screenerCompanyId"] == "2726"
+    ]
+    assert merged_xyz_events == before_xyz_events
+    assert any(
+        event["screenerCompanyId"] == "100" and event["weeksToBreak"] == 10
+        for event in merged_breakouts["breakouts"]
+    )
+
+    saved = load_mapping(mapping_path)
+    assert saved.stocks["100"]["status"] == "verified"
+    assert saved.stocks["100"]["lastRunStatus"] == "ok"
+    assert saved.stocks["100"]["selectedSymbol"] == "ABC.NS"
+    assert saved.stocks["100"]["lastError"] is None
+    _no_temp_files(output_dir)
+
+
+def test_retry_failed_requires_existing_output(tmp_path: Path) -> None:
+    config = _fixture_config(tmp_path / "missing", retry_failed=True)
+    with pytest.raises(FileNotFoundError, match="requires an existing dataset"):
+        run(config)
+
+
+def test_validation_rejects_corrupted_contract_fields(tmp_path: Path) -> None:
+    output_dir = tmp_path / "out"
+    run_pipeline(_fixture_config(output_dir))
+    dataset = load_dataset(output_dir)
+    validate_dataset(dataset)
+
+    bad = copy.deepcopy(dataset)
+    bad.summary["totalStocks"] = 99
+    with pytest.raises(DatasetValidationError, match="totalStocks"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.summary["dataQuality"]["mapping"]["failureRate"] = 0.5
+    with pytest.raises(DatasetValidationError, match="failureRate"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["weekly"]["columns"].pop()
+    with pytest.raises(DatasetValidationError, match="weekly.columns"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["weekly"]["rows"][0][5] = None
+    with pytest.raises(DatasetValidationError, match="weekly"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.breakouts["breakouts"].pop()
+    with pytest.raises(DatasetValidationError, match="breakouts.json"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.summary["generatedBy"] = "something-else"
+    with pytest.raises(DatasetValidationError, match="summary.generatedBy"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    del bad.stock_details["2726"]["selectedSymbol"]
+    with pytest.raises(DatasetValidationError, match="selectedSymbol"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["appliedOverrides"] = "not-an-array"
+    with pytest.raises(DatasetValidationError, match="appliedOverrides"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["breakouts"][0]["isAth"] = "yes"
+    with pytest.raises(DatasetValidationError, match="isAth"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.index_details["nifty-50"]["priceSource"] = "yfinance"
+    with pytest.raises(DatasetValidationError, match="priceSource"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.summary["stocks"][0]["latestFundamentalsScore"] = 12.0
+    with pytest.raises(DatasetValidationError, match="latestFundamentalsScore"):
+        validate_dataset(bad)
+
+
+def test_cli_validation_defaults_and_help(capsys) -> None:
+    fixture_args = parse_args(["--fixtures"])
+    assert fixture_args.mode == "fixtures"
+    assert fixture_args.effective_mapping_file == DEFAULT_FIXTURE_MAPPING_FILE
+    assert fixture_args.max_pages == 1
+    live_args = parse_args(["--live"])
+    assert live_args.mode == "live"
+    assert live_args.effective_mapping_file == DEFAULT_MAPPING_FILE
+    assert live_args.indices_file == DEFAULT_INDICES_FILE
+    assert live_args.yfinance_fixture_dir == DEFAULT_YFINANCE_FIXTURE_DIR
+
+    assert main(["--help"]) == 0
+    assert "Usage: python -m ltb_yfinance" in capsys.readouterr().out
+
+    assert main(["--fixtures", "-e", "DEV"]) == 2
+    assert main(["--live", "-e", "PROD"]) == 2
+    assert main(["--fixtures", "-e", "PROD", "--confirm-prod"]) == 2
+    assert main(["--fixtures", "--live"]) == 2
+    assert main(["--fixtures", "--unknown-option"]) == 2
+    assert main([]) == 2
+    capsys.readouterr()
