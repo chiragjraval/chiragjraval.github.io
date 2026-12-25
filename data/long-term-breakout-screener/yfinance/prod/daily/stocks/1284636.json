@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1284636",
+    "type": "stock",
+    "screenerCompanyId": "1284636",
+    "companyCode": "SEITINVIT",
+    "companyName": "Sustainable Ener",
+    "screenerCompanyLink": "https://www.screener.in/company/SEITINVIT/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        120.8499984741211,
+        120.9000015258789,
+        120.8499984741211,
+        120.9000015258789,
+        425000
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "SEITINVIT-IV.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": []
+}

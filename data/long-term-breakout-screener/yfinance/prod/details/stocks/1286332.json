@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286332",
+    "type": "stock",
+    "screenerCompanyId": "1286332",
+    "companyCode": "VERITASFIN",
+    "companyName": "Veritas Finance",
+    "screenerCompanyLink": "https://www.screener.in/company/VERITASFIN/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        305.0,
+        312.0,
+        321.8999938964844,
+        295.95001220703125,
+        305.0,
+        null,
+        157841,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2026-06-30",
+        527.36,
+        100.0,
+        57.21,
+        18.03,
+        527.36,
+        301.70265600000005,
+        95.083008,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        566.57,
+        100.0,
+        60.86,
+        20.14,
+        566.57,
+        344.814502,
+        114.10719800000001,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "VERITASFIN.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}

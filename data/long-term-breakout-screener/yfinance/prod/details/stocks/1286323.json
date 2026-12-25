@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286323",
+    "type": "stock",
+    "screenerCompanyId": "1286323",
+    "companyCode": "GUJVICTORY",
+    "companyName": "Gujarat Victory Forgings",
+    "screenerCompanyLink": "https://www.screener.in/company/GUJVICTORY/consolidated/",
+    "marketCap": 1274.0,
+    "peRatio": 25.6,
+    "description": "Incorporated in September 1990, Gujarat Victory Forgings Limited manufactures non-ferrous metal products through the processing and recycling of metal scrap. [1] [2]",
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        165.0,
+        122.0,
+        173.25,
+        122.0,
+        165.0,
+        null,
+        1000411,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-09-30",
+        344.57,
+        8.83,
+        5.98,
+        6.49,
+        30.425531,
+        20.605286,
+        22.362593,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-06-30",
+        285.57,
+        8.9,
+        6.98,
+        5.33,
+        25.41573,
+        19.932786,
+        15.220880999999999,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "GUJVICTORY.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}

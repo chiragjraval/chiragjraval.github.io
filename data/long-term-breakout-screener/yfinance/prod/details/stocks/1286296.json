@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286296",
+    "type": "stock",
+    "screenerCompanyId": "1286296",
+    "companyCode": "MAHACOAL",
+    "companyName": "Mahanadi Coalfld",
+    "screenerCompanyLink": "https://www.screener.in/company/MAHACOAL/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-04",
+        135.1999969482422,
+        131.60000610351562,
+        140.85000610351562,
+        129.0500030517578,
+        135.1999969482422,
+        null,
+        7812251,
+        null,
+        null
+      ],
+      [
+        "2026-12-11",
+        135.35000610351562,
+        134.0500030517578,
+        137.8000030517578,
+        133.60000610351562,
+        135.35000610351562,
+        null,
+        2342177,
+        null,
+        null
+      ],
+      [
+        "2026-12-18",
+        135.0500030517578,
+        135.0500030517578,
+        136.0,
+        129.25,
+        135.0500030517578,
+        null,
+        2274651,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-06-30",
+        7548.37,
+        99.14,
+        43.7,
+        32.44,
+        7483.454018,
+        3298.6376900000005,
+        2448.6912279999997,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-06-30",
+        8033.77,
+        90.5,
+        40.3,
+        29.86,
+        7270.561850000001,
+        3237.60931,
+        2398.883722,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "MAHACOAL.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286319",
+    "type": "stock",
+    "screenerCompanyId": "1286319",
+    "companyCode": "TRAVELPLUS",
+    "companyName": "Travelstack Tech",
+    "screenerCompanyLink": "https://www.screener.in/company/TRAVELPLUS/",
+    "marketCap": 2325.0,
+    "peRatio": 194.0,
+    "description": "Incorporated in 2014, Travelstack Tech Ltd is a B2B corporate travel-tech company [1]",
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-14",
+        166.10000610351562,
+        169.0,
+        156.75,
+        159.8000030517578,
+        79754
+      ],
+      [
+        "2026-12-15",
+        157.8000030517578,
+        159.9499969482422,
+        144.39999389648438,
+        146.75,
+        77451
+      ],
+      [
+        "2026-12-16",
+        149.0,
+        151.35000610351562,
+        141.35000610351562,
+        143.75,
+        58942
+      ],
+      [
+        "2026-12-17",
+        144.10000610351562,
+        159.75,
+        141.10000610351562,
+        158.0,
+        200243
+      ],
+      [
+        "2026-12-18",
+        158.0,
+        170.0,
+        155.10000610351562,
+        163.1999969482422,
+        133024
+      ],
+      [
+        "2026-12-21",
+        169.6999969482422,
+        171.64999389648438,
+        160.6999969482422,
+        168.89999389648438,
+        83096
+      ],
+      [
+        "2026-12-22",
+        167.85000610351562,
+        175.10000610351562,
+        157.5,
+        160.1999969482422,
+        105854
+      ],
+      [
+        "2026-12-23",
+        158.0,
+        163.35000610351562,
+        150.3000030517578,
+        157.14999389648438,
+        38874
+      ],
+      [
+        "2026-12-24",
+        156.85000610351562,
+        157.85000610351562,
+        146.60000610351562,
+        147.9499969482422,
+        19124
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "TRAVELPLUS.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}

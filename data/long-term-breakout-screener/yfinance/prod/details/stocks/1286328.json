@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286328",
+    "type": "stock",
+    "screenerCompanyId": "1286328",
+    "companyCode": "INCRDFIN",
+    "companyName": "Incred Holdings",
+    "screenerCompanyLink": "https://www.screener.in/company/INCRDFIN/consolidated/",
+    "marketCap": 10786.0,
+    "peRatio": 19.9,
+    "description": "InCred Holdings Limited is a financial services company engaged in merchant banking, debt syndication, debt advisory, corporate consultancy, fund-raising and investment management. [1]",
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        147.25,
+        150.14999389648438,
+        159.0,
+        138.3000030517578,
+        147.25,
+        null,
+        3498297,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-09-30",
+        1204.8,
+        100.0,
+        58.5,
+        16.08,
+        1204.8,
+        704.808,
+        193.73183999999998,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        1607.45,
+        100.0,
+        63.4,
+        19.94,
+        1607.45,
+        1019.1233,
+        320.52553000000006,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "INCRDFIN.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1285542",
+    "type": "stock",
+    "screenerCompanyId": "1285542",
+    "companyCode": "TVSINVIT",
+    "companyName": "TVS Infra. Trust",
+    "screenerCompanyLink": "https://www.screener.in/company/TVSINVIT/consolidated/",
+    "marketCap": 2386.0,
+    "peRatio": 40.0,
+    "description": "TVS Infrastructure Trust is engaged in operates as an infrastructure investment trust. The Turst invests in and develops warehousing, logistics parks, and industrial premises. TVS Infrastructure Trust serves customers in India.",
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        121.0,
+        121.0,
+        121.0,
+        121.0,
+        25000
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "TVSINVIT-IV.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": []
+}

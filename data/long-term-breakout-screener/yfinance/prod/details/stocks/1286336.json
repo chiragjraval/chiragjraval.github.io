@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286336",
+    "type": "stock",
+    "screenerCompanyId": "1286336",
+    "companyCode": "FIBE",
+    "companyName": "Social Worth",
+    "screenerCompanyLink": "https://www.screener.in/company/FIBE/consolidated/",
+    "marketCap": 8082.0,
+    "peRatio": 21.9,
+    "description": "* The pros and cons are machine generated. Pros / cons are based on a checklist to highlight important points. Please exercise caution and do your own analysis.",
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        190.6999969482422,
+        196.1999969482422,
+        196.6999969482422,
+        187.85000610351562,
+        190.6999969482422,
+        null,
+        537201,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-09-30",
+        698.58,
+        100.0,
+        40.45,
+        18.01,
+        698.58,
+        282.57561000000004,
+        125.81425800000002,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        1101.54,
+        100.0,
+        45.99,
+        20.39,
+        1101.54,
+        506.598246,
+        224.604006,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "FIBE.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}

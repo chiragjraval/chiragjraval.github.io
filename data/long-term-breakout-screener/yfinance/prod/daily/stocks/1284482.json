@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1284482",
+    "type": "stock",
+    "screenerCompanyId": "1284482",
+    "companyCode": "IRBIT",
+    "companyName": "IRB Infra. Trust",
+    "screenerCompanyLink": "https://www.screener.in/company/IRBIT/consolidated/",
+    "marketCap": 39617.0,
+    "peRatio": 15.7,
+    "description": "IRB Infrastructure Trust is engaged in to invest in infrastructure assets primarily being in the road sector in India which in the context of Ind AS 108 - Operating Segments is considered as the only segment.",
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
+      "Latest valid daily bar is 21 days old as of 2026-12-24 (stale warning threshold: 7 days)."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-03",
+        338.0,
+        338.0,
+        338.0,
+        338.0,
+        25000
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "IRBIT-IV.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": []
+}

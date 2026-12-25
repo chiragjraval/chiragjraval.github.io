@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286321",
+    "type": "stock",
+    "screenerCompanyId": "1286321",
+    "companyCode": "TMCINDIA",
+    "companyName": "Tmc Transformers India",
+    "screenerCompanyLink": "https://www.screener.in/company/TMCINDIA/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": []
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-11",
+        753.5999755859375,
+        685.0999755859375,
+        753.5999755859375,
+        685.0999755859375,
+        753.5999755859375,
+        null,
+        231657,
+        null,
+        null
+      ],
+      [
+        "2026-12-18",
+        781.2999877929688,
+        800.0,
+        828.9500122070312,
+        681.4000244140625,
+        781.2999877929688,
+        null,
+        726221,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2026-06-30",
+        150.52,
+        44.44,
+        31.66,
+        14.99,
+        66.891088,
+        47.654632,
+        22.562948000000002,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "TMCINDIA.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}

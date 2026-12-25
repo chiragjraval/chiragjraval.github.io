@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286317",
+    "type": "stock",
+    "screenerCompanyId": "1286317",
+    "companyCode": "ENCUBE",
+    "companyName": "Encube Ethicals",
+    "screenerCompanyLink": "https://www.screener.in/company/ENCUBE/consolidated/",
+    "marketCap": 33644.0,
+    "peRatio": 78.7,
+    "description": "Encube Ethicals Limited is a global pharmaceutical formulations company specialising in technically complex topical and transdermal dosage forms. [1]",
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-14",
+        1005.0,
+        1018.75,
+        963.9000244140625,
+        971.2000122070312,
+        403994
+      ],
+      [
+        "2026-12-15",
+        977.0,
+        991.75,
+        940.4500122070312,
+        958.25,
+        320096
+      ],
+      [
+        "2026-12-16",
+        958.0,
+        968.2999877929688,
+        920.0,
+        929.5499877929688,
+        201071
+      ],
+      [
+        "2026-12-17",
+        925.0,
+        1014.9000244140625,
+        924.75,
+        993.75,
+        502830
+      ],
+      [
+        "2026-12-18",
+        995.0,
+        1009.1500244140625,
+        982.5,
+        993.5999755859375,
+        192306
+      ],
+      [
+        "2026-12-21",
+        998.5499877929688,
+        1050.9000244140625,
+        975.6500244140625,
+        1006.2000122070312,
+        319169
+      ],
+      [
+        "2026-12-22",
+        1001.0,
+        1018.0,
+        982.5999755859375,
+        1008.9500122070312,
+        156363
+      ],
+      [
+        "2026-12-23",
+        1015.0,
+        1078.300048828125,
+        1006.4500122070312,
+        1035.5999755859375,
+        281473
+      ],
+      [
+        "2026-12-24",
+        1036.0,
+        1114.8499755859375,
+        1022.1500244140625,
+        1103.25,
+        286965
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "ENCUBE.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}

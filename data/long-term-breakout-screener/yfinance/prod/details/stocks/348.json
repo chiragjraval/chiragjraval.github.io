@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-25T18:25:08",
+  "generatedAt": "2026-12-26T00:39:23",
   "entity": {
     "id": "stock:348",
     "type": "stock",
@@ -10,7 +10,10 @@
     "screenerCompanyLink": "https://www.screener.in/company/AXISBANK/consolidated/",
     "marketCap": null,
     "peRatio": null,
-    "description": null
+    "description": null,
+    "dataQualityWarnings": [
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

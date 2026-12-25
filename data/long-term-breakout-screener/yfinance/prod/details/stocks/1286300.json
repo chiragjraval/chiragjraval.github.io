@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286300",
+    "type": "stock",
+    "screenerCompanyId": "1286300",
+    "companyCode": "FOODLINK",
+    "companyName": "Foodlink F&B",
+    "screenerCompanyLink": "https://www.screener.in/company/FOODLINK/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": []
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-04",
+        191.86000061035156,
+        192.0,
+        202.0,
+        183.10000610351562,
+        191.86000061035156,
+        null,
+        12347805,
+        null,
+        null
+      ],
+      [
+        "2026-12-11",
+        191.35000610351562,
+        189.75999450683594,
+        200.0,
+        183.2100067138672,
+        191.35000610351562,
+        null,
+        3980054,
+        null,
+        null
+      ],
+      [
+        "2026-12-18",
+        190.13999938964844,
+        190.0,
+        193.0,
+        178.1999969482422,
+        190.13999938964844,
+        null,
+        1531281,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2026-09-30",
+        219.83,
+        83.05,
+        7.35,
+        -7.35,
+        182.568815,
+        16.157505,
+        -16.157505,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "FOODLINK.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": []
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286319",
+    "type": "stock",
+    "screenerCompanyId": "1286319",
+    "companyCode": "TRAVELPLUS",
+    "companyName": "Travelstack Tech",
+    "screenerCompanyLink": "https://www.screener.in/company/TRAVELPLUS/",
+    "marketCap": 2325.0,
+    "peRatio": 194.0,
+    "description": "Incorporated in 2014, Travelstack Tech Ltd is a B2B corporate travel-tech company [1]",
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        163.1999969482422,
+        166.10000610351562,
+        170.0,
+        141.10000610351562,
+        163.1999969482422,
+        null,
+        549414,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-09-30",
+        219.51,
+        100.0,
+        0.26,
+        16.82,
+        219.51,
+        0.5707260000000001,
+        36.921582,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-06-30",
+        233.35,
+        100.0,
+        1.54,
+        1.27,
+        233.35,
+        3.59359,
+        2.963545,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        277.29,
+        100.0,
+        2.84,
+        2.07,
+        277.29,
+        7.875036,
+        5.739903000000001,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "TRAVELPLUS.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286323",
+    "type": "stock",
+    "screenerCompanyId": "1286323",
+    "companyCode": "GUJVICTORY",
+    "companyName": "Gujarat Victory Forgings",
+    "screenerCompanyLink": "https://www.screener.in/company/GUJVICTORY/consolidated/",
+    "marketCap": 1274.0,
+    "peRatio": 25.6,
+    "description": "Incorporated in September 1990, Gujarat Victory Forgings Limited manufactures non-ferrous metal products through the processing and recycling of metal scrap. [1] [2]",
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-15",
+        122.0,
+        155.5,
+        122.0,
+        150.0,
+        193609
+      ],
+      [
+        "2026-12-16",
+        148.0,
+        149.5,
+        146.89999389648438,
+        148.0500030517578,
+        48790
+      ],
+      [
+        "2026-12-17",
+        146.10000610351562,
+        169.0,
+        146.10000610351562,
+        163.85000610351562,
+        385830
+      ],
+      [
+        "2026-12-18",
+        165.14999389648438,
+        173.25,
+        161.1999969482422,
+        165.0,
+        372182
+      ],
+      [
+        "2026-12-21",
+        162.39999389648438,
+        175.89999389648438,
+        162.0,
+        165.0500030517578,
+        231133
+      ],
+      [
+        "2026-12-22",
+        165.0500030517578,
+        170.1999969482422,
+        162.35000610351562,
+        168.0500030517578,
+        247308
+      ],
+      [
+        "2026-12-23",
+        165.0500030517578,
+        174.1999969482422,
+        165.0500030517578,
+        168.5500030517578,
+        182322
+      ],
+      [
+        "2026-12-24",
+        168.6999969482422,
+        176.5500030517578,
+        167.39999389648438,
+        172.5500030517578,
+        152702
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "GUJVICTORY.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}

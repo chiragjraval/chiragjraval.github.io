@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T00:39:23",
+  "entity": {
+    "id": "stock:1286314",
+    "type": "stock",
+    "screenerCompanyId": "1286314",
+    "companyCode": "SWARA",
+    "companyName": "Swara Baby Produts",
+    "screenerCompanyLink": "https://www.screener.in/company/SWARA/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-11",
+        94.69999694824219,
+        103.55000305175781,
+        104.9000015258789,
+        93.80000305175781,
+        94.69999694824219,
+        null,
+        354733,
+        null,
+        null
+      ],
+      [
+        "2026-12-18",
+        88.0,
+        94.69999694824219,
+        97.3499984741211,
+        87.44999694824219,
+        88.0,
+        null,
+        436970,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-09-30",
+        278.44,
+        33.52,
+        13.81,
+        5.81,
+        93.333088,
+        38.452564,
+        16.177363999999997,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-06-30",
+        332.84,
+        30.41,
+        12.17,
+        4.99,
+        101.216644,
+        40.506628,
+        16.608716,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        407.21,
+        27.46,
+        11.73,
+        5.35,
+        111.819866,
+        47.765733,
+        21.785735,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "SWARA.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": []
+}
