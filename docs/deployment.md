@@ -89,7 +89,9 @@ existing `/data/long-term-breakout-screener/prod/` path untouched:
   schema-v3 additives (OHLC columns, daily files, source/adjustment metadata,
   and mapping/override audit metadata) from unexpected structural differences,
   reports universe/price/fundamental/breakout/mapping/override diagnostics, and
-  exits non-zero only for unexpected contract differences. If the old production
+  treats weekly row-count/latest-date differences as value diagnostics rather
+  than contract failures. It exits non-zero only for unexpected contract
+  differences. If the old production
   dataset is unavailable, the workflow uploads
   `artifact/reports/parity-report-unavailable.json` instead of failing.
 - The app build accepts `VITE_LTB_YFINANCE_DATA_BASE_URL` and the repository

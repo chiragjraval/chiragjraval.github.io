@@ -345,10 +345,9 @@ def _check_ordered_rows(
         errors.append(f"{label}: old rows do not match old columns")
     if new_rows and len(new_rows[0]) != len(new_columns):
         errors.append(f"{label}: new rows do not match new columns")
-    if old_rows and new_rows and len(old_rows) != len(new_rows):
-        errors.append(
-            f"{label}: row count differs (old={len(old_rows)}, new={len(new_rows)})"
-        )
+    # Row counts and latest dates are value/universe diagnostics: yfinance and
+    # Screener can have different history depths or latest completed sessions.
+    # Contract parity only requires structurally valid, date-ascending rows.
     old_index = {column: old_columns.index(column) for column in old_columns if column in old_columns}
     new_index = {column: new_columns.index(column) for column in new_columns if column in new_columns}
     if "date" in old_index and "date" in new_index:
@@ -358,10 +357,6 @@ def _check_ordered_rows(
             errors.append(f"{label}: old rows are not ascending by date")
         if new_dates != sorted(new_dates):
             errors.append(f"{label}: new rows are not ascending by date")
-        if old_dates and new_dates and old_dates[-1] != new_dates[-1]:
-            errors.append(
-                f"{label}: latest date differs (old={old_dates[-1]}, new={new_dates[-1]})"
-            )
 
 
 def _check_weekly_table(
@@ -1297,6 +1292,7 @@ def build_parity_report(
         },
         "notes": [
             "Contract parity checks required Java baseline fields/files/columns as a subset of the new schema-v3 contract, plus documented additive OHLC/daily/source/audit metadata.",
+            "Weekly row-count and latest-date differences across sources are value diagnostics, not contract failures; date ordering and row widths are still validated.",
             "Price and momentum differences are expected where yfinance and Screener use different price sources or adjustment conventions.",
             "Small numeric differences (<= 0.01) in quarterly fundamentals reflect Java output rounding vs Python full-precision serialization; larger differences should be reviewed.",
             "Mapping failure rate is diagnostic and never a rollout blocker; unresolved entries are reviewed offline and resolved with --retry-failed.",

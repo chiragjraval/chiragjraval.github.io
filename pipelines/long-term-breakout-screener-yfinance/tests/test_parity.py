@@ -230,6 +230,28 @@ def test_parity_reports_universe_value_and_mapping_differences_without_failing_c
     }
 
 
+def test_parity_treats_weekly_history_length_and_latest_date_differences_as_value_diagnostics(
+    tmp_path: Path,
+) -> None:
+    old_dir, new_dir = _make_fixture_pair(tmp_path)
+    old_detail_path = old_dir / "details" / "stocks" / "2726.json"
+    old_detail = _read_json(old_detail_path)
+    old_detail["weekly"]["rows"] = old_detail["weekly"]["rows"][1:-1]
+    _write_json(old_detail_path, old_detail)
+
+    report = build_parity_report(
+        old_dir,
+        new_dir,
+        overrides_file=DEFAULT_OVERRIDES_FILE,
+    )
+
+    assert report["status"] == "pass"
+    assert report["contractParity"]["passed"] is True
+    assert report["contractParity"]["unexpectedDifferences"] == []
+    assert report["valueDiagnostics"]["stocks"]["compared"] == 2
+    assert report["valueDiagnostics"]["stocks"]["weeklyPriceRowsCompared"] > 0
+
+
 def test_parity_audits_applied_overrides_against_active_config(tmp_path: Path) -> None:
     old_dir, new_dir = _make_fixture_pair(tmp_path)
     overrides_file = tmp_path / "overrides.json"
