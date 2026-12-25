@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import functools
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -47,7 +48,7 @@ from .yfinance_client import (
     aggregate_weekly_bars,
 )
 
-_COMPANY_PROGRESS_LOG_INTERVAL = 25
+_COMPANY_FETCH_WORKERS = 4
 
 
 @dataclass
@@ -64,25 +65,28 @@ class RunResult:
     retry_mode: bool = False
 
 
-def _report_company_progress(
-    current: int,
+@dataclass
+class _StockCandidateFetch:
+    candidates: list[Any]
+    bars_by_exchange: dict[str, list[Any]]
+
+
+def _report_company_status(
+    completed: int,
     total: int,
     entity: ScreenerEntityRef,
     *,
+    position: int,
     operation: str,
+    status: str,
+    reason: str | None = None,
 ) -> None:
-    completed = current - 1
-    if (
-        completed != 0
-        and completed % _COMPANY_PROGRESS_LOG_INTERVAL != 0
-        and current != total
-    ):
-        return
-    percentage = completed / total * 100 if total else 100.0
+    result = f" status={status}"
+    if reason:
+        result += f"; reason={reason}"
     print(
-        f"{operation} progress: {completed}/{total} companies completed "
-        f"({percentage:.1f}%); processing {current}/{total}: "
-        f"{entity.company_name} [companyId={entity.screener_company_id}]",
+        f"{operation}: completed {completed}/{total}; company {position}/{total} "
+        f"{entity.company_name} [companyId={entity.screener_company_id}]{result}",
         flush=True,
     )
 
@@ -204,6 +208,31 @@ def collect_stock_for_entity(
     now: datetime,
     warnings: list[str] | None = None,
 ) -> tuple[CollectedStock | None, str | None]:
+    fetched = _fetch_stock_candidates(
+        entity,
+        mapping_store=mapping_store,
+        yfinance_client=yfinance_client,
+        min_bars=config.min_bars,
+    )
+    return _assemble_stock_from_candidates(
+        entity,
+        fetched,
+        mapping_store=mapping_store,
+        overrides=overrides,
+        screener=screener,
+        config=config,
+        now=now,
+        warnings=warnings,
+    )
+
+
+def _fetch_stock_candidates(
+    entity: ScreenerEntityRef,
+    *,
+    mapping_store: MappingStore,
+    yfinance_client: YFinanceClient,
+    min_bars: int,
+) -> _StockCandidateFetch:
     company_id = entity.screener_company_id
     entry = mapping_store.stocks[company_id]
     symbols: dict[str, str] = entry["yfinanceSymbols"]
@@ -213,14 +242,30 @@ def collect_stock_for_entity(
         candidate, bars = yfinance_client.fetch_exchange_candidate(
             exchange,
             symbol,
-            min_bars=config.min_bars,
+            min_bars=min_bars,
         )
         candidate_results.append(candidate)
         bars_by_exchange[exchange] = bars
+    return _StockCandidateFetch(candidate_results, bars_by_exchange)
+
+
+def _assemble_stock_from_candidates(
+    entity: ScreenerEntityRef,
+    fetched: _StockCandidateFetch,
+    *,
+    mapping_store: MappingStore,
+    overrides: OverrideSet,
+    screener: ScreenerClient,
+    config: PipelineConfig,
+    now: datetime,
+    warnings: list[str] | None = None,
+) -> tuple[CollectedStock | None, str | None]:
+    company_id = entity.screener_company_id
+    entry = mapping_store.stocks[company_id]
     outcome = apply_stock_fetch_result(
         mapping_store,
         company_id,
-        candidate_results,
+        fetched.candidates,
         checked_at=now,
         min_bars=config.min_bars,
     )
@@ -228,7 +273,7 @@ def collect_stock_for_entity(
         return None, entry.get("lastError") or "no usable yfinance history"
 
     selected_exchange = outcome.selected.exchange
-    selected_bars = bars_by_exchange.get(selected_exchange, [])
+    selected_bars = fetched.bars_by_exchange.get(selected_exchange, [])
     if not selected_bars:
         return None, f"selected exchange {selected_exchange} returned no usable bars"
     overridden_bars, override_audit = apply_overrides_to_daily_bars(
@@ -254,6 +299,33 @@ def collect_stock_for_entity(
         ),
         None,
     )
+
+
+def _fetch_company_candidates_concurrently(
+    companies: list[tuple[int, ScreenerEntityRef]],
+    *,
+    mapping_store: MappingStore,
+    yfinance_client: YFinanceClient,
+    min_bars: int,
+):
+    with ThreadPoolExecutor(max_workers=_COMPANY_FETCH_WORKERS) as executor:
+        futures = {
+            executor.submit(
+                _fetch_stock_candidates,
+                entity,
+                mapping_store=mapping_store,
+                yfinance_client=yfinance_client,
+                min_bars=min_bars,
+            ): (position, entity)
+            for position, entity in companies
+        }
+        for future in as_completed(futures):
+            position, entity = futures[future]
+            try:
+                fetched = future.result()
+            except Exception as exc:
+                fetched = exc
+            yield position, entity, fetched
 
 
 def _load_override_set(path: str | Path) -> OverrideSet:
@@ -317,30 +389,48 @@ def run_pipeline(
     if config.max_entities is not None:
         entities = entities[: config.max_entities]
     data_quality = DataQuality()
-    collected_stocks: list[CollectedStock] = []
-    failed_targets: list[tuple[str, str]] = []
-
     total_entities = len(entities)
+    print(
+        f"YFinance collection: starting {total_entities} companies "
+        f"with {_COMPANY_FETCH_WORKERS} Yahoo fetch workers",
+        flush=True,
+    )
+    company_results: dict[int, tuple[CollectedStock | None, str | None]] = {}
+    pending: list[tuple[int, ScreenerEntityRef]] = []
+    completed = 0
     for current, entity in enumerate(entities, start=1):
-        _report_company_progress(
-            current,
-            total_entities,
-            entity,
-            operation="YFinance collection",
-        )
         _ensure_candidate_mapping(mapping_store, entity)
         entry = mapping_store.stocks[entity.screener_company_id]
         if entry.get("status") in FAILED_MAPPING_STATUSES:
             reason = f"mapping status is {entry.get('status')}; use --retry-failed after correcting mapping/data"
-            data_quality.record_skipped_stock(entity, entity.company_code, reason)
-            failed_targets.append((entity.screener_company_id, reason))
-            continue
-        try:
-            stock, failure = collect_stock_for_entity(
+            company_results[current] = (None, reason)
+            completed += 1
+            _report_company_status(
+                completed,
+                total_entities,
                 entity,
+                position=current,
+                operation="YFinance collection",
+                status="skipped",
+                reason=reason,
+            )
+            continue
+        pending.append((current, entity))
+
+    for current, entity, fetched in _fetch_company_candidates_concurrently(
+        pending,
+        mapping_store=mapping_store,
+        yfinance_client=yfinance_client,
+        min_bars=config.min_bars,
+    ):
+        try:
+            if isinstance(fetched, Exception):
+                raise fetched
+            stock, failure = _assemble_stock_from_candidates(
+                entity,
+                fetched,
                 mapping_store=mapping_store,
                 overrides=overrides,
-                yfinance_client=yfinance_client,
                 screener=screener,
                 config=config,
                 now=run_at,
@@ -348,12 +438,29 @@ def run_pipeline(
             )
         except Exception as exc:
             stock, failure = None, f"stock collection failed: {exc}"
-        if stock is None:
-            reason = failure or "no usable yfinance history"
-            data_quality.record_skipped_stock(entity, entity.company_code, reason)
-            failed_targets.append((entity.screener_company_id, reason))
-            continue
-        collected_stocks.append(stock)
+        reason = failure or ("no usable yfinance history" if stock is None else None)
+        company_results[current] = (stock, reason)
+        completed += 1
+        _report_company_status(
+            completed,
+            total_entities,
+            entity,
+            position=current,
+            operation="YFinance collection",
+            status="collected" if stock is not None else "skipped",
+            reason=reason,
+        )
+
+    collected_stocks: list[CollectedStock] = []
+    failed_targets: list[tuple[str, str]] = []
+    for current, entity in enumerate(entities, start=1):
+        stock, reason = company_results[current]
+        if stock is not None:
+            collected_stocks.append(stock)
+        else:
+            failure_reason = reason or "no usable yfinance history"
+            data_quality.record_skipped_stock(entity, entity.company_code, failure_reason)
+            failed_targets.append((entity.screener_company_id, failure_reason))
 
     _report_company_completion(
         "YFinance collection",
@@ -441,63 +548,97 @@ def run_retry_pipeline(
     yfinance_client = create_yfinance_client(config, sleep=sleep)
     warnings: list[str] = []
     targets = select_retry_targets(mapping_store)
-    updates: dict[str, RetryStockUpdate] = {}
-    failed_targets: list[tuple[str, str]] = []
-
-    total_targets = len(targets)
-    for current, target in enumerate(targets, start=1):
-        if target.kind != "stock":
-            continue
+    stock_targets = [
+        (position, target)
+        for position, target in enumerate(targets, start=1)
+        if target.kind == "stock"
+    ]
+    total_targets = len(stock_targets)
+    print(
+        f"YFinance retry: starting {total_targets} companies "
+        f"with {_COMPANY_FETCH_WORKERS} Yahoo fetch workers",
+        flush=True,
+    )
+    pending: list[tuple[int, ScreenerEntityRef]] = []
+    for position, target in stock_targets:
         company_id = target.id
         entry = mapping_store.stocks[company_id]
         entity = _entity_for_retry(company_id, entry, existing)
-        _report_company_progress(
-            current,
-            total_targets,
-            entity,
-            operation="YFinance retry",
-        )
+        pending.append((position, entity))
+
+    updates_by_position: dict[int, RetryStockUpdate] = {}
+    failures_by_position: dict[int, tuple[str, str]] = {}
+    completed = 0
+    for current, entity, fetched in _fetch_company_candidates_concurrently(
+        pending,
+        mapping_store=mapping_store,
+        yfinance_client=yfinance_client,
+        min_bars=config.min_bars,
+    ):
+        company_id = entity.screener_company_id
+        reason: str | None = None
         try:
-            stock, failure = collect_stock_for_entity(
+            if isinstance(fetched, Exception):
+                raise fetched
+            stock, failure = _assemble_stock_from_candidates(
                 entity,
+                fetched,
                 mapping_store=mapping_store,
                 overrides=overrides,
-                yfinance_client=yfinance_client,
                 screener=screener,
                 config=config,
                 now=run_at,
                 warnings=warnings,
             )
             if stock is None:
-                failed_targets.append((company_id, failure or "no usable yfinance history"))
-                continue
-            summary_row, detail, flat_breakouts = build_stock_outputs(
-                stock,
-                benchmark_dates,
-                benchmark_closes,
-                as_of_week,
-                generated_at,
-            )
-            daily_detail = build_stock_daily_output(stock, as_of_week, generated_at)
+                reason = failure or "no usable yfinance history"
+            else:
+                summary_row, detail, flat_breakouts = build_stock_outputs(
+                    stock,
+                    benchmark_dates,
+                    benchmark_closes,
+                    as_of_week,
+                    generated_at,
+                )
+                daily_detail = build_stock_daily_output(stock, as_of_week, generated_at)
+                updates_by_position[current] = RetryStockUpdate(
+                    screener_company_id=company_id,
+                    summary=summary_row,
+                    detail=detail,
+                    flat_breakouts=tuple(flat_breakouts),
+                    daily_detail=daily_detail,
+                )
         except NoWeeklyDataError as exc:
-            failed_targets.append((company_id, str(exc)))
-            continue
+            reason = str(exc)
         except Exception as exc:
-            failed_targets.append((company_id, f"retry failed: {exc}"))
-            continue
-        updates[company_id] = RetryStockUpdate(
-            screener_company_id=company_id,
-            summary=summary_row,
-            detail=detail,
-            flat_breakouts=tuple(flat_breakouts),
-            daily_detail=daily_detail,
+            reason = f"retry failed: {exc}"
+        if reason is not None:
+            failures_by_position[current] = (company_id, reason)
+        completed += 1
+        _report_company_status(
+            completed,
+            total_targets,
+            entity,
+            position=current,
+            operation="YFinance retry",
+            status="updated" if reason is None else "failed",
+            reason=reason,
         )
+
+    updates = {
+        update.screener_company_id: update
+        for position, update in sorted(updates_by_position.items())
+    }
+    failed_targets = [
+        failures_by_position[position]
+        for position in sorted(failures_by_position)
+    ]
 
     _report_company_completion(
         "YFinance retry",
         total_targets,
         collected=len(updates),
-        skipped=total_targets - len(updates),
+        skipped=len(failed_targets),
     )
     mapping_stats = summarize_mapping(mapping_store)
     merged = apply_retry_merge(existing, updates, mapping_stats, generated_at)

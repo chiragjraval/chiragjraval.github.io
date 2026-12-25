@@ -3,11 +3,13 @@ from __future__ import annotations
 import copy
 import json
 import shutil
+import threading
 from datetime import datetime, timezone
 from pathlib import Path
 
 import pytest
 
+import ltb_yfinance.pipeline as pipeline_module
 from ltb_yfinance.cli import main, parse_args
 from ltb_yfinance.config import (
     DEFAULT_FIXTURE_MAPPING_FILE,
@@ -61,8 +63,9 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     output_dir = tmp_path / "out"
     result = run_pipeline(_fixture_config(output_dir))
     progress_output = capsys.readouterr().out
-    assert "YFinance collection progress: 0/2 companies completed (0.0%)" in progress_output
-    assert "processing 1/2: ABC & Co [companyId=100]" in progress_output
+    assert "YFinance collection: starting 2 companies with 4 Yahoo fetch workers" in progress_output
+    assert "company 1/2 ABC & Co [companyId=100] status=collected" in progress_output
+    assert "company 2/2 XYZ Ltd [companyId=2726] status=collected" in progress_output
     assert "YFinance collection progress: completed 2/2 companies; collected=2, skipped=0" in progress_output
     validate_output_directory(output_dir)
     _no_temp_files(output_dir)
@@ -269,6 +272,34 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert result.entity_count == 2
     assert result.failed_targets == []
     assert result.dataset.summary["totalStocks"] == 2
+
+
+def test_fixture_pipeline_fetches_companies_concurrently(tmp_path: Path, monkeypatch, capsys) -> None:
+    original_fetch = pipeline_module._fetch_stock_candidates
+    barrier = threading.Barrier(2)
+    active_fetches = 0
+    peak_active_fetches = 0
+    lock = threading.Lock()
+
+    def synchronized_fetch(*args, **kwargs):
+        nonlocal active_fetches, peak_active_fetches
+        with lock:
+            active_fetches += 1
+            peak_active_fetches = max(peak_active_fetches, active_fetches)
+        try:
+            barrier.wait(timeout=5)
+            return original_fetch(*args, **kwargs)
+        finally:
+            with lock:
+                active_fetches -= 1
+
+    monkeypatch.setattr(pipeline_module, "_fetch_stock_candidates", synchronized_fetch)
+    result = run_pipeline(_fixture_config(tmp_path / "out"))
+    progress_output = capsys.readouterr().out
+
+    assert result.dataset.summary["totalStocks"] == 2
+    assert peak_active_fetches == 2
+    assert progress_output.count("status=collected") == 2
 
 
 def test_fixture_pipeline_stale_cleanup_and_cli_run(tmp_path: Path, capsys) -> None:
