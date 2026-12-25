@@ -31,6 +31,7 @@ GENERATED_BY = "ltb-yfinance"
 PRICE_SOURCE = "yfinance"
 INDEX_PRICE_SOURCE = "screener"
 ADJUSTMENT_MODE_NAME = ADJUSTMENT_MODE
+STALE_DATA_WARNING_AFTER_DAYS = 7
 
 STOCK_WEEKLY_COLUMNS = [
     "date",
@@ -88,6 +89,22 @@ class RetryStockUpdate:
     detail: dict[str, Any]
     flat_breakouts: tuple[dict[str, Any], ...]
     daily_detail: dict[str, Any]
+
+
+def _stock_data_quality_warnings(stock: CollectedStock, as_of_week: date) -> list[str]:
+    warnings = list(stock.data_quality_warnings)
+    eligible_dates = [
+        bar.date for bar in stock.daily_bars if bar.date <= as_of_week
+    ]
+    if eligible_dates:
+        latest_date = max(eligible_dates)
+        age_days = (as_of_week - latest_date).days
+        if age_days > STALE_DATA_WARNING_AFTER_DAYS:
+            warnings.append(
+                f"Latest valid daily bar is {age_days} days old as of {as_of_week.isoformat()} "
+                f"(stale warning threshold: {STALE_DATA_WARNING_AFTER_DAYS} days)."
+            )
+    return warnings
 
 
 def _json_ready(value: Any) -> Any:
@@ -334,6 +351,7 @@ def build_stock_outputs(
     pe_ratio = attributes.pe_ratio if attributes is not None else None
     description = attributes.description if attributes is not None else None
     company_id = stock.entity.screener_company_id
+    data_quality_warnings = _stock_data_quality_warnings(stock, as_of_week)
 
     detail_entity = {
         "id": f"stock:{company_id}",
@@ -345,6 +363,7 @@ def build_stock_outputs(
         "marketCap": _json_ready(market_cap),
         "peRatio": _json_ready(pe_ratio),
         "description": description,
+        "dataQualityWarnings": data_quality_warnings,
     }
     detail = {
         "schemaVersion": SCHEMA_VERSION,
@@ -390,6 +409,7 @@ def build_stock_outputs(
         "thisWeekBreakouts": this_week_breakouts,
         "longTermBreakoutCount": long_term_count,
         "openTradeCount": open_trade_count,
+        "dataQualityWarnings": data_quality_warnings,
     }
     flat_breakouts = [_flat_breakout_dict(stock, event, market_cap) for event in analysis.breakouts]
     return summary, detail, flat_breakouts
@@ -418,6 +438,7 @@ def build_stock_daily_output(
         "marketCap": _json_ready(attributes.market_cap if attributes is not None else None),
         "peRatio": _json_ready(attributes.pe_ratio if attributes is not None else None),
         "description": attributes.description if attributes is not None else None,
+        "dataQualityWarnings": _stock_data_quality_warnings(stock, as_of_week),
     }
     return {
         "schemaVersion": SCHEMA_VERSION,

@@ -200,6 +200,12 @@ def _validate_stock_entity(entity: Any, ctx: str, expected_id: str, *, type_name
         _nonblank(entity.get("screenerCompanyLink"), f"{ctx}.screenerCompanyLink")
         _finite_or_none(entity.get("marketCap"), f"{ctx}.marketCap")
         _finite_or_none(entity.get("peRatio"), f"{ctx}.peRatio")
+        quality_warnings = entity.get("dataQualityWarnings", [])
+        _require(
+            isinstance(quality_warnings, list)
+            and all(isinstance(item, str) and item.strip() for item in quality_warnings),
+            f"{ctx}.dataQualityWarnings must be an array of non-empty strings",
+        )
     else:
         _require(entity.get("type") == "index", f"{ctx}.type must be 'index'")
         _require(entity.get("indexId") == expected_id, f"{ctx}.indexId mismatch")
@@ -439,6 +445,16 @@ def _validate_stock_summary(dataset: AssembledDataset, as_of_week: date, stock: 
     _require(stock["screenerCompanyLink"] == entity["screenerCompanyLink"], f"{ctx} detail link mismatch")
     _require(stock.get("marketCap") == entity.get("marketCap"), f"{ctx} detail marketCap mismatch")
     _require(stock.get("peRatio") == entity.get("peRatio"), f"{ctx} detail peRatio mismatch")
+    quality_warnings = stock.get("dataQualityWarnings", [])
+    _require(
+        isinstance(quality_warnings, list)
+        and all(isinstance(item, str) and item.strip() for item in quality_warnings),
+        f"{ctx}.dataQualityWarnings must be an array of non-empty strings",
+    )
+    _require(
+        quality_warnings == entity.get("dataQualityWarnings", []),
+        f"{ctx} detail data quality warnings mismatch",
+    )
 
     daily_document = dataset.stock_daily_details.get(company_id)
     _require(daily_document is not None, f"{ctx} daily document is missing")

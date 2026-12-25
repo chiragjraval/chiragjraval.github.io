@@ -58,6 +58,7 @@ def _make_fixture_pair(tmp_path: Path) -> tuple[Path, Path]:
     summary["dataQuality"].pop("mapping", None)
     for stock in summary["stocks"]:
         stock.pop("dailyFile", None)
+        stock.pop("dataQualityWarnings", None)
     _write_json(old_dir / "summary.json", summary)
 
     breakouts = _read_json(old_dir / "breakouts.json")
@@ -67,6 +68,7 @@ def _make_fixture_pair(tmp_path: Path) -> tuple[Path, Path]:
 
     for detail_path in (old_dir / "details" / "stocks").glob("*.json"):
         detail = _read_json(detail_path)
+        detail["entity"].pop("dataQualityWarnings", None)
         for key in (
             "priceSource",
             "adjustmentMode",
@@ -108,6 +110,8 @@ def test_parity_report_passes_and_records_only_expected_additive_fields(tmp_path
     assert "summary.json.priceSource" in additive
     assert "summary.json.dataQuality.mapping" in additive
     assert "summary.json.stocks[*].dailyFile" in additive
+    assert "summary.json.stocks[*].dataQualityWarnings" in additive
+    assert "details/stocks/*.json.entity.dataQualityWarnings" in additive
     assert "breakouts.json.priceSource" in additive
     assert "details/stocks/*.json.appliedOverrides" in additive
     assert "details/stocks/*.json.weekly.column.open" in additive

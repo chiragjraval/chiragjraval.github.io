@@ -334,6 +334,11 @@ export default function StockDetailPanel({
   const companyName = entity.companyName || summaryStock?.companyName || entity.companyCode || 'Stock';
   const companyCode = entity.companyCode || summaryStock?.companyCode || '';
   const screenerLink = entity.screenerCompanyLink || summaryStock?.screenerCompanyLink || null;
+  const dataQualityWarnings = Array.isArray(entity.dataQualityWarnings)
+    ? entity.dataQualityWarnings
+    : Array.isArray(summaryStock?.dataQualityWarnings)
+      ? summaryStock.dataQualityWarnings
+      : [];
   const columns = useMemo(() => breakoutColumns(), []);
 
   return (
@@ -375,6 +380,17 @@ export default function StockDetailPanel({
           </span>
         </div>
       </div>
+
+      {dataQualityWarnings.length > 0 && (
+        <div className="ltb-data-note ltb-data-warning-note" role="note">
+          <strong>Price data quality notes:</strong>
+          <ul>
+            {dataQualityWarnings.map((warning, index) => (
+              <li key={`${index}-${warning}`}>{warning}</li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {Array.isArray(visibleThisWeekEvents) && visibleThisWeekEvents.length > 0 && (
         <div className="ltb-week-events">

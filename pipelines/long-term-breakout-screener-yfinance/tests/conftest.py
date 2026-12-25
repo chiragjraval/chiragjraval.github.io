@@ -26,5 +26,10 @@ def store(mapping_path: Path) -> MappingStore:
         company_id: store.stocks[company_id]
         for company_id in seeded_stock_ids
     }
+    for entry in store.stocks.values():
+        entry["status"] = "verified"
+        entry["lastRunStatus"] = "ok"
+        entry["lastError"] = None
+        entry["failureCount"] = 0
     store.validate()
     return store

@@ -209,6 +209,37 @@ def test_select_candidate_rejects_unusable_candidates_and_validates_inputs() -> 
     )
     assert selected is not None and selected.exchange == "NSE"
 
+    partial_history = select_candidate(
+        symbols,
+        [
+            CandidateResult(
+                "NSE",
+                bars=1,
+                start=date(2026, 12, 24),
+                error="insufficient history",
+                error_kind="too_short",
+            ),
+            CandidateResult("BSE", bars=0, error_kind="not_found"),
+        ],
+    )
+    assert partial_history is not None and partial_history.exchange == "NSE"
+
+    stale_history = select_candidate(
+        symbols,
+        [
+            CandidateResult(
+                "NSE",
+                bars=10,
+                start=date(2024, 1, 1),
+                end=date(2024, 2, 1),
+                error="stale history",
+                error_kind="stale",
+            ),
+            CandidateResult("BSE", bars=0, error_kind="not_found"),
+        ],
+    )
+    assert stale_history is not None and stale_history.exchange == "NSE"
+
     with pytest.raises(ValueError, match="not configured"):
         select_candidate({"NSE": "ABC.NS"}, [CandidateResult("BSE", bars=10, start=date(2025, 1, 1))])
 

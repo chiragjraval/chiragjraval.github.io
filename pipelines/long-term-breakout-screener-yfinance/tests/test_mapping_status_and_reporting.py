@@ -139,7 +139,7 @@ def test_deterministic_not_found_failure_marks_unresolved(store: MappingStore) -
     assert [target.id for target in select_retry_targets(store)] == ["2726"]
 
 
-def test_too_short_history_marks_data_issue(store: MappingStore) -> None:
+def test_too_short_history_remains_selectable_and_verified(store: MappingStore) -> None:
     outcome = apply_stock_fetch_result(
         store,
         "1274695",
@@ -150,13 +150,14 @@ def test_too_short_history_marks_data_issue(store: MappingStore) -> None:
         checked_at=CHECKED_AT,
     )
 
-    assert outcome.outcome == "data_issue"
+    assert outcome.outcome == "selected"
     entry = store.stocks["1274695"]
-    assert entry["status"] == "data_issue"
-    assert entry["lastRunStatus"] == "failed"
-    assert entry["selectedSymbol"] is None
-    assert "NSE: insufficient history (1 bars; minimum 2)" in entry["lastError"]
-    assert entry["failureCount"] == 1
+    assert entry["status"] == "verified"
+    assert entry["lastRunStatus"] == "ok"
+    assert entry["selectedSymbol"] == entry["yfinanceSymbols"]["NSE"]
+    assert entry["candidateHistory"]["NSE"]["error"] == "insufficient history (1 bars; minimum 2)"
+    assert entry["lastError"] is None
+    assert entry["failureCount"] == 0
     store.validate()
 
 

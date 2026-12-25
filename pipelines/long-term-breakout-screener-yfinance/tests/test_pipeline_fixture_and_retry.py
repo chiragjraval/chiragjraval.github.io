@@ -21,8 +21,14 @@ from ltb_yfinance.config import (
     PipelineConfig,
 )
 from ltb_yfinance.dataset import load_dataset
-from ltb_yfinance.mapping import load_mapping
-from ltb_yfinance.pipeline import run, run_pipeline
+from ltb_yfinance.mapping import CandidateResult, load_mapping
+from ltb_yfinance.models import ScreenerEntityRef
+from ltb_yfinance.pipeline import (
+    _StockCandidateFetch,
+    _retry_retryable_company_fetches,
+    run,
+    run_pipeline,
+)
 from ltb_yfinance.validation import DatasetValidationError, validate_dataset, validate_output_directory
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -274,6 +280,36 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert result.dataset.summary["totalStocks"] == 2
 
 
+def test_pipeline_keeps_short_stale_history_and_reports_quality_warnings(tmp_path: Path) -> None:
+    fixture_dir = tmp_path / "yfinance"
+    shutil.copytree(DEFAULT_YFINANCE_FIXTURE_DIR, fixture_dir)
+    abc_path = fixture_dir / "ABC.NS.csv"
+    abc_lines = abc_path.read_text(encoding="utf-8").splitlines()
+    malformed_row = "2024-04-19,90.0,80.0,70.0,90.0,90.0,100000"
+    abc_path.write_text("\n".join([abc_lines[0], abc_lines[1], malformed_row]) + "\n", encoding="utf-8")
+
+    result = run_pipeline(
+        _fixture_config(
+            tmp_path / "out",
+            yfinance_fixture_dir=fixture_dir,
+            min_bars=2,
+        )
+    )
+
+    stock = next(
+        item
+        for item in result.dataset.summary["stocks"]
+        if item["screenerCompanyId"] == "100"
+    )
+    warnings = stock["dataQualityWarnings"]
+    assert any("1 valid daily bar" in warning for warning in warnings)
+    assert any("1 malformed or conflicting daily row" in warning for warning in warnings)
+    assert any("stale warning threshold: 7 days" in warning for warning in warnings)
+    assert len(result.dataset.stock_details["100"]["weekly"]["rows"]) == 1
+    assert len(result.dataset.stock_daily_details["100"]["daily"]["rows"]) == 1
+    assert result.dataset.summary["dataQuality"]["skippedStocks"] == []
+
+
 def test_fixture_pipeline_fetches_companies_concurrently(tmp_path: Path, monkeypatch, capsys) -> None:
     original_fetch = pipeline_module._fetch_stock_candidates
     barrier = threading.Barrier(2)
@@ -300,6 +336,111 @@ def test_fixture_pipeline_fetches_companies_concurrently(tmp_path: Path, monkeyp
     assert result.dataset.summary["totalStocks"] == 2
     assert peak_active_fetches == 2
     assert progress_output.count("status=collected") == 2
+
+
+def test_full_pipeline_retries_mapping_data_issue_entries(tmp_path: Path) -> None:
+    mapping_path = tmp_path / "mapping.json"
+    mapping = _read_json(DEFAULT_FIXTURE_MAPPING_FILE)
+    entry = mapping["stocks"]["100"]
+    entry["status"] = "data_issue"
+    entry["lastRunStatus"] = "failed"
+    entry["lastError"] = "historical Yahoo OHLC issue"
+    entry["lastCheckedAt"] = "2026-12-25T12:30:00+05:30"
+    entry["failureCount"] = 1
+    mapping_path.write_text(json.dumps(mapping, indent=2) + "\n", encoding="utf-8")
+
+    result = run_pipeline(
+        _fixture_config(tmp_path / "out", mapping_file=mapping_path, save_mapping=True)
+    )
+
+    assert result.dataset.summary["totalStocks"] == 2
+    assert result.mapping_store.stocks["100"]["status"] == "verified"
+    assert result.mapping_store.stocks["100"]["lastRunStatus"] == "ok"
+
+
+def test_rate_limited_candidate_is_retried_after_initial_pass(tmp_path: Path) -> None:
+    mapping_store = load_mapping(DEFAULT_FIXTURE_MAPPING_FILE)
+    entity = ScreenerEntityRef(
+        screener_company_id="2726",
+        company_code="XYZ",
+        company_name="XYZ Ltd",
+        company_link="https://www.screener.in/company/XYZ/",
+    )
+    initial = _StockCandidateFetch(
+        candidates=[
+            CandidateResult(
+                "NSE",
+                error="XYZ.NS: Too Many Requests",
+                error_kind="rate_limited",
+            ),
+            CandidateResult("BSE", error="missing history", error_kind="not_found"),
+        ],
+        bars_by_exchange={"NSE": [], "BSE": []},
+    )
+    attempts: list[tuple[str, str]] = []
+    sleeps: list[float] = []
+
+    class RetryClient:
+        def fetch_exchange_candidate(self, exchange, symbol, *, min_bars):
+            attempts.append((exchange, symbol))
+            return (
+                CandidateResult(
+                    exchange,
+                    error=f"{symbol}: still rate limited",
+                    error_kind="rate_limited",
+                ),
+                [],
+            )
+
+    _retry_retryable_company_fetches(
+        {1: (entity, initial)},
+        mapping_store=mapping_store,
+        yfinance_client=RetryClient(),
+        min_bars=2,
+        sleep=sleeps.append,
+        operation="YFinance collection",
+    )
+
+    assert attempts == [("NSE", "XYZ.NS")] * 9
+    assert sleeps == [5.0] * 9
+    assert initial.candidates[0].error_kind == "rate_limited"
+
+
+def test_rate_limit_retries_stop_after_exchange_recovers() -> None:
+    mapping_store = load_mapping(DEFAULT_FIXTURE_MAPPING_FILE)
+    entity = ScreenerEntityRef(
+        screener_company_id="2726",
+        company_code="XYZ",
+        company_name="XYZ Ltd",
+        company_link="https://www.screener.in/company/XYZ/",
+    )
+    initial = _StockCandidateFetch(
+        candidates=[CandidateResult("NSE", error="transient provider error", error_kind="transient")],
+        bars_by_exchange={"NSE": []},
+    )
+    attempts = 0
+    sleeps: list[float] = []
+
+    class RecoveringClient:
+        def fetch_exchange_candidate(self, exchange, symbol, *, min_bars):
+            nonlocal attempts
+            attempts += 1
+            if attempts == 1:
+                return CandidateResult(exchange, error="still transient", error_kind="transient"), []
+            return CandidateResult(exchange, bars=2), []
+
+    _retry_retryable_company_fetches(
+        {1: (entity, initial)},
+        mapping_store=mapping_store,
+        yfinance_client=RecoveringClient(),
+        min_bars=2,
+        sleep=sleeps.append,
+        operation="YFinance collection",
+    )
+
+    assert attempts == 2
+    assert sleeps == [5.0, 5.0]
+    assert initial.candidates[0].error_kind is None
 
 
 def test_fixture_pipeline_stale_cleanup_and_cli_run(tmp_path: Path, capsys) -> None:
@@ -416,7 +557,7 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
     mapping["stocks"]["100"] = {
         "companyCode": "ABC",
         "companyName": "ABC & Co",
-        "yfinanceSymbols": {"NSE": "ABC.NS", "BSE": "ABC.BO"},
+        "yfinanceSymbols": {"NSE": "MISSING.NS", "BSE": "MISSING.BO"},
         "status": "unresolved",
         "lastRunStatus": "failed",
         "lastCheckedAt": "2026-12-18T00:00:00+05:30",
@@ -447,6 +588,9 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
     }
     assert not (output_dir / "details/stocks/100.json").exists()
     assert not (output_dir / "daily/stocks/100.json").exists()
+    persisted_mapping = _read_json(mapping_path)
+    persisted_mapping["stocks"]["100"]["yfinanceSymbols"] = {"NSE": "ABC.NS", "BSE": "ABC.BO"}
+    mapping_path.write_text(json.dumps(persisted_mapping, indent=2) + "\n", encoding="utf-8")
 
     before_xyz_detail = (output_dir / "details/stocks/2726.json").read_bytes()
     before_xyz_daily = (output_dir / "daily/stocks/2726.json").read_bytes()

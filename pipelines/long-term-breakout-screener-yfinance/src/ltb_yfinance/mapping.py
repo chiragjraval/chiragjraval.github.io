@@ -27,7 +27,9 @@ INDEX_STATUSES = STOCK_STATUSES
 RUN_STATUSES = frozenset({"ok", "failed", "not_run"})
 EXCHANGES = ("NSE", "BSE")
 FAILED_MAPPING_STATUSES = frozenset({"unresolved", "data_issue"})
-ERROR_KINDS = frozenset({"not_found", "too_short", "stale", "transient"})
+ERROR_KINDS = frozenset(
+    {"not_found", "too_short", "stale", "invalid_data", "transient", "rate_limited"}
+)
 DEFAULT_MIN_BARS = 2
 
 _DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -49,7 +51,7 @@ _STOCK_ALLOWED_FIELDS = frozenset(
         "notes",
     }
 )
-_HISTORY_ALLOWED_FIELDS = frozenset({"start", "end", "bars", "error"})
+_HISTORY_ALLOWED_FIELDS = frozenset({"start", "end", "bars", "error", "qualityWarnings"})
 _INDEX_ALLOWED_FIELDS = frozenset(
     {
         "name",
@@ -228,6 +230,11 @@ def _validate_stock_entry(
                 errors.append(f"{hctx}.start must not be after end")
             if "error" in hist and hist["error"] is not None and not isinstance(hist["error"], str):
                 errors.append(f"{hctx}.error must be a string or null")
+            quality_warnings = hist.get("qualityWarnings", [])
+            if not isinstance(quality_warnings, list) or any(
+                not isinstance(item, str) or not item.strip() for item in quality_warnings
+            ):
+                errors.append(f"{hctx}.qualityWarnings must be an array of non-empty strings")
 
     status = entry.get("status")
     if status not in STOCK_STATUSES:
@@ -427,6 +434,7 @@ class CandidateResult:
     end: date | None = None
     error: str | None = None
     error_kind: str | None = None
+    data_quality_warnings: tuple[str, ...] = ()
 
     def __post_init__(self) -> None:
         if self.exchange not in EXCHANGES:
@@ -442,12 +450,19 @@ class CandidateResult:
             raise ValueError("error must be a string or None")
         if self.error_kind is not None and self.error_kind not in ERROR_KINDS:
             raise ValueError(f"error_kind must be one of {sorted(ERROR_KINDS)} or None")
+        if not isinstance(self.data_quality_warnings, tuple) or any(
+            not isinstance(item, str) or not item.strip()
+            for item in self.data_quality_warnings
+        ):
+            raise ValueError("data_quality_warnings must be a tuple of non-empty strings")
 
     @property
     def has_error(self) -> bool:
         return bool(self.error and self.error.strip())
 
     def usable(self, min_bars: int = DEFAULT_MIN_BARS) -> bool:
+        if self.error_kind in {"too_short", "stale"}:
+            return self.bars > 0 and self.start is not None
         return (
             self.error_kind is None
             and not self.has_error
@@ -571,10 +586,14 @@ def _candidate_error_text(candidate: CandidateResult, min_bars: int) -> str | No
         return candidate.error
     if candidate.error_kind == "transient":
         return "transient error"
+    if candidate.error_kind == "rate_limited":
+        return "Yahoo rate limit"
     if candidate.error_kind == "too_short" or (candidate.bars > 0 and candidate.bars < min_bars):
         return f"insufficient history ({candidate.bars} bars; minimum {min_bars})"
     if candidate.error_kind == "stale":
         return "stale history"
+    if candidate.error_kind == "invalid_data":
+        return "invalid daily data"
     if candidate.error_kind == "not_found":
         return "symbol/history not found"
     if candidate.bars == 0:
@@ -593,6 +612,8 @@ def _history_summary(candidate: CandidateResult, min_bars: int) -> dict[str, Any
     error_text = _candidate_error_text(candidate, min_bars)
     if error_text is not None:
         summary["error"] = error_text
+    if candidate.data_quality_warnings:
+        summary["qualityWarnings"] = list(candidate.data_quality_warnings)
     return summary
 
 
@@ -600,14 +621,14 @@ def _format_failure_errors(candidates: Sequence[CandidateResult], min_bars: int)
     parts: list[str] = []
     for candidate in candidates:
         text = _candidate_error_text(candidate, min_bars) or "no usable history"
-        if candidate.error_kind == "transient" and not text.lower().startswith("transient"):
+        if candidate.error_kind in {"transient", "rate_limited"} and not text.lower().startswith("transient"):
             text = f"transient: {text}"
         parts.append(f"{candidate.exchange}: {text}")
     return "; ".join(parts)
 
 
 def _is_data_issue(candidate: CandidateResult, min_bars: int) -> bool:
-    return candidate.error_kind in {"too_short", "stale"} or (
+    return candidate.error_kind in {"too_short", "stale", "invalid_data"} or (
         candidate.bars > 0 and not _candidate_usable(candidate, min_bars)
     )
 
@@ -660,7 +681,10 @@ def apply_stock_fetch_result(
         store.validate()
         return StockUpdateOutcome(company_id=company_id, outcome="selected", selected=selection)
 
-    has_transient = any(candidate.error_kind == "transient" for candidate in candidate_list)
+    has_transient = any(
+        candidate.error_kind in {"transient", "rate_limited"}
+        for candidate in candidate_list
+    )
     error_text = _format_failure_errors(candidate_list, min_bars)
     entry["lastRunStatus"] = "failed"
     entry["lastCheckedAt"] = timestamp

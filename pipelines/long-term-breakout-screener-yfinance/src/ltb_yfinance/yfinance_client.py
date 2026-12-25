@@ -6,6 +6,7 @@ import csv
 import math
 import os
 import tempfile
+import threading
 import time
 from collections import defaultdict
 from collections.abc import Iterable, Mapping, Sequence
@@ -35,6 +36,10 @@ class TransientFetchError(RuntimeError):
     """Raised after retrying transient provider errors."""
 
 
+class RateLimitFetchError(TransientFetchError):
+    """Raised when the provider explicitly rate limits a history request."""
+
+
 class AdjustmentBaselineError(ValueError):
     """Raised when the yfinance adjustment baseline is not the approved policy."""
 
@@ -44,6 +49,7 @@ class NormalizationResult:
     bars: tuple[DailyBar, ...]
     dropped_rows: int
     dropped_dates: tuple[str, ...] = ()
+    invalid_rows: int = 0
 
 
 def verify_adjustment_baseline(auto_adjust: bool, price_column: str) -> None:
@@ -54,6 +60,11 @@ def verify_adjustment_baseline(auto_adjust: bool, price_column: str) -> None:
         )
     if price_column != PRICE_COLUMN:
         raise AdjustmentBaselineError(f"price column must be {PRICE_COLUMN!r}, got {price_column!r}")
+
+
+def _is_rate_limit_error(error: Exception) -> bool:
+    message = f"{type(error).__name__}: {error}".lower()
+    return any(marker in message for marker in ("too many requests", "rate limit", "ratelimit", "429"))
 
 
 def _parse_float(value: Any) -> float | None:
@@ -137,12 +148,21 @@ def _row_to_bar(row: Mapping[str, Any] | DailyBar | Sequence[Any]) -> tuple[date
 
 
 def normalize_daily_bars(rows: Iterable[Mapping[str, Any] | DailyBar | Sequence[Any]]) -> NormalizationResult:
-    """Normalize raw daily rows: drop incomplete OHLC rows, validate, dedupe, and sort."""
+    """Keep valid daily rows while recording incomplete, malformed, and conflicting rows."""
     by_date: dict[date, DailyBar] = {}
     dropped_dates: list[str] = []
     dropped_rows = 0
+    invalid_rows = 0
+    invalid_dates: set[date] = set()
     for row in rows:
-        parsed_date, bar, dropped_date = _row_to_bar(row)
+        try:
+            parsed_date, bar, dropped_date = _row_to_bar(row)
+        except DailyDataError:
+            invalid_rows += 1
+            continue
+        if parsed_date in invalid_dates:
+            invalid_rows += 1
+            continue
         if bar is None:
             dropped_rows += 1
             if dropped_date is not None:
@@ -152,10 +172,18 @@ def normalize_daily_bars(rows: Iterable[Mapping[str, Any] | DailyBar | Sequence[
         if existing is not None:
             if _bars_equal(existing, bar):
                 continue
-            raise DailyDataError(f"conflicting duplicate daily bar for {parsed_date}")
+            del by_date[parsed_date]
+            invalid_dates.add(parsed_date)
+            invalid_rows += 2
+            continue
         by_date[parsed_date] = bar
     ordered = tuple(by_date[current_date] for current_date in sorted(by_date))
-    return NormalizationResult(bars=ordered, dropped_rows=dropped_rows, dropped_dates=tuple(dropped_dates))
+    return NormalizationResult(
+        bars=ordered,
+        dropped_rows=dropped_rows,
+        dropped_dates=tuple(dropped_dates),
+        invalid_rows=invalid_rows,
+    )
 
 
 def _bars_equal(left: DailyBar, right: DailyBar) -> bool:
@@ -340,6 +368,7 @@ class YFinanceClient:
         request_delay_seconds: float = 0.15,
         cache_dir: str | Path | None = None,
         sleep: Any = time.sleep,
+        monotonic: Any = time.monotonic,
     ):
         if max_attempts < 1:
             raise ValueError("max_attempts must be positive")
@@ -349,6 +378,18 @@ class YFinanceClient:
         self.request_delay_seconds = max(0.0, request_delay_seconds)
         self.cache_dir = Path(cache_dir) if cache_dir is not None else None
         self._sleep = sleep
+        self._monotonic = monotonic
+        self._request_lock = threading.Lock()
+        self._next_request_at = 0.0
+
+    def _fetch_raw_paced(self, symbol: str) -> Iterable[Mapping[str, Any] | Sequence[Any]]:
+        with self._request_lock:
+            now = self._monotonic()
+            wait_seconds = self._next_request_at - now
+            if wait_seconds > 0:
+                self._sleep(wait_seconds)
+            self._next_request_at = self._monotonic() + self.request_delay_seconds
+            return self.provider.fetch_raw(symbol)
 
     def _cache_path(self, symbol: str) -> Path | None:
         if self.cache_dir is None:
@@ -365,21 +406,24 @@ class YFinanceClient:
         last_error: Exception | None = None
         for attempt in range(1, self.max_attempts + 1):
             try:
-                raw_rows = self.provider.fetch_raw(symbol)
+                raw_rows = self._fetch_raw_paced(symbol)
                 normalized = normalize_daily_bars(raw_rows)
                 bars = list(normalized.bars)
-                if cache_path is not None and bars:
+                if (
+                    cache_path is not None
+                    and bars
+                    and normalized.dropped_rows == 0
+                    and normalized.invalid_rows == 0
+                ):
                     write_daily_csv(cache_path, bars)
-                if self.request_delay_seconds:
-                    self._sleep(self.request_delay_seconds)
                 return bars, normalized
             except SymbolNotFoundError:
-                if self.request_delay_seconds:
-                    self._sleep(self.request_delay_seconds)
                 return [], NormalizationResult(bars=(), dropped_rows=0)
             except DailyDataError:
                 raise
             except Exception as exc:  # provider/network failure
+                if _is_rate_limit_error(exc):
+                    raise RateLimitFetchError(f"{symbol}: {exc}") from exc
                 last_error = exc
                 if attempt >= self.max_attempts:
                     break
@@ -404,7 +448,18 @@ class YFinanceClient:
                     exchange=exchange,
                     bars=0,
                     error=f"invalid daily history: {exc}",
-                    error_kind="too_short",
+                    error_kind="invalid_data",
+                    data_quality_warnings=(f"Malformed daily history: {exc}",),
+                ),
+                [],
+            )
+        except RateLimitFetchError as exc:
+            return (
+                CandidateResult(
+                    exchange=exchange,
+                    bars=0,
+                    error=str(exc),
+                    error_kind="rate_limited",
                 ),
                 [],
             )
@@ -419,13 +474,29 @@ class YFinanceClient:
                 [],
             )
 
+        quality_warnings = []
+        if normalization.dropped_rows:
+            quality_warnings.append(
+                f"Dropped {normalization.dropped_rows} incomplete daily row(s)."
+            )
+        if normalization.invalid_rows:
+            quality_warnings.append(
+                f"Dropped {normalization.invalid_rows} malformed or conflicting daily row(s)."
+            )
+
         if not bars:
+            invalid_only = normalization.invalid_rows > 0
             return (
                 CandidateResult(
                     exchange=exchange,
                     bars=0,
-                    error="symbol/history not found",
-                    error_kind="not_found",
+                    error=(
+                        "no valid daily rows remained after validation"
+                        if invalid_only
+                        else "symbol/history not found"
+                    ),
+                    error_kind="invalid_data" if invalid_only else "not_found",
+                    data_quality_warnings=tuple(quality_warnings),
                 ),
                 [],
             )
@@ -436,5 +507,6 @@ class YFinanceClient:
             end=bars[-1].date,
             error=None,
             error_kind=None if len(bars) >= min_bars else "too_short",
+            data_quality_warnings=tuple(quality_warnings),
         )
         return candidate, bars

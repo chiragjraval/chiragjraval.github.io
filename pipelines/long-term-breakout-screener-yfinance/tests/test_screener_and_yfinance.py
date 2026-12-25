@@ -22,7 +22,6 @@ from ltb_yfinance.screener import (
 )
 from ltb_yfinance.yfinance_client import (
     AdjustmentBaselineError,
-    DailyDataError,
     FixtureYFinanceProvider,
     LiveYFinanceProvider,
     SymbolNotFoundError,
@@ -206,6 +205,7 @@ def test_daily_normalization_validation_deduping_and_weekly_aggregation() -> Non
     ]
     normalized = normalize_daily_bars(rows)
     assert normalized.dropped_rows == 1
+    assert normalized.invalid_rows == 0
     assert normalized.dropped_dates == ("2026-01-06",)
     assert [bar.date for bar in normalized.bars] == [
         date(2026, 1, 5),
@@ -240,15 +240,23 @@ def test_daily_normalization_validation_deduping_and_weekly_aggregation() -> Non
     cutoff_weekly = aggregate_weekly_bars(across_week, cutoff=date(2026, 1, 9))
     assert [bar.date for bar in cutoff_weekly] == [date(2026, 1, 9)]
 
-    with pytest.raises(DailyDataError, match="high is below"):
-        normalize_daily_bars([{"Date": "2026-01-05", "Open": 10, "High": 9, "Low": 8, "Close": 9, "Volume": 1}])
-    with pytest.raises(DailyDataError, match="conflicting duplicate"):
-        normalize_daily_bars(
-            [
-                {"Date": "2026-01-05", "Open": 10, "High": 12, "Low": 9, "Close": 11, "Volume": 1},
-                {"Date": "2026-01-05", "Open": 10, "High": 12, "Low": 9, "Close": 11.5, "Volume": 1},
-            ]
-        )
+    invalid_row_result = normalize_daily_bars(
+        [
+            {"Date": "2026-01-05", "Open": 10, "High": 9, "Low": 8, "Close": 9, "Volume": 1},
+            good,
+        ]
+    )
+    assert invalid_row_result.invalid_rows == 1
+    assert invalid_row_result.bars == (good,)
+
+    conflict_result = normalize_daily_bars(
+        [
+            good,
+            {"Date": "2026-01-05", "Open": 10, "High": 12, "Low": 9, "Close": 11.5, "Volume": 1},
+        ]
+    )
+    assert conflict_result.invalid_rows == 2
+    assert conflict_result.bars == ()
 
 
 def test_fixture_provider_patterns_and_cache_writes(tmp_path: Path) -> None:
@@ -291,6 +299,12 @@ def test_yfinance_retries_pacing_cache_and_isolated_failures(tmp_path: Path) -> 
             return rows
 
     sleeps: list[float] = []
+    clock = [0.0]
+
+    def fake_sleep(seconds: float) -> None:
+        sleeps.append(seconds)
+        clock[0] += seconds
+
     provider = FlakyProvider()
     cache_dir = tmp_path / "cache"
     client = YFinanceClient(
@@ -299,19 +313,20 @@ def test_yfinance_retries_pacing_cache_and_isolated_failures(tmp_path: Path) -> 
         retry_backoff_seconds=0.5,
         request_delay_seconds=0.25,
         cache_dir=cache_dir,
-        sleep=sleeps.append,
+        sleep=fake_sleep,
+        monotonic=lambda: clock[0],
     )
     bars, _ = client.fetch_symbol("ABC.NS")
     assert len(bars) == 2
     assert provider.calls == 3
-    assert sleeps == [0.5, 1.0, 0.25]
+    assert sleeps == [0.5, 1.0]
     assert (cache_dir / "ABC.NS.csv").is_file()
 
     # Cached reads must not call the provider or sleep again.
     cached_bars, _ = client.fetch_symbol("ABC.NS")
     assert [bar.close for bar in cached_bars] == [10.5, 11.5]
     assert provider.calls == 3
-    assert sleeps == [0.5, 1.0, 0.25]
+    assert sleeps == [0.5, 1.0]
 
     class AlwaysFailProvider:
         def __init__(self) -> None:
@@ -345,15 +360,76 @@ def test_yfinance_retries_pacing_cache_and_isolated_failures(tmp_path: Path) -> 
 
     invalid_provider = InvalidDataProvider()
     invalid_client = YFinanceClient(invalid_provider, request_delay_seconds=0)
-    with pytest.raises(DailyDataError):
-        invalid_client.fetch_symbol("BAD.NS")
+    invalid_bars, invalid_normalization = invalid_client.fetch_symbol("BAD.NS")
+    assert invalid_bars == []
+    assert invalid_normalization.invalid_rows == 1
     assert invalid_provider.calls == 1
 
     candidate, candidate_bars = invalid_client.fetch_exchange_candidate("NSE", "BAD.NS")
     assert candidate_bars == []
     assert candidate.bars == 0
-    assert candidate.error_kind == "too_short"
-    assert "invalid daily history" in (candidate.error or "")
+    assert candidate.error_kind == "invalid_data"
+    assert "no valid daily rows remained" in (candidate.error or "")
+    assert candidate.data_quality_warnings == (
+        "Dropped 1 malformed or conflicting daily row(s).",
+    )
+
+
+def test_yfinance_rate_limit_is_not_retried_immediately() -> None:
+    class RateLimitedProvider:
+        def __init__(self) -> None:
+            self.calls = 0
+
+        def fetch_raw(self, symbol: str):
+            self.calls += 1
+            raise RuntimeError("Too Many Requests. Rate limited. Try after a while.")
+
+    provider = RateLimitedProvider()
+    sleeps: list[float] = []
+    client = YFinanceClient(
+        provider,
+        max_attempts=3,
+        retry_backoff_seconds=0.5,
+        request_delay_seconds=0,
+        sleep=sleeps.append,
+    )
+
+    candidate, bars = client.fetch_exchange_candidate("NSE", "ABC.NS")
+
+    assert bars == []
+    assert provider.calls == 1
+    assert sleeps == []
+    assert candidate.error_kind == "rate_limited"
+
+
+def test_yfinance_request_pacing_is_shared_across_symbols() -> None:
+    rows = [
+        {"Date": "2026-01-02", "Open": 10, "High": 11, "Low": 9, "Close": 10.5, "Volume": 1000},
+        {"Date": "2026-01-05", "Open": 10.5, "High": 12, "Low": 10, "Close": 11.5, "Volume": 1500},
+    ]
+
+    class Provider:
+        def fetch_raw(self, symbol: str):
+            return rows
+
+    clock = [10.0]
+    sleeps: list[float] = []
+
+    def fake_sleep(seconds: float) -> None:
+        sleeps.append(seconds)
+        clock[0] += seconds
+
+    client = YFinanceClient(
+        Provider(),
+        request_delay_seconds=0.75,
+        sleep=fake_sleep,
+        monotonic=lambda: clock[0],
+    )
+    client.fetch_symbol("ABC.NS")
+    client.fetch_symbol("XYZ.NS")
+
+    assert sleeps == [0.75]
+    assert clock[0] == 10.75
 
 
 def test_dual_exchange_fetch_selects_longer_history_without_mixing(tmp_path: Path) -> None:

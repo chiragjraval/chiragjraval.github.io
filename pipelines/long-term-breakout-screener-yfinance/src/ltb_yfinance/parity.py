@@ -3,8 +3,8 @@
 Contract parity is the gate: the new yfinance dataset must publish the same
 required files/entities/columns as the Java dataset, with only the documented
 schema-v3 additives (OHLC columns, daily files, source/adjustment metadata, and
-mapping/override audit metadata). Price-derived value differences are reported
-as diagnostics, not as contract failures.
+mapping/override/data-quality audit metadata). Price-derived value differences
+are reported as diagnostics, not as contract failures.
 """
 
 from __future__ import annotations
@@ -65,7 +65,7 @@ REQUIRED_STOCK_SUMMARY_KEYS = (
     "longTermBreakoutCount",
     "openTradeCount",
 )
-ALLOWED_STOCK_SUMMARY_ADDITIVE = frozenset({"dailyFile"})
+ALLOWED_STOCK_SUMMARY_ADDITIVE = frozenset({"dailyFile", "dataQualityWarnings"})
 REQUIRED_INDEX_SUMMARY_KEYS = (
     "id",
     "type",
@@ -148,6 +148,7 @@ ALLOWED_STOCK_DETAIL_ADDITIVE = frozenset(
         "selectedSymbol",
         "selectedExchange",
         "appliedOverrides",
+        "dataQualityWarnings",
     }
 )
 REQUIRED_INDEX_DETAIL_KEYS = (
@@ -171,7 +172,7 @@ REQUIRED_STOCK_ENTITY_KEYS = (
     "peRatio",
     "description",
 )
-ALLOWED_STOCK_ENTITY_ADDITIVE = frozenset()
+ALLOWED_STOCK_ENTITY_ADDITIVE = frozenset({"dataQualityWarnings"})
 REQUIRED_INDEX_ENTITY_KEYS = (
     "id",
     "type",
@@ -1224,7 +1225,7 @@ def build_parity_report(
             ),
             "expectedAdditiveNotes": [
                 "Schema-v3 additive metadata: priceSource/indexPriceSource/adjustmentMode/generatedBy.",
-                "Stock summaries add dailyFile; stock details add OHLC columns and override/selection audit metadata.",
+                "Stock summaries add dailyFile and data-quality warnings; stock details add OHLC columns and override/selection/data-quality audit metadata.",
                 "New dataset adds daily OHLCV files and dataQuality.mapping; zero or more active overrides are audited in stock details.",
             ],
         },

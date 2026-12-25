@@ -319,6 +319,16 @@
   padding: 0.5rem 0.75rem;
 }
 
+.ltb-data-warning-note {
+  border-left-color: #d97706;
+  color: #92400e;
+}
+
+.ltb-data-warning-note ul {
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
+}
+
 .ltb-company-cell {
   align-items: baseline;
   display: flex;
@@ -351,6 +361,15 @@
 .ltb-multi-note {
   background: #fdf1dd;
   border-radius: 999px;
+  color: #92400e;
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 0.05rem 0.4rem;
+}
+
+.ltb-data-warning {
+  background: #fdf1dd;
+  border-radius: 0.25rem;
   color: #92400e;
   font-size: 0.66rem;
   font-weight: 700;

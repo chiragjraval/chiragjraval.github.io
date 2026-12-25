@@ -47,6 +47,15 @@ export default function StocksTab({
             <span className="ltb-company-name">{row.companyName || row.companyCode}</span>
           )}
           <span className="ltb-muted ltb-company-code">{row.companyCode}</span>
+          {Array.isArray(row.dataQualityWarnings) && row.dataQualityWarnings.length > 0 && (
+            <span
+              className="ltb-data-warning"
+              title={row.dataQualityWarnings.join(' ')}
+              aria-label={`Data quality warning: ${row.dataQualityWarnings.join(' ')}`}
+            >
+              Data warning
+            </span>
+          )}
         </div>
       ),
     },

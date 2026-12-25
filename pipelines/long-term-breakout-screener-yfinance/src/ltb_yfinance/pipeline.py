@@ -24,7 +24,6 @@ from .dataset import (
 )
 from .config import PipelineConfig, load_indices_config
 from .mapping import (
-    FAILED_MAPPING_STATUSES,
     MappingStore,
     apply_stock_fetch_result,
     load_mapping,
@@ -49,6 +48,18 @@ from .yfinance_client import (
 )
 
 _COMPANY_FETCH_WORKERS = 4
+_YFINANCE_REQUEST_DELAY_SECONDS = 1.0
+_RETRY_PASS_DELAY_SECONDS = 5.0
+_MAX_COLLECTION_PASSES = 10
+_DEFERRED_RETRY_PASSES = _MAX_COLLECTION_PASSES - 1
+_RETRYABLE_FETCH_ERROR_KINDS = frozenset({"rate_limited", "transient"})
+
+
+def _has_retryable_fetch_error(fetched: _StockCandidateFetch | Exception) -> bool:
+    return isinstance(fetched, _StockCandidateFetch) and any(
+        candidate.error_kind in _RETRYABLE_FETCH_ERROR_KINDS
+        for candidate in fetched.candidates
+    )
 
 
 @dataclass
@@ -126,7 +137,7 @@ def create_yfinance_client(config: PipelineConfig, *, sleep: Any = time.sleep) -
         delay = 0.0
     else:
         provider = LiveYFinanceProvider(auto_adjust=False)
-        delay = 0.15
+        delay = _YFINANCE_REQUEST_DELAY_SECONDS
     return YFinanceClient(
         provider,
         max_attempts=config.yfinance_max_attempts,
@@ -273,9 +284,43 @@ def _assemble_stock_from_candidates(
         return None, entry.get("lastError") or "no usable yfinance history"
 
     selected_exchange = outcome.selected.exchange
+    selected_candidate = next(
+        candidate
+        for candidate in fetched.candidates
+        if candidate.exchange == selected_exchange
+    )
     selected_bars = fetched.bars_by_exchange.get(selected_exchange, [])
     if not selected_bars:
         return None, f"selected exchange {selected_exchange} returned no usable bars"
+    data_quality_warnings = list(selected_candidate.data_quality_warnings)
+    if selected_candidate.error_kind == "too_short":
+        data_quality_warnings.append(
+            f"Limited price history: {len(selected_bars)} valid daily bar(s); "
+            "indicator history may be incomplete."
+        )
+    elif selected_candidate.error_kind == "stale":
+        data_quality_warnings.append(
+            "The selected exchange candidate was marked as stale; displayed prices may lag."
+        )
+    for candidate in fetched.candidates:
+        if candidate.exchange != selected_exchange:
+            data_quality_warnings.extend(
+                f"{candidate.exchange}: {warning}"
+                for warning in candidate.data_quality_warnings
+            )
+            if candidate.error_kind in {"too_short", "stale", "invalid_data"}:
+                data_quality_warnings.append(
+                    f"{candidate.exchange} history quality issue: "
+                    f"{candidate.error or candidate.error_kind}."
+                )
+        if (
+            candidate.exchange != selected_exchange
+            and candidate.error_kind in _RETRYABLE_FETCH_ERROR_KINDS
+        ):
+            data_quality_warnings.append(
+                f"{candidate.exchange} history remains unavailable after retries "
+                f"({candidate.error_kind})."
+            )
     overridden_bars, override_audit = apply_overrides_to_daily_bars(
         selected_bars,
         overrides,
@@ -296,6 +341,7 @@ def _assemble_stock_from_candidates(
             selected_exchange=selected_exchange,
             applied_overrides=override_audit,
             daily_bars=tuple(overridden_bars),
+            data_quality_warnings=tuple(data_quality_warnings),
         ),
         None,
     )
@@ -326,6 +372,76 @@ def _fetch_company_candidates_concurrently(
             except Exception as exc:
                 fetched = exc
             yield position, entity, fetched
+
+
+def _retry_retryable_company_fetches(
+    fetches: dict[int, tuple[ScreenerEntityRef, _StockCandidateFetch | Exception]],
+    *,
+    mapping_store: MappingStore,
+    yfinance_client: YFinanceClient,
+    min_bars: int,
+    sleep: Any,
+    operation: str,
+) -> None:
+    pending = [
+        (entity, fetched)
+        for _, (entity, fetched) in sorted(fetches.items())
+        if _has_retryable_fetch_error(fetched)
+    ]
+    if not pending:
+        return
+
+    print(
+        f"{operation} retry recovery: up to {_MAX_COLLECTION_PASSES} total passes "
+        f"(1 initial + {_DEFERRED_RETRY_PASSES} retries) for {len(pending)} companies; "
+        f"cooldown={_RETRY_PASS_DELAY_SECONDS:.1f}s/pass",
+        flush=True,
+    )
+    for retry_attempt in range(1, _DEFERRED_RETRY_PASSES + 1):
+        pending = [
+            (entity, fetched)
+            for entity, fetched in pending
+            if _has_retryable_fetch_error(fetched)
+        ]
+        if not pending:
+            break
+        print(
+            f"{operation} retry recovery: starting retry pass "
+            f"{retry_attempt}/{_DEFERRED_RETRY_PASSES} for {len(pending)} companies",
+            flush=True,
+        )
+        sleep(_RETRY_PASS_DELAY_SECONDS)
+        for retry_position, (entity, fetched) in enumerate(pending, start=1):
+            limited_exchanges = [
+                candidate.exchange
+                for candidate in fetched.candidates
+                if candidate.error_kind in _RETRYABLE_FETCH_ERROR_KINDS
+            ]
+            print(
+                f"{operation} retry recovery: pass {retry_attempt}/"
+                f"{_DEFERRED_RETRY_PASSES}, company {retry_position}/{len(pending)}: "
+                f"{entity.company_name} [companyId={entity.screener_company_id}] "
+                f"exchanges={','.join(limited_exchanges)}",
+                flush=True,
+            )
+            symbols: dict[str, str] = mapping_store.stocks[entity.screener_company_id]["yfinanceSymbols"]
+            for candidate_index, candidate in enumerate(fetched.candidates):
+                if candidate.error_kind not in _RETRYABLE_FETCH_ERROR_KINDS:
+                    continue
+                replacement, bars = yfinance_client.fetch_exchange_candidate(
+                    candidate.exchange,
+                    symbols[candidate.exchange],
+                    min_bars=min_bars,
+                )
+                fetched.candidates[candidate_index] = replacement
+                fetched.bars_by_exchange[candidate.exchange] = bars
+                print(
+                    f"{operation} retry recovery: company {entity.company_name} "
+                    f"[companyId={entity.screener_company_id}] exchange={candidate.exchange} "
+                    f"retry={retry_attempt}/{_DEFERRED_RETRY_PASSES} "
+                    f"status={'recovered' if replacement.error_kind not in _RETRYABLE_FETCH_ERROR_KINDS else 'still_retryable'}",
+                    flush=True,
+                )
 
 
 def _load_override_set(path: str | Path) -> OverrideSet:
@@ -395,50 +511,95 @@ def run_pipeline(
         f"with {_COMPANY_FETCH_WORKERS} Yahoo fetch workers",
         flush=True,
     )
+    candidate_fetches: dict[int, tuple[ScreenerEntityRef, _StockCandidateFetch | Exception]] = {}
     company_results: dict[int, tuple[CollectedStock | None, str | None]] = {}
     pending: list[tuple[int, ScreenerEntityRef]] = []
-    completed = 0
     for current, entity in enumerate(entities, start=1):
         _ensure_candidate_mapping(mapping_store, entity)
         entry = mapping_store.stocks[entity.screener_company_id]
-        if entry.get("status") in FAILED_MAPPING_STATUSES:
-            reason = f"mapping status is {entry.get('status')}; use --retry-failed after correcting mapping/data"
+        if entry.get("status") == "unresolved":
+            reason = entry.get("lastError") or "unresolved mapping; use retry-failed to recheck"
             company_results[current] = (None, reason)
-            completed += 1
             _report_company_status(
-                completed,
+                current,
                 total_entities,
                 entity,
                 position=current,
-                operation="YFinance collection",
-                status="skipped",
+                operation="YFinance candidate fetch",
+                status="skipped_unresolved",
                 reason=reason,
             )
             continue
         pending.append((current, entity))
 
+    fetched_count = 0
+    pending_count = len(pending)
     for current, entity, fetched in _fetch_company_candidates_concurrently(
         pending,
         mapping_store=mapping_store,
         yfinance_client=yfinance_client,
         min_bars=config.min_bars,
     ):
-        try:
-            if isinstance(fetched, Exception):
-                raise fetched
-            stock, failure = _assemble_stock_from_candidates(
-                entity,
-                fetched,
-                mapping_store=mapping_store,
-                overrides=overrides,
-                screener=screener,
-                config=config,
-                now=run_at,
-                warnings=warnings,
-            )
-        except Exception as exc:
-            stock, failure = None, f"stock collection failed: {exc}"
+        candidate_fetches[current] = (entity, fetched)
+        fetched_count += 1
+        has_retryable_error = _has_retryable_fetch_error(fetched)
+        _report_company_status(
+            fetched_count,
+            pending_count,
+            entity,
+            position=current,
+            operation="YFinance candidate fetch",
+            status="retry_pending"
+            if has_retryable_error
+            else "fetch_failed"
+            if isinstance(fetched, Exception)
+            else "fetched",
+        )
+
+    _retry_retryable_company_fetches(
+        candidate_fetches,
+        mapping_store=mapping_store,
+        yfinance_client=yfinance_client,
+        min_bars=config.min_bars,
+        sleep=sleep,
+        operation="YFinance collection",
+    )
+
+    completed = 0
+    for current, entity in enumerate(entities, start=1):
+        fetched_entry = candidate_fetches.get(current)
+        if fetched_entry is None:
+            stock, failure = company_results[current]
+        else:
+            fetched = fetched_entry[1]
+            try:
+                if isinstance(fetched, Exception):
+                    raise fetched
+                stock, failure = _assemble_stock_from_candidates(
+                    entity,
+                    fetched,
+                    mapping_store=mapping_store,
+                    overrides=overrides,
+                    screener=screener,
+                    config=config,
+                    now=run_at,
+                    warnings=warnings,
+                )
+            except Exception as exc:
+                stock, failure = None, f"stock collection failed: {exc}"
         reason = failure or ("no usable yfinance history" if stock is None else None)
+        status = "collected" if stock is not None else "skipped"
+        if stock is not None and fetched_entry is not None and isinstance(
+            fetched_entry[1], _StockCandidateFetch
+        ):
+            remaining_retryable = [
+                f"{candidate.exchange} ({candidate.error_kind})"
+                for candidate in fetched_entry[1].candidates
+                if candidate.error_kind in _RETRYABLE_FETCH_ERROR_KINDS
+            ]
+            if remaining_retryable:
+                status = "collected_with_retryable_error"
+                reason = "still retryable: " + ", ".join(remaining_retryable)
         company_results[current] = (stock, reason)
         completed += 1
         _report_company_status(
@@ -447,7 +608,7 @@ def run_pipeline(
             entity,
             position=current,
             operation="YFinance collection",
-            status="collected" if stock is not None else "skipped",
+            status=status,
             reason=reason,
         )
 
@@ -565,16 +726,46 @@ def run_retry_pipeline(
         entry = mapping_store.stocks[company_id]
         entity = _entity_for_retry(company_id, entry, existing)
         pending.append((position, entity))
-
-    updates_by_position: dict[int, RetryStockUpdate] = {}
-    failures_by_position: dict[int, tuple[str, str]] = {}
-    completed = 0
+    entities_by_position = {position: entity for position, entity in pending}
+    candidate_fetches: dict[int, tuple[ScreenerEntityRef, _StockCandidateFetch | Exception]] = {}
+    fetched_count = 0
     for current, entity, fetched in _fetch_company_candidates_concurrently(
         pending,
         mapping_store=mapping_store,
         yfinance_client=yfinance_client,
         min_bars=config.min_bars,
     ):
+        candidate_fetches[current] = (entity, fetched)
+        fetched_count += 1
+        has_retryable_error = _has_retryable_fetch_error(fetched)
+        _report_company_status(
+            fetched_count,
+            total_targets,
+            entity,
+            position=current,
+            operation="YFinance retry fetch",
+            status="retry_pending"
+            if has_retryable_error
+            else "fetch_failed"
+            if isinstance(fetched, Exception)
+            else "fetched",
+        )
+
+    _retry_retryable_company_fetches(
+        candidate_fetches,
+        mapping_store=mapping_store,
+        yfinance_client=yfinance_client,
+        min_bars=config.min_bars,
+        sleep=sleep,
+        operation="YFinance retry",
+    )
+
+    updates_by_position: dict[int, RetryStockUpdate] = {}
+    failures_by_position: dict[int, tuple[str, str]] = {}
+    completed = 0
+    for current, target in stock_targets:
+        entity = entities_by_position[current]
+        fetched = candidate_fetches[current][1]
         company_id = entity.screener_company_id
         reason: str | None = None
         try:
@@ -612,6 +803,17 @@ def run_retry_pipeline(
             reason = str(exc)
         except Exception as exc:
             reason = f"retry failed: {exc}"
+        status = "updated" if reason is None else "failed"
+        log_reason = reason
+        if reason is None and isinstance(fetched, _StockCandidateFetch):
+            remaining_retryable = [
+                f"{candidate.exchange} ({candidate.error_kind})"
+                for candidate in fetched.candidates
+                if candidate.error_kind in _RETRYABLE_FETCH_ERROR_KINDS
+            ]
+            if remaining_retryable:
+                status = "updated_with_retryable_error"
+                log_reason = "still retryable: " + ", ".join(remaining_retryable)
         if reason is not None:
             failures_by_position[current] = (company_id, reason)
         completed += 1
@@ -621,8 +823,8 @@ def run_retry_pipeline(
             entity,
             position=current,
             operation="YFinance retry",
-            status="updated" if reason is None else "failed",
-            reason=reason,
+            status=status,
+            reason=log_reason,
         )
 
     updates = {
