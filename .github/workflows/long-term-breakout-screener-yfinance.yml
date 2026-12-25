@@ -150,12 +150,27 @@ jobs:
           python -m ltb_yfinance.ci run-test-mode \
             --work-dir "$RUNNER_TEMP/ltb-yfinance/test-mode-work" \
             --artifact-dir "$GITHUB_WORKSPACE/artifact"
-      - name: Restore existing production dataset for retry
-        if: inputs.test_mode != true && inputs.retry_failed == true
+      - name: Restore gh-pages production datasets for parity and retry
+        if: inputs.test_mode != true
         run: |
-          git fetch --depth=1 origin gh-pages:refs/remotes/origin/gh-pages
-          git archive origin/gh-pages data/long-term-breakout-screener/yfinance/prod | tar -x
-          test -f data/long-term-breakout-screener/yfinance/prod/summary.json
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ltb-yfinance/old-prod"
+          if git fetch --depth=1 origin gh-pages:refs/remotes/origin/gh-pages; then
+            if git cat-file -e origin/gh-pages:data/long-term-breakout-screener/prod/summary.json 2>/dev/null; then
+              git archive origin/gh-pages data/long-term-breakout-screener/prod | tar -x -C "$RUNNER_TEMP/ltb-yfinance/old-prod"
+            else
+              echo "Old production LTB dataset not found on gh-pages; parity baseline unavailable."
+            fi
+            if [[ "${{ inputs.retry_failed }}" == "true" ]]; then
+              git archive origin/gh-pages data/long-term-breakout-screener/yfinance/prod | tar -x
+              test -f data/long-term-breakout-screener/yfinance/prod/summary.json
+            fi
+          elif [[ "${{ inputs.retry_failed }}" == "true" ]]; then
+            echo "gh-pages branch is required to restore the existing yfinance production dataset for retry_failed." >&2
+            exit 1
+          else
+            echo "gh-pages branch not available; parity baseline unavailable."
+          fi
       - name: Collect and validate live production yfinance data
         if: inputs.test_mode != true
         working-directory: pipelines/long-term-breakout-screener-yfinance
@@ -189,6 +204,24 @@ jobs:
           cp -a "$DATASET_DIR" "$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener/yfinance/"
           cp "$MAPPING_PATH" \
             "$GITHUB_WORKSPACE/artifact/mapping/pipelines/long-term-breakout-screener-yfinance/config/yfinance-symbol-map.json"
+      - name: Generate shadow parity report against old production dataset
+        if: inputs.test_mode != true
+        working-directory: pipelines/long-term-breakout-screener-yfinance
+        run: |
+          OLD_DATASET="$RUNNER_TEMP/ltb-yfinance/old-prod/data/long-term-breakout-screener/prod"
+          REPORT_DIR="$GITHUB_WORKSPACE/artifact/reports"
+          mkdir -p "$REPORT_DIR"
+          if [[ -f "$OLD_DATASET/summary.json" ]]; then
+            python -m ltb_yfinance.parity \
+              --old-dir "$OLD_DATASET" \
+              --new-dir "$GITHUB_WORKSPACE/data/long-term-breakout-screener/yfinance/prod" \
+              --mapping-file "config/yfinance-symbol-map.json" \
+              --overrides-file "config/corporate-action-overrides.json" \
+              --output-file "$REPORT_DIR/parity-report.json"
+          else
+            printf '%s\n' '{"status":"unavailable","reason":"old production dataset not found on gh-pages"}' > "$REPORT_DIR/parity-report-unavailable.json"
+            echo "Parity report skipped because old production dataset is unavailable."
+          fi
       - name: Verify dataset artifact shape and OHLC contracts
         run: |
           DATA_ROOT="$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener/yfinance"

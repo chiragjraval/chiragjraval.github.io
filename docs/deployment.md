@@ -82,6 +82,16 @@ existing `/data/long-term-breakout-screener/prod/` path untouched:
   with the message `Update yfinance mapping status [skip ci]`. The mapping file
   is excluded from the workflow's push paths, and the commit never includes
   symbol guesses or unrelated files.
+- Live runs also restore the existing `/data/long-term-breakout-screener/prod/`
+  Java dataset from `gh-pages` when available and write
+  `artifact/reports/parity-report.json` using
+  `python -m ltb_yfinance.parity`. The report distinguishes documented
+  schema-v3 additives (OHLC columns, daily files, source/adjustment metadata,
+  and mapping/override audit metadata) from unexpected structural differences,
+  reports universe/price/fundamental/breakout/mapping/override diagnostics, and
+  exits non-zero only for unexpected contract differences. If the old production
+  dataset is unavailable, the workflow uploads
+  `artifact/reports/parity-report-unavailable.json` instead of failing.
 - The app build accepts `VITE_LTB_YFINANCE_DATA_BASE_URL` and the repository
   Actions variable `LTB_YFINANCE_SOURCE_TOGGLE_ENABLED` (default `false`) to
   control whether the source toggle is shown.
