@@ -18,6 +18,11 @@ on:
         required: false
         type: boolean
         default: false
+      include-ltb-yfinance-data:
+        description: Download and replace the production Long-Term Breakout Screener yfinance dataset
+        required: false
+        type: boolean
+        default: false
       include-ltb-site:
         description: Download and replace the Long-Term Breakout Screener app
         required: false
@@ -62,6 +67,11 @@ jobs:
         with:
           name: ltb-data-prod
           path: incoming/ltb-data
+      - uses: actions/download-artifact@v4
+        if: inputs.include-ltb-yfinance-data
+        with:
+          name: ltb-yfinance-data-prod
+          path: incoming/ltb-yfinance-data
       - name: Replace only the selected Pages paths
         run: |
           if [[ "${{ inputs.include-nhb-data }}" == "true" ]]; then
@@ -84,6 +94,25 @@ jobs:
             test -f incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json
             jq -e 'if .schemaVersion == 3 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) then true else error("Invalid LTB summary artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json > /dev/null
             jq -e 'if .schemaVersion == 3 and (.breakouts | type == "array") then true else error("Invalid LTB breakouts artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json > /dev/null
+          fi
+          if [[ "${{ inputs.include-ltb-yfinance-data }}" == "true" ]]; then
+            YF_ROOT="incoming/ltb-yfinance-data/data/long-term-breakout-screener/yfinance/prod"
+            test -f "$YF_ROOT/summary.json"
+            test -f "$YF_ROOT/breakouts.json"
+            jq -e 'if .schemaVersion == 3 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) and (.priceSource == "yfinance") and (.indexPriceSource == "screener") and (.generatedBy == "ltb-yfinance") and (.dataQuality.mapping | type == "object" and has("failureRate")) then true else error("Invalid LTB yfinance summary artifact") end' "$YF_ROOT/summary.json" > /dev/null
+            jq -e 'if .schemaVersion == 3 and (.breakouts | type == "array") and (.priceSource == "yfinance") and (.indexPriceSource == "screener") and (.generatedBy == "ltb-yfinance") then true else error("Invalid LTB yfinance breakouts artifact") end' "$YF_ROOT/breakouts.json" > /dev/null
+            test -d "$YF_ROOT/details/stocks" && find "$YF_ROOT/details/stocks" -type f -name '*.json' | grep -q .
+            test -d "$YF_ROOT/details/indices" && find "$YF_ROOT/details/indices" -type f -name '*.json' | grep -q .
+            test -d "$YF_ROOT/daily/stocks" && find "$YF_ROOT/daily/stocks" -type f -name '*.json' | grep -q .
+            jq -e 'if (.stocks | all((.detailFile | type == "string" and length > 0) and (.dailyFile | type == "string" and length > 0))) then true else error("Invalid LTB yfinance stock file references") end' "$YF_ROOT/summary.json" > /dev/null
+            while IFS= read -r detail_file; do
+              test -f "$YF_ROOT/$detail_file"
+              jq -e 'if .schemaVersion == 3 and (.weekly.columns | index("date") != null and index("price") != null and index("open") != null and index("high") != null and index("low") != null and index("close") != null and index("volume") != null) and (.appliedOverrides | type == "array") then true else error("Invalid LTB yfinance stock detail artifact") end' "$YF_ROOT/$detail_file" > /dev/null
+            done < <(jq -r '.stocks[].detailFile' "$YF_ROOT/summary.json")
+            while IFS= read -r daily_file; do
+              test -f "$YF_ROOT/$daily_file"
+              jq -e 'if .schemaVersion == 3 and (.daily.columns == ["date","open","high","low","close","volume"]) and (.appliedOverrides | type == "array") then true else error("Invalid LTB yfinance daily artifact") end' "$YF_ROOT/$daily_file" > /dev/null
+            done < <(jq -r '.stocks[].dailyFile' "$YF_ROOT/summary.json")
           fi
           if [[ "${{ inputs.include-nhb-data }}" == "true" ]]; then
             rm -rf gh-pages/data/nhb-residex/prod
@@ -112,6 +141,11 @@ jobs:
             rm -rf gh-pages/data/long-term-breakout-screener/prod
             mkdir -p gh-pages/data/long-term-breakout-screener
             cp -a incoming/ltb-data/data/long-term-breakout-screener/prod gh-pages/data/long-term-breakout-screener/
+          fi
+          if [[ "${{ inputs.include-ltb-yfinance-data }}" == "true" ]]; then
+            rm -rf gh-pages/data/long-term-breakout-screener/yfinance/prod
+            mkdir -p gh-pages/data/long-term-breakout-screener/yfinance
+            cp -a incoming/ltb-yfinance-data/data/long-term-breakout-screener/yfinance/prod gh-pages/data/long-term-breakout-screener/yfinance/
           fi
           git -C gh-pages config user.name "github-actions[bot]"
           git -C gh-pages config user.email "41898282+github-actions[bot]@users.noreply.github.com"

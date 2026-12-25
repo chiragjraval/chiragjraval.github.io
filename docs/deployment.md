@@ -11,6 +11,7 @@ rename and cutover are:
 | Long-Term Breakout Screener | `/financial-data-lab/long-term-breakout-screener/` |
 | NHB Residex Comparison | `/financial-data-lab/nhb-residex/` |
 | Long-Term Breakout production data | `/data/long-term-breakout-screener/prod/` |
+| Long-Term Breakout yfinance production data | `/data/long-term-breakout-screener/yfinance/prod/` |
 | NHB and NIFTY production data | `/data/nhb-residex/prod/` |
 
 Until cutover, the live site remains at
@@ -36,9 +37,10 @@ dispatch deploys without that gate.
 - [`deploy.yml`](../.github/workflows/deploy.yml) downloads the requested
   artifacts and overlays only the selected `gh-pages` paths. It preserves
   unrelated content and serializes branch updates. Scoped inputs
-  `include-ltb-site` and `include-ltb-data` replace only
-  `/financial-data-lab/long-term-breakout-screener/` and
-  `/data/long-term-breakout-screener/prod/` respectively.
+  `include-ltb-site`, `include-ltb-data`, and `include-ltb-yfinance-data`
+  replace only `/financial-data-lab/long-term-breakout-screener/`,
+  `/data/long-term-breakout-screener/prod/`, and
+  `/data/long-term-breakout-screener/yfinance/prod/` respectively.
 
 [`long-term-breakout-screener.yml`](../.github/workflows/long-term-breakout-screener.yml)
 is the dedicated workflow for the app and dataset:
@@ -61,6 +63,28 @@ is the dedicated workflow for the app and dataset:
   deployment and scheduled collection require `PAGES_DEPLOYMENT_ENABLED=true`.
 - The workflow is scheduled Friday 21:00 IST (`30 15 * * 5` UTC) and uses the
   same live/confirm-prod safety gates as the other data workflows.
+
+[`long-term-breakout-screener-yfinance.yml`](../.github/workflows/long-term-breakout-screener-yfinance.yml)
+is the parallel yfinance-backed workflow. It leaves the Java LTB workflow and
+existing `/data/long-term-breakout-screener/prod/` path untouched:
+
+- It validates the Python pipeline with fixture-only `pytest`, builds the app
+  with both Screener and YFinance data-source URLs, and publishes only the new
+  `/data/long-term-breakout-screener/yfinance/prod/` dataset when scheduled
+  (`45 15 * * 5` UTC) with `PAGES_DEPLOYMENT_ENABLED=true` or manually
+  dispatched with `publish=true`.
+- Manual dispatch supports `publish`, `publish_site`, `retry_failed` (restores
+  the published production dataset from `gh-pages` and runs
+  `--live -e PROD --confirm-prod --retry-failed`), and `test_mode` (fixture
+  full + retry-failed smoke with uploaded test artifacts and no deployment).
+- After a live run, the workflow uploads validation/unresolved-mapping reports
+  and silently commits only allowed mapping status/failure metadata changes
+  with the message `Update yfinance mapping status [skip ci]`. The mapping file
+  is excluded from the workflow's push paths, and the commit never includes
+  symbol guesses or unrelated files.
+- The app build accepts `VITE_LTB_YFINANCE_DATA_BASE_URL` and the repository
+  Actions variable `LTB_YFINANCE_SOURCE_TOGGLE_ENABLED` (default `false`) to
+  control whether the source toggle is shown.
 
 [`nhb-residex.yml`](../.github/workflows/nhb-residex.yml) collects and
 publishes all-city NHB production data. It runs on the Friday 21:00 IST
