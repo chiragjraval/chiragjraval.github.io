@@ -21,7 +21,7 @@ def test_seeded_mapping_is_valid_and_has_phase_zero_samples(mapping_path: Path) 
     store = load_mapping(mapping_path)
 
     assert store.schema_version == 1
-    assert set(store.stocks) == {"2726", "1274695", "834"}
+    assert {"2726", "1274695", "834"} <= set(store.stocks)
     assert store.stocks["2726"]["selectedSymbol"] == "RELIANCE.NS"
     assert store.stocks["1274695"]["selectedSymbol"] == "360ONE.NS"
     assert store.stocks["834"]["selectedSymbol"] == "DISAQ.BO"

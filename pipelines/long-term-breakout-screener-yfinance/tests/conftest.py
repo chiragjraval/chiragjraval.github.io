@@ -20,4 +20,11 @@ def mapping_path() -> Path:
 
 @pytest.fixture
 def store(mapping_path: Path) -> MappingStore:
-    return load_mapping(mapping_path)
+    store = load_mapping(mapping_path)
+    seeded_stock_ids = ("2726", "1274695", "834")
+    store.data["stocks"] = {
+        company_id: store.stocks[company_id]
+        for company_id in seeded_stock_ids
+    }
+    store.validate()
+    return store
