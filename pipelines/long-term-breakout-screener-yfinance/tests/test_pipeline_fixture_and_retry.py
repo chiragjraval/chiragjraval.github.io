@@ -54,9 +54,16 @@ def _read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(tmp_path: Path) -> None:
+def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
+    tmp_path: Path,
+    capsys,
+) -> None:
     output_dir = tmp_path / "out"
     result = run_pipeline(_fixture_config(output_dir))
+    progress_output = capsys.readouterr().out
+    assert "YFinance collection progress: 0/2 companies completed (0.0%)" in progress_output
+    assert "processing 1/2: ABC & Co [companyId=100]" in progress_output
+    assert "YFinance collection progress: completed 2/2 companies; collected=2, skipped=0" in progress_output
     validate_output_directory(output_dir)
     _no_temp_files(output_dir)
 

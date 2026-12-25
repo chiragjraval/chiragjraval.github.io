@@ -47,6 +47,8 @@ from .yfinance_client import (
     aggregate_weekly_bars,
 )
 
+_COMPANY_PROGRESS_LOG_INTERVAL = 25
+
 
 @dataclass
 class RunResult:
@@ -60,6 +62,43 @@ class RunResult:
     updated_stock_ids: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     retry_mode: bool = False
+
+
+def _report_company_progress(
+    current: int,
+    total: int,
+    entity: ScreenerEntityRef,
+    *,
+    operation: str,
+) -> None:
+    completed = current - 1
+    if (
+        completed != 0
+        and completed % _COMPANY_PROGRESS_LOG_INTERVAL != 0
+        and current != total
+    ):
+        return
+    percentage = completed / total * 100 if total else 100.0
+    print(
+        f"{operation} progress: {completed}/{total} companies completed "
+        f"({percentage:.1f}%); processing {current}/{total}: "
+        f"{entity.company_name} [companyId={entity.screener_company_id}]",
+        flush=True,
+    )
+
+
+def _report_company_completion(
+    operation: str,
+    total: int,
+    *,
+    collected: int,
+    skipped: int,
+) -> None:
+    print(
+        f"{operation} progress: completed {total}/{total} companies; "
+        f"collected={collected}, skipped={skipped}",
+        flush=True,
+    )
 
 
 def _now_aware(config: PipelineConfig) -> datetime:
@@ -281,7 +320,14 @@ def run_pipeline(
     collected_stocks: list[CollectedStock] = []
     failed_targets: list[tuple[str, str]] = []
 
-    for entity in entities:
+    total_entities = len(entities)
+    for current, entity in enumerate(entities, start=1):
+        _report_company_progress(
+            current,
+            total_entities,
+            entity,
+            operation="YFinance collection",
+        )
         _ensure_candidate_mapping(mapping_store, entity)
         entry = mapping_store.stocks[entity.screener_company_id]
         if entry.get("status") in FAILED_MAPPING_STATUSES:
@@ -309,6 +355,12 @@ def run_pipeline(
             continue
         collected_stocks.append(stock)
 
+    _report_company_completion(
+        "YFinance collection",
+        total_entities,
+        collected=len(collected_stocks),
+        skipped=len(failed_targets),
+    )
     mapping_stats = summarize_mapping(mapping_store)
     dataset = assemble_dataset(
         indices_config,
@@ -392,12 +444,19 @@ def run_retry_pipeline(
     updates: dict[str, RetryStockUpdate] = {}
     failed_targets: list[tuple[str, str]] = []
 
-    for target in targets:
+    total_targets = len(targets)
+    for current, target in enumerate(targets, start=1):
         if target.kind != "stock":
             continue
         company_id = target.id
         entry = mapping_store.stocks[company_id]
         entity = _entity_for_retry(company_id, entry, existing)
+        _report_company_progress(
+            current,
+            total_targets,
+            entity,
+            operation="YFinance retry",
+        )
         try:
             stock, failure = collect_stock_for_entity(
                 entity,
@@ -434,6 +493,12 @@ def run_retry_pipeline(
             daily_detail=daily_detail,
         )
 
+    _report_company_completion(
+        "YFinance retry",
+        total_targets,
+        collected=len(updates),
+        skipped=total_targets - len(updates),
+    )
     mapping_stats = summarize_mapping(mapping_store)
     merged = apply_retry_merge(existing, updates, mapping_stats, generated_at)
     validate_dataset(merged)

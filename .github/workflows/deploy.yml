@@ -96,7 +96,7 @@ jobs:
             jq -e 'if .schemaVersion == 3 and (.breakouts | type == "array") then true else error("Invalid LTB breakouts artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json > /dev/null
           fi
           if [[ "${{ inputs.include-ltb-yfinance-data }}" == "true" ]]; then
-            YF_ROOT="incoming/ltb-yfinance-data/data/long-term-breakout-screener/yfinance/prod"
+            YF_ROOT="incoming/ltb-yfinance-data/long-term-breakout-screener/yfinance/prod"
             test -f "$YF_ROOT/summary.json"
             test -f "$YF_ROOT/breakouts.json"
             jq -e 'if .schemaVersion == 3 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) and (.priceSource == "yfinance") and (.indexPriceSource == "screener") and (.generatedBy == "ltb-yfinance") and (.dataQuality.mapping | type == "object" and has("failureRate")) then true else error("Invalid LTB yfinance summary artifact") end' "$YF_ROOT/summary.json" > /dev/null
@@ -145,7 +145,7 @@ jobs:
           if [[ "${{ inputs.include-ltb-yfinance-data }}" == "true" ]]; then
             rm -rf gh-pages/data/long-term-breakout-screener/yfinance/prod
             mkdir -p gh-pages/data/long-term-breakout-screener/yfinance
-            cp -a incoming/ltb-yfinance-data/data/long-term-breakout-screener/yfinance/prod gh-pages/data/long-term-breakout-screener/yfinance/
+            cp -a incoming/ltb-yfinance-data/long-term-breakout-screener/yfinance/prod gh-pages/data/long-term-breakout-screener/yfinance/
           fi
           git -C gh-pages config user.name "github-actions[bot]"
           git -C gh-pages config user.email "41898282+github-actions[bot]@users.noreply.github.com"
