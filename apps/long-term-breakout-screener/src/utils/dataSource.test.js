@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  LTB_DATA_HELP_ITEMS,
   LTB_DATA_SOURCE_STORAGE_KEY,
   LTB_DEFAULT_DATA_SOURCE,
   getMappingFailureNotice,
@@ -129,4 +130,19 @@ test('mapping failure notice is yfinance-only and reflects positive failure rate
   assert.equal(getMappingFailureNotice({
     dataQuality: { mapping: { total: 10, failed: 0, failureRate: 'invalid' } },
   }, 'yfinance'), null);
+});
+
+test('data help text documents sources, adjustments, overrides, and mapping retries', () => {
+  const text = LTB_DATA_HELP_ITEMS.map((item) => `${item.title} ${item.body}`).join(' ');
+  assert.equal(LTB_DATA_HELP_ITEMS.length, 4);
+  assert.match(text, /Screener is the default source/);
+  assert.match(text, /YFinance \(OHLC\)/);
+  assert.match(text, /Indices remain Screener-sourced/);
+  assert.match(text, /auto_adjust=False/);
+  assert.match(text, /dividends are not adjusted/);
+  assert.match(text, /corporate-action-overrides\.json/);
+  assert.match(text, /Reliance July 2023/);
+  assert.match(text, /yfinance-symbol-map\.json/);
+  assert.match(text, /--retry-failed/);
+  assert.match(text, /mapping failure rate/);
 });

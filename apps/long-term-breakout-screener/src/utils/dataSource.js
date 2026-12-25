@@ -2,6 +2,29 @@ export const LTB_DATA_SOURCE_STORAGE_KEY = 'fdl.ltb.dataSource';
 export const LTB_DEFAULT_DATA_SOURCE = 'screener';
 export const LTB_DATA_SOURCE_IDS = Object.freeze(['screener', 'yfinance']);
 
+export const LTB_DATA_HELP_ITEMS = Object.freeze([
+  Object.freeze({
+    id: 'sources',
+    title: 'Data sources',
+    body: 'Screener is the default source and remains the reference dataset for existing analysis. YFinance (OHLC) is the parallel source built from yfinance daily OHLCV and weekly prices. Indices remain Screener-sourced in both views.',
+  }),
+  Object.freeze({
+    id: 'adjustments',
+    title: 'Price adjustments',
+    body: 'YFinance stocks use yfinance Close with auto_adjust=False: splits and demergers are reflected, but dividends are not adjusted. Price, momentum, and breakout values may differ from Screener because the price sources and adjustment conventions differ.',
+  }),
+  Object.freeze({
+    id: 'overrides',
+    title: 'Demerger and corporate-action overrides',
+    body: 'Known corporate actions that yfinance does not adjust correctly can be corrected in corporate-action-overrides.json with audited factors. No override is seeded for Reliance July 2023 because yfinance already reflects that demerger.',
+  }),
+  Object.freeze({
+    id: 'mapping-retry',
+    title: 'Symbol mapping and retries',
+    body: 'Unmapped or failed stocks are skipped without blocking the dataset. When the YFinance mapping failure rate is above zero, a warning shows failed and retryable counts. Fix entries offline in yfinance-symbol-map.json and rerun with --retry-failed (or the retry_failed workflow option); mapping status updates are committed automatically.',
+  }),
+]);
+
 export function normalizeDataSourceId(value) {
   return value === 'yfinance' ? 'yfinance' : LTB_DEFAULT_DATA_SOURCE;
 }

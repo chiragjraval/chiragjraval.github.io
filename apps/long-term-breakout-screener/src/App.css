@@ -75,6 +75,42 @@
   color: #a16207;
 }
 
+.ltb-data-help {
+  background: var(--fdl-color-surface);
+  border: 1px solid var(--fdl-color-border);
+  border-radius: 0.45rem;
+  color: var(--fdl-color-muted);
+  font-size: 0.76rem;
+  line-height: 1.5;
+  margin-top: 0.75rem;
+  padding: 0.45rem 0.7rem;
+}
+
+.ltb-data-help summary {
+  color: var(--fdl-color-brand-strong);
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.ltb-data-help-grid {
+  display: grid;
+  gap: 0.65rem 1.1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  margin-top: 0.65rem;
+}
+
+.ltb-data-help-item h2 {
+  color: var(--fdl-color-text);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.15rem;
+}
+
+.ltb-data-help-item p {
+  margin: 0;
+}
+
 .ltb-tabs {
   margin-bottom: 0;
   margin-top: 0.75rem;

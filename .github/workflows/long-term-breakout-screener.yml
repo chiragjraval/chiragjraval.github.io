@@ -71,6 +71,8 @@ jobs:
         env:
           VITE_BASE_PATH: /financial-data-lab/long-term-breakout-screener/
           VITE_LTB_DATA_BASE_URL: /data/long-term-breakout-screener/prod/
+          VITE_LTB_YFINANCE_DATA_BASE_URL: /data/long-term-breakout-screener/yfinance/prod/
+          VITE_LTB_SHOW_SOURCE_TOGGLE: ${{ vars.LTB_YFINANCE_SOURCE_TOGGLE_ENABLED || 'true' }}
         run: |
           npm ci
           npm test

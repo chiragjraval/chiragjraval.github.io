@@ -1,5 +1,6 @@
 import React from 'react';
 import { formatDate, formatDateTime } from '../utils/formatting.js';
+import { LTB_DATA_HELP_ITEMS } from '../utils/dataSource.js';
 
 export default function AppHeader({
   summary,
@@ -65,6 +66,18 @@ export default function AppHeader({
           )}
         </div>
       )}
+
+      <details className="ltb-data-help">
+        <summary>About data sources, adjustments and mapping</summary>
+        <div className="ltb-data-help-grid">
+          {LTB_DATA_HELP_ITEMS.map((item) => (
+            <div key={item.id} className="ltb-data-help-item">
+              <h2>{item.title}</h2>
+              <p>{item.body}</p>
+            </div>
+          ))}
+        </div>
+      </details>
 
       {showDataSourceToggle && dataSources.length > 1 && (
         <div className="ltb-data-source-control">
