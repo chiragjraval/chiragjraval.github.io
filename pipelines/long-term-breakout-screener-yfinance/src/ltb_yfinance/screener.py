@@ -9,6 +9,7 @@ import threading
 import time
 import urllib.error
 import urllib.request
+from contextlib import nullcontext
 from dataclasses import dataclass
 from datetime import date, datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -31,6 +32,8 @@ from .models import (
 MIN_WEEKLY_GAP_DAYS = 5
 MAX_ABSOLUTE_IRREGULAR_OBSERVATIONS = 2
 MAX_IRREGULAR_OBSERVATION_RATIO = 0.05
+_DEFAULT_REQUEST_SCOPE = "default"
+_COMPANY_PROFILE_SCOPE = "company-profile"
 _RESULTS_PATTERN = re.compile(r"([\d,]+)\s+results found: Showing page\s+(\d+)\s+of\s+(\d+)")
 _COMPANY_CODE_PATTERN = re.compile(r"/company/([^/?#]+)")
 _COMPANY_ID_PATTERN = re.compile(r"/api/company/([^/?#]+)/chart")
@@ -485,7 +488,7 @@ class FixtureScreenerTransport(ScreenerTransport):
 
 
 class LiveScreenerTransport(ScreenerTransport):
-    """HTTP transport with retry/backoff and request pacing for Screener.in."""
+    """HTTP transport with separate pacing for company pages and Screener APIs."""
 
     DEFAULT_HEADERS = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -501,6 +504,7 @@ class LiveScreenerTransport(ScreenerTransport):
         initial_backoff_seconds: float = 0.75,
         max_backoff_seconds: float = 8.0,
         request_delay_seconds: float = 1.0,
+        profile_request_delay_seconds: float = 2.0,
         timeout_seconds: float = 30.0,
         sleep: Any = time.sleep,
         monotonic: Any = time.monotonic,
@@ -511,25 +515,47 @@ class LiveScreenerTransport(ScreenerTransport):
         self.initial_backoff_seconds = max(0.0, initial_backoff_seconds)
         self.max_backoff_seconds = max(0.0, max_backoff_seconds)
         self.request_delay_seconds = max(0.0, request_delay_seconds)
+        self.profile_request_delay_seconds = max(0.0, profile_request_delay_seconds)
         self.timeout_seconds = timeout_seconds
         self._sleep = sleep
         self._monotonic = monotonic
         self._pacing_lock = threading.Lock()
-        self._next_request_at = 0.0
-        self._rate_limit_until = 0.0
+        self._company_profile_lock = threading.Lock()
+        self._next_request_at = {
+            _DEFAULT_REQUEST_SCOPE: 0.0,
+            _COMPANY_PROFILE_SCOPE: 0.0,
+        }
+        self._rate_limit_until = {
+            _DEFAULT_REQUEST_SCOPE: 0.0,
+            _COMPANY_PROFILE_SCOPE: 0.0,
+        }
 
-    def _pace_request_start(self) -> None:
+    def _pace_request_start(self, scope: str) -> None:
+        delay = (
+            self.profile_request_delay_seconds
+            if scope == _COMPANY_PROFILE_SCOPE
+            else self.request_delay_seconds
+        )
         while True:
             with self._pacing_lock:
                 now = self._monotonic()
-                start_at = max(now, self._next_request_at, self._rate_limit_until)
+                start_at = max(
+                    now,
+                    self._next_request_at[scope],
+                    self._rate_limit_until[scope],
+                )
                 wait_seconds = start_at - now
                 if wait_seconds <= 0:
-                    self._next_request_at = now + self.request_delay_seconds
+                    self._next_request_at[scope] = now + delay
                     return
             self._sleep(wait_seconds)
 
-    def _defer_after_rate_limit(self, retry_after: str | None, fallback: float) -> None:
+    def _defer_after_rate_limit(
+        self,
+        scope: str,
+        retry_after: str | None,
+        fallback: float,
+    ) -> None:
         delay = fallback
         if retry_after:
             try:
@@ -544,8 +570,8 @@ class LiveScreenerTransport(ScreenerTransport):
                 except (TypeError, ValueError, OverflowError):
                     delay = fallback
         with self._pacing_lock:
-            self._rate_limit_until = max(
-                self._rate_limit_until,
+            self._rate_limit_until[scope] = max(
+                self._rate_limit_until[scope],
                 self._monotonic() + delay,
             )
 
@@ -553,11 +579,30 @@ class LiveScreenerTransport(ScreenerTransport):
         merged_headers = dict(self.DEFAULT_HEADERS)
         if headers:
             merged_headers.update(headers)
+        scope = (
+            _COMPANY_PROFILE_SCOPE
+            if urlsplit(url).path.startswith("/company/")
+            else _DEFAULT_REQUEST_SCOPE
+        )
+        request_lock = (
+            self._company_profile_lock
+            if scope == _COMPANY_PROFILE_SCOPE
+            else nullcontext()
+        )
+        with request_lock:
+            return self._fetch_with_retries(url, merged_headers, scope)
+
+    def _fetch_with_retries(
+        self,
+        url: str,
+        headers: Mapping[str, str],
+        scope: str,
+    ) -> str:
         last_error: Exception | None = None
         for attempt in range(1, self.max_attempts + 1):
             try:
-                self._pace_request_start()
-                request = urllib.request.Request(url, headers=merged_headers)
+                self._pace_request_start(scope)
+                request = urllib.request.Request(url, headers=headers)
                 with urllib.request.urlopen(request, timeout=self.timeout_seconds) as response:
                     charset = response.headers.get_content_charset() or "utf-8"
                     text = response.read().decode(charset, errors="replace")
@@ -575,7 +620,7 @@ class LiveScreenerTransport(ScreenerTransport):
                         self.max_backoff_seconds,
                         max(2.0, self.initial_backoff_seconds * (2 ** (attempt - 1))),
                     )
-                    self._defer_after_rate_limit(retry_after, backoff)
+                    self._defer_after_rate_limit(scope, retry_after, backoff)
                 if not retryable or attempt >= self.max_attempts:
                     raise
             except (urllib.error.URLError, TimeoutError, OSError) as exc:

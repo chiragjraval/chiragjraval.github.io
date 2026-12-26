@@ -303,6 +303,63 @@ def test_live_screener_transport_honors_retry_after_for_rate_limits(monkeypatch)
     assert sum(sleeps) == pytest.approx(2)
 
 
+def test_company_profile_rate_limit_does_not_pause_quarterly_api(monkeypatch) -> None:
+    now = 0.0
+    sleeps: list[float] = []
+    profile_calls = 0
+
+    class FakeHeaders:
+        def get_content_charset(self):
+            return "utf-8"
+
+    class FakeResponse:
+        headers = FakeHeaders()
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return False
+
+        def read(self):
+            return b"ok"
+
+    def sleep(seconds: float) -> None:
+        nonlocal now
+        sleeps.append(seconds)
+        now += seconds
+
+    def fake_urlopen(request, timeout):
+        nonlocal profile_calls
+        if "/company/" in request.full_url:
+            profile_calls += 1
+            if profile_calls == 1:
+                raise urllib.error.HTTPError(
+                    request.full_url,
+                    429,
+                    "Too Many Requests",
+                    {"Retry-After": "5"},
+                    None,
+                )
+        return FakeResponse()
+
+    monkeypatch.setattr("ltb_yfinance.screener.urllib.request.urlopen", fake_urlopen)
+    transport = LiveScreenerTransport(
+        max_attempts=1,
+        request_delay_seconds=1,
+        profile_request_delay_seconds=2,
+        sleep=sleep,
+        monotonic=lambda: now,
+    )
+
+    with pytest.raises(urllib.error.HTTPError):
+        transport.fetch("https://www.screener.in/company/ALGOQUANT/")
+    assert transport.fetch("https://www.screener.in/api/company/1340/chart/") == "ok"
+    assert sleeps == []
+    assert transport.fetch("https://www.screener.in/company/ALGOQUANT/") == "ok"
+    assert sleeps == [5]
+
+
 def test_daily_normalization_validation_deduping_and_weekly_aggregation() -> None:
     rows = [
         {"Date": "2026-01-07", "Open": 12, "High": 14, "Low": 11, "Close": 13, "Volume": 300},
