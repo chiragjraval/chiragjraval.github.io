@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274320",
     "type": "stock",
@@ -11,7 +11,10 @@
     "marketCap": null,
     "peRatio": null,
     "description": null,
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Yahoo split 1.16667:1 on 2020-01-27 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -17191,5 +17194,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "KAPSTON.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

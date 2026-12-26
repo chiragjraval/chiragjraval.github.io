@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1286347",
+    "type": "stock",
+    "screenerCompanyId": "1286347",
+    "companyCode": "APPLCONTNR",
+    "companyName": "APPL Containers",
+    "screenerCompanyLink": "https://www.screener.in/company/APPLCONTNR/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
+      "BSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        850.0,
+        1008.0,
+        836.6500244140625,
+        974.0,
+        5846039
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "APPLCONTNR.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

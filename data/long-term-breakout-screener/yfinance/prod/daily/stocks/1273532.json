@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1273532",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "SAKAR",
     "companyName": "Sakar Healthcare",
     "screenerCompanyLink": "https://www.screener.in/company/SAKAR/",
-    "marketCap": 2181.0,
-    "peRatio": 50.9,
-    "description": "Incorporated in 2004, Sakar Healthcare Ltd is in the business of manufacturing Research & Development of Pharmaceutical products [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -19343,5 +19345,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "SAKAR.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

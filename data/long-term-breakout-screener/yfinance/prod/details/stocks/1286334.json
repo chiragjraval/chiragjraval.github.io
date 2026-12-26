@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1286334",
+    "type": "stock",
+    "screenerCompanyId": "1286334",
+    "companyCode": "PRISMOYO",
+    "companyName": "Oravel Stays",
+    "screenerCompanyLink": "https://www.screener.in/company/PRISMOYO/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        17.239999771118164,
+        14.989999771118164,
+        17.850000381469727,
+        14.510000228881836,
+        17.239999771118164,
+        null,
+        99147272,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-06-30",
+        2078.46,
+        100.0,
+        28.56,
+        14.49,
+        2078.46,
+        593.608176,
+        301.168854,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-06-30",
+        2813.89,
+        100.0,
+        24.51,
+        12.55,
+        2813.89,
+        689.684439,
+        353.143195,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "PRISMOYO.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

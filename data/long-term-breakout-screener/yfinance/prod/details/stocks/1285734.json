@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285734",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "RUBICON",
     "companyName": "Rubicon Research",
     "screenerCompanyLink": "https://www.screener.in/company/RUBICON/consolidated/",
-    "marketCap": 34763.0,
-    "peRatio": 107.0,
-    "description": "Incorporated in 1999, Rubicon Research Limited is a pharmaceutical company engaged in the development, manufacturing, & commercialization of differentiated formulations. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -209,7 +209,7 @@
         null
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         684.25,
         653.25,
         688.0,
@@ -317,7 +317,7 @@
         null
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         774.8499755859375,
         756.25,
         797.0,
@@ -365,7 +365,7 @@
         100.0
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         969.9500122070312,
         951.2999877929688,
         983.2000122070312,
@@ -461,7 +461,7 @@
         94.44444444444444
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         1416.5999755859375,
         1365.699951171875,
         1468.699951171875,
@@ -629,7 +629,7 @@
         54.347826086956516
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         1630.9000244140625,
         1676.300048828125,
         1685.9000244140625,
@@ -689,7 +689,7 @@
         28.571428571428573
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         1659.300048828125,
         1626.800048828125,
         1769.0,
@@ -698,7 +698,7 @@
         1138.1832412434762,
         1588192,
         2064188.9969963238,
-        34.48275862068966
+        31.03448275862069
       ],
       [
         "2026-11-13",
@@ -734,7 +734,7 @@
         1208.2396327546876,
         1156651,
         1921363.121104406,
-        40.625
+        42.1875
       ],
       [
         "2026-12-04",
@@ -771,6 +771,18 @@
         1985442,
         1847153.591973014,
         18.571428571428573
+      ],
+      [
+        "2026-12-24",
+        2098.699951171875,
+        2191.0,
+        2199.39990234375,
+        2045.9000244140625,
+        2098.699951171875,
+        1334.9678649989266,
+        585219,
+        1797665.9609152488,
+        6.944444444444445
       ]
     ]
   },
@@ -1004,9 +1016,9 @@
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 2191.0,
-      "holdWeeks": 12,
-      "returnPct": 30.704524021919212,
+      "exitPrice": 2098.699951171875,
+      "holdWeeks": 13,
+      "returnPct": 25.19834695698082,
       "momentumScore": 54.347826086956516,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30"
@@ -1022,9 +1034,9 @@
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 2191.0,
-      "holdWeeks": 2,
-      "returnPct": 10.645392082924477,
+      "exitPrice": 2098.699951171875,
+      "holdWeeks": 3,
+      "returnPct": 5.984244163316554,
       "momentumScore": 16.666666666666668,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-09-30"
@@ -1035,5 +1047,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "RUBICON.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

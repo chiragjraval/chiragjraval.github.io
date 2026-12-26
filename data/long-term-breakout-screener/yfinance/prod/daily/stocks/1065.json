@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1065",
     "type": "stock",
@@ -11,7 +11,12 @@
     "marketCap": null,
     "peRatio": null,
     "description": null,
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Yahoo split 1.25:1 on 2014-05-16 matched multiple price boundaries; left unchanged.",
+      "Yahoo split 1.25:1 on 2016-05-30 matched multiple price boundaries; left unchanged.",
+      "Yahoo split 1.25:1 on 2018-05-21 matched multiple price boundaries; left unchanged.",
+      "Yahoo split 1.25:1 on 2024-05-24 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -49663,5 +49668,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "GMBREW.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

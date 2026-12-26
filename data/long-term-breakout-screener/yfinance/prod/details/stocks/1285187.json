@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285187",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "SAILIFE",
     "companyName": "Sai Life",
     "screenerCompanyLink": "https://www.screener.in/company/SAILIFE/consolidated/",
-    "marketCap": 47843.0,
-    "peRatio": 125.0,
-    "description": "Incorporated in 1999, Sai Life Sciences Ltd carries out contract research and manufacturing activities for customers engaged in pharmaceutical and bio technology industries [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -173,7 +173,7 @@
         null
       ],
       [
-        "2025-03-14",
+        "2025-03-13",
         700.2999877929688,
         690.0999755859375,
         727.7000122070312,
@@ -233,7 +233,7 @@
         null
       ],
       [
-        "2025-04-18",
+        "2025-04-17",
         721.5,
         672.9500122070312,
         792.0,
@@ -437,7 +437,7 @@
         64.28571428571429
       ],
       [
-        "2025-08-15",
+        "2025-08-14",
         887.6500244140625,
         840.0,
         909.9500122070312,
@@ -725,7 +725,7 @@
         0.0
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         835.1500244140625,
         795.0,
         854.8499755859375,
@@ -734,7 +734,7 @@
         810.6310371279606,
         2045910,
         4480238.531506125,
-        20.3125
+        18.75
       ],
       [
         "2026-02-06",
@@ -833,7 +833,7 @@
         68.75
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         959.9500122070312,
         978.0,
         1015.2000122070312,
@@ -881,7 +881,7 @@
         63.63636363636364
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         1069.449951171875,
         1026.800048828125,
         1089.9000244140625,
@@ -977,7 +977,7 @@
         93.26923076923077
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         1221.300048828125,
         1222.0,
         1249.0,
@@ -1145,7 +1145,7 @@
         94.69696969696969
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         1541.199951171875,
         1600.199951171875,
         1611.0999755859375,
@@ -1205,7 +1205,7 @@
         85.2112676056338
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         1785.0999755859375,
         1565.199951171875,
         1814.9000244140625,
@@ -1214,7 +1214,7 @@
         1234.773692966019,
         15131504,
         3694911.6315713013,
-        96.52777777777777
+        95.83333333333334
       ],
       [
         "2026-11-13",
@@ -1287,6 +1287,18 @@
         4409879,
         4153767.7215637355,
         98.71794871794872
+      ],
+      [
+        "2026-12-24",
+        2250.60009765625,
+        2100.0,
+        2258.0,
+        2052.0,
+        2250.60009765625,
+        1416.471784538802,
+        3257319,
+        4118612.8697377066,
+        100.0
       ]
     ]
   },
@@ -1603,13 +1615,13 @@
       "peakDate": "2026-03-06",
       "peakPrice": 1037.0,
       "status": "BROKEN",
-      "breakoutDate": "2026-05-01"
+      "breakoutDate": "2026-04-30"
     },
     {
       "peakDate": "2026-09-18",
       "peakPrice": 1600.5,
       "status": "BROKEN",
-      "breakoutDate": "2026-11-06"
+      "breakoutDate": "2026-11-08"
     }
   ],
   "breakouts": [
@@ -1642,9 +1654,9 @@
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 2112.300048828125,
-      "holdWeeks": 42,
-      "returnPct": 111.60030541729276,
+      "exitPrice": 2250.60009765625,
+      "holdWeeks": 43,
+      "returnPct": 125.45455523729028,
       "momentumScore": 79.16666666666666,
       "fundamentalsScore": 91.66666666666666,
       "fundamentalsQuarter": "2025-12-31"
@@ -1660,46 +1672,46 @@
       "isAth": false,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 2112.300048828125,
-      "holdWeeks": 43,
-      "returnPct": 124.37858445381318,
+      "exitPrice": 2250.60009765625,
+      "holdWeeks": 44,
+      "returnPct": 139.06947517417453,
       "momentumScore": 7.142857142857142,
       "fundamentalsScore": 91.66666666666666,
       "fundamentalsQuarter": "2025-12-31"
     },
     {
-      "eventId": "stock:1285187:2026-03-06:2026-05-01",
+      "eventId": "stock:1285187:2026-03-06:2026-04-30",
       "peakDate": "2026-03-06",
       "peakPrice": 1037.0,
-      "breakoutDate": "2026-05-01",
+      "breakoutDate": "2026-04-30",
       "entryPrice": 1069.449951171875,
       "weeksToBreak": 8,
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 2112.300048828125,
-      "holdWeeks": 33,
-      "returnPct": 97.51275377716577,
+      "exitPrice": 2250.60009765625,
+      "holdWeeks": 34,
+      "returnPct": 110.44463980666902,
       "momentumScore": 71.11111111111111,
       "fundamentalsScore": 92.85714285714286,
       "fundamentalsQuarter": "2026-03-31"
     },
     {
-      "eventId": "stock:1285187:2026-09-18:2026-11-06",
+      "eventId": "stock:1285187:2026-09-18:2026-11-08",
       "peakDate": "2026-09-18",
       "peakPrice": 1600.5,
-      "breakoutDate": "2026-11-06",
+      "breakoutDate": "2026-11-08",
       "entryPrice": 1785.0999755859375,
       "weeksToBreak": 7,
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 2112.300048828125,
-      "holdWeeks": 6,
-      "returnPct": 18.32950970349927,
-      "momentumScore": 96.52777777777777,
+      "exitPrice": 2250.60009765625,
+      "holdWeeks": 7,
+      "returnPct": 26.076977672778124,
+      "momentumScore": 95.83333333333334,
       "fundamentalsScore": 94.44444444444444,
       "fundamentalsQuarter": "2026-09-30"
     }
@@ -1709,5 +1721,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "SAILIFE.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

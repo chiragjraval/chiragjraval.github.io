@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286064",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "544844",
     "companyName": "Poojaa Precision Engg.",
     "screenerCompanyLink": "https://www.screener.in/company/544844/",
-    "marketCap": 2451.0,
-    "peRatio": 54.3,
-    "description": "Incorporated in August 1992, Poojaa Precision Engg. Limited is a precision engineering company engaged in the manufacturing of aluminium die-casting and precision-machined components. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -125,7 +125,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         783.3499755859375,
         839.0,
         859.9500122070312,
@@ -185,7 +185,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         949.6500244140625,
         988.0,
         1000.0,
@@ -265,6 +265,18 @@
         1240.5999755859375,
         null,
         209600,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        1228.699951171875,
+        1260.0,
+        1279.3499755859375,
+        1201.0,
+        1228.699951171875,
+        null,
+        103800,
         null,
         null
       ]
@@ -361,5 +373,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "PPEL.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

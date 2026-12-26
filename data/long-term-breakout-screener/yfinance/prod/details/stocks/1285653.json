@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285653",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "EUROPRATIK",
     "companyName": "Euro Pratik Sale",
     "screenerCompanyLink": "https://www.screener.in/company/EUROPRATIK/consolidated/",
-    "marketCap": 2027.0,
-    "peRatio": 23.1,
-    "description": "Incorporated in 2010, Euro Pratik Sales Limited is engaged in the business of decorative wall panels and decorative laminates industry as a seller and marketer of Decorative Wall Panels and Decorative Laminates. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -245,7 +245,7 @@
         null
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         219.1999969482422,
         241.6999969482422,
         268.0,
@@ -353,7 +353,7 @@
         null
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         223.08999633789062,
         226.85000610351562,
         230.75,
@@ -401,7 +401,7 @@
         62.5
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         268.69000244140625,
         263.5,
         275.0,
@@ -497,7 +497,7 @@
         79.16666666666667
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         275.29998779296875,
         280.0,
         287.3999938964844,
@@ -665,7 +665,7 @@
         30.769230769230766
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         190.4199981689453,
         214.5500030517578,
         216.8000030517578,
@@ -725,7 +725,7 @@
         0.0
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         183.5,
         170.0,
         203.0,
@@ -734,7 +734,7 @@
         251.975990000909,
         2960292,
         2911478.3962919116,
-        3.125
+        1.5625
       ],
       [
         "2026-11-13",
@@ -758,7 +758,7 @@
         246.95166169421202,
         416907,
         2720789.761436709,
-        5.882352941176471
+        7.352941176470589
       ],
       [
         "2026-11-27",
@@ -806,7 +806,19 @@
         238.6298213251808,
         423577,
         2411079.5256064236,
-        9.210526315789474
+        10.526315789473685
+      ],
+      [
+        "2026-12-24",
+        198.2899932861328,
+        194.47999572753906,
+        204.0,
+        192.27000427246094,
+        198.2899932861328,
+        237.04786728443383,
+        294343,
+        2328070.250092446,
+        17.94871794871795
       ]
     ]
   },
@@ -1060,5 +1072,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "EUROPRATIK.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

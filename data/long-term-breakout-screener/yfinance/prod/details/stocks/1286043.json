@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286043",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "KUSUMGAR",
     "companyName": "Kusumgar",
     "screenerCompanyLink": "https://www.screener.in/company/KUSUMGAR/consolidated/",
-    "marketCap": 5683.0,
-    "peRatio": 44.4,
-    "description": "Incorporated in 1990, Kusumgar Ltd is a manufacturer of woven, coated, and laminated synthetic fabrics known as engineered fabrics. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -161,7 +161,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         592.5499877929688,
         615.0,
         631.6500244140625,
@@ -221,7 +221,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         552.3499755859375,
         527.0,
         608.0,
@@ -301,6 +301,18 @@
         540.5499877929688,
         null,
         826396,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        540.25,
+        540.5499877929688,
+        547.1500244140625,
+        528.4500122070312,
+        540.25,
+        null,
+        336140,
         null,
         null
       ]
@@ -444,5 +456,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "KUSUMGAR.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

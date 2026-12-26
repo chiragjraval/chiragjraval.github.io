@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1284879",
+    "type": "stock",
+    "screenerCompanyId": "1284879",
+    "companyCode": "UTSSAV",
+    "companyName": "Utssav CZ Gold",
+    "screenerCompanyLink": "https://www.screener.in/company/UTSSAV/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        346.0,
+        346.0,
+        338.3999938964844,
+        338.3999938964844,
+        24400
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "UTSSAV-SM.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

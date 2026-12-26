@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1284824",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "Dropped 2 malformed or conflicting daily row(s)."
+      "Dropped 2 malformed or conflicting daily row(s).",
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -259,7 +260,7 @@
         null
       ],
       [
-        "2024-11-15",
+        "2024-11-14",
         108.25,
         118.0,
         124.9000015258789,
@@ -463,7 +464,7 @@
         61.111111111111114
       ],
       [
-        "2025-03-14",
+        "2025-03-13",
         124.94999694824219,
         118.0,
         132.0,
@@ -523,7 +524,7 @@
         85.71428571428571
       ],
       [
-        "2025-04-18",
+        "2025-04-17",
         145.0,
         150.0,
         155.0,
@@ -727,7 +728,7 @@
         11.29032258064516
       ],
       [
-        "2025-08-15",
+        "2025-08-14",
         129.8000030517578,
         130.5,
         130.5,
@@ -1015,7 +1016,7 @@
         96.36363636363636
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         268.3999938964844,
         284.0,
         287.79998779296875,
@@ -1024,7 +1025,7 @@
         209.8117368712602,
         30000,
         272487.6936545824,
-        90.17857142857143
+        89.28571428571429
       ],
       [
         "2026-02-06",
@@ -1123,7 +1124,7 @@
         67.1875
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         416.04998779296875,
         427.04998779296875,
         435.0,
@@ -1171,7 +1172,7 @@
         57.352941176470594
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         497.04998779296875,
         440.25,
         497.04998779296875,
@@ -1267,7 +1268,7 @@
         63.81578947368421
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         476.04998779296875,
         474.0,
         493.75,
@@ -1435,7 +1436,7 @@
         32.77777777777778
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         618.75,
         635.0,
         635.0,
@@ -1495,7 +1496,7 @@
         17.89473684210526
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         680.9000244140625,
         586.0,
         724.0,
@@ -1504,7 +1505,7 @@
         476.3798238618204,
         622250,
         242725.2949000407,
-        27.604166666666664
+        25.520833333333336
       ],
       [
         "2026-11-13",
@@ -1577,6 +1578,18 @@
         155250,
         215703.65538012405,
         37.25490196078431
+      ],
+      [
+        "2026-12-24",
+        661.5499877929688,
+        685.0,
+        686.0,
+        658.5,
+        661.5499877929688,
+        522.8450302904196,
+        58000,
+        209519.1983063937,
+        33.98058252427184
       ]
     ]
   },
@@ -1731,10 +1744,10 @@
       "peakDate": "2026-09-18",
       "peakPrice": 648.5,
       "status": "BROKEN",
-      "breakoutDate": "2026-11-06"
+      "breakoutDate": "2026-11-08"
     },
     {
-      "peakDate": "2026-11-06",
+      "peakDate": "2026-11-08",
       "peakPrice": 680.9000244140625,
       "status": "UNBROKEN",
       "breakoutDate": null
@@ -1752,9 +1765,9 @@
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 683.0999755859375,
-      "holdWeeks": 66,
-      "returnPct": 197.6470481855937,
+      "exitPrice": 661.5499877929688,
+      "holdWeeks": 67,
+      "returnPct": 188.25707529105392,
       "momentumScore": 90.27777777777777,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2023-09-30"
@@ -1770,9 +1783,9 @@
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 683.0999755859375,
-      "holdWeeks": 49,
-      "returnPct": 110.83332579812888,
+      "exitPrice": 661.5499877929688,
+      "holdWeeks": 50,
+      "returnPct": 104.18209499782986,
       "momentumScore": 98.11320754716981,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2025-09-30"
@@ -1788,9 +1801,9 @@
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 683.0999755859375,
-      "holdWeeks": 39,
-      "returnPct": 64.96014622496237,
+      "exitPrice": 661.5499877929688,
+      "holdWeeks": 40,
+      "returnPct": 59.7560922584474,
       "momentumScore": 65.07936507936508,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2025-09-30"
@@ -1806,9 +1819,9 @@
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 683.0999755859375,
-      "holdWeeks": 23,
-      "returnPct": 17.765708121995406,
+      "exitPrice": 661.5499877929688,
+      "holdWeeks": 24,
+      "returnPct": 14.050513182510226,
       "momentumScore": 60.75949367088607,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2026-03-31"
@@ -1824,28 +1837,28 @@
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 683.0999755859375,
-      "holdWeeks": 14,
-      "returnPct": 7.583268360219586,
+      "exitPrice": 661.5499877929688,
+      "holdWeeks": 15,
+      "returnPct": 4.1893023190090695,
       "momentumScore": 87.5,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2026-03-31"
     },
     {
-      "eventId": "stock:1284824:2026-09-18:2026-11-06",
+      "eventId": "stock:1284824:2026-09-18:2026-11-08",
       "peakDate": "2026-09-18",
       "peakPrice": 648.5,
-      "breakoutDate": "2026-11-06",
+      "breakoutDate": "2026-11-08",
       "entryPrice": 680.9000244140625,
       "weeksToBreak": 7,
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 683.0999755859375,
-      "holdWeeks": 6,
-      "returnPct": 0.3230945943595964,
-      "momentumScore": 27.604166666666664,
+      "exitPrice": 661.5499877929688,
+      "holdWeeks": 7,
+      "returnPct": -2.841832270125866,
+      "momentumScore": 25.520833333333336,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2026-09-30"
     }
@@ -1855,5 +1868,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "DPEL.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

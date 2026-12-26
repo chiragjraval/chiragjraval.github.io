@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1285614",
+    "type": "stock",
+    "screenerCompanyId": "1285614",
+    "companyCode": "ANONDITA",
+    "companyName": "Anondita Medi.",
+    "screenerCompanyLink": "https://www.screener.in/company/ANONDITA/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        932.0,
+        942.0,
+        866.0,
+        883.1500244140625,
+        28000
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "ANONDITA-SM.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

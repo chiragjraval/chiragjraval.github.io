@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:2082",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "526570",
     "companyName": "Midwest Energy",
     "screenerCompanyLink": "https://www.screener.in/company/526570/consolidated/",
-    "marketCap": 3254.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 1990, Midwest Gold Ltd processing and trading business of Granite, Marble and other natural stone [1]",
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 17 malformed or conflicting daily row(s)."
+      "Dropped 17 malformed or conflicting daily row(s).",
+      "Yahoo split 10:1 on 2026-09-25 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -55825,5 +55826,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "REMAGNET.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

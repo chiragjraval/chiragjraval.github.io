@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285819",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "ICICIAMC",
     "companyName": "ICICI AMC",
     "screenerCompanyLink": "https://www.screener.in/company/ICICIAMC/",
-    "marketCap": 146301.0,
-    "peRatio": 41.3,
-    "description": "Incorporated in 1993, ICICI Prudential AMC is an Asset Management Company operating across mutual funds, PMS, AIFs, and offshore advisory services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -101,7 +101,7 @@
         null
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         2972.60009765625,
         2830.0,
         3012.0,
@@ -209,7 +209,7 @@
         null
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         2844.300048828125,
         2818.0,
         2894.0,
@@ -257,7 +257,7 @@
         null
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         3290.199951171875,
         3329.89990234375,
         3349.0,
@@ -353,7 +353,7 @@
         null
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         3326.89990234375,
         3418.0,
         3486.0,
@@ -521,7 +521,7 @@
         50.0
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         3084.39990234375,
         3170.10009765625,
         3265.0,
@@ -581,7 +581,7 @@
         5.2631578947368425
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         2935.800048828125,
         2727.800048828125,
         2986.800048828125,
@@ -590,7 +590,7 @@
         null,
         1453187,
         null,
-        20.0
+        17.5
       ],
       [
         "2026-11-13",
@@ -602,7 +602,7 @@
         null,
         975470,
         null,
-        19.047619047619047
+        21.42857142857143
       ],
       [
         "2026-11-20",
@@ -663,6 +663,18 @@
         796126,
         2768173.4483744567,
         9.615384615384615
+      ],
+      [
+        "2026-12-24",
+        2960.0,
+        2895.10009765625,
+        2975.699951171875,
+        2875.89990234375,
+        2960.0,
+        3031.349860933273,
+        719929,
+        2687850.1366734975,
+        25.925925925925924
       ]
     ]
   },
@@ -768,5 +780,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ICICIAMC.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1286345",
+    "type": "stock",
+    "screenerCompanyId": "1286345",
+    "companyCode": "SVATANTRA",
+    "companyName": "Svatantra Micro",
+    "screenerCompanyLink": "https://www.screener.in/company/SVATANTRA/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
+      "BSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        112.05999755859375,
+        112.44999694824219,
+        113.88999938964844,
+        111.05999755859375,
+        112.05999755859375,
+        null,
+        18163952,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-09-30",
+        1794.21,
+        100.0,
+        43.24,
+        8.84,
+        1794.21,
+        775.816404,
+        158.608164,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        2774.91,
+        100.0,
+        60.0,
+        25.06,
+        2774.91,
+        1664.9459999999997,
+        695.392446,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "SVATANTRA.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1284789",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "AWFIS",
     "companyName": "AWFIS Space",
     "screenerCompanyLink": "https://www.screener.in/company/AWFIS/consolidated/",
-    "marketCap": 1717.0,
-    "peRatio": 17.2,
-    "description": "Incorporated in 2014, Awfis Space Solutions Ltd is a workspace solution provider in India [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
@@ -5137,5 +5137,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "AWFIS.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274064",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "Dropped 2 malformed or conflicting daily row(s)."
+      "Dropped 2 malformed or conflicting daily row(s).",
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -19097,5 +19098,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "PANACHE.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

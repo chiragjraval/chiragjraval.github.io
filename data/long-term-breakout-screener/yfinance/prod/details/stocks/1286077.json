@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286077",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "ARDEE",
     "companyName": "Ardee Industries",
     "screenerCompanyLink": "https://www.screener.in/company/ARDEE/",
-    "marketCap": 1127.0,
-    "peRatio": 15.2,
-    "description": "Incorporated in 1993, Ardee Industries Limited focusses on the sustainable recovery and recycling of end-of- life energy storage products and non-ferrous scrap. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -113,7 +113,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         48.810001373291016,
         51.459999084472656,
         52.95000076293945,
@@ -173,7 +173,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         45.86000061035156,
         43.029998779296875,
         48.59000015258789,
@@ -253,6 +253,18 @@
         37.84000015258789,
         null,
         2455544,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        35.7400016784668,
+        37.79999923706055,
+        37.959999084472656,
+        35.02000045776367,
+        35.7400016784668,
+        null,
+        3214361,
         null,
         null
       ]
@@ -389,5 +401,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ARDEE.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

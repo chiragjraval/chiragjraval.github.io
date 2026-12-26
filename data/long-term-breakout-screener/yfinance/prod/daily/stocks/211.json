@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:211",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": null,
     "peRatio": null,
     "description": null,
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Yahoo split 1.33333:1 on 2007-01-11 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -53847,5 +53849,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "APARINDS.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

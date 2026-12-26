@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274070",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "ZOTA",
     "companyName": "Zota Health Care",
     "screenerCompanyLink": "https://www.screener.in/company/ZOTA/consolidated/",
-    "marketCap": 4779.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Zota Health Care Limited is a renowned pharmaceutical company that manufactures, markets, and exports pharmaceutical, ayurvedic, nutraceutical, and over-the-counter (OTC) products across boundaries into the semi-regulated and regulated markets of Asian Countries markets of African Countries, Russian Countries & Latin America. [1]",
-    "dataQualityWarnings": []
+    "description": null,
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -19055,5 +19057,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ZOTA.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

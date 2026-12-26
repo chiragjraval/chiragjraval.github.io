@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:2845",
     "type": "stock",
@@ -13,7 +13,8 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Yahoo split 1.25:1 on 2024-09-19 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -42738,5 +42739,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "SAKSOFT.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

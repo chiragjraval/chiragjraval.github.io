@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285731",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "ANANTAM",
     "companyName": "Anantam Highways",
     "screenerCompanyLink": "https://www.screener.in/company/ANANTAM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 2299.0,
+    "peRatio": 7.4,
+    "description": "Anantam Highways Trust is an Indian infrastructure investment trust which proposes to invest in road infrastructure assets. The Trust is sponsored by Alpha Alternatives Fund Advisors LLP [1]",
+    "dataQualityWarnings": [
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -2383,5 +2385,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ANANTAM.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

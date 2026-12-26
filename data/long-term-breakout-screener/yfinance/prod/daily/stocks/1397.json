@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1397",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "IGARASHI",
     "companyName": "Igarashi Motors",
     "screenerCompanyLink": "https://www.screener.in/company/IGARASHI/",
-    "marketCap": 1060.0,
-    "peRatio": 58.1,
-    "description": "Incorporated in 1992, Igarashi Motors India manufactures DC motors and sub assemblies for automotive applications and BLDC motors for consumer products such as fans. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Yahoo split 1.12376:1 on 2018-09-27 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -53143,5 +53145,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "IGARASHI.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

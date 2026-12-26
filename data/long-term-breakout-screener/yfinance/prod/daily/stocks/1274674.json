@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274674",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "INDIAMART",
     "companyName": "Indiamart Inter.",
     "screenerCompanyLink": "https://www.screener.in/company/INDIAMART/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 8697.0,
+    "peRatio": 17.3,
+    "description": "IndiaMART, the first and largest B2B digital marketplace in the country, today stands out as a game-changer on the B2B landscape. It focuses on integrating the Small and Medium Businesses (SMEs) into the new paradigm with speed and ease, we are constantly pushing the frontiers of innovation to make the online marketplace more accessible, visible and engaging to them. [1]",
+    "dataQualityWarnings": [
+      "Yahoo split 2:1 on 2023-06-21 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -14823,5 +14825,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "INDIAMART.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

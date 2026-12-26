@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286263",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "TRIVENIPT",
     "companyName": "Triveni Power Transmission",
     "screenerCompanyLink": "https://www.screener.in/company/TRIVENIPT/consolidated/",
-    "marketCap": 5069.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 1976, Triveni Power Transmission Ltd delivers precision-engineered gearbox solutions. [1]",
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -65,7 +65,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         446.54998779296875,
         457.6000061035156,
         479.95001220703125,
@@ -145,6 +145,18 @@
         471.1000061035156,
         null,
         546318,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        483.8500061035156,
+        471.1000061035156,
+        511.95001220703125,
+        462.04998779296875,
+        483.8500061035156,
+        null,
+        281522,
         null,
         null
       ]
@@ -261,5 +273,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "TRIVENIPT.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

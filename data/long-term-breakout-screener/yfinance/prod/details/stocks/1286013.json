@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286013",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "VISL",
     "companyName": "Vedanta Iron & Steel",
     "screenerCompanyLink": "https://www.screener.in/company/VISL/consolidated/",
-    "marketCap": 8102.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Vedanta Iron & Steel Ltd is a mining and steel-producing company demerged from the Vedanta Group. It operates primarily across India and Africa, producing iron ore, wire rods, TMT bars, pig iron, ductile iron pipes, and metallurgical coke. [1]",
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -41,7 +41,7 @@
         null
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         30.8799991607666,
         26.84000015258789,
         30.8799991607666,
@@ -209,7 +209,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         31.170000076293945,
         32.939998626708984,
         34.4900016784668,
@@ -269,7 +269,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         26.809999465942383,
         25.690000534057617,
         28.450000762939453,
@@ -351,6 +351,18 @@
         53731178,
         null,
         null
+      ],
+      [
+        "2026-12-24",
+        20.719999313354492,
+        22.239999771118164,
+        22.3799991607666,
+        20.559999465942383,
+        20.719999313354492,
+        null,
+        44971851,
+        null,
+        0.0
       ]
     ]
   },
@@ -492,5 +504,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "VISL.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

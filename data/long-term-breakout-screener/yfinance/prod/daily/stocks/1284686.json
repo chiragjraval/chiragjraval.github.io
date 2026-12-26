@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1284686",
+    "type": "stock",
+    "screenerCompanyId": "1284686",
+    "companyCode": "NDRINVIT",
+    "companyName": "NDR INVIT Trust",
+    "screenerCompanyLink": "https://www.screener.in/company/NDRINVIT/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-23",
+        146.0,
+        146.0,
+        146.0,
+        146.0,
+        1225000
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "NDRINVIT-IV.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286190",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "ARMEE",
     "companyName": "Armee Infotech",
     "screenerCompanyLink": "https://www.screener.in/company/ARMEE/consolidated/",
-    "marketCap": 1123.0,
-    "peRatio": 25.1,
-    "description": "Incorporated in 2011, Armee Infotech Ltd provides information technology and renewable energy solutions. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -29,7 +29,7 @@
     ],
     "rows": [
       [
-        "2026-10-02",
+        "2026-10-01",
         273.3500061035156,
         375.0,
         375.0,
@@ -89,7 +89,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         281.75,
         283.29998779296875,
         287.8500061035156,
@@ -169,6 +169,18 @@
         349.29998779296875,
         null,
         3845481,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        353.95001220703125,
+        349.29998779296875,
+        358.6000061035156,
+        330.6000061035156,
+        353.95001220703125,
+        null,
+        2456410,
         null,
         null
       ]
@@ -305,5 +317,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ARMEE.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

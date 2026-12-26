@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286068",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "JNPR",
     "companyName": "Juniper Green",
     "screenerCompanyLink": "https://www.screener.in/company/JNPR/consolidated/",
-    "marketCap": 14367.0,
-    "peRatio": 181.0,
-    "description": "Incorporated in 2011, Juniper Green Energy Limited is one of India's leading renewable energy independent power producers (IPPs), engaged in developing, building, operating, and maintaining utility-scale renewable energy projects. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -125,7 +125,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         268.25,
         267.54998779296875,
         282.75,
@@ -185,7 +185,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         255.80999755859375,
         234.7100067138672,
         259.5,
@@ -265,6 +265,18 @@
         250.27000427246094,
         null,
         1491220,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        252.47000122070312,
+        248.0,
+        259.2799987792969,
+        245.1300048828125,
+        252.47000122070312,
+        null,
+        673551,
         null,
         null
       ]
@@ -408,5 +420,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "JNPR.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

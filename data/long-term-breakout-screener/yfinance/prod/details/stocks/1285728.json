@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285728",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "TATACAP",
     "companyName": "Tata Capital",
     "screenerCompanyLink": "https://www.screener.in/company/TATACAP/consolidated/",
-    "marketCap": 143052.0,
-    "peRatio": 23.8,
-    "description": "Tata Capital Limited (\"TCL\"), the flagship financial services company of the Tata Group, is a subsidiary of Tata Sons Private Limited and is carrying on business as a NBFC. It is engaged in providing/supplying a wide array of services/products in the financial services sector and operates across various areas of business: Commercial Finance, Consumer Loans, Wealth Services and distribution and marketing of Tata Cards. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -209,7 +209,7 @@
         null
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         342.1000061035156,
         351.5,
         353.8999938964844,
@@ -317,7 +317,7 @@
         null
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         308.54998779296875,
         313.6000061035156,
         317.79998779296875,
@@ -365,7 +365,7 @@
         100.0
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         333.1499938964844,
         337.95001220703125,
         341.54998779296875,
@@ -461,7 +461,7 @@
         100.0
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         363.6499938964844,
         367.54998779296875,
         373.0,
@@ -629,7 +629,7 @@
         34.78260869565217
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         319.29998779296875,
         338.3500061035156,
         338.45001220703125,
@@ -689,7 +689,7 @@
         23.214285714285715
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         358.04998779296875,
         318.54998779296875,
         359.20001220703125,
@@ -698,7 +698,7 @@
         335.7071972726252,
         10567044,
         15444682.197272446,
-        91.37931034482759
+        86.20689655172414
       ],
       [
         "2026-11-13",
@@ -771,6 +771,18 @@
         9918011,
         13506382.942222524,
         2.857142857142857
+      ],
+      [
+        "2026-12-24",
+        337.0,
+        342.8500061035156,
+        342.8500061035156,
+        330.1000061035156,
+        337.0,
+        337.2546194997379,
+        2357974,
+        13069190.434684386,
+        2.7777777777777777
       ]
     ]
   },
@@ -1009,7 +1021,7 @@
       "peakDate": "2026-04-17",
       "peakPrice": 337.8500061035156,
       "status": "BROKEN",
-      "breakoutDate": "2026-11-06"
+      "breakoutDate": "2026-11-08"
     },
     {
       "peakDate": "2026-06-19",
@@ -1024,7 +1036,7 @@
       "breakoutDate": null
     },
     {
-      "peakDate": "2026-11-06",
+      "peakDate": "2026-11-08",
       "peakPrice": 358.04998779296875,
       "status": "UNBROKEN",
       "breakoutDate": null
@@ -1032,20 +1044,20 @@
   ],
   "breakouts": [
     {
-      "eventId": "stock:1285728:2026-04-17:2026-11-06",
+      "eventId": "stock:1285728:2026-04-17:2026-11-08",
       "peakDate": "2026-04-17",
       "peakPrice": 337.8500061035156,
-      "breakoutDate": "2026-11-06",
+      "breakoutDate": "2026-11-08",
       "entryPrice": 358.04998779296875,
       "weeksToBreak": 29,
       "isLongTerm": false,
       "isAth": false,
-      "status": "OPEN",
+      "status": "CLOSED",
       "exitDate": "2026-12-24",
-      "exitPrice": 343.45001220703125,
-      "holdWeeks": 6,
-      "returnPct": -4.077636107721217,
-      "momentumScore": 91.37931034482759,
+      "exitPrice": 337.0,
+      "holdWeeks": 7,
+      "returnPct": -5.879063960516106,
+      "momentumScore": 86.20689655172414,
       "fundamentalsScore": 75.0,
       "fundamentalsQuarter": "2026-09-30"
     }
@@ -1055,5 +1067,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "TATACAP.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

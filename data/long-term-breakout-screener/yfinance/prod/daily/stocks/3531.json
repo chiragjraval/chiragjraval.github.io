@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:3531",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "UNICHEMLAB",
     "companyName": "Unichem Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/UNICHEMLAB/consolidated/",
-    "marketCap": 3629.0,
-    "peRatio": 30.5,
-    "description": "Unichem Laboratories Ltd is involved in pharmaceuticals in Generics, APIs and Contract Manufacturing (CMO) areas. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Yahoo split 1.5:1 on 1994-07-01 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -72617,5 +72618,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "UNICHEMLAB.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

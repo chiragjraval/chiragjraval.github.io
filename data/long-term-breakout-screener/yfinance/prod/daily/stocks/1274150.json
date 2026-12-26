@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274150",
     "type": "stock",
@@ -12,6 +12,7 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
@@ -18273,5 +18274,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "SBILIFE.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

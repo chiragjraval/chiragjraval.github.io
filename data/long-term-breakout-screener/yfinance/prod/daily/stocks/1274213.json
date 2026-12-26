@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274213",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "ICEMAKE",
     "companyName": "ICE Make Refrig.",
     "screenerCompanyLink": "https://www.screener.in/company/ICEMAKE/consolidated/",
-    "marketCap": 1220.0,
-    "peRatio": 96.3,
-    "description": "Incorporated in 1993, ICE Make Refrigeration Ltd provides customized cooling solutions across a wide range of industries [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -17887,5 +17889,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ICEMAKE.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

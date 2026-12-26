@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1286345",
+    "type": "stock",
+    "screenerCompanyId": "1286345",
+    "companyCode": "SVATANTRA",
+    "companyName": "Svatantra Micro",
+    "screenerCompanyLink": "https://www.screener.in/company/SVATANTRA/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
+      "BSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        112.44999694824219,
+        113.88999938964844,
+        111.05999755859375,
+        112.05999755859375,
+        18163952
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "SVATANTRA.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

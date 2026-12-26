@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286155",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "RENTOMOJO",
     "companyName": "Rentomojo",
     "screenerCompanyLink": "https://www.screener.in/company/RENTOMOJO/",
-    "marketCap": 6573.0,
-    "peRatio": 84.4,
-    "description": "Incorporated in April 2012, Rentomojo Ltd is a D2C online rental and subscription platform for furniture and appliances in India [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -53,7 +53,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         524.5999755859375,
         506.8999938964844,
         532.4000244140625,
@@ -113,7 +113,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         579.3499755859375,
         538.0,
         618.75,
@@ -193,6 +193,18 @@
         615.0999755859375,
         null,
         5916061,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        631.3499755859375,
+        615.0999755859375,
+        637.9000244140625,
+        578.4500122070312,
+        631.3499755859375,
+        null,
+        3268254,
         null,
         null
       ]
@@ -329,5 +341,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "RENTOMOJO.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

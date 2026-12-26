@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1284518",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "VINYAS",
     "companyName": "Vinyas Innovativ",
     "screenerCompanyLink": "https://www.screener.in/company/VINYAS/",
-    "marketCap": 1943.0,
-    "peRatio": 55.0,
-    "description": "Incorporated in 2001, Vinyas Innovative Technologies Limited provides design, engineering, and electronics manufacturing services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -6361,5 +6362,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "VINYAS.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

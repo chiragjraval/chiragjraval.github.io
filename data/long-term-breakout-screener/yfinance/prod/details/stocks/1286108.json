@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286108",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "SHANKESH",
     "companyName": "Shankesh Jewellers",
     "screenerCompanyLink": "https://www.screener.in/company/SHANKESH/",
-    "marketCap": 1010.0,
-    "peRatio": 9.2,
-    "description": "Incorporated in 2005, Shankesh Jewellers Limited is engaged in the business of manufacturing and providing customised handcrafted gold jewellery. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -89,7 +89,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         87.93000030517578,
         91.3499984741211,
         94.55000305175781,
@@ -149,7 +149,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         91.55999755859375,
         88.87999725341797,
         96.25,
@@ -229,6 +229,18 @@
         70.51000213623047,
         null,
         2148391,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        68.69999694824219,
+        70.20999908447266,
+        71.0,
+        64.45999908447266,
+        68.69999694824219,
+        null,
+        2466862,
         null,
         null
       ]
@@ -345,5 +357,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "SHANKESH.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

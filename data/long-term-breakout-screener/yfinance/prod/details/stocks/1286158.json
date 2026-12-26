@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286158",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "MPIMANIPAL",
     "companyName": "Manipal Payment",
     "screenerCompanyLink": "https://www.screener.in/company/MPIMANIPAL/consolidated/",
-    "marketCap": 6479.0,
-    "peRatio": 25.3,
-    "description": "Incorporated in 2008, Manipal Payment & Identity Solutions Limited provides the payment solutions, identification solutions, secure solutions, and smart tagging and Internet of Things (IoT) solutions to banks, fintechs, & NBFC's. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -53,7 +53,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         401.3999938964844,
         357.0,
         458.0,
@@ -113,7 +113,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         312.79998779296875,
         299.5,
         337.0,
@@ -193,6 +193,18 @@
         299.3500061035156,
         null,
         2474637,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        279.5,
+        298.8500061035156,
+        302.70001220703125,
+        278.0,
+        279.5,
+        null,
+        1097155,
         null,
         null
       ]
@@ -329,5 +341,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "MPIMANIPAL.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

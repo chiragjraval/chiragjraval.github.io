@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1284848",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "PRIZOR",
     "companyName": "Prizor Viztech",
     "screenerCompanyLink": "https://www.screener.in/company/PRIZOR/",
-    "marketCap": 1872.0,
-    "peRatio": 62.0,
-    "description": "Incorporated in 2017, Prizor Viztech Ltd is a supplier of security and surveillance solutions with a wide range of CCTV cameras [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -4847,5 +4849,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "PRIZOR.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

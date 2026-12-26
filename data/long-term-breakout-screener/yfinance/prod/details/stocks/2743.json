@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:2743",
     "type": "stock",
@@ -8,11 +8,551 @@
     "companyCode": "RESPONIND",
     "companyName": "Responsive Ind",
     "screenerCompanyLink": "https://www.screener.in/company/RESPONIND/consolidated/",
-    "marketCap": 3476.0,
-    "peRatio": 63.2,
-    "description": "Responsive Industries Limited, incorporated in 1982 is a leading India-based manufacturer of polyvinyl chloride (PVC)-based products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 3 malformed or conflicting daily row(s)."
+      "Dropped 3 malformed or conflicting daily row(s).",
+      "Ignored invalid Yahoo adjusted close on 2004-08-20.",
+      "Ignored invalid Yahoo adjusted close on 2004-08-23.",
+      "Ignored invalid Yahoo adjusted close on 2004-08-24.",
+      "Ignored invalid Yahoo adjusted close on 2004-08-25.",
+      "Ignored invalid Yahoo adjusted close on 2004-08-26.",
+      "Ignored invalid Yahoo adjusted close on 2004-08-27.",
+      "Ignored invalid Yahoo adjusted close on 2004-08-30.",
+      "Ignored invalid Yahoo adjusted close on 2004-08-31.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-01.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-02.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-03.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-06.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-07.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-08.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-09.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-10.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-13.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-14.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-15.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-16.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-17.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-20.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-21.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-22.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-23.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-24.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-27.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-28.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-29.",
+      "Ignored invalid Yahoo adjusted close on 2004-09-30.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-01.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-04.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-05.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-06.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-07.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-08.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-11.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-12.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-13.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-14.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-15.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-18.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-19.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-20.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-21.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-22.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-25.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-26.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-27.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-28.",
+      "Ignored invalid Yahoo adjusted close on 2004-10-29.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-01.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-02.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-03.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-04.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-05.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-08.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-09.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-10.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-11.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-12.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-15.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-16.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-17.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-18.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-19.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-22.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-23.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-24.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-25.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-26.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-29.",
+      "Ignored invalid Yahoo adjusted close on 2004-11-30.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-01.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-02.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-03.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-06.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-07.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-08.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-09.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-10.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-13.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-14.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-15.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-16.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-17.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-20.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-21.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-22.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-23.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-24.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-27.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-28.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-29.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-30.",
+      "Ignored invalid Yahoo adjusted close on 2004-12-31.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-03.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-04.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-05.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-06.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-07.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-10.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-11.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-12.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-13.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-14.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-17.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-18.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-19.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-20.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-24.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-25.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-27.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-28.",
+      "Ignored invalid Yahoo adjusted close on 2005-01-31.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-01.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-02.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-03.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-04.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-07.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-08.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-09.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-10.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-11.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-14.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-15.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-16.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-17.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-18.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-21.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-22.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-23.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-24.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-25.",
+      "Ignored invalid Yahoo adjusted close on 2005-02-28.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-01.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-02.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-03.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-04.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-07.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-08.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-09.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-10.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-11.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-14.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-15.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-16.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-17.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-18.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-21.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-22.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-23.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-24.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-28.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-29.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-30.",
+      "Ignored invalid Yahoo adjusted close on 2005-03-31.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-01.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-04.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-05.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-06.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-07.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-08.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-11.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-12.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-13.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-15.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-18.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-19.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-20.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-21.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-22.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-25.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-26.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-27.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-28.",
+      "Ignored invalid Yahoo adjusted close on 2005-04-29.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-02.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-03.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-04.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-05.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-06.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-09.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-10.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-11.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-12.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-13.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-16.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-17.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-18.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-19.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-20.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-23.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-24.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-25.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-26.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-27.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-30.",
+      "Ignored invalid Yahoo adjusted close on 2005-05-31.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-01.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-02.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-03.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-06.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-07.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-08.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-09.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-10.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-13.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-14.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-15.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-16.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-17.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-20.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-21.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-22.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-23.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-24.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-27.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-28.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-29.",
+      "Ignored invalid Yahoo adjusted close on 2005-06-30.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-01.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-04.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-05.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-06.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-07.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-08.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-11.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-12.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-13.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-14.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-15.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-18.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-19.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-20.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-21.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-22.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-25.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-26.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-27.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-28.",
+      "Ignored invalid Yahoo adjusted close on 2005-07-29.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-01.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-02.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-03.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-04.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-05.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-08.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-09.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-10.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-11.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-12.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-16.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-17.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-18.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-19.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-22.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-23.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-24.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-25.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-26.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-29.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-30.",
+      "Ignored invalid Yahoo adjusted close on 2005-08-31.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-01.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-02.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-05.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-06.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-08.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-09.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-12.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-13.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-14.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-15.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-16.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-19.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-20.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-21.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-22.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-23.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-26.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-27.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-28.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-29.",
+      "Ignored invalid Yahoo adjusted close on 2005-09-30.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-03.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-04.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-05.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-06.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-07.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-10.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-11.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-13.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-14.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-17.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-18.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-19.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-20.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-21.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-24.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-25.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-26.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-27.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-28.",
+      "Ignored invalid Yahoo adjusted close on 2005-10-31.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-02.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-04.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-07.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-08.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-09.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-10.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-11.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-14.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-16.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-17.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-18.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-21.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-22.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-23.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-24.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-25.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-28.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-29.",
+      "Ignored invalid Yahoo adjusted close on 2005-11-30.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-01.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-02.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-05.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-06.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-07.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-08.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-09.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-12.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-13.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-14.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-15.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-16.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-19.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-20.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-21.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-22.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-23.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-26.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-27.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-28.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-29.",
+      "Ignored invalid Yahoo adjusted close on 2005-12-30.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-02.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-03.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-04.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-05.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-06.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-09.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-10.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-12.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-13.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-16.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-17.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-18.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-19.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-20.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-23.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-24.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-25.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-27.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-30.",
+      "Ignored invalid Yahoo adjusted close on 2006-01-31.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-01.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-02.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-03.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-06.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-07.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-08.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-10.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-13.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-14.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-15.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-16.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-17.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-20.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-21.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-22.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-23.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-24.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-27.",
+      "Ignored invalid Yahoo adjusted close on 2006-02-28.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-01.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-02.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-03.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-06.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-07.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-08.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-09.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-10.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-13.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-14.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-16.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-17.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-20.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-21.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-22.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-23.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-24.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-27.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-28.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-29.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-30.",
+      "Ignored invalid Yahoo adjusted close on 2006-03-31.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-03.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-04.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-05.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-07.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-10.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-12.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-13.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-17.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-18.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-19.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-20.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-21.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-24.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-25.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-26.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-27.",
+      "Ignored invalid Yahoo adjusted close on 2006-04-28.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-02.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-03.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-04.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-05.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-08.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-09.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-10.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-11.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-12.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-15.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-16.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-17.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-18.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-19.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-22.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-23.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-24.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-25.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-26.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-29.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-30.",
+      "Ignored invalid Yahoo adjusted close on 2006-05-31.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-01.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-02.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-05.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-06.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-07.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-08.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-09.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-12.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-13.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-14.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-15.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-16.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-19.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-20.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-21.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-22.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-23.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-26.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-27.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-28.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-29.",
+      "Ignored invalid Yahoo adjusted close on 2006-06-30.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-03.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-04.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-05.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-06.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-07.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-10.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-11.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-12.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-13.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-14.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-17.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-18.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-19.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-20.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-21.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-24.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-25.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-26.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-27.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-28.",
+      "Ignored invalid Yahoo adjusted close on 2006-07-31.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-01.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-02.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-03.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-04.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-07.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-08.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-09.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-10.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-11.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-14.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-16.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-17.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-18.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-21.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-22.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-23.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-24.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-25.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-28.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-29.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-30.",
+      "Ignored invalid Yahoo adjusted close on 2006-08-31.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-01.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-04.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-05.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-06.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-07.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-08.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-11.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-12.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-13.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-14.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-15.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-18.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-19.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-20.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-21.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-22.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-25.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-26.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-27.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-28.",
+      "Ignored invalid Yahoo adjusted close on 2006-09-29.",
+      "Ignored invalid Yahoo adjusted close on 2006-10-03.",
+      "Ignored invalid Yahoo adjusted close on 2006-10-04.",
+      "Ignored invalid Yahoo adjusted close on 2006-10-05.",
+      "Ignored invalid Yahoo adjusted close on 2006-10-06.",
+      "Ignored invalid Yahoo adjusted close on 2006-10-09.",
+      "Ignored invalid Yahoo adjusted close on 2006-10-10.",
+      "Ignored invalid Yahoo adjusted close on 2006-10-11.",
+      "Ignored invalid Yahoo adjusted close on 2006-10-12."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -1387,7 +1927,7 @@
         null
       ],
       [
-        "2006-10-20",
+        "2006-10-21",
         0.04125000163912773,
         0.04125000163912773,
         0.04125000163912773,
@@ -1555,7 +2095,7 @@
         45.5
       ],
       [
-        "2007-01-26",
+        "2007-01-25",
         0.16474999487400055,
         0.16474999487400055,
         0.16474999487400055,
@@ -1591,7 +2131,7 @@
         94.1747572815534
       ],
       [
-        "2007-02-16",
+        "2007-02-15",
         0.16474999487400055,
         0.16474999487400055,
         0.16474999487400055,
@@ -1675,7 +2215,7 @@
         79.31818181818181
       ],
       [
-        "2007-04-06",
+        "2007-04-05",
         0.17000000178813934,
         0.17000000178813934,
         0.17000000178813934,
@@ -2119,7 +2659,7 @@
         32.31292517006803
       ],
       [
-        "2007-12-21",
+        "2007-12-20",
         5.804999828338623,
         5.269999980926514,
         5.804999828338623,
@@ -2275,7 +2815,7 @@
         81.96572580645162
       ],
       [
-        "2008-03-21",
+        "2008-03-19",
         24.920000076293945,
         23.735000610351562,
         24.920000076293945,
@@ -2323,7 +2863,7 @@
         89.06134515890614
       ],
       [
-        "2008-04-18",
+        "2008-04-17",
         27.469999313354492,
         27.469999313354492,
         27.469999313354492,
@@ -2527,7 +3067,7 @@
         26.945350462623978
       ],
       [
-        "2008-08-15",
+        "2008-08-14",
         42.23500061035156,
         42.23500061035156,
         42.23500061035156,
@@ -2923,7 +3463,7 @@
         9.543184015468901
       ],
       [
-        "2009-04-03",
+        "2009-04-02",
         48.380001068115234,
         48.380001068115234,
         48.380001068115234,
@@ -2935,7 +3475,7 @@
         9.497117869210893
       ],
       [
-        "2009-04-10",
+        "2009-04-09",
         48.380001068115234,
         48.380001068115234,
         48.380001068115234,
@@ -2971,7 +3511,7 @@
         8.944954128440367
       ],
       [
-        "2009-05-01",
+        "2009-04-29",
         48.380001068115234,
         48.380001068115234,
         48.380001068115234,
@@ -3235,7 +3775,7 @@
         33.37147887323944
       ],
       [
-        "2009-10-02",
+        "2009-10-01",
         69.0,
         72.26499938964844,
         72.26499938964844,
@@ -3259,7 +3799,7 @@
         34.15977961432507
       ],
       [
-        "2009-10-16",
+        "2009-10-17",
         73.69499969482422,
         67.5,
         73.69499969482422,
@@ -3268,7 +3808,7 @@
         47.66445436058621,
         3500,
         4024.4704615885375,
-        35.09720448417767
+        34.75237689797077
       ],
       [
         "2009-10-23",
@@ -3379,7 +3919,7 @@
         37.950937950937956
       ],
       [
-        "2009-12-25",
+        "2009-12-24",
         79.0,
         79.0,
         79.0,
@@ -3391,7 +3931,7 @@
         37.77253601938034
       ],
       [
-        "2010-01-01",
+        "2009-12-31",
         78.0999984741211,
         79.0,
         79.0,
@@ -3451,7 +3991,7 @@
         48.73304263565891
       ],
       [
-        "2010-02-05",
+        "2010-02-06",
         86.0,
         85.9000015258789,
         87.72000122070312,
@@ -3463,7 +4003,7 @@
         50.13429578646971
       ],
       [
-        "2010-02-12",
+        "2010-02-11",
         86.0,
         86.0,
         86.0,
@@ -3484,7 +4024,7 @@
         65.13831838767003,
         1200000,
         296511.5033286795,
-        49.668570622664134
+        49.97531908892179
       ],
       [
         "2010-02-26",
@@ -3547,7 +4087,7 @@
         27.4906015037594
       ],
       [
-        "2010-04-02",
+        "2010-04-01",
         86.0,
         86.0,
         86.0,
@@ -3823,7 +4363,7 @@
         23.16708636026015
       ],
       [
-        "2010-09-10",
+        "2010-09-09",
         92.76499938964844,
         92.0,
         93.80000305175781,
@@ -3856,7 +4396,7 @@
         81.54488638669693,
         1323560,
         672614.5681947403,
-        24.599279762745375
+        24.85701172150826
       ],
       [
         "2010-10-01",
@@ -3868,7 +4408,7 @@
         82.09175350344489,
         919980,
         682315.1733635741,
-        24.84291590093638
+        25.099326157346635
       ],
       [
         "2010-10-08",
@@ -3880,7 +4420,7 @@
         82.62933191710422,
         619582,
         679855.0489179437,
-        24.404761904761905
+        24.65986394557823
       ],
       [
         "2010-10-15",
@@ -3892,7 +4432,7 @@
         83.18308360662955,
         356500,
         667174.4587642989,
-        25.070979953540395
+        25.32478706013938
       ],
       [
         "2010-10-22",
@@ -3976,7 +4516,7 @@
         85.45746934076985,
         249500,
         590751.6730822079,
-        26.77736657576938
+        27.02246461498507
       ],
       [
         "2010-12-10",
@@ -3991,7 +4531,7 @@
         28.137325927714723
       ],
       [
-        "2010-12-17",
+        "2010-12-16",
         92.80000305175781,
         94.0,
         94.69999694824219,
@@ -4207,7 +4747,7 @@
         26.355419582861852
       ],
       [
-        "2011-04-22",
+        "2011-04-21",
         94.8499984741211,
         96.0,
         97.0,
@@ -4651,7 +5191,7 @@
         42.21314997851311
       ],
       [
-        "2012-01-06",
+        "2012-01-07",
         100.5999984741211,
         100.5,
         101.9000015258789,
@@ -4660,7 +5200,7 @@
         99.34730285362294,
         30076,
         127152.80464675133,
-        36.41127439994023
+        35.453419993809966
       ],
       [
         "2012-01-13",
@@ -4747,7 +5287,7 @@
         5.607209852377457
       ],
       [
-        "2012-03-02",
+        "2012-03-03",
         111.8499984741211,
         96.0,
         125.0,
@@ -4756,7 +5296,7 @@
         101.46810609821418,
         98878,
         111393.24053851912,
-        17.355124945554735
+        19.21386100503429
       ],
       [
         "2012-03-09",
@@ -4807,7 +5347,7 @@
         5.14548344737024
       ],
       [
-        "2012-04-06",
+        "2012-04-04",
         89.80000305175781,
         89.94999694824219,
         97.0,
@@ -4843,7 +5383,7 @@
         9.376695342168489
       ],
       [
-        "2012-04-27",
+        "2012-04-28",
         93.5,
         97.0,
         99.9000015258789,
@@ -4852,7 +5392,7 @@
         98.75469063833715,
         18915,
         89514.33662663384,
-        6.920818291215403
+        8.003850782190133
       ],
       [
         "2012-05-04",
@@ -4864,7 +5404,7 @@
         98.47803598382363,
         7265,
         86288.87244519722,
-        10.041328639216285
+        9.861472524108372
       ],
       [
         "2012-05-11",
@@ -4876,7 +5416,7 @@
         98.104387394193,
         27948,
         84000.99509440518,
-        9.69548311038856
+        9.51627164085451
       ],
       [
         "2012-05-18",
@@ -4900,7 +5440,7 @@
         97.44238144308243,
         11277,
         78662.18732090229,
-        8.378482427065043
+        8.200546484004544
       ],
       [
         "2012-06-01",
@@ -4912,7 +5452,7 @@
         96.91326832563772,
         8904,
         75926.57213184731,
-        7.252706233669279
+        7.075401269130273
       ],
       [
         "2012-06-08",
@@ -4924,7 +5464,7 @@
         96.58529713842674,
         6631,
         73209.09871491212,
-        7.839236526529589
+        7.662558081299908
       ],
       [
         "2012-06-15",
@@ -5044,7 +5584,7 @@
         95.07830852250393,
         4493,
         53497.70946831156,
-        9.51179700252263
+        9.341148538358807
       ],
       [
         "2012-08-24",
@@ -5056,7 +5596,7 @@
         94.94974752365114,
         2267,
         51488.6620381817,
-        14.41326530612245
+        14.243197278911564
       ],
       [
         "2012-08-31",
@@ -5068,10 +5608,10 @@
         94.88897317079733,
         12263,
         49950.40078178242,
-        9.578211929098202
+        9.408720403674472
       ],
       [
-        "2012-09-07",
+        "2012-09-08",
         93.0,
         93.94999694824219,
         96.0,
@@ -5080,7 +5620,7 @@
         94.81489579155037,
         83308,
         51258.541927594866,
-        40.53282343256963
+        38.674715324461516
       ],
       [
         "2012-09-14",
@@ -5140,7 +5680,7 @@
         94.19467530695381,
         8377,
         61693.26281181172,
-        10.820656291892522
+        10.65454333508189
       ],
       [
         "2012-10-19",
@@ -5152,7 +5692,7 @@
         94.03017823609288,
         720948,
         87546.38976036813,
-        11.369205298013245
+        11.203642384105962
       ],
       [
         "2012-10-26",
@@ -5176,7 +5716,7 @@
         93.9669964587541,
         12600,
         86578.227533504,
-        25.4958758837392
+        25.33140219952867
       ],
       [
         "2012-11-09",
@@ -5188,7 +5728,7 @@
         94.01731032311669,
         10861,
         83608.92449297445,
-        31.08733677744783
+        30.92340235121832
       ],
       [
         "2012-11-16",
@@ -5200,7 +5740,7 @@
         94.00290605655834,
         19228,
         81084.18235599506,
-        26.388079984469037
+        26.224681291658577
       ],
       [
         "2012-11-23",
@@ -5236,7 +5776,7 @@
         93.93667450604005,
         8243,
         72987.54019193571,
-        33.16118413205792
+        32.99937183432329
       ],
       [
         "2012-12-14",
@@ -5272,7 +5812,7 @@
         93.68822783638579,
         39684,
         67106.88540637496,
-        29.63961851156973
+        29.47936210131332
       ],
       [
         "2013-01-04",
@@ -5332,7 +5872,7 @@
         93.90028404812693,
         327474,
         113513.65997234863,
-        30.243624339629815
+        30.085895633005208
       ],
       [
         "2013-02-08",
@@ -5356,7 +5896,7 @@
         93.95427989217715,
         134018,
         114983.94601830414,
-        24.723919923622233
+        24.567180111710005
       ],
       [
         "2013-02-22",
@@ -5404,7 +5944,7 @@
         94.07677156856063,
         140318,
         118309.29981980813,
-        18.307435488259564
+        18.152636726649654
       ],
       [
         "2013-03-22",
@@ -5419,7 +5959,7 @@
         21.60420689251653
       ],
       [
-        "2013-03-29",
+        "2013-03-28",
         90.6500015258789,
         90.0,
         95.0,
@@ -5455,7 +5995,7 @@
         19.078971037956467
       ],
       [
-        "2013-04-19",
+        "2013-04-18",
         91.75,
         88.0,
         94.19999694824219,
@@ -5476,7 +6016,7 @@
         93.0211597139905,
         116851,
         115411.13311643069,
-        17.183217898251034
+        17.031242214360454
       ],
       [
         "2013-05-03",
@@ -5488,10 +6028,10 @@
         92.94385945272647,
         102911,
         114920.93181774714,
-        17.940385160011328
+        17.788870008496176
       ],
       [
-        "2013-05-10",
+        "2013-05-11",
         91.0,
         87.05000305175781,
         98.9000015258789,
@@ -5500,7 +6040,7 @@
         92.86762967026661,
         132991,
         115629.56194254138,
-        17.0187818224072
+        15.508207804280312
       ],
       [
         "2013-05-17",
@@ -5512,7 +6052,7 @@
         92.74536968319732,
         125342,
         116010.44186636328,
-        14.041748388904455
+        13.8911459792659
       ],
       [
         "2013-05-24",
@@ -5647,7 +6187,7 @@
         20.537738905085842
       ],
       [
-        "2013-08-09",
+        "2013-08-08",
         89.25,
         88.0,
         92.0,
@@ -5728,7 +6268,7 @@
         90.56494082134934,
         132649,
         118019.44676085898,
-        19.78125
+        19.638392857142858
       ],
       [
         "2013-09-27",
@@ -5752,7 +6292,7 @@
         90.3847839576328,
         97753,
         117830.11213872451,
-        20.376262626262626
+        20.23421717171717
       ],
       [
         "2013-10-11",
@@ -5791,7 +6331,7 @@
         24.92429188819451
       ],
       [
-        "2013-11-01",
+        "2013-11-03",
         87.69999694824219,
         88.0,
         91.0,
@@ -5800,7 +6340,7 @@
         89.89677719842504,
         102315,
         115436.16996737145,
-        20.289065980299956
+        18.60367272187299
       ],
       [
         "2013-11-08",
@@ -5815,7 +6355,7 @@
         25.477267830209005
       ],
       [
-        "2013-11-15",
+        "2013-11-14",
         89.0999984741211,
         89.0,
         95.0,
@@ -5932,7 +6472,7 @@
         91.21236603646597,
         121767,
         110551.80711162915,
-        51.94251560165246
+        52.078755383668806
       ],
       [
         "2014-01-24",
@@ -5992,7 +6532,7 @@
         91.81330106241134,
         109116,
         110424.00783299602,
-        36.83367650423244
+        36.6992679020819
       ],
       [
         "2014-02-28",
@@ -6031,7 +6571,7 @@
         37.85764622973925
       ],
       [
-        "2014-03-21",
+        "2014-03-22",
         94.0999984741211,
         94.25,
         94.4000015258789,
@@ -6040,7 +6580,7 @@
         92.26014978687846,
         87946,
         109327.3764956375,
-        38.75179549331179
+        41.01243379118413
       ],
       [
         "2014-03-28",
@@ -6064,7 +6604,7 @@
         92.37463268976862,
         123508,
         110435.14377778763,
-        28.423591658885776
+        28.55586679116091
       ],
       [
         "2014-04-11",
@@ -6079,7 +6619,7 @@
         28.207574827279114
       ],
       [
-        "2014-04-18",
+        "2014-04-17",
         90.44999694824219,
         90.5999984741211,
         90.94999694824219,
@@ -6112,7 +6652,7 @@
         92.18421139128839,
         44703,
         103241.99872189075,
-        35.07907940663176
+        34.81729930191972
       ],
       [
         "2014-05-09",
@@ -6124,7 +6664,7 @@
         92.24757577013033,
         51235,
         101202.50857593425,
-        31.727037340614366
+        31.5964890377423
       ],
       [
         "2014-05-16",
@@ -6160,7 +6700,7 @@
         92.63803545981607,
         141856,
         100676.0666218128,
-        38.747163105382604
+        38.61762942662613
       ],
       [
         "2014-06-06",
@@ -6172,7 +6712,7 @@
         92.94634779472524,
         210669,
         104989.51498958486,
-        32.98089986414129
+        32.851700897733025
       ],
       [
         "2014-06-13",
@@ -6196,7 +6736,7 @@
         93.03770897694416,
         627555,
         136724.4534755837,
-        26.267003795336855
+        26.138469090966677
       ],
       [
         "2014-06-27",
@@ -6283,7 +6823,7 @@
         3.7147793726741094
       ],
       [
-        "2014-08-15",
+        "2014-08-14",
         74.44999694824219,
         70.0,
         79.75,
@@ -6307,7 +6847,7 @@
         5.207995623277679
       ],
       [
-        "2014-08-29",
+        "2014-08-28",
         83.8499984741211,
         77.4000015258789,
         87.19999694824219,
@@ -6367,7 +6907,7 @@
         10.678395070900383
       ],
       [
-        "2014-10-03",
+        "2014-10-01",
         92.25,
         86.5,
         95.94999694824219,
@@ -6403,7 +6943,7 @@
         9.564860426929393
       ],
       [
-        "2014-10-24",
+        "2014-10-23",
         87.1500015258789,
         86.9000015258789,
         91.9000015258789,
@@ -6424,7 +6964,7 @@
         87.6155565441952,
         245934,
         116810.3047639305,
-        31.70871115244517
+        31.586162132837327
       ],
       [
         "2014-11-07",
@@ -6448,7 +6988,7 @@
         88.4742604406172,
         198267,
         120517.2424983457,
-        48.94997119262531
+        48.828019973113115
       ],
       [
         "2014-11-21",
@@ -6496,7 +7036,7 @@
         88.97608492963907,
         12350,
         109403.6773236606,
-        14.92253547705314
+        14.801762530193237
       ],
       [
         "2014-12-19",
@@ -6508,7 +7048,7 @@
         88.93976799325156,
         8016,
         105427.6899776347,
-        13.72531059912163
+        13.60482867141079
       ],
       [
         "2014-12-26",
@@ -6520,7 +7060,7 @@
         88.89703193367782,
         2713,
         101399.66291968824,
-        44.83734286141873
+        44.71715055372643
       ],
       [
         "2015-01-02",
@@ -6619,7 +7159,7 @@
         69.15934721318587
       ],
       [
-        "2015-02-27",
+        "2015-02-28",
         106.5,
         117.5999984741211,
         119.80000305175781,
@@ -6628,10 +7168,10 @@
         91.65774745391738,
         111692,
         96591.50988147898,
-        62.210774940951524
+        61.975480823304466
       ],
       [
-        "2015-03-06",
+        "2015-03-05",
         117.80000305175781,
         110.0,
         125.0999984741211,
@@ -6679,7 +7219,7 @@
         64.91664565668361
       ],
       [
-        "2015-04-03",
+        "2015-04-01",
         119.5,
         129.89999389648438,
         129.89999389648438,
@@ -6727,7 +7267,7 @@
         65.60196239610653
       ],
       [
-        "2015-05-01",
+        "2015-04-30",
         120.69999694824219,
         115.0,
         134.60000610351562,
@@ -6952,7 +7492,7 @@
         109.49599853631192,
         6842,
         61384.34969284765,
-        7.150844730490748
+        7.040225261464199
       ],
       [
         "2015-09-11",
@@ -6979,7 +7519,7 @@
         3.6343612334801763
       ],
       [
-        "2015-09-25",
+        "2015-09-24",
         87.5,
         89.80000305175781,
         94.5,
@@ -6991,7 +7531,7 @@
         6.630963972736124
       ],
       [
-        "2015-10-02",
+        "2015-10-01",
         81.94999694824219,
         90.0,
         90.0,
@@ -7135,7 +7675,7 @@
         3.4589073544181463
       ],
       [
-        "2015-12-25",
+        "2015-12-24",
         92.19999694824219,
         102.0,
         102.0,
@@ -7156,7 +7696,7 @@
         98.04534172318469,
         44479,
         37032.46752775785,
-        14.202795546079129
+        14.096185737976782
       ],
       [
         "2016-01-08",
@@ -7180,7 +7720,7 @@
         98.39940979123986,
         3825,
         34816.094784370085,
-        21.45194571621536
+        21.345788603688817
       ],
       [
         "2016-01-22",
@@ -7192,7 +7732,7 @@
         97.89747209252933,
         749,
         33480.13028302224,
-        11.288284269997026
+        11.182352066607196
       ],
       [
         "2016-01-29",
@@ -7228,7 +7768,7 @@
         98.0980565131455,
         2413,
         30328.812384884273,
-        22.088729677597133
+        21.983466519702397
       ],
       [
         "2016-02-19",
@@ -7276,7 +7816,7 @@
         97.15244446298935,
         12241,
         27163.523888084525,
-        51.61406454087263
+        51.71844867448432
       ],
       [
         "2016-03-18",
@@ -7291,7 +7831,7 @@
         34.26650807381776
       ],
       [
-        "2016-03-25",
+        "2016-03-23",
         81.75,
         83.05000305175781,
         85.55000305175781,
@@ -7327,7 +7867,7 @@
         37.68614831998803
       ],
       [
-        "2016-04-15",
+        "2016-04-13",
         78.80000305175781,
         80.5,
         89.0,
@@ -7336,7 +7876,7 @@
         94.15858761977584,
         24174,
         23646.379462650188,
-        26.156243787452784
+        26.05293800232882
       ],
       [
         "2016-04-22",
@@ -7612,7 +8152,7 @@
         85.27429971673244,
         759,
         53500.137116445345,
-        20.90713482321874
+        20.80851549383018
       ],
       [
         "2016-09-30",
@@ -7660,10 +8200,10 @@
         83.59297347210804,
         1672,
         45888.63421959248,
-        25.38970240906944
+        25.291855050948108
       ],
       [
-        "2016-10-28",
+        "2016-10-30",
         77.25,
         75.05000305175781,
         77.25,
@@ -7672,7 +8212,7 @@
         83.34422941437832,
         2443,
         44184.88385803984,
-        23.46279456967213
+        23.36513831967213
       ],
       [
         "2016-11-04",
@@ -7708,7 +8248,7 @@
         82.07252153628558,
         2332,
         39498.499498794044,
-        18.84778029427137
+        18.750692915630594
       ],
       [
         "2016-11-25",
@@ -7768,7 +8308,7 @@
         79.64734347040445,
         133986,
         45758.187630053275,
-        15.65876275827732
+        15.562608912123476
       ],
       [
         "2016-12-30",
@@ -7792,7 +8332,7 @@
         78.64850890905078,
         96931,
         49040.8037292418,
-        17.74935113088617
+        17.653565690273144
       ],
       [
         "2017-01-13",
@@ -7867,7 +8407,7 @@
         52.81367993029335
       ],
       [
-        "2017-02-24",
+        "2017-02-23",
         87.5,
         85.5,
         101.9000015258789,
@@ -7876,7 +8416,7 @@
         76.93203968516832,
         2172897,
         154240.77273948846,
-        60.51033667688727
+        60.60485463529937
       ],
       [
         "2017-03-03",
@@ -7951,7 +8491,7 @@
         62.39993503713218
       ],
       [
-        "2017-04-14",
+        "2017-04-13",
         87.5999984741211,
         90.19999694824219,
         90.5,
@@ -8008,7 +8548,7 @@
         81.9860180018381,
         82406,
         642360.5894349052,
-        64.96023452920005
+        65.05282712179265
       ],
       [
         "2017-05-19",
@@ -8032,7 +8572,7 @@
         82.4694077384041,
         10922,
         594003.8935921598,
-        49.99769372693727
+        49.81319188191882
       ],
       [
         "2017-06-02",
@@ -8044,7 +8584,7 @@
         82.7235484917311,
         10918,
         571137.7801179575,
-        64.36262975380893
+        64.45471078511649
       ],
       [
         "2017-06-09",
@@ -8056,7 +8596,7 @@
         82.91478182437385,
         25014,
         549721.1612898023,
-        65.69686870075132
+        65.78878046545721
       ],
       [
         "2017-06-16",
@@ -8152,7 +8692,7 @@
         80.9942099271408,
         624332,
         466350.72310049465,
-        48.94983277591973
+        48.85925306577481
       ],
       [
         "2017-08-11",
@@ -8179,7 +8719,7 @@
         0.9656486013598813
       ],
       [
-        "2017-08-25",
+        "2017-08-24",
         40.29999923706055,
         46.400001525878906,
         48.900001525878906,
@@ -8275,7 +8815,7 @@
         0.8993853121967001
       ],
       [
-        "2017-10-20",
+        "2017-10-19",
         39.25,
         38.599998474121094,
         40.400001525878906,
@@ -8443,7 +8983,7 @@
         4.07522461259479
       ],
       [
-        "2018-01-26",
+        "2018-01-25",
         39.95000076293945,
         40.349998474121094,
         41.95000076293945,
@@ -8488,7 +9028,7 @@
         53.73311083493979,
         265299,
         391696.24339906214,
-        19.82377174244736
+        19.737564845895633
       ],
       [
         "2018-02-23",
@@ -8503,7 +9043,7 @@
         52.656280497542454
       ],
       [
-        "2018-03-02",
+        "2018-03-01",
         46.54999923706055,
         44.0,
         46.900001525878906,
@@ -8524,7 +9064,7 @@
         52.68861566878988,
         71957,
         365357.6314212201,
-        21.602274931175273
+        21.51651163786481
       ],
       [
         "2018-03-16",
@@ -8551,7 +9091,7 @@
         43.61189323121973
       ],
       [
-        "2018-03-30",
+        "2018-03-28",
         39.5,
         40.900001525878906,
         44.099998474121094,
@@ -8896,7 +9436,7 @@
         70.99887703340286,
         6185,
         476699.08511346264,
-        30.771007942026863
+        30.689574717271164
       ],
       [
         "2018-10-19",
@@ -8959,7 +9499,7 @@
         69.24877710258369
       ],
       [
-        "2018-11-23",
+        "2018-11-22",
         92.9000015258789,
         93.5,
         95.5,
@@ -8968,7 +9508,7 @@
         74.2323870713466,
         199298,
         409385.5005424054,
-        69.84836912570762
+        69.92901428699793
       ],
       [
         "2018-11-30",
@@ -9016,7 +9556,7 @@
         76.37915302583362,
         37568,
         369249.8341581218,
-        58.32068151147099
+        58.40080971659919
       ],
       [
         "2018-12-28",
@@ -9124,7 +9664,7 @@
         80.9105239405991,
         4379912,
         454573.53927248233,
-        50.63093902831716
+        50.70992796986534
       ],
       [
         "2019-03-01",
@@ -9211,7 +9751,7 @@
         67.33972730352303
       ],
       [
-        "2019-04-19",
+        "2019-04-18",
         86.55000305175781,
         94.0,
         94.0,
@@ -9280,7 +9820,7 @@
         84.28675470315437,
         71729,
         323239.54761240154,
-        25.173108292553014
+        25.095708911748062
       ],
       [
         "2019-05-31",
@@ -9535,7 +10075,7 @@
         59.44851103859835
       ],
       [
-        "2019-10-25",
+        "2019-10-27",
         94.6500015258789,
         92.0,
         95.5,
@@ -9544,7 +10084,7 @@
         89.2798662397087,
         2669525,
         442579.38088993885,
-        59.299612263723205
+        58.85051046731602
       ],
       [
         "2019-11-01",
@@ -9640,7 +10180,7 @@
         89.67780468685397,
         291052,
         481571.1041006241,
-        38.260477348133875
+        38.18651285109246
       ],
       [
         "2019-12-27",
@@ -9688,7 +10228,7 @@
         89.92844853548216,
         275799,
         458084.1271767657,
-        45.44060940571602
+        45.36707999395131
       ],
       [
         "2020-01-24",
@@ -9703,7 +10243,7 @@
         25.749435908456
       ],
       [
-        "2020-01-31",
+        "2020-02-01",
         91.8499984741211,
         92.0,
         93.0999984741211,
@@ -9712,7 +10252,7 @@
         90.06301606230413,
         214418,
         440662.7410040041,
-        34.717647943454395
+        36.770433867208055
       ],
       [
         "2020-02-07",
@@ -9724,7 +10264,7 @@
         89.96642713727735,
         229531,
         432383.0648862,
-        20.42844046844624
+        20.355234026279334
       ],
       [
         "2020-02-14",
@@ -9739,7 +10279,7 @@
         27.333759590792837
       ],
       [
-        "2020-02-21",
+        "2020-02-20",
         89.4000015258789,
         89.75,
         93.80000305175781,
@@ -9748,7 +10288,7 @@
         89.95678278020563,
         198562,
         415064.0103005637,
-        20.171528185623327
+        20.0985354848934
       ],
       [
         "2020-02-28",
@@ -9760,7 +10300,7 @@
         89.746712807418,
         224001,
         407571.3432299534,
-        19.9981778425656
+        19.925291545189506
       ],
       [
         "2020-03-06",
@@ -9823,7 +10363,7 @@
         41.811888869935565
       ],
       [
-        "2020-04-10",
+        "2020-04-09",
         82.0999984741211,
         84.55000305175781,
         85.0,
@@ -9844,7 +10384,7 @@
         88.04308295805866,
         177396,
         354289.34014061757,
-        37.50015962405343
+        37.572309696203504
       ],
       [
         "2020-04-24",
@@ -9859,7 +10399,7 @@
         42.0516403225337
       ],
       [
-        "2020-05-01",
+        "2020-04-30",
         81.3499984741211,
         84.5,
         84.5,
@@ -9940,7 +10480,7 @@
         86.29775608170002,
         363811,
         319995.56989083503,
-        37.87098352255583
+        37.94231019873273
       ],
       [
         "2020-06-19",
@@ -9964,7 +10504,7 @@
         85.69120038782357,
         274649,
         314067.04010299686,
-        24.07383729086863
+        23.93158978020007
       ],
       [
         "2020-07-03",
@@ -9976,7 +10516,7 @@
         85.713114098105,
         751816,
         331233.6659813107,
-        42.54774994332351
+        42.618772670596236
       ],
       [
         "2020-07-10",
@@ -10072,7 +10612,7 @@
         88.63938159189478,
         869501,
         542710.3627277446,
-        63.9298099597725
+        64.00003467887362
       ],
       [
         "2020-09-04",
@@ -10108,7 +10648,7 @@
         89.7309213104287,
         27982,
         492081.8889910851,
-        41.4773909976862
+        41.407460927756134
       ],
       [
         "2020-09-25",
@@ -10123,7 +10663,7 @@
         44.284552454943515
       ],
       [
-        "2020-10-02",
+        "2020-10-01",
         104.30000305175781,
         97.9000015258789,
         113.0,
@@ -10195,7 +10735,7 @@
         81.4196675900277
       ],
       [
-        "2020-11-13",
+        "2020-11-14",
         154.0500030517578,
         159.75,
         171.5,
@@ -10204,7 +10744,7 @@
         100.99674872896426,
         37248,
         372061.3772942035,
-        81.18401301924078
+        80.90738784635005
       ],
       [
         "2020-11-20",
@@ -10267,7 +10807,7 @@
         85.06588750232818
       ],
       [
-        "2020-12-25",
+        "2020-12-24",
         188.89999389648438,
         196.6999969482422,
         198.8000030517578,
@@ -10348,7 +10888,7 @@
         131.53649219643842,
         31723,
         255894.4360396734,
-        79.07563025210084
+        79.1436574629852
       ],
       [
         "2021-02-12",
@@ -10372,7 +10912,7 @@
         134.94314455376846,
         24711,
         238661.73584438898,
-        79.06970319875853
+        79.13754580391456
       ],
       [
         "2021-02-26",
@@ -10384,7 +10924,7 @@
         136.53753128120954,
         23154,
         230210.4520857855,
-        78.88123857315128
+        78.94898925065806
       ],
       [
         "2021-03-05",
@@ -10408,7 +10948,7 @@
         139.9937765832562,
         44133,
         215867.52843443718,
-        79.58379023414824
+        79.65135780171579
       ],
       [
         "2021-03-19",
@@ -10435,7 +10975,7 @@
         75.14712488769092
       ],
       [
-        "2021-04-02",
+        "2021-04-01",
         182.35000610351562,
         162.8000030517578,
         190.0,
@@ -10492,7 +11032,7 @@
         146.31084395796898,
         72768,
         180746.9137359349,
-        39.814167914260594
+        39.747233509976795
       ],
       [
         "2021-05-07",
@@ -10516,7 +11056,7 @@
         147.21816082993828,
         45918,
         170905.24024605143,
-        30.587339593286917
+        30.52058391905461
       ],
       [
         "2021-05-21",
@@ -10711,7 +11251,7 @@
         5.766705291618385
       ],
       [
-        "2021-09-10",
+        "2021-09-09",
         129.25,
         132.0,
         133.0,
@@ -10771,7 +11311,7 @@
         6.184541265186427
       ],
       [
-        "2021-10-15",
+        "2021-10-14",
         126.30000305175781,
         127.3499984741211,
         129.75,
@@ -10807,7 +11347,7 @@
         5.501252816423406
       ],
       [
-        "2021-11-05",
+        "2021-11-04",
         122.5999984741211,
         117.0,
         123.19999694824219,
@@ -10831,7 +11371,7 @@
         8.567416768281419
       ],
       [
-        "2021-11-19",
+        "2021-11-18",
         116.30000305175781,
         122.19999694824219,
         126.05000305175781,
@@ -10912,7 +11452,7 @@
         132.1470226082758,
         1022150,
         125858.47823898384,
-        63.66600790513834
+        63.729946524064175
       ],
       [
         "2022-01-07",
@@ -10960,7 +11500,7 @@
         140.63778912593816,
         198558,
         151233.3563559416,
-        77.4070843839591
+        77.47069761551127
       ],
       [
         "2022-02-04",
@@ -10972,7 +11512,7 @@
         142.89120939956865,
         201026,
         153186.00904786546,
-        78.44392278480103
+        78.50745518632581
       ],
       [
         "2022-02-11",
@@ -10984,7 +11524,7 @@
         144.96802495658616,
         413026,
         163375.81261461583,
-        77.77153922838056
+        77.8349910050303
       ],
       [
         "2022-02-18",
@@ -11020,7 +11560,7 @@
         148.664978998854,
         133106,
         168311.92913959894,
-        70.87908259255204
+        70.94229371771007
       ],
       [
         "2022-03-11",
@@ -11032,10 +11572,10 @@
         149.46831291640814,
         185500,
         168985.97113412447,
-        74.50048235160594
+        74.56361366473726
       ],
       [
-        "2022-03-18",
+        "2022-03-17",
         173.4499969482422,
         172.0,
         181.14999389648438,
@@ -11044,7 +11584,7 @@
         150.40877111373496,
         76700,
         165366.9134425902,
-        76.66251983191873
+        76.7255715343147
       ],
       [
         "2022-03-25",
@@ -11056,7 +11596,7 @@
         151.10842714849045,
         102332,
         162894.9560526847,
-        76.09509663281787
+        76.15806892500932
       ],
       [
         "2022-04-01",
@@ -11080,10 +11620,10 @@
         153.14361163798188,
         166610,
         161510.24816704958,
-        76.06826076692185
+        76.13107483727362
       ],
       [
-        "2022-04-15",
+        "2022-04-13",
         166.64999389648438,
         180.9499969482422,
         180.9499969482422,
@@ -11092,7 +11632,7 @@
         153.67327368733493,
         67760,
         157833.76784677312,
-        74.46962421931406
+        74.5323594765286
       ],
       [
         "2022-04-22",
@@ -11128,7 +11668,7 @@
         154.30804499054867,
         223601,
         160495.2817046612,
-        69.54510022271714
+        69.60760022271714
       ],
       [
         "2022-05-13",
@@ -11140,7 +11680,7 @@
         153.61165118902747,
         246742,
         163877.50595153723,
-        65.99405081801252
+        66.05647279054685
       ],
       [
         "2022-05-20",
@@ -11164,7 +11704,7 @@
         152.44074387863947,
         151729,
         160837.5516300042,
-        70.68595430841337
+        70.74822080903604
       ],
       [
         "2022-06-03",
@@ -11236,7 +11776,7 @@
         148.3094023251764,
         185334,
         153595.17333266497,
-        19.40538021132164
+        19.46718490847862
       ],
       [
         "2022-07-15",
@@ -11248,7 +11788,7 @@
         148.03648482628773,
         83662,
         150852.6959470703,
-        17.01963343666721
+        16.957905041605482
       ],
       [
         "2022-07-22",
@@ -11332,7 +11872,7 @@
         146.25685185407724,
         151664,
         136175.04469913,
-        24.773227387951387
+        24.71202787754747
       ],
       [
         "2022-09-09",
@@ -11404,7 +11944,7 @@
         145.41511093862238,
         31903,
         129359.30973112534,
-        18.34216598525297
+        18.281412643819188
       ],
       [
         "2022-10-21",
@@ -11440,7 +11980,7 @@
         144.52352833776843,
         25601,
         116160.04267255554,
-        26.192310514344413
+        26.13177782669308
       ],
       [
         "2022-11-11",
@@ -11452,7 +11992,7 @@
         144.30103726975852,
         9393,
         111973.09982265142,
-        34.30889898362692
+        34.24843949148665
       ],
       [
         "2022-11-18",
@@ -11488,7 +12028,7 @@
         144.2488116870229,
         28782,
         105830.21402805194,
-        29.109238678853345
+        29.048997714997924
       ],
       [
         "2022-12-09",
@@ -11500,7 +12040,7 @@
         144.03121110903152,
         83845,
         104968.04877204991,
-        44.55575719657668
+        44.495588724855864
       ],
       [
         "2022-12-16",
@@ -11596,7 +12136,7 @@
         137.75053381852695,
         12274,
         97207.44763122832,
-        19.923220075736857
+        19.863625320075357
       ],
       [
         "2023-02-10",
@@ -11608,7 +12148,7 @@
         137.1524736687808,
         9423,
         93764.92027314093,
-        21.570717839374556
+        21.51119402985075
       ],
       [
         "2023-02-17",
@@ -11620,7 +12160,7 @@
         136.72296477777928,
         8131,
         90406.72732125306,
-        28.8929072975906
+        28.833454265485965
       ],
       [
         "2023-02-24",
@@ -11632,7 +12172,7 @@
         136.25735825606722,
         4830,
         87050.77723022354,
-        25.957825845251932
+        25.898443422449084
       ],
       [
         "2023-03-03",
@@ -11644,7 +12184,7 @@
         135.69432465880493,
         3042,
         83756.31537805792,
-        18.90091936722121
+        18.841607386201044
       ],
       [
         "2023-03-10",
@@ -11668,7 +12208,7 @@
         134.5041420676654,
         3614,
         77554.55641011806,
-        17.89730621772387
+        17.838134620090734
       ],
       [
         "2023-03-24",
@@ -11680,7 +12220,7 @@
         133.75496008563456,
         2324,
         74604.33851168206,
-        19.62926233120968
+        19.570160676363344
       ],
       [
         "2023-03-31",
@@ -11692,10 +12232,10 @@
         133.38613806165364,
         18840,
         72417.50170730236,
-        21.760024487297216
+        21.700992610083517
       ],
       [
-        "2023-04-07",
+        "2023-04-06",
         131.9499969482422,
         124.5999984741211,
         135.0500030517578,
@@ -11707,7 +12247,7 @@
         32.148644740516175
       ],
       [
-        "2023-04-14",
+        "2023-04-13",
         130.5500030517578,
         130.0,
         133.6999969482422,
@@ -11716,7 +12256,7 @@
         133.2208064199298,
         23703,
         69196.78877325373,
-        31.003491280505173
+        30.944598465428612
       ],
       [
         "2023-04-21",
@@ -11740,7 +12280,7 @@
         134.0929857327048,
         74494,
         70738.28752194626,
-        58.43809861082047
+        58.496853017400966
       ],
       [
         "2023-05-05",
@@ -11776,7 +12316,7 @@
         136.82244359301905,
         74769,
         73052.24847659993,
-        60.92092574734812
+        61.03802176608348
       ],
       [
         "2023-05-26",
@@ -11848,7 +12388,7 @@
         143.09761063855007,
         308747,
         123961.42009247797,
-        75.79708209933486
+        75.85522163421857
       ],
       [
         "2023-07-07",
@@ -11884,7 +12424,7 @@
         146.41494054409782,
         352143,
         151341.70651152226,
-        76.21177245120535
+        76.26970987878357
       ],
       [
         "2023-07-28",
@@ -11896,7 +12436,7 @@
         148.40455047948552,
         671251,
         171730.30625616846,
-        79.05381342881343
+        79.1116837991838
       ],
       [
         "2023-08-04",
@@ -12067,7 +12607,7 @@
         86.477627058516
       ],
       [
-        "2023-11-10",
+        "2023-11-12",
         340.5,
         327.0,
         341.95001220703125,
@@ -12088,7 +12628,7 @@
         222.55604856747055,
         238834,
         205571.02847844342,
-        85.77407510689719
+        85.83089328871537
       ],
       [
         "2023-11-24",
@@ -12100,7 +12640,7 @@
         226.6283601490005,
         197034,
         205236.24304791624,
-        85.68740369554052
+        85.7441573845303
       ],
       [
         "2023-12-01",
@@ -12187,7 +12727,7 @@
         81.4582077006012
       ],
       [
-        "2024-01-19",
+        "2024-01-20",
         274.3999938964844,
         282.54998779296875,
         294.8999938964844,
@@ -12196,10 +12736,10 @@
         247.51535499019698,
         55080,
         172161.15117977894,
-        72.23472065991751
+        72.79715035620546
       ],
       [
-        "2024-01-26",
+        "2024-01-25",
         304.3999938964844,
         320.5,
         334.0,
@@ -12259,7 +12799,7 @@
         61.322120588872046
       ],
       [
-        "2024-03-01",
+        "2024-03-02",
         312.0,
         302.25,
         315.20001220703125,
@@ -12268,10 +12808,10 @@
         259.85452525356993,
         45362,
         158710.89181465958,
-        60.30149594648573
+        60.86015516436283
       ],
       [
-        "2024-03-08",
+        "2024-03-07",
         286.6499938964844,
         305.0,
         311.6000061035156,
@@ -12307,7 +12847,7 @@
         16.324652731192028
       ],
       [
-        "2024-03-29",
+        "2024-03-28",
         277.75,
         282.04998779296875,
         295.8500061035156,
@@ -12391,7 +12931,7 @@
         13.754317159020177
       ],
       [
-        "2024-05-17",
+        "2024-05-18",
         293.1000061035156,
         289.95001220703125,
         298.0,
@@ -12400,7 +12940,7 @@
         270.58130080737203,
         42217,
         121903.0866100595,
-        14.889448827207726
+        14.282384809547683
       ],
       [
         "2024-05-24",
@@ -12436,7 +12976,7 @@
         275.3655231853477,
         58993,
         115685.5223600794,
-        29.435262294849146
+        29.380256794299093
       ],
       [
         "2024-06-14",
@@ -12448,7 +12988,7 @@
         276.9531499664523,
         135936,
         116479.6587381155,
-        27.361874236874236
+        27.30692918192918
       ],
       [
         "2024-06-21",
@@ -12460,7 +13000,7 @@
         278.4236151523574,
         32366,
         113181.08388564039,
-        35.10719659181527
+        35.05231184977355
       ],
       [
         "2024-06-28",
@@ -12484,7 +13024,7 @@
         281.2716647369512,
         99141,
         115155.88251035086,
-        34.97480615745962
+        34.92004164486378
       ],
       [
         "2024-07-12",
@@ -12496,7 +13036,7 @@
         281.44140361407136,
         515250,
         130845.8479021018,
-        31.81374923240588
+        31.759044637219883
       ],
       [
         "2024-07-19",
@@ -12508,7 +13048,7 @@
         281.2299755426556,
         445226,
         143174.48131770565,
-        32.44914472513068
+        32.39449991638751
       ],
       [
         "2024-07-26",
@@ -12556,7 +13096,7 @@
         281.77637369606254,
         171455,
         157537.90190783556,
-        23.576244111261975
+        23.521837147170572
       ],
       [
         "2024-08-23",
@@ -12592,7 +13132,7 @@
         280.3103517450992,
         137848,
         158300.6329055563,
-        25.549742673642122
+        25.49551273871805
       ],
       [
         "2024-09-13",
@@ -12604,7 +13144,7 @@
         280.6197501945867,
         133256,
         157318.49043867175,
-        32.542076841369166
+        32.48790566043742
       ],
       [
         "2024-09-20",
@@ -12664,7 +13204,7 @@
         279.583115625181,
         54635,
         148427.48235512746,
-        28.166275962895746
+        28.112396652550917
       ],
       [
         "2024-10-25",
@@ -12676,7 +13216,7 @@
         278.9700527460379,
         37514,
         144077.9340274754,
-        23.069166938306203
+        23.01534562506616
       ],
       [
         "2024-11-01",
@@ -12688,7 +13228,7 @@
         278.60848205011484,
         36180,
         139846.64249698617,
-        21.66562068532697
+        21.61185724446676
       ],
       [
         "2024-11-08",
@@ -12700,10 +13240,10 @@
         278.137561424758,
         57300,
         136609.51926181023,
-        22.868395478492147
+        22.814689785688714
       ],
       [
-        "2024-11-15",
+        "2024-11-14",
         260.1499938964844,
         268.45001220703125,
         278.45001220703125,
@@ -12712,7 +13252,7 @@
         277.4321666197277,
         49783,
         133204.5577221314,
-        21.88424517688237
+        21.830597108212842
       ],
       [
         "2024-11-22",
@@ -12760,7 +13300,7 @@
         275.4615845905342,
         202987,
         128399.9793169635,
-        20.94988344988345
+        20.896464646464647
       ],
       [
         "2024-12-20",
@@ -12796,7 +13336,7 @@
         273.25535297733484,
         92317,
         125630.02344996599,
-        23.225686859879865
+        23.172438723564635
       ],
       [
         "2025-01-10",
@@ -12808,7 +13348,7 @@
         272.40220188018446,
         88571,
         124176.72841271241,
-        27.30055753699832
+        27.247366047636618
       ],
       [
         "2025-01-17",
@@ -12844,7 +13384,7 @@
         269.91387825838217,
         45524,
         116166.69354190474,
-        27.718575519297353
+        27.612530980591096
       ],
       [
         "2025-02-07",
@@ -12856,7 +13396,7 @@
         268.76431464446586,
         27289,
         112681.29379516338,
-        27.486356908162268
+        27.433390806467354
       ],
       [
         "2025-02-14",
@@ -12904,10 +13444,10 @@
         259.3271422810506,
         28853,
         165326.62620425492,
-        17.082254277900137
+        17.029511661866383
       ],
       [
-        "2025-03-14",
+        "2025-03-13",
         191.75,
         193.0,
         207.60000610351562,
@@ -12967,7 +13507,7 @@
         11.441958540459645
       ],
       [
-        "2025-04-18",
+        "2025-04-17",
         194.5,
         194.6999969482422,
         204.75,
@@ -12988,7 +13528,7 @@
         242.92687354454333,
         22360,
         146141.3529502277,
-        7.910532360794141
+        7.9628883817365494
       ],
       [
         "2025-05-02",
@@ -13096,7 +13636,7 @@
         229.92990504395084,
         50863,
         114884.48547094209,
-        27.805225402630285
+        27.75335818271327
       ],
       [
         "2025-07-04",
@@ -13108,7 +13648,7 @@
         230.44245778732534,
         120047,
         115086.93702110123,
-        26.19197792931336
+        26.14016445781077
       ],
       [
         "2025-07-11",
@@ -13120,7 +13660,7 @@
         230.94471434468514,
         28864,
         111705.64537321491,
-        32.83684755366677
+        32.888607388035304
       ],
       [
         "2025-07-18",
@@ -13171,7 +13711,7 @@
         16.956735781304296
       ],
       [
-        "2025-08-15",
+        "2025-08-14",
         196.85000610351562,
         197.75,
         202.9499969482422,
@@ -13180,7 +13720,7 @@
         227.8662621033284,
         13001,
         96291.74824464248,
-        30.002870908353476
+        29.95137760248324
       ],
       [
         "2025-08-22",
@@ -13192,7 +13732,7 @@
         226.86170280515867,
         31644,
         93756.54243112709,
-        30.029229645013654
+        29.977789315795548
       ],
       [
         "2025-08-29",
@@ -13204,7 +13744,7 @@
         225.50045931854402,
         14556,
         90650.63880637701,
-        30.82139330552365
+        30.770005844064244
       ],
       [
         "2025-09-05",
@@ -13276,7 +13816,7 @@
         218.2579484063595,
         12840,
         74049.90395746246,
-        25.818227342436288
+        25.76715481945365
       ],
       [
         "2025-10-17",
@@ -13288,7 +13828,7 @@
         216.80665631199247,
         7205,
         71428.53517481688,
-        26.655844155844157
+        26.60482374768089
       ],
       [
         "2025-10-24",
@@ -13336,7 +13876,7 @@
         213.66055467533528,
         52468,
         64334.67395755418,
-        57.91011075545136
+        57.85929774732128
       ],
       [
         "2025-11-21",
@@ -13348,7 +13888,7 @@
         212.7817093939496,
         12544,
         62303.667135689306,
-        36.856166598703545
+        36.80540517738375
       ],
       [
         "2025-11-28",
@@ -13372,7 +13912,7 @@
         212.49276584698492,
         43363,
         69411.38284997694,
-        41.17462496323169
+        41.12396640193483
       ],
       [
         "2025-12-12",
@@ -13408,7 +13948,7 @@
         210.9391211094665,
         15052,
         63406.186797814866,
-        22.79068256090315
+        22.740177510398098
       ],
       [
         "2026-01-02",
@@ -13459,7 +13999,7 @@
         9.556699169375227
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         168.75,
         164.1999969482422,
         173.39999389648438,
@@ -13468,7 +14008,7 @@
         205.42332162117796,
         7014,
         77815.29192402,
-        15.526212949468292
+        15.07395164293563
       ],
       [
         "2026-02-06",
@@ -13492,7 +14032,7 @@
         204.1903096977038,
         10366,
         72956.45056115801,
-        35.440110285193484
+        35.38995983383941
       ],
       [
         "2026-02-20",
@@ -13516,7 +14056,7 @@
         202.1310778870384,
         10813,
         68169.13102550573,
-        26.17289121391218
+        26.12284116386213
       ],
       [
         "2026-03-06",
@@ -13528,7 +14068,7 @@
         200.82593781709633,
         673268,
         91898.49843627022,
-        27.714663023679414
+        27.764663023679418
       ],
       [
         "2026-03-13",
@@ -13540,7 +14080,7 @@
         199.25825422048533,
         11973,
         88764.16516425963,
-        20.927162009964558
+        20.877211960014506
       ],
       [
         "2026-03-20",
@@ -13552,7 +14092,7 @@
         197.33832280210387,
         6487,
         85537.60966762199,
-        17.483941208492105
+        17.43404100889131
       ],
       [
         "2026-03-27",
@@ -13567,7 +14107,7 @@
         8.64604189248784
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         131.0500030517578,
         135.0,
         140.5,
@@ -13600,7 +14140,7 @@
         188.87185495755307,
         29261,
         87442.74848559812,
-        22.86831546950183
+        22.818613680237416
       ],
       [
         "2026-04-24",
@@ -13612,10 +14152,10 @@
         187.34158637504183,
         10707,
         84433.50344694722,
-        22.12233820271673
+        22.072685769747515
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         155.4499969482422,
         150.60000610351562,
         164.89999389648438,
@@ -13624,7 +14164,7 @@
         186.09093580928499,
         9247,
         81485.01311569438,
-        17.889793048020895
+        17.84018987341772
       ],
       [
         "2026-05-08",
@@ -13648,7 +14188,7 @@
         184.78129037121673,
         30179,
         77688.17627481055,
-        18.391178468027306
+        18.341673517532257
       ],
       [
         "2026-05-22",
@@ -13672,7 +14212,7 @@
         184.43578552744222,
         81892,
         80522.76248974247,
-        34.957714631627674
+        34.858900402378666
       ],
       [
         "2026-06-05",
@@ -13684,7 +14224,7 @@
         184.29124491852292,
         57408,
         79616.30121563493,
-        30.206149933848273
+        30.15679159228855
       ],
       [
         "2026-06-12",
@@ -13696,7 +14236,7 @@
         183.91119633754226,
         19428,
         77255.9756777669,
-        31.462315354816738
+        31.41300569012246
       ],
       [
         "2026-06-19",
@@ -13708,10 +14248,10 @@
         184.1852668300498,
         867050,
         108228.29035707016,
-        37.49790872757691
+        37.44864764383307
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         194.3000030517578,
         193.8000030517578,
         209.4499969482422,
@@ -13780,7 +14320,7 @@
         186.12482640357425,
         52201,
         219678.12644297836,
-        46.65203208055324
+        46.6030604840792
       ],
       [
         "2026-08-07",
@@ -13792,7 +14332,7 @@
         185.45718639180726,
         18566,
         211791.376386391,
-        26.30381604696673
+        26.254892367906066
       ],
       [
         "2026-08-14",
@@ -13804,7 +14344,7 @@
         184.7000415880691,
         52789,
         205555.98907712076,
-        24.69416620232424
+        24.645290346996774
       ],
       [
         "2026-08-21",
@@ -13816,7 +14356,7 @@
         183.54513799638013,
         55456,
         199669.71499566504,
-        21.76724738190731
+        21.71841925690731
       ],
       [
         "2026-08-28",
@@ -13828,7 +14368,7 @@
         182.34728944750248,
         24843,
         192813.7653879919,
-        25.474664987077297
+        25.42588449927242
       ],
       [
         "2026-09-04",
@@ -13876,10 +14416,10 @@
         179.40407225471333,
         127382,
         223426.1231360992,
-        67.25820763087845
+        67.30679849579583
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         161.3000030517578,
         158.5500030517578,
         176.1999969482422,
@@ -13900,7 +14440,7 @@
         177.6472809621834,
         53326,
         213269.3854862646,
-        60.59829089200248
+        60.64678749724011
       ],
       [
         "2026-10-16",
@@ -13936,10 +14476,10 @@
         174.07334896350687,
         49175,
         226486.98546617475,
-        36.88247978620883
+        36.8341238867891
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         138.4499969482422,
         144.89999389648438,
         151.39999389648438,
@@ -13948,7 +14488,7 @@
         172.67635476682983,
         62365,
         220050.82917338356,
-        15.802004852237017
+        13.338236736294988
       ],
       [
         "2026-11-13",
@@ -13960,7 +14500,7 @@
         171.18120371917996,
         22560,
         212306.09077442737,
-        16.042232708899377
+        16.090495257161926
       ],
       [
         "2026-11-20",
@@ -13972,7 +14512,7 @@
         169.86429400876176,
         42224,
         205636.20486170475,
-        15.773813822488625
+        15.822029830203187
       ],
       [
         "2026-11-27",
@@ -14021,6 +14561,18 @@
         62253,
         190982.92444510674,
         6.2899184362979135
+      ],
+      [
+        "2026-12-24",
+        130.1999969482422,
+        133.14999389648438,
+        134.5,
+        129.3000030517578,
+        130.1999969482422,
+        163.23809389157907,
+        11312,
+        183937.0058394163,
+        5.334124659056471
       ]
     ]
   },
@@ -15749,19 +16301,19 @@
       "peakDate": "2011-07-22",
       "peakPrice": 111.94999694824219,
       "status": "BROKEN",
-      "breakoutDate": "2015-03-06"
+      "breakoutDate": "2015-03-05"
     },
     {
       "peakDate": "2011-09-09",
       "peakPrice": 114.0,
       "status": "BROKEN",
-      "breakoutDate": "2015-03-06"
+      "breakoutDate": "2015-03-05"
     },
     {
       "peakDate": "2012-02-03",
       "peakPrice": 113.94999694824219,
       "status": "BROKEN",
-      "breakoutDate": "2015-03-06"
+      "breakoutDate": "2015-03-05"
     },
     {
       "peakDate": "2012-04-20",
@@ -15773,7 +16325,7 @@
       "peakDate": "2012-07-20",
       "peakPrice": 113.6500015258789,
       "status": "BROKEN",
-      "breakoutDate": "2015-03-06"
+      "breakoutDate": "2015-03-05"
     },
     {
       "peakDate": "2012-09-14",
@@ -15863,7 +16415,7 @@
       "peakDate": "2017-03-10",
       "peakPrice": 99.8499984741211,
       "status": "BROKEN",
-      "breakoutDate": "2020-10-02"
+      "breakoutDate": "2020-10-01"
     },
     {
       "peakDate": "2017-06-02",
@@ -15893,7 +16445,7 @@
       "peakDate": "2018-07-13",
       "peakPrice": 99.44999694824219,
       "status": "BROKEN",
-      "breakoutDate": "2020-10-02"
+      "breakoutDate": "2020-10-01"
     },
     {
       "peakDate": "2019-01-11",
@@ -15917,7 +16469,7 @@
       "peakDate": "2019-09-20",
       "peakPrice": 98.3499984741211,
       "status": "BROKEN",
-      "breakoutDate": "2020-10-02"
+      "breakoutDate": "2020-10-01"
     },
     {
       "peakDate": "2019-12-27",
@@ -15935,7 +16487,7 @@
       "peakDate": "2020-08-07",
       "peakPrice": 99.69999694824219,
       "status": "BROKEN",
-      "breakoutDate": "2020-10-02"
+      "breakoutDate": "2020-10-01"
     },
     {
       "peakDate": "2020-12-18",
@@ -15986,7 +16538,7 @@
       "breakoutDate": null
     },
     {
-      "peakDate": "2023-11-10",
+      "peakDate": "2023-11-12",
       "peakPrice": 340.5,
       "status": "UNBROKEN",
       "breakoutDate": null
@@ -16091,7 +16643,7 @@
       "exitPrice": 87.19999694824219,
       "holdWeeks": 36,
       "returnPct": -8.681538486736851,
-      "momentumScore": 24.84291590093638,
+      "momentumScore": 25.099326157346635,
       "fundamentalsScore": 70.23026315789474,
       "fundamentalsQuarter": "2010-09-30"
     },
@@ -16132,10 +16684,10 @@
       "fundamentalsQuarter": "2011-03-31"
     },
     {
-      "eventId": "stock:2743:2011-07-22:2015-03-06",
+      "eventId": "stock:2743:2011-07-22:2015-03-05",
       "peakDate": "2011-07-22",
       "peakPrice": 111.94999694824219,
-      "breakoutDate": "2015-03-06",
+      "breakoutDate": "2015-03-05",
       "entryPrice": 117.80000305175781,
       "weeksToBreak": 189,
       "isLongTerm": true,
@@ -16181,7 +16733,7 @@
       "exitPrice": 89.8499984741211,
       "holdWeeks": 2,
       "returnPct": -7.371135593689592,
-      "momentumScore": 33.16118413205792,
+      "momentumScore": 32.99937183432329,
       "fundamentalsScore": 77.77777777777777,
       "fundamentalsQuarter": "2012-09-30"
     },
@@ -16199,7 +16751,7 @@
       "exitPrice": 90.5999984741211,
       "holdWeeks": 12,
       "returnPct": -11.21999435103348,
-      "momentumScore": 51.94251560165246,
+      "momentumScore": 52.078755383668806,
       "fundamentalsScore": 76.3469827586207,
       "fundamentalsQuarter": "2013-12-31"
     },
@@ -16271,7 +16823,7 @@
       "exitPrice": 81.9000015258789,
       "holdWeeks": 4,
       "returnPct": -20.67796462384609,
-      "momentumScore": 38.747163105382604,
+      "momentumScore": 38.61762942662613,
       "fundamentalsScore": 77.12121212121212,
       "fundamentalsQuarter": "2014-03-31"
     },
@@ -16348,10 +16900,10 @@
       "fundamentalsQuarter": "2016-12-31"
     },
     {
-      "eventId": "stock:2743:2017-03-10:2020-10-02",
+      "eventId": "stock:2743:2017-03-10:2020-10-01",
       "peakDate": "2017-03-10",
       "peakPrice": 99.8499984741211,
-      "breakoutDate": "2020-10-02",
+      "breakoutDate": "2020-10-01",
       "entryPrice": 104.30000305175781,
       "weeksToBreak": 186,
       "isLongTerm": true,
@@ -16605,5 +17157,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "RESPONIND.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

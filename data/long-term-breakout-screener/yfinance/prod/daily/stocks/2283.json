@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:2283",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "NITTAGELA",
     "companyName": "Nitta Gelatin",
     "screenerCompanyLink": "https://www.screener.in/company/NITTAGELA/consolidated/",
-    "marketCap": 1453.0,
-    "peRatio": 12.0,
-    "description": "Incorporated in 1975, Nitta Gelatin India Ltd manufactures and sells ossein, gelatin, and collagen peptide [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Yahoo split 1.33333:1 on 2013-06-19 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -52825,5 +52826,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "NITTAGELA.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

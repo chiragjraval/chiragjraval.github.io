@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1284373",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "SAHANA",
     "companyName": "Sahana Systems",
     "screenerCompanyLink": "https://www.screener.in/company/SAHANA/consolidated/",
-    "marketCap": 1129.0,
-    "peRatio": 13.6,
-    "description": "Incorporated in 2012, Sahana System Ltd is in the business of IT services, Digital Marketing, Software Development, and trading of Computer Hardware [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Yahoo split 1.2:1 on 2026-07-31 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -7007,5 +7010,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "SAHANA.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

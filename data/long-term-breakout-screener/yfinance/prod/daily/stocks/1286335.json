@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1286335",
+    "type": "stock",
+    "screenerCompanyId": "1286335",
+    "companyCode": "ATOMBERG",
+    "companyName": "Atomberg Tech",
+    "screenerCompanyLink": "https://www.screener.in/company/ATOMBERG/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-21",
+        181.0,
+        184.89999389648438,
+        168.5,
+        171.5500030517578,
+        2036963
+      ],
+      [
+        "2026-12-22",
+        170.0,
+        184.5,
+        166.64999389648438,
+        168.5,
+        2686181
+      ],
+      [
+        "2026-12-23",
+        168.5,
+        177.0,
+        164.35000610351562,
+        173.39999389648438,
+        1909393
+      ],
+      [
+        "2026-12-24",
+        170.0,
+        174.8000030517578,
+        169.10000610351562,
+        172.9499969482422,
+        901737
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "ATOMBERG.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

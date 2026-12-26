@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1270851",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "ARFIN",
     "companyName": "Arfin India",
     "screenerCompanyLink": "https://www.screener.in/company/ARFIN/",
-    "marketCap": 1968.0,
-    "peRatio": 100.0,
-    "description": "Incorporated in 1992, Arfin India Ltd manufactures and trades non-ferrous metals [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Yahoo split 1.2:1 on 2018-11-13 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -22873,5 +22874,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ARFIN.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:380",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "BALAMINES",
     "companyName": "Balaji Amines",
     "screenerCompanyLink": "https://www.screener.in/company/BALAMINES/consolidated/",
-    "marketCap": 5181.0,
-    "peRatio": 21.9,
-    "description": "Incorporate in 1989, Balaji Amines Ltd is engaged in manufacturing of specialty chemicals, aliphatic amines, and derivatives, along with ownership of a five-star hotel in Solapur, Maharashtra. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Yahoo split 2:1 on 2007-03-05 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -49103,5 +49105,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "BALAMINES.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

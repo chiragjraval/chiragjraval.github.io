@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285927",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "GSPCROP",
     "companyName": "GSP Crop Science",
     "screenerCompanyLink": "https://www.screener.in/company/GSPCROP/consolidated/",
-    "marketCap": 2517.0,
-    "peRatio": 28.0,
-    "description": "Company mejorly focusing on fungiside and insecticide and related pesticide",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -41,7 +41,7 @@
         null
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         367.70001220703125,
         350.8999938964844,
         399.79998779296875,
@@ -89,7 +89,7 @@
         null
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         421.1000061035156,
         412.75,
         438.95001220703125,
@@ -185,7 +185,7 @@
         null
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         414.45001220703125,
         439.04998779296875,
         448.20001220703125,
@@ -353,7 +353,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         454.3500061035156,
         503.25,
         503.25,
@@ -413,7 +413,7 @@
         0.0
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         428.5,
         436.95001220703125,
         458.54998779296875,
@@ -458,7 +458,7 @@
         null,
         2050288,
         null,
-        38.888888888888886
+        44.44444444444444
       ],
       [
         "2026-12-04",
@@ -482,7 +482,7 @@
         null,
         624905,
         null,
-        36.36363636363637
+        40.90909090909091
       ],
       [
         "2026-12-18",
@@ -495,6 +495,18 @@
         1220128,
         null,
         62.5
+      ],
+      [
+        "2026-12-24",
+        541.0499877929688,
+        497.5,
+        562.0499877929688,
+        493.95001220703125,
+        541.0499877929688,
+        null,
+        1227910,
+        null,
+        92.3076923076923
       ]
     ]
   },
@@ -716,5 +728,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "GSPCROP.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

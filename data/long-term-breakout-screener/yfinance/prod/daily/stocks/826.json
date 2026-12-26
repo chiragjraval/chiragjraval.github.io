@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:826",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "DIACABS",
     "companyName": "Diamond Power",
     "screenerCompanyLink": "https://www.screener.in/company/DIACABS/",
-    "marketCap": 23797.0,
-    "peRatio": 89.5,
-    "description": "Diamond Power Infrastructure Limited is engaged in the business of manufacturing of Transmission & distribution of power products & services in India. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Yahoo split 1.33333:1 on 2009-12-16 matched multiple price boundaries; left unchanged.",
+      "Yahoo split 1.33333:1 on 2013-08-26 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -49863,5 +49866,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "DIACABS.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

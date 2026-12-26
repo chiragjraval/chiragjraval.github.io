@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1030",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "FISCHER",
     "companyName": "Fischer Medical",
     "screenerCompanyLink": "https://www.screener.in/company/FISCHER/consolidated/",
-    "marketCap": 1427.0,
-    "peRatio": 125.0,
-    "description": "Fischer Medical Ventures Ltd, earlier known as Fischer Chemic Ltd, leads a healthcare-technology group. It makes and services medical-imaging equipment and provides AI-based health screening and digital-health solutions. Its MRI manufacturing plant is located at Andhra Pradesh MedTech Zone (AMTZ), Visakhapatnam. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 11 malformed or conflicting daily row(s)."
+      "Dropped 11 malformed or conflicting daily row(s).",
+      "Yahoo split 0.05:1 on 2017-11-27 matched multiple price boundaries; left unchanged.",
+      "Yahoo split 10:1 on 2025-09-12 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -55865,5 +55867,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "FISCHER.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

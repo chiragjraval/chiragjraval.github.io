@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1272317",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "KANOHAR",
     "companyName": "Kanohar Elect.",
     "screenerCompanyLink": "https://www.screener.in/company/KANOHAR/",
-    "marketCap": 7288.0,
-    "peRatio": 44.3,
-    "description": "Incorporated in 1972, Kanohar Electricals Limited is engaged in the manufacturing of transformers in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -53,7 +53,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         906.3499755859375,
         869.0,
         919.9500122070312,
@@ -113,7 +113,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         992.3499755859375,
         950.0,
         1165.9000244140625,
@@ -193,6 +193,18 @@
         912.5999755859375,
         null,
         2244508,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        920.4000244140625,
+        911.0999755859375,
+        935.0,
+        873.5,
+        920.4000244140625,
+        null,
+        1201056,
         null,
         null
       ]
@@ -329,5 +341,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "KANOHAR.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

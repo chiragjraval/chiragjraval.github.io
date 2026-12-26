@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285893",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "KWIL",
     "companyName": "Kwality Wall's",
     "screenerCompanyLink": "https://www.screener.in/company/KWIL/",
-    "marketCap": null,
+    "marketCap": 9532.0,
     "peRatio": null,
-    "description": null,
+    "description": "Kwality Wall’s (India) Limited (KWIL) is an ice cream and frozen dessert company, offering brands including Kwality Wall’s, Magnum, and Cornetto, etc. [1] It operates nationally with presence in 400+ cities and reaching to more than 200,000 outlets and 15,000 plus push carts. [2]",
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -101,7 +101,7 @@
         null
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         23.8700008392334,
         23.600000381469727,
         24.09000015258789,
@@ -149,7 +149,7 @@
         null
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         27.229999542236328,
         27.5,
         27.969999313354492,
@@ -245,7 +245,7 @@
         null
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         34.7599983215332,
         35.95000076293945,
         37.619998931884766,
@@ -413,7 +413,7 @@
         30.0
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         38.36000061035156,
         41.150001525878906,
         41.79999923706055,
@@ -473,7 +473,7 @@
         10.0
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         38.279998779296875,
         37.13999938964844,
         40.5,
@@ -482,7 +482,7 @@
         null,
         37447852,
         null,
-        9.090909090909092
+        4.545454545454546
       ],
       [
         "2026-11-13",
@@ -555,6 +555,18 @@
         57176513,
         null,
         11.764705882352942
+      ],
+      [
+        "2026-12-24",
+        40.56999969482422,
+        41.900001525878906,
+        41.95000076293945,
+        38.779998779296875,
+        40.56999969482422,
+        null,
+        22511024,
+        null,
+        16.666666666666668
       ]
     ]
   },
@@ -714,6 +726,12 @@
       "peakPrice": 48.349998474121094,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-20",
+      "peakPrice": 43.58000183105469,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [],
@@ -722,5 +740,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "KWIL.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

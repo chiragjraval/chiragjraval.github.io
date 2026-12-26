@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286071",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "MVELECTRO",
     "companyName": "MV Electrosystems",
     "screenerCompanyLink": "https://www.screener.in/company/MVELECTRO/",
-    "marketCap": null,
+    "marketCap": 1888.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 2009, MV Electrosystems Ltd. is engaged in engaged in the design, development, assembly and manufacturing of electrical & power electronics equipment. [1]",
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -125,7 +125,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         836.9500122070312,
         814.0,
         859.0,
@@ -185,7 +185,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         733.3499755859375,
         725.0,
         799.0,
@@ -265,6 +265,18 @@
         670.9500122070312,
         null,
         804283,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        691.8499755859375,
+        671.0,
+        754.25,
+        663.1500244140625,
+        691.8499755859375,
+        null,
+        7013339,
         null,
         null
       ]
@@ -388,5 +400,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "MVELECTRO.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

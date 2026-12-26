@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1284581",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "ACCENTMIC",
     "companyName": "Accent Microcell",
     "screenerCompanyLink": "https://www.screener.in/company/ACCENTMIC/",
-    "marketCap": 1360.0,
-    "peRatio": 23.9,
-    "description": "Incorporated in 2012, Accent Microcell Ltd manufactures Pharmaceutical Excipients [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -5991,5 +5993,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ACCENTMIC.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286195",
     "type": "stock",
@@ -29,7 +29,7 @@
     ],
     "rows": [
       [
-        "2026-10-02",
+        "2026-10-01",
         344.79998779296875,
         355.1000061035156,
         372.75,
@@ -89,7 +89,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         279.25,
         286.5,
         300.0,
@@ -169,6 +169,18 @@
         300.6499938964844,
         null,
         775110,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        290.75,
+        297.20001220703125,
+        307.45001220703125,
+        286.0,
+        290.75,
+        null,
+        545266,
         null,
         null
       ]
@@ -305,5 +317,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ELEVATE.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

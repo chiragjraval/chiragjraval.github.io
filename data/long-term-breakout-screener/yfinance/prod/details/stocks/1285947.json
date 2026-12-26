@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285947",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": null,
     "peRatio": null,
     "description": null,
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -29,7 +31,7 @@
     ],
     "rows": [
       [
-        "2026-05-01",
+        "2026-04-30",
         105.06999969482422,
         104.5,
         107.22000122070312,
@@ -125,7 +127,7 @@
         null
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         106.75,
         106.43000030517578,
         107.36000061035156,
@@ -293,7 +295,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         116.0,
         116.63999938964844,
         119.47000122070312,
@@ -353,7 +355,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         115.58999633789062,
         113.94999694824219,
         125.0,
@@ -362,7 +364,7 @@
         null,
         11336,
         null,
-        100.0
+        50.0
       ],
       [
         "2026-11-13",
@@ -435,6 +437,18 @@
         3379,
         null,
         64.28571428571429
+      ],
+      [
+        "2026-12-24",
+        113.01000213623047,
+        112.0999984741211,
+        115.98999786376953,
+        111.0199966430664,
+        113.01000213623047,
+        null,
+        5073,
+        null,
+        37.5
       ]
     ]
   },
@@ -556,5 +570,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "CITIUSINVT.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

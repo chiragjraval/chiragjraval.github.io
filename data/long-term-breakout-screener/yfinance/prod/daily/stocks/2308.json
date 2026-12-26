@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:2308",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "NUCLEUS",
     "companyName": "Nucleus Soft.",
     "screenerCompanyLink": "https://www.screener.in/company/NUCLEUS/consolidated/",
-    "marketCap": 1617.0,
-    "peRatio": 14.8,
-    "description": "Nucleus Software provides lending and transaction banking products to the global financial services industry. As a pioneer in retail and corporate banking software since 1986. Their software powers the operations of more than 200 Financial Institutions in over 50 countries, supporting retail lending, corporate banking, cash management, mobile and internet banking, automotive finance and other business areas. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Yahoo split 2:1 on 2007-08-03 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -53343,5 +53345,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "NUCLEUS.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:549",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": 17733.0,
     "peRatio": 24.9,
     "description": "Brigade Enterprises Ltd was established in 1986. It is a real estate developer in South India, based in Bengaluru, and expanding its area of operations in other parts of India. It has completed over 250 buildings aggregating to over 70 mn. sqft of developed space in residential, offices, retail, and hospitality sectors across Bengaluru and Mysuru, Chennai, Ahmedabad, Hyderabad, Kochi [1] [2] [3]",
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Yahoo split 1.33333:1 on 2026-06-17 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -37479,5 +37481,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "BRIGADE.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

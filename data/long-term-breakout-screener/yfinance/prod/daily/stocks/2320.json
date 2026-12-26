@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:2320",
     "type": "stock",
@@ -8,12 +8,14 @@
     "companyCode": "ONGC",
     "companyName": "O N G C",
     "screenerCompanyLink": "https://www.screener.in/company/ONGC/consolidated/",
-    "marketCap": 272413.0,
-    "peRatio": 5.48,
-    "description": "ONGC is the largest crude oil and natural gas Company in India, contributing around 71 per cent to Indian domestic production",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 26 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Yahoo split 1.5:1 on 2006-10-27 matched multiple price boundaries; left unchanged.",
+      "Yahoo split 1.5:1 on 2016-12-15 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -62002,5 +62004,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ONGC.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

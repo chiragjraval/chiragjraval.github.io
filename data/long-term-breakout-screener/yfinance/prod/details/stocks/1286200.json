@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286200",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "MONEYVIEW",
     "companyName": "Moneyview",
     "screenerCompanyLink": "https://www.screener.in/company/MONEYVIEW/consolidated/",
-    "marketCap": 8044.0,
-    "peRatio": 15.3,
-    "description": "Incorporated in 2011, Moneyview Ltd offers financial products through its digital platforms. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -29,7 +29,7 @@
     ],
     "rows": [
       [
-        "2026-10-02",
+        "2026-10-01",
         53.880001068115234,
         55.0,
         62.0,
@@ -89,7 +89,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         54.95000076293945,
         50.33000183105469,
         59.45000076293945,
@@ -169,6 +169,18 @@
         48.97999954223633,
         null,
         113419803,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        45.70000076293945,
+        49.400001525878906,
+        49.400001525878906,
+        45.529998779296875,
+        45.70000076293945,
+        null,
+        40562536,
         null,
         null
       ]
@@ -265,5 +277,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "MONEYVIEW.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

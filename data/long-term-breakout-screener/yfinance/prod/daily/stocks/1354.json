@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1354",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "Dropped 11 malformed or conflicting daily row(s)."
+      "Dropped 11 malformed or conflicting daily row(s).",
+      "Yahoo split 10:1 on 2012-10-25 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -55857,5 +55858,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "DHENUBUILD.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

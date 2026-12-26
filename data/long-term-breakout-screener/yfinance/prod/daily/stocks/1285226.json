@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1285226",
+    "type": "stock",
+    "screenerCompanyId": "1285226",
+    "companyCode": "CAPINVIT",
+    "companyName": "Capital Infra",
+    "screenerCompanyLink": "https://www.screener.in/company/CAPINVIT/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        80.0,
+        81.44999694824219,
+        79.61000061035156,
+        80.58999633789062,
+        210034
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "CAPINVIT.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

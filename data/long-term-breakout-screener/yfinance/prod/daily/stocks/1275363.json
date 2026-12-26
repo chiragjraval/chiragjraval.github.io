@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1275363",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "ANZEN",
     "companyName": "Anzen IYEP Trust",
     "screenerCompanyLink": "https://www.screener.in/company/ANZEN/consolidated/",
-    "marketCap": 3248.0,
-    "peRatio": 81.8,
-    "description": "Anzen India Energy Yield Plus Trust is a diversified and growth-oriented energy InvIT focusing on high quality energy assets, with an initial AuM of over INR 2,300 cr. The Trust would be looking to invest in a diversified portfolio of energy assets including transmission lines and renewable power projects to provide long term predictable yield and growth to its investors.",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -3535,5 +3537,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ANZEN.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

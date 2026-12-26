@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:667",
     "type": "stock",
@@ -8,10 +8,14 @@
     "companyCode": "CUB",
     "companyName": "City Union Bank",
     "screenerCompanyLink": "https://www.screener.in/company/CUB/",
-    "marketCap": 19518.0,
-    "peRatio": 13.1,
-    "description": "City Union Bank Limited is a banking company. The Bank's segments include Treasury, Corporate and Wholesale Banking, Retail Banking and Other Banking Operations.(Source : Company Web-site )",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Yahoo split 1.1:1 on 2017-07-13 matched multiple price boundaries; left unchanged.",
+      "Yahoo split 1.1:1 on 2018-07-10 matched multiple price boundaries; left unchanged.",
+      "Yahoo split 1.33333:1 on 2026-06-12 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -48671,5 +48675,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "CUB.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

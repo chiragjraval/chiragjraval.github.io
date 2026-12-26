@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1286346",
+    "type": "stock",
+    "screenerCompanyId": "1286346",
+    "companyCode": "SILLVERTON",
+    "companyName": "Sillverton Inds.",
+    "screenerCompanyLink": "https://www.screener.in/company/SILLVERTON/",
+    "marketCap": 2052.0,
+    "peRatio": 20.2,
+    "description": "Incorporated on May 15, 1995, Silverton Industries is engaged in the manufacturing and marketing of eco-friendly specialty paper and paper-based packaging solutions. [1]",
+    "dataQualityWarnings": [
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
+      "BSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        73.0199966430664,
+        71.51000213623047,
+        73.69999694824219,
+        68.06999969482422,
+        73.0199966430664,
+        null,
+        8422367,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2026-09-30",
+        639.53,
+        35.29,
+        20.42,
+        11.81,
+        225.690137,
+        130.592026,
+        75.528493,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "SILLVERTON.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

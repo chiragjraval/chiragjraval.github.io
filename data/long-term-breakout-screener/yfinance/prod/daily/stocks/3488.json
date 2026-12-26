@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:3488",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "TTKPRESTIG",
     "companyName": "TTK Prestige",
     "screenerCompanyLink": "https://www.screener.in/company/TTKPRESTIG/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 6923.0,
+    "peRatio": 27.1,
+    "description": "TTK Group was founded in 1928 founded by Mr. T.T. Krishnamachari who set up the distribution for a wide range of products ranging from Foods, Personal care products, etc. The company is India’s largest kitchenware company. TTK Prestige was Established in 1955 as a private limited company, TTK went public in 1994. It is among the leading brands in the kitchen equipment space, especially in the pressure cooker segment. [1] In 2012 Company had an Alliances with global high-end brands for high-end cookware/Store ware/Water Filters/ Gas-tops [2]",
+    "dataQualityWarnings": [
+      "Yahoo split 1.2:1 on 2019-05-15 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -53247,5 +53249,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "TTKPRESTIG.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

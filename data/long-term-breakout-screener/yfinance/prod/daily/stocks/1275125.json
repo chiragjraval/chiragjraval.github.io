@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1275125",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "NRL",
     "companyName": "Nupur Recyclers",
     "screenerCompanyLink": "https://www.screener.in/company/NRL/consolidated/",
-    "marketCap": 1424.0,
-    "peRatio": 66.7,
-    "description": "Incorporated in 2019, Nupur Recyclers Ltd is in the business of import and processing /trading of ferrous and nonferrous metals [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Yahoo split 1.1:1 on 2022-02-22 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -9847,5 +9850,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "NRL.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

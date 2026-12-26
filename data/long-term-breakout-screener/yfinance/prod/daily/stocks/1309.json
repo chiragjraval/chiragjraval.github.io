@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1309",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "HESTERBIO",
     "companyName": "Hester Bios",
     "screenerCompanyLink": "https://www.screener.in/company/HESTERBIO/consolidated/",
-    "marketCap": 1773.0,
-    "peRatio": 30.2,
-    "description": "Incorporated in 1987, Hester Biosciences Ltd is one of India’s leading animal healthcare companies and a major manufacturer of poultry and animal vaccines, including a leading position in PPR and Goat Pox vaccines. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 5 malformed or conflicting daily row(s)."
+      "Dropped 5 malformed or conflicting daily row(s).",
+      "Yahoo split 1.5:1 on 2012-09-27 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -53833,5 +53834,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "HESTERBIO.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274301",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "MACPOWER",
     "companyName": "Macpower CNC",
     "screenerCompanyLink": "https://www.screener.in/company/MACPOWER/",
-    "marketCap": 2412.0,
-    "peRatio": 56.1,
-    "description": "Macpower CNC Machines Limited is engaged in the manufacture of Computerized Numerically Controlled (CNC) machines and Lathe Machines. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Yahoo split 1.02:1 on 2020-06-30 matched multiple price boundaries; left unchanged."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -17319,5 +17322,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "MACPOWER.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

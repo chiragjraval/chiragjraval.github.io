@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:865",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "DYNAMATECH",
     "companyName": "Dynamatic Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/DYNAMATECH/consolidated/",
-    "marketCap": 10023.0,
-    "peRatio": 132.0,
-    "description": "Incorporated in 1973, DTL is into manufacturing of hydraulic gear pumps and automotive turbochargers. They serve clients across Aerospace, automotive and hydraulic industries. DTL has manufacturing facilities in Europe and India serving customers across 6 continents. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "NSE: Dropped 5 malformed or conflicting daily row(s)."
+      "NSE: Dropped 5 malformed or conflicting daily row(s).",
+      "Yahoo split 1.33333:1 on 1995-06-19 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -72505,5 +72506,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "DYNAMATECH.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

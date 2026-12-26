@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:799",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "PIRAMALFIN",
     "companyName": "Piramal Finance.",
     "screenerCompanyLink": "https://www.screener.in/company/PIRAMALFIN/consolidated/",
-    "marketCap": 42436.0,
-    "peRatio": 73.4,
-    "description": "Piramal Finance Corporation's main business is of providing loans to Retail customers for construction or purchase of residential property, loans against property, etc.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -173,7 +173,7 @@
         null
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         1743.5,
         1796.0,
         1821.4000244140625,
@@ -281,7 +281,7 @@
         null
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         1763.199951171875,
         1850.0,
         1866.9000244140625,
@@ -329,7 +329,7 @@
         null
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         1998.5999755859375,
         1869.800048828125,
         2073.199951171875,
@@ -425,7 +425,7 @@
         66.66666666666666
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         2131.0,
         2174.89990234375,
         2175.0,
@@ -593,7 +593,7 @@
         2.5
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         2023.300048828125,
         2142.0,
         2174.39990234375,
@@ -653,7 +653,7 @@
         0.0
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         2161.800048828125,
         1820.9000244140625,
         2201.0,
@@ -662,7 +662,7 @@
         1900.6535532680903,
         2354613,
         1888268.4712974648,
-        11.538461538461538
+        5.769230769230769
       ],
       [
         "2026-11-13",
@@ -674,7 +674,7 @@
         1909.2240002447093,
         1521045,
         1873867.550854427,
-        9.25925925925926
+        11.11111111111111
       ],
       [
         "2026-11-20",
@@ -735,6 +735,18 @@
         2980094,
         1850588.9463314689,
         0.0
+      ],
+      [
+        "2026-12-24",
+        1788.800048828125,
+        1814.4000244140625,
+        1839.300048828125,
+        1783.0999755859375,
+        1788.800048828125,
+        1899.772118844233,
+        1249458,
+        1827015.1837302349,
+        1.5151515151515151
       ]
     ]
   },
@@ -2373,7 +2385,7 @@
       "peakDate": "2026-05-08",
       "peakPrice": 2017.5999755859375,
       "status": "BROKEN",
-      "breakoutDate": "2026-11-06"
+      "breakoutDate": "2026-11-08"
     },
     {
       "peakDate": "2026-07-10",
@@ -2388,7 +2400,7 @@
       "breakoutDate": null
     },
     {
-      "peakDate": "2026-11-06",
+      "peakDate": "2026-11-08",
       "peakPrice": 2161.800048828125,
       "status": "UNBROKEN",
       "breakoutDate": null
@@ -2414,10 +2426,10 @@
       "fundamentalsQuarter": "2026-09-30"
     },
     {
-      "eventId": "stock:799:2026-05-08:2026-11-06",
+      "eventId": "stock:799:2026-05-08:2026-11-08",
       "peakDate": "2026-05-08",
       "peakPrice": 2017.5999755859375,
-      "breakoutDate": "2026-11-06",
+      "breakoutDate": "2026-11-08",
       "entryPrice": 2161.800048828125,
       "weeksToBreak": 26,
       "isLongTerm": false,
@@ -2427,7 +2439,7 @@
       "exitPrice": 1841.5,
       "holdWeeks": 4,
       "returnPct": -14.816358663779017,
-      "momentumScore": 11.538461538461538,
+      "momentumScore": 5.769230769230769,
       "fundamentalsScore": 82.23684210526315,
       "fundamentalsQuarter": "2026-09-30"
     }
@@ -2437,5 +2449,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "PIRAMALFIN.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

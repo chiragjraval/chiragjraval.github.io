@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274177",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "SGRL",
     "companyName": "Shree Ganesh Rem",
     "screenerCompanyLink": "https://www.screener.in/company/SGRL/",
-    "marketCap": 1096.0,
-    "peRatio": 90.4,
-    "description": "Shree Ganesh Remedies is an Ankleshwar-based manufacturer of pharmaceutical/API intermediates and specialty and fine chemicals. It also provides custom synthesis and contract manufacturing for pharmaceutical, agrochemical, polymer, and electronics customers across more than 20 countries. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Yahoo split 1.11538:1 on 2020-10-06 matched multiple price boundaries; left unchanged.",
+      "Yahoo split 1.2:1 on 2021-11-01 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -18169,5 +18171,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "SGRL.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

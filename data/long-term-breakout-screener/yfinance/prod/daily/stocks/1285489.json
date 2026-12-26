@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285489",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "BLUSPRING",
     "companyName": "Bluspring Enter.",
     "screenerCompanyLink": "https://www.screener.in/company/BLUSPRING/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2023.0,
+    "peRatio": 84.6,
+    "description": "Incorporated in 2025, Bluspring Enterprises Ltd is in the business as an infrastructure services company [1]",
     "dataQualityWarnings": [
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
@@ -3081,5 +3081,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "BLUSPRING.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

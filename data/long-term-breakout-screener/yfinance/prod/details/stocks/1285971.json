@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285971",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "KISSHT",
     "companyName": "Onemi Technology",
     "screenerCompanyLink": "https://www.screener.in/company/KISSHT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6382.0,
+    "peRatio": 16.8,
+    "description": "Incorporated in 2016, OnEMI Technology Solutions Limited is a technology-enabled lender in India, primarily offering digital loans through its mobile application for various consumption and business needs. [1]",
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -113,7 +113,7 @@
         null
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         275.1000061035156,
         299.6000061035156,
         302.5,
@@ -281,7 +281,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         371.1499938964844,
         347.0,
         386.25,
@@ -341,7 +341,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         345.3999938964844,
         306.0,
         349.1000061035156,
@@ -362,7 +362,7 @@
         null,
         3628811,
         null,
-        50.0
+        100.0
       ],
       [
         "2026-11-20",
@@ -423,6 +423,18 @@
         2449723,
         null,
         0.0
+      ],
+      [
+        "2026-12-24",
+        311.6499938964844,
+        314.0,
+        320.95001220703125,
+        303.20001220703125,
+        311.6499938964844,
+        null,
+        1398308,
+        null,
+        14.285714285714286
       ]
     ]
   },
@@ -598,7 +610,7 @@
       "breakoutDate": null
     },
     {
-      "peakDate": "2026-10-02",
+      "peakDate": "2026-10-01",
       "peakPrice": 371.1499938964844,
       "status": "UNBROKEN",
       "breakoutDate": null
@@ -610,5 +622,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "KISSHT.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

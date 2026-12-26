@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:3554",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "UPL",
     "companyName": "UPL",
     "screenerCompanyLink": "https://www.screener.in/company/UPL/consolidated/",
-    "marketCap": 40853.0,
-    "peRatio": 21.4,
-    "description": "UPL is principally engaged in the business of agrochemicals, industrial chemicals, chemical intermediates, speciality chemicals and production and sale of field crops and vegetable seeds.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 2 malformed or conflicting daily row(s)."
+      "Dropped 2 malformed or conflicting daily row(s).",
+      "Yahoo split 1.5:1 on 2019-07-02 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -61377,5 +61378,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "UPL.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

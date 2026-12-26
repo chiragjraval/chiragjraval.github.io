@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274325",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "MMP",
     "companyName": "MMP Industries",
     "screenerCompanyLink": "https://www.screener.in/company/MMP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 1105.0,
+    "peRatio": 22.2,
+    "description": "Incorporated in 1983, MMP Industries Ltd manufactures and sells aluminium  powder products [1]",
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -17135,5 +17137,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "MMP.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

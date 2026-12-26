@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274694",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": null,
     "peRatio": null,
     "description": null,
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "BSE: Dropped 1 incomplete daily row(s)."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -14399,5 +14401,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "IIFLCAPS.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

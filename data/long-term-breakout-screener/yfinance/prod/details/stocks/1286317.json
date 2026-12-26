@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286317",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "ENCUBE",
     "companyName": "Encube Ethicals",
     "screenerCompanyLink": "https://www.screener.in/company/ENCUBE/consolidated/",
-    "marketCap": 33644.0,
-    "peRatio": 78.7,
-    "description": "Encube Ethicals Limited is a global pharmaceutical formulations company specialising in technically complex topical and transdermal dosage forms. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "NSE history quality issue: too_short."
     ]
@@ -39,6 +39,18 @@
         993.5999755859375,
         null,
         1620297,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        1103.25,
+        998.5499877929688,
+        1114.8499755859375,
+        975.6500244140625,
+        1103.25,
+        null,
+        1043970,
         null,
         null
       ]
@@ -74,5 +86,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ENCUBE.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

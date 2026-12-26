@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286111",
     "type": "stock",
@@ -89,7 +89,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         48.650001525878906,
         50.25,
         52.400001525878906,
@@ -149,7 +149,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         43.43000030517578,
         44.439998626708984,
         45.630001068115234,
@@ -229,6 +229,18 @@
         45.439998626708984,
         null,
         9024541,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        44.22999954223633,
+        45.400001525878906,
+        45.45000076293945,
+        41.79999923706055,
+        44.22999954223633,
+        null,
+        10316392,
         null,
         null
       ]
@@ -358,12 +370,20 @@
       ]
     ]
   },
-  "peaks": [],
+  "peaks": [
+    {
+      "peakDate": "2026-11-20",
+      "peakPrice": 48.88999938964844,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    }
+  ],
   "breakouts": [],
   "priceSource": "yfinance",
   "adjustmentMode": "yfinance_auto_adjust_false",
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "HORIZONIND.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

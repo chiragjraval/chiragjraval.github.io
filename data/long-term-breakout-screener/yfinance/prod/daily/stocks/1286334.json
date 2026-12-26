@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-26T12:15:32",
+  "entity": {
+    "id": "stock:1286334",
+    "type": "stock",
+    "screenerCompanyId": "1286334",
+    "companyCode": "PRISMOYO",
+    "companyName": "Oravel Stays",
+    "screenerCompanyLink": "https://www.screener.in/company/PRISMOYO/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume"
+    ],
+    "rows": [
+      [
+        "2026-12-21",
+        14.989999771118164,
+        15.600000381469727,
+        14.510000228881836,
+        15.100000381469727,
+        31032878
+      ],
+      [
+        "2026-12-22",
+        15.25,
+        15.680000305175781,
+        14.770000457763672,
+        15.100000381469727,
+        16323744
+      ],
+      [
+        "2026-12-23",
+        15.399999618530273,
+        15.399999618530273,
+        14.760000228881836,
+        15.09000015258789,
+        9389985
+      ],
+      [
+        "2026-12-24",
+        15.100000381469727,
+        17.850000381469727,
+        14.9399995803833,
+        17.239999771118164,
+        42400665
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "PRISMOYO.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
+}

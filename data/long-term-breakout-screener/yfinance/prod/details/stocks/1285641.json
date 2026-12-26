@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285641",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "URBANCO",
     "companyName": "Urban Company",
     "screenerCompanyLink": "https://www.screener.in/company/URBANCO/consolidated/",
-    "marketCap": null,
+    "marketCap": 34163.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in December 2014, Urban Company is a technology-driven, full-stack online marketplace offering home and beauty services. [1]",
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -257,7 +257,7 @@
         null
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         124.27999877929688,
         122.33999633789062,
         125.8499984741211,
@@ -365,7 +365,7 @@
         100.0
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         121.80000305175781,
         114.0,
         125.33999633789062,
@@ -413,7 +413,7 @@
         100.0
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         151.66000366210938,
         144.0500030517578,
         156.0,
@@ -509,7 +509,7 @@
         100.0
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         129.8300018310547,
         129.3000030517578,
         139.8000030517578,
@@ -677,7 +677,7 @@
         85.18518518518519
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         156.33999633789062,
         168.99000549316406,
         171.25,
@@ -737,7 +737,7 @@
         57.8125
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         158.1199951171875,
         152.8000030517578,
         162.89999389648438,
@@ -746,7 +746,7 @@
         143.01082399783442,
         18389364,
         40722610.07427914,
-        68.18181818181819
+        66.66666666666667
       ],
       [
         "2026-11-13",
@@ -819,6 +819,18 @@
         57230870,
         45798973.63038522,
         96.15384615384616
+      ],
+      [
+        "2026-12-24",
+        200.6699981689453,
+        206.75,
+        208.89999389648438,
+        193.6999969482422,
+        200.6699981689453,
+        153.93718224736546,
+        30121193,
+        45184158.70370345,
+        91.25
       ]
     ]
   },
@@ -1034,7 +1046,7 @@
       "breakoutDate": "2026-08-28"
     },
     {
-      "peakDate": "2026-05-01",
+      "peakDate": "2026-04-30",
       "peakPrice": 151.66000366210938,
       "status": "BROKEN",
       "breakoutDate": "2026-08-28"
@@ -1076,9 +1088,9 @@
       "isAth": false,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 206.25,
-      "holdWeeks": 2,
-      "returnPct": 4.4726987706170895,
+      "exitPrice": 200.6699981689453,
+      "holdWeeks": 3,
+      "returnPct": 1.6462364654763917,
       "momentumScore": 95.94594594594594,
       "fundamentalsScore": 50.0,
       "fundamentalsQuarter": "2026-09-30"
@@ -1089,5 +1101,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "URBANCO.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

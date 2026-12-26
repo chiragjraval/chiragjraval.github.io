@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286105",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "LALITHAA",
     "companyName": "Lalithaa Jewel",
     "screenerCompanyLink": "https://www.screener.in/company/LALITHAA/",
-    "marketCap": 15288.0,
-    "peRatio": 15.0,
-    "description": "Incorporated in November 1985, Lalithaa Jewellery Mart Limited is a jewellery retail company with a strong regional presence across South India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -89,7 +89,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         387.8500061035156,
         365.8999938964844,
         395.0,
@@ -149,7 +149,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         373.5,
         355.5,
         378.95001220703125,
@@ -229,6 +229,18 @@
         264.79998779296875,
         null,
         12994844,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        273.1499938964844,
+        265.45001220703125,
+        296.8999938964844,
+        254.8000030517578,
+        273.1499938964844,
+        null,
+        11773922,
         null,
         null
       ]
@@ -360,7 +372,7 @@
   },
   "peaks": [
     {
-      "peakDate": "2026-10-02",
+      "peakDate": "2026-10-01",
       "peakPrice": 387.8500061035156,
       "status": "UNBROKEN",
       "breakoutDate": null
@@ -372,5 +384,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "LALITHAA.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

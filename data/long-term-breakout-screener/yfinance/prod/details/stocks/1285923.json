@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285923",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "RIIT",
     "companyName": "RaajMarg Infra",
     "screenerCompanyLink": "https://www.screener.in/company/RIIT/consolidated/",
-    "marketCap": 7089.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Raajmarg Infra Investment Trust (RIIT) is an Infrastructure Investment Trust sponsored by the National Highways Authority of India (NHAI). The Trust owns and operates a diversified portfolio of toll road assets across strategic economic corridors in India [1]",
-    "dataQualityWarnings": []
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -41,7 +43,7 @@
         null
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         109.61000061035156,
         110.0,
         110.88999938964844,
@@ -89,7 +91,7 @@
         null
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         110.4000015258789,
         110.47000122070312,
         112.0,
@@ -185,7 +187,7 @@
         null
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         114.33000183105469,
         113.26000213623047,
         114.5,
@@ -353,7 +355,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         119.5,
         119.30999755859375,
         122.69999694824219,
@@ -413,7 +415,7 @@
         50.0
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         120.0,
         119.11000061035156,
         121.75,
@@ -422,7 +424,7 @@
         null,
         24633,
         null,
-        58.33333333333333
+        33.333333333333336
       ],
       [
         "2026-11-13",
@@ -495,6 +497,18 @@
         312216,
         null,
         8.333333333333334
+      ],
+      [
+        "2026-12-24",
+        118.91000366210938,
+        120.5,
+        120.5,
+        117.0199966430664,
+        118.91000366210938,
+        null,
+        515599,
+        null,
+        19.23076923076923
       ]
     ]
   },
@@ -602,5 +616,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "RIIT.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

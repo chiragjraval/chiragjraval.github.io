@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1284793",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "AIMTRON",
     "companyName": "Aimtron",
     "screenerCompanyLink": "https://www.screener.in/company/AIMTRON/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 4156.0,
+    "peRatio": 68.7,
+    "description": "Incorporated in 2011, Aimtron Electronics Ltd  is in the business of manufacturing Printed Circuit Boards (PCB) and also also provides services related to the designing of PCBs [1]",
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -305,7 +307,7 @@
         null
       ],
       [
-        "2024-11-15",
+        "2024-11-14",
         485.79998779296875,
         525.0,
         525.0,
@@ -509,7 +511,7 @@
         26.923076923076923
       ],
       [
-        "2025-03-14",
+        "2025-03-13",
         390.1000061035156,
         430.0,
         430.0,
@@ -569,7 +571,7 @@
         77.77777777777777
       ],
       [
-        "2025-04-18",
+        "2025-04-17",
         513.2000122070312,
         472.0,
         516.0,
@@ -773,7 +775,7 @@
         91.42857142857143
       ],
       [
-        "2025-08-15",
+        "2025-08-14",
         674.1500244140625,
         711.0,
         715.0,
@@ -1061,7 +1063,7 @@
         12.711864406779661
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         756.4500122070312,
         735.0,
         756.4500122070312,
@@ -1070,7 +1072,7 @@
         711.6781161398932,
         90800,
         293976.8965547875,
-        30.0
+        29.166666666666668
       ],
       [
         "2026-02-06",
@@ -1169,7 +1171,7 @@
         53.67647058823529
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         861.25,
         819.0,
         863.0,
@@ -1217,7 +1219,7 @@
         75.69444444444446
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         1182.8499755859375,
         1010.0,
         1192.300048828125,
@@ -1313,7 +1315,7 @@
         83.75
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         1273.6500244140625,
         1250.0999755859375,
         1290.0,
@@ -1481,7 +1483,7 @@
         98.93617021276596
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         1898.8499755859375,
         1890.25,
         2010.0,
@@ -1541,7 +1543,7 @@
         57.57575757575758
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         1859.0,
         1607.0,
         1995.0,
@@ -1550,7 +1552,7 @@
         1297.6117425992588,
         365900,
         240700.8843053506,
-        81.5
+        80.5
       ],
       [
         "2026-11-13",
@@ -1623,6 +1625,18 @@
         74300,
         213750.65654299437,
         57.075471698113205
+      ],
+      [
+        "2026-12-24",
+        1937.0999755859375,
+        1806.0999755859375,
+        2000.75,
+        1760.0,
+        1937.0999755859375,
+        1440.045086406252,
+        214200,
+        213768.2778550338,
+        65.42056074766356
       ]
     ]
   },
@@ -1813,10 +1827,10 @@
       "peakDate": "2025-11-21",
       "peakPrice": 993.5999755859375,
       "status": "BROKEN",
-      "breakoutDate": "2026-05-01"
+      "breakoutDate": "2026-04-30"
     },
     {
-      "peakDate": "2026-10-02",
+      "peakDate": "2026-10-01",
       "peakPrice": 1898.8499755859375,
       "status": "BROKEN",
       "breakoutDate": "2026-11-13"
@@ -1840,9 +1854,9 @@
       "isAth": false,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 1813.449951171875,
-      "holdWeeks": 76,
-      "returnPct": 170.92702133654552,
+      "exitPrice": 1937.0999755859375,
+      "holdWeeks": 77,
+      "returnPct": 189.40017124677317,
       "momentumScore": 70.0,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2025-03-31"
@@ -1858,9 +1872,9 @@
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 1813.449951171875,
-      "holdWeeks": 58,
-      "returnPct": 97.03916980248178,
+      "exitPrice": 1937.0999755859375,
+      "holdWeeks": 59,
+      "returnPct": 110.47427902116146,
       "momentumScore": 93.75,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2025-09-30"
@@ -1876,34 +1890,34 @@
       "isAth": false,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 1813.449951171875,
-      "holdWeeks": 59,
-      "returnPct": 126.07366402519595,
+      "exitPrice": 1937.0999755859375,
+      "holdWeeks": 60,
+      "returnPct": 141.48848926370215,
       "momentumScore": 80.85106382978724,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2025-09-30"
     },
     {
-      "eventId": "stock:1284793:2025-11-21:2026-05-01",
+      "eventId": "stock:1284793:2025-11-21:2026-04-30",
       "peakDate": "2025-11-21",
       "peakPrice": 993.5999755859375,
-      "breakoutDate": "2026-05-01",
+      "breakoutDate": "2026-04-30",
       "entryPrice": 1182.8499755859375,
       "weeksToBreak": 23,
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 1813.449951171875,
-      "holdWeeks": 33,
-      "returnPct": 53.311915171115686,
+      "exitPrice": 1937.0999755859375,
+      "holdWeeks": 34,
+      "returnPct": 63.76548299173563,
       "momentumScore": 82.1917808219178,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-03-31"
     },
     {
-      "eventId": "stock:1284793:2026-10-02:2026-11-13",
-      "peakDate": "2026-10-02",
+      "eventId": "stock:1284793:2026-10-01:2026-11-13",
+      "peakDate": "2026-10-01",
       "peakPrice": 1898.8499755859375,
       "breakoutDate": "2026-11-13",
       "entryPrice": 1942.050048828125,
@@ -1912,9 +1926,9 @@
       "isAth": true,
       "status": "OPEN",
       "exitDate": "2026-12-24",
-      "exitPrice": 1813.449951171875,
-      "holdWeeks": 5,
-      "returnPct": -6.62187350598148,
+      "exitPrice": 1937.0999755859375,
+      "holdWeeks": 6,
+      "returnPct": -0.25488906659096866,
       "momentumScore": 82.17821782178218,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-09-30"
@@ -1925,5 +1939,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "AIMTRON.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

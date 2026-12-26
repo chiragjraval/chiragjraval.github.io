@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286181",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "AONESTEELS",
     "companyName": "A-One Steels",
     "screenerCompanyLink": "https://www.screener.in/company/AONESTEELS/consolidated/",
-    "marketCap": 4010.0,
-    "peRatio": 33.1,
-    "description": "Incorporated in 2012, A-one Steels India Limited is a backward-integrated steel manufacturer with a diversified product portfolio, offering long, flat steel and industrial products used in the steel manufacturing. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -29,7 +29,7 @@
     ],
     "rows": [
       [
-        "2026-10-02",
+        "2026-10-01",
         416.54998779296875,
         455.0,
         470.0,
@@ -89,7 +89,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         395.5,
         370.0,
         409.95001220703125,
@@ -169,6 +169,18 @@
         570.9000244140625,
         null,
         4018738,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        519.25,
+        575.4500122070312,
+        582.7000122070312,
+        486.79998779296875,
+        519.25,
+        null,
+        4107394,
         null,
         null
       ]
@@ -325,5 +337,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "AONESTEELS.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

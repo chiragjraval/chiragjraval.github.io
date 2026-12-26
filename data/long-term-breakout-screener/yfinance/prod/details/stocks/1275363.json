@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1275363",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "ANZEN",
     "companyName": "Anzen IYEP Trust",
     "screenerCompanyLink": "https://www.screener.in/company/ANZEN/consolidated/",
-    "marketCap": 3248.0,
-    "peRatio": 81.8,
-    "description": "Anzen India Energy Yield Plus Trust is a diversified and growth-oriented energy InvIT focusing on high quality energy assets, with an initial AuM of over INR 2,300 cr. The Trust would be looking to invest in a diversified portfolio of energy assets including transmission lines and renewable power projects to provide long term predictable yield and growth to its investors.",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -77,7 +79,7 @@
         null
       ],
       [
-        "2025-04-18",
+        "2025-04-17",
         106.0,
         106.0,
         106.0,
@@ -281,7 +283,7 @@
         null
       ],
       [
-        "2025-08-15",
+        "2025-08-14",
         116.0999984741211,
         118.0,
         118.0,
@@ -569,7 +571,7 @@
         38.88888888888889
       ],
       [
-        "2026-01-30",
+        "2026-02-01",
         117.0,
         117.0,
         117.0,
@@ -578,7 +580,7 @@
         null,
         525000,
         null,
-        18.42105263157895
+        13.157894736842104
       ],
       [
         "2026-02-06",
@@ -677,7 +679,7 @@
         81.48148148148148
       ],
       [
-        "2026-04-03",
+        "2026-04-02",
         125.0,
         125.0,
         125.0,
@@ -725,7 +727,7 @@
         66.12903225806451
       ],
       [
-        "2026-05-01",
+        "2026-04-30",
         125.0,
         125.0,
         125.0,
@@ -821,7 +823,7 @@
         69.23076923076923
       ],
       [
-        "2026-06-26",
+        "2026-06-25",
         130.0,
         130.0,
         130.0,
@@ -989,7 +991,7 @@
         14.150943396226415
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         129.5,
         129.9499969482422,
         129.9499969482422,
@@ -1049,7 +1051,7 @@
         56.89655172413793
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         132.0,
         132.0,
         132.0,
@@ -1058,7 +1060,7 @@
         125.28423202390957,
         0,
         1004376.2952655444,
-        55.93220338983051
+        39.83050847457628
       ],
       [
         "2026-11-13",
@@ -1070,7 +1072,7 @@
         125.54759547395233,
         0,
         964988.9895688564,
-        31.666666666666664
+        32.5
       ],
       [
         "2026-11-20",
@@ -1131,6 +1133,18 @@
         0,
         794465.0980363208,
         10.0
+      ],
+      [
+        "2026-12-24",
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        127.0,
+        126.01806586238743,
+        50000,
+        765270.3883094063,
+        2.272727272727273
       ]
     ]
   },
@@ -1505,7 +1519,7 @@
       "status": "OPEN",
       "exitDate": "2026-12-24",
       "exitPrice": 127.0,
-      "holdWeeks": 41,
+      "holdWeeks": 42,
       "returnPct": 5.833333333333335,
       "momentumScore": 64.58333333333333,
       "fundamentalsScore": 77.77777777777777,
@@ -1517,5 +1531,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "ANZEN.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

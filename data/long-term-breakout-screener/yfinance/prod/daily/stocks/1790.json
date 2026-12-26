@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1790",
     "type": "stock",
@@ -8,10 +8,11 @@
     "companyCode": "KIRLFER",
     "companyName": "Kirl. Ferrous",
     "screenerCompanyLink": "https://www.screener.in/company/KIRLFER/",
-    "marketCap": 5787.0,
-    "peRatio": 14.6,
-    "description": "KFIL, incorporated in 1991, is a part of the Pune-based Kirloskar Group. KFIL manufactures pig  iron and ferrous castings such as cylinder blocks, cylinder heads, and transmission parts and different types of housings required by automobile, tractor and diesel engine industries. It is one of the leading players in foundry-grade pig iron manufacturing and ferrous castings in the domestic market. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
@@ -48641,5 +48642,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "KIRLFER.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

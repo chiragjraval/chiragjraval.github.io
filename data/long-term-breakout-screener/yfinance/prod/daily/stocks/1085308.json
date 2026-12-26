@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1085308",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "CEINSYS",
     "companyName": "Ceinsys Tech",
     "screenerCompanyLink": "https://www.screener.in/company/CEINSYS/consolidated/",
-    "marketCap": 1156.0,
-    "peRatio": 8.22,
-    "description": "Incorporated in 1998, Ceinsys Tech Ltd provides Enterprise Geospatial & Engineering Services and sale of software and electricity [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Yahoo split 1.1:1 on 2017-08-10 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -24025,5 +24026,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "CEINSYS.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

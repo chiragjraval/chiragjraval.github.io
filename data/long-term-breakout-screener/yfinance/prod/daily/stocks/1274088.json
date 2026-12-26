@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1274088",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "CDSL",
     "companyName": "C D S L",
     "screenerCompanyLink": "https://www.screener.in/company/CDSL/consolidated/",
-    "marketCap": 28591.0,
-    "peRatio": 56.6,
-    "description": "Central Depository Services Limited is a Market Infrastructure Institution (MII), part of the capital market structure, providing services to all market participants - exchanges, clearing corporations, depository participants (DPs), issuers and investors. It is a facilitator for holding of securities in the dematerialised form and an enabler for securities transactions. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -26,11 +28,11 @@
     "rows": [
       [
         "2017-06-30",
-        250.0,
-        269.95001220703125,
-        250.0,
-        261.75,
-        49138291
+        125.0,
+        134.97500610351562,
+        125.0,
+        130.875,
+        98276582
       ],
       [
         "2017-07-03",
@@ -18783,5 +18785,20 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "CDSL.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [
+    {
+      "eventDate": "2024-08-23",
+      "boundaryDate": "2017-07-03",
+      "splitRatio": 2.0,
+      "observedCloseRatio": 1.9969483585291075,
+      "observedAdjCloseRatio": 1.9969484187196151,
+      "symbol": "CDSL.NS",
+      "source": "Yahoo Stock Splits",
+      "affectedBars": 1,
+      "firstAffectedDate": "2017-06-30",
+      "lastAffectedDate": "2017-06-30",
+      "adjustment": "divide_pre_event_ohlc_and_volume"
+    }
+  ]
 }

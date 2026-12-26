@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286086",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "LEAPIND",
     "companyName": "Leap India",
     "screenerCompanyLink": "https://www.screener.in/company/LEAPIND/consolidated/",
-    "marketCap": 6646.0,
-    "peRatio": 97.4,
-    "description": "Incorporated in 2013, LEAP India Ltd specializes in sustainable supply chain and asset-pooling solutions. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -113,7 +113,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         137.02999877929688,
         139.75,
         142.39999389648438,
@@ -173,7 +173,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         121.97000122070312,
         118.5199966430664,
         124.88999938964844,
@@ -253,6 +253,18 @@
         152.5500030517578,
         null,
         11444213,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        150.8699951171875,
+        153.72000122070312,
+        156.10000610351562,
+        145.30999755859375,
+        150.8699951171875,
+        null,
+        5570152,
         null,
         null
       ]
@@ -389,5 +401,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "LEAPIND.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

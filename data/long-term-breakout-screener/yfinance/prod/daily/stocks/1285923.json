@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1285923",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "RIIT",
     "companyName": "RaajMarg Infra",
     "screenerCompanyLink": "https://www.screener.in/company/RIIT/consolidated/",
-    "marketCap": 7089.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Raajmarg Infra Investment Trust (RIIT) is an Infrastructure Investment Trust sponsored by the National Highways Authority of India (NHAI). The Trust owns and operates a diversified portfolio of toll road assets across strategic economic corridors in India [1]",
-    "dataQualityWarnings": []
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -1519,5 +1521,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "RIIT.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:2061",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "MENONBE",
     "companyName": "Menon Bearings",
     "screenerCompanyLink": "https://www.screener.in/company/MENONBE/consolidated/",
-    "marketCap": 2082.0,
-    "peRatio": 40.1,
-    "description": "Incorporated in 1991, Menon Bearings Ltd manufactures & exports Auto Components [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Yahoo split 1.2:1 on 2016-08-30 matched multiple price boundaries; left unchanged."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -23345,5 +23346,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "MENONBE.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

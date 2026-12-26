@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1284793",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "AIMTRON",
     "companyName": "Aimtron",
     "screenerCompanyLink": "https://www.screener.in/company/AIMTRON/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 4156.0,
+    "peRatio": 68.7,
+    "description": "Incorporated in 2011, Aimtron Electronics Ltd  is in the business of manufacturing Printed Circuit Boards (PCB) and also also provides services related to the designing of PCBs [1]",
+    "dataQualityWarnings": [
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -5087,5 +5089,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "AIMTRON.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1286129",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "LUMINO",
     "companyName": "Lumino Inds",
     "screenerCompanyLink": "https://www.screener.in/company/LUMINO/",
-    "marketCap": 2570.0,
-    "peRatio": 14.5,
-    "description": "Lumino Industries Limited, headquartered in Kolkata and equipped with a manufacturing facility in Howrah, has expertise in serving the power and energy sector. It is a leading manufacturer of a wide range of products, including Cables, Conductors and Wires. It offers Engineering, Procurement, and Construction (EPC) major, deliver projects in key infrastructure sectors such as Distribution & Transmission, Railway electrification, Reconductoring with HTLS Conductors, Solar power projects and EHV [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
@@ -77,7 +77,7 @@
         null
       ],
       [
-        "2026-10-02",
+        "2026-10-01",
         96.4800033569336,
         105.5,
         107.9800033569336,
@@ -137,7 +137,7 @@
         null
       ],
       [
-        "2026-11-06",
+        "2026-11-08",
         93.41000366210938,
         88.0,
         105.0,
@@ -217,6 +217,18 @@
         87.3499984741211,
         null,
         6876935,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        84.37999725341797,
+        87.30000305175781,
+        87.36000061035156,
+        81.8499984741211,
+        84.37999725341797,
+        null,
+        5693245,
         null,
         null
       ]
@@ -373,5 +385,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "LUMINO.NS",
   "selectedExchange": "NSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }

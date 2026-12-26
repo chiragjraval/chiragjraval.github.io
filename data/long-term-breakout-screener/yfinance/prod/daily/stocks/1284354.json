@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T00:39:23",
+  "generatedAt": "2026-12-26T12:15:32",
   "entity": {
     "id": "stock:1284354",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "CUBEINVIT",
     "companyName": "Cube Highways",
     "screenerCompanyLink": "https://www.screener.in/company/CUBEINVIT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 20847.0,
+    "peRatio": 85.1,
+    "description": "Incorporated in 2022, Cube Highways Trust is registered with SEBI as an Infrastructure Investment Trust for roads assets [1]",
+    "dataQualityWarnings": [
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -5231,5 +5233,6 @@
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "CUBEINVIT.BO",
   "selectedExchange": "BSE",
-  "appliedOverrides": []
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": []
 }
