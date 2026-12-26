@@ -1,0 +1,528 @@
+# YFinance Logic and Chart Enhancement - Execution Plan
+
+Date: 2026-12-26
+
+Status: Planning only - implementation not started
+
+## Phase completion guidance
+
+The executing agent must follow this guidance at the end of every phase, before moving to the next phase:
+
+- [ ] Commit all implementation, test, fixture, documentation, and plan changes made for that phase to Git.
+- [ ] Push the commit to the repository's configured remote.
+- [ ] Update this execution-plan document by marking the completed checklist items as `- [x]`.
+- [ ] Add a concise entry to the Progress Log with the date, completed phase, key changes, and validation performed.
+- [ ] Do not mark a phase complete until its required tests and exit criteria pass.
+- [ ] If validation fails, leave the phase items unchecked, document the blocker in the Progress Log, and do not proceed to the next phase.
+- [ ] Keep the commit scoped to the phase and avoid bundling unrelated changes.
+- [ ] Use a commit message that identifies the enhancement and phase.
+
+Requirements source:
+
+- [Breakout YFinance Logic Enhancement Requirements](breakout-yfinance-logic-enhancement-requirements.md)
+
+## 1. Goal
+
+Enhance the YFinance-backed Long-Term Breakout Screener while preserving the existing YFinance and Screener data-source rollout:
+
+1. Keep weekly candles as the breakout, peak, entry, and trade-exit timeframe.
+2. Calculate 50-period EMAs for weekly and daily high, low, and close values.
+3. Calculate Supertrend for weekly and daily candles.
+4. Identify peaks from candle highs and confirm breakouts from candle closes.
+5. Trail open weekly trades using weekly Supertrend and close trades when weekly close falls below it.
+6. Leave fundamentals and momentum score research and implementation until after all non-score work is complete.
+7. Let users choose daily or weekly charts, select candle/volume/line chart styles, and hide indicators.
+8. Render Supertrend and HLC 50-EMA lines with the required colors.
+
+## 2. Scope and non-goals
+
+### In scope
+
+- YFinance Python pipeline analytics and generated JSON contracts.
+- YFinance daily detail documents and weekly detail documents.
+- Stock chart UI and shared chart controls.
+- Persistence of user chart preferences.
+- Unit, fixture, contract, and UI validation.
+- Final-phase fundamentals/momentum research with a written recommendation.
+- Backward-compatible output handling for existing cached/older data where practical.
+
+### Non-goals
+
+- Changing the existing Java/Screener pipeline unless a shared output contract is directly affected.
+- Making daily candles trigger breakout or exit trades.
+- Removing existing ATH, long-term, short-term, mapping, retry, corporate-action, or adjustment behavior.
+- Changing the Nifty 500 benchmark source without a separate data-source decision.
+- Implementing a fundamentals or momentum replacement until the final research and backtest gate is approved.
+
+## 3. Confirmed implementation decisions
+
+- Breakout detection remains weekly and must use the weekly peak `high`.
+- A breakout is accepted only when the weekly `close` is strictly higher than the previous peak's `high`.
+- The existing 2% breakout buffer and 50-week close EMA entry filter must remain in force unless the requirements explicitly replace them.
+- Once a trade opens, its trail is the weekly Supertrend value.
+- A trade closes on the first weekly candle whose close is below weekly Supertrend.
+- Daily Supertrend and daily HLC EMAs are indicator calculations for charting; they do not trigger breakouts or exits.
+- The long-term/short-term, ATH/non-ATH, hold, return, momentum, and fundamentals fields remain available.
+- Chart duration and indicator visibility defaults must be explicit and persisted.
+- Supertrend uses a 10-period ATR with a 3.0 multiplier for both daily and weekly candles.
+- EMA 50 high, low, and close values remain `null` until 50 valid observations are available.
+- The initial chart duration is weekly.
+- The initial chart style is volume candles.
+- Supertrend and HLC 50-EMAs are shown by default.
+- The YFinance JSON schema version is bumped after the additive indicator fields are implemented.
+- Volume candles retain the normal OHLC candle body and wick representation; only candle-body thickness varies with that candle's volume.
+- Candle-body thickness is scaled monotonically from the visible-volume range, with bounded minimum and maximum widths so low-volume and high-volume candles remain readable.
+- Bullish candle bodies use the bullish candle color and bearish candle bodies use the bearish candle color; color can optionally be based on the previous close only if it is enabled as a separate confirmed setting.
+- Volume candles do not require a separate volume panel, because volume is already represented by candle thickness.
+
+## 4. Volume-candle reference
+
+- TradingView describes volume candles as standard OHLC candles whose bodies vary in thickness according to trading volume.
+- The implementation will therefore preserve open, high, low, close, wicks, and bullish/bearish candle semantics.
+- The volume value controls only the body width; it does not change OHLC prices or separate volume-bars logic.
+- Reference: [Understanding volume candle charts](https://in.tradingview.com/support/solutions/43000724995-understanding-volume-candle-charts/)
+
+## 5. Phase 0 - Baseline and research
+
+### 5.1 Capture baseline behavior
+
+- [x] Read the current YFinance `analytics.py`, `dataset.py`, `yfinance_client.py`, and validation modules.
+- [x] Record current peak, ATH, 2% threshold, 50-EMA entry, and EMA50 exit behavior.
+- [x] Record current weekly and daily columns, file paths, and schema version.
+- [x] Record current frontend chart and detail-loading behavior.
+- [x] Run the smallest existing YFinance test suite as a baseline.
+- [x] Save baseline fixture outputs for representative peaks and exits.
+
+**Phase 0 exit criteria**
+
+- [x] Baseline tests pass.
+- [x] Baseline confirms the selected Supertrend parameters and chart defaults.
+- [x] JSON and UI contract decisions are recorded.
+- [x] Commit and push the Phase 0 changes.
+- [x] Mark completed Phase 0 checklist items and update the Progress Log.
+
+## 6. Phase 1 - Indicator and data-contract foundation
+
+### 6.1 Add indicator models
+
+- [ ] Add daily and weekly HLC 50-EMA fields to indicator calculation structures.
+- [ ] Preserve `ema50` as the close EMA alias for backward compatibility if feasible.
+- [ ] Add explicit names for `ema50High` and `ema50Low`.
+- [ ] Add a Supertrend value and trend/direction field for daily and weekly series.
+- [ ] Keep incomplete warm-up values as `null`; do not leak negative or stale values.
+- [ ] Reject or report non-finite ATR, EMA, or Supertrend values.
+
+### 6.2 Implement Supertrend
+
+- [ ] Add a tested ATR/Wilder implementation or reuse an existing vetted implementation.
+- [ ] Define daily Supertrend inputs: adjusted daily high, low, and close.
+- [ ] Define weekly Supertrend inputs: weekly high, low, close, aggregated from adjusted daily bars.
+- [ ] Define deterministic basic bands and final trend bands.
+- [ ] Persist both the Supertrend line value and direction so the UI can render green/red segments.
+- [ ] Parameterize ATR period and multiplier; do not hard-code undocumented constants.
+
+### 6.3 Implement weekly HLC EMAs
+
+- [ ] Calculate 50 EMA for weekly high.
+- [ ] Calculate 50 EMA for weekly low.
+- [ ] Calculate 50 EMA for weekly close.
+- [ ] Keep close EMA in existing `ema50` output as a compatibility alias.
+- [ ] Add additive EMA columns to the weekly stock document.
+- [ ] Optionally calculate index HLC EMAs only if index OHLC is available; do not fabricate OHLC where only close exists.
+
+### 6.4 Implement daily HLC EMAs and Supertrend
+
+- [ ] Add 50 EMA high/low/close values to the daily stock output.
+- [ ] Add daily Supertrend value and direction to the daily stock output.
+- [ ] Retain raw OHLCV values and adjustment audit metadata.
+- [ ] Filter daily rows to `asOfWeek` consistently.
+- [ ] Extend validation to ensure ascending dates and valid daily OHLC relationships.
+
+**Phase 1 exit criteria**
+
+- [ ] Unit tests cover EMA warm-up, reset, HLC values, ATR, and Supertrend direction changes.
+- [ ] Fixture tests cover daily/weekly calculation boundaries.
+- [ ] Generated JSON contains the additive fields without corrupting OHLC or volume values.
+- [ ] Commit and push the Phase 1 changes.
+- [ ] Mark completed Phase 1 checklist items and update the Progress Log.
+
+## 7. Phase 2 - Breakout and trade logic
+
+### 7.1 High-based peak detection
+
+- [ ] Replace the peak comparison price source with weekly candle `high`.
+- [ ] Keep the 5-neighbor local peak rule on weekly candles.
+- [ ] Store `peakPrice` as the peak candle's high.
+- [ ] Preserve `peakDate` and existing duplicate-breakout resolution.
+- [ ] Recalculate ATH from the peak at peak formation time, not from a later candle.
+
+### 7.2 Close-based breakout confirmation
+
+- [ ] Scan forward only on weekly candles.
+- [ ] Compare current weekly close with the previous peak high.
+- [ ] Accept the breakout only when close is strictly or inclusively above peak high according to the approved threshold:
+  - Requirements state higher than the peak high.
+  - Keep the existing 2% and 50-EMA rules only if they remain an approved additional gate.
+- [ ] For current behavior, preserve 2% and close-above-EMA filters unless explicitly changed.
+- [ ] Keep sub-threshold closes from consuming or moving the same peak.
+- [ ] Set entry price to the qualifying candle close.
+
+### 7.3 Weekly Supertrend trade exit
+
+- [ ] Remove close/EMA50 trail dependency for YFinance enhanced trades after approval.
+- [ ] Scan after the breakout candle for the first weekly close below weekly Supertrend.
+- [ ] Close the trade on that candle.
+- [ ] Store exit date and exit close.
+- [ ] Keep open trades as OPEN with exit date set to `asOfWeek` and latest close used as provisional exit.
+- [ ] Recalculate hold weeks and return percentage against the Supertrend exit or open latest close.
+- [ ] Retain existing ATH, long-term, short-term, momentum, and fundamentals joins.
+
+### 7.4 Contract and validation updates
+
+- [ ] Add or update weekly stock columns for Supertrend and HLC EMAs.
+- [ ] Add daily stock columns for Supertrend and HLC EMAs.
+- [ ] Keep `price`/`close` compatibility where appropriate.
+- [ ] Add schema fields for indicator direction and period metadata.
+- [ ] Add `schemaVersion` bump to the YFinance detail and summary contracts.
+- [ ] Update JSON validation and parity checks.
+- [ ] Ensure retry-failed and partial merge preserve all new fields.
+
+**Phase 2 exit criteria**
+
+- [ ] Peak tests prove high-based peaks and close-based confirmation.
+- [ ] Trade tests prove Supertrend entry/exit behavior.
+- [ ] Existing ATH and short/long-term classification tests remain stable except for explicitly changed values.
+- [ ] Contract validation passes for weekly and daily documents.
+- [ ] Commit and push the Phase 2 changes.
+- [ ] Mark completed Phase 2 checklist items and update the Progress Log.
+
+## 8. Phase 3 - Dataset and pipeline integration
+
+- [ ] Update `STOCK_WEEKLY_COLUMNS` with high/low/close EMAs and weekly Supertrend fields.
+- [ ] Update `STOCK_DAILY_COLUMNS` with daily high/low/close EMAs and Supertrend fields.
+- [ ] Update weekly `_weekly_stock_rows` generation.
+- [ ] Update daily `_daily_stock_rows` generation.
+- [ ] Include indicator metadata in stock detail documents.
+- [ ] Include indicator metadata in daily detail documents.
+- [ ] Update index outputs only if corresponding OHLC and indicator values are available.
+- [ ] Update stale, retry, merge, and cleanup paths.
+- [ ] Update parity and dataset validation.
+- [ ] Rebuild test and production YFinance datasets only after tests pass.
+- [ ] Confirm no Java/Screener files are modified.
+
+**Phase 3 exit criteria**
+
+- [ ] Full YFinance test suite passes.
+- [ ] Test dataset contains valid weekly/daily indicator columns.
+- [ ] Retry-failed merge retains the new fields.
+- [ ] Existing consumers do not crash on additive fields.
+- [ ] Commit and push the Phase 3 changes.
+- [ ] Mark completed Phase 3 checklist items and update the Progress Log.
+
+## 9. Phase 4 - React chart duration and style controls
+
+### 10.1 Data loading
+
+- [ ] Add a daily detail parser for `daily/stocks/<id>.json`.
+- [ ] Extend `detailData.js` with `parseDaily`.
+- [ ] Use `dailyFile` from the stock summary/detail.
+- [ ] Keep weekly data as the source for weekly breakout markers and trade status.
+- [ ] Synchronize the chart active date across daily and weekly panes.
+- [ ] Use the nearest daily row for tooltips while displaying weekly trade markers.
+
+### 10.2 Duration control
+
+- [ ] Add a Daily/Weekly segmented control at the stock detail chart header or shared filter area.
+- [ ] Persist selection in `localStorage`.
+- [ ] Default to weekly.
+- [ ] Regenerate chart ticks and bar/candle widths for daily or weekly mode.
+- [ ] Preserve zoom and crosshair behavior across duration changes.
+- [ ] For daily mode, calculate visible range from daily rows.
+- [ ] For weekly mode, preserve existing weekly behavior.
+
+### 10.3 Chart style control
+
+- [ ] Add three style options:
+  - Simple candles
+  - Volume candles
+  - Close line
+- [ ] Persist selection in `localStorage`.
+- [ ] Default to volume candles.
+- [ ] Implement OHLC candle primitives in the common chart package or a stock-specific SVG implementation.
+- [ ] For simple candles, render standard OHLC candles with fixed body width and wicks.
+- [ ] For volume candles, render the same OHLC candle structure as simple candles, but scale each candle-body thickness monotonically with that candle's volume.
+- [ ] Define the volume width range from visible candles or the full series consistently, with minimum and maximum body widths to avoid unreadable bars.
+- [ ] Keep candle bodies and wicks aligned to the OHLC price scale.
+- [ ] Do not add a separate volume pane for volume candles because thickness is the volume encoding.
+- [ ] For close line, preserve the current close line chart behavior.
+
+### 10.4 Indicator visibility
+
+- [ ] Add toggles or checkboxes for Supertrend.
+- [ ] Add individual or combined toggles for 50 EMA high, close, and low.
+- [ ] Hide/show only the relevant chart series; do not remove underlying indicator values.
+- [ ] Persist visibility selections locally.
+- [ ] Update the chart legend dynamically to show only visible series.
+- [ ] Ensure no indicator toggle changes trade or breakout calculations.
+
+### 10.5 Required indicator colors
+
+- [ ] Render Supertrend bullish/green lines in green.
+- [ ] Render Supertrend bearish/red lines in red.
+- [ ] Render 50 EMA high in orange.
+- [ ] Render 50 EMA close in blue.
+- [ ] Render 50 EMA low in green.
+- [ ] Use existing theme tokens where possible and centralize chart colors.
+- [ ] Ensure legends use exactly the same colors as chart lines.
+
+### 10.6 Chart tooltip
+
+- [ ] Add open/high/low/close/volume values for selected daily or weekly candle.
+- [ ] Add visible Supertrend value and trend direction.
+- [ ] Add visible HLC EMA values.
+- [ ] Preserve existing peak, breakout, trade, momentum, and fundamentals tooltip sections.
+- [ ] Handle missing warm-up values clearly as `—`, not `0`.
+
+**Phase 4 exit criteria**
+
+- [ ] Daily/weekly duration switching works without stale chart state.
+- [ ] All three chart styles render valid data.
+- [ ] Indicator toggles persist and update the chart/legend.
+- [ ] Required colors are applied consistently.
+- [ ] Existing chart interactions remain functional.
+- [ ] Commit and push the Phase 4 changes.
+- [ ] Mark completed Phase 4 checklist items and update the Progress Log.
+
+## 10. Phase 5 - UI integration and responsive behavior
+
+- [ ] Add controls to `StockDetailPanel.jsx` or a dedicated chart-controls component.
+- [ ] Pass duration, chart style, and indicator visibility through chart props.
+- [ ] Update chart aria labels and keyboard-accessible control states.
+- [ ] Update CSS in `App.css` for segmented controls and checkboxes.
+- [ ] Verify desktop and mobile layouts.
+- [ ] Verify zoom, range reset, tooltip sync, and chart legend layout.
+- [ ] Preserve the existing price scale (log/linear) control.
+- [ ] Avoid recalculating trade markers when only chart presentation settings change.
+
+**Phase 5 exit criteria**
+
+- [ ] UI controls are discoverable and accessible.
+- [ ] Mobile chart remains usable.
+- [ ] No layout overflow or crosshair mismatch.
+- [ ] Existing line chart behavior is not broken.
+- [ ] Commit and push the Phase 5 changes.
+- [ ] Mark completed Phase 5 checklist items and update the Progress Log.
+
+## 11. Phase 6 - Tests
+
+### 11.1 Python analytics tests
+
+- [ ] Extend `test_analytics_and_overrides.py` for HLC EMAs.
+- [ ] Add Supertrend trend-up, trend-down, reversals, warm-up, and flat ATR tests.
+- [ ] Add high-based peak tests.
+- [ ] Add close-above-high breakout tests.
+- [ ] Add weekly-close-below-Supertrend exit tests.
+- [ ] Verify daily indicators do not enter or exit weekly trades.
+- [ ] Preserve and update ATH, 2%, EMA entry, return, hold, and short-term tests.
+
+### 11.2 Python dataset/contract tests
+
+- [ ] Update output-column assertions.
+- [ ] Validate daily and weekly indicator values.
+- [ ] Add retry/merge assertions for new fields.
+- [ ] Add stale-data and missing-indicator assertions.
+- [ ] Update parity fixtures.
+- [ ] Verify JSON serialization rejects `NaN`/infinite values.
+
+### 11.3 Frontend tests
+
+- [ ] Add `parseDaily` tests.
+- [ ] Add chart-duration preference tests.
+- [ ] Add chart-style preference tests.
+- [ ] Add indicator-visibility and persistence tests.
+- [ ] Add candle data/range tests if chart helpers are extracted.
+- [ ] Add tooltip tests for HLC, Supertrend, and missing indicators.
+- [ ] Run the existing Node test suite.
+
+### 11.4 Integration tests
+
+- [ ] Generate a test YFinance dataset.
+- [ ] Load it in the Vite app.
+- [ ] Verify stock detail daily and weekly tabs.
+- [ ] Verify a known peak/breakout/exit fixture.
+- [ ] Verify chart controls and indicator colors in a browser.
+
+**Phase 6 exit criteria**
+
+- [ ] Targeted Python tests pass.
+- [ ] Targeted frontend tests pass.
+- [ ] Production build succeeds.
+- [ ] Browser smoke test passes.
+- [ ] Commit and push the Phase 6 changes.
+- [ ] Mark completed Phase 6 checklist items and update the Progress Log.
+
+## 12. Phase 7 - Backward compatibility, deployment, and rollout
+
+- [ ] Preserve old YFinance detail files in a test dataset until validators are approved.
+- [ ] Make new frontend fields optional while a new dataset is rolling out.
+- [ ] Default chart controls to safe values if fields are missing.
+- [ ] Update all YFinance validators and fixtures together for the bumped schema version.
+- [ ] Keep Java/Screener output unchanged.
+- [ ] Run a test pipeline before production.
+- [ ] Verify test and production output paths.
+- [ ] Update deployment workflow only if new artifacts or selectors require it.
+- [ ] Deploy frontend and dataset atomically or in a verified compatible order.
+- [ ] Capture representative production spot checks.
+
+**Phase 7 exit criteria**
+
+- [ ] Test output and UI pass.
+- [ ] Production output remains readable.
+- [ ] Existing data-source toggle behavior remains intact.
+- [ ] No old consumer fails due to missing or extra fields.
+- [ ] Commit and push the Phase 7 changes.
+- [ ] Mark completed Phase 7 checklist items and update the Progress Log.
+
+## 13. Phase 8 - Release verification checkpoint
+
+- [ ] Complete a production smoke test for all non-fundamentals/momentum enhancements.
+- [ ] Verify peak high, close breakout, weekly Supertrend exit, daily/weekly indicators, chart styles, and indicator visibility.
+- [ ] Confirm existing fundamentals and momentum scores are unchanged from the pre-enhancement implementation.
+- [ ] Confirm the release is usable and stable before starting score research.
+- [ ] Record any remaining questions or defects and address only non-score issues.
+
+**Phase 8 exit criteria**
+
+- [ ] Every non-score implementation and test phase is complete.
+- [ ] Production verification passes.
+- [ ] Fundamentals and momentum scores remain on their existing behavior for this release.
+- [ ] Commit and push the Phase 8 changes.
+- [ ] Mark completed Phase 8 checklist items and update the Progress Log.
+
+## 14. Phase 9 - Fundamentals and momentum analysis and implementation
+
+This is the final enhancement phase. Do not start it until Phases 0-8 are complete.
+
+### 14.1 Capture the final pre-change score baseline
+
+- [ ] Capture current TTM sales/net-profit durability and current 26-week absolute/relative momentum behavior.
+- [ ] Export representative fixture outputs and historical score distributions.
+- [ ] Record current score fields, joins, contracts, UI labels, and tests.
+- [ ] Run the existing score-related tests as a baseline.
+
+### 14.2 Research fundamentals alternatives
+
+- [ ] Review authoritative sources for TTM growth, return on equity, return on capital employed, earnings growth, and balance-sheet quality.
+- [ ] Compare candidates against current TTM sales/net-profit durability and quarterly immediate-versus-prior-quarter logic.
+- [ ] Identify which data is already available through Screener and what fields require a new source or parser.
+- [ ] Evaluate:
+  - TTM revenue growth
+  - TTM earnings growth
+  - consecutive-quarter growth consistency
+  - operating margin trend
+  - debt-to-equity or interest-cover trend
+  - ROE/ROCE trend
+  - earnings quality and accrual-related indicators
+- [ ] State for every candidate why it may improve the system, including false-positive risk, data availability, restatement risk, and calculation assumptions.
+- [ ] Produce a recommendation matrix with "keep", "add", "replace", or "defer" for each candidate.
+
+### 14.3 Research momentum alternatives
+
+- [ ] Compare the current 26-week relative momentum plus absolute/relative percentile score with established alternatives.
+- [ ] Evaluate:
+  - 12-minus-1 month return
+  - 6-month and 3-month returns
+  - 52-week relative strength percentile
+  - dual-momentum absolute and relative return
+  - trend/price above 50-week EMA
+  - volume confirmation
+- [ ] Explain improvements in responsiveness, ranking stability, benchmark robustness, and survivorship or look-ahead bias.
+- [ ] Document calculation windows, benchmark treatment, percentile universe, missing-price handling, and rebalance frequency.
+
+### 14.4 Backtest and recommendation
+
+- [ ] Use fixture and/or historical YFinance data to compare current and candidate score approaches.
+- [ ] Compare breakout false positives, open-trade duration, return, drawdown, and weekly false exit rate.
+- [ ] Avoid look-ahead; join fundamentals only at the first later date on which they would have been available.
+- [ ] Deliver a short report in the plan folder or a referenced report file:
+  - Current approach
+  - Candidate approach
+  - Why it improves the system
+  - Risks and limitations
+  - Required data
+  - Recommended rollout stage
+- [ ] Add an explicit approval checkpoint before replacing or extending existing score formulas.
+
+### 14.5 Fundamentals implementation
+
+- [ ] Only implement the approved fundamentals formula.
+- [ ] Add it as a named, unit-tested function.
+- [ ] Keep existing `fundamentalsScore` as a compatibility field if the additive schema permits.
+- [ ] Add recommended new fields instead of silently overwriting existing meaning.
+- [ ] Prevent missing fields from inflating or zeroing scores.
+- [ ] Join the latest known fundamental quarter at the breakout date.
+- [ ] Document why the formula improves sales/net-profit TTM durability.
+
+### 14.6 Momentum implementation
+
+- [ ] Only implement the approved momentum formula.
+- [ ] Add approved benchmark alignment and missing-data handling.
+- [ ] Preserve current `momentumScore` during rollout.
+- [ ] Add method/version metadata to output.
+- [ ] Add fixture tests for 13-, 26-, 52-week, benchmark, and missing-data cases.
+- [ ] Document why the formula improves responsiveness, stability, or ranking quality.
+
+### 14.7 Shadow and rollback
+
+- [ ] Run old and new scores side-by-side for fixtures and historical data.
+- [ ] Do not switch the UI default until parity/backtest thresholds pass.
+- [ ] Provide a configuration or field switch for rollback.
+- [ ] Add the selected method to `summary.json` or detail metadata for reproducibility.
+- [ ] Update score-related Python and frontend tests.
+- [ ] Rebuild and verify the YFinance test dataset and UI.
+
+**Phase 9 exit criteria**
+
+- [ ] Fundamentals and momentum alternatives are researched and documented.
+- [ ] Approved formulas are implemented and tested.
+- [ ] Backtest evidence and score-method metadata are preserved.
+- [ ] Current score behavior remains available for comparison or rollback.
+- [ ] Commit and push the Phase 9 changes.
+- [ ] Mark completed Phase 9 checklist items and update the Progress Log.
+
+## 15. Definition of done
+
+- [ ] Weekly breakouts use peak high and candle close confirmation.
+- [ ] Open trades are trailed by weekly Supertrend.
+- [ ] Trades close below weekly Supertrend.
+- [ ] Daily and weekly 50 EMAs exist for high, low, and close.
+- [ ] Daily and weekly Supertrend exists.
+- [ ] Daily/weekly duration selector works.
+- [ ] Simple candle, volume candle, and close-line styles work.
+- [ ] Supertrend and 50 HLC EMA visibility controls work.
+- [ ] Required indicator colors are correct.
+- [ ] Fundamentals/momentum research is complete and any implementation is approved.
+- [ ] Tests, build, fixture validation, and browser smoke checks pass.
+- [ ] The execution plan and output contract are updated with final values.
+
+## 16. Suggested work order
+
+1. Phase 0 baseline.
+2. Phase 1 indicator contract.
+3. Phase 2 breakout and exit logic.
+4. Phase 3 dataset and pipeline integration.
+5. Phase 4 chart controls and modes.
+6. Phase 5 UI responsiveness.
+7. Phase 6 automated and browser tests.
+8. Phase 7 backward compatibility and rollout.
+9. Phase 8 release verification checkpoint.
+10. Phase 9 fundamentals/momentum research and implementation.
+
+## 17. Progress log
+
+| Date | Phase | Change | Validation |
+|------|-------|--------|------------|
+| 2026-12-26 | 0 | Execution plan created | Requirements analyzed; no implementation changes made |
+| 2026-12-26 | Planning | Reordered fundamentals/momentum work to the final phase after rollout verification | Plan updated; no implementation changes made |
+| 2026-12-26 | Planning | Clarified volume candles as standard OHLC candles with body thickness based on volume | TradingView reference added; no implementation changes made |
+| 2026-12-26 | 0 | Baseline behavior, data contract, chart behavior, and representative fixture outputs recorded in `phase-0-baseline.md` | Python 71 passed; LTB frontend 34 passed; shared frontend 30 passed |
