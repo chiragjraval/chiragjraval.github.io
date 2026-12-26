@@ -96,10 +96,11 @@ existing `/data/long-term-breakout-screener/prod/` path untouched:
   `artifact/reports/parity-report-unavailable.json` instead of failing.
 - The app build accepts `VITE_LTB_YFINANCE_DATA_BASE_URL` and the repository
   Actions variable `LTB_YFINANCE_SOURCE_TOGGLE_ENABLED` (default `true` during
-  the controlled rollout). Setting the variable to `false` hides the source
-  toggle for rollback. Both the yfinance workflow and the existing LTB workflow
+  the controlled rollout). YFinance is the default source and appears before
+  Screener in the source toggle; existing saved source selections are preserved.
+  Setting the variable to `false` hides the source toggle but does not change
+  the default source. Both the yfinance workflow and the existing LTB workflow
   build the shared app with both data-source URLs and this toggle flag.
-  Screener remains the default source and YFinance is opt-in.
 
 ### YFinance controlled rollout
 

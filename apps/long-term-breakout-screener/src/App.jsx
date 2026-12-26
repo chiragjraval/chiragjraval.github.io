@@ -3,6 +3,7 @@ import { ErrorState, LoadingState } from '@common-screener';
 import { ltbDataSources, ltbShowSourceToggle } from './config/data.js';
 import { createLtbDataClient } from './utils/detailClient.js';
 import {
+  LTB_DEFAULT_DATA_SOURCE,
   getMappingFailureNotice,
   normalizeDataSourceId,
   readDataSource,
@@ -51,7 +52,7 @@ const DATA_SOURCES = Object.values(ltbDataSources);
 export default function App() {
   const [activeTab, setActiveTab] = useState('this-week');
   const [activeDataSourceId, setActiveDataSourceId] = useState(() => (
-    ltbShowSourceToggle ? readDataSource() : 'screener'
+    ltbShowSourceToggle ? readDataSource() : LTB_DEFAULT_DATA_SOURCE
   ));
   const [requestKey, setRequestKey] = useState(0);
   const [priceScaleMode, setPriceScaleMode] = useState(() => readPriceScaleMode());
@@ -63,7 +64,7 @@ export default function App() {
     error: null,
   });
 
-  const activeDataSource = ltbDataSources[activeDataSourceId] || ltbDataSources.screener;
+  const activeDataSource = ltbDataSources[activeDataSourceId] || ltbDataSources[LTB_DEFAULT_DATA_SOURCE];
   const dataClient = useMemo(
     () => createLtbDataClient(activeDataSource.baseUrl),
     [activeDataSource.baseUrl],

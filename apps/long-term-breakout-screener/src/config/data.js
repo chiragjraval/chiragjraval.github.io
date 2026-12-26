@@ -1,4 +1,5 @@
 import {
+  LTB_DEFAULT_DATA_SOURCE,
   resolveLtbDataSources,
   resolveShowSourceToggle,
 } from '../utils/dataSource.js';
@@ -12,4 +13,4 @@ export const ltbDataSources = resolveLtbDataSources({
   baseUrl: env.BASE_URL,
 });
 export const ltbShowSourceToggle = resolveShowSourceToggle({ env, isDev });
-export const ltbDataBaseUrl = ltbDataSources.screener.baseUrl;
+export const ltbDataBaseUrl = ltbDataSources[LTB_DEFAULT_DATA_SOURCE].baseUrl;

@@ -1,12 +1,12 @@
 export const LTB_DATA_SOURCE_STORAGE_KEY = 'fdl.ltb.dataSource';
-export const LTB_DEFAULT_DATA_SOURCE = 'screener';
-export const LTB_DATA_SOURCE_IDS = Object.freeze(['screener', 'yfinance']);
+export const LTB_DEFAULT_DATA_SOURCE = 'yfinance';
+export const LTB_DATA_SOURCE_IDS = Object.freeze(['yfinance', 'screener']);
 
 export const LTB_DATA_HELP_ITEMS = Object.freeze([
   Object.freeze({
     id: 'sources',
     title: 'Data sources',
-    body: 'Screener is the default source and remains the reference dataset for existing analysis. YFinance (OHLC) is the parallel source built from yfinance daily OHLCV and weekly prices. Indices remain Screener-sourced in both views.',
+    body: 'YFinance (OHLC) is the default source, built from yfinance daily OHLCV and weekly prices. Screener remains available as an alternate reference dataset. Indices remain Screener-sourced in both views.',
   }),
   Object.freeze({
     id: 'adjustments',
@@ -26,7 +26,7 @@ export const LTB_DATA_HELP_ITEMS = Object.freeze([
 ]);
 
 export function normalizeDataSourceId(value) {
-  return value === 'yfinance' ? 'yfinance' : LTB_DEFAULT_DATA_SOURCE;
+  return LTB_DATA_SOURCE_IDS.includes(value) ? value : LTB_DEFAULT_DATA_SOURCE;
 }
 
 function defaultStorage() {
@@ -93,15 +93,15 @@ export function resolveLtbDataSources({ env = {}, isDev = false, baseUrl = '/' }
     : '/data/long-term-breakout-screener/yfinance/prod/';
 
   return {
-    screener: {
-      id: 'screener',
-      label: 'Screener',
-      baseUrl: normalizeBaseUrl(env.VITE_LTB_DATA_BASE_URL) || defaultScreener,
-    },
     yfinance: {
       id: 'yfinance',
       label: 'YFinance (OHLC)',
       baseUrl: normalizeBaseUrl(env.VITE_LTB_YFINANCE_DATA_BASE_URL) || defaultYfinance,
+    },
+    screener: {
+      id: 'screener',
+      label: 'Screener',
+      baseUrl: normalizeBaseUrl(env.VITE_LTB_DATA_BASE_URL) || defaultScreener,
     },
   };
 }

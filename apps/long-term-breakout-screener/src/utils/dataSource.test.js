@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   LTB_DATA_HELP_ITEMS,
+  LTB_DATA_SOURCE_IDS,
   LTB_DATA_SOURCE_STORAGE_KEY,
   LTB_DEFAULT_DATA_SOURCE,
   getMappingFailureNotice,
@@ -26,6 +27,8 @@ function memoryStorage(initial = {}) {
 
 test('source registry resolves production and dev defaults plus environment overrides', () => {
   const production = resolveLtbDataSources({ env: {}, isDev: false });
+  assert.deepEqual(Object.keys(production), ['yfinance', 'screener']);
+  assert.deepEqual(LTB_DATA_SOURCE_IDS, ['yfinance', 'screener']);
   assert.deepEqual(production.screener, {
     id: 'screener',
     label: 'Screener',
@@ -66,21 +69,23 @@ test('source toggle flag defaults to dev-only and honors explicit env values', (
   assert.equal(resolveShowSourceToggle({ env: { VITE_LTB_SHOW_SOURCE_TOGGLE: 'unexpected' }, isDev: false }), false);
 });
 
-test('data source selection persists safely and falls back to screener', () => {
+test('data source selection persists safely and falls back to yfinance', () => {
   assert.equal(normalizeDataSourceId('yfinance'), 'yfinance');
   assert.equal(normalizeDataSourceId('screener'), 'screener');
-  assert.equal(normalizeDataSourceId('unknown'), LTB_DEFAULT_DATA_SOURCE);
-  assert.equal(normalizeDataSourceId(null), 'screener');
-  assert.equal(readDataSource(null), 'screener');
+  assert.equal(LTB_DEFAULT_DATA_SOURCE, 'yfinance');
+  assert.equal(normalizeDataSourceId('unknown'), 'yfinance');
+  assert.equal(normalizeDataSourceId(null), 'yfinance');
+  assert.equal(readDataSource(null), 'yfinance');
 
   const storage = memoryStorage();
-  assert.equal(readDataSource(storage), 'screener');
+  assert.equal(readDataSource(storage), 'yfinance');
+  assert.equal(readDataSource(memoryStorage({ [LTB_DATA_SOURCE_STORAGE_KEY]: 'screener' })), 'screener');
   assert.equal(writeDataSource('yfinance', storage), 'yfinance');
   assert.equal(storage.getItem(LTB_DATA_SOURCE_STORAGE_KEY), 'yfinance');
   assert.equal(readDataSource(storage), 'yfinance');
 
-  assert.equal(writeDataSource('invalid', storage), 'screener');
-  assert.equal(readDataSource(storage), 'screener');
+  assert.equal(writeDataSource('invalid', storage), 'yfinance');
+  assert.equal(readDataSource(storage), 'yfinance');
 
   const failingStorage = {
     getItem() {
@@ -90,7 +95,7 @@ test('data source selection persists safely and falls back to screener', () => {
       throw new Error('blocked');
     },
   };
-  assert.equal(readDataSource(failingStorage), 'screener');
+  assert.equal(readDataSource(failingStorage), 'yfinance');
   assert.equal(writeDataSource('yfinance', failingStorage), 'yfinance');
 });
 
@@ -135,7 +140,8 @@ test('mapping failure notice is yfinance-only and reflects positive failure rate
 test('data help text documents sources, adjustments, overrides, and mapping retries', () => {
   const text = LTB_DATA_HELP_ITEMS.map((item) => `${item.title} ${item.body}`).join(' ');
   assert.equal(LTB_DATA_HELP_ITEMS.length, 4);
-  assert.match(text, /Screener is the default source/);
+  assert.match(text, /YFinance \(OHLC\) is the default source/);
+  assert.match(text, /Screener remains available as an alternate/);
   assert.match(text, /YFinance \(OHLC\)/);
   assert.match(text, /Indices remain Screener-sourced/);
   assert.match(text, /auto_adjust=False/);
