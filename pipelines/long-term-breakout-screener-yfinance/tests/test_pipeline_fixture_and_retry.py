@@ -23,9 +23,11 @@ from ltb_yfinance.config import (
 )
 from ltb_yfinance.dataset import build_stock_outputs, load_dataset
 from ltb_yfinance.mapping import CandidateResult, load_mapping
-from ltb_yfinance.models import CollectedStock, DailyBar, ScreenerEntityRef
+from ltb_yfinance.models import CollectedStock, DailyBar, ScreenerEntityRef, WeeklyPricePoint
+from ltb_yfinance.overrides import EMPTY_OVERRIDES
 from ltb_yfinance.pipeline import (
     _StockCandidateFetch,
+    _assemble_stock_from_candidates,
     _retry_retryable_company_fetches,
     run,
     run_pipeline,
@@ -966,3 +968,71 @@ def test_cli_validation_defaults_and_help(capsys) -> None:
     assert main(["--fixtures", "--unknown-option"]) == 2
     assert main([]) == 2
     capsys.readouterr()
+
+
+def test_collection_fetches_screener_prices_only_for_suspicious_history(
+    tmp_path: Path,
+) -> None:
+    bars = [
+        DailyBar(date(2025, 7, 18), 1223.46, 1223.46, 1223.46, 1223.46, 100),
+        DailyBar(date(2025, 7, 25), 1217.16, 1217.16, 1217.16, 1217.16, 100),
+        DailyBar(date(2025, 8, 1), 1208.52, 1208.52, 1208.52, 1208.52, 100),
+        DailyBar(date(2025, 8, 4), 1216.75, 1216.75, 1216.75, 1216.75, 100),
+        DailyBar(date(2025, 8, 5), 1218.0, 1218.0, 1218.0, 1218.0, 100),
+        DailyBar(date(2025, 8, 6), 70.95, 70.95, 70.95, 70.95, 100),
+        DailyBar(date(2025, 8, 8), 74.29, 74.29, 74.29, 74.29, 100),
+        DailyBar(date(2025, 8, 14), 76.4944, 76.4944, 76.4944, 76.4944, 100),
+        DailyBar(date(2025, 8, 22), 71.40, 71.40, 71.40, 71.40, 100),
+    ]
+    screener_points = [
+        WeeklyPricePoint(date(2025, 7, 18), 67.97),
+        WeeklyPricePoint(date(2025, 7, 25), 67.62),
+        WeeklyPricePoint(date(2025, 8, 1), 67.14),
+        WeeklyPricePoint(date(2025, 8, 8), 74.29),
+        WeeklyPricePoint(date(2025, 8, 14), 76.50),
+        WeeklyPricePoint(date(2025, 8, 22), 71.40),
+    ]
+
+    class ScreenerStub:
+        def __init__(self) -> None:
+            self.weekly_price_calls: list[str] = []
+
+        def fetch_weekly_stock_prices(self, entity: ScreenerEntityRef):
+            self.weekly_price_calls.append(entity.screener_company_id)
+            return screener_points
+
+        def fetch_company_attributes(self, entity: ScreenerEntityRef):
+            return None
+
+        def fetch_quarterly_results(self, entity: ScreenerEntityRef):
+            return []
+
+    screener = ScreenerStub()
+    stock, failure = _assemble_stock_from_candidates(
+        ScreenerEntityRef("100", "ABC", "ABC & Co"),
+        _StockCandidateFetch(
+            candidates=[
+                CandidateResult(
+                    exchange="NSE",
+                    bars=len(bars),
+                    start=bars[0].date,
+                    end=bars[-1].date,
+                    split_events=((date(2025, 8, 18), 9.0),),
+                )
+            ],
+            bars_by_exchange={"NSE": bars},
+        ),
+        mapping_store=load_mapping(DEFAULT_FIXTURE_MAPPING_FILE),
+        overrides=EMPTY_OVERRIDES,
+        screener=screener,
+        config=_fixture_config(tmp_path / "out", min_bars=1),
+        now=FIXED_NOW,
+    )
+
+    assert failure is None
+    assert stock is not None
+    assert screener.weekly_price_calls == ["100"]
+    assert stock.applied_split_adjustments[0]["source"] == "Screener weekly close correlation"
+    assert stock.applied_split_adjustments[0]["splitRatio"] == pytest.approx(18.0)
+    assert next(bar for bar in stock.daily_bars if bar.date == date(2025, 8, 1)).close == pytest.approx(67.14)
+    assert any("market cap" in warning.lower() for warning in stock.data_quality_warnings)

@@ -41,7 +41,7 @@ def usage() -> str:
   --overrides-file        Path to corporate-action-overrides.json
   --max-pages N           Max Screener universe pages (default: 1 TEST/DEV, unlimited PROD)
   --max-entities N        Optional cap on stock entities
-  --request-delay-ms MS   Delay between Screener requests (default: 300)
+  --request-delay-ms MS   Delay between Screener requests (default: 1000)
   --output-dir PATH       Output directory (default: data/long-term-breakout-screener/yfinance/<env>)
   --fixture-dir PATH      Screener fixture root for --fixtures
   --yfinance-fixture-dir  yfinance daily CSV fixture root for --fixtures

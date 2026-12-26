@@ -3,6 +3,7 @@ from __future__ import annotations
 import csv
 import json
 import threading
+import urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
@@ -11,7 +12,7 @@ import pytest
 
 from ltb_yfinance.analytics import compute_indicator_series
 from ltb_yfinance.mapping import MappingStore, apply_stock_fetch_result
-from ltb_yfinance.models import DailyBar
+from ltb_yfinance.models import DailyBar, WeeklyPricePoint
 from ltb_yfinance.screener import (
     FixtureScreenerTransport,
     LiveScreenerTransport,
@@ -36,7 +37,12 @@ from ltb_yfinance.yfinance_client import (
     verify_adjustment_baseline,
     write_daily_csv,
 )
-from ltb_yfinance.split_adjustments import apply_yahoo_split_adjustments
+from ltb_yfinance.split_adjustments import (
+    apply_screener_weekly_corroboration,
+    apply_yahoo_split_adjustments,
+    needs_screener_weekly_corroboration,
+)
+from ltb_yfinance.validation import _validate_applied_split_adjustments
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parents[1]
@@ -242,6 +248,59 @@ def test_live_screener_transport_allows_bounded_concurrent_requests(monkeypatch)
 
     assert responses == ["ok", "ok"]
     assert max_active_requests == 2
+
+
+def test_live_screener_transport_honors_retry_after_for_rate_limits(monkeypatch) -> None:
+    now = 0.0
+    sleeps: list[float] = []
+    calls = 0
+
+    class FakeHeaders:
+        def get_content_charset(self):
+            return "utf-8"
+
+    class FakeResponse:
+        headers = FakeHeaders()
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return False
+
+        def read(self):
+            return b"ok"
+
+    def sleep(seconds: float) -> None:
+        nonlocal now
+        sleeps.append(seconds)
+        now += seconds
+
+    def fake_urlopen(request, timeout):
+        nonlocal calls
+        calls += 1
+        if calls == 1:
+            raise urllib.error.HTTPError(
+                request.full_url,
+                429,
+                "Too Many Requests",
+                {"Retry-After": "2"},
+                None,
+            )
+        return FakeResponse()
+
+    monkeypatch.setattr("ltb_yfinance.screener.urllib.request.urlopen", fake_urlopen)
+    transport = LiveScreenerTransport(
+        initial_backoff_seconds=0.1,
+        max_backoff_seconds=1,
+        request_delay_seconds=0,
+        sleep=sleep,
+        monotonic=lambda: now,
+    )
+
+    assert transport.fetch("https://example.test/market-cap") == "ok"
+    assert calls == 2
+    assert sum(sleeps) == pytest.approx(2)
 
 
 def test_daily_normalization_validation_deduping_and_weekly_aggregation() -> None:
@@ -709,3 +768,144 @@ def test_dual_exchange_tie_prefers_nse_and_adjustment_baseline_is_enforced(tmp_p
         verify_adjustment_baseline(False, "Adj Close")
     with pytest.raises(AdjustmentBaselineError, match="auto_adjust"):
         LiveYFinanceProvider(auto_adjust=True)
+
+
+def _algoquant_scale_fixture() -> tuple[list[DailyBar], list[WeeklyPricePoint]]:
+    screener_rows = [
+        (date(2025, 7, 18), 67.97),
+        (date(2025, 7, 25), 67.62),
+        (date(2025, 8, 1), 67.14),
+        (date(2025, 8, 8), 74.29),
+        (date(2025, 8, 14), 76.50),
+        (date(2025, 8, 22), 71.40),
+    ]
+    bars = [
+        DailyBar(day, price * 18, price * 18, price * 18, price * 18, 100)
+        for day, price in screener_rows[:3]
+    ]
+    bars.extend(
+        [
+            DailyBar(date(2025, 8, 4), 1216.75, 1216.75, 1216.75, 1216.75, 100),
+            DailyBar(date(2025, 8, 5), 1218.0, 1218.0, 1218.0, 1218.0, 100),
+            DailyBar(date(2025, 8, 6), 70.95, 70.95, 70.95, 70.95, 100),
+            DailyBar(date(2025, 8, 7), 72.44, 72.44, 72.44, 72.44, 100),
+            DailyBar(date(2025, 8, 8), 74.29, 74.29, 74.29, 74.29, 100),
+            DailyBar(date(2025, 8, 14), 76.4944, 76.4944, 76.4944, 76.4944, 100),
+            DailyBar(date(2025, 8, 22), 71.40, 71.40, 71.40, 71.40, 100),
+        ]
+    )
+    points = [WeeklyPricePoint(day, price) for day, price in screener_rows]
+    return sorted(bars, key=lambda bar: bar.date), points
+
+
+def test_screener_weekly_closes_confirm_missing_combined_action_factor() -> None:
+    bars, points = _algoquant_scale_fixture()
+    event_date = date(2025, 8, 18)
+    split_events = ((event_date, 9.0),)
+    yahoo_result = apply_yahoo_split_adjustments(
+        bars,
+        split_events,
+        symbol="ALGOQUANT.BO",
+    )
+    assert yahoo_result.audit == ()
+    assert needs_screener_weekly_corroboration(
+        yahoo_result.bars,
+        split_events,
+        yahoo_result.audit,
+        as_of_week=date(2025, 8, 29),
+    )
+
+    corroborated = apply_screener_weekly_corroboration(
+        yahoo_result.bars,
+        points,
+        split_events=split_events,
+        symbol="ALGOQUANT.BO",
+        as_of_week=date(2025, 8, 29),
+    )
+
+    assert corroborated.warnings == ()
+    assert corroborated.audit[0]["eventDate"] == "2025-08-18"
+    assert corroborated.audit[0]["boundaryDate"] == "2025-08-06"
+    assert corroborated.audit[0]["splitRatio"] == pytest.approx(18.0)
+    assert corroborated.audit[0]["source"] == "Screener weekly close correlation"
+    assert corroborated.audit[0]["screenerEvidence"]["weeks"] == [
+        "2025-07-18",
+        "2025-07-25",
+        "2025-08-01",
+        "2025-08-08",
+        "2025-08-15",
+        "2025-08-22",
+    ]
+    adjusted_by_date = {bar.date: bar for bar in corroborated.bars}
+    assert adjusted_by_date[date(2025, 8, 1)].close == pytest.approx(67.14)
+    assert adjusted_by_date[date(2025, 8, 5)].close == pytest.approx(1218 / 18)
+    assert adjusted_by_date[date(2025, 8, 5)].volume == pytest.approx(1800)
+    assert adjusted_by_date[date(2025, 8, 6)].close == pytest.approx(70.95)
+    _validate_applied_split_adjustments(list(corroborated.audit), "test.audit")
+
+
+def test_screener_corroboration_is_not_requested_for_clean_history() -> None:
+    clean_bars = [
+        DailyBar(date(2025, 8, 4), 100, 101, 99, 100, 1000),
+        DailyBar(date(2025, 8, 5), 100, 102, 99, 101, 1100),
+    ]
+    assert not needs_screener_weekly_corroboration(
+        clean_bars,
+        (),
+        (),
+        as_of_week=date(2025, 8, 8),
+    )
+
+
+def test_screener_corroboration_rejects_shared_price_move_and_override_overlap() -> None:
+    weeks = [
+        date(2025, 7, 18),
+        date(2025, 7, 25),
+        date(2025, 8, 1),
+        date(2025, 8, 8),
+        date(2025, 8, 15),
+        date(2025, 8, 22),
+    ]
+    closes = [100.0, 102.0, 105.0, 200.0, 202.0, 205.0]
+    shared_move_bars = [
+        DailyBar(day, close, close, close, close, 100)
+        for day, close in zip(weeks, closes)
+    ]
+    shared_move_points = [WeeklyPricePoint(day, close) for day, close in zip(weeks, closes)]
+    shared_move = apply_screener_weekly_corroboration(
+        shared_move_bars,
+        shared_move_points,
+        split_events=(),
+        symbol="SHARED.NS",
+        as_of_week=date(2025, 8, 29),
+    )
+    assert shared_move.bars == tuple(shared_move_bars)
+    assert shared_move.audit == ()
+    assert shared_move.warnings
+
+    algo_bars, algo_points = _algoquant_scale_fixture()
+    overridden = apply_screener_weekly_corroboration(
+        algo_bars,
+        algo_points,
+        split_events=((date(2025, 8, 18), 9.0),),
+        symbol="ALGOQUANT.BO",
+        as_of_week=date(2025, 8, 29),
+        overridden_ex_dates=(date(2025, 8, 18),),
+    )
+    assert overridden.bars == tuple(algo_bars)
+    assert overridden.audit == ()
+    assert overridden.warnings
+
+
+def test_screener_corroboration_requires_three_week_comparison_windows() -> None:
+    bars, points = _algoquant_scale_fixture()
+    short_result = apply_screener_weekly_corroboration(
+        bars,
+        points[1:5],
+        split_events=(),
+        symbol="ALGOQUANT.BO",
+        as_of_week=date(2025, 8, 29),
+    )
+    assert short_result.bars == tuple(bars)
+    assert short_result.audit == ()
+    assert short_result.warnings

@@ -10,7 +10,8 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any, Mapping, Sequence
 from urllib.parse import parse_qs, urlsplit
@@ -499,7 +500,7 @@ class LiveScreenerTransport(ScreenerTransport):
         max_attempts: int = 3,
         initial_backoff_seconds: float = 0.75,
         max_backoff_seconds: float = 8.0,
-        request_delay_seconds: float = 0.3,
+        request_delay_seconds: float = 1.0,
         timeout_seconds: float = 30.0,
         sleep: Any = time.sleep,
         monotonic: Any = time.monotonic,
@@ -515,15 +516,38 @@ class LiveScreenerTransport(ScreenerTransport):
         self._monotonic = monotonic
         self._pacing_lock = threading.Lock()
         self._next_request_at = 0.0
+        self._rate_limit_until = 0.0
 
     def _pace_request_start(self) -> None:
-        with self._pacing_lock:
-            now = self._monotonic()
-            start_at = max(now, self._next_request_at)
-            self._next_request_at = start_at + self.request_delay_seconds
-        wait_seconds = start_at - now
-        if wait_seconds > 0:
+        while True:
+            with self._pacing_lock:
+                now = self._monotonic()
+                start_at = max(now, self._next_request_at, self._rate_limit_until)
+                wait_seconds = start_at - now
+                if wait_seconds <= 0:
+                    self._next_request_at = now + self.request_delay_seconds
+                    return
             self._sleep(wait_seconds)
+
+    def _defer_after_rate_limit(self, retry_after: str | None, fallback: float) -> None:
+        delay = fallback
+        if retry_after:
+            try:
+                parsed_delay = float(retry_after)
+                delay = max(0.0, parsed_delay) if math.isfinite(parsed_delay) else fallback
+            except ValueError:
+                try:
+                    retry_at = parsedate_to_datetime(retry_after)
+                    if retry_at.tzinfo is None:
+                        retry_at = retry_at.replace(tzinfo=timezone.utc)
+                    delay = max(0.0, (retry_at - datetime.now(timezone.utc)).total_seconds())
+                except (TypeError, ValueError, OverflowError):
+                    delay = fallback
+        with self._pacing_lock:
+            self._rate_limit_until = max(
+                self._rate_limit_until,
+                self._monotonic() + delay,
+            )
 
     def fetch(self, url: str, headers: Mapping[str, str] | None = None) -> str:
         merged_headers = dict(self.DEFAULT_HEADERS)
@@ -541,16 +565,27 @@ class LiveScreenerTransport(ScreenerTransport):
             except urllib.error.HTTPError as exc:
                 last_error = exc
                 retryable = exc.code == 429 or 500 <= exc.code <= 599
+                backoff = min(
+                    self.max_backoff_seconds,
+                    self.initial_backoff_seconds * (2 ** (attempt - 1)),
+                )
+                if exc.code == 429:
+                    retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                    backoff = min(
+                        self.max_backoff_seconds,
+                        max(2.0, self.initial_backoff_seconds * (2 ** (attempt - 1))),
+                    )
+                    self._defer_after_rate_limit(retry_after, backoff)
                 if not retryable or attempt >= self.max_attempts:
                     raise
             except (urllib.error.URLError, TimeoutError, OSError) as exc:
                 last_error = exc
                 if attempt >= self.max_attempts:
                     raise
-            backoff = min(
-                self.max_backoff_seconds,
-                self.initial_backoff_seconds * (2 ** (attempt - 1)),
-            )
+                backoff = min(
+                    self.max_backoff_seconds,
+                    self.initial_backoff_seconds * (2 ** (attempt - 1)),
+                )
             if backoff:
                 self._sleep(backoff)
         assert last_error is not None

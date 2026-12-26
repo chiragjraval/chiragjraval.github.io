@@ -200,7 +200,35 @@ def _validate_applied_split_adjustments(adjustments: Any, ctx: str) -> None:
         _positive(item.get("observedCloseRatio"), f"{item_ctx}.observedCloseRatio")
         _finite_or_none(item.get("observedAdjCloseRatio"), f"{item_ctx}.observedAdjCloseRatio")
         _nonblank(item.get("symbol"), f"{item_ctx}.symbol")
-        _require(item.get("source") == "Yahoo Stock Splits", f"{item_ctx}.source is unsupported")
+        source = item.get("source")
+        _require(
+            source in ("Yahoo Stock Splits", "Screener weekly close correlation"),
+            f"{item_ctx}.source is unsupported",
+        )
+        if source == "Screener weekly close correlation":
+            evidence = item.get("screenerEvidence")
+            _require(isinstance(evidence, dict), f"{item_ctx}.screenerEvidence must be an object")
+            weeks = evidence.get("weeks")
+            _require(isinstance(weeks, list), f"{item_ctx}.screenerEvidence.weeks must be an array")
+            parsed_weeks = [
+                _date_text(day, f"{item_ctx}.screenerEvidence.weeks[{week_index}]")
+                for week_index, day in enumerate(weeks)
+            ]
+            _require(
+                len(parsed_weeks) == 6 and all(
+                    (right - left).days == 7
+                    for left, right in zip(parsed_weeks, parsed_weeks[1:])
+                ),
+                f"{item_ctx}.screenerEvidence.weeks must contain consecutive pre/post weeks",
+            )
+            _positive(
+                evidence.get("preScreenerToYfinanceMedian"),
+                f"{item_ctx}.screenerEvidence.preScreenerToYfinanceMedian",
+            )
+            _positive(
+                evidence.get("postScreenerToYfinanceMedian"),
+                f"{item_ctx}.screenerEvidence.postScreenerToYfinanceMedian",
+            )
         affected_bars = _integer(item.get("affectedBars"), f"{item_ctx}.affectedBars")
         _require(affected_bars > 0, f"{item_ctx}.affectedBars must be positive")
         first_date = _date_text(item.get("firstAffectedDate"), f"{item_ctx}.firstAffectedDate")

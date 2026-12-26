@@ -10,6 +10,7 @@ from dataclasses import dataclass, field
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.error import URLError
 
 from .dataset import (
     AssembledDataset,
@@ -37,10 +38,15 @@ from .screener import (
     FixtureScreenerTransport,
     LiveScreenerTransport,
     ScreenerClient,
+    ScreenerParseError,
     ScreenerTransport,
 )
-from .split_adjustments import apply_yahoo_split_adjustments
-from .timeutils import format_generated_at, log_message, logged_stage
+from .split_adjustments import (
+    apply_screener_weekly_corroboration,
+    apply_yahoo_split_adjustments,
+    needs_screener_weekly_corroboration,
+)
+from .timeutils import completed_week_cutoff, format_generated_at, log_message, logged_stage
 from .validation import validate_dataset
 from .yfinance_client import (
     FixtureYFinanceProvider,
@@ -193,17 +199,29 @@ def _fetch_fundamentals(
     screener: ScreenerClient,
     entity: ScreenerEntityRef,
     warnings: list[str] | None = None,
+    data_quality_warnings: list[str] | None = None,
 ) -> tuple[Any, list[Any]]:
     attributes = None
     quarterly: list[Any] = []
     try:
         attributes = screener.fetch_company_attributes(entity)
-    except Exception as exc:
+    except (ScreenerParseError, URLError, OSError) as exc:
         if warnings is not None:
             warnings.append(f"Failed to fetch company attributes for {entity.screener_company_id}: {exc}")
+        if data_quality_warnings is not None:
+            data_quality_warnings.append(
+                f"Failed to fetch Screener market cap for company {entity.screener_company_id}: {exc}"
+            )
+    else:
+        if attributes is None or attributes.market_cap is None:
+            message = f"Screener did not provide a market cap for company {entity.screener_company_id}."
+            if warnings is not None:
+                warnings.append(message)
+            if data_quality_warnings is not None:
+                data_quality_warnings.append(message)
     try:
         quarterly = screener.fetch_quarterly_results(entity)
-    except Exception as exc:
+    except (ScreenerParseError, URLError, OSError) as exc:
         if warnings is not None:
             warnings.append(f"Failed to fetch quarterly fundamentals for {entity.screener_company_id}: {exc}")
     return attributes, quarterly
@@ -331,8 +349,42 @@ def _assemble_stock_from_candidates(
         overridden_ex_dates=[item.ex_date for item in company_overrides],
     )
     data_quality_warnings.extend(split_adjustment.warnings)
+    adjusted_bars = split_adjustment.bars
+    applied_split_adjustments = list(split_adjustment.audit)
+    as_of_week = completed_week_cutoff(now)
+    if needs_screener_weekly_corroboration(
+        adjusted_bars,
+        selected_candidate.split_events,
+        split_adjustment.audit,
+        as_of_week=as_of_week,
+    ):
+        audited_event_dates = {item.get("eventDate") for item in split_adjustment.audit}
+        unresolved_split_events = tuple(
+            (event_date, ratio)
+            for event_date, ratio in selected_candidate.split_events
+            if event_date.isoformat() not in audited_event_dates
+        )
+        try:
+            screener_weekly_prices = screener.fetch_weekly_stock_prices(entity)
+        except (ScreenerParseError, URLError, OSError) as exc:
+            data_quality_warnings.append(
+                f"Potential price-scale issue could not be corroborated against Screener weekly closes "
+                f"({type(exc).__name__}: {exc}); no inferred adjustment was applied."
+            )
+        else:
+            corroboration = apply_screener_weekly_corroboration(
+                adjusted_bars,
+                screener_weekly_prices,
+                split_events=unresolved_split_events,
+                symbol=outcome.selected.symbol,
+                as_of_week=as_of_week,
+                overridden_ex_dates=[item.ex_date for item in company_overrides],
+            )
+            adjusted_bars = corroboration.bars
+            applied_split_adjustments.extend(corroboration.audit)
+            data_quality_warnings.extend(corroboration.warnings)
     overridden_bars, override_audit = apply_overrides_to_daily_bars(
-        split_adjustment.bars,
+        adjusted_bars,
         overrides,
         screener_company_id=company_id,
         company_code=entity.company_code,
@@ -340,7 +392,12 @@ def _assemble_stock_from_candidates(
     weekly_bars = aggregate_weekly_bars(overridden_bars)
     if not weekly_bars:
         return None, "daily history produced no weekly bars"
-    attributes, quarterly = _fetch_fundamentals(screener, entity, warnings)
+    attributes, quarterly = _fetch_fundamentals(
+        screener,
+        entity,
+        warnings,
+        data_quality_warnings,
+    )
     return (
         CollectedStock(
             entity=entity,
@@ -350,7 +407,7 @@ def _assemble_stock_from_candidates(
             selected_symbol=outcome.selected.symbol,
             selected_exchange=selected_exchange,
             applied_overrides=override_audit,
-            applied_split_adjustments=split_adjustment.audit,
+            applied_split_adjustments=tuple(applied_split_adjustments),
             daily_bars=tuple(overridden_bars),
             data_quality_warnings=tuple(data_quality_warnings),
         ),

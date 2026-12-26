@@ -23,7 +23,7 @@ DEFAULT_SCREENER_FIXTURE_DIR = (
 DEFAULT_YFINANCE_FIXTURE_DIR = PIPELINE_ROOT / "tests" / "fixtures" / "pipeline" / "yfinance"
 DEFAULT_FIXTURE_MAPPING_FILE = PIPELINE_ROOT / "tests" / "fixtures" / "pipeline" / "yfinance-symbol-map.json"
 DEFAULT_OUTPUT_ROOT = REPO_ROOT / "data" / "long-term-breakout-screener" / "yfinance"
-DEFAULT_REQUEST_DELAY_MS = 300
+DEFAULT_REQUEST_DELAY_MS = 1000
 
 
 @dataclass
