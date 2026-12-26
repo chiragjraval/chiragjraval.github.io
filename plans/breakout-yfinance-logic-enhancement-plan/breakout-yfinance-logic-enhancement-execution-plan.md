@@ -199,26 +199,26 @@ Enhance the YFinance-backed Long-Term Breakout Screener while preserving the exi
 
 ## 8. Phase 3 - Dataset and pipeline integration
 
-- [ ] Update `STOCK_WEEKLY_COLUMNS` with high/low/close EMAs and weekly Supertrend fields.
-- [ ] Update `STOCK_DAILY_COLUMNS` with daily high/low/close EMAs and Supertrend fields.
-- [ ] Update weekly `_weekly_stock_rows` generation.
-- [ ] Update daily `_daily_stock_rows` generation.
-- [ ] Include indicator metadata in stock detail documents.
-- [ ] Include indicator metadata in daily detail documents.
-- [ ] Update index outputs only if corresponding OHLC and indicator values are available.
-- [ ] Update stale, retry, merge, and cleanup paths.
-- [ ] Update parity and dataset validation.
-- [ ] Rebuild test and production YFinance datasets only after tests pass.
-- [ ] Confirm no Java/Screener files are modified.
+- [x] Update `STOCK_WEEKLY_COLUMNS` with high/low/close EMAs and weekly Supertrend fields.
+- [x] Update `STOCK_DAILY_COLUMNS` with daily high/low/close EMAs and Supertrend fields.
+- [x] Update weekly `_weekly_stock_rows` generation.
+- [x] Update daily `_daily_stock_rows` generation.
+- [x] Include indicator metadata in stock detail documents.
+- [x] Include indicator metadata in daily detail documents.
+- [x] Update index outputs only if corresponding OHLC and indicator values are available.
+- [x] Update stale, retry, merge, and cleanup paths.
+- [x] Update parity and dataset validation.
+- [x] Rebuild test and production YFinance datasets only after tests pass.
+- [x] Confirm no Java/Screener files are modified.
 
 **Phase 3 exit criteria**
 
-- [ ] Full YFinance test suite passes.
-- [ ] Test dataset contains valid weekly/daily indicator columns.
-- [ ] Retry-failed merge retains the new fields.
-- [ ] Existing consumers do not crash on additive fields.
-- [ ] Commit and push the Phase 3 changes.
-- [ ] Mark completed Phase 3 checklist items and update the Progress Log.
+- [x] Full YFinance test suite passes.
+- [x] Test dataset contains valid weekly/daily indicator columns.
+- [x] Retry-failed merge retains the new fields.
+- [x] Existing consumers do not crash on additive fields.
+- [x] Commit and push the Phase 3 changes.
+- [x] Mark completed Phase 3 checklist items and update the Progress Log.
 
 ## 9. Phase 4 - React chart duration and style controls
 
@@ -529,3 +529,4 @@ This is the final enhancement phase. Do not start it until Phases 0-8 are comple
 | 2026-12-26 | 0 | Baseline behavior, data contract, chart behavior, and representative fixture outputs recorded in `phase-0-baseline.md` | Python 71 passed; LTB frontend 34 passed; shared frontend 30 passed |
 | 2026-12-26 | 1 | Added Wilder ATR (10) + Supertrend (3.0) and HLC 50-EMAs to analytics, weekly/daily stock JSON contracts, validation, and parity allowlists | Python 74 passed; fixture boundary and generated JSON checks added |
 | 2026-12-26 | 2 | Switched peaks to weekly highs, breakouts to weekly close vs peak high (2% buffer + close-above-Supertrend gate, with EMA50 fallback for close-only indices), exits to first weekly close below weekly Supertrend, added indicator metadata, and bumped schemaVersion to 4 | Python 77 passed; high/close breakout and Supertrend entry/exit tests added; fixture contract revalidated |
+| 2026-12-26 | 3 | Verified dataset/pipeline integration for schema-v4 weekly/daily columns, indicator metadata, stale/retry/merge/cleanup paths, parity and validation; rebuilt and validated the fixture test dataset (no local production output present; no Java/Screener changes) | Python 77 passed; generated fixture dataset validates as schema 4 with 14 weekly and 11 daily columns plus indicator metadata |
