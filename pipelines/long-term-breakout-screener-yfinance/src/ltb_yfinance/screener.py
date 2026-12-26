@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import math
 import re
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -501,6 +502,7 @@ class LiveScreenerTransport(ScreenerTransport):
         request_delay_seconds: float = 0.3,
         timeout_seconds: float = 30.0,
         sleep: Any = time.sleep,
+        monotonic: Any = time.monotonic,
     ):
         if max_attempts < 1:
             raise ValueError("max_attempts must be positive")
@@ -510,6 +512,18 @@ class LiveScreenerTransport(ScreenerTransport):
         self.request_delay_seconds = max(0.0, request_delay_seconds)
         self.timeout_seconds = timeout_seconds
         self._sleep = sleep
+        self._monotonic = monotonic
+        self._pacing_lock = threading.Lock()
+        self._next_request_at = 0.0
+
+    def _pace_request_start(self) -> None:
+        with self._pacing_lock:
+            now = self._monotonic()
+            start_at = max(now, self._next_request_at)
+            self._next_request_at = start_at + self.request_delay_seconds
+        wait_seconds = start_at - now
+        if wait_seconds > 0:
+            self._sleep(wait_seconds)
 
     def fetch(self, url: str, headers: Mapping[str, str] | None = None) -> str:
         merged_headers = dict(self.DEFAULT_HEADERS)
@@ -518,12 +532,11 @@ class LiveScreenerTransport(ScreenerTransport):
         last_error: Exception | None = None
         for attempt in range(1, self.max_attempts + 1):
             try:
+                self._pace_request_start()
                 request = urllib.request.Request(url, headers=merged_headers)
                 with urllib.request.urlopen(request, timeout=self.timeout_seconds) as response:
                     charset = response.headers.get_content_charset() or "utf-8"
                     text = response.read().decode(charset, errors="replace")
-                if self.request_delay_seconds:
-                    self._sleep(self.request_delay_seconds)
                 return text
             except urllib.error.HTTPError as exc:
                 last_error = exc

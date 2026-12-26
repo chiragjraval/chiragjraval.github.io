@@ -8,7 +8,7 @@ import json
 import math
 import os
 import tempfile
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Mapping, Sequence
@@ -23,7 +23,7 @@ from .analytics import (
     compute_indicator_series,
 )
 from .models import CollectedStock, DataQuality, IndexData, IndicesConfig
-from .timeutils import completed_week_cutoff, format_generated_at, up_to_date
+from .timeutils import completed_week_cutoff, format_generated_at, up_to_date, week_stamp_friday
 from .yfinance_client import ADJUSTMENT_MODE
 
 SCHEMA_VERSION = 3
@@ -324,7 +324,15 @@ def build_stock_outputs(
     generated_at: str,
 ) -> tuple[dict[str, Any], dict[str, Any], list[dict[str, Any]]]:
     """Build summary row, detail document, and flat breakouts for one stock."""
-    bars = [bar for bar in stock.weekly_bars if bar.date <= as_of_week]
+    benchmark_dates_by_week = {
+        week_stamp_friday(benchmark_date): benchmark_date
+        for benchmark_date in benchmark_dates
+    }
+    aligned_bars = [
+        replace(bar, date=benchmark_dates_by_week.get(bar.date, bar.date))
+        for bar in stock.weekly_bars
+    ]
+    bars = [bar for bar in aligned_bars if bar.date <= as_of_week]
     if not bars:
         raise NoWeeklyDataError(f"no weekly prices on or before asOfWeek {as_of_week.isoformat()}")
     dates = [bar.date for bar in bars]
@@ -380,6 +388,7 @@ def build_stock_outputs(
         "selectedSymbol": stock.selected_symbol,
         "selectedExchange": stock.selected_exchange,
         "appliedOverrides": [dict(item) for item in stock.applied_overrides],
+        "appliedSplitAdjustments": [dict(item) for item in stock.applied_split_adjustments],
     }
 
     this_week_breakouts = [
@@ -455,6 +464,7 @@ def build_stock_daily_output(
         "selectedSymbol": stock.selected_symbol,
         "selectedExchange": stock.selected_exchange,
         "appliedOverrides": [dict(item) for item in stock.applied_overrides],
+        "appliedSplitAdjustments": [dict(item) for item in stock.applied_split_adjustments],
     }
 
 

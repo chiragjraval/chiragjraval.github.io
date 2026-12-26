@@ -161,6 +161,9 @@ class DailyBar:
     low: float
     close: float
     volume: float
+    adj_close: float | None = None
+    stock_splits: float | None = None
+    dividends: float | None = None
 
     def __post_init__(self) -> None:
         if not isinstance(self.date, date):
@@ -177,6 +180,20 @@ class DailyBar:
             raise ValueError("daily OHLC values must be positive")
         if self.volume < 0:
             raise ValueError("daily volume must be non-negative")
+        for field_name in ("adj_close", "stock_splits", "dividends"):
+            value = getattr(self, field_name)
+            if value is None:
+                continue
+            if isinstance(value, bool) or not isinstance(value, (int, float)):
+                raise ValueError(f"daily bar {field_name} must be a number or null")
+            numeric = float(value)
+            if not math.isfinite(numeric):
+                raise ValueError(f"daily bar {field_name} must be finite")
+            if field_name != "dividends" and numeric <= 0:
+                raise ValueError(f"daily bar {field_name} must be positive")
+            if field_name == "dividends" and numeric < 0:
+                raise ValueError("daily bar dividends must be non-negative")
+            object.__setattr__(self, field_name, numeric)
 
 
 @dataclass(frozen=True)
@@ -337,6 +354,7 @@ class CollectedStock:
     selected_symbol: str | None = None
     selected_exchange: str | None = None
     applied_overrides: tuple[dict[str, Any], ...] = ()
+    applied_split_adjustments: tuple[dict[str, Any], ...] = ()
     daily_bars: tuple[DailyBar, ...] = ()
     data_quality_warnings: tuple[str, ...] = ()
 
@@ -347,6 +365,7 @@ class CollectedStock:
         object.__setattr__(self, "weekly_bars", bars)
         object.__setattr__(self, "quarterly_results", tuple(self.quarterly_results))
         object.__setattr__(self, "applied_overrides", tuple(self.applied_overrides))
+        object.__setattr__(self, "applied_split_adjustments", tuple(self.applied_split_adjustments))
         object.__setattr__(self, "daily_bars", tuple(self.daily_bars))
         object.__setattr__(self, "data_quality_warnings", tuple(self.data_quality_warnings))
 

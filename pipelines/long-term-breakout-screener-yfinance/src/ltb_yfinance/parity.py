@@ -148,6 +148,7 @@ ALLOWED_STOCK_DETAIL_ADDITIVE = frozenset(
         "selectedSymbol",
         "selectedExchange",
         "appliedOverrides",
+        "appliedSplitAdjustments",
         "dataQualityWarnings",
     }
 )
@@ -518,6 +519,10 @@ def _compare_stock_detail(
         new_detail.get("appliedOverrides"), list
     ):
         errors.append(f"{label}.appliedOverrides: must be an array when present")
+    if new_detail.get("appliedSplitAdjustments") is not None and not isinstance(
+        new_detail.get("appliedSplitAdjustments"), list
+    ):
+        errors.append(f"{label}.appliedSplitAdjustments: must be an array when present")
 
 
 def _compare_index_detail(
@@ -587,7 +592,15 @@ def _check_daily_document(
     if not isinstance(detail, dict):
         errors.append(f"{label}: daily document must be an object")
         return
-    for key in ("schemaVersion", "generatedAt", "entity", "asOfWeek", "daily", "appliedOverrides"):
+    for key in (
+        "schemaVersion",
+        "generatedAt",
+        "entity",
+        "asOfWeek",
+        "daily",
+        "appliedOverrides",
+        "appliedSplitAdjustments",
+    ):
         if key not in detail:
             errors.append(f"{label}: missing required field '{key}'")
     daily = detail.get("daily")
@@ -606,6 +619,8 @@ def _check_daily_document(
                 break
     if not isinstance(detail.get("appliedOverrides"), list):
         errors.append(f"{label}: appliedOverrides must be an array")
+    if "appliedSplitAdjustments" in detail and not isinstance(detail.get("appliedSplitAdjustments"), list):
+        errors.append(f"{label}: appliedSplitAdjustments must be an array")
 
 
 def _summarize_numbers(values: Sequence[float]) -> dict[str, Any]:

@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import csv
 import json
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -12,6 +14,7 @@ from ltb_yfinance.mapping import MappingStore, apply_stock_fetch_result
 from ltb_yfinance.models import DailyBar
 from ltb_yfinance.screener import (
     FixtureScreenerTransport,
+    LiveScreenerTransport,
     ScreenerClient,
     ScreenerParseError,
     parse_company_attributes,
@@ -29,8 +32,11 @@ from ltb_yfinance.yfinance_client import (
     YFinanceClient,
     aggregate_weekly_bars,
     normalize_daily_bars,
+    read_normalized_csv,
     verify_adjustment_baseline,
+    write_daily_csv,
 )
+from ltb_yfinance.split_adjustments import apply_yahoo_split_adjustments
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parents[1]
@@ -195,6 +201,49 @@ def test_screener_weekly_stock_quarterly_and_index_parsers() -> None:
         parse_weekly_stock_response(irregular)
 
 
+def test_live_screener_transport_allows_bounded_concurrent_requests(monkeypatch) -> None:
+    active_requests = 0
+    max_active_requests = 0
+    state_lock = threading.Lock()
+    request_barrier = threading.Barrier(2)
+
+    class FakeHeaders:
+        def get_content_charset(self):
+            return "utf-8"
+
+    class FakeResponse:
+        headers = FakeHeaders()
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return False
+
+        def read(self):
+            return b"ok"
+
+    def fake_urlopen(_request, timeout):
+        nonlocal active_requests, max_active_requests
+        assert timeout == 5
+        with state_lock:
+            active_requests += 1
+            max_active_requests = max(max_active_requests, active_requests)
+        request_barrier.wait(timeout=2)
+        with state_lock:
+            active_requests -= 1
+        return FakeResponse()
+
+    monkeypatch.setattr("ltb_yfinance.screener.urllib.request.urlopen", fake_urlopen)
+    transport = LiveScreenerTransport(request_delay_seconds=0, timeout_seconds=5)
+
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        responses = list(executor.map(transport.fetch, ("https://example.test/a", "https://example.test/b")))
+
+    assert responses == ["ok", "ok"]
+    assert max_active_requests == 2
+
+
 def test_daily_normalization_validation_deduping_and_weekly_aggregation() -> None:
     rows = [
         {"Date": "2026-01-07", "Open": 12, "High": 14, "Low": 11, "Close": 13, "Volume": 300},
@@ -212,6 +261,7 @@ def test_daily_normalization_validation_deduping_and_weekly_aggregation() -> Non
         date(2026, 1, 7),
         date(2026, 1, 12),
     ]
+
 
     good = DailyBar(date(2026, 1, 5), 10, 13, 9, 12, 100)
     across_week = normalize_daily_bars(
@@ -259,6 +309,129 @@ def test_daily_normalization_validation_deduping_and_weekly_aggregation() -> Non
     assert conflict_result.bars == ()
 
 
+def test_yahoo_split_metadata_and_mixed_scale_history_are_adjusted_conservatively(tmp_path: Path) -> None:
+    event_date = date(2024, 6, 10)
+    normalized = normalize_daily_bars(
+        [
+            {
+                "Date": "2023-12-28",
+                "Open": 1200,
+                "High": 1250,
+                "Low": 1190,
+                "Close": 1240,
+                "Adj Close": 1200,
+                "Volume": 1000,
+                "Dividends": 0,
+                "Stock Splits": 0,
+            },
+            {
+                "Date": "2024-01-01",
+                "Open": 310,
+                "High": 320,
+                "Low": 305,
+                "Close": 315,
+                "Adj Close": 305,
+                "Volume": 4000,
+                "Dividends": 0,
+                "Stock Splits": 0,
+            },
+            {
+                "Date": "2024-06-10",
+                "Open": 400,
+                "High": 410,
+                "Low": 395,
+                "Close": 405,
+                "Adj Close": 390,
+                "Volume": 2000,
+                "Dividends": 0,
+                "Stock Splits": 4,
+            },
+        ]
+    )
+    assert normalized.action_metadata_available is True
+    assert normalized.split_events == ((event_date, 4.0),)
+    cache_file = tmp_path / "split-action-cache-test.csv"
+    write_daily_csv(cache_file, normalized.bars, normalized.split_events)
+    cached = read_normalized_csv(cache_file)
+    assert cached.split_events == normalized.split_events
+    assert cached.bars[0].adj_close == pytest.approx(1200)
+
+    adjusted = apply_yahoo_split_adjustments(
+        normalized.bars,
+        normalized.split_events,
+        symbol="MOTILALOFS.NS",
+    )
+    assert adjusted.bars[0].close == pytest.approx(310)
+    assert adjusted.bars[0].volume == pytest.approx(4000)
+    assert adjusted.bars[1].close == pytest.approx(315)
+    assert adjusted.bars[2].close == pytest.approx(405)
+    assert adjusted.audit[0]["eventDate"] == "2024-06-10"
+    assert adjusted.audit[0]["boundaryDate"] == "2024-01-01"
+
+    already_adjusted = apply_yahoo_split_adjustments(
+        normalized.bars,
+        normalized.split_events,
+        symbol="MOTILALOFS.NS",
+        overridden_ex_dates=(event_date,),
+    )
+    assert already_adjusted.bars == normalized.bars
+    assert already_adjusted.audit == ()
+
+
+def test_split_adjustments_compound_and_dividends_are_not_split_events() -> None:
+    normalized = normalize_daily_bars(
+        [
+            {"Date": "2024-01-03", "Open": 590, "High": 610, "Low": 580, "Close": 600, "Volume": 100},
+            {"Date": "2024-01-06", "Open": 290, "High": 310, "Low": 280, "Close": 300, "Volume": 200, "Stock Splits": 2},
+            {"Date": "2024-01-07", "Open": 290, "High": 310, "Low": 280, "Close": 300, "Volume": 300},
+            {"Date": "2024-01-08", "Open": 95, "High": 105, "Low": 90, "Close": 100, "Volume": 400, "Stock Splits": 3},
+            {"Date": "2024-01-09", "Open": 95, "High": 105, "Low": 90, "Close": 100, "Volume": 500},
+        ]
+    )
+    adjusted = apply_yahoo_split_adjustments(
+        normalized.bars,
+        normalized.split_events,
+        symbol="MULTI.NS",
+    )
+    assert [bar.close for bar in adjusted.bars] == pytest.approx([100] * 5)
+    assert [bar.volume for bar in adjusted.bars] == pytest.approx([600, 600, 900, 400, 500])
+    assert [item["splitRatio"] for item in adjusted.audit] == [2.0, 3.0]
+
+    dividend_history = normalize_daily_bars(
+        [
+            {"Date": "2024-01-03", "Open": 100, "High": 101, "Low": 99, "Close": 100, "Volume": 100, "Dividends": 0, "Stock Splits": 0},
+            {"Date": "2024-01-04", "Open": 95, "High": 96, "Low": 94, "Close": 95, "Volume": 100, "Dividends": 5, "Stock Splits": 0},
+        ]
+    )
+    dividend_adjusted = apply_yahoo_split_adjustments(
+        dividend_history.bars,
+        dividend_history.split_events,
+        symbol="DIVIDEND.NS",
+    )
+    assert dividend_history.split_events == ()
+    assert dividend_adjusted.bars == dividend_history.bars
+    assert dividend_adjusted.audit == ()
+
+    malformed_actions = normalize_daily_bars(
+        [
+            {
+                "Date": "2024-01-03",
+                "Open": 100,
+                "High": 101,
+                "Low": 99,
+                "Close": 100,
+                "Volume": 100,
+                "Adj Close": 0,
+                "Dividends": -1,
+                "Stock Splits": -2,
+            }
+        ]
+    )
+    assert len(malformed_actions.bars) == 1
+    assert malformed_actions.invalid_rows == 0
+    assert len(malformed_actions.action_warnings) == 3
+
+
 def test_fixture_provider_patterns_and_cache_writes(tmp_path: Path) -> None:
     _write_csv(
         tmp_path / "ABC.NS_daily_test.csv",
@@ -280,6 +453,28 @@ def test_fixture_provider_patterns_and_cache_writes(tmp_path: Path) -> None:
 
     with pytest.raises(SymbolNotFoundError):
         provider.fetch_raw("MISSING.NS")
+
+
+def test_live_cache_without_split_metadata_is_refetched(tmp_path: Path) -> None:
+    rows = [
+        {"Date": "2026-01-02", "Open": 10, "High": 11, "Low": 9, "Close": 10.5, "Volume": 1000},
+        {"Date": "2026-01-05", "Open": 10.5, "High": 12, "Low": 10, "Close": 11.5, "Volume": 1500},
+    ]
+
+    class MissingActionProvider(LiveYFinanceProvider):
+        def __init__(self) -> None:
+            super().__init__()
+            self.calls = 0
+
+        def fetch_raw(self, symbol: str):
+            self.calls += 1
+            return rows
+
+    provider = MissingActionProvider()
+    client = YFinanceClient(provider, request_delay_seconds=0, cache_dir=tmp_path)
+    client.fetch_symbol("CACHE.NS")
+    client.fetch_symbol("CACHE.NS")
+    assert provider.calls == 2
 
 
 def test_yfinance_retries_pacing_cache_and_isolated_failures(tmp_path: Path) -> None:

@@ -50,13 +50,16 @@ class NormalizationResult:
     dropped_rows: int
     dropped_dates: tuple[str, ...] = ()
     invalid_rows: int = 0
+    split_events: tuple[tuple[date, float], ...] = ()
+    action_metadata_available: bool = False
+    action_warnings: tuple[str, ...] = ()
 
 
 def verify_adjustment_baseline(auto_adjust: bool, price_column: str) -> None:
-    """Confirm the pipeline's approved Screener-compatible adjustment baseline."""
+    """Keep raw Close as input; split normalization is handled separately."""
     if auto_adjust is not False:
         raise AdjustmentBaselineError(
-            "yfinance auto_adjust must be False to keep split/demerger-adjusted Close without dividend adjustment"
+            "yfinance auto_adjust must be False to preserve raw OHLC for event-aware adjustment"
         )
     if price_column != PRICE_COLUMN:
         raise AdjustmentBaselineError(f"price column must be {PRICE_COLUMN!r}, got {price_column!r}")
@@ -111,12 +114,18 @@ def _row_to_bar(row: Mapping[str, Any] | DailyBar | Sequence[Any]) -> tuple[date
         low_value = row.get("Low", row.get("low"))
         close_value = row.get("Close", row.get("close"))
         volume_value = row.get("Volume", row.get("volume", 0.0))
+        adj_close_value = row.get("Adj Close", row.get("adj_close"))
+        split_value = row.get("Stock Splits", row.get("stock_splits"))
+        dividend_value = row.get("Dividends", row.get("dividends"))
     else:
         if len(row) < 5:
             raise DailyDataError(f"daily row has fewer than 5 columns: {row!r}")
         raw_date = row[0]
         open_value, high_value, low_value, close_value = row[1], row[2], row[3], row[4]
         volume_value = row[5] if len(row) > 5 else 0.0
+        adj_close_value = row[6] if len(row) > 6 else None
+        dividend_value = row[7] if len(row) > 7 else None
+        split_value = row[8] if len(row) > 8 else None
     parsed_date = _parse_date(raw_date)
     if parsed_date is None:
         raise DailyDataError(f"invalid daily date: {raw_date!r}")
@@ -125,6 +134,17 @@ def _row_to_bar(row: Mapping[str, Any] | DailyBar | Sequence[Any]) -> tuple[date
     low_value = _parse_float(low_value)
     close_value = _parse_float(close_value)
     volume_value = _parse_float(volume_value)
+    adj_close_value = _parse_float(adj_close_value)
+    split_value = _parse_float(split_value)
+    dividend_value = _parse_float(dividend_value)
+    if split_value in {0.0, 1.0}:
+        split_value = None
+    if adj_close_value is not None and adj_close_value <= 0:
+        adj_close_value = None
+    if split_value is not None and split_value <= 0:
+        split_value = None
+    if dividend_value is not None and dividend_value < 0:
+        dividend_value = None
     if open_value is None or high_value is None or low_value is None or close_value is None:
         return parsed_date, None, parsed_date.isoformat()
     if volume_value is None:
@@ -144,6 +164,9 @@ def _row_to_bar(row: Mapping[str, Any] | DailyBar | Sequence[Any]) -> tuple[date
         low=low_value,
         close=close_value,
         volume=volume_value,
+        adj_close=adj_close_value,
+        stock_splits=split_value,
+        dividends=dividend_value,
     ), None
 
 
@@ -154,7 +177,43 @@ def normalize_daily_bars(rows: Iterable[Mapping[str, Any] | DailyBar | Sequence[
     dropped_rows = 0
     invalid_rows = 0
     invalid_dates: set[date] = set()
+    split_events_by_date: dict[date, float] = {}
+    conflicted_split_dates: set[date] = set()
+    action_metadata_available = False
+    action_warnings: list[str] = []
     for row in rows:
+        if isinstance(row, Mapping):
+            lower_keys = {str(key).strip().lower() for key in row}
+            action_metadata_available = action_metadata_available or bool(
+                lower_keys.intersection({"stock splits", "stock_splits"})
+            )
+            raw_date = row.get("Date", row.get("date", row.get("Datetime", row.get("datetime"))))
+            parsed_action_date = _parse_date(raw_date)
+            raw_split = _parse_float(row.get("Stock Splits", row.get("stock_splits")))
+            raw_adj_close = _parse_float(row.get("Adj Close", row.get("adj_close")))
+            raw_dividend = _parse_float(row.get("Dividends", row.get("dividends")))
+            if parsed_action_date is not None and raw_adj_close is not None and raw_adj_close <= 0:
+                action_warnings.append(
+                    f"Ignored invalid Yahoo adjusted close on {parsed_action_date.isoformat()}."
+                )
+            if parsed_action_date is not None and raw_dividend is not None and raw_dividend < 0:
+                action_warnings.append(
+                    f"Ignored invalid Yahoo dividend on {parsed_action_date.isoformat()}."
+                )
+            if parsed_action_date is not None and raw_split is not None and raw_split not in {0.0, 1.0}:
+                if raw_split <= 0:
+                    action_warnings.append(
+                        f"Ignored invalid Yahoo split ratio {raw_split} on {parsed_action_date.isoformat()}."
+                    )
+                elif parsed_action_date in split_events_by_date and not math.isclose(
+                    split_events_by_date[parsed_action_date], raw_split, rel_tol=1e-9, abs_tol=1e-9
+                ):
+                    conflicted_split_dates.add(parsed_action_date)
+                    action_warnings.append(
+                        f"Conflicting Yahoo split ratios on {parsed_action_date.isoformat()}."
+                    )
+                else:
+                    split_events_by_date[parsed_action_date] = raw_split
         try:
             parsed_date, bar, dropped_date = _row_to_bar(row)
         except DailyDataError:
@@ -183,6 +242,13 @@ def normalize_daily_bars(rows: Iterable[Mapping[str, Any] | DailyBar | Sequence[
         dropped_rows=dropped_rows,
         dropped_dates=tuple(dropped_dates),
         invalid_rows=invalid_rows,
+        split_events=tuple(
+            (action_date, ratio)
+            for action_date, ratio in sorted(split_events_by_date.items())
+            if action_date not in conflicted_split_dates
+        ),
+        action_metadata_available=action_metadata_available,
+        action_warnings=tuple(action_warnings),
     )
 
 
@@ -194,6 +260,9 @@ def _bars_equal(left: DailyBar, right: DailyBar) -> bool:
         and math.isclose(left.low, right.low, rel_tol=1e-12, abs_tol=1e-9)
         and math.isclose(left.close, right.close, rel_tol=1e-12, abs_tol=1e-9)
         and math.isclose(left.volume, right.volume, rel_tol=1e-12, abs_tol=1e-9)
+        and left.adj_close == right.adj_close
+        and left.stock_splits == right.stock_splits
+        and left.dividends == right.dividends
     )
 
 
@@ -234,25 +303,54 @@ def aggregate_weekly_bars(
     return result
 
 
-def write_daily_csv(path: str | Path, bars: Sequence[DailyBar]) -> None:
+def write_daily_csv(
+    path: str | Path,
+    bars: Sequence[DailyBar],
+    split_events: Sequence[tuple[date, float]] = (),
+    *,
+    action_metadata_available: bool | None = None,
+) -> None:
     target = Path(path)
     target.parent.mkdir(parents=True, exist_ok=True)
     fd, temp_name = tempfile.mkstemp(prefix=f".{target.name}.", suffix=".tmp", dir=str(target.parent))
     try:
         with os.fdopen(fd, "w", encoding="utf-8", newline="") as handle:
             writer = csv.writer(handle, lineterminator="\n")
-            writer.writerow(["Date", "Open", "High", "Low", "Close", "Volume"])
-            for bar in bars:
-                writer.writerow(
-                    [
-                        bar.date.isoformat(),
-                        repr(bar.open),
-                        repr(bar.high),
-                        repr(bar.low),
-                        repr(bar.close),
-                        repr(bar.volume),
-                    ]
+            has_action_metadata = action_metadata_available
+            if has_action_metadata is None:
+                has_action_metadata = bool(split_events) or any(
+                    bar.adj_close is not None or bar.stock_splits is not None or bar.dividends is not None
+                    for bar in bars
                 )
+            if has_action_metadata:
+                writer.writerow(
+                    ["Date", "Open", "High", "Low", "Close", "Adj Close", "Volume", "Dividends", "Stock Splits"]
+                )
+            else:
+                writer.writerow(["Date", "Open", "High", "Low", "Close", "Volume"])
+            split_by_date = dict(split_events)
+            for bar in bars:
+                values = [
+                    bar.date.isoformat(),
+                    repr(bar.open),
+                    repr(bar.high),
+                    repr(bar.low),
+                    repr(bar.close),
+                    repr(bar.volume),
+                ]
+                if has_action_metadata:
+                    values.insert(5, "" if bar.adj_close is None else repr(bar.adj_close))
+                    values.extend(
+                        [
+                            "" if bar.dividends is None else repr(bar.dividends),
+                            "" if bar.stock_splits is None else repr(bar.stock_splits),
+                        ]
+                    )
+                writer.writerow(values)
+            bar_dates = {bar.date for bar in bars}
+            for event_date, ratio in sorted(split_by_date.items()):
+                if has_action_metadata and event_date not in bar_dates:
+                    writer.writerow([event_date.isoformat(), "", "", "", "", "", "", "", repr(ratio)])
         os.replace(temp_name, target)
     except Exception:
         try:
@@ -328,7 +426,7 @@ class LiveYFinanceProvider(DailyProvider):
             raise RuntimeError("yfinance is not installed; install pipeline dependencies") from exc
 
         ticker = yf.Ticker(symbol)
-        frame = ticker.history(period="max", interval="1d", auto_adjust=False, actions=False)
+        frame = ticker.history(period="max", interval="1d", auto_adjust=False, actions=True)
         if frame is None or getattr(frame, "empty", True):
             raise SymbolNotFoundError(f"no daily history returned for {symbol}")
         if getattr(frame.columns, "nlevels", 1) > 1:
@@ -341,18 +439,25 @@ class LiveYFinanceProvider(DailyProvider):
                 break
         if date_column is None:
             date_column = reset.columns[0]
+        action_columns = {
+            "Adj Close": "Adj Close",
+            "Dividends": "Dividends",
+            "Stock Splits": "Stock Splits",
+        }
         records: list[dict[str, Any]] = []
         for row in reset.to_dict("records"):
-            records.append(
-                {
-                    "Date": row.get(date_column),
-                    "Open": row.get("Open"),
-                    "High": row.get("High"),
-                    "Low": row.get("Low"),
-                    "Close": row.get("Close"),
-                    "Volume": row.get("Volume"),
-                }
-            )
+            record = {
+                "Date": row.get(date_column),
+                "Open": row.get("Open"),
+                "High": row.get("High"),
+                "Low": row.get("Low"),
+                "Close": row.get("Close"),
+                "Volume": row.get("Volume"),
+            }
+            for output_name, frame_name in action_columns.items():
+                if frame_name in reset.columns:
+                    record[output_name] = row.get(frame_name)
+            records.append(record)
         return records
 
 
@@ -401,7 +506,8 @@ class YFinanceClient:
         cache_path = self._cache_path(symbol)
         if cache_path is not None and cache_path.is_file():
             cached = read_normalized_csv(cache_path)
-            return list(cached.bars), cached
+            if cached.action_metadata_available or not isinstance(self.provider, LiveYFinanceProvider):
+                return list(cached.bars), cached
 
         last_error: Exception | None = None
         for attempt in range(1, self.max_attempts + 1):
@@ -415,7 +521,12 @@ class YFinanceClient:
                     and normalized.dropped_rows == 0
                     and normalized.invalid_rows == 0
                 ):
-                    write_daily_csv(cache_path, bars)
+                    write_daily_csv(
+                        cache_path,
+                        bars,
+                        normalized.split_events,
+                        action_metadata_available=normalized.action_metadata_available,
+                    )
                 return bars, normalized
             except SymbolNotFoundError:
                 return [], NormalizationResult(bars=(), dropped_rows=0)
@@ -483,6 +594,11 @@ class YFinanceClient:
             quality_warnings.append(
                 f"Dropped {normalization.invalid_rows} malformed or conflicting daily row(s)."
             )
+        quality_warnings.extend(normalization.action_warnings)
+        if isinstance(self.provider, LiveYFinanceProvider) and not normalization.action_metadata_available:
+            quality_warnings.append(
+                "Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+            )
 
         if not bars:
             invalid_only = normalization.invalid_rows > 0
@@ -497,6 +613,7 @@ class YFinanceClient:
                     ),
                     error_kind="invalid_data" if invalid_only else "not_found",
                     data_quality_warnings=tuple(quality_warnings),
+                    split_events=normalization.split_events,
                 ),
                 [],
             )
@@ -508,5 +625,6 @@ class YFinanceClient:
             error=None,
             error_kind=None if len(bars) >= min_bars else "too_short",
             data_quality_warnings=tuple(quality_warnings),
+            split_events=normalization.split_events,
         )
         return candidate, bars

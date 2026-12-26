@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import sys
+import time as _time
+from contextlib import contextmanager
 from datetime import date, datetime, time, timedelta, timezone
-from typing import Callable, Iterable, TypeVar
+from typing import Any, Callable, Iterable, Iterator, TextIO, TypeVar
 
 try:
     from zoneinfo import ZoneInfo
@@ -61,3 +64,23 @@ def now_iso_timestamp(now: datetime | None = None) -> str:
     if moment.tzinfo is None:
         moment = moment.replace(tzinfo=timezone.utc)
     return moment.isoformat()
+
+
+def log_message(message: Any, *, file: TextIO | None = None, flush: bool = True) -> None:
+    timestamp = datetime.now(timezone.utc).isoformat(timespec="milliseconds")
+    destination = file if file is not None else sys.stdout
+    for line in str(message).splitlines() or [""]:
+        print(f"{timestamp} {line}", file=destination, flush=flush)
+
+
+@contextmanager
+def logged_stage(name: str) -> Iterator[None]:
+    started = _time.monotonic()
+    log_message(f"Stage started: {name}")
+    try:
+        yield
+    except Exception:
+        log_message(f"Stage failed after {_time.monotonic() - started:.2f}s: {name}")
+        raise
+    else:
+        log_message(f"Stage completed in {_time.monotonic() - started:.2f}s: {name}")

@@ -264,6 +264,9 @@ def apply_overrides_to_daily_bars(
                     low=bar.low * item.price_factor,
                     close=bar.close * item.price_factor,
                     volume=bar.volume * item.volume_factor,
+                    adj_close=bar.adj_close,
+                    stock_splits=bar.stock_splits,
+                    dividends=bar.dividends,
                 )
         audit_entry = item.to_audit_dict()
         audit_entry["affectedBars"] = len(affected_indices)

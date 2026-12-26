@@ -189,6 +189,29 @@ def _validate_applied_overrides(applied_overrides: Any, ctx: str) -> None:
             )
 
 
+def _validate_applied_split_adjustments(adjustments: Any, ctx: str) -> None:
+    _require(isinstance(adjustments, list), f"{ctx} must be an array")
+    for index, item in enumerate(adjustments):
+        item_ctx = f"{ctx}[{index}]"
+        _require(isinstance(item, dict), f"{item_ctx} must be an object")
+        _date_text(item.get("eventDate"), f"{item_ctx}.eventDate")
+        _date_text(item.get("boundaryDate"), f"{item_ctx}.boundaryDate")
+        _positive(item.get("splitRatio"), f"{item_ctx}.splitRatio")
+        _positive(item.get("observedCloseRatio"), f"{item_ctx}.observedCloseRatio")
+        _finite_or_none(item.get("observedAdjCloseRatio"), f"{item_ctx}.observedAdjCloseRatio")
+        _nonblank(item.get("symbol"), f"{item_ctx}.symbol")
+        _require(item.get("source") == "Yahoo Stock Splits", f"{item_ctx}.source is unsupported")
+        affected_bars = _integer(item.get("affectedBars"), f"{item_ctx}.affectedBars")
+        _require(affected_bars > 0, f"{item_ctx}.affectedBars must be positive")
+        first_date = _date_text(item.get("firstAffectedDate"), f"{item_ctx}.firstAffectedDate")
+        last_date = _date_text(item.get("lastAffectedDate"), f"{item_ctx}.lastAffectedDate")
+        _require(first_date <= last_date, f"{item_ctx} affected dates are out of order")
+        _require(
+            item.get("adjustment") == "divide_pre_event_ohlc_and_volume",
+            f"{item_ctx}.adjustment is unsupported",
+        )
+
+
 def _validate_stock_entity(entity: Any, ctx: str, expected_id: str, *, type_name: str) -> None:
     _require(isinstance(entity, dict), f"{ctx} must not be null")
     if type_name == "stock":
@@ -239,6 +262,11 @@ def _validate_stock_daily_document(daily_document: Any, ctx: str, expected_id: s
         f"{ctx}.selectedExchange must be NSE or BSE",
     )
     _validate_applied_overrides(daily_document.get("appliedOverrides"), f"{ctx}.appliedOverrides")
+    if "appliedSplitAdjustments" in daily_document:
+        _validate_applied_split_adjustments(
+            daily_document["appliedSplitAdjustments"],
+            f"{ctx}.appliedSplitAdjustments",
+        )
 
     daily = daily_document.get("daily")
     _require(isinstance(daily, dict), f"{ctx}.daily must not be null")
@@ -364,6 +392,11 @@ def _validate_stock_detail(detail: Any, ctx: str, expected_id: str) -> None:
     _nonblank(detail.get("selectedSymbol"), f"{ctx}.selectedSymbol")
     _require(detail.get("selectedExchange") in {"NSE", "BSE"}, f"{ctx}.selectedExchange must be NSE or BSE")
     _validate_applied_overrides(detail.get("appliedOverrides"), f"{ctx}.appliedOverrides")
+    if "appliedSplitAdjustments" in detail:
+        _validate_applied_split_adjustments(
+            detail["appliedSplitAdjustments"],
+            f"{ctx}.appliedSplitAdjustments",
+        )
 
 
 def _validate_index_detail(detail: Any, ctx: str, expected_id: str) -> None:
@@ -479,6 +512,11 @@ def _validate_stock_summary(dataset: AssembledDataset, as_of_week: date, stock: 
     _require(
         daily_document["appliedOverrides"] == detail["appliedOverrides"],
         f"{ctx} daily appliedOverrides do not match detail",
+    )
+    _require(
+        daily_document.get("appliedSplitAdjustments", [])
+        == detail.get("appliedSplitAdjustments", []),
+        f"{ctx} daily appliedSplitAdjustments do not match detail",
     )
 
     weekly = detail["weekly"]

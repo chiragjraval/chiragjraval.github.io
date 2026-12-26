@@ -19,6 +19,7 @@ from .config import (
     default_output_dir,
 )
 from .pipeline import run
+from .timeutils import log_message
 
 
 def usage() -> str:
@@ -246,8 +247,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         config = parse_args(args)
     except ValueError as exc:
-        print(str(exc), file=sys.stderr)
-        print(usage(), file=sys.stderr)
+        log_message(str(exc), file=sys.stderr)
+        log_message(usage(), file=sys.stderr)
         return 2
     if config.help:
         print(usage())
@@ -255,12 +256,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         result = run(config)
     except Exception as exc:
-        print(f"Pipeline failed: {exc}", file=sys.stderr)
+        log_message(f"Pipeline failed: {exc}", file=sys.stderr)
         return 1
     summary = result.dataset.summary
     mapping = result.mapping_stats
     mode_label = "retry-failed" if result.retry_mode else config.mode
-    print(
+    log_message(
         f"Pipeline complete ({mode_label}, {config.environment}): "
         f"asOfWeek={summary['asOfWeek']}, totalStocks={summary['totalStocks']}, "
         f"totalIndices={summary['totalIndices']}, skippedStocks={len(summary['dataQuality']['skippedStocks'])}, "
@@ -270,10 +271,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         f"outputDir={result.output_dir}"
     )
     if result.retry_mode:
-        print(f"Retry updated stocks: {', '.join(result.updated_stock_ids) or '(none)'}")
+        log_message(f"Retry updated stocks: {', '.join(result.updated_stock_ids) or '(none)'}")
     if config.is_live:
         for warning in result.warnings:
-            print(f"Warning: {warning}", file=sys.stderr)
+            log_message(f"Warning: {warning}", file=sys.stderr)
     return 0
 
 

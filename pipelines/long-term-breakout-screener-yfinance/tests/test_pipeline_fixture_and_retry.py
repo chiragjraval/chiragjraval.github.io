@@ -2,9 +2,10 @@ from __future__ import annotations
 
 import copy
 import json
+import re
 import shutil
 import threading
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
@@ -20,9 +21,9 @@ from ltb_yfinance.config import (
     DEFAULT_YFINANCE_FIXTURE_DIR,
     PipelineConfig,
 )
-from ltb_yfinance.dataset import load_dataset
+from ltb_yfinance.dataset import build_stock_outputs, load_dataset
 from ltb_yfinance.mapping import CandidateResult, load_mapping
-from ltb_yfinance.models import ScreenerEntityRef
+from ltb_yfinance.models import CollectedStock, DailyBar, ScreenerEntityRef
 from ltb_yfinance.pipeline import (
     _StockCandidateFetch,
     _retry_retryable_company_fetches,
@@ -30,6 +31,7 @@ from ltb_yfinance.pipeline import (
     run_pipeline,
 )
 from ltb_yfinance.validation import DatasetValidationError, validate_dataset, validate_output_directory
+from ltb_yfinance.yfinance_client import aggregate_weekly_bars
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXED_NOW = datetime(2026, 12, 18, 15, 30, tzinfo=timezone.utc)
@@ -62,6 +64,43 @@ def _read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def test_holiday_shortened_benchmark_week_retains_last_stock_bar() -> None:
+    first_friday = date.fromisoformat("2025-01-03")
+    fridays = [first_friday + timedelta(days=7 * index) for index in range(104)]
+    holiday_week_thursday = date.fromisoformat("2026-12-24")
+    daily_bars = [
+        DailyBar(day, 100 + index, 101 + index, 99 + index, 100 + index, 1000)
+        for index, day in enumerate(fridays[:-1])
+    ]
+    daily_bars.extend(
+        [
+            DailyBar(date.fromisoformat("2026-12-21"), 202, 205, 200, 204, 1000),
+            DailyBar(date.fromisoformat("2026-12-22"), 204, 207, 203, 206, 1100),
+            DailyBar(date.fromisoformat("2026-12-23"), 206, 209, 205, 208, 1200),
+            DailyBar(holiday_week_thursday, 208, 211, 207, 210, 1300),
+        ]
+    )
+    bars = tuple(aggregate_weekly_bars(daily_bars))
+    assert bars[-1].date == date.fromisoformat("2026-12-25")
+    stock = CollectedStock(
+        entity=ScreenerEntityRef("42", "HOLIDAY", "Holiday Corp"),
+        attributes=None,
+        weekly_bars=bars,
+        quarterly_results=(),
+    )
+
+    summary, detail, _ = build_stock_outputs(
+        stock,
+        benchmark_dates=[*fridays[:-1], holiday_week_thursday],
+        benchmark_closes=[200.0] * len(fridays),
+        as_of_week=holiday_week_thursday,
+        generated_at="2026-12-25T00:00:00",
+    )
+
+    assert summary["latestDate"] == "2026-12-24"
+    assert detail["weekly"]["rows"][-1][0] == "2026-12-24"
+
+
 def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     tmp_path: Path,
     capsys,
@@ -69,6 +108,11 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     output_dir = tmp_path / "out"
     result = run_pipeline(_fixture_config(output_dir))
     progress_output = capsys.readouterr().out
+    assert re.search(
+        r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}\+00:00 Stage started:",
+        progress_output,
+    )
+    assert "Stage completed in" in progress_output
     assert "YFinance collection: starting 2 companies with 4 Yahoo fetch workers" in progress_output
     assert "company 1/2 ABC & Co [companyId=100] status=collected" in progress_output
     assert "company 2/2 XYZ Ltd [companyId=2726] status=collected" in progress_output

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import copy
 import json
+import math
 import os
 import re
 import tempfile
@@ -435,6 +436,7 @@ class CandidateResult:
     error: str | None = None
     error_kind: str | None = None
     data_quality_warnings: tuple[str, ...] = ()
+    split_events: tuple[tuple[date, float], ...] = ()
 
     def __post_init__(self) -> None:
         if self.exchange not in EXCHANGES:
@@ -455,6 +457,13 @@ class CandidateResult:
             for item in self.data_quality_warnings
         ):
             raise ValueError("data_quality_warnings must be a tuple of non-empty strings")
+        if not isinstance(self.split_events, tuple):
+            raise ValueError("split_events must be a tuple")
+        for event_date, ratio in self.split_events:
+            if not isinstance(event_date, date) or isinstance(ratio, bool) or not isinstance(ratio, (int, float)):
+                raise ValueError("split events must contain a date and numeric ratio")
+            if not math.isfinite(float(ratio)) or float(ratio) <= 0 or float(ratio) == 1:
+                raise ValueError("split event ratios must be positive and not equal to one")
 
     @property
     def has_error(self) -> bool:
