@@ -386,19 +386,19 @@ Enhance the YFinance-backed Long-Term Breakout Screener while preserving the exi
 
 ## 13. Phase 8 - Release verification checkpoint
 
-- [ ] Complete a production smoke test for all non-fundamentals/momentum enhancements.
-- [ ] Verify peak high, close breakout, weekly Supertrend exit, daily/weekly indicators, chart styles, and indicator visibility.
-- [ ] Confirm existing fundamentals and momentum scores are unchanged from the pre-enhancement implementation.
-- [ ] Confirm the release is usable and stable before starting score research.
-- [ ] Record any remaining questions or defects and address only non-score issues.
+- [x] Complete a production smoke test for all non-fundamentals/momentum enhancements.
+- [x] Verify peak high, close breakout, weekly Supertrend exit, daily/weekly indicators, chart styles, and indicator visibility.
+- [x] Confirm existing fundamentals and momentum scores are unchanged from the pre-enhancement implementation.
+- [x] Confirm the release is usable and stable before starting score research.
+- [x] Record any remaining questions or defects and address only non-score issues.
 
 **Phase 8 exit criteria**
 
-- [ ] Every non-score implementation and test phase is complete.
-- [ ] Production verification passes.
-- [ ] Fundamentals and momentum scores remain on their existing behavior for this release.
-- [ ] Commit and push the Phase 8 changes.
-- [ ] Mark completed Phase 8 checklist items and update the Progress Log.
+- [x] Every non-score implementation and test phase is complete.
+- [x] Production verification passes.
+- [x] Fundamentals and momentum scores remain on their existing behavior for this release.
+- [x] Commit and push the Phase 8 changes.
+- [x] Mark completed Phase 8 checklist items and update the Progress Log.
 
 ## 14. Phase 9 - Fundamentals and momentum analysis and implementation
 
@@ -534,3 +534,4 @@ This is the final enhancement phase. Do not start it until Phases 0-8 are comple
 | 2026-12-26 | 5 | Extracted accessible `StockChartControls` with labelled groups, pressed/checkbox states and chart `aria-controls`; made chart labels describe duration, style, visible indicators and price scale; added focus-visible and mobile touch-friendly control styling; clamped synced tooltips to container width; memoized trade marker descriptors so presentation changes do not recompute them | LTB frontend 34 passed; shared frontend 30 passed; production build succeeded; headless Chrome checks passed for desktop (1280px) and mobile (375px) with no overflow, style/duration/indicator/price-scale persistence, zoom/reset/range retention, tooltip/crosshair sync, tooltip fit, and index line chart rendering |
 | 2026-12-26 | 6 | Added Python analytics, contract, parity, and JSON serialization tests plus frontend daily parser, chart preference, candle width, indicator, and tooltip tests; extracted pure tooltip model; regenerated schema-4 fixture dataset and ran headless Chrome smoke validation | Python 83 passed; LTB frontend 51 passed; shared frontend 30 passed; production build succeeded; fixture regenerated; Chrome desktop/mobile checks passed for XYZ known peak/breakout/exit, weekly/daily tabs, daily JSON load, controls, required colors, tooltips, and layout |
 | 2026-12-26 | 7 | Updated YFinance validators to schema 4 with weekly/daily indicator columns and metadata, documented compatible schema 3/4 rollout and rollback, retained legacy schema-3 parser compatibility, and verified live production schema-3 data with the new frontend and data-source toggle | Python 83 passed; LTB frontend 52 passed; shared frontend 30 passed; production build succeeded; test-mode pipeline artifact and validate-output passed; Java/Screener 63 tests passed; workflow shell blocks syntax-checked; live production schema-3 validators passed (1618 stocks, 19 indices, 48427 breakouts); headless Chrome production spot checks passed for legacy YFinance OHLC volume candles, EMA 50 close-only availability, unavailable indicator labels, finite-safe tooltips, and Screener close-line fallback |
+| 2026-12-26 | 8 | Completed non-score release verification with a production-build smoke test over the schema-4 fixture YFinance dataset and close-only Screener fallback; documented peak/breakout/exit evidence, chart styles and visibility persistence, live schema-3 compatibility, and unchanged score formulas in `phase-8-release-verification.md` | Production bundle smoke passed for XYZ known events, weekly/daily indicators, required colors, styles, visibility persistence, tooltips, source toggle, and close-line fallback; ABC baseline scores matched exactly (93.36283185840708 / 100.0); Python 83 passed; LTB frontend 52 passed; shared frontend 30 passed; production build and Java/Screener 63 tests passed; no non-score defects found |
