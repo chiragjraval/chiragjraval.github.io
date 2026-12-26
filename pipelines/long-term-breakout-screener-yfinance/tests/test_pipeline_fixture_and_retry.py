@@ -199,11 +199,28 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
         "volume",
         "volumeEma50",
         "momentumScore",
+        "ema50High",
+        "ema50Low",
+        "supertrend",
+        "supertrendDirection",
     ]
     assert len(xyz_detail["weekly"]["rows"]) == 140
     first_xyz_row = xyz_detail["weekly"]["rows"][0]
     assert first_xyz_row[:6] == ["2024-04-12", 60.0, 60.0, 60.0, 60.0, 60.0]
-    assert len(first_xyz_row) == 10
+    assert len(first_xyz_row) == 14
+    assert first_xyz_row[10:] == [None, None, None, None]
+    last_xyz_row = xyz_detail["weekly"]["rows"][-1]
+    assert xyz_detail["weekly"]["rows"][48][6] is None
+    assert xyz_detail["weekly"]["rows"][48][10] is None
+    assert xyz_detail["weekly"]["rows"][49][6] is not None
+    assert xyz_detail["weekly"]["rows"][49][10] is not None
+    assert xyz_detail["weekly"]["rows"][8][12] is None
+    assert xyz_detail["weekly"]["rows"][9][12] is not None
+    assert xyz_detail["weekly"]["rows"][9][13] in {"UP", "DOWN"}
+    assert last_xyz_row[10] is not None
+    assert last_xyz_row[11] is not None
+    assert last_xyz_row[12] is not None
+    assert last_xyz_row[13] in {"UP", "DOWN"}
     assert xyz_detail["quarterly"]["columns"] == [
         "date",
         "sales",
@@ -245,7 +262,19 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert xyz_daily["adjustmentMode"] == "yfinance_auto_adjust_false"
     assert xyz_daily["generatedBy"] == "ltb-yfinance"
     assert xyz_daily["appliedOverrides"] == []
-    assert xyz_daily["daily"]["columns"] == ["date", "open", "high", "low", "close", "volume"]
+    assert xyz_daily["daily"]["columns"] == [
+        "date",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume",
+        "ema50High",
+        "ema50Low",
+        "ema50",
+        "supertrend",
+        "supertrendDirection",
+    ]
     assert len(xyz_daily["daily"]["rows"]) == 140
     assert xyz_daily["daily"]["rows"][0] == [
         "2024-04-12",
@@ -254,9 +283,22 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
         60.0,
         60.0,
         100000,
+        None,
+        None,
+        None,
+        None,
+        None,
     ]
+    assert xyz_daily["daily"]["rows"][48][8] is None
+    assert xyz_daily["daily"]["rows"][49][8] is not None
+    assert xyz_daily["daily"]["rows"][8][9] is None
+    assert xyz_daily["daily"]["rows"][9][9] is not None
     assert xyz_daily["daily"]["rows"][-1][0] == "2026-12-11"
     assert xyz_daily["daily"]["rows"][-1][4] == pytest.approx(160.0)
+    assert xyz_daily["daily"]["rows"][-1][6] is not None
+    assert xyz_daily["daily"]["rows"][-1][8] is not None
+    assert xyz_daily["daily"]["rows"][-1][9] is not None
+    assert xyz_daily["daily"]["rows"][-1][10] in {"UP", "DOWN"}
 
     abc_detail = _read_json(output_dir / "details/stocks/100.json")
     assert len(abc_detail["breakouts"]) == 1
@@ -908,7 +950,7 @@ def test_daily_persistence_uses_overridden_bars_and_as_of_week_cutoff(tmp_path: 
     assert len(abc_daily["daily"]["rows"]) == 140
 
     # Bars strictly before exDate are adjusted; bars on/after exDate are unchanged.
-    assert rows_by_date["2026-12-04"] == [
+    assert rows_by_date["2026-12-04"][:6] == [
         "2026-12-04",
         47.5,
         47.5,
@@ -916,7 +958,7 @@ def test_daily_persistence_uses_overridden_bars_and_as_of_week_cutoff(tmp_path: 
         47.5,
         479000,
     ]
-    assert rows_by_date["2026-12-11"] == [
+    assert rows_by_date["2026-12-11"][:6] == [
         "2026-12-11",
         103.0,
         103.0,
@@ -924,6 +966,10 @@ def test_daily_persistence_uses_overridden_bars_and_as_of_week_cutoff(tmp_path: 
         103.0,
         241000,
     ]
+    assert len(rows_by_date["2026-12-04"]) == 11
+    assert rows_by_date["2026-12-04"][8] is not None
+    assert rows_by_date["2026-12-04"][9] is not None
+    assert rows_by_date["2026-12-04"][10] in {"UP", "DOWN"}
     assert rows_by_date["2024-04-12"][4] == pytest.approx(45.0)
     assert rows_by_date["2024-04-12"][5] == 200000
 

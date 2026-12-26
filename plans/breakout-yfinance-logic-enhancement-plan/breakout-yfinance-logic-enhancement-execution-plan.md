@@ -105,46 +105,46 @@ Enhance the YFinance-backed Long-Term Breakout Screener while preserving the exi
 
 ### 6.1 Add indicator models
 
-- [ ] Add daily and weekly HLC 50-EMA fields to indicator calculation structures.
-- [ ] Preserve `ema50` as the close EMA alias for backward compatibility if feasible.
-- [ ] Add explicit names for `ema50High` and `ema50Low`.
-- [ ] Add a Supertrend value and trend/direction field for daily and weekly series.
-- [ ] Keep incomplete warm-up values as `null`; do not leak negative or stale values.
-- [ ] Reject or report non-finite ATR, EMA, or Supertrend values.
+- [x] Add daily and weekly HLC 50-EMA fields to indicator calculation structures.
+- [x] Preserve `ema50` as the close EMA alias for backward compatibility if feasible.
+- [x] Add explicit names for `ema50High` and `ema50Low`.
+- [x] Add a Supertrend value and trend/direction field for daily and weekly series.
+- [x] Keep incomplete warm-up values as `null`; do not leak negative or stale values.
+- [x] Reject or report non-finite ATR, EMA, or Supertrend values.
 
 ### 6.2 Implement Supertrend
 
-- [ ] Add a tested ATR/Wilder implementation or reuse an existing vetted implementation.
-- [ ] Define daily Supertrend inputs: adjusted daily high, low, and close.
-- [ ] Define weekly Supertrend inputs: weekly high, low, close, aggregated from adjusted daily bars.
-- [ ] Define deterministic basic bands and final trend bands.
-- [ ] Persist both the Supertrend line value and direction so the UI can render green/red segments.
-- [ ] Parameterize ATR period and multiplier; do not hard-code undocumented constants.
+- [x] Add a tested ATR/Wilder implementation or reuse an existing vetted implementation.
+- [x] Define daily Supertrend inputs: adjusted daily high, low, and close.
+- [x] Define weekly Supertrend inputs: weekly high, low, close, aggregated from adjusted daily bars.
+- [x] Define deterministic basic bands and final trend bands.
+- [x] Persist both the Supertrend line value and direction so the UI can render green/red segments.
+- [x] Parameterize ATR period and multiplier; do not hard-code undocumented constants.
 
 ### 6.3 Implement weekly HLC EMAs
 
-- [ ] Calculate 50 EMA for weekly high.
-- [ ] Calculate 50 EMA for weekly low.
-- [ ] Calculate 50 EMA for weekly close.
-- [ ] Keep close EMA in existing `ema50` output as a compatibility alias.
-- [ ] Add additive EMA columns to the weekly stock document.
-- [ ] Optionally calculate index HLC EMAs only if index OHLC is available; do not fabricate OHLC where only close exists.
+- [x] Calculate 50 EMA for weekly high.
+- [x] Calculate 50 EMA for weekly low.
+- [x] Calculate 50 EMA for weekly close.
+- [x] Keep close EMA in existing `ema50` output as a compatibility alias.
+- [x] Add additive EMA columns to the weekly stock document.
+- [x] Optionally calculate index HLC EMAs only if index OHLC is available; do not fabricate OHLC where only close exists.
 
 ### 6.4 Implement daily HLC EMAs and Supertrend
 
-- [ ] Add 50 EMA high/low/close values to the daily stock output.
-- [ ] Add daily Supertrend value and direction to the daily stock output.
-- [ ] Retain raw OHLCV values and adjustment audit metadata.
-- [ ] Filter daily rows to `asOfWeek` consistently.
-- [ ] Extend validation to ensure ascending dates and valid daily OHLC relationships.
+- [x] Add 50 EMA high/low/close values to the daily stock output.
+- [x] Add daily Supertrend value and direction to the daily stock output.
+- [x] Retain raw OHLCV values and adjustment audit metadata.
+- [x] Filter daily rows to `asOfWeek` consistently.
+- [x] Extend validation to ensure ascending dates and valid daily OHLC relationships.
 
 **Phase 1 exit criteria**
 
-- [ ] Unit tests cover EMA warm-up, reset, HLC values, ATR, and Supertrend direction changes.
-- [ ] Fixture tests cover daily/weekly calculation boundaries.
-- [ ] Generated JSON contains the additive fields without corrupting OHLC or volume values.
-- [ ] Commit and push the Phase 1 changes.
-- [ ] Mark completed Phase 1 checklist items and update the Progress Log.
+- [x] Unit tests cover EMA warm-up, reset, HLC values, ATR, and Supertrend direction changes.
+- [x] Fixture tests cover daily/weekly calculation boundaries.
+- [x] Generated JSON contains the additive fields without corrupting OHLC or volume values.
+- [x] Commit and push the Phase 1 changes.
+- [x] Mark completed Phase 1 checklist items and update the Progress Log.
 
 ## 7. Phase 2 - Breakout and trade logic
 
@@ -526,3 +526,4 @@ This is the final enhancement phase. Do not start it until Phases 0-8 are comple
 | 2026-12-26 | Planning | Reordered fundamentals/momentum work to the final phase after rollout verification | Plan updated; no implementation changes made |
 | 2026-12-26 | Planning | Clarified volume candles as standard OHLC candles with body thickness based on volume | TradingView reference added; no implementation changes made |
 | 2026-12-26 | 0 | Baseline behavior, data contract, chart behavior, and representative fixture outputs recorded in `phase-0-baseline.md` | Python 71 passed; LTB frontend 34 passed; shared frontend 30 passed |
+| 2026-12-26 | 1 | Added Wilder ATR (10) + Supertrend (3.0) and HLC 50-EMAs to analytics, weekly/daily stock JSON contracts, validation, and parity allowlists | Python 74 passed; fixture boundary and generated JSON checks added |

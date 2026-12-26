@@ -10,8 +10,11 @@ from ltb_yfinance.analytics import (
     IndicatorRow,
     IndicatorSeries,
     analyze_breakouts,
+    calculate_atr,
     calculate_ema,
+    calculate_supertrend,
     compute_durability,
+    compute_hlc_indicators,
     compute_indicator_series,
     percent_strictly_lower,
 )
@@ -98,6 +101,90 @@ def test_indicator_dual_momentum_and_ema_volume() -> None:
     assert benchmark_series.row(26).relative_return == pytest.approx(0.0)
     assert benchmark_series.row(26).relative_score == pytest.approx(50.0)
     assert benchmark_series.row(26).momentum_score is None
+
+
+def test_hlc_ema_values_and_warmup_boundaries() -> None:
+    rows = compute_hlc_indicators(
+        [10.0, 20.0, 30.0],
+        [8.0, 18.0, 28.0],
+        [9.0, 19.0, 29.0],
+        ema_period=2,
+        atr_period=2,
+        multiplier=1.0,
+    )
+    assert rows[0].ema50_high is None
+    assert rows[0].ema50_low is None
+    assert rows[0].ema50 is None
+    assert rows[1].ema50_high == pytest.approx(15.0)
+    assert rows[1].ema50_low == pytest.approx(13.0)
+    assert rows[1].ema50 == pytest.approx(14.0)
+    assert rows[1].supertrend_direction == "UP"
+    assert rows[1].supertrend == pytest.approx(12.5)
+    assert rows[2].ema50_high == pytest.approx(25.0)
+    assert rows[2].ema50_low == pytest.approx(23.0)
+    assert rows[2].ema50 == pytest.approx(24.0)
+    assert rows[2].supertrend_direction == "UP"
+    assert rows[2].supertrend == pytest.approx(20.25)
+
+    close_only = compute_hlc_indicators(None, None, [9.0, 19.0, 29.0], ema_period=2)
+    assert close_only[1].ema50 == pytest.approx(14.0)
+    assert close_only[1].ema50_high is None
+    assert close_only[1].ema50_low is None
+    assert close_only[1].supertrend is None
+    assert close_only[1].supertrend_direction is None
+    with pytest.raises(ValueError):
+        compute_hlc_indicators([1.0], None, [1.0])
+
+
+def test_atr_wilder_warmup_reset_and_non_finite_handling() -> None:
+    highs = [10.0, 11.0, 12.0, 11.0, float("nan"), 10.0, 11.0]
+    lows = [8.0, 9.0, 10.0, 7.0, 8.0, 9.0, 10.0]
+    closes = [9.0, 10.0, 11.0, 8.0, 9.0, 10.0, 11.0]
+    atr = calculate_atr(highs, lows, closes, 2)
+    assert atr[0] is None
+    assert atr[1] == pytest.approx(2.0)
+    assert atr[2] == pytest.approx(2.0)
+    assert atr[3] == pytest.approx((2.0 + 4.0) / 2.0)
+    assert atr[4] is None
+    assert atr[5] is None
+    assert atr[6] == pytest.approx(1.0)
+
+    with pytest.raises(ValueError):
+        calculate_atr([1.0], [1.0, 2.0], [1.0], 2)
+    with pytest.raises(ValueError):
+        calculate_atr([1.0], [1.0], [1.0], 0)
+
+
+def test_supertrend_direction_reversals_and_flat_atr() -> None:
+    highs = [10.0, 11.0, 12.0, 11.0, 14.0]
+    lows = [8.0, 9.0, 10.0, 7.0, 10.0]
+    closes = [9.0, 10.0, 11.0, 8.0, 13.0]
+    points = calculate_supertrend(highs, lows, closes, period=2, multiplier=1.0)
+    assert points[0] == type(points[0])(value=None, direction=None)
+    assert points[1].direction == "UP"
+    assert points[1].value == pytest.approx(8.0)
+    assert points[2].direction == "UP"
+    assert points[2].value == pytest.approx(9.0)
+    assert points[3].direction == "DOWN"
+    assert points[3].value == pytest.approx(12.0)
+    assert points[4].direction == "UP"
+    assert points[4].value == pytest.approx(7.5)
+
+    flat = calculate_supertrend([11.0] * 8, [9.0] * 8, [10.0] * 8, period=3, multiplier=2.0)
+    assert [point.value for point in flat[:2]] == [None, None]
+    assert all(point.direction == "UP" for point in flat[2:])
+    assert all(point.value == pytest.approx(6.0) for point in flat[2:])
+
+    reset = calculate_supertrend(
+        [10.0, 11.0, 12.0, float("nan"), 10.0, 11.0],
+        [8.0, 9.0, 10.0, 8.0, 8.0, 9.0],
+        [9.0, 10.0, 11.0, 9.0, 9.0, 10.0],
+        period=2,
+        multiplier=1.0,
+    )
+    assert reset[3].value is None and reset[3].direction is None
+    assert reset[4] == type(reset[4])(value=None, direction=None)
+    assert reset[5].direction is not None and reset[5].value is not None
 
 
 def test_durability_ttm_scores_and_quarter_join() -> None:

@@ -204,7 +204,18 @@ REQUIRED_DETAIL_BREAKOUT_KEYS = (
 )
 
 REQUIRED_STOCK_WEEKLY_COLUMNS = ("date", "price", "ema50", "volume", "volumeEma50", "momentumScore")
-ALLOWED_STOCK_WEEKLY_ADDITIVE = frozenset({"open", "high", "low", "close"})
+ALLOWED_STOCK_WEEKLY_ADDITIVE = frozenset(
+    {
+        "open",
+        "high",
+        "low",
+        "close",
+        "ema50High",
+        "ema50Low",
+        "supertrend",
+        "supertrendDirection",
+    }
+)
 REQUIRED_INDEX_WEEKLY_COLUMNS = ("date", "price", "ema50", "momentumScore")
 ALLOWED_INDEX_WEEKLY_ADDITIVE = frozenset()
 REQUIRED_QUARTERLY_COLUMNS = (
@@ -227,7 +238,19 @@ REQUIRED_QUARTERLY_COLUMNS = (
     "fundamentalsScore",
     "priorQuarterCount",
 )
-DAILY_COLUMNS = ("date", "open", "high", "low", "close", "volume")
+DAILY_COLUMNS = (
+    "date",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "ema50High",
+    "ema50Low",
+    "ema50",
+    "supertrend",
+    "supertrendDirection",
+)
 
 # Fields that legacy Java datasets may have emitted but the current schema-v3
 # public contract intentionally does not publish. They are ignored only on the

@@ -15,6 +15,8 @@ from typing import Callable, Iterable, Sequence
 from .models import QuarterlyResult
 
 EMA_PERIOD = 50
+SUPERTREND_ATR_PERIOD = 10
+SUPERTREND_MULTIPLIER = 3.0
 BREAKOUT_MIN_PCT = 2.0
 PEAK_NEIGHBOR_WEEKS = 5
 LONG_TERM_MIN_WEEKS = 50
@@ -22,6 +24,9 @@ MOMENTUM_WINDOWS = (13, 26, 52)
 RELATIVE_MOMENTUM_WINDOW = 26
 TTM_QUARTERS = 4
 THRESHOLD_EPSILON = 1e-9
+
+TREND_UP = "UP"
+TREND_DOWN = "DOWN"
 
 
 @dataclass(frozen=True)
@@ -39,6 +44,25 @@ class IndicatorRow:
     absolute_score: float | None
     relative_score: float | None
     momentum_score: float | None
+    ema50_high: float | None = None
+    ema50_low: float | None = None
+    supertrend: float | None = None
+    supertrend_direction: str | None = None
+
+
+@dataclass(frozen=True)
+class HlcIndicatorRow:
+    ema50_high: float | None
+    ema50_low: float | None
+    ema50: float | None
+    supertrend: float | None
+    supertrend_direction: str | None
+
+
+@dataclass(frozen=True)
+class SupertrendPoint:
+    value: float | None
+    direction: str | None
 
 
 @dataclass(frozen=True)
@@ -153,6 +177,161 @@ def calculate_ema(values: Sequence[float | None], period: int) -> list[float | N
     return result
 
 
+def calculate_atr(
+    highs: Sequence[float | None],
+    lows: Sequence[float | None],
+    closes: Sequence[float | None],
+    period: int,
+) -> list[float | None]:
+    """Wilder's Average True Range with explicit warm-up resets."""
+    if period < 1:
+        raise ValueError("period must be positive")
+    if not (len(highs) == len(lows) == len(closes)):
+        raise ValueError("highs, lows, and closes must have the same length")
+    result: list[float | None] = []
+    true_ranges: list[float] = []
+    previous_close: float | None = None
+    atr: float | None = None
+    for index in range(len(closes)):
+        high = _finite_or_none(highs[index])
+        low = _finite_or_none(lows[index])
+        close = _finite_or_none(closes[index])
+        if high is None or low is None or close is None:
+            true_ranges = []
+            previous_close = None
+            atr = None
+            result.append(None)
+            continue
+        if previous_close is None:
+            true_range = high - low
+        else:
+            true_range = max(
+                high - low,
+                abs(high - previous_close),
+                abs(low - previous_close),
+            )
+        previous_close = close
+        if atr is None:
+            true_ranges.append(true_range)
+            if len(true_ranges) == period:
+                atr = sum(true_ranges) / period
+                result.append(atr)
+            else:
+                result.append(None)
+        else:
+            atr = ((atr * (period - 1)) + true_range) / period
+            result.append(atr)
+    return result
+
+
+def calculate_supertrend(
+    highs: Sequence[float | None],
+    lows: Sequence[float | None],
+    closes: Sequence[float | None],
+    *,
+    period: int = SUPERTREND_ATR_PERIOD,
+    multiplier: float = SUPERTREND_MULTIPLIER,
+) -> list[SupertrendPoint]:
+    """Calculate the classic Supertrend line and direction for each bar."""
+    if period < 1:
+        raise ValueError("period must be positive")
+    if not math.isfinite(multiplier) or multiplier <= 0:
+        raise ValueError("multiplier must be finite and positive")
+    if not (len(highs) == len(lows) == len(closes)):
+        raise ValueError("highs, lows, and closes must have the same length")
+    atr_values = calculate_atr(highs, lows, closes, period)
+    points: list[SupertrendPoint] = []
+    final_upper: float | None = None
+    final_lower: float | None = None
+    direction: str | None = None
+    previous_close: float | None = None
+    for index in range(len(closes)):
+        high = _finite_or_none(highs[index])
+        low = _finite_or_none(lows[index])
+        close = _finite_or_none(closes[index])
+        atr = _finite_or_none(atr_values[index])
+        if high is None or low is None or close is None or atr is None:
+            final_upper = None
+            final_lower = None
+            direction = None
+            previous_close = None
+            points.append(SupertrendPoint(value=None, direction=None))
+            continue
+        midpoint = (high + low) / 2.0
+        basic_upper = midpoint + multiplier * atr
+        basic_lower = midpoint - multiplier * atr
+        if final_upper is None or final_lower is None or previous_close is None:
+            final_upper = basic_upper
+            final_lower = basic_lower
+            direction = TREND_UP if close >= midpoint else TREND_DOWN
+        else:
+            if basic_upper < final_upper or previous_close > final_upper:
+                final_upper = basic_upper
+            if basic_lower > final_lower or previous_close < final_lower:
+                final_lower = basic_lower
+            if direction == TREND_UP:
+                if close < final_lower:
+                    direction = TREND_DOWN
+            elif close > final_upper:
+                direction = TREND_UP
+        previous_close = close
+        value = final_lower if direction == TREND_UP else final_upper
+        if not math.isfinite(value):
+            value = None
+            direction = None
+        points.append(SupertrendPoint(value=value, direction=direction))
+    return points
+
+
+def compute_hlc_indicators(
+    highs: Sequence[float | None] | None,
+    lows: Sequence[float | None] | None,
+    closes: Sequence[float | None],
+    *,
+    ema_period: int = EMA_PERIOD,
+    atr_period: int = SUPERTREND_ATR_PERIOD,
+    multiplier: float = SUPERTREND_MULTIPLIER,
+) -> list[HlcIndicatorRow]:
+    """Compute close EMA plus optional HLC EMAs and Supertrend."""
+    if ema_period < 1:
+        raise ValueError("ema_period must be positive")
+    ema50 = calculate_ema(closes, ema_period)
+    if highs is None and lows is None:
+        return [
+            HlcIndicatorRow(
+                ema50_high=None,
+                ema50_low=None,
+                ema50=ema_value,
+                supertrend=None,
+                supertrend_direction=None,
+            )
+            for ema_value in ema50
+        ]
+    if highs is None or lows is None:
+        raise ValueError("highs and lows must be provided together")
+    if not (len(highs) == len(lows) == len(closes)):
+        raise ValueError("highs, lows, and closes must have the same length")
+    ema50_high = calculate_ema(highs, ema_period)
+    ema50_low = calculate_ema(lows, ema_period)
+    supertrend_points = calculate_supertrend(
+        highs,
+        lows,
+        closes,
+        period=atr_period,
+        multiplier=multiplier,
+    )
+    return [
+        HlcIndicatorRow(
+            ema50_high=ema50_high[index],
+            ema50_low=ema50_low[index],
+            ema50=ema50[index],
+            supertrend=supertrend_points[index].value,
+            supertrend_direction=supertrend_points[index].direction,
+        )
+        for index in range(len(closes))
+    ]
+
+
 def percent_strictly_lower(current: float, history: Sequence[float | None]) -> float | None:
     if not math.isfinite(current):
         raise ValueError("current must be finite")
@@ -195,7 +374,12 @@ def compute_indicator_series(
     benchmark_dates: Sequence[date],
     benchmark_closes: Sequence[float | None],
     *,
+    highs: Sequence[float | None] | None = None,
+    lows: Sequence[float | None] | None = None,
     is_benchmark: bool = False,
+    ema_period: int = EMA_PERIOD,
+    atr_period: int = SUPERTREND_ATR_PERIOD,
+    supertrend_multiplier: float = SUPERTREND_MULTIPLIER,
 ) -> IndicatorSeries:
     if not dates:
         raise ValueError("dates must not be empty")
@@ -203,16 +387,27 @@ def compute_indicator_series(
         raise ValueError("closes size must match dates size")
     if volumes is not None and len(volumes) != len(dates):
         raise ValueError("volumes size must match dates size")
+    if highs is not None and len(highs) != len(dates):
+        raise ValueError("highs size must match dates size")
+    if lows is not None and len(lows) != len(dates):
+        raise ValueError("lows size must match dates size")
     if not benchmark_dates or len(benchmark_closes) != len(benchmark_dates):
         raise ValueError("benchmark series must be non-empty and aligned")
     _require_ascending(dates, "dates")
     _require_ascending(benchmark_dates, "benchmarkDates")
 
-    ema50 = calculate_ema(closes, EMA_PERIOD)
+    hlc_rows = compute_hlc_indicators(
+        highs,
+        lows,
+        closes,
+        ema_period=ema_period,
+        atr_period=atr_period,
+        multiplier=supertrend_multiplier,
+    )
     volume_ema50: list[float | None] | None = None
     if volumes is not None:
         numeric_volumes = [0.0 if value is None or not math.isfinite(value) else value for value in volumes]
-        volume_ema50 = calculate_ema(numeric_volumes, EMA_PERIOD)
+        volume_ema50 = calculate_ema(numeric_volumes, ema_period)
 
     benchmark_roc26 = [_roc(benchmark_closes, index, RELATIVE_MOMENTUM_WINDOW) for index in range(len(benchmark_closes))]
 
@@ -261,11 +456,12 @@ def compute_indicator_series(
 
         volume = volumes[index] if volumes is not None else None
         volume_ema = volume_ema50[index] if volume_ema50 is not None else None
+        hlc = hlc_rows[index]
         rows.append(
             IndicatorRow(
                 date=current_date,
                 price=float(close),
-                ema50=ema50[index],
+                ema50=hlc.ema50,
                 volume=volume,
                 volume_ema50=volume_ema,
                 roc13=roc13,
@@ -276,6 +472,10 @@ def compute_indicator_series(
                 absolute_score=absolute_score,
                 relative_score=relative_score,
                 momentum_score=momentum_score,
+                ema50_high=hlc.ema50_high,
+                ema50_low=hlc.ema50_low,
+                supertrend=hlc.supertrend,
+                supertrend_direction=hlc.supertrend_direction,
             )
         )
 

@@ -15,11 +15,13 @@ from typing import Any, Mapping, Sequence
 
 from .analytics import (
     AnalyzedBreakout,
+    HlcIndicatorRow,
     IndicatorRow,
     IndicatorSeries,
     QuarterlyDurabilityRow,
     analyze_breakouts,
     compute_durability,
+    compute_hlc_indicators,
     compute_indicator_series,
 )
 from .models import CollectedStock, DataQuality, IndexData, IndicesConfig
@@ -44,8 +46,24 @@ STOCK_WEEKLY_COLUMNS = [
     "volume",
     "volumeEma50",
     "momentumScore",
+    "ema50High",
+    "ema50Low",
+    "supertrend",
+    "supertrendDirection",
 ]
-STOCK_DAILY_COLUMNS = ["date", "open", "high", "low", "close", "volume"]
+STOCK_DAILY_COLUMNS = [
+    "date",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "ema50High",
+    "ema50Low",
+    "ema50",
+    "supertrend",
+    "supertrendDirection",
+]
 INDEX_WEEKLY_COLUMNS = ["date", "price", "ema50", "momentumScore"]
 QUARTERLY_COLUMNS = [
     "date",
@@ -158,9 +176,15 @@ def _sort_flat_breakouts(events: list[dict[str, Any]]) -> list[dict[str, Any]]:
     )
 
 
-def _daily_stock_rows(bars: Sequence[Any]) -> list[list[Any]]:
+def _daily_stock_rows(
+    bars: Sequence[Any],
+    indicators: Sequence[HlcIndicatorRow] | None = None,
+) -> list[list[Any]]:
+    if indicators is not None and len(indicators) != len(bars):
+        raise ValueError("daily OHLC bars and indicator rows are misaligned")
     rows: list[list[Any]] = []
-    for bar in bars:
+    for index, bar in enumerate(bars):
+        indicator = indicators[index] if indicators is not None else None
         rows.append(
             [
                 bar.date.isoformat(),
@@ -169,6 +193,11 @@ def _daily_stock_rows(bars: Sequence[Any]) -> list[list[Any]]:
                 _json_ready(bar.low),
                 _json_ready(bar.close),
                 _volume_cell(bar.volume),
+                _json_ready(indicator.ema50_high) if indicator is not None else None,
+                _json_ready(indicator.ema50_low) if indicator is not None else None,
+                _json_ready(indicator.ema50) if indicator is not None else None,
+                _json_ready(indicator.supertrend) if indicator is not None else None,
+                indicator.supertrend_direction if indicator is not None else None,
             ]
         )
     return rows
@@ -191,6 +220,10 @@ def _weekly_stock_rows(series: IndicatorSeries, bars: Sequence[Any]) -> list[lis
                 _volume_cell(indicator.volume),
                 _json_ready(indicator.volume_ema50),
                 _json_ready(indicator.momentum_score),
+                _json_ready(indicator.ema50_high),
+                _json_ready(indicator.ema50_low),
+                _json_ready(indicator.supertrend),
+                indicator.supertrend_direction,
             ]
         )
     return rows
@@ -336,6 +369,8 @@ def build_stock_outputs(
     if not bars:
         raise NoWeeklyDataError(f"no weekly prices on or before asOfWeek {as_of_week.isoformat()}")
     dates = [bar.date for bar in bars]
+    highs = [bar.high for bar in bars]
+    lows = [bar.low for bar in bars]
     closes = [bar.close for bar in bars]
     volumes: list[float | None] = [bar.volume for bar in bars]
     series = compute_indicator_series(
@@ -344,6 +379,8 @@ def build_stock_outputs(
         volumes,
         benchmark_dates,
         benchmark_closes,
+        highs=highs,
+        lows=lows,
         is_benchmark=False,
     )
     quarterly_rows = compute_durability(stock.quarterly_results)
@@ -435,6 +472,11 @@ def build_stock_daily_output(
         raise NoWeeklyDataError(
             f"no daily prices on or before asOfWeek {as_of_week.isoformat()}"
         )
+    daily_indicators = compute_hlc_indicators(
+        [bar.high for bar in daily_bars],
+        [bar.low for bar in daily_bars],
+        [bar.close for bar in daily_bars],
+    )
     attributes = stock.attributes
     company_id = stock.entity.screener_company_id
     entity = {
@@ -456,7 +498,7 @@ def build_stock_daily_output(
         "asOfWeek": as_of_week.isoformat(),
         "daily": {
             "columns": list(STOCK_DAILY_COLUMNS),
-            "rows": _daily_stock_rows(daily_bars),
+            "rows": _daily_stock_rows(daily_bars, daily_indicators),
         },
         "priceSource": PRICE_SOURCE,
         "adjustmentMode": ADJUSTMENT_MODE,

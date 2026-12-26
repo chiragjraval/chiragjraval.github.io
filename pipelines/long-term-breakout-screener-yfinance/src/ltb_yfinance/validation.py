@@ -70,6 +70,28 @@ def _positive(value: Any, field: str) -> float:
     return numeric
 
 
+def _positive_or_none(value: Any, field: str) -> float | None:
+    if value is None:
+        return None
+    return _positive(value, field)
+
+
+def _validate_supertrend(
+    value: Any,
+    direction: Any,
+    ctx: str,
+) -> None:
+    _positive_or_none(value, f"{ctx}.supertrend")
+    _require(
+        direction is None or direction in {"UP", "DOWN"},
+        f"{ctx}.supertrendDirection must be UP, DOWN, or null",
+    )
+    _require(
+        (value is None) == (direction is None),
+        f"{ctx}.supertrend and supertrendDirection must both be null or both present",
+    )
+
+
 def _finite_or_none(value: Any, field: str) -> float | None:
     return _number_or_none(value, field)
 
@@ -160,6 +182,9 @@ def _validate_weekly(
             if volume is not None:
                 _require(volume >= 0, f"{ctx}.volume must be finite and non-negative")
             _finite_or_none(row[8], f"{ctx}.volumeEma50")
+            _positive_or_none(row[10], f"{ctx}.ema50High")
+            _positive_or_none(row[11], f"{ctx}.ema50Low")
+            _validate_supertrend(row[12], row[13], ctx)
         _score_or_none(row[momentum_index], f"{ctx}.momentumScore")
 
 
@@ -329,6 +354,10 @@ def _validate_stock_daily_document(daily_document: Any, ctx: str, expected_id: s
         )
         volume = _number(row[5], f"{ctx}.daily.volume")
         _require(volume >= 0, f"{ctx}.daily.volume must be non-negative")
+        _positive_or_none(row[6], f"{ctx}.daily.ema50High")
+        _positive_or_none(row[7], f"{ctx}.daily.ema50Low")
+        _positive_or_none(row[8], f"{ctx}.daily.ema50")
+        _validate_supertrend(row[9], row[10], f"{ctx}.daily")
 
 
 def _validate_quarterly(quarterly: Any, ctx: str) -> None:
