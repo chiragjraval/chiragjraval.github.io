@@ -53,6 +53,7 @@ def _make_fixture_pair(tmp_path: Path) -> tuple[Path, Path]:
     shutil.copytree(new_dir, old_dir, ignore=shutil.ignore_patterns("daily"))
 
     summary = _read_json(old_dir / "summary.json")
+    summary["schemaVersion"] = 3
     for key in ("priceSource", "indexPriceSource", "adjustmentMode", "generatedBy"):
         summary.pop(key, None)
     summary["dataQuality"].pop("mapping", None)
@@ -62,12 +63,14 @@ def _make_fixture_pair(tmp_path: Path) -> tuple[Path, Path]:
     _write_json(old_dir / "summary.json", summary)
 
     breakouts = _read_json(old_dir / "breakouts.json")
+    breakouts["schemaVersion"] = 3
     for key in ("priceSource", "indexPriceSource", "adjustmentMode", "generatedBy"):
         breakouts.pop(key, None)
     _write_json(old_dir / "breakouts.json", breakouts)
 
     for detail_path in (old_dir / "details" / "stocks").glob("*.json"):
         detail = _read_json(detail_path)
+        detail["schemaVersion"] = 3
         detail["entity"].pop("dataQualityWarnings", None)
         for key in (
             "priceSource",
@@ -76,17 +79,31 @@ def _make_fixture_pair(tmp_path: Path) -> tuple[Path, Path]:
             "selectedSymbol",
             "selectedExchange",
             "appliedOverrides",
+            "indicatorMetadata",
         ):
             detail.pop(key, None)
         weekly = detail["weekly"]
         columns = weekly["columns"]
-        keep_indices = [index for index, column in enumerate(columns) if column not in {"open", "high", "low", "close"}]
+        legacy_removed = {
+            "open",
+            "high",
+            "low",
+            "close",
+            "ema50High",
+            "ema50Low",
+            "supertrend",
+            "supertrendDirection",
+        }
+        keep_indices = [
+            index for index, column in enumerate(columns) if column not in legacy_removed
+        ]
         weekly["columns"] = [columns[index] for index in keep_indices]
         weekly["rows"] = [[row[index] for index in keep_indices] for row in weekly["rows"]]
         _write_json(detail_path, detail)
 
     for detail_path in (old_dir / "details" / "indices").glob("*.json"):
         detail = _read_json(detail_path)
+        detail["schemaVersion"] = 3
         for key in ("priceSource", "generatedBy"):
             detail.pop(key, None)
         _write_json(detail_path, detail)
@@ -114,7 +131,18 @@ def test_parity_report_passes_and_records_only_expected_additive_fields(tmp_path
     assert "details/stocks/*.json.entity.dataQualityWarnings" in additive
     assert "breakouts.json.priceSource" in additive
     assert "details/stocks/*.json.appliedOverrides" in additive
-    assert "details/stocks/*.json.weekly.column.open" in additive
+    assert "details/stocks/*.json.indicatorMetadata" in additive
+    for column in (
+        "open",
+        "high",
+        "low",
+        "close",
+        "ema50High",
+        "ema50Low",
+        "supertrend",
+        "supertrendDirection",
+    ):
+        assert f"details/stocks/*.json.weekly.column.{column}" in additive
     assert "details/indices/*.json.priceSource" in additive
 
     value = report["valueDiagnostics"]
@@ -254,6 +282,57 @@ def test_parity_treats_weekly_history_length_and_latest_date_differences_as_valu
     assert report["contractParity"]["unexpectedDifferences"] == []
     assert report["valueDiagnostics"]["stocks"]["compared"] == 2
     assert report["valueDiagnostics"]["stocks"]["weeklyPriceRowsCompared"] > 0
+
+
+def test_parity_accepts_old_schema_3_or_4_and_requires_new_schema_4(tmp_path: Path) -> None:
+    old_dir, new_dir = _make_fixture_pair(tmp_path)
+    report = build_parity_report(old_dir, new_dir, overrides_file=DEFAULT_OVERRIDES_FILE)
+    assert report["contractParity"]["passed"] is True
+
+    for filename in ("summary.json", "breakouts.json"):
+        path = old_dir / filename
+        payload = _read_json(path)
+        payload["schemaVersion"] = 4
+        _write_json(path, payload)
+    for path in (old_dir / "details").glob("*/*.json"):
+        payload = _read_json(path)
+        payload["schemaVersion"] = 4
+        _write_json(path, payload)
+    report = build_parity_report(old_dir, new_dir, overrides_file=DEFAULT_OVERRIDES_FILE)
+    assert report["contractParity"]["passed"] is True
+
+    new_summary_path = new_dir / "summary.json"
+    new_summary = _read_json(new_summary_path)
+    new_summary["schemaVersion"] = 3
+    _write_json(new_summary_path, new_summary)
+    report = build_parity_report(old_dir, new_dir, overrides_file=DEFAULT_OVERRIDES_FILE)
+    assert report["status"] == "fail"
+    errors = "\n".join(report["contractParity"]["unexpectedDifferences"])
+    assert "summary.json: new schemaVersion must be 4 (got 3)" in errors
+
+    new_summary["schemaVersion"] = 4
+    _write_json(new_summary_path, new_summary)
+    old_summary_path = old_dir / "summary.json"
+    old_summary = _read_json(old_summary_path)
+    old_summary["schemaVersion"] = 2
+    _write_json(old_summary_path, old_summary)
+    report = build_parity_report(old_dir, new_dir, overrides_file=DEFAULT_OVERRIDES_FILE)
+    assert report["status"] == "fail"
+    errors = "\n".join(report["contractParity"]["unexpectedDifferences"])
+    assert "summary.json: unsupported old schemaVersion 2" in errors
+
+
+def test_parity_requires_indicator_metadata_on_daily_documents(tmp_path: Path) -> None:
+    old_dir, new_dir = _make_fixture_pair(tmp_path)
+    daily_path = new_dir / "daily" / "stocks" / "100.json"
+    daily = _read_json(daily_path)
+    daily.pop("indicatorMetadata")
+    _write_json(daily_path, daily)
+
+    report = build_parity_report(old_dir, new_dir, overrides_file=DEFAULT_OVERRIDES_FILE)
+    assert report["status"] == "fail"
+    errors = "\n".join(report["contractParity"]["unexpectedDifferences"])
+    assert "daily/stocks/100.json: missing required field 'indicatorMetadata'" in errors
 
 
 def test_parity_audits_applied_overrides_against_active_config(tmp_path: Path) -> None:

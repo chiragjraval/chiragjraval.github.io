@@ -6,25 +6,21 @@ import {
   LoadingState,
   StatusBadge,
   SyncedChartGroup,
-  floorIndex,
-  nearestIndex,
 } from '@common-screener';
-import {
-  buildBreakoutMatches,
-  buildChartData,
-} from '../utils/detailData.js';
+import { buildChartData } from '../utils/detailData.js';
 import { filterBreakouts } from '../utils/breakoutFilters.js';
 import {
   readChartPreferences,
   writeChartPreferences,
 } from '../utils/chartPreferences.js';
 import {
-  getRowClose,
-  getRowOhlc,
   hasCompleteOhlc,
   hasIndicatorValues,
-  normalizeSupertrendDirection,
 } from '../utils/stockChartData.js';
+import {
+  buildStockTooltipModel,
+  formatSupertrendValue,
+} from '../utils/stockTooltip.js';
 import {
   formatCrore,
   formatDate,
@@ -88,15 +84,6 @@ function TooltipRow({ label, value }) {
   );
 }
 
-function formatSupertrendValue(row) {
-  if (!row || !Number.isFinite(row.supertrend)) {
-    return '—';
-  }
-  const price = formatPrice(row.supertrend);
-  const direction = normalizeSupertrendDirection(row.supertrendDirection);
-  return direction ? `${price} · ${direction}` : price;
-}
-
 function deriveDailyFile(detailFile) {
   if (!detailFile || typeof detailFile !== 'string') {
     return '';
@@ -137,23 +124,27 @@ function StockCombinedTooltip({
   duration,
   indicatorVisibility,
 }) {
-  const isDaily = duration === 'daily' && dailyDates.length > 0;
-  const activeRows = isDaily ? daily : weekly;
-  const activeDates = isDaily ? dailyDates : weeklyDates;
-  const activeRowIndex = nearestIndex(activeDates, activeDate);
-  const activeRow = activeRowIndex >= 0 ? activeRows[activeRowIndex] : null;
-  const weeklyIndex = nearestIndex(weeklyDates, activeDate);
-  const weeklyRow = weeklyIndex >= 0 ? weekly[weeklyIndex] : null;
-  const quarterIndex = floorIndex(quarterlyDates, activeDate);
-  const quarterRow = quarterIndex >= 0 ? quarterly[quarterIndex] : null;
-  const matches = buildBreakoutMatches(breakouts, activeDate);
-  const ohlc = getRowOhlc(activeRow);
-  const close = getRowClose(activeRow);
-  const indicators = indicatorVisibility || {};
-  const showSupertrend = indicators.supertrend !== false;
-  const showEmaHigh = indicators.ema50High !== false;
-  const showEmaClose = indicators.ema50Close !== false;
-  const showEmaLow = indicators.ema50Low !== false;
+  const model = buildStockTooltipModel({
+    activeDate,
+    weekly,
+    weeklyDates,
+    daily,
+    dailyDates,
+    quarterly,
+    quarterlyDates,
+    breakouts,
+    duration,
+    indicatorVisibility,
+  });
+  const {
+    isDaily,
+    activeRow,
+    weeklyRow,
+    quarterRow,
+    matches,
+    ohlc,
+    close,
+  } = model;
 
   return (
     <div className="ltb-tooltip">
@@ -176,20 +167,17 @@ function StockCombinedTooltip({
           )}
           <TooltipRow
             label="Volume"
-            value={activeRow.volume == null ? '—' : formatNumber(activeRow.volume, 0)}
+            value={model.volume == null ? '—' : formatNumber(model.volume, 0)}
           />
-          {showSupertrend && (
-            <TooltipRow label="Supertrend" value={formatSupertrendValue(activeRow)} />
-          )}
-          {showEmaHigh && (
-            <TooltipRow label="EMA 50 high" value={formatPrice(activeRow.ema50High)} />
-          )}
-          {showEmaClose && (
-            <TooltipRow label="EMA 50 close" value={formatPrice(activeRow.ema50)} />
-          )}
-          {showEmaLow && (
-            <TooltipRow label="EMA 50 low" value={formatPrice(activeRow.ema50Low)} />
-          )}
+          {model.visibleIndicators.map((indicator) => (
+            <TooltipRow
+              key={indicator.key}
+              label={indicator.label}
+              value={indicator.key === 'supertrend'
+                ? formatSupertrendValue(indicator)
+                : formatPrice(indicator.value)}
+            />
+          ))}
           <TooltipRow
             label="Volume EMA 50W"
             value={weeklyRow?.volumeEma50 == null

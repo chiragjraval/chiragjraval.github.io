@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   parseWeekly,
+  parseDaily,
   parseQuarterly,
   buildChartData,
   buildBreakoutMatches,
@@ -69,6 +70,65 @@ test('columnar detail parsing maps columns to objects and nulls', () => {
   assert.deepEqual(chart.quarterlyDates, ['2025-09-30']);
   assert.equal(chart.peaks.length, 1);
   assert.deepEqual(parseQuarterly({}), []);
+});
+
+test('parseDaily parses schema-4 OHLCV indicator fields and normalizes directions', () => {
+  const dailyDocument = {
+    schemaVersion: 4,
+    daily: {
+      columns: [
+        'date',
+        'open',
+        'high',
+        'low',
+        'close',
+        'volume',
+        'ema50High',
+        'ema50Low',
+        'ema50',
+        'supertrend',
+        'supertrendDirection',
+      ],
+      rows: [
+        ['2026-01-02', 100, 105, 99, 104, 1500, null, null, null, null, null],
+        ['2026-01-05', '101', '106', '100', '105.5', '1600', '106.1', '100.2', '103.3', '99.5', ' down '],
+      ],
+    },
+  };
+  const daily = parseDaily(dailyDocument);
+  assert.deepEqual(daily[0], {
+    date: '2026-01-02',
+    open: 100,
+    high: 105,
+    low: 99,
+    close: 104,
+    volume: 1500,
+    ema50High: null,
+    ema50Low: null,
+    ema50: null,
+    supertrend: null,
+    supertrendDirection: null,
+  });
+  assert.deepEqual(daily[1], {
+    date: '2026-01-05',
+    open: 101,
+    high: 106,
+    low: 100,
+    close: 105.5,
+    volume: 1600,
+    ema50High: 106.1,
+    ema50Low: 100.2,
+    ema50: 103.3,
+    supertrend: 99.5,
+    supertrendDirection: 'DOWN',
+  });
+  assert.deepEqual(parseDaily({}), []);
+  assert.deepEqual(parseDaily(null), []);
+
+  const chart = buildChartData({ asOfWeek: '2026-01-05', weekly: { columns: [], rows: [] } }, dailyDocument);
+  assert.deepEqual(chart.dailyDates, ['2026-01-02', '2026-01-05']);
+  assert.deepEqual(chart.daily, daily);
+  assert.deepEqual(buildChartData({ weekly: { columns: [], rows: [] } }, null).daily, []);
 });
 
 test('breakout matches include entry/exit dates and dates inside a trade', () => {

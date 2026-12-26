@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import json
 from datetime import date, timedelta
@@ -458,6 +458,43 @@ def test_supertrend_exit_ignores_ema50_and_open_trade_uses_latest_close() -> Non
     assert event.hold_weeks == 13
     assert event.return_pct == pytest.approx((50.0 / 103.0 - 1.0) * 100.0)
 
+
+def test_close_only_index_entry_uses_ema50_fallback_and_never_uses_ema_exit() -> None:
+    closes = [90.0] * 26
+    closes[5] = 100.0
+    # Clears the 2% peak buffer but remains below EMA50.
+    closes[12] = 103.0
+    emas = [80.0] * 26
+    emas[12] = 104.0
+    # First close above both the peak buffer and EMA50 enters without Supertrend.
+    closes[13] = 105.0
+    emas[13] = 104.0
+    # A later close below EMA50 must not exit because close-only indices have no Supertrend.
+    closes[14] = 70.0
+    emas[14] = 104.0
+
+    series = IndicatorSeries(
+        tuple(
+            _make_series(
+                26,
+                closes=closes,
+                highs=list(closes),
+                emas=emas,
+                supertrends=[None] * 26,
+            )
+        )
+    )
+    analysis = analyze_breakouts(series, date(2025, 7, 4), "index:close-only")
+
+    assert len(analysis.breakouts) == 1
+    event = analysis.breakouts[0]
+    assert event.breakout_date == series.row(13).date
+    assert event.entry_price == pytest.approx(105.0)
+    assert event.status == "OPEN"
+    assert event.exit_date == date(2025, 7, 4)
+    assert event.exit_price == pytest.approx(90.0)
+    assert event.hold_weeks == 12
+    assert event.return_pct == pytest.approx((90.0 / 105.0 - 1.0) * 100.0)
 
 def test_override_loader_validates_schema_and_duplicate_keys(tmp_path: Path) -> None:
     empty_path = Path(__file__).resolve().parents[1] / "config" / "corporate-action-overrides.json"

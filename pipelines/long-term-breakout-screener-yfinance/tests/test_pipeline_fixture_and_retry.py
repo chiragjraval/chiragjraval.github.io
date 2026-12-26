@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import copy
 import json
@@ -21,7 +21,14 @@ from ltb_yfinance.config import (
     DEFAULT_YFINANCE_FIXTURE_DIR,
     PipelineConfig,
 )
-from ltb_yfinance.dataset import build_stock_outputs, load_dataset
+from ltb_yfinance.analytics import compute_hlc_indicators
+from ltb_yfinance.dataset import (
+    _json_ready,
+    _write_json_atomic,
+    build_stock_daily_output,
+    build_stock_outputs,
+    load_dataset,
+)
 from ltb_yfinance.mapping import CandidateResult, load_mapping
 from ltb_yfinance.models import CollectedStock, DailyBar, ScreenerEntityRef, WeeklyPricePoint
 from ltb_yfinance.overrides import EMPTY_OVERRIDES
@@ -377,6 +384,148 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert result.dataset.summary["totalStocks"] == 2
 
 
+def _assert_indicator_rows_match(
+    rows: list[list[object]],
+    value_indices: tuple[int, int, int, int, int],
+    high_index: int,
+    low_index: int,
+    close_index: int,
+) -> None:
+    expected_rows = compute_hlc_indicators(
+        [float(row[high_index]) for row in rows],
+        [float(row[low_index]) for row in rows],
+        [float(row[close_index]) for row in rows],
+    )
+    ema_high_index, ema_low_index, ema_close_index, supertrend_index, direction_index = value_indices
+    for row, expected in zip(rows, expected_rows, strict=True):
+        for index, expected_value in (
+            (ema_high_index, expected.ema50_high),
+            (ema_low_index, expected.ema50_low),
+            (ema_close_index, expected.ema50),
+            (supertrend_index, expected.supertrend),
+        ):
+            if expected_value is None:
+                assert row[index] is None
+            else:
+                assert row[index] == pytest.approx(expected_value)
+        assert row[direction_index] == expected.supertrend_direction
+
+
+def test_fixture_indicator_values_match_computed_weekly_and_daily_series(tmp_path: Path) -> None:
+    output_dir = tmp_path / "out"
+    run_pipeline(_fixture_config(output_dir))
+    for company_id in ("2726", "100"):
+        detail = _read_json(output_dir / "details" / "stocks" / f"{company_id}.json")
+        weekly_rows = detail["weekly"]["rows"]
+        weekly_columns = detail["weekly"]["columns"]
+        _assert_indicator_rows_match(
+            weekly_rows,
+            (
+                weekly_columns.index("ema50High"),
+                weekly_columns.index("ema50Low"),
+                weekly_columns.index("ema50"),
+                weekly_columns.index("supertrend"),
+                weekly_columns.index("supertrendDirection"),
+            ),
+            3,
+            4,
+            5,
+        )
+        assert weekly_rows[0][10:14] == [None, None, None, None]
+        assert all(row[10] is not None for row in weekly_rows[49:])
+        assert all(row[12] is not None for row in weekly_rows[9:])
+        assert all(row[13] in {"UP", "DOWN"} for row in weekly_rows[9:])
+
+        daily = _read_json(output_dir / "daily" / "stocks" / f"{company_id}.json")
+        daily_rows = daily["daily"]["rows"]
+        daily_columns = daily["daily"]["columns"]
+        _assert_indicator_rows_match(
+            daily_rows,
+            (
+                daily_columns.index("ema50High"),
+                daily_columns.index("ema50Low"),
+                daily_columns.index("ema50"),
+                daily_columns.index("supertrend"),
+                daily_columns.index("supertrendDirection"),
+            ),
+            2,
+            3,
+            4,
+        )
+        assert daily_rows[0][6:11] == [None, None, None, None, None]
+        assert all(row[6] is not None for row in daily_rows[49:])
+        assert all(row[8] is not None for row in daily_rows[49:])
+        assert all(row[9] is not None for row in daily_rows[9:])
+        assert all(row[10] in {"UP", "DOWN"} for row in daily_rows[9:])
+
+
+def test_daily_indicators_do_not_enter_or_exit_weekly_trades() -> None:
+    start = date(2025, 1, 3)
+    fridays = [start + timedelta(days=7 * index) for index in range(70)]
+    weekly_closes: list[float] = []
+    for index in range(70):
+        if index == 5:
+            weekly_closes.append(120.0)
+        elif index == 15:
+            weekly_closes.append(130.0)
+        elif index >= 60:
+            weekly_closes.append(90.0)
+        elif index < 15:
+            weekly_closes.append(100.0)
+        else:
+            weekly_closes.append(130.0)
+    friday_daily_bars = [
+        DailyBar(day, price, price, price, price, 1000.0)
+        for day, price in zip(fridays, weekly_closes, strict=True)
+    ]
+    weekly_bars = tuple(aggregate_weekly_bars(friday_daily_bars))
+    daily_crash_dates = {
+        fridays[14] + timedelta(days=3): 1.0,
+        fridays[30] + timedelta(days=3): 1.0,
+    }
+    daily_bars = tuple(
+        sorted(
+            [
+                *friday_daily_bars,
+                *[
+                    DailyBar(day, price, price, price, price, 1000.0)
+                    for day, price in daily_crash_dates.items()
+                ],
+            ],
+            key=lambda bar: bar.date,
+        )
+    )
+    stock = CollectedStock(
+        entity=ScreenerEntityRef("42", "DAILY", "Daily Indicators Corp"),
+        attributes=None,
+        weekly_bars=weekly_bars,
+        daily_bars=daily_bars,
+        quarterly_results=(),
+    )
+    generated_at = "2026-12-18T21:00:00"
+    _, detail, _ = build_stock_outputs(
+        stock,
+        benchmark_dates=fridays,
+        benchmark_closes=[100.0] * len(fridays),
+        as_of_week=fridays[-1],
+        generated_at=generated_at,
+    )
+
+    assert len(detail["breakouts"]) == 1
+    event = detail["breakouts"][0]
+    assert event["breakoutDate"] == fridays[15].isoformat()
+    assert event["entryPrice"] == pytest.approx(130.0)
+    assert event["exitDate"] == fridays[60].isoformat()
+    assert event["exitPrice"] == pytest.approx(90.0)
+    assert event["holdWeeks"] == 45
+
+    daily_detail = build_stock_daily_output(stock, fridays[-1], generated_at)
+    daily_by_date = {row[0]: row for row in daily_detail["daily"]["rows"]}
+    for crash_date in daily_crash_dates:
+        crash_row = daily_by_date[crash_date.isoformat()]
+        assert crash_row[4] == pytest.approx(1.0)
+        assert crash_row[10] == "DOWN"
+
 def test_pipeline_keeps_short_stale_history_and_reports_quality_warnings(tmp_path: Path) -> None:
     fixture_dir = tmp_path / "yfinance"
     shutil.copytree(DEFAULT_YFINANCE_FIXTURE_DIR, fixture_dir)
@@ -404,6 +553,10 @@ def test_pipeline_keeps_short_stale_history_and_reports_quality_warnings(tmp_pat
     assert any("stale warning threshold: 7 days" in warning for warning in warnings)
     assert len(result.dataset.stock_details["100"]["weekly"]["rows"]) == 1
     assert len(result.dataset.stock_daily_details["100"]["daily"]["rows"]) == 1
+    short_weekly_row = result.dataset.stock_details["100"]["weekly"]["rows"][0]
+    short_daily_row = result.dataset.stock_daily_details["100"]["daily"]["rows"][0]
+    assert short_weekly_row[10:14] == [None, None, None, None]
+    assert short_daily_row[6:11] == [None, None, None, None, None]
     assert result.dataset.summary["dataQuality"]["skippedStocks"] == []
 
 
@@ -744,13 +897,22 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
     assert abc_detail["weekly"]["columns"][:6] == ["date", "price", "open", "high", "low", "close"]
     assert len(abc_detail["weekly"]["columns"]) == 14
     assert len(abc_detail["weekly"]["rows"][-1]) == 14
-    assert abc_detail["indicatorMetadata"]["emaPeriod"] == 50
+    assert all(value is not None for value in abc_detail["weekly"]["rows"][-1][10:14])
+    assert abc_detail["weekly"]["rows"][-1][13] in {"UP", "DOWN"}
+    assert abc_detail["indicatorMetadata"] == {
+        "emaPeriod": 50,
+        "supertrendAtrPeriod": 10,
+        "supertrendMultiplier": 3.0,
+        "supertrendDirectionValues": ["UP", "DOWN"],
+    }
     abc_daily = _read_json(output_dir / "daily/stocks/100.json")
     assert abc_daily["generatedAt"] == "2026-12-18T21:30:00"
     assert abc_daily["selectedSymbol"] == "ABC.NS"
     assert abc_daily["entity"] == abc_detail["entity"]
     assert len(abc_daily["daily"]["rows"]) == 140
     assert len(abc_daily["daily"]["columns"]) == 11
+    assert all(value is not None for value in abc_daily["daily"]["rows"][-1][6:11])
+    assert abc_daily["daily"]["rows"][-1][10] in {"UP", "DOWN"}
     assert abc_daily["indicatorMetadata"] == abc_detail["indicatorMetadata"]
 
     merged_breakouts = _read_json(output_dir / "breakouts.json")
@@ -909,11 +1071,85 @@ def test_validation_rejects_corrupted_contract_fields(tmp_path: Path) -> None:
     with pytest.raises(DatasetValidationError, match="daily appliedOverrides"):
         validate_dataset(bad)
 
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["weekly"]["rows"][-1][13] = None
+    with pytest.raises(
+        DatasetValidationError,
+        match="supertrend and supertrendDirection must both be null or both present",
+    ):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["weekly"]["rows"][-1][12] = None
+    with pytest.raises(
+        DatasetValidationError,
+        match="supertrend and supertrendDirection must both be null or both present",
+    ):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["weekly"]["rows"][-1][13] = "SIDEWAYS"
+    with pytest.raises(DatasetValidationError, match="supertrendDirection must be UP, DOWN, or null"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["weekly"]["rows"][-1][12] = float("nan")
+    with pytest.raises(DatasetValidationError, match="supertrend must be finite"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["daily"]["rows"][-1][10] = None
+    with pytest.raises(
+        DatasetValidationError,
+        match="supertrend and supertrendDirection must both be null or both present",
+    ):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["daily"]["rows"][-1][9] = float("inf")
+    with pytest.raises(DatasetValidationError, match="supertrend must be finite"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    del bad.stock_details["2726"]["indicatorMetadata"]
+    with pytest.raises(DatasetValidationError, match="indicatorMetadata must be an object"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["indicatorMetadata"]["supertrendMultiplier"] = 2.0
+    with pytest.raises(DatasetValidationError, match="supertrendMultiplier must be 3.0"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    del bad.stock_daily_details["2726"]["indicatorMetadata"]
+    with pytest.raises(DatasetValidationError, match="indicatorMetadata must be an object"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.summary["stocks"][0]["unexpectedMetric"] = float("nan")
+    with pytest.raises(DatasetValidationError, match="not safely JSON serializable"):
+        validate_dataset(bad)
+
     bad_output_dir = tmp_path / "missing-daily"
     shutil.copytree(output_dir, bad_output_dir)
     (bad_output_dir / "daily/stocks/100.json").unlink()
     with pytest.raises(DatasetValidationError, match="Unable to load dataset"):
         validate_output_directory(bad_output_dir)
+
+
+def test_json_serialization_rejects_non_finite_values(tmp_path: Path) -> None:
+    for label, value in (
+        ("nan", float("nan")),
+        ("inf", float("inf")),
+        ("neg-inf", float("-inf")),
+    ):
+        with pytest.raises(ValueError, match="non-finite float"):
+            _json_ready(value)
+        target = tmp_path / f"{label}.json"
+        with pytest.raises(ValueError, match="Out of range float values"):
+            _write_json_atomic(target, {"value": value})
+        assert not target.exists()
+    _no_temp_files(tmp_path)
 
 
 def test_daily_persistence_uses_overridden_bars_and_as_of_week_cutoff(tmp_path: Path) -> None:

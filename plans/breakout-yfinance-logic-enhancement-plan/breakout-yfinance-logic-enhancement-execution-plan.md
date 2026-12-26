@@ -318,49 +318,49 @@ Enhance the YFinance-backed Long-Term Breakout Screener while preserving the exi
 
 ### 11.1 Python analytics tests
 
-- [ ] Extend `test_analytics_and_overrides.py` for HLC EMAs.
-- [ ] Add Supertrend trend-up, trend-down, reversals, warm-up, and flat ATR tests.
-- [ ] Add high-based peak tests.
-- [ ] Add close-above-high breakout tests.
-- [ ] Add weekly-close-below-Supertrend exit tests.
-- [ ] Verify daily indicators do not enter or exit weekly trades.
-- [ ] Preserve and update ATH, 2%, EMA entry, return, hold, and short-term tests.
+- [x] Extend `test_analytics_and_overrides.py` for HLC EMAs.
+- [x] Add Supertrend trend-up, trend-down, reversals, warm-up, and flat ATR tests.
+- [x] Add high-based peak tests.
+- [x] Add close-above-high breakout tests.
+- [x] Add weekly-close-below-Supertrend exit tests.
+- [x] Verify daily indicators do not enter or exit weekly trades.
+- [x] Preserve and update ATH, 2%, EMA entry, return, hold, and short-term tests.
 
 ### 11.2 Python dataset/contract tests
 
-- [ ] Update output-column assertions.
-- [ ] Validate daily and weekly indicator values.
-- [ ] Add retry/merge assertions for new fields.
-- [ ] Add stale-data and missing-indicator assertions.
-- [ ] Update parity fixtures.
-- [ ] Verify JSON serialization rejects `NaN`/infinite values.
+- [x] Update output-column assertions.
+- [x] Validate daily and weekly indicator values.
+- [x] Add retry/merge assertions for new fields.
+- [x] Add stale-data and missing-indicator assertions.
+- [x] Update parity fixtures.
+- [x] Verify JSON serialization rejects `NaN`/infinite values.
 
 ### 11.3 Frontend tests
 
-- [ ] Add `parseDaily` tests.
-- [ ] Add chart-duration preference tests.
-- [ ] Add chart-style preference tests.
-- [ ] Add indicator-visibility and persistence tests.
-- [ ] Add candle data/range tests if chart helpers are extracted.
-- [ ] Add tooltip tests for HLC, Supertrend, and missing indicators.
-- [ ] Run the existing Node test suite.
+- [x] Add `parseDaily` tests.
+- [x] Add chart-duration preference tests.
+- [x] Add chart-style preference tests.
+- [x] Add indicator-visibility and persistence tests.
+- [x] Add candle data/range tests if chart helpers are extracted.
+- [x] Add tooltip tests for HLC, Supertrend, and missing indicators.
+- [x] Run the existing Node test suite.
 
 ### 11.4 Integration tests
 
-- [ ] Generate a test YFinance dataset.
-- [ ] Load it in the Vite app.
-- [ ] Verify stock detail daily and weekly tabs.
-- [ ] Verify a known peak/breakout/exit fixture.
-- [ ] Verify chart controls and indicator colors in a browser.
+- [x] Generate a test YFinance dataset.
+- [x] Load it in the Vite app.
+- [x] Verify stock detail daily and weekly tabs.
+- [x] Verify a known peak/breakout/exit fixture.
+- [x] Verify chart controls and indicator colors in a browser.
 
 **Phase 6 exit criteria**
 
-- [ ] Targeted Python tests pass.
-- [ ] Targeted frontend tests pass.
-- [ ] Production build succeeds.
-- [ ] Browser smoke test passes.
-- [ ] Commit and push the Phase 6 changes.
-- [ ] Mark completed Phase 6 checklist items and update the Progress Log.
+- [x] Targeted Python tests pass.
+- [x] Targeted frontend tests pass.
+- [x] Production build succeeds.
+- [x] Browser smoke test passes.
+- [x] Commit and push the Phase 6 changes.
+- [x] Mark completed Phase 6 checklist items and update the Progress Log.
 
 ## 12. Phase 7 - Backward compatibility, deployment, and rollout
 
@@ -532,3 +532,4 @@ This is the final enhancement phase. Do not start it until Phases 0-8 are comple
 | 2026-12-26 | 3 | Verified dataset/pipeline integration for schema-v4 weekly/daily columns, indicator metadata, stale/retry/merge/cleanup paths, parity and validation; rebuilt and validated the fixture test dataset (no local production output present; no Java/Screener changes) | Python 77 passed; generated fixture dataset validates as schema 4 with 14 weekly and 11 daily columns plus indicator metadata |
 | 2026-12-26 | 4 | Added schema-4 daily loading, daily/weekly duration and chart style controls, Supertrend/HLC EMA toggles with persisted defaults, SVG OHLC/volume candles, required indicator colors, dynamic legend, and daily/weekly tooltip indicators while preserving weekly markers/trades | LTB frontend 34 passed; shared frontend 30 passed; production build succeeded; schema-4 fixture parsed with 140 daily rows and all indicator fields |
 | 2026-12-26 | 5 | Extracted accessible `StockChartControls` with labelled groups, pressed/checkbox states and chart `aria-controls`; made chart labels describe duration, style, visible indicators and price scale; added focus-visible and mobile touch-friendly control styling; clamped synced tooltips to container width; memoized trade marker descriptors so presentation changes do not recompute them | LTB frontend 34 passed; shared frontend 30 passed; production build succeeded; headless Chrome checks passed for desktop (1280px) and mobile (375px) with no overflow, style/duration/indicator/price-scale persistence, zoom/reset/range retention, tooltip/crosshair sync, tooltip fit, and index line chart rendering |
+| 2026-12-26 | 6 | Added Python analytics, contract, parity, and JSON serialization tests plus frontend daily parser, chart preference, candle width, indicator, and tooltip tests; extracted pure tooltip model; regenerated schema-4 fixture dataset and ran headless Chrome smoke validation | Python 83 passed; LTB frontend 51 passed; shared frontend 30 passed; production build succeeded; fixture regenerated; Chrome desktop/mobile checks passed for XYZ known peak/breakout/exit, weekly/daily tabs, daily JSON load, controls, required colors, tooltips, and layout |
