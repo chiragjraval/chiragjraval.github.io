@@ -131,6 +131,26 @@ test('parseDaily parses schema-4 OHLCV indicator fields and normalizes direction
   assert.deepEqual(buildChartData({ weekly: { columns: [], rows: [] } }, null).daily, []);
 });
 
+test('parseDaily remains compatible with legacy schema-3 daily documents without indicator columns', () => {
+  const legacyDaily = {
+    schemaVersion: 3,
+    daily: {
+      columns: ['date', 'open', 'high', 'low', 'close', 'volume'],
+      rows: [['2026-01-02', 100, 105, 99, 104, 1500]],
+    },
+  };
+  assert.deepEqual(parseDaily(legacyDaily), [
+    {
+      date: '2026-01-02',
+      open: 100,
+      high: 105,
+      low: 99,
+      close: 104,
+      volume: 1500,
+    },
+  ]);
+});
+
 test('breakout matches include entry/exit dates and dates inside a trade', () => {
   const breakouts = [
     { eventId: 'a', breakoutDate: '2026-01-01', exitDate: '2026-03-01' },

@@ -77,7 +77,7 @@ pipelines/nhb-residex/                       Java collection and normalization
 
 ## Data interface
 
-The Long-Term Breakout Screener reads schema version 3 JSON:
+The Java/Screener source reads schema version 3 JSON:
 
 - `summary.json`: dataset metadata (`schemaVersion`, `asOfWeek`, `generatedAt`,
   `benchmark`, and `weeklyDates` covering all calendar weeks), analyzed stocks
@@ -96,16 +96,27 @@ The Long-Term Breakout Screener reads schema version 3 JSON:
   and quarterly fundamental series, peaks, and breakout summaries for lazy
   row-expansion charts in the Java dataset.
 
-The parallel YFinance source keeps schema version 3 compatibility and adds
-source/adjustment metadata, OHLC columns, and daily files at
-`daily/stocks/<screenerCompanyId>.json`. It uses `auto_adjust=False`; split
-adjustments are applied only when supported by Yahoo action metadata or
-corroborating Screener weekly prices, and explicit verified overrides are
-recorded for audit. Dividend-adjusted `Adj Close` is not used to adjust
-published OHLC. Its weekly stock bars use first open, maximum high, minimum
-low, last close, and summed volume from the selected exchange series. Indices
-remain Screener-sourced. The frontend source toggle defaults to YFinance
-(OHLC); the Screener dataset remains available as the alternate source.
+The parallel YFinance source publishes schema version 4 documents. The
+frontend accepts both schema version 3 and version 4 so a new frontend remains
+compatible while the production dataset is rolling out. YFinance adds
+source/adjustment metadata, OHLC columns, daily files at
+`daily/stocks/<screenerCompanyId>.json`, and additive weekly/daily indicator
+columns `ema50High`, `ema50Low`, `supertrend`, and `supertrendDirection`
+(`ema50` remains the close EMA compatibility alias). Stock detail and daily
+documents include `indicatorMetadata` with EMA period 50, Supertrend ATR
+period 10, multiplier 3.0, and direction values `UP`/`DOWN`. Warm-up and
+non-finite indicator values are published as `null`. Weekly peaks use weekly
+highs, breakouts require a weekly close strictly above the peak high with the
+existing 2% buffer and confirmation above weekly Supertrend (or close EMA50
+for close-only indices), and open trades exit on the first weekly close below
+weekly Supertrend. YFinance uses `auto_adjust=False`; split adjustments are
+applied only when supported by Yahoo action metadata or corroborating Screener
+weekly prices, and explicit verified overrides are recorded for audit.
+Dividend-adjusted `Adj Close` is not used to adjust published OHLC. Its weekly
+stock bars use first open, maximum high, minimum low, last close, and summed
+volume from the selected exchange series. Indices remain Screener-sourced and
+close-only. The frontend source toggle defaults to YFinance (OHLC); the
+Screener dataset remains available as the alternate source.
 
 Stock and index detail rows load on demand through the common data client;
 the summary and breakouts payloads are validated before rendering. Indices are
@@ -140,6 +151,16 @@ years or the full available history when shorter; `Reset range` returns to
 `All`. Breakout markers and detail tables follow the shared filters; broken-peak
 connectors follow visible breakout events, while unbroken peaks remain as
 context.
+
+Expanded YFinance stock charts also provide persisted duration (`Weekly`
+default or `Daily`), style (`Simple candles`, `Volume candles` default, or
+`Close line`), and indicator visibility controls for Supertrend and the 50
+high/close/low EMAs. Supertrend uses green for up-trend segments and red for
+down-trend segments; EMA 50 high is orange, EMA 50 close is blue, and EMA 50
+low is green. Volume candles retain standard OHLC bodies and wicks while body
+width scales monotonically with visible-candle volume. Legacy schema version 3
+or close-only documents without OHLC/indicator fields fall back to a close-line
+chart with unavailable choices disabled.
 
 Breakout Analysis combines year pills and compact `From`/`To` date inputs in one
 row; a custom date range overrides the year pills. A compact totals line

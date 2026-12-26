@@ -364,25 +364,25 @@ Enhance the YFinance-backed Long-Term Breakout Screener while preserving the exi
 
 ## 12. Phase 7 - Backward compatibility, deployment, and rollout
 
-- [ ] Preserve old YFinance detail files in a test dataset until validators are approved.
-- [ ] Make new frontend fields optional while a new dataset is rolling out.
-- [ ] Default chart controls to safe values if fields are missing.
-- [ ] Update all YFinance validators and fixtures together for the bumped schema version.
-- [ ] Keep Java/Screener output unchanged.
-- [ ] Run a test pipeline before production.
-- [ ] Verify test and production output paths.
-- [ ] Update deployment workflow only if new artifacts or selectors require it.
-- [ ] Deploy frontend and dataset atomically or in a verified compatible order.
-- [ ] Capture representative production spot checks.
+- [x] Preserve old YFinance detail files in a test dataset until validators are approved.
+- [x] Make new frontend fields optional while a new dataset is rolling out.
+- [x] Default chart controls to safe values if fields are missing.
+- [x] Update all YFinance validators and fixtures together for the bumped schema version.
+- [x] Keep Java/Screener output unchanged.
+- [x] Run a test pipeline before production.
+- [x] Verify test and production output paths.
+- [x] Update deployment workflow only if new artifacts or selectors require it.
+- [x] Deploy frontend and dataset atomically or in a verified compatible order.
+- [x] Capture representative production spot checks.
 
 **Phase 7 exit criteria**
 
-- [ ] Test output and UI pass.
-- [ ] Production output remains readable.
-- [ ] Existing data-source toggle behavior remains intact.
-- [ ] No old consumer fails due to missing or extra fields.
-- [ ] Commit and push the Phase 7 changes.
-- [ ] Mark completed Phase 7 checklist items and update the Progress Log.
+- [x] Test output and UI pass.
+- [x] Production output remains readable.
+- [x] Existing data-source toggle behavior remains intact.
+- [x] No old consumer fails due to missing or extra fields.
+- [x] Commit and push the Phase 7 changes.
+- [x] Mark completed Phase 7 checklist items and update the Progress Log.
 
 ## 13. Phase 8 - Release verification checkpoint
 
@@ -533,3 +533,4 @@ This is the final enhancement phase. Do not start it until Phases 0-8 are comple
 | 2026-12-26 | 4 | Added schema-4 daily loading, daily/weekly duration and chart style controls, Supertrend/HLC EMA toggles with persisted defaults, SVG OHLC/volume candles, required indicator colors, dynamic legend, and daily/weekly tooltip indicators while preserving weekly markers/trades | LTB frontend 34 passed; shared frontend 30 passed; production build succeeded; schema-4 fixture parsed with 140 daily rows and all indicator fields |
 | 2026-12-26 | 5 | Extracted accessible `StockChartControls` with labelled groups, pressed/checkbox states and chart `aria-controls`; made chart labels describe duration, style, visible indicators and price scale; added focus-visible and mobile touch-friendly control styling; clamped synced tooltips to container width; memoized trade marker descriptors so presentation changes do not recompute them | LTB frontend 34 passed; shared frontend 30 passed; production build succeeded; headless Chrome checks passed for desktop (1280px) and mobile (375px) with no overflow, style/duration/indicator/price-scale persistence, zoom/reset/range retention, tooltip/crosshair sync, tooltip fit, and index line chart rendering |
 | 2026-12-26 | 6 | Added Python analytics, contract, parity, and JSON serialization tests plus frontend daily parser, chart preference, candle width, indicator, and tooltip tests; extracted pure tooltip model; regenerated schema-4 fixture dataset and ran headless Chrome smoke validation | Python 83 passed; LTB frontend 51 passed; shared frontend 30 passed; production build succeeded; fixture regenerated; Chrome desktop/mobile checks passed for XYZ known peak/breakout/exit, weekly/daily tabs, daily JSON load, controls, required colors, tooltips, and layout |
+| 2026-12-26 | 7 | Updated YFinance validators to schema 4 with weekly/daily indicator columns and metadata, documented compatible schema 3/4 rollout and rollback, retained legacy schema-3 parser compatibility, and verified live production schema-3 data with the new frontend and data-source toggle | Python 83 passed; LTB frontend 52 passed; shared frontend 30 passed; production build succeeded; test-mode pipeline artifact and validate-output passed; Java/Screener 63 tests passed; workflow shell blocks syntax-checked; live production schema-3 validators passed (1618 stocks, 19 indices, 48427 breakouts); headless Chrome production spot checks passed for legacy YFinance OHLC volume candles, EMA 50 close-only availability, unavailable indicator labels, finite-safe tooltips, and Screener close-line fallback |

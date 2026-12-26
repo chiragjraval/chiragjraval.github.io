@@ -232,18 +232,19 @@ jobs:
           fi
           test -f "$DATASET/summary.json"
           test -f "$DATASET/breakouts.json"
-          jq -e 'if .schemaVersion == 3 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) and (.priceSource == "yfinance") and (.indexPriceSource == "screener") and (.dataQuality.mapping | type == "object" and has("failureRate")) then true else error("Invalid yfinance summary artifact") end' "$DATASET/summary.json" > /dev/null
-          jq -e 'if .schemaVersion == 3 and (.breakouts | type == "array") and (.priceSource == "yfinance") then true else error("Invalid yfinance breakouts artifact") end' "$DATASET/breakouts.json" > /dev/null
+          INDICATOR_METADATA='(.indicatorMetadata.emaPeriod == 50) and (.indicatorMetadata.supertrendAtrPeriod == 10) and (.indicatorMetadata.supertrendMultiplier == 3) and (.indicatorMetadata.supertrendDirectionValues == ["UP","DOWN"])'
+          jq -e 'if .schemaVersion == 4 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) and (.priceSource == "yfinance") and (.indexPriceSource == "screener") and (.dataQuality.mapping | type == "object" and has("failureRate")) then true else error("Invalid yfinance summary artifact") end' "$DATASET/summary.json" > /dev/null
+          jq -e 'if .schemaVersion == 4 and (.breakouts | type == "array") and (.priceSource == "yfinance") then true else error("Invalid yfinance breakouts artifact") end' "$DATASET/breakouts.json" > /dev/null
           test -d "$DATASET/details/stocks" && find "$DATASET/details/stocks" -type f -name '*.json' | grep -q .
           test -d "$DATASET/details/indices" && find "$DATASET/details/indices" -type f -name '*.json' | grep -q .
           test -d "$DATASET/daily/stocks" && find "$DATASET/daily/stocks" -type f -name '*.json' | grep -q .
           while IFS= read -r detail_file; do
             test -f "$DATASET/$detail_file"
-            jq -e 'if .schemaVersion == 3 and (.weekly.columns | index("date") != null and index("price") != null and index("open") != null and index("high") != null and index("low") != null and index("close") != null and index("volume") != null) and (.appliedOverrides | type == "array") then true else error("Invalid yfinance stock detail artifact") end' "$DATASET/$detail_file" > /dev/null
+            jq -e 'if .schemaVersion == 4 and (.weekly.columns | index("date") != null and index("price") != null and index("open") != null and index("high") != null and index("low") != null and index("close") != null and index("volume") != null and index("ema50High") != null and index("ema50Low") != null and index("supertrend") != null and index("supertrendDirection") != null) and (.appliedOverrides | type == "array") and '"$INDICATOR_METADATA"' then true else error("Invalid yfinance stock detail artifact") end' "$DATASET/$detail_file" > /dev/null
           done < <(jq -r '.stocks[].detailFile' "$DATASET/summary.json")
           while IFS= read -r daily_file; do
             test -f "$DATASET/$daily_file"
-            jq -e 'if .schemaVersion == 3 and (.daily.columns == ["date","open","high","low","close","volume"]) and (.appliedOverrides | type == "array") then true else error("Invalid yfinance daily artifact") end' "$DATASET/$daily_file" > /dev/null
+            jq -e 'if .schemaVersion == 4 and (.daily.columns == ["date","open","high","low","close","volume","ema50High","ema50Low","ema50","supertrend","supertrendDirection"]) and (.appliedOverrides | type == "array") and '"$INDICATOR_METADATA"' then true else error("Invalid yfinance daily artifact") end' "$DATASET/$daily_file" > /dev/null
           done < <(jq -r '.stocks[].dailyFile' "$DATASET/summary.json")
       - uses: actions/upload-artifact@v4
         if: inputs.test_mode != true

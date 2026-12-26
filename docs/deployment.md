@@ -72,7 +72,12 @@ existing `/data/long-term-breakout-screener/prod/` path untouched:
   with both Screener and YFinance data-source URLs, and publishes only the new
   `/data/long-term-breakout-screener/yfinance/prod/` dataset when scheduled
   (`45 15 * * 5` UTC) with `PAGES_DEPLOYMENT_ENABLED=true` or manually
-  dispatched with `publish=true`.
+  dispatched with `publish=true`. Both the workflow artifact check and
+  `deploy.yml` require schema version 4 `summary.json`/`breakouts.json`,
+  schema version 4 stock details with the additive Supertrend/HLC EMA columns
+  and `indicatorMetadata`, and schema version 4 daily documents with the full
+  11-column contract before replacing production data. The Java/Screener
+  workflow and its schema version 3 validation remain unchanged.
 - Manual dispatch supports `publish`, `publish_site`, `retry_failed` (restores
   the published production dataset from `gh-pages` and runs
   `--live -e PROD --confirm-prod --retry-failed`), and `test_mode` (fixture
@@ -85,15 +90,17 @@ existing `/data/long-term-breakout-screener/prod/` path untouched:
 - Live runs also restore the existing `/data/long-term-breakout-screener/prod/`
   Java dataset from `gh-pages` when available and write
   `artifact/reports/parity-report.json` using
-  `python -m ltb_yfinance.parity`. The report distinguishes documented
-  schema-v3 additives (OHLC columns, daily files, source/adjustment metadata,
-  and mapping/override audit metadata) from unexpected structural differences,
-  reports universe/price/fundamental/breakout/mapping/override diagnostics, and
-  treats weekly row-count/latest-date differences as value diagnostics rather
-  than contract failures. It exits non-zero only for unexpected contract
-  differences. If the old production
-  dataset is unavailable, the workflow uploads
-  `artifact/reports/parity-report-unavailable.json` instead of failing.
+  `python -m ltb_yfinance.parity`. The report accepts legacy schema version 3
+  or 4 production documents as the old baseline and requires the new dataset to
+  use schema version 4. It distinguishes documented additive fields (OHLC
+  columns, daily files, Supertrend and HLC EMA columns, indicator metadata,
+  source/adjustment metadata, and mapping/override audit metadata) from
+  unexpected structural differences, reports
+  universe/price/fundamental/breakout/mapping/override diagnostics, and treats
+  weekly row-count/latest-date differences as value diagnostics rather than
+  contract failures. It exits non-zero only for unexpected contract
+  differences. If the old production dataset is unavailable, the workflow
+  uploads `artifact/reports/parity-report-unavailable.json` instead of failing.
 - The app build accepts `VITE_LTB_YFINANCE_DATA_BASE_URL` and the repository
   Actions variable `LTB_YFINANCE_SOURCE_TOGGLE_ENABLED` (default `true` during
   the controlled rollout). YFinance is the default source and appears before
@@ -104,28 +111,53 @@ existing `/data/long-term-breakout-screener/prod/` path untouched:
 - The yfinance workflow is scheduled Friday 21:15 IST (`45 15 * * 5` UTC),
   separately from the Java LTB workflow's Friday 21:00 IST schedule.
 
-### YFinance controlled rollout
+### YFinance schema version 4 controlled rollout
 
-1. Push the frontend/workflow changes. The existing LTB workflow's push
-   deployment builds and publishes the shared screener app with the source
-   toggle enabled.
-2. Dispatch `long-term-breakout-screener-yfinance.yml` with `publish=true` to
+The frontend accepts schema versions 3 and 4, so the compatible rollout order
+is frontend first, then dataset verification, then data publication. Old
+schema version 3 YFinance detail and daily documents remain readable during the
+rollout window; missing OHLC/indicator fields fall back to close-line rendering
+with unavailable indicator choices disabled. Existing production data remains
+untouched until validation succeeds.
+
+1. Preserve representative schema version 3 production/test detail and daily
+   documents until the new validators are approved, and keep the compatibility
+   fixture coverage for old documents. Confirm the new frontend tests pass with
+   both schema versions.
+2. Push the frontend/workflow changes. The new app build (which reads both
+   schema 3 and schema 4) and the updated workflow validators are published
+   before any schema version 4 dataset replaces production. The Java/Screener
+   dataset and workflow remain on schema version 3.
+3. Dispatch `long-term-breakout-screener-yfinance.yml` with `test_mode=true`
+   to run the fixture full + retry-failed pipeline smoke and upload the test
+   artifact/report set without deployment. Confirm the schema version 4
+   artifact checks and parity tests pass.
+4. Dispatch `long-term-breakout-screener-yfinance.yml` with `publish=true` to
    collect and publish `/data/long-term-breakout-screener/yfinance/prod/` and
-   deploy the site. Confirm validation succeeds, the mapping status commit is
-   only metadata, and `artifact/reports/parity-report.json` is uploaded.
-3. Verify the site defaults to **YFinance (OHLC)** and loads the new path;
-   switch to **Screener** to confirm the original dataset still works. A
-   positive mapping failure rate should show the warning banner. Confirm the
-   **About data sources, adjustments and mapping** panel explains source,
-   adjustment, demerger override, and retry behavior.
-4. Monitor scheduled runs and `Update yfinance mapping status [skip ci]`
+   deploy the site. When the site build and dataset both succeed, `deploy.yml`
+   applies `include-ltb-site` and `include-ltb-yfinance-data` in one `gh-pages`
+   commit; if the compatible frontend was already published, the data update
+   remains readable. Confirm schema version 4 validation succeeds, the mapping
+   status commit is only metadata, and `artifact/reports/parity-report.json` is
+   uploaded.
+5. Spot-check production: verify the site defaults to **YFinance (OHLC)**,
+   weekly peaks/breakouts/returns, daily/weekly Supertrend and HLC EMAs, chart
+   duration/style/indicator controls and required colors, and tooltips. Switch
+   to **Screener** to confirm the original close-only schema version 3 dataset
+   still works and the source toggle preserves saved selections. A positive
+   mapping failure rate should show the warning banner, and the **About data
+   sources, adjustments and mapping** panel should explain source, adjustment,
+   demerger override, and retry behavior.
+6. Monitor scheduled runs and `Update yfinance mapping status [skip ci]`
    commits. After offline mapping fixes, dispatch `retry_failed=true` to rerun
-   only failed/unresolved entries and merge them into the existing dataset.
-5. Rollback: set the repository Actions variable
-   `LTB_YFINANCE_SOURCE_TOGGLE_ENABLED=false` to hide the toggle, or revert the
-   frontend workflow changes. The Java Screener production data path remains
-   available and is not modified by yfinance publication; hiding the toggle
-   alone does not switch the default away from YFinance.
+   only failed/unresolved entries and merge them into the existing schema
+   version 4 dataset.
+7. Rollback: because the previous frontend only accepts schema version 3,
+   restore the prior frontend and YFinance dataset together (or restore the
+   prior `gh-pages` commit) if a rollback is required. The Java Screener
+   production data path remains available and is not modified by YFinance
+   publication; hiding the source toggle alone does not roll back the schema or
+   switch the default away from YFinance.
 
 [`nhb-residex.yml`](../.github/workflows/nhb-residex.yml) collects and
 publishes all-city NHB production data. It runs on the Friday 21:00 IST
