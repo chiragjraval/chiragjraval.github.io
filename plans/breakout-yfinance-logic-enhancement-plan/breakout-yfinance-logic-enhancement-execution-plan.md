@@ -296,23 +296,23 @@ Enhance the YFinance-backed Long-Term Breakout Screener while preserving the exi
 
 ## 10. Phase 5 - UI integration and responsive behavior
 
-- [ ] Add controls to `StockDetailPanel.jsx` or a dedicated chart-controls component.
-- [ ] Pass duration, chart style, and indicator visibility through chart props.
-- [ ] Update chart aria labels and keyboard-accessible control states.
-- [ ] Update CSS in `App.css` for segmented controls and checkboxes.
-- [ ] Verify desktop and mobile layouts.
-- [ ] Verify zoom, range reset, tooltip sync, and chart legend layout.
-- [ ] Preserve the existing price scale (log/linear) control.
-- [ ] Avoid recalculating trade markers when only chart presentation settings change.
+- [x] Add controls to `StockDetailPanel.jsx` or a dedicated chart-controls component.
+- [x] Pass duration, chart style, and indicator visibility through chart props.
+- [x] Update chart aria labels and keyboard-accessible control states.
+- [x] Update CSS in `App.css` for segmented controls and checkboxes.
+- [x] Verify desktop and mobile layouts.
+- [x] Verify zoom, range reset, tooltip sync, and chart legend layout.
+- [x] Preserve the existing price scale (log/linear) control.
+- [x] Avoid recalculating trade markers when only chart presentation settings change.
 
 **Phase 5 exit criteria**
 
-- [ ] UI controls are discoverable and accessible.
-- [ ] Mobile chart remains usable.
-- [ ] No layout overflow or crosshair mismatch.
-- [ ] Existing line chart behavior is not broken.
-- [ ] Commit and push the Phase 5 changes.
-- [ ] Mark completed Phase 5 checklist items and update the Progress Log.
+- [x] UI controls are discoverable and accessible.
+- [x] Mobile chart remains usable.
+- [x] No layout overflow or crosshair mismatch.
+- [x] Existing line chart behavior is not broken.
+- [x] Commit and push the Phase 5 changes.
+- [x] Mark completed Phase 5 checklist items and update the Progress Log.
 
 ## 11. Phase 6 - Tests
 
@@ -531,3 +531,4 @@ This is the final enhancement phase. Do not start it until Phases 0-8 are comple
 | 2026-12-26 | 2 | Switched peaks to weekly highs, breakouts to weekly close vs peak high (2% buffer + close-above-Supertrend gate, with EMA50 fallback for close-only indices), exits to first weekly close below weekly Supertrend, added indicator metadata, and bumped schemaVersion to 4 | Python 77 passed; high/close breakout and Supertrend entry/exit tests added; fixture contract revalidated |
 | 2026-12-26 | 3 | Verified dataset/pipeline integration for schema-v4 weekly/daily columns, indicator metadata, stale/retry/merge/cleanup paths, parity and validation; rebuilt and validated the fixture test dataset (no local production output present; no Java/Screener changes) | Python 77 passed; generated fixture dataset validates as schema 4 with 14 weekly and 11 daily columns plus indicator metadata |
 | 2026-12-26 | 4 | Added schema-4 daily loading, daily/weekly duration and chart style controls, Supertrend/HLC EMA toggles with persisted defaults, SVG OHLC/volume candles, required indicator colors, dynamic legend, and daily/weekly tooltip indicators while preserving weekly markers/trades | LTB frontend 34 passed; shared frontend 30 passed; production build succeeded; schema-4 fixture parsed with 140 daily rows and all indicator fields |
+| 2026-12-26 | 5 | Extracted accessible `StockChartControls` with labelled groups, pressed/checkbox states and chart `aria-controls`; made chart labels describe duration, style, visible indicators and price scale; added focus-visible and mobile touch-friendly control styling; clamped synced tooltips to container width; memoized trade marker descriptors so presentation changes do not recompute them | LTB frontend 34 passed; shared frontend 30 passed; production build succeeded; headless Chrome checks passed for desktop (1280px) and mobile (375px) with no overflow, style/duration/indicator/price-scale persistence, zoom/reset/range retention, tooltip/crosshair sync, tooltip fit, and index line chart rendering |

@@ -34,6 +34,7 @@ import {
   getRowClose,
   getRowOhlc,
   hasCompleteOhlc,
+  hasIndicatorValues,
 } from '../../utils/stockChartData.js';
 import {
   formatCompactNumber,
@@ -53,6 +54,7 @@ function styleLabel(style) {
 }
 
 export default function StockPriceVolumeMomentumChart({
+  id,
   detail,
   weekly: weeklyProp,
   daily: dailyProp,
@@ -85,10 +87,16 @@ export default function StockPriceVolumeMomentumChart({
     () => normalizeIndicatorVisibility(indicatorVisibility),
     [indicatorVisibility],
   );
-  const breakouts = Array.isArray(breakoutsProp)
-    ? breakoutsProp
-    : (Array.isArray(detail?.breakouts) ? detail.breakouts : []);
-  const peaks = Array.isArray(detail?.peaks) ? detail.peaks : [];
+  const breakouts = useMemo(
+    () => (Array.isArray(breakoutsProp)
+      ? breakoutsProp
+      : (Array.isArray(detail?.breakouts) ? detail.breakouts : [])),
+    [breakoutsProp, detail?.breakouts],
+  );
+  const peaks = useMemo(
+    () => (Array.isArray(detail?.peaks) ? detail.peaks : []),
+    [detail?.peaks],
+  );
   const entity = detail?.entity || {};
   const asOfWeek = detail?.asOfWeek || weeklyDates[weeklyDates.length - 1] || null;
   const supertrendSegments = useMemo(
@@ -99,12 +107,75 @@ export default function StockPriceVolumeMomentumChart({
     () => weekly.some((row) => Number.isFinite(row.volumeEma50)),
     [weekly],
   );
+  const peakMarkers = useMemo(() => peaks
+    .map((peak, index) => ({
+      peak,
+      index,
+      endDate: peak?.status === 'BROKEN' && peak.breakoutDate
+        ? peak.breakoutDate
+        : asOfWeek || weeklyDates[weeklyDates.length - 1],
+    }))
+    .filter(({ peak, endDate }) => (
+      Boolean(peak?.peakDate)
+      && Number.isFinite(peak.peakPrice)
+      && Boolean(endDate)
+    )), [peaks, asOfWeek, weeklyDates]);
+  // Trade marker descriptors only change with weekly breakout inputs, not with
+  // presentation toggles such as chart style, duration, or indicator visibility.
+  const tradeMarkers = useMemo(() => {
+    const entries = [];
+    const exits = [];
+    breakouts.forEach((event, index) => {
+      const markerKey = event?.eventId || index;
+      if (event?.breakoutDate && Number.isFinite(event.entryPrice)) {
+        entries.push({
+          key: `entry-${markerKey}`,
+          date: event.breakoutDate,
+          price: event.entryPrice,
+          isLongTerm: Boolean(event.isLongTerm),
+        });
+      }
+      if (event?.exitDate && Number.isFinite(event.exitPrice)) {
+        exits.push({
+          key: `exit-${markerKey}`,
+          date: event.exitDate,
+          price: event.exitPrice,
+          isLongTerm: Boolean(event.isLongTerm),
+          label: formatExitLabel(event),
+          isNegative: event.returnPct < 0,
+        });
+      }
+    });
+    return { entries, exits };
+  }, [breakouts]);
+  const visibleIndicatorLabels = useMemo(() => {
+    const labels = [];
+    if (visibility.supertrend && hasIndicatorValues(activeRows, 'supertrend')) {
+      labels.push('Supertrend');
+    }
+    if (visibility.ema50High && hasIndicatorValues(activeRows, 'ema50High')) {
+      labels.push('EMA 50 high');
+    }
+    if (visibility.ema50Close && hasIndicatorValues(activeRows, 'ema50')) {
+      labels.push('EMA 50 close');
+    }
+    if (visibility.ema50Low && hasIndicatorValues(activeRows, 'ema50Low')) {
+      labels.push('EMA 50 low');
+    }
+    return labels;
+  }, [activeRows, visibility]);
+  const indicatorLabel = visibleIndicatorLabels.length > 0
+    ? ` with ${visibleIndicatorLabels.join(', ')}`
+    : '';
+  const priceScaleLabel = priceScaleMode === 'linear' ? 'linear' : 'logarithmic';
+  const chartAriaLabel = `${entity.companyName || entity.companyCode || 'Stock'} ${effectiveDuration} ${styleLabel(resolvedStyle).toLowerCase()} price, volume and momentum chart${indicatorLabel}, ${priceScaleLabel} price scale`;
 
   return (
     <ChartFrame
+      id={id}
       height={(width) => (width < 520 ? 480 : 580)}
       margins={STOCK_CHART_MARGINS}
-      ariaLabel={`${entity.companyName || entity.companyCode || 'Stock'} ${effectiveDuration} ${styleLabel(resolvedStyle).toLowerCase()} price, volume and momentum chart`}
+      ariaLabel={chartAriaLabel}
     >
       {(frame) => {
         const { plot } = frame;
@@ -153,25 +224,21 @@ export default function StockPriceVolumeMomentumChart({
             volumeValues.push(row.volume);
           }
         }
-        for (const peak of peaks) {
-          if (!Number.isFinite(peak?.peakPrice) || !peak?.peakDate) {
-            continue;
-          }
-          const peakEnd = peak.status === 'BROKEN' && peak.breakoutDate
-            ? peak.breakoutDate
-            : asOfWeek;
+        for (const { peak, endDate } of peakMarkers) {
           const overlapsDomain = (!domainEnd || peak.peakDate <= domainEnd)
-            && (!domainStart || !peakEnd || peakEnd >= domainStart);
+            && (!domainStart || endDate >= domainStart);
           if (overlapsDomain) {
             priceValues.push(peak.peakPrice);
           }
         }
-        for (const event of breakouts) {
-          if (Number.isFinite(event?.entryPrice) && isInDomain(event.breakoutDate)) {
-            priceValues.push(event.entryPrice);
+        for (const marker of tradeMarkers.entries) {
+          if (isInDomain(marker.date)) {
+            priceValues.push(marker.price);
           }
-          if (Number.isFinite(event?.exitPrice) && isInDomain(event.exitDate)) {
-            priceValues.push(event.exitPrice);
+        }
+        for (const marker of tradeMarkers.exits) {
+          if (isInDomain(marker.date)) {
+            priceValues.push(marker.price);
           }
         }
 
@@ -260,16 +327,7 @@ export default function StockPriceVolumeMomentumChart({
             />
 
             <g clipPath={frame.plotClipPath}>
-              {peaks.map((peak, index) => {
-                if (!peak?.peakDate || !Number.isFinite(peak.peakPrice)) {
-                  return null;
-                }
-                const endDate = peak.status === 'BROKEN' && peak.breakoutDate
-                  ? peak.breakoutDate
-                  : asOfWeek || weeklyDates[weeklyDates.length - 1];
-                if (!endDate) {
-                  return null;
-                }
+              {peakMarkers.map(({ peak, endDate, index }) => {
                 const x1 = frame.xForDate(peak.peakDate);
                 const x2 = frame.xForDate(endDate);
                 const y = yPrice(peak.peakPrice);
@@ -360,41 +418,33 @@ export default function StockPriceVolumeMomentumChart({
                 />
               )}
 
-              {breakouts.map((event, index) => {
-                if (!event?.breakoutDate || !Number.isFinite(event.entryPrice)) {
-                  return null;
-                }
-                const x = frame.xForDate(event.breakoutDate);
-                const y = yPrice(event.entryPrice);
+              {tradeMarkers.entries.map((marker) => {
+                const x = frame.xForDate(marker.date);
+                const y = yPrice(marker.price);
                 if (![x, y].every(Number.isFinite)) {
                   return null;
                 }
                 return (
                   <PointMarker
-                    key={`entry-${event.eventId || index}`}
+                    key={marker.key}
                     x={x}
                     y={y}
                     shape="triangle-up"
-                    size={event.isLongTerm ? 4.2 : 2.8}
-                    fill={event.isLongTerm ? COLORS.entry : COLORS.muted}
+                    size={marker.isLongTerm ? 4.2 : 2.8}
+                    fill={marker.isLongTerm ? COLORS.entry : COLORS.muted}
                     stroke={COLORS.surface}
                     strokeWidth={0.85}
-                    opacity={event.isLongTerm ? 1 : 0.72}
+                    opacity={marker.isLongTerm ? 1 : 0.72}
                   />
                 );
               })}
 
-              {breakouts.map((event, index) => {
-                if (
-                  !event?.exitDate
-                  || !Number.isFinite(event.exitPrice)
-                  || !isInDomain(event.exitDate)
-                ) {
+              {tradeMarkers.exits.map((marker) => {
+                if (!isInDomain(marker.date)) {
                   return null;
                 }
-                const x = frame.xForDate(event.exitDate);
-                const y = yPrice(event.exitPrice);
-                const label = formatExitLabel(event);
+                const x = frame.xForDate(marker.date);
+                const y = yPrice(marker.price);
                 if (![x, y].every(Number.isFinite)) {
                   return null;
                 }
@@ -410,9 +460,9 @@ export default function StockPriceVolumeMomentumChart({
                   pricePane.top + 11,
                   pricePane.bottom - 5,
                 );
-                const exitSize = event.isLongTerm ? 4.2 : 3.4;
+                const exitSize = marker.isLongTerm ? 4.2 : 3.4;
                 return (
-                  <React.Fragment key={`exit-${event.eventId || index}`}>
+                  <React.Fragment key={marker.key}>
                     <PointMarker
                       x={x}
                       y={y}
@@ -421,16 +471,16 @@ export default function StockPriceVolumeMomentumChart({
                       fill={COLORS.exit}
                       stroke={COLORS.surface}
                       strokeWidth={0.85}
-                      opacity={event.isLongTerm ? 1 : 0.78}
+                      opacity={marker.isLongTerm ? 1 : 0.78}
                     />
-                    {label && (
+                    {marker.label && (
                       <text
-                        className={`ltb-exit-label ${event.returnPct < 0 ? 'is-negative' : 'is-positive'}`}
+                        className={`ltb-exit-label ${marker.isNegative ? 'is-negative' : 'is-positive'}`}
                         x={textX}
                         y={labelY}
                         textAnchor={anchor}
                       >
-                        {label}
+                        {marker.label}
                       </text>
                     )}
                   </React.Fragment>

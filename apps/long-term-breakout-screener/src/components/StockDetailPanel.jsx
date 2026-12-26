@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useId, useMemo, useState } from 'react';
 import {
   COLORS,
   ErrorState,
@@ -15,8 +15,6 @@ import {
 } from '../utils/detailData.js';
 import { filterBreakouts } from '../utils/breakoutFilters.js';
 import {
-  LTB_CHART_STYLE_OPTIONS,
-  LTB_INDICATOR_OPTIONS,
   readChartPreferences,
   writeChartPreferences,
 } from '../utils/chartPreferences.js';
@@ -40,6 +38,7 @@ import {
 } from '../utils/formatting.js';
 import StockPriceVolumeMomentumChart from './charts/StockPriceVolumeMomentumChart.jsx';
 import FundamentalsChart from './charts/FundamentalsChart.jsx';
+import StockChartControls from './StockChartControls.jsx';
 
 function LegendLine({ color, label, dashed = false }) {
   return (
@@ -96,20 +95,6 @@ function formatSupertrendValue(row) {
   const price = formatPrice(row.supertrend);
   const direction = normalizeSupertrendDirection(row.supertrendDirection);
   return direction ? `${price} · ${direction}` : price;
-}
-
-function indicatorSwatchStyle(key) {
-  if (key === 'supertrend') {
-    return {
-      background: `linear-gradient(90deg, ${COLORS.supertrendUp} 50%, ${COLORS.supertrendDown} 50%)`,
-    };
-  }
-  const color = {
-    ema50High: COLORS.ema50High,
-    ema50Close: COLORS.ema50Close,
-    ema50Low: COLORS.ema50Low,
-  }[key];
-  return color ? { background: color } : undefined;
 }
 
 function deriveDailyFile(detailFile) {
@@ -408,6 +393,7 @@ export default function StockDetailPanel({
   sharedFilters,
 }) {
   const chartData = useMemo(() => buildChartData(detail, daily), [detail, daily]);
+  const chartId = `ltb-stock-chart-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const [preferences, setPreferences] = useState(() => readChartPreferences());
   const visibleBreakouts = useMemo(
     () => (sharedFilters
@@ -442,8 +428,8 @@ export default function StockDetailPanel({
   const chartDates = effectiveDuration === 'daily'
     ? chartData.dailyDates
     : chartData.weeklyDates;
-  const effectiveChartStyle = preferences.chartStyle !== 'closeLine'
-    && hasCompleteOhlc(activeRows)
+  const supportsOhlc = hasCompleteOhlc(activeRows);
+  const effectiveChartStyle = preferences.chartStyle !== 'closeLine' && supportsOhlc
     ? preferences.chartStyle
     : 'closeLine';
   const indicatorAvailability = {
@@ -566,72 +552,18 @@ export default function StockDetailPanel({
       )}
 
       <div className="ltb-charts-card">
-        <div className="ltb-chart-controls" aria-label="Stock chart controls">
-          <div className="ltb-chart-control-group">
-            <span className="ltb-chart-control-label">Duration</span>
-            <div className="ltb-segmented-control" role="group" aria-label="Chart duration">
-              {[
-                { id: 'daily', label: 'Daily' },
-                { id: 'weekly', label: 'Weekly' },
-              ].map((option) => {
-                const active = effectiveDuration === option.id;
-                const disabled = option.id === 'daily' && !hasDailyData;
-                return (
-                  <button
-                    key={option.id}
-                    type="button"
-                    className={`ltb-segment-button${active ? ' is-active' : ''}`}
-                    aria-pressed={active}
-                    disabled={disabled}
-                    title={disabled ? 'Daily data is unavailable for this stock.' : undefined}
-                    onClick={() => selectDuration(option.id)}
-                  >
-                    {option.label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-          <div className="ltb-chart-control-group">
-            <span className="ltb-chart-control-label">Style</span>
-            <div className="ltb-segmented-control" role="group" aria-label="Chart style">
-              {LTB_CHART_STYLE_OPTIONS.map((option) => {
-                const active = preferences.chartStyle === option.id;
-                return (
-                  <button
-                    key={option.id}
-                    type="button"
-                    className={`ltb-segment-button${active ? ' is-active' : ''}`}
-                    aria-pressed={active}
-                    onClick={() => selectChartStyle(option.id)}
-                  >
-                    {option.label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-          <div className="ltb-chart-control-group ltb-chart-control-group-indicators">
-            <span className="ltb-chart-control-label">Indicators</span>
-            <div className="ltb-indicator-controls" role="group" aria-label="Chart indicators">
-              {LTB_INDICATOR_OPTIONS.map((option) => (
-                <label key={option.id} className="ltb-indicator-toggle">
-                  <input
-                    type="checkbox"
-                    checked={Boolean(visibility[option.id])}
-                    onChange={() => toggleIndicator(option.id)}
-                  />
-                  <span
-                    className="ltb-indicator-swatch"
-                    style={indicatorSwatchStyle(option.id)}
-                    aria-hidden="true"
-                  />
-                  <span>{option.label}</span>
-                </label>
-              ))}
-            </div>
-          </div>
-        </div>
+        <StockChartControls
+          chartId={chartId}
+          duration={effectiveDuration}
+          hasDailyData={hasDailyData}
+          chartStyle={effectiveChartStyle}
+          supportsOhlc={supportsOhlc}
+          indicatorVisibility={visibility}
+          indicatorAvailability={indicatorAvailability}
+          onDurationChange={selectDuration}
+          onStyleChange={selectChartStyle}
+          onToggleIndicator={toggleIndicator}
+        />
 
         <SyncedChartGroup
           dates={chartDates}
@@ -678,6 +610,7 @@ export default function StockDetailPanel({
             <LegendMarker color={COLORS.exit} label="Exit / latest" direction="down" />
           </div>
           <StockPriceVolumeMomentumChart
+            id={chartId}
             detail={detail}
             weekly={chartData.weekly}
             daily={chartData.daily}

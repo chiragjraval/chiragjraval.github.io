@@ -26,6 +26,7 @@ function resolveMargins(margins, width) {
 }
 
 export default function ChartFrame({
+  id,
   height = 260,
   margins,
   dates,
@@ -133,7 +134,7 @@ export default function ChartFrame({
   const content = typeof children === 'function' ? children(frame) : children;
 
   return (
-    <div ref={containerRef} className={`fdl-chart-frame ${className}`.trim()}>
+    <div id={id} ref={containerRef} className={`fdl-chart-frame ${className}`.trim()}>
       {label && <p className="fdl-chart-frame-label">{label}</p>}
       <svg
         ref={svgRef}

@@ -167,6 +167,8 @@
   border: 1px solid var(--fdl-color-border);
   border-radius: 0.45rem;
   display: inline-flex;
+  max-width: 100%;
+  min-width: 0;
   overflow: hidden;
 }
 
@@ -176,10 +178,16 @@
   border-right: 1px solid var(--fdl-color-border);
   color: var(--fdl-color-text);
   cursor: pointer;
+  flex: 0 1 auto;
   font: inherit;
   font-size: 0.76rem;
   font-weight: 650;
+  line-height: 1.25;
+  min-height: 2rem;
+  min-width: 0;
   padding: 0.35rem 0.65rem;
+  transition: background-color 120ms ease, box-shadow 120ms ease, color 120ms ease;
+  white-space: nowrap;
 }
 
 .ltb-segment-button:last-child {
@@ -191,9 +199,24 @@
   background: var(--fdl-color-canvas);
 }
 
+.ltb-segment-button:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--fdl-color-brand);
+  outline: none;
+  position: relative;
+  z-index: 1;
+}
+
 .ltb-segment-button.is-active {
   background: var(--fdl-color-brand);
   color: #fff;
+}
+
+.ltb-segment-button.is-active:hover {
+  background: var(--fdl-color-brand-strong);
+}
+
+.ltb-segment-button.is-active:focus-visible {
+  box-shadow: inset 0 0 0 2px #fff;
 }
 
 .ltb-tab-panel {
@@ -528,26 +551,49 @@
   align-items: center;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem 0.75rem;
+  gap: 0.2rem 0.35rem;
 }
 
 .ltb-indicator-toggle {
   align-items: center;
+  border-radius: 0.35rem;
   color: var(--fdl-color-text);
   cursor: pointer;
   display: inline-flex;
   font-size: 0.74rem;
   gap: 0.32rem;
+  line-height: 1.25;
+  min-height: 1.9rem;
+  padding: 0.2rem 0.35rem;
   user-select: none;
   white-space: nowrap;
+}
+
+.ltb-indicator-toggle:hover,
+.ltb-indicator-toggle:focus-within {
+  background: var(--fdl-color-canvas);
 }
 
 .ltb-indicator-toggle input {
   accent-color: var(--fdl-color-brand);
   cursor: pointer;
-  height: 0.85rem;
+  flex: 0 0 auto;
+  height: 0.95rem;
   margin: 0;
-  width: 0.85rem;
+  width: 0.95rem;
+}
+
+.ltb-indicator-toggle input:focus-visible {
+  outline: 2px solid var(--fdl-color-brand);
+  outline-offset: 2px;
+}
+
+.ltb-indicator-toggle.is-unavailable {
+  color: var(--fdl-color-muted);
+}
+
+.ltb-indicator-toggle.is-unavailable .ltb-indicator-swatch {
+  opacity: 0.45;
 }
 
 .ltb-indicator-swatch {
@@ -563,8 +609,10 @@
   opacity: 0.5;
 }
 
-.ltb-segment-button:disabled:hover {
+.ltb-segment-button:disabled:hover,
+.ltb-segment-button:disabled:focus-visible {
   background: transparent;
+  box-shadow: none;
 }
 
 .ltb-synced-charts {
@@ -833,17 +881,51 @@
   }
 
   .ltb-chart-controls {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .ltb-chart-control-group {
     align-items: flex-start;
     flex-direction: column;
+    gap: 0.3rem;
+    width: 100%;
+  }
+
+  .ltb-chart-control-group .ltb-segmented-control {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .ltb-chart-control-group .ltb-segment-button {
+    flex: 1 1 auto;
+    min-height: 2.25rem;
+    padding: 0.38rem 0.5rem;
+    white-space: normal;
   }
 
   .ltb-chart-control-group-indicators {
     flex-basis: auto;
   }
 
+  .ltb-chart-control-group .ltb-indicator-controls {
+    gap: 0.15rem 0.3rem;
+  }
+
+  .ltb-chart-control-group .ltb-indicator-toggle {
+    min-height: 2.25rem;
+    padding: 0.25rem 0.4rem;
+  }
+
   .ltb-chart-legend {
     font-size: 0.68rem;
     gap: 0.3rem 0.65rem;
+  }
+
+  .ltb-legend-item {
+    white-space: normal;
   }
 
   .ltb-detail-stats {

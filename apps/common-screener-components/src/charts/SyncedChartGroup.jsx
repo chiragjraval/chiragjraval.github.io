@@ -228,6 +228,7 @@ export default function SyncedChartGroup({
   const anchorX = pointer?.x ?? fallbackAnchorX;
   const anchorY = pointer?.y ?? 24;
   const showTooltip = activeDate != null && renderTooltip != null;
+  const resolvedTooltipMaxWidth = Math.max(0, Math.min(tooltipMaxWidth, width - 16));
   const tooltipContent = showTooltip
     ? (typeof renderTooltip === 'function'
       ? renderTooltip({
@@ -344,7 +345,7 @@ export default function SyncedChartGroup({
             anchorY={anchorY}
             containerWidth={width}
             containerHeight={containerHeight}
-            maxWidth={tooltipMaxWidth}
+            maxWidth={resolvedTooltipMaxWidth}
           >
             {tooltipContent}
           </ChartTooltip>
