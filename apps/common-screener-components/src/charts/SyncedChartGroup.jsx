@@ -5,6 +5,7 @@ import React, {
   useEffect,
   useId,
   useMemo,
+  useRef,
   useState,
 } from 'react';
 import ChartTooltip from './ChartTooltip.jsx';
@@ -52,12 +53,44 @@ export default function SyncedChartGroup({
       endIndex: initial?.endIndex ?? lastIndex,
     };
   });
+  const previousRangeRef = useRef(null);
 
   useEffect(() => {
+    const nextLastIndex = Math.max(0, normalizedDates.length - 1);
+    const previous = previousRangeRef.current;
+    if (previous && normalizedDates.length > 0) {
+      if (previous.fullRange) {
+        setRange({ startIndex: 0, endIndex: nextLastIndex });
+        return;
+      }
+      let startIndex = nearestIndex(normalizedDates, previous.domain[0]);
+      let endIndex = nearestIndex(normalizedDates, previous.domain[1]);
+      if (!Number.isFinite(startIndex)) {
+        startIndex = 0;
+      }
+      if (!Number.isFinite(endIndex)) {
+        endIndex = nextLastIndex;
+      }
+      if (startIndex > endIndex) {
+        [startIndex, endIndex] = [endIndex, startIndex];
+      }
+      if (endIndex - startIndex < 1 && nextLastIndex > 0) {
+        if (endIndex < nextLastIndex) {
+          endIndex += 1;
+        } else {
+          startIndex -= 1;
+        }
+      }
+      setRange({
+        startIndex: Math.max(0, Math.min(nextLastIndex, startIndex)),
+        endIndex: Math.max(0, Math.min(nextLastIndex, endIndex)),
+      });
+      return;
+    }
     const initial = resolveDefaultChartRange(normalizedDates, defaultRangeYears);
     setRange({
       startIndex: initial?.startIndex ?? 0,
-      endIndex: initial?.endIndex ?? Math.max(0, normalizedDates.length - 1),
+      endIndex: initial?.endIndex ?? nextLastIndex,
     });
   }, [normalizedDates, defaultRangeYears]);
 
@@ -66,6 +99,13 @@ export default function SyncedChartGroup({
     [normalizedDates, range.startIndex, range.endIndex],
   );
   const domain = resolvedRange.domain;
+
+  useEffect(() => {
+    previousRangeRef.current = {
+      domain,
+      fullRange: resolvedRange.isFullRange,
+    };
+  }, [domain, resolvedRange.isFullRange]);
   const [uncontrolledActiveDate, setUncontrolledActiveDate] = useState(defaultActiveDate);
   const isControlled = controlledActiveDate !== undefined;
   const activeDate = isControlled ? controlledActiveDate : uncontrolledActiveDate;

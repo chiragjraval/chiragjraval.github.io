@@ -15,6 +15,19 @@ import {
 } from '../utils/detailData.js';
 import { filterBreakouts } from '../utils/breakoutFilters.js';
 import {
+  LTB_CHART_STYLE_OPTIONS,
+  LTB_INDICATOR_OPTIONS,
+  readChartPreferences,
+  writeChartPreferences,
+} from '../utils/chartPreferences.js';
+import {
+  getRowClose,
+  getRowOhlc,
+  hasCompleteOhlc,
+  hasIndicatorValues,
+  normalizeSupertrendDirection,
+} from '../utils/stockChartData.js';
+import {
   formatCrore,
   formatDate,
   formatNumber,
@@ -76,6 +89,37 @@ function TooltipRow({ label, value }) {
   );
 }
 
+function formatSupertrendValue(row) {
+  if (!row || !Number.isFinite(row.supertrend)) {
+    return '—';
+  }
+  const price = formatPrice(row.supertrend);
+  const direction = normalizeSupertrendDirection(row.supertrendDirection);
+  return direction ? `${price} · ${direction}` : price;
+}
+
+function indicatorSwatchStyle(key) {
+  if (key === 'supertrend') {
+    return {
+      background: `linear-gradient(90deg, ${COLORS.supertrendUp} 50%, ${COLORS.supertrendDown} 50%)`,
+    };
+  }
+  const color = {
+    ema50High: COLORS.ema50High,
+    ema50Close: COLORS.ema50Close,
+    ema50Low: COLORS.ema50Low,
+  }[key];
+  return color ? { background: color } : undefined;
+}
+
+function deriveDailyFile(detailFile) {
+  if (!detailFile || typeof detailFile !== 'string') {
+    return '';
+  }
+  const match = detailFile.match(/^details\/stocks\/(.+)$/);
+  return match ? `daily/stocks/${match[1]}` : '';
+}
+
 function AthBadge({ event }) {
   if (!event?.isAth) {
     return <span className="ltb-muted">—</span>;
@@ -100,36 +144,77 @@ function StockCombinedTooltip({
   activeDate,
   weekly,
   weeklyDates,
+  daily,
+  dailyDates,
   quarterly,
   quarterlyDates,
   breakouts,
+  duration,
+  indicatorVisibility,
 }) {
+  const isDaily = duration === 'daily' && dailyDates.length > 0;
+  const activeRows = isDaily ? daily : weekly;
+  const activeDates = isDaily ? dailyDates : weeklyDates;
+  const activeRowIndex = nearestIndex(activeDates, activeDate);
+  const activeRow = activeRowIndex >= 0 ? activeRows[activeRowIndex] : null;
   const weeklyIndex = nearestIndex(weeklyDates, activeDate);
   const weeklyRow = weeklyIndex >= 0 ? weekly[weeklyIndex] : null;
   const quarterIndex = floorIndex(quarterlyDates, activeDate);
   const quarterRow = quarterIndex >= 0 ? quarterly[quarterIndex] : null;
   const matches = buildBreakoutMatches(breakouts, activeDate);
+  const ohlc = getRowOhlc(activeRow);
+  const close = getRowClose(activeRow);
+  const indicators = indicatorVisibility || {};
+  const showSupertrend = indicators.supertrend !== false;
+  const showEmaHigh = indicators.ema50High !== false;
+  const showEmaClose = indicators.ema50Close !== false;
+  const showEmaLow = indicators.ema50Low !== false;
 
   return (
     <div className="ltb-tooltip">
       <div className="ltb-tooltip-head">
         <strong>{formatDate(activeDate)}</strong>
-        <span>Week ending</span>
+        <span>{isDaily ? 'Daily' : 'Week ending'}</span>
       </div>
 
-      {weeklyRow && (
+      {activeRow && (
         <div className="ltb-tooltip-grid">
-          <TooltipRow label="Price" value={formatPrice(weeklyRow.price)} />
-          <TooltipRow label="EMA 50W trail" value={formatPrice(weeklyRow.ema50)} />
+          {ohlc ? (
+            <>
+              <TooltipRow label="Open" value={formatPrice(ohlc.open)} />
+              <TooltipRow label="High" value={formatPrice(ohlc.high)} />
+              <TooltipRow label="Low" value={formatPrice(ohlc.low)} />
+              <TooltipRow label="Close" value={formatPrice(ohlc.close)} />
+            </>
+          ) : (
+            <TooltipRow label="Price" value={formatPrice(close)} />
+          )}
           <TooltipRow
             label="Volume"
-            value={weeklyRow.volume == null ? '—' : formatNumber(weeklyRow.volume, 0)}
+            value={activeRow.volume == null ? '—' : formatNumber(activeRow.volume, 0)}
           />
+          {showSupertrend && (
+            <TooltipRow label="Supertrend" value={formatSupertrendValue(activeRow)} />
+          )}
+          {showEmaHigh && (
+            <TooltipRow label="EMA 50 high" value={formatPrice(activeRow.ema50High)} />
+          )}
+          {showEmaClose && (
+            <TooltipRow label="EMA 50 close" value={formatPrice(activeRow.ema50)} />
+          )}
+          {showEmaLow && (
+            <TooltipRow label="EMA 50 low" value={formatPrice(activeRow.ema50Low)} />
+          )}
           <TooltipRow
             label="Volume EMA 50W"
-            value={weeklyRow.volumeEma50 == null ? '—' : formatNumber(weeklyRow.volumeEma50, 0)}
+            value={weeklyRow?.volumeEma50 == null
+              ? '—'
+              : formatNumber(weeklyRow.volumeEma50, 0)}
           />
-          <TooltipRow label="Momentum score" value={formatScore(weeklyRow.momentumScore)} />
+          <TooltipRow
+            label="Momentum score"
+            value={formatScore(weeklyRow?.momentumScore)}
+          />
         </div>
       )}
 
@@ -157,7 +242,9 @@ function StockCombinedTooltip({
             <TooltipRow label="Fundamentals score" value={formatScore(quarterRow.fundamentalsScore)} />
           </div>
         ) : (
-          <p className="ltb-tooltip-empty">No reported quarter on or before this week.</p>
+          <p className="ltb-tooltip-empty">
+            No reported quarter on or before this {isDaily ? 'date' : 'week'}.
+          </p>
         )}
       </div>
 
@@ -167,10 +254,14 @@ function StockCombinedTooltip({
           {matches.map((event, index) => {
             const flags = [];
             if (event.breakoutDate === activeDate) {
-              flags.push('Entry week');
+              flags.push(isDaily ? 'Entry day' : 'Entry week');
             }
             if (event.exitDate && event.exitDate === activeDate) {
-              flags.push(event.status === 'OPEN' ? 'Latest week (open)' : 'Exit week');
+              flags.push(
+                event.status === 'OPEN'
+                  ? (isDaily ? 'Latest date (open)' : 'Latest week (open)')
+                  : (isDaily ? 'Exit day' : 'Exit week'),
+              );
             }
             if (
               event.breakoutDate
@@ -310,12 +401,14 @@ function breakoutColumns() {
 
 export default function StockDetailPanel({
   detail,
+  daily,
   summaryStock,
   thisWeekEvents,
   priceScaleMode = 'log',
   sharedFilters,
 }) {
-  const chartData = useMemo(() => buildChartData(detail), [detail]);
+  const chartData = useMemo(() => buildChartData(detail, daily), [detail, daily]);
+  const [preferences, setPreferences] = useState(() => readChartPreferences());
   const visibleBreakouts = useMemo(
     () => (sharedFilters
       ? filterBreakouts(chartData.breakouts, sharedFilters)
@@ -340,6 +433,55 @@ export default function StockDetailPanel({
       ? summaryStock.dataQualityWarnings
       : [];
   const columns = useMemo(() => breakoutColumns(), []);
+
+  const hasDailyData = chartData.dailyDates.length > 0;
+  const effectiveDuration = preferences.duration === 'daily' && hasDailyData
+    ? 'daily'
+    : 'weekly';
+  const activeRows = effectiveDuration === 'daily' ? chartData.daily : chartData.weekly;
+  const chartDates = effectiveDuration === 'daily'
+    ? chartData.dailyDates
+    : chartData.weeklyDates;
+  const effectiveChartStyle = preferences.chartStyle !== 'closeLine'
+    && hasCompleteOhlc(activeRows)
+    ? preferences.chartStyle
+    : 'closeLine';
+  const indicatorAvailability = {
+    supertrend: hasIndicatorValues(activeRows, 'supertrend'),
+    ema50High: hasIndicatorValues(activeRows, 'ema50High'),
+    ema50Close: hasIndicatorValues(activeRows, 'ema50'),
+    ema50Low: hasIndicatorValues(activeRows, 'ema50Low'),
+  };
+  const visibility = preferences.indicatorVisibility;
+
+  function savePreferences(updater) {
+    setPreferences((current) => {
+      const next = typeof updater === 'function' ? updater(current) : updater;
+      writeChartPreferences(next);
+      return next;
+    });
+  }
+
+  function selectDuration(nextDuration) {
+    if (nextDuration === 'daily' && !hasDailyData) {
+      return;
+    }
+    savePreferences((current) => ({ ...current, duration: nextDuration }));
+  }
+
+  function selectChartStyle(nextStyle) {
+    savePreferences((current) => ({ ...current, chartStyle: nextStyle }));
+  }
+
+  function toggleIndicator(key) {
+    savePreferences((current) => ({
+      ...current,
+      indicatorVisibility: {
+        ...current.indicatorVisibility,
+        [key]: !current.indicatorVisibility[key],
+      },
+    }));
+  }
 
   return (
     <div className="ltb-detail-panel">
@@ -424,24 +566,112 @@ export default function StockDetailPanel({
       )}
 
       <div className="ltb-charts-card">
+        <div className="ltb-chart-controls" aria-label="Stock chart controls">
+          <div className="ltb-chart-control-group">
+            <span className="ltb-chart-control-label">Duration</span>
+            <div className="ltb-segmented-control" role="group" aria-label="Chart duration">
+              {[
+                { id: 'daily', label: 'Daily' },
+                { id: 'weekly', label: 'Weekly' },
+              ].map((option) => {
+                const active = effectiveDuration === option.id;
+                const disabled = option.id === 'daily' && !hasDailyData;
+                return (
+                  <button
+                    key={option.id}
+                    type="button"
+                    className={`ltb-segment-button${active ? ' is-active' : ''}`}
+                    aria-pressed={active}
+                    disabled={disabled}
+                    title={disabled ? 'Daily data is unavailable for this stock.' : undefined}
+                    onClick={() => selectDuration(option.id)}
+                  >
+                    {option.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+          <div className="ltb-chart-control-group">
+            <span className="ltb-chart-control-label">Style</span>
+            <div className="ltb-segmented-control" role="group" aria-label="Chart style">
+              {LTB_CHART_STYLE_OPTIONS.map((option) => {
+                const active = preferences.chartStyle === option.id;
+                return (
+                  <button
+                    key={option.id}
+                    type="button"
+                    className={`ltb-segment-button${active ? ' is-active' : ''}`}
+                    aria-pressed={active}
+                    onClick={() => selectChartStyle(option.id)}
+                  >
+                    {option.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+          <div className="ltb-chart-control-group ltb-chart-control-group-indicators">
+            <span className="ltb-chart-control-label">Indicators</span>
+            <div className="ltb-indicator-controls" role="group" aria-label="Chart indicators">
+              {LTB_INDICATOR_OPTIONS.map((option) => (
+                <label key={option.id} className="ltb-indicator-toggle">
+                  <input
+                    type="checkbox"
+                    checked={Boolean(visibility[option.id])}
+                    onChange={() => toggleIndicator(option.id)}
+                  />
+                  <span
+                    className="ltb-indicator-swatch"
+                    style={indicatorSwatchStyle(option.id)}
+                    aria-hidden="true"
+                  />
+                  <span>{option.label}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+        </div>
+
         <SyncedChartGroup
-          dates={chartData.weeklyDates}
+          dates={chartDates}
           zoomable
           renderTooltip={({ activeDate }) => (
             <StockCombinedTooltip
               activeDate={activeDate}
               weekly={chartData.weekly}
               weeklyDates={chartData.weeklyDates}
+              daily={chartData.daily}
+              dailyDates={chartData.dailyDates}
               quarterly={chartData.quarterly}
               quarterlyDates={chartData.quarterlyDates}
               breakouts={visibleBreakouts}
+              duration={effectiveDuration}
+              indicatorVisibility={visibility}
             />
           )}
           className="ltb-synced-charts"
         >
           <div className="ltb-chart-legend" aria-label="Price chart legend">
-            <LegendLine color={COLORS.price} label="Price" />
-            <LegendLine color={COLORS.ema50} label="EMA 50W trail" dashed />
+            <LegendLine
+              color={COLORS.price}
+              label={effectiveChartStyle === 'closeLine' ? 'Close' : 'OHLC candles'}
+            />
+            {visibility.supertrend && indicatorAvailability.supertrend && (
+              <>
+                <LegendLine color={COLORS.supertrendUp} label="Supertrend up" />
+                <LegendLine color={COLORS.supertrendDown} label="Supertrend down" />
+              </>
+            )}
+            {visibility.ema50High && indicatorAvailability.ema50High && (
+              <LegendLine color={COLORS.ema50High} label="EMA 50 high" dashed />
+            )}
+            {visibility.ema50Close && indicatorAvailability.ema50Close && (
+              <LegendLine color={COLORS.ema50Close} label="EMA 50 close" dashed />
+            )}
+            {visibility.ema50Low && indicatorAvailability.ema50Low && (
+              <LegendLine color={COLORS.ema50Low} label="EMA 50 low" dashed />
+            )}
             <LegendLine color={COLORS.peak} label="Broken peak to breakout" dashed />
             <LegendLine color={COLORS.peakUnbroken} label="Unbroken peak" dashed />
             <LegendMarker color={COLORS.entry} label="Entry" direction="up" />
@@ -450,8 +680,12 @@ export default function StockDetailPanel({
           <StockPriceVolumeMomentumChart
             detail={detail}
             weekly={chartData.weekly}
+            daily={chartData.daily}
             breakouts={visibleBreakouts}
             priceScaleMode={priceScaleMode}
+            duration={effectiveDuration}
+            chartStyle={preferences.chartStyle}
+            indicatorVisibility={visibility}
           />
           <div className="ltb-chart-legend ltb-chart-legend-fundamentals" aria-label="Fundamentals chart legend">
             <LegendBar color={COLORS.revenue} label="Revenue TTM" />
@@ -488,43 +722,112 @@ export function StockDetailLoader({
   priceScaleMode = 'log',
   sharedFilters,
 }) {
+  const summaryDailyFile = summaryStock?.dailyFile || '';
   const cached = detailFile ? dataClient?.peekDetail?.(detailFile) : null;
+  const cachedDailyFile = summaryDailyFile || cached?.dailyFile || deriveDailyFile(detailFile);
+  const cachedDaily = cachedDailyFile ? dataClient?.peekDaily?.(cachedDailyFile) : null;
   const [state, setState] = useState(() => (
     cached
-      ? { status: 'ready', detail: cached, error: null }
-      : { status: 'loading', detail: null, error: null }
+      ? { status: 'ready', detail: cached, daily: cachedDaily, error: null }
+      : { status: 'loading', detail: null, daily: null, error: null }
   ));
   const [retryKey, setRetryKey] = useState(0);
 
   useEffect(() => {
     if (!detailFile) {
-      setState({ status: 'error', detail: null, error: new Error('This stock has no detail file.') });
-      return undefined;
-    }
-    const existing = dataClient?.peekDetail?.(detailFile);
-    if (existing) {
-      setState({ status: 'ready', detail: existing, error: null });
+      setState({
+        status: 'error',
+        detail: null,
+        daily: null,
+        error: new Error('This stock has no detail file.'),
+      });
       return undefined;
     }
     if (!dataClient) {
-      setState({ status: 'error', detail: null, error: new Error('Data client is unavailable.') });
+      setState({
+        status: 'error',
+        detail: null,
+        daily: null,
+        error: new Error('Data client is unavailable.'),
+      });
       return undefined;
     }
 
+    const existing = dataClient.peekDetail?.(detailFile);
+    const dailyFile = summaryDailyFile || existing?.dailyFile || deriveDailyFile(detailFile);
+    const existingDaily = existing && dailyFile
+      ? dataClient.peekDaily?.(dailyFile) || null
+      : null;
+    if (existing) {
+      if (!dailyFile || existingDaily || typeof dataClient.loadDaily !== 'function') {
+        setState({
+          status: 'ready',
+          detail: existing,
+          daily: existingDaily,
+          error: null,
+        });
+        return undefined;
+      }
+    }
+
     const controller = new AbortController();
-    setState({ status: 'loading', detail: null, error: null });
-    dataClient.loadDetail(detailFile, { signal: controller.signal })
-      .then((detail) => {
-        setState({ status: 'ready', detail, error: null });
-      })
-      .catch((error) => {
-        if (error?.name === 'AbortError') {
+    let disposed = false;
+    const requestDaily = () => {
+      if (!dailyFile || typeof dataClient.loadDaily !== 'function') {
+        return Promise.resolve(null);
+      }
+      return dataClient.loadDaily(dailyFile, { signal: controller.signal })
+        .catch((error) => {
+          if (error?.name === 'AbortError') {
+            throw error;
+          }
+          return null;
+        });
+    };
+
+    if (existing) {
+      setState({ status: 'ready', detail: existing, daily: null, error: null });
+      requestDaily()
+        .then((daily) => {
+          if (disposed) {
+            return;
+          }
+          setState({ status: 'ready', detail: existing, daily, error: null });
+        })
+        .catch((error) => {
+          if (disposed || error?.name === 'AbortError') {
+            return;
+          }
+          setState({ status: 'ready', detail: existing, daily: null, error: null });
+        });
+      return () => {
+        disposed = true;
+        controller.abort();
+      };
+    }
+
+    setState({ status: 'loading', detail: null, daily: null, error: null });
+    Promise.all([
+      dataClient.loadDetail(detailFile, { signal: controller.signal }),
+      requestDaily(),
+    ])
+      .then(([detail, daily]) => {
+        if (disposed) {
           return;
         }
-        setState({ status: 'error', detail: null, error });
+        setState({ status: 'ready', detail, daily, error: null });
+      })
+      .catch((error) => {
+        if (disposed || error?.name === 'AbortError') {
+          return;
+        }
+        setState({ status: 'error', detail: null, daily: null, error });
       });
-    return () => controller.abort();
-  }, [detailFile, dataClient, retryKey]);
+    return () => {
+      disposed = true;
+      controller.abort();
+    };
+  }, [detailFile, summaryDailyFile, dataClient, retryKey]);
 
   if (state.status === 'loading') {
     return <LoadingState message="Loading stock history…" />;
@@ -541,6 +844,7 @@ export function StockDetailLoader({
   return (
     <StockDetailPanel
       detail={state.detail}
+      daily={state.daily}
       summaryStock={summaryStock}
       thisWeekEvents={thisWeekEvents}
       priceScaleMode={priceScaleMode}

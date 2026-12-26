@@ -1,7 +1,13 @@
 import { createDataClient } from '../../../common-screener-components/src/data/createDataClient.js';
 
+const SUPPORTED_SCHEMA_VERSIONS = new Set([3, 4]);
+
+function hasSupportedSchema(payload) {
+  return Boolean(payload) && SUPPORTED_SCHEMA_VERSIONS.has(payload.schemaVersion);
+}
+
 export function validateSummary(payload) {
-  if (!payload || payload.schemaVersion !== 3) {
+  if (!hasSupportedSchema(payload)) {
     throw new Error('Unsupported summary.json schema version');
   }
   if (
@@ -16,7 +22,7 @@ export function validateSummary(payload) {
 }
 
 export function validateBreakouts(payload) {
-  if (!payload || payload.schemaVersion !== 3) {
+  if (!hasSupportedSchema(payload)) {
     throw new Error('Unsupported breakouts.json schema version');
   }
   if (!Array.isArray(payload.breakouts)) {
@@ -26,7 +32,7 @@ export function validateBreakouts(payload) {
 }
 
 export function validateDetail(payload) {
-  if (!payload || payload.schemaVersion !== 3) {
+  if (!hasSupportedSchema(payload)) {
     throw new Error('Unsupported detail schema version');
   }
   if (!payload.entity || typeof payload.entity !== 'object') {
@@ -57,6 +63,24 @@ export function validateDetail(payload) {
   return payload;
 }
 
+export function validateDaily(payload) {
+  if (!hasSupportedSchema(payload)) {
+    throw new Error('Unsupported daily schema version');
+  }
+  const daily = payload.daily;
+  const dailyColumns = Array.isArray(daily?.columns) ? daily.columns : [];
+  const requiredColumns = ['date', 'open', 'high', 'low', 'close'];
+  if (
+    !daily
+    || !Array.isArray(daily.columns)
+    || !Array.isArray(daily.rows)
+    || !requiredColumns.every((column) => dailyColumns.includes(column))
+  ) {
+    throw new Error('Daily file is missing daily columns/rows');
+  }
+  return payload;
+}
+
 export function createLtbDataClient(baseUrl, options = {}) {
   const client = createDataClient({
     baseUrl,
@@ -68,6 +92,7 @@ export function createLtbDataClient(baseUrl, options = {}) {
     },
   });
   const detailCache = new Map();
+  const dailyCache = new Map();
 
   async function loadDetail(detailFile, requestOptions = {}) {
     if (!detailFile) {
@@ -85,6 +110,22 @@ export function createLtbDataClient(baseUrl, options = {}) {
     return data;
   }
 
+  async function loadDaily(dailyFile, requestOptions = {}) {
+    if (!dailyFile) {
+      throw new Error('A dailyFile path is required');
+    }
+    if (dailyCache.has(dailyFile)) {
+      return dailyCache.get(dailyFile);
+    }
+    const data = await client.loadJson(dailyFile, {
+      signal: requestOptions.signal,
+      cache: false,
+      validate: validateDaily,
+    });
+    dailyCache.set(dailyFile, data);
+    return data;
+  }
+
   return {
     baseUrl,
     loadSummary(requestOptions = {}) {
@@ -94,11 +135,16 @@ export function createLtbDataClient(baseUrl, options = {}) {
       return client.loadBreakouts(requestOptions);
     },
     loadDetail,
+    loadDaily,
     peekDetail(detailFile) {
       return detailFile ? detailCache.get(detailFile) || null : null;
     },
+    peekDaily(dailyFile) {
+      return dailyFile ? dailyCache.get(dailyFile) || null : null;
+    },
     clearDetailCache() {
       detailCache.clear();
+      dailyCache.clear();
     },
   };
 }

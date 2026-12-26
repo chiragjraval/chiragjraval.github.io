@@ -224,75 +224,75 @@ Enhance the YFinance-backed Long-Term Breakout Screener while preserving the exi
 
 ### 10.1 Data loading
 
-- [ ] Add a daily detail parser for `daily/stocks/<id>.json`.
-- [ ] Extend `detailData.js` with `parseDaily`.
-- [ ] Use `dailyFile` from the stock summary/detail.
-- [ ] Keep weekly data as the source for weekly breakout markers and trade status.
-- [ ] Synchronize the chart active date across daily and weekly panes.
-- [ ] Use the nearest daily row for tooltips while displaying weekly trade markers.
+- [x] Add a daily detail parser for `daily/stocks/<id>.json`.
+- [x] Extend `detailData.js` with `parseDaily`.
+- [x] Use `dailyFile` from the stock summary/detail.
+- [x] Keep weekly data as the source for weekly breakout markers and trade status.
+- [x] Synchronize the chart active date across daily and weekly panes.
+- [x] Use the nearest daily row for tooltips while displaying weekly trade markers.
 
 ### 10.2 Duration control
 
-- [ ] Add a Daily/Weekly segmented control at the stock detail chart header or shared filter area.
-- [ ] Persist selection in `localStorage`.
-- [ ] Default to weekly.
-- [ ] Regenerate chart ticks and bar/candle widths for daily or weekly mode.
-- [ ] Preserve zoom and crosshair behavior across duration changes.
-- [ ] For daily mode, calculate visible range from daily rows.
-- [ ] For weekly mode, preserve existing weekly behavior.
+- [x] Add a Daily/Weekly segmented control at the stock detail chart header or shared filter area.
+- [x] Persist selection in `localStorage`.
+- [x] Default to weekly.
+- [x] Regenerate chart ticks and bar/candle widths for daily or weekly mode.
+- [x] Preserve zoom and crosshair behavior across duration changes.
+- [x] For daily mode, calculate visible range from daily rows.
+- [x] For weekly mode, preserve existing weekly behavior.
 
 ### 10.3 Chart style control
 
-- [ ] Add three style options:
+- [x] Add three style options:
   - Simple candles
   - Volume candles
   - Close line
-- [ ] Persist selection in `localStorage`.
-- [ ] Default to volume candles.
-- [ ] Implement OHLC candle primitives in the common chart package or a stock-specific SVG implementation.
-- [ ] For simple candles, render standard OHLC candles with fixed body width and wicks.
-- [ ] For volume candles, render the same OHLC candle structure as simple candles, but scale each candle-body thickness monotonically with that candle's volume.
-- [ ] Define the volume width range from visible candles or the full series consistently, with minimum and maximum body widths to avoid unreadable bars.
-- [ ] Keep candle bodies and wicks aligned to the OHLC price scale.
-- [ ] Do not add a separate volume pane for volume candles because thickness is the volume encoding.
-- [ ] For close line, preserve the current close line chart behavior.
+- [x] Persist selection in `localStorage`.
+- [x] Default to volume candles.
+- [x] Implement OHLC candle primitives in the common chart package or a stock-specific SVG implementation.
+- [x] For simple candles, render standard OHLC candles with fixed body width and wicks.
+- [x] For volume candles, render the same OHLC candle structure as simple candles, but scale each candle-body thickness monotonically with that candle's volume.
+- [x] Define the volume width range from visible candles or the full series consistently, with minimum and maximum body widths to avoid unreadable bars.
+- [x] Keep candle bodies and wicks aligned to the OHLC price scale.
+- [x] Do not add a separate volume pane for volume candles because thickness is the volume encoding.
+- [x] For close line, preserve the current close line chart behavior.
 
 ### 10.4 Indicator visibility
 
-- [ ] Add toggles or checkboxes for Supertrend.
-- [ ] Add individual or combined toggles for 50 EMA high, close, and low.
-- [ ] Hide/show only the relevant chart series; do not remove underlying indicator values.
-- [ ] Persist visibility selections locally.
-- [ ] Update the chart legend dynamically to show only visible series.
-- [ ] Ensure no indicator toggle changes trade or breakout calculations.
+- [x] Add toggles or checkboxes for Supertrend.
+- [x] Add individual or combined toggles for 50 EMA high, close, and low.
+- [x] Hide/show only the relevant chart series; do not remove underlying indicator values.
+- [x] Persist visibility selections locally.
+- [x] Update the chart legend dynamically to show only visible series.
+- [x] Ensure no indicator toggle changes trade or breakout calculations.
 
 ### 10.5 Required indicator colors
 
-- [ ] Render Supertrend bullish/green lines in green.
-- [ ] Render Supertrend bearish/red lines in red.
-- [ ] Render 50 EMA high in orange.
-- [ ] Render 50 EMA close in blue.
-- [ ] Render 50 EMA low in green.
-- [ ] Use existing theme tokens where possible and centralize chart colors.
-- [ ] Ensure legends use exactly the same colors as chart lines.
+- [x] Render Supertrend bullish/green lines in green.
+- [x] Render Supertrend bearish/red lines in red.
+- [x] Render 50 EMA high in orange.
+- [x] Render 50 EMA close in blue.
+- [x] Render 50 EMA low in green.
+- [x] Use existing theme tokens where possible and centralize chart colors.
+- [x] Ensure legends use exactly the same colors as chart lines.
 
 ### 10.6 Chart tooltip
 
-- [ ] Add open/high/low/close/volume values for selected daily or weekly candle.
-- [ ] Add visible Supertrend value and trend direction.
-- [ ] Add visible HLC EMA values.
-- [ ] Preserve existing peak, breakout, trade, momentum, and fundamentals tooltip sections.
-- [ ] Handle missing warm-up values clearly as `—`, not `0`.
+- [x] Add open/high/low/close/volume values for selected daily or weekly candle.
+- [x] Add visible Supertrend value and trend direction.
+- [x] Add visible HLC EMA values.
+- [x] Preserve existing peak, breakout, trade, momentum, and fundamentals tooltip sections.
+- [x] Handle missing warm-up values clearly as `—`, not `0`.
 
 **Phase 4 exit criteria**
 
-- [ ] Daily/weekly duration switching works without stale chart state.
-- [ ] All three chart styles render valid data.
-- [ ] Indicator toggles persist and update the chart/legend.
-- [ ] Required colors are applied consistently.
-- [ ] Existing chart interactions remain functional.
-- [ ] Commit and push the Phase 4 changes.
-- [ ] Mark completed Phase 4 checklist items and update the Progress Log.
+- [x] Daily/weekly duration switching works without stale chart state.
+- [x] All three chart styles render valid data.
+- [x] Indicator toggles persist and update the chart/legend.
+- [x] Required colors are applied consistently.
+- [x] Existing chart interactions remain functional.
+- [x] Commit and push the Phase 4 changes.
+- [x] Mark completed Phase 4 checklist items and update the Progress Log.
 
 ## 10. Phase 5 - UI integration and responsive behavior
 
@@ -530,3 +530,4 @@ This is the final enhancement phase. Do not start it until Phases 0-8 are comple
 | 2026-12-26 | 1 | Added Wilder ATR (10) + Supertrend (3.0) and HLC 50-EMAs to analytics, weekly/daily stock JSON contracts, validation, and parity allowlists | Python 74 passed; fixture boundary and generated JSON checks added |
 | 2026-12-26 | 2 | Switched peaks to weekly highs, breakouts to weekly close vs peak high (2% buffer + close-above-Supertrend gate, with EMA50 fallback for close-only indices), exits to first weekly close below weekly Supertrend, added indicator metadata, and bumped schemaVersion to 4 | Python 77 passed; high/close breakout and Supertrend entry/exit tests added; fixture contract revalidated |
 | 2026-12-26 | 3 | Verified dataset/pipeline integration for schema-v4 weekly/daily columns, indicator metadata, stale/retry/merge/cleanup paths, parity and validation; rebuilt and validated the fixture test dataset (no local production output present; no Java/Screener changes) | Python 77 passed; generated fixture dataset validates as schema 4 with 14 weekly and 11 daily columns plus indicator metadata |
+| 2026-12-26 | 4 | Added schema-4 daily loading, daily/weekly duration and chart style controls, Supertrend/HLC EMA toggles with persisted defaults, SVG OHLC/volume candles, required indicator colors, dynamic legend, and daily/weekly tooltip indicators while preserving weekly markers/trades | LTB frontend 34 passed; shared frontend 30 passed; production build succeeded; schema-4 fixture parsed with 140 daily rows and all indicator fields |
