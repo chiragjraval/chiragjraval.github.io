@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1722",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "KTKBANK",
     "companyName": "Karnataka Bank",
     "screenerCompanyLink": "https://www.screener.in/company/KTKBANK/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10300.0,
+    "peRatio": 6.63,
+    "description": "Karnataka Bank is engaged in providing a wide range of banking & financial services involving retail, corporate banking and para-banking activities in addition to treasury and foreign exchange business. [1]",
     "dataQualityWarnings": [
-      "Yahoo split 1.1:1 on 2020-03-17 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.1:1 on 2020-03-17 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for KTKBANK.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

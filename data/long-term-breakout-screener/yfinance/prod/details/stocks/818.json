@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:818",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "GRANDOAK",
     "companyName": "Grand Oak Canyon",
     "screenerCompanyLink": "https://www.screener.in/company/GRANDOAK/consolidated/",
-    "marketCap": 3732.0,
-    "peRatio": 17773.0,
-    "description": "Incorporated in 1985, Pacheli Industrial Finance Ltd is engaged in financing business and investment activities [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 818: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

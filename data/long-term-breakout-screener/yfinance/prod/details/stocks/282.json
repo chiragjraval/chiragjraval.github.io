@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:282",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": 2884.0,
     "peRatio": 4.58,
     "description": "Ashoka Buildcon Ltd is engaged in the business of construction and infrastructure facilities on EPC and BOT basis. It is also involved in the sale of RMC (ready mix and making switchgear concrete). [1]",
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for ASHOKA.NS; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

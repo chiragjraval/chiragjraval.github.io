@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3423",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": 10084.0,
     "peRatio": 19.4,
     "description": "Time Technoplast is a multinational conglomerate involved in the manufacturing of technology and innovation driven polymer & composite products.(Source : 202003-01 Annual Report Page No:74)",
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for TIMETECHNO.NS; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

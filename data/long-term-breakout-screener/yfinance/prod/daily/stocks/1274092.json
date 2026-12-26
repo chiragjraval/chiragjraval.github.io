@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274092",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "AUBANK",
     "companyName": "AU Small Finance",
     "screenerCompanyLink": "https://www.screener.in/company/AUBANK/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 77566.0,
+    "peRatio": 24.6,
+    "description": "AU Small Finance Bank Limited is engaged in providing a range of banking and financial services including retail banking, wholesale banking, treasury operations and other services. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for AUBANK.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

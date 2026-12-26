@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1467",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "INDOKEM",
     "companyName": "Indokem",
     "screenerCompanyLink": "https://www.screener.in/company/INDOKEM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1257.0,
+    "peRatio": 556.0,
+    "description": "Incorporated in 1946, Indokem Ltd manufactures and deals in dyes, sizing chemicals auxiliaries and electrical capacitors [1]",
     "dataQualityWarnings": [
-      "Dropped 2 malformed or conflicting daily row(s)."
+      "Dropped 2 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for INDOKEM.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

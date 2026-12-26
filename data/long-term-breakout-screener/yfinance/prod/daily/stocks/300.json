@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:300",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "526433",
     "companyName": "ASM Technologies",
     "screenerCompanyLink": "https://www.screener.in/company/526433/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10777.0,
+    "peRatio": 127.0,
+    "description": "ASM Technologies is engaged in the business of providing consulting and Product development services in the areas of Engineering Services and Product R&D. [1]",
     "dataQualityWarnings": [
-      "Dropped 4 malformed or conflicting daily row(s)."
+      "Dropped 4 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ASMTEC.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

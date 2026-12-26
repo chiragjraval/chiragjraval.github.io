@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1273637",
     "type": "stock",
@@ -12,7 +12,9 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "Yahoo split 2:1 on 2004-07-08 matched multiple price boundaries; left unchanged."
+      "Yahoo split 2:1 on 2004-07-08 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for PRICOLLTD.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273637: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

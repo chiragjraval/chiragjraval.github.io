@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:661",
     "type": "stock",
@@ -13,7 +13,9 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 41 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for CIPLA.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 661: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -22513,7 +22515,7 @@
       "boundaryDate": "2004-05-12",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.8842692157431005,
-      "observedAdjCloseRatio": 4.88426843709757,
+      "observedAdjCloseRatio": 4.884268015526829,
       "symbol": "CIPLA.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2141,

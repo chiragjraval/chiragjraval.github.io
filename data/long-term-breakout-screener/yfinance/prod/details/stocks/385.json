@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:385",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "BALMLAWRIE",
     "companyName": "Balmer Lawrie",
     "screenerCompanyLink": "https://www.screener.in/company/BALMLAWRIE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2753.0,
+    "peRatio": 9.12,
+    "description": "Balmer Lawrie & Company Ltd is engaged in the business of Industrial Packaging, Greases & Lubricants, Leather Chemicals, Logistic Services and Infrastructure, Refinery & Oil Field and Travel & Vacation Services in India. [1] It is a central public-sector undertaking under the administrative control of Ministry of Petroleum and Natural Gas, GoI, since 1972. [2]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for BALMLAWRIE.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

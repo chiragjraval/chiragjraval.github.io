@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1286314",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "SWARA",
     "companyName": "Swara Baby Produts",
     "screenerCompanyLink": "https://www.screener.in/company/SWARA/consolidated/",
-    "marketCap": 2937.0,
-    "peRatio": 29.0,
-    "description": "Swara Baby Products Limited is a specialized contract manufacturer of disposable consumer hygiene products, offering a diversified portfolio across baby care, adult incontinence, and feminine hygiene categories. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "NSE history quality issue: too_short."
+      "NSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286314: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

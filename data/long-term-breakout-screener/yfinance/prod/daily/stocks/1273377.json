@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1273377",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "BLS",
     "companyName": "BLS Internat.",
     "screenerCompanyLink": "https://www.screener.in/company/BLS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 11383.0,
+    "peRatio": 15.9,
+    "description": "BLS International Services Limited (BLS), a part of the four-decades-old BLS Group with a global presence and diversified range of services, and is the biggest global players in visa application outsourcing. [1]",
+    "dataQualityWarnings": [
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for BLS.NS; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

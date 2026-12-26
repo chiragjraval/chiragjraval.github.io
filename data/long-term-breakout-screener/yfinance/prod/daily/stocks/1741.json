@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1741",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": 17.6,
     "description": "KEC International is a global infrastructure EPC major. It has presence in the verticals of Power Transmission and Distribution, Railways, Civil, Urban Infrastructure, Solar, Oil & Gas Pipelines, and Cables. It is the flagship Company of the RPG Group. [1]",
     "dataQualityWarnings": [
-      "Dropped 2 malformed or conflicting daily row(s)."
+      "Dropped 2 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for KEC.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

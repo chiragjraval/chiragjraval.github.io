@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2894",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "ZSARACOM",
     "companyName": "Saraswati Commer",
     "screenerCompanyLink": "https://www.screener.in/company/ZSARACOM/consolidated/",
-    "marketCap": 1025.0,
-    "peRatio": 8.19,
-    "description": "Incorporated in 1983, Saraswati Commercial (India) Ltd deals in shares and securities & lending [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 2894: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274175",
     "type": "stock",
@@ -13,7 +13,8 @@
     "description": "Beta Drugs Ltd is engaged in manufacturing of a wide range of oncology (anti-cancer) drugs in India. It has operations in the domestic and export markets. [1]",
     "dataQualityWarnings": [
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Yahoo split 1.05:1 on 2025-03-26 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.05:1 on 2025-03-26 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for BETA.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

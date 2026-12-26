@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:575",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "CAMLINFINE",
     "companyName": "Camlin Fine",
     "screenerCompanyLink": "https://www.screener.in/company/CAMLINFINE/consolidated/",
-    "marketCap": null,
+    "marketCap": 1670.0,
     "peRatio": null,
-    "description": null,
+    "description": "Camlin Fine Sciences is engaged in the Business of Speciality Chemicals.",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for CAMLINFINE.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -53848,7 +53849,7 @@
       "boundaryDate": "2002-09-26",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.8448979867406161,
-      "observedAdjCloseRatio": 1.8448982877797628,
+      "observedAdjCloseRatio": 1.8448978784270074,
       "symbol": "CAMLINFINE.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 713,

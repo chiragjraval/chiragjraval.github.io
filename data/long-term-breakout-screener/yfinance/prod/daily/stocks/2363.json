@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2363",
     "type": "stock",
@@ -13,7 +13,8 @@
     "description": "Orissa Minerals Development Company Limited was incorporated in 1918. It operates various Iron Ore and Manganese Ore in various districts through leases. [1]",
     "dataQualityWarnings": [
       "Dropped 2 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for ORISSAMINE.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1537",
     "type": "stock",
@@ -8,12 +8,14 @@
     "companyCode": "IOLCP",
     "companyName": "IOL Chemicals",
     "screenerCompanyLink": "https://www.screener.in/company/IOLCP/",
-    "marketCap": 4551.0,
-    "peRatio": 21.5,
-    "description": "IOL Chemicals & Pharmaceuticals Ltd is a leading pharmaceutical (APIs) company and is a significant player in the specialty chemicals space. It serves the domestic and export market. [1] It is the largest player of Ibuprofen (pain killer) globally with a world market share of 35%. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 malformed or conflicting daily row(s)."
+      "NSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for IOLCP.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1537: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

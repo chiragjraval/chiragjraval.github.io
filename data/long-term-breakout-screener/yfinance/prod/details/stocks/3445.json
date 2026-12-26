@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3445",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "TORNTPHARM",
     "companyName": "Torrent Pharma.",
     "screenerCompanyLink": "https://www.screener.in/company/TORNTPHARM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 194558.0,
+    "peRatio": 89.6,
+    "description": "Torrent Pharmaceuticals Ltd is one of the leading Indian Pharmaceutical Company engaged in research, development, manufacturing and marketing of generic pharmaceutical formulations. [1] It is the flagship company of Torrent Group which also has presence in power and city gas distribution businesses. [2]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for TORNTPHARM.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

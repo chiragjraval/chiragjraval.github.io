@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2726",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "RELIANCE",
     "companyName": "Reliance Industries",
     "screenerCompanyLink": "https://www.screener.in/company/RELIANCE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1662878.0,
+    "peRatio": 20.2,
+    "description": "Reliance was founded by Dhirubhai Ambani and is now promoted and managed by his elder son, Mukesh Dhirubhai Ambani. Ambani's family has about 50% shareholding in the conglomerate.",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for RELIANCE.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -62216,7 +62217,7 @@
       "boundaryDate": "1997-11-05",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9389543594533611,
-      "observedAdjCloseRatio": 1.9389537287778518,
+      "observedAdjCloseRatio": 1.9389539438612875,
       "symbol": "RELIANCE.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 482,

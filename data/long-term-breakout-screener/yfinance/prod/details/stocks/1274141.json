@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274141",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "DCAL",
     "companyName": "Dishman Carbogen",
     "screenerCompanyLink": "https://www.screener.in/company/DCAL/consolidated/",
-    "marketCap": 1639.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Dishman Carbogen Amcis Ltd is engaged in Contract Research and Manufacturing Services (CRAMS) and manufacture and supply of marketable molecules such as specialty chemicals, vitamins & chemicals and disinfectants with presence in Switzerland, UK, Europe, China and other countries. [1]",
-    "dataQualityWarnings": []
+    "description": null,
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for DCAL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274141: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

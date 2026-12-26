@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2014",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "MARICO",
     "companyName": "Marico",
     "screenerCompanyLink": "https://www.screener.in/company/MARICO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 123528.0,
+    "peRatio": 61.2,
+    "description": "Marico Limited is one of India's leading consumer goods companies, operating across beauty, personal care, wellness and foods in India and select international markets. Portfolio includes Parachute, Saffola, Hair & Care, Nihar, Livon, Set Wet, Beardo, Just Herbs, True Elements, Plix, Cosmix and 4700BC; products reach 1 out of 3 Indians. [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for MARICO.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

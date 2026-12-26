@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3740",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "WELSPUNLIV",
     "companyName": "Welspun Living",
     "screenerCompanyLink": "https://www.screener.in/company/WELSPUNLIV/consolidated/",
-    "marketCap": 25215.0,
-    "peRatio": 57.4,
-    "description": "Welspun Living Limited, part of the US$ 2.7 billion Welspun Group, is one of the largest home textile manufacturers in the world. The Company offers a wide spectrum of Home & Technical textile products and Flooring solutions.  The Company has established itself as a thought leader within the home textile industry over the years and continue to focus on the enablers viz. Innovation, Branding and Sustainability to consolidate its leadership position. [1] It manufactures a wide range of home textile products ranging from towels, bath robes to sheets, tob and basic& fashion bedding. It also entered into the business of carpets flooring solutions recently. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "NSE: Dropped 1 malformed or conflicting daily row(s)."
+      "NSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for WELSPUNLIV.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3740: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

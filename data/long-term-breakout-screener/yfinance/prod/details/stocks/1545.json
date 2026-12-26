@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1545",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "ISGEC",
     "companyName": "ISGEC Heavy",
     "screenerCompanyLink": "https://www.screener.in/company/ISGEC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7228.0,
+    "peRatio": 30.0,
+    "description": "ISGEC Heavy Engineering Ltd is a diversified heavy engineering company engaged in manufacturing and project business with an extensive global presence. It manufactures process plant equipment, presses, Iron & Steel castings & Boiler pressure parts. It also undertakes turnkey projects for setting-up boilers, power plants, sugar plants, distilleries, factories and others. It also has strengths in the business of construction. [1] It is also engaged in the business of manufacture of sugar and its by-products through a subsidiary. [2]",
     "dataQualityWarnings": [
-      "Dropped 2 malformed or conflicting daily row(s)."
+      "Dropped 2 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ISGEC.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

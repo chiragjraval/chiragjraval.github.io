@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:89",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "BBOX",
     "companyName": "Black Box",
     "screenerCompanyLink": "https://www.screener.in/company/BBOX/consolidated/",
-    "marketCap": 18149.0,
-    "peRatio": 60.2,
-    "description": "AGC Networks Ltd. (AGC), incorporated in 1986 by Tata Telecom Pvt. Ltd. to manufacture telecommunication equipment. It is currently held by Essar Telecom Ltd. Over the years, AGC evolved into an information and communication (ICT) solutions provider and integrator with a differentiated vertical approach in business communication systems, applications and services mainly within India.The company is present at multiple geographies such as Middle East, Africa, North America, Australia, New Zealand, Singapore, Philippines and UK servicing over 8000+ customers. [1] [2]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for BBOX.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 89: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

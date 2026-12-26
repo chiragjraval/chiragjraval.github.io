@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1919",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "LTFOODS",
     "companyName": "L T Foods",
     "screenerCompanyLink": "https://www.screener.in/company/LTFOODS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 14246.0,
+    "peRatio": 21.7,
+    "description": "LT Foods Ltd. is a leading Indian-origin global FMCG company in the food and consumer goods space. It is a leading player globally in the specialty Rice and rice-based foods business for over the last 70 years. [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 malformed or conflicting daily row(s)."
+      "NSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for LTFOODS.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

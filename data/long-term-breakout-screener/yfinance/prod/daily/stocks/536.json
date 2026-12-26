@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:536",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "BORORENEW",
     "companyName": "Borosil Renew.",
     "screenerCompanyLink": "https://www.screener.in/company/BORORENEW/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5168.0,
+    "peRatio": 12.8,
+    "description": "Borosil Renewables is engaged in manufacturing extra clear patterned glass and Low Iron Solar Glass for application in Photovoltaic panels, Flat plate collectors and Greenhouses. (Source: 202003-01 Annual Report Page No:188)",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for BORORENEW.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

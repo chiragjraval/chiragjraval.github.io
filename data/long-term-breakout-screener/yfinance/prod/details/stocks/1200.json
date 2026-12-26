@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1200",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "GRAUWEIL",
     "companyName": "Grauer & Weil",
     "screenerCompanyLink": "https://www.screener.in/company/GRAUWEIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3260.0,
+    "peRatio": 21.0,
+    "description": "Incorporated in 1957, Grauer & Weil (India) Ltd manufactures and sells Surface Finishings besides being in Engineering and Mall business [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
       "Ignored invalid Yahoo adjusted close on 2002-01-04.",
@@ -196,7 +196,8 @@
       "Ignored invalid Yahoo adjusted close on 2002-09-13.",
       "Ignored invalid Yahoo adjusted close on 2002-09-16.",
       "Ignored invalid Yahoo adjusted close on 2002-09-17.",
-      "Ignored invalid Yahoo adjusted close on 2002-09-18."
+      "Ignored invalid Yahoo adjusted close on 2002-09-18.",
+      "Screener weekly closes did not confirm a stable price-scale change for GRAUWEIL.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

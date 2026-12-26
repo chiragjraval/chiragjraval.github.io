@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:455",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": 24.5,
     "description": "Established in 1946, Bharat Bijlee is a leading electrical engineering company in India engaged in manufacturing of transformers, electric motors, elevator systems, drives and automation. It also provides turnkey solutions for EHV switchyards, HV and MV substations, Electrical Balance of Plant, etc. [1]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for BBL.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

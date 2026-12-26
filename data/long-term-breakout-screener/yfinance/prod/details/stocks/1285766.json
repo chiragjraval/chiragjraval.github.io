@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1285766",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "UTLSOLAR",
     "companyName": "Fujiyama Power",
     "screenerCompanyLink": "https://www.screener.in/company/UTLSOLAR/",
-    "marketCap": 8694.0,
-    "peRatio": 17.8,
-    "description": "Founded in 2017, Fujiyama Power Systems Limited manufactures products and provides solutions in the rooftop solar industry, including on-grid, off-grid, and hybrid solar systems. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1285766: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

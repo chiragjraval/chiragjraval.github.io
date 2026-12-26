@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2834",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "SAGCEM",
     "companyName": "Sagar Cements",
     "screenerCompanyLink": "https://www.screener.in/company/SAGCEM/consolidated/",
-    "marketCap": null,
+    "marketCap": 1730.0,
     "peRatio": null,
-    "description": null,
+    "description": "Sagar Cements is engaged in the business of manufacture and sale of cement.",
     "dataQualityWarnings": [
       "Dropped 2 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for SAGCEM.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

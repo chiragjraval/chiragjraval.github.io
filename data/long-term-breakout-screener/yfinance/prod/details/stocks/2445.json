@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2445",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": 16002.0,
     "peRatio": 43.5,
     "description": "Pearl Global Industries Ltd. incorporated in 1987. [1] Pearl Global Industries Limited (PGIL) is a garment exporter, manufacturing from multiple sourcing regions within India and countries within South Asia. The product range includes knits, woven, and bottoms across men, women, and kids' wear segments. [2]",
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for PGIL.NS; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

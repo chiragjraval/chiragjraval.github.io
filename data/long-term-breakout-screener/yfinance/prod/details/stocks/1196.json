@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1196",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "GRANULES",
     "companyName": "Granules India",
     "screenerCompanyLink": "https://www.screener.in/company/GRANULES/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 23039.0,
+    "peRatio": 32.8,
+    "description": "Granules India Ltd and its subsidiaries are primarily involved in the manufacturing and selling of Active Pharma Ingredients (APIs), Pharmaceutical Formulation Intermediates (PFIs) and Finished Dosages. [1]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for GRANULES.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

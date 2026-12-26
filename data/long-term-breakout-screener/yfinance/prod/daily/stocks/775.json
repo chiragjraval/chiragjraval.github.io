@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:775",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "DCW",
     "companyName": "DCW",
     "screenerCompanyLink": "https://www.screener.in/company/DCW/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1344.0,
+    "peRatio": 19.8,
+    "description": "DCW Ltd is engaged in manufacture and sale of a diverse range of products with a focus on commodity chemicals, specialty chemicals and intermediate products. [1] It was started as Dhrangadhra Chemical Works in 1939 when it took over the India's first Soda Ash facility at Dhrangadhra which was established in 1925. [2]",
     "dataQualityWarnings": [
       "BSE history quality issue: too_short.",
-      "Yahoo split 5:1 on 2005-09-20 matched multiple price boundaries; left unchanged."
+      "Yahoo split 5:1 on 2005-09-20 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for DCW.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

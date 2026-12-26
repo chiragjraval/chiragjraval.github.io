@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2089",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "MINDACORP",
     "companyName": "Minda Corp",
     "screenerCompanyLink": "https://www.screener.in/company/MINDACORP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 20131.0,
+    "peRatio": 43.6,
+    "description": "Minda Corporation Ltd is one of the leading automotive component manufacturing companies in India with a pan-India presence and international footprint. It is the flagship company of Spark Minda, which was part of the erstwhile Minda Group. [1] The company was formed after a split between the businesses of the Minda brothers in 2012. Presently, NK Minda owns and operates Minda Industries Ltd and Ashok Minda is the owner of Minda Corporation Ltd. [2] Both the companies are listed on the exchanges.",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for MINDACORP.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

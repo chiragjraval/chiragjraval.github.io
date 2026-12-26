@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1354",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "501945",
     "companyName": "Dhenu Buildcon",
     "screenerCompanyLink": "https://www.screener.in/company/501945/",
-    "marketCap": null,
+    "marketCap": 2065.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1909, Dhenu Buildcon Infra Ltd is in the business of providing investment services [1]",
     "dataQualityWarnings": [
       "Dropped 11 malformed or conflicting daily row(s).",
-      "Yahoo split 10:1 on 2012-10-25 matched multiple price boundaries; left unchanged."
+      "Yahoo split 10:1 on 2012-10-25 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for DHENUBUILD.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

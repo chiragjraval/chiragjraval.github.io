@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2484",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "SWANDEF",
     "companyName": "Swan Defence",
     "screenerCompanyLink": "https://www.screener.in/company/SWANDEF/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 13520.0,
+    "peRatio": 38.7,
+    "description": "Incorporated in 1997, Swan Defence and Heavy Industries Ltd is engaged in the construction of vessels, repairs, and refits of ships and rigs and heavy engineering [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for SWANDEF.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

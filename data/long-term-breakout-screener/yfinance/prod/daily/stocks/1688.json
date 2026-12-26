@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1688",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "ACCELYA",
     "companyName": "Accelya Solution",
     "screenerCompanyLink": "https://www.screener.in/company/ACCELYA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1423.0,
+    "peRatio": 14.2,
+    "description": "Accelya Kale Solutions Is a Software solutions provider to the global Airline and Travel Industry.",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ACCELYA.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

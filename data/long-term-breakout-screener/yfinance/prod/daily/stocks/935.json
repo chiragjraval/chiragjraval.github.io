@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:935",
     "type": "stock",
@@ -11,7 +11,10 @@
     "marketCap": null,
     "peRatio": null,
     "description": null,
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for ENGINERSIN.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 935: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -58670,7 +58673,7 @@
       "boundaryDate": "1999-11-04",
       "splitRatio": 3.0,
       "observedCloseRatio": 2.777432442764231,
-      "observedAdjCloseRatio": 2.777431838492239,
+      "observedAdjCloseRatio": 2.7774319633703213,
       "symbol": "ENGINERSIN.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 557,

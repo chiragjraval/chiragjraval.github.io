@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3402",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "TEXRAIL",
     "companyName": "Texmaco Rail",
     "screenerCompanyLink": "https://www.screener.in/company/TEXRAIL/consolidated/",
-    "marketCap": 4518.0,
-    "peRatio": 23.0,
-    "description": "Texmaco Rail & Engineering Ltd is an engineering infrastructure co. & part of the Adventz Group, The co. is involved in the business of manufacturing Rolling stock, hydro-mechanical equipment, steel castings & construction of Rail EPC, bridges, and other steel structures. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 4 malformed or conflicting daily row(s)."
+      "Dropped 4 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for TEXRAIL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3402: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

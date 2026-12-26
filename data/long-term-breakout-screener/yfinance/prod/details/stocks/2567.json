@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2567",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "PRIMESECU",
     "companyName": "Prime Securities",
     "screenerCompanyLink": "https://www.screener.in/company/PRIMESECU/consolidated/",
-    "marketCap": null,
+    "marketCap": 1023.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1982, Prime Securities Ltd is in the business of providing financial services including Non-Banking Finance Services, Insurance, and Capital Markets [1]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for PRIMESECU.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

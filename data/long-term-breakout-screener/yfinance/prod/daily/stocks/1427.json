@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1427",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "IMPAL",
     "companyName": "India Motor Part",
     "screenerCompanyLink": "https://www.screener.in/company/IMPAL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1299.0,
+    "peRatio": 13.0,
+    "description": "India Motor Parts & Accessories Ltd (IMPAL), incorporated in 1954 and part of the T.S. Santhanam/TSF Group, is an asset-light pan-India distributor of OEM-quality automotive replacement parts and accessories. It sources products from around 30 component manufacturers and distributes through 99 branches across 23 states and over 23,000 aftermarket dealers. [1] [2] [3]",
     "dataQualityWarnings": [
-      "Dropped 2 malformed or conflicting daily row(s)."
+      "Dropped 2 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for IMPAL.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1273341",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "THYROCARE",
     "companyName": "Thyrocare Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/THYROCARE/consolidated/",
-    "marketCap": 7654.0,
-    "peRatio": 43.7,
-    "description": "Thyrocare Technologies is engaged in the business of healthcare industry and is involved in providing quality diagnostic services at affordable costs to patients, laboratories and hospitals in India.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Yahoo split 3:1 on 2025-11-28 matched multiple price boundaries; left unchanged."
+      "Yahoo split 3:1 on 2025-11-28 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for THYROCARE.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273341: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

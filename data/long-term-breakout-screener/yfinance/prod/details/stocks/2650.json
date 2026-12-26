@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2650",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "RALLIS",
     "companyName": "Rallis India",
     "screenerCompanyLink": "https://www.screener.in/company/RALLIS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3483.0,
+    "peRatio": 17.0,
+    "description": "Rallis India, a Tata Group company Group Co., has a history of over 150 years. The company is into manufacturing of Agrochemicals and is present across the value chain of agriculture inputs - from seeds to organic plant growth nutrients. Rallis is also in the business of contract manufacturing for global corporations. [1]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for RALLIS.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

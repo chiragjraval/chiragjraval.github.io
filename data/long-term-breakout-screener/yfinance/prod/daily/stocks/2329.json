@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2329",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": null,
     "description": "Omaxe Limited is a real-estate developer operating across 31 cities in 8 states, mainly in North and Central India. It develops integrated townships, group housing, plotted projects, villas, commercial high streets, malls, offices and mixed-use/PPP projects; it has delivered 145.5 million sq. ft. since inception. [1]",
     "dataQualityWarnings": [
-      "Yahoo split 1.25641:1 on 2013-11-11 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.25641:1 on 2013-11-11 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for OMAXE.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

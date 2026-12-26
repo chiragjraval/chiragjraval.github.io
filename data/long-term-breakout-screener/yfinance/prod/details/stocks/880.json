@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:880",
     "type": "stock",
@@ -13,7 +13,9 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s)."
+      "BSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ECLERX.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 880: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -14677,7 +14679,7 @@
       "boundaryDate": "2008-01-21",
       "splitRatio": 1.3333333333333333,
       "observedCloseRatio": 1.2063492098092485,
-      "observedAdjCloseRatio": 1.2063492904355808,
+      "observedAdjCloseRatio": 1.2063492166756042,
       "symbol": "ECLERX.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 15,

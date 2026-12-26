@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:96",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "AHLUCONT",
     "companyName": "Ahluwalia Contr.",
     "screenerCompanyLink": "https://www.screener.in/company/AHLUCONT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3384.0,
+    "peRatio": 16.7,
+    "description": "Company is engaged in engineering and contract construction, delivering state of-the-art infrastructure and buildings projects for clients in India. Company has experiences in working on residential, commercial, institutional, corporate offices, power plants, hospitals, hotels, IT parks, Metro stations and depots, and automated car parking lots for Government as well as private clients. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for AHLUCONT.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

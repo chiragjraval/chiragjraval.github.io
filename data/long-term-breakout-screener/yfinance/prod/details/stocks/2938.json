@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2938",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "VIYASH",
     "companyName": "Viyash Scientific",
     "screenerCompanyLink": "https://www.screener.in/company/VIYASH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9853.0,
+    "peRatio": 40.7,
+    "description": "Sequent Scientific is India's leading animal health company, with presence in 5+ continents across 100 countries. Sequent Scientific Limited provides a wide-ranging portfolio of animal health products, including Finished Dose Formulations, APIs, as well as analytical services to the pharmaceutical and life sciences industries.",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for VIYASH.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

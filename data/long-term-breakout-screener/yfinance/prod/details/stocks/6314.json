@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:6314",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": 39.4,
     "description": "Hindustan Foods Limited is an India-based company, which is engaged in contract manufacturing of various FMCG products including food, home care, personal care, beverages etc. They also do manufacturing of leather shoes and accessories",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for HNDFDS.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

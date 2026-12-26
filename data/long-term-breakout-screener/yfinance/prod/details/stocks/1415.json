@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1415",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "INDSWFTLAB",
     "companyName": "Ind-Swift Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/INDSWFTLAB/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2682.0,
+    "peRatio": 29.2,
+    "description": "Incorporated in 1995, Ind-Swift Laboratories Ltd is a pharmaceutical company focused on finished dosage formulations (FDF). Co. manufactures tablets, capsules, ointments, injectables, liquids and dry syrups across therapies including gynaecology, paediatrics, cardiology, diabetology and dermatology. Operations span domestic formulations and international markets through own brands, contract manufacturing and out-licensing. [1]",
     "dataQualityWarnings": [
-      "Dropped 2 malformed or conflicting daily row(s)."
+      "Dropped 2 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for INDSWFTLAB.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

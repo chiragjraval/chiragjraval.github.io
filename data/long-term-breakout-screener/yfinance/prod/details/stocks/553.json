@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:553",
     "type": "stock",
@@ -13,7 +13,9 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 26 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for BRITANNIA.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 553: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -22975,7 +22977,7 @@
       "boundaryDate": "1999-09-22",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.388787870115747,
-      "observedAdjCloseRatio": 1.3887880864594977,
+      "observedAdjCloseRatio": 1.3887881782573173,
       "symbol": "BRITANNIA.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 945,

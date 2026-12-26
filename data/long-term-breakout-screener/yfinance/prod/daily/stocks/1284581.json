@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1284581",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1284581: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1424",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "IIFL",
     "companyName": "IIFL Finance",
     "screenerCompanyLink": "https://www.screener.in/company/IIFL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 20281.0,
+    "peRatio": 8.14,
+    "description": "IIFL Finance Ltd is a diversified NBFC in India engaged in the business of loans and mortgages along with its subsidiaries. It offers offering diversified loan products, including home, gold, MSME, microfinance, and capital market finance. [1]",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for IIFL.NS; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

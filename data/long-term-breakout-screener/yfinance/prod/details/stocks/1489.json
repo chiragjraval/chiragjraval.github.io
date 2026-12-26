@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1489",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "INFY",
     "companyName": "Infosys",
     "screenerCompanyLink": "https://www.screener.in/company/INFY/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 439747.0,
+    "peRatio": 13.9,
+    "description": "Infosys Ltd provides consulting, technology, outsourcing and next-generation digital services to enable clients to execute strategies for their digital transformation. [1] It is the 2nd largest Information Technology company in India behind TCS. [2]",
     "dataQualityWarnings": [
       "Dropped 40 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for INFY.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

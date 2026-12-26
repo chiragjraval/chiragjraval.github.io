@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:425",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "BENGALASM",
     "companyName": "Bengal & Assam",
     "screenerCompanyLink": "https://www.screener.in/company/BENGALASM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5729.0,
+    "peRatio": 8.55,
+    "description": "Bengal & Assam Company Limited is a Core Investment Company registered with the RBI. Its objective is to hold investments in its subsidiaries, other group companies, money market mutual funds etc., as prescribed by the RBI. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for BENGALASM.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1286025",
     "type": "stock",
@@ -11,7 +11,10 @@
     "marketCap": null,
     "peRatio": null,
     "description": null,
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 96 of 123 irregular observations); no inferred adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1286025: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

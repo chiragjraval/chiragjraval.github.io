@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1273372",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "UNITEDPOLY",
     "companyName": "United Polyfab",
     "screenerCompanyLink": "https://www.screener.in/company/UNITEDPOLY/",
-    "marketCap": 1454.0,
-    "peRatio": 47.0,
-    "description": "Incorporated in 2010, United Polyfab Gujarat Ltd is in the business of Fabrics Manufacturing and Spinning & Weaving of Yarn [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for UNITEDPOLY.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273372: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:56204",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "501261",
     "companyName": "Lords Mark Industries",
     "screenerCompanyLink": "https://www.screener.in/company/501261/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 2360.0,
+    "peRatio": 17.5,
+    "description": "Lord’s Mark Industries Ltd is the listed successor to Kratos Energy & Infrastructure Ltd after the 1998-incorporated operating company, erstwhile Lord’s Mark Industries Pvt Ltd, was absorbed through an NCLT-approved IBC reverse merger. It operates in diagnostics/MedTech, renewable-energy and LED projects, and legacy paper products. [1]",
+    "dataQualityWarnings": [
+      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 97 of 155 irregular observations); no inferred adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

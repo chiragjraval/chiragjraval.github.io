@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1744",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "KEI",
     "companyName": "KEI Industries",
     "screenerCompanyLink": "https://www.screener.in/company/KEI/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 33690.0,
+    "peRatio": 31.9,
+    "description": "Incorporated in 1968, KEI Industries Ltd manufactures wires and cables (W&C) like EHV cables, HT cables, LT cables, and sells them in India and overseas [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for KEI.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3473",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "TRIDENT",
     "companyName": "Trident",
     "screenerCompanyLink": "https://www.screener.in/company/TRIDENT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 12465.0,
+    "peRatio": 26.0,
+    "description": "Incorporated in 1990, Trident Ltd manufactures, trades, and sells Yarn, Terry Towels & Bed sheets, and Paper & Chemicals [1]",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for TRIDENT.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

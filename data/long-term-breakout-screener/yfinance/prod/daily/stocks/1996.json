@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1996",
     "type": "stock",
@@ -13,7 +13,8 @@
     "description": "Mangalore Refinery & Petrochemicals Limited (MRPL) was set up as a joint venture (JV) between the AV Birla Group and Hindustan Petroleum Corporation Limited (HPCL). It is now a subsidiary of Oil & Natural Gas Corporation(ONGC). The company is mainly engaged in the business of refining crude oil, petrochemical business, trading of aviation fuels and distribution of petroleum products through retail outlets and transport terminals. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 28 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for MRPL.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

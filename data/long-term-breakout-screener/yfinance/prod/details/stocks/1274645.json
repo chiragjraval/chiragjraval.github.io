@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274645",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "EMBASSY",
     "companyName": "Embassy Off.REIT",
     "screenerCompanyLink": "https://www.screener.in/company/EMBASSY/consolidated/",
-    "marketCap": 40446.0,
-    "peRatio": 47.9,
-    "description": "Embassy Office Parks REIT owns, operates and invests in rent or income generating real estate and related assets in India. [1] It is India's first publicly listed REIT and is Asia's largest official REIT by area. [2] It is a Real Estate Investment Trust (REIT) that owns, operates or finances income producing real estate. It gives all investors access to the benefits of real estate investment with the advantage of investing in publicly traded units. As per Indian regulations, it is compulsory for the REIT to distribute at least 90% of its cash flows to the unitholders of the trust. [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274645: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

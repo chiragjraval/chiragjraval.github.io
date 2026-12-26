@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1928",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "UEL",
     "companyName": "Ujaas Energy",
     "screenerCompanyLink": "https://www.screener.in/company/UEL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1797.0,
+    "peRatio": 273.0,
+    "description": "Incorporated in 1999, Ujaas Energy Ltd is engaged in generation of solar power and manufacturing, sales and services of solar power plants/projects and manufacturing and sales of Electric Vehicle",
     "dataQualityWarnings": [
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Yahoo split 1.25:1 on 2024-09-20 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.25:1 on 2024-09-20 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for UEL.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

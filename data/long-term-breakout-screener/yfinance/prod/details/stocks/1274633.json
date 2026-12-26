@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274633",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "ANUP",
     "companyName": "The Anup Enginee",
     "screenerCompanyLink": "https://www.screener.in/company/ANUP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3316.0,
+    "peRatio": 54.9,
+    "description": "The Anup Engineering Limited demerged from its holding company Arvind Limited in 2018. [1] . It manufactures Heat Exchangers, Reactors, Pressure Vessels, Columns & Towers, Industrial Centrifuges and Formed Components. [2] The company's products are used in wide range of process industries including Oil & Gas, Petrochemicals, LNG, Fertilizers, Chemicals, Pharmaceuticals, Power, Water, Paper & Pulp and Aerospace. [2] [3]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ANUP.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

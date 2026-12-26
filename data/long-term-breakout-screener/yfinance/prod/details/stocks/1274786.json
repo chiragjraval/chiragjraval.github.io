@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274786",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "CAMS",
     "companyName": "Cams Services",
     "screenerCompanyLink": "https://www.screener.in/company/CAMS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 17915.0,
+    "peRatio": 38.5,
+    "description": "The company is a mutual funds transfer agency. It provides investor services, distributor services and asset management companies (AMC) services.",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for CAMS.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

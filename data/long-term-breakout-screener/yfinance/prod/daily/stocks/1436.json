@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1436",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "IBULLSLTD",
     "companyName": "Indiabulls",
     "screenerCompanyLink": "https://www.screener.in/company/IBULLSLTD/consolidated/",
-    "marketCap": 6012.0,
-    "peRatio": 9.48,
-    "description": "Incorporated in 2007, Indiabulls Ltd is in the business of Real Estate and Financial Services [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1436: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

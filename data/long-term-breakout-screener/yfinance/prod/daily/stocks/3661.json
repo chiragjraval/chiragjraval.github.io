@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3661",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "VIMTALABS",
     "companyName": "Vimta Labs",
     "screenerCompanyLink": "https://www.screener.in/company/VIMTALABS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1960.0,
+    "peRatio": 24.1,
+    "description": "Incorporated in 1990, Vimta Labs Ltd is a contract research and testing services provider [1]",
     "dataQualityWarnings": [
-      "NSE: Dropped 7 malformed or conflicting daily row(s)."
+      "NSE: Dropped 7 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for VIMTALABS.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

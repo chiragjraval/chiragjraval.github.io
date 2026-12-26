@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3435",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "TITAGARH",
     "companyName": "Titagarh Rail",
     "screenerCompanyLink": "https://www.screener.in/company/TITAGARH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9589.0,
+    "peRatio": 43.5,
+    "description": "Titagarh Rail Systems Ltd (Formerly Titagarh Wagons Limited), incorporated in 1997, is mainly engaged in the manufacturing and selling of Freight Wagons, Passenger Coaches, Metro Trains, Train Electricals, Steel Castings, Specialised Equipments & Bridges, Ships, etc. The company caters to both domestic and export markets. [1]",
     "dataQualityWarnings": [
-      "NSE: Dropped 1 malformed or conflicting daily row(s)."
+      "NSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for TITAGARH.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -15396,7 +15397,7 @@
       "boundaryDate": "2007-02-13",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.99999979880289,
-      "observedAdjCloseRatio": 4.999999276360091,
+      "observedAdjCloseRatio": 4.999999195955722,
       "symbol": "TITAGARH.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 122,

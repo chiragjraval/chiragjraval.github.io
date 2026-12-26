@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:180",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": null,
     "description": "Apollo Pipes is engaged in manufacturing and trading of cPVC, uPVC, and HDPE pipes, PVC taps, fittings, water storage tank and solvent etc. It is among the top 10 leading piping solution providing Company in India. The products cater to an array of industrial applications such as Agriculture, Water Management, Construction,Infrastructure,and Telecom ducting segments.",
     "dataQualityWarnings": [
-      "Dropped 6 malformed or conflicting daily row(s)."
+      "Dropped 6 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for APOLLOPIPE.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

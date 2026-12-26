@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1225",
     "type": "stock",
@@ -13,7 +13,8 @@
     "description": "Gujarat Ambuja Exports is engaged in the manufacturing of Corn Starch Derivatives, Soya Derivatives, Feed Ingredients, Cotton Yarn, and Edible Oils. Since its incorporation in 1991, GAEL strives to serve the Food, Pharmaceutical, Feed, and many other industries with a long-term growth strategy in the Agro-Processing sector. (Source: Company Website)",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for GAEL.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

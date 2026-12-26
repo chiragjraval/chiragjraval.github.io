@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1286328",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "INCRDFIN",
     "companyName": "Incred Holdings",
     "screenerCompanyLink": "https://www.screener.in/company/INCRDFIN/consolidated/",
-    "marketCap": 10786.0,
-    "peRatio": 19.9,
-    "description": "InCred Holdings Limited is a financial services company engaged in merchant banking, debt syndication, debt advisory, corporate consultancy, fund-raising and investment management. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "NSE history quality issue: too_short."
+      "NSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286328: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

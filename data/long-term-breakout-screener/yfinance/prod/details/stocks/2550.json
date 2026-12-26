@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2550",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": null,
     "peRatio": null,
     "description": null,
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 2550: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -19726,7 +19728,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.81927720533779,
-      "observedAdjCloseRatio": 4.81927716209857,
+      "observedAdjCloseRatio": 4.819276625450276,
       "symbol": "PREMEXPLN.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 468,

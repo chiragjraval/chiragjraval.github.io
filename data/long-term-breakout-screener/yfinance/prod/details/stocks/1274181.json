@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274181",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "MASFIN",
     "companyName": "MAS FINANC SER",
     "screenerCompanyLink": "https://www.screener.in/company/MASFIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4537.0,
+    "peRatio": 10.8,
+    "description": "MAS Financial Services Limited is a non-deposit taking NBFC registered with the RBI. It is engaged in offering retail financing products for MSMEs, home loans, two-wheeler loans, used car loans and commercial vehicle loans. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for MASFIN.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

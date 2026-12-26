@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1273348",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "BAJAJHCARE",
     "companyName": "Bajaj Healthcare",
     "screenerCompanyLink": "https://www.screener.in/company/BAJAJHCARE/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1585.0,
+    "peRatio": 27.2,
+    "description": "Incorporated in 1993, Bajaj Healthcare Ltd manufactures a wide range of Active Pharmaceutical Ingredients and Formulations [1]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for BAJAJHCARE.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

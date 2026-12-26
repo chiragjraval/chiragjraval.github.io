@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1284522",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "NUVAMA",
     "companyName": "Nuvama Wealth",
     "screenerCompanyLink": "https://www.screener.in/company/NUVAMA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 32275.0,
+    "peRatio": 28.5,
+    "description": "Incorporated in 1993, Nuvama Wealth Management Ltd is in the business of broking and trading in equity securities and is also registered as an Investment Adviser and Merchant Banker with SEBI [1]",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for NUVAMA.NS; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

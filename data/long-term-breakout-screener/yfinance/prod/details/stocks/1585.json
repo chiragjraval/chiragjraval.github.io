@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1585",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "JAMNAAUTO",
     "companyName": "Jamna Auto Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/JAMNAAUTO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 4620.0,
+    "peRatio": 17.9,
+    "description": "Incorporated in 1965, Jamna Auto Industries Limited manufactures conventional leaf springs, parabolic leaf  springs,  air  suspensions  and  lift  axles, predominantly  for  Commercial Vehicles. [1]",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for JAMNAAUTO.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -19378,7 +19380,7 @@
       "boundaryDate": "2006-11-10",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.770992466268491,
-      "observedAdjCloseRatio": 4.770993525680037,
+      "observedAdjCloseRatio": 4.7709944129863375,
       "symbol": "JAMNAAUTO.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1557,

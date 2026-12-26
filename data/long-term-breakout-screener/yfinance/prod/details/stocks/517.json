@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:517",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": 10786.0,
     "peRatio": 31.1,
     "description": "Blue Dart Express Limited, incorporated in 1988, is involved in transportation and door-to-door distribution of time-sensitive shipments, through an integrated ground and air transportation network. The company is regarded as South Asia’s leading courier and integrated air express package distribution company. [1]",
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for BLUEDART.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

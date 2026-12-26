@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2523",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "POWERGRID",
     "companyName": "Power Grid Corpn",
     "screenerCompanyLink": "https://www.screener.in/company/POWERGRID/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 249070.0,
+    "peRatio": 15.4,
+    "description": "Power Grid Corporation of India Limited is a Maharatna CPSU and India’s largest electric power transmission company. GoI holds a 51.34% stake in the company as on March 31, 2021. PGCIL was incorporated in 1989 to set up extra-high voltage alternating current and high-voltage direct current (HVDC) transmission lines. The company moves large blocks of power from the central generating agencies and areas that have surplus power to load centres within and across regions. It is under the administrative control of the Ministry of Power, GoI. PGCIL also executes several strategically important projects, assigned to the company by GoI on nomination basis. Power Grid Corporation of India is principally engaged in planning, implementation, operation and maintenance of Inter-State Transmission System (ISTS), Telecom and consultancy services.",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for POWERGRID.NS; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -37950,7 +37952,7 @@
       "boundaryDate": "2008-01-21",
       "splitRatio": 1.3333333333333333,
       "observedCloseRatio": 1.204977423441864,
-      "observedAdjCloseRatio": 1.2049773611431467,
+      "observedAdjCloseRatio": 1.2049772469006879,
       "symbol": "POWERGRID.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 73,

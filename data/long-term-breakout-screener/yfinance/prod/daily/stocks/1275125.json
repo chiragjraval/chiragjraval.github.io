@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1275125",
     "type": "stock",
@@ -13,7 +13,9 @@
     "description": null,
     "dataQualityWarnings": [
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Yahoo split 1.1:1 on 2022-02-22 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.1:1 on 2022-02-22 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for NRL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1275125: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

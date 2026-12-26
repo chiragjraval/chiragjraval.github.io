@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:323",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "AURIONPRO",
     "companyName": "Aurionpro Sol.",
     "screenerCompanyLink": "https://www.screener.in/company/AURIONPRO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2860.0,
+    "peRatio": 14.0,
+    "description": "Established in 1997, Aurionpro Solutions Limited works in providing business solutions in the fields of Transaction Banking Platform, Customer Experience (ACE Platform), Smart city and Smart Transportation experience and Cybersecurity solution. The company primarily offers software products and consulting services to banking industry in India and abroad.",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for AURIONPRO.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

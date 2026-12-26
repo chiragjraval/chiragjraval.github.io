@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3252",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "TVSHLTD",
     "companyName": "TVS Holdings",
     "screenerCompanyLink": "https://www.screener.in/company/TVSHLTD/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 23514.0,
+    "peRatio": 10.8,
+    "description": "Sundaram Clayton Ltd was incorporated in Chennai in 1962 and is part of the TVS group, led by Mr. Venu Srinivasan. It is engaged in the business of manufacturing and distributing aluminum die castings. [1] Sundaram Clayton manufactures non-ferrous gravity and pressure die castings.",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 18 malformed or conflicting daily row(s)."
+      "NSE: Dropped 18 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for TVSHLTD.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

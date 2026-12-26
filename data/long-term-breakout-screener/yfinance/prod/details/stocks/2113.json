@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2113",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "MOLDTKPAC",
     "companyName": "Mold-Tek Pack.",
     "screenerCompanyLink": "https://www.screener.in/company/MOLDTKPAC/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2061.0,
+    "peRatio": 25.2,
+    "description": "Mold-Tek Packaging is engaged in the manufacturing of injection-molded containers for lubes, paints, food and other products.",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for MOLDTKPAC.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

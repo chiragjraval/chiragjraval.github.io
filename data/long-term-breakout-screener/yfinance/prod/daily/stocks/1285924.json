@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1285924",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "SKYWAYS",
     "companyName": "Skyways Air Ser.",
     "screenerCompanyLink": "https://www.screener.in/company/SKYWAYS/consolidated/",
-    "marketCap": 1624.0,
-    "peRatio": 28.9,
-    "description": "Incorporated in 1984, Skyways Air Services Limited (SASL) is a leading air freight forwarding and logistics company in India. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1285924: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

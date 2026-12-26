@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3188",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "SBIN",
     "companyName": "SBI",
     "screenerCompanyLink": "https://www.screener.in/company/SBIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1008000.0,
+    "peRatio": 11.8,
+    "description": "State Bank of India is a Fortune 500 company. It is an Indian Multinational, Public Sector banking and financial services statutory body headquartered in Mumbai. It is the largest and oldest bank in India with over 200 years of history. [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for SBIN.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

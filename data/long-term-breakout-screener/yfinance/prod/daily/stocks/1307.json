@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1307",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "HERITGFOOD",
     "companyName": "Heritage Foods",
     "screenerCompanyLink": "https://www.screener.in/company/HERITGFOOD/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3227.0,
+    "peRatio": 28.4,
+    "description": "Incorporated in 1992, Heritage Foods Ltd is in the business of Dairy, Renewable  energy, and Animal feed [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for HERITGFOOD.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

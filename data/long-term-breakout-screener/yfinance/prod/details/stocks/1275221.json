@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1275221",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "LICI",
     "companyName": "Life Insurance",
     "screenerCompanyLink": "https://www.screener.in/company/LICI/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 507897.0,
+    "peRatio": 8.18,
+    "description": "Life Insurance Corporation (LIC) is the largest insurance provider company in India. It has a market share of above 66.2% in new business premium. The company offers participating insurance products and non-participating products like unit-linked insurance products, saving insurance products, term insurance products, health insurance, and annuity & pension products. [1]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for LICI.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

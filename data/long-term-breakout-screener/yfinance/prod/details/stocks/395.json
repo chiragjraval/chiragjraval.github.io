@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:395",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "BANKBARODA",
     "companyName": "Bank of Baroda",
     "screenerCompanyLink": "https://www.screener.in/company/BANKBARODA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 152297.0,
+    "peRatio": 6.43,
+    "description": "Bank of Baroda is engaged in providing various services, such as personal banking, corporate banking, international banking, small and medium enterprise (SME) banking, rural banking, non-resident Indian (NRI) services and treasury services.(Source : Company Web-site)",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for BANKBARODA.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

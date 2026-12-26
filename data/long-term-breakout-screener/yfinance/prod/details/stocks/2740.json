@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2740",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "RGL",
     "companyName": "Renaiss. Global",
     "screenerCompanyLink": "https://www.screener.in/company/RGL/consolidated/",
-    "marketCap": 1508.0,
-    "peRatio": 13.0,
-    "description": "Incorporated in 1989, Renaissance Global Ltd is a manufacturer of diamond studded Jewellery and trader of cut and polished diamonds [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for RGL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2740: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

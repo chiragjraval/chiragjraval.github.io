@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1285808",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "CORONA",
     "companyName": "Corona Remedies",
     "screenerCompanyLink": "https://www.screener.in/company/CORONA/",
-    "marketCap": 15981.0,
-    "peRatio": 72.7,
-    "description": "Incorporated in August 2004, Corona Remedies Limited is a pharmaceutical company developing, manufacturing, and marketing products in women’s healthcare, cardiology, pain management, urology, and other therapeutic areas. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1285808: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

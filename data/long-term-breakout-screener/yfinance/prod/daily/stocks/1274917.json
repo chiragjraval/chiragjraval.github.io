@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274917",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "MOL",
     "companyName": "Meghmani Organi.",
     "screenerCompanyLink": "https://www.screener.in/company/MOL/consolidated/",
-    "marketCap": 1275.0,
-    "peRatio": 14.7,
-    "description": "Founded in 1986 as M/s Gujarat Industries, the company was incorporated in 1995 as Meghmani Organics Limited. The company manufactures Pigments and Agrochemicals through its 6 manufacturing facilities located in Gujarat. The company is amongst the top 3 Phthalocyanine based pigment players in the world and amongst the top 10 producers of pesticides in India. [1] Meghmani Organics Ltd (MOL) manufactures green and blue pigment products, which are used to manufacture printing ink, plastic, paints, textiles, leather, and rubber. It also manufactures a wide variety of commonly used pesticides for crop and non-crop applications, this include insect control in wood preservation and food grain storage.",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1274917: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

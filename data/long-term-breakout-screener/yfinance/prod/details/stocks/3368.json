@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3368",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "TATAINVEST",
     "companyName": "Tata Inv.Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/TATAINVEST/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 29204.0,
+    "peRatio": 73.3,
+    "description": "Tata Investment Corporation Ltd is primarily engaged in the business of investment in listed and unlisted equity shares, debt instruments and mutual funds etc. of companies in a wide range of industries. The company is a NBFC registered with the RBI under the category of Investment Company. [1]",
     "dataQualityWarnings": [
       "Dropped 4 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for TATAINVEST.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

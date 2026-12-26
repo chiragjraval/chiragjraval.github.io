@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:371",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "BAJAJELEC",
     "companyName": "Bajaj Electrical",
     "screenerCompanyLink": "https://www.screener.in/company/BAJAJELEC/consolidated/",
-    "marketCap": null,
+    "marketCap": 2976.0,
     "peRatio": null,
-    "description": null,
+    "description": "Bajaj Electricals Limited is a part of the Bajaj Group of companies and is a leading FMEG company spread across  Consumer Products - Appliances, Fans, Lighting, Exports, and EPC - Illumination, Transmission Towers and Power Distribution. It also has its presence in premium home appliances and cookware segments with brands like Morphy Richards and Nirlep. [1]",
     "dataQualityWarnings": [
       "Dropped 2 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for BAJAJELEC.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

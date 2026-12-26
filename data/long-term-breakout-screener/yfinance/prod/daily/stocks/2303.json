@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2303",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "NTPC",
     "companyName": "NTPC",
     "screenerCompanyLink": "https://www.screener.in/company/NTPC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 306609.0,
+    "peRatio": 10.3,
+    "description": "NTPC (National Thermal Power Corporation) Ltd along with its subsidiaries/ associates & JVs is primarily involved in generation and sale of bulk power to State power utilities. Other business of the group includes providing consultancy, project management & supervision, energy trading, oil & gas exploration and coal mining. [1]",
     "dataQualityWarnings": [
-      "Yahoo split 1.2:1 on 2019-03-19 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.2:1 on 2019-03-19 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for NTPC.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

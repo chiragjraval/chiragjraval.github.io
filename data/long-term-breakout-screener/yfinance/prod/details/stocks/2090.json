@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2090",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "UNOMINDA",
     "companyName": "Uno Minda",
     "screenerCompanyLink": "https://www.screener.in/company/UNOMINDA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 77092.0,
+    "peRatio": 57.6,
+    "description": "Incorporated in 1958, Uno Minda Ltd is a manufacturer and supplier of Automotive Solutions and systems to Original Equipment Manufacturers [1]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for UNOMINDA.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

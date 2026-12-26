@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2026",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": 4695.0,
     "peRatio": 10.7,
     "description": "Established in 1982, Mastek is a provider of vertically-focused enterprise technology solutions.  Having its presence in IT industry for almost 4 decades, Mastek Ltd has evolved from an IT solutions provider to Digital transformation partner. [1]",
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for MASTEK.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -52118,7 +52120,7 @@
       "boundaryDate": "2003-04-10",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9649122587699235,
-      "observedAdjCloseRatio": 1.9649123602607756,
+      "observedAdjCloseRatio": 1.9649114973515964,
       "symbol": "MASTEK.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 636,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1158",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "GMMPFAUDLR",
     "companyName": "GMM Pfaudler",
     "screenerCompanyLink": "https://www.screener.in/company/GMMPFAUDLR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7231.0,
+    "peRatio": 61.4,
+    "description": "GMM Pfaudler manufactures corrosion resistant glass-lined equipments [1] . It is a leading supplier of process equipments to the pharmaceutical and chemical industries [2] . Over the years GMMP has diversified its product portfolio to include Mixing Systems, Filtration & Drying Equipment, Engineered Systems and Heavy Engineering Equipments.",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for GMMPFAUDLR.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

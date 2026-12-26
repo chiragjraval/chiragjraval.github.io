@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274108",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "AVADHSUGAR",
     "companyName": "Avadh Sugar",
     "screenerCompanyLink": "https://www.screener.in/company/AVADHSUGAR/",
-    "marketCap": 1633.0,
-    "peRatio": 19.5,
-    "description": "Incorporated in 2015, Avadh Sugar & Energy Ltd manufactures and sells sugar and its by-products, spirits and power [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for AVADHSUGAR.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274108: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

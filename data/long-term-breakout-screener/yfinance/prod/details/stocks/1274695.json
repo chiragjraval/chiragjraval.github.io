@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274695",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "360ONE",
     "companyName": "360 ONE",
     "screenerCompanyLink": "https://www.screener.in/company/360ONE/consolidated/",
-    "marketCap": 53535.0,
-    "peRatio": 42.9,
-    "description": "IIFL Wealth Management Limited, founded in 2008, is one of the largest private wealth management firms in India. The company mainly acts as wealth manager and provides services relating to financial products distribution, advisory, portfolio management services by mobilizing funds and assets of various classes of investors including High Networth Individuals. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for 360ONE.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274695: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

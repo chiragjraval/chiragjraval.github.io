@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1275098",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "LATENTVIEW",
     "companyName": "Latent View",
     "screenerCompanyLink": "https://www.screener.in/company/LATENTVIEW/consolidated/",
-    "marketCap": 3746.0,
-    "peRatio": 18.8,
-    "description": "Latent View Analytics Ltd provides analytics services such as data and analytics consulting, business analytics & insights, advanced predictive analytics, data engineering, and digital solutions. The company provides services to blue-chip companies in Technology, BFSI, CPG & Retail, Industrials, and other industry domains. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1275098: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

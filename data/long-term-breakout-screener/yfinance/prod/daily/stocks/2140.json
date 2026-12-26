@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2140",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "MPSLTD",
     "companyName": "MPS",
     "screenerCompanyLink": "https://www.screener.in/company/MPSLTD/consolidated/",
-    "marketCap": 3322.0,
-    "peRatio": 17.5,
-    "description": "MPS is a B2B learning and platform solutions company powering education, and research for corporates. MPS has unlocked a new growth trajectory due to the combined effect of lower attention spans, rapid growth in digital consumption, and the recent advances in AI/ML.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for MPSLTD.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2140: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

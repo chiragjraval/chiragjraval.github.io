@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:846",
     "type": "stock",
@@ -13,7 +13,9 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 2 malformed or conflicting daily row(s).",
-      "Yahoo split 1.4:1 on 2009-06-29 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.4:1 on 2009-06-29 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for DOLPHIN.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 846: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -53545,7 +53547,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 1.6,
       "observedCloseRatio": 1.5993266288420793,
-      "observedAdjCloseRatio": 1.599326779137415,
+      "observedAdjCloseRatio": 1.599326567490414,
       "symbol": "DOLPHIN.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 614,

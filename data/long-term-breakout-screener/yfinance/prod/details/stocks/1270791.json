@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1270791",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "IMAGICAA",
     "companyName": "Imagica. Enter.",
     "screenerCompanyLink": "https://www.screener.in/company/IMAGICAA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2237.0,
+    "peRatio": 416.0,
+    "description": "It is India’s 1st Global Scale Theme Leisure & Entertainment Destination. Its flagship Imagicaa park at Khopoli is spread over 110 acres, an all-weather family entertainment destination comprising Theme Park, Water Park, Snow Park, and a 5-star Hotel – Novotel Imagica Khopoli. [1]",
     "dataQualityWarnings": [
-      "Dropped 3 malformed or conflicting daily row(s)."
+      "Dropped 3 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for IMAGICAA.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

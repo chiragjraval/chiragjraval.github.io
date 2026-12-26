@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:64",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "PRIVISCL",
     "companyName": "Privi Speci.",
     "screenerCompanyLink": "https://www.screener.in/company/PRIVISCL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 16080.0,
+    "peRatio": 41.0,
+    "description": "Incorporated in 1985, Privi Speciality Chemicals Ltd (Formerly known as Privi Speciality Ltd.) is primarily engaged in the manufacturing, supply and exports of aroma and fragrance chemicals used in soaps, detergents, shampoos, and other fine fragrances. [1]",
     "dataQualityWarnings": [
       "Dropped 2 malformed or conflicting daily row(s).",
       "Yahoo split 1.2:1 on 2012-07-12 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.1:1 on 2013-07-03 matched multiple price boundaries; left unchanged.",
-      "Yahoo split 1.1:1 on 2014-07-09 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.1:1 on 2014-07-09 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for PRIVISCL.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

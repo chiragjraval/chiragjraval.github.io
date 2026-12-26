@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1275358",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "KAYNES",
     "companyName": "Kaynes Tech",
     "screenerCompanyLink": "https://www.screener.in/company/KAYNES/consolidated/",
-    "marketCap": 18211.0,
-    "peRatio": 68.5,
-    "description": "Incorporated in 2008, Kaynes Technology is a leading end-to-end and IoT solutions-enabled integrated electronics manufacturing company. The company provides conceptual design, process engineering, integrated manufacturing, and life-cycle support for major players in the automotive, industrial, aerospace and defense, outer-space, nuclear, medical, railways, Internet of Things (\"IoT\"), Information Technology (\"IT\") and other segments. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1275358: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

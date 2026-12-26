@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2194",
     "type": "stock",
@@ -13,7 +13,8 @@
     "description": "Nalwa Sons Investments Ltd (NSIL) is an RBI-registered, non-deposit-taking NBFC–Middle Layer that holds strategic investments, mainly in O.P. Jindal-group companies, and lends to group companies. Consolidated accounts also include a small goods-trading activity. [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 malformed or conflicting daily row(s)."
+      "NSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for NSIL.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

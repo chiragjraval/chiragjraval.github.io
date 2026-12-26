@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:567",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "ZYDUSLIFE",
     "companyName": "Zydus Lifesci.",
     "screenerCompanyLink": "https://www.screener.in/company/ZYDUSLIFE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 130693.0,
+    "peRatio": 28.8,
+    "description": "In 1995, the group was restructured and thus was formed Cadila Healthcare under the aegis of the Zydus group. From a humble turnover Rs. 250 crores in 1995 the group witnessed a significant financial growth and registered a turnover of over Rs. 14,253 crores in FY20. Adhering to its brand promise of being dedicated to life in all its dimensions, Zydus continues to innovate with an unswerving focus to address the unmet healthcare needs. Simultaneously it rededicates itself to its mission of creating healthier, happier communities across the globe",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ZYDUSLIFE.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -53888,7 +53889,7 @@
       "boundaryDate": "2001-07-02",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.5650129792375724,
-      "observedAdjCloseRatio": 1.5650130583217308,
+      "observedAdjCloseRatio": 1.5650125262614059,
       "symbol": "ZYDUSLIFE.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 390,
@@ -53901,7 +53902,7 @@
       "boundaryDate": "2000-04-28",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.446302082063464,
-      "observedAdjCloseRatio": 4.419248789563271,
+      "observedAdjCloseRatio": 4.419247970324424,
       "symbol": "ZYDUSLIFE.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 84,

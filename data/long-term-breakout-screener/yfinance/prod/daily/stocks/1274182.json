@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274182",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "IEX",
     "companyName": "Indian Energy Ex",
     "screenerCompanyLink": "https://www.screener.in/company/IEX/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9557.0,
+    "peRatio": 19.2,
+    "description": "Incorporated in 2007, Indian Energy Exchange Ltd provides an automated platform and infrastructure for carrying out trading in electricity units for physical delivery of electricity [1]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for IEX.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

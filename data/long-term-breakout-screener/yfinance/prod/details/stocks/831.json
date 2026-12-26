@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:831",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "FERMENTA",
     "companyName": "Fermenta Biotec.",
     "screenerCompanyLink": "https://www.screener.in/company/FERMENTA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 1324.0,
+    "peRatio": 28.5,
+    "description": "Incorporated in 1951, Fermenta Biotech Ltd manufactures Active Pharmaceutical Ingredient, Aqua CHL, Biotechnology and Nutraceutical products [1]",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for FERMENTA.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -19798,7 +19800,7 @@
       "boundaryDate": "2001-12-31",
       "splitRatio": 3.0,
       "observedCloseRatio": 2.8333333333333335,
-      "observedAdjCloseRatio": 2.833334096801179,
+      "observedAdjCloseRatio": 2.833332733465937,
       "symbol": "FERMENTA.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 393,

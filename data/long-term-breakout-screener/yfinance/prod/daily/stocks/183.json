@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:183",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 183: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -39976,7 +39977,7 @@
       "boundaryDate": "2006-12-18",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.087892469012073,
-      "observedAdjCloseRatio": 5.087891937012056,
+      "observedAdjCloseRatio": 5.087893100289215,
       "symbol": "ANANTRAJ.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 55,

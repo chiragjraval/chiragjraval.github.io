@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2235",
     "type": "stock",
@@ -13,7 +13,8 @@
     "description": "NESCO is engaged in the businesses of Licencing premises in IT park buildings and providing related services, licencing premises for exhibitions and providing services to the organisers, manufacturing of machines and capital equipment, and providing hospitality and catering services.(Source : 202003 Annual Report Page No:74)",
     "dataQualityWarnings": [
       "Dropped 2 malformed or conflicting daily row(s).",
-      "Yahoo split 5:1 on 2017-09-15 matched multiple price boundaries; left unchanged."
+      "Yahoo split 5:1 on 2017-09-15 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for NESCO.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1968",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1968: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -18402,7 +18403,7 @@
       "boundaryDate": "2006-04-18",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9691228035674975,
-      "observedAdjCloseRatio": 1.969122936577409,
+      "observedAdjCloseRatio": 1.9691228165556915,
       "symbol": "MAHSEAMLES.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 974,

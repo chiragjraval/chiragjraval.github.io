@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3245",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "SUNPHARMA",
     "companyName": "Sun Pharma.Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/SUNPHARMA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 511178.0,
+    "peRatio": 41.5,
+    "description": "Sun Pharmaceutical Industries Ltd is engaged in the business of manufacturing, developing and marketing a wide range of branded and generic formulations and Active Pharma Ingredients (APIs). The company and its subsidiaries has various manufacturing facilities spread across the world with trading and other incidental and related activities extending to global market. [1] It is the largest pharmaceutical company in India. [2]",
     "dataQualityWarnings": [
       "Dropped 40 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for SUNPHARMA.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

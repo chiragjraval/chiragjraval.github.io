@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1285893",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "KWIL",
     "companyName": "Kwality Wall's",
     "screenerCompanyLink": "https://www.screener.in/company/KWIL/",
-    "marketCap": 9532.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Kwality Wall’s (India) Limited (KWIL) is an ice cream and frozen dessert company, offering brands including Kwality Wall’s, Magnum, and Cornetto, etc. [1] It operates nationally with presence in 400+ cities and reaching to more than 200,000 outlets and 15,000 plus push carts. [2]",
-    "dataQualityWarnings": []
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1285893: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

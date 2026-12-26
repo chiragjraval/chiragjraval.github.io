@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2181",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "NACLIND",
     "companyName": "NACL Industries",
     "screenerCompanyLink": "https://www.screener.in/company/NACLIND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2711.0,
+    "peRatio": 323.0,
+    "description": "NACL is an established player and they deal in both technicals and formulations and they cater to the Indian market and to the international market as well. They have over 50 products covering all major crops. They have a strong logistic presence and the products are sold in more than 55,000 counters. NACL has become one of the reliable contract manufacturers for major MNCs. NACL exports products to over 30 countries and has forayed into International Brand business by registering brands in South-East Asia and Africa and are in the process of expanding reach in these regions.",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Yahoo split 1.21429:1 on 2013-05-30 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.21429:1 on 2013-05-30 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for NACLIND.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

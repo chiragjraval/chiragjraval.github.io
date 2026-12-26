@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3220",
     "type": "stock",
@@ -13,7 +13,8 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 2 malformed or conflicting daily row(s)."
+      "NSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 3220: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

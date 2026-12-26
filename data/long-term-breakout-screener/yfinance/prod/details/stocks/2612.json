@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2612",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "RSYSTEMS",
     "companyName": "R Systems Intl.",
     "screenerCompanyLink": "https://www.screener.in/company/RSYSTEMS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3000.0,
+    "peRatio": 12.5,
+    "description": "R Systems is a leading provider of technology, artificial intelligence, analytics and knowledge services. It partners with customers to enable or elevate their digital transformation with diversified digital offerings including product engineering, cloud enablement, quality assurance testing and digital platforms and solutions. [1] [2]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for RSYSTEMS.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

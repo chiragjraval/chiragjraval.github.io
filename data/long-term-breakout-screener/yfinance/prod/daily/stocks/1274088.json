@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274088",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1274088: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -18792,7 +18793,7 @@
       "boundaryDate": "2017-07-03",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9969483585291075,
-      "observedAdjCloseRatio": 1.9969484187196151,
+      "observedAdjCloseRatio": 1.9969484185228326,
       "symbol": "CDSL.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1,

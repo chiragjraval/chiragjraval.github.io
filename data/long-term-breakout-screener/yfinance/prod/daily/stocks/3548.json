@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3548",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "UBL",
     "companyName": "United Breweries",
     "screenerCompanyLink": "https://www.screener.in/company/UBL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 32250.0,
+    "peRatio": 74.2,
+    "description": "United Breweries Limited (UBL) is engaged in the business of manufacture and sale of beer and non-alcoholic beverages. [1]",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for UBL.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

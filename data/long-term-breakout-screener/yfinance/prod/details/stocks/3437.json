@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3437",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "TITAN",
     "companyName": "Titan Company",
     "screenerCompanyLink": "https://www.screener.in/company/TITAN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 424007.0,
+    "peRatio": 59.6,
+    "description": "Titan Company Ltd is among India’s most respected lifestyle companies. It has established leadership positions in the Watches, Jewellery and Eyewear categories led by its trusted brands and differentiated customer experience. It was founded in 1984 as a joint-venture between TATA Group and Tamilnadu Industrial Development Corporation (TIDCO). [1]",
     "dataQualityWarnings": [
       "Dropped 37 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for TITAN.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

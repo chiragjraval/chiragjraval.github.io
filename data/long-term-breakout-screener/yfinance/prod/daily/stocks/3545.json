@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3545",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "UNITECH",
     "companyName": "Unitech",
     "screenerCompanyLink": "https://www.screener.in/company/UNITECH/consolidated/",
-    "marketCap": null,
+    "marketCap": 1007.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1971, Unitech Ltd is in the business of Real Estate, Power Transmission and Hospitality [1]",
     "dataQualityWarnings": [
       "Dropped 6 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Yahoo split 1.08:1 on 2006-06-30 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.08:1 on 2006-06-30 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for UNITECH.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

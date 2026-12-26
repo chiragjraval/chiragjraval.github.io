@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2458",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "PERSISTENT",
     "companyName": "Persistent Systems",
     "screenerCompanyLink": "https://www.screener.in/company/PERSISTENT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 100081.0,
+    "peRatio": 53.5,
+    "description": "Persistent Systems provides software engineering and strategy services to help companies implement and modernize their businesses. It has its own software and frameworks with pre-built integration and acceleration [1] . It also has partnership with providers such as Salesforce and AWS [2] .",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for PERSISTENT.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2845",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "SAKSOFT",
     "companyName": "Saksoft",
     "screenerCompanyLink": "https://www.screener.in/company/SAKSOFT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1912.0,
+    "peRatio": 14.7,
+    "description": "Saksoft Ltd is engaged in providing business intelligence and information management solutions predominantly to mid-tier companies based out of USA and UK. It was established in 1999 by Autar Krishna and his son Mr Aditya Krishna. [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Yahoo split 1.25:1 on 2024-09-19 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.25:1 on 2024-09-19 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for SAKSOFT.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

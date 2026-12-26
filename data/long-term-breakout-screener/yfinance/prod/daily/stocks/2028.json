@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2028",
     "type": "stock",
@@ -11,7 +11,10 @@
     "marketCap": null,
     "peRatio": null,
     "description": null,
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for MASTERTR.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2028: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -50486,7 +50489,7 @@
       "boundaryDate": "2002-07-03",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.2028984926348354,
-      "observedAdjCloseRatio": 2.2028983245402456,
+      "observedAdjCloseRatio": 2.2028986370859633,
       "symbol": "MASTERTR.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 231,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2981",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "SHILPAMED",
     "companyName": "Shilpa Medicare",
     "screenerCompanyLink": "https://www.screener.in/company/SHILPAMED/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 18683.0,
+    "peRatio": 58.4,
+    "description": "Shilpa Medicare Incorporated in 1987 manufactures niche APIs, intermediates, and formulations and also undertakes contract research and manufacturing service for some of its customers. The company’s formulation products consist of 16 injectable dosage forms, 19 oral solid dosage forms under SML and 13 formulations under SML’s wholly owned subsidiary Shilpa Therapeutics. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for SHILPAMED.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

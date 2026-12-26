@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:467",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "BHARTIARTL",
     "companyName": "Bharti Airtel",
     "screenerCompanyLink": "https://www.screener.in/company/BHARTIARTL/consolidated/",
-    "marketCap": 1210910.0,
-    "peRatio": 36.2,
-    "description": "Bharti Airtel Ltd is one of the world’s leading providers of telecommunication services with presence in 18 countries representing India, Sri Lanka, 14 countries in Africa. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for BHARTIARTL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 467: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

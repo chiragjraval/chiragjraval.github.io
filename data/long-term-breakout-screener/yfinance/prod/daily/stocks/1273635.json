@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1273635",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "BSE",
     "companyName": "BSE",
     "screenerCompanyLink": "https://www.screener.in/company/BSE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 173392.0,
+    "peRatio": 56.2,
+    "description": "Bombay Stock Exchange (BSE Ltd) is an Indian Stock Exchange located at Dalal Street in Mumbai. The Co. facilitates a market for trading in equity, currencies, debt instruments, derivatives, and mutual funds. [1]",
     "dataQualityWarnings": [
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Screener weekly closes did not confirm a stable price-scale change for BSE.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:309",
     "type": "stock",
@@ -15,7 +15,8 @@
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Yahoo split 1.25:1 on 2019-09-16 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.33333:1 on 2021-03-18 matched multiple price boundaries; left unchanged.",
-      "Yahoo split 1.33333:1 on 2023-03-14 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.33333:1 on 2023-03-14 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for ASTRAL.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

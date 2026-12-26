@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:155",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "EFCIL",
     "companyName": "EFC (I)",
     "screenerCompanyLink": "https://www.screener.in/company/EFCIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2617.0,
+    "peRatio": 9.36,
+    "description": "Incorporated in 1984, EFC (I) Ltd (formerly Amani Trading and Exports Ltd) is in the business of leasing Offices spaces",
     "dataQualityWarnings": [
-      "Dropped 3 malformed or conflicting daily row(s)."
+      "Dropped 3 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for EFCIL.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

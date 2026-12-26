@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3075",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "SIMPLEXINF",
     "companyName": "Simplex Infra",
     "screenerCompanyLink": "https://www.screener.in/company/SIMPLEXINF/consolidated/",
-    "marketCap": 2115.0,
-    "peRatio": 35.2,
-    "description": "Incorporated in 1924, Simplex Infrastructures Ltd is a civil engineering and construction contracting company [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3075: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

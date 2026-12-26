@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1932",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "MMFL",
     "companyName": "M M Forgings",
     "screenerCompanyLink": "https://www.screener.in/company/MMFL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3340.0,
+    "peRatio": 21.9,
+    "description": "M M Forgings Limited is engaged in the business of manufacturing Steel Forgings in raw, semi-machined and fully machined stages in various grades of Carbon, Alloy, Micro-Alloy and Stainless Steels. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for MMFL.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

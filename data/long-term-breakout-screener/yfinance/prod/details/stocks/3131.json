@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3131",
     "type": "stock",
@@ -8,12 +8,14 @@
     "companyCode": "SOUTHBANK",
     "companyName": "South Ind.Bank",
     "screenerCompanyLink": "https://www.screener.in/company/SOUTHBANK/",
-    "marketCap": 12307.0,
-    "peRatio": 7.76,
-    "description": "Established in 1929, South Indian Bank was the first ‘scheduled bank’ amongst the private banks in Kerala. It has strong presence in south India and particularly in Kerala. South Indian Bank provides retail and corporate banking, para banking activities such as debit card, third party financial product distribution, in addition to Treasury and Foreign Exchange Business. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Yahoo split 1.25:1 on 2008-10-16 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.25:1 on 2008-10-16 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for SOUTHBANK.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3131: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

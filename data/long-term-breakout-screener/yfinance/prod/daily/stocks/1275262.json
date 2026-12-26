@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1275262",
     "type": "stock",
@@ -12,7 +12,9 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "Yahoo split 1.1:1 on 2023-06-30 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.1:1 on 2023-06-30 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for DDEVPLSTIK.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1275262: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

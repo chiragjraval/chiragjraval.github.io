@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3612",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "VTL",
     "companyName": "Vardhman Textile",
     "screenerCompanyLink": "https://www.screener.in/company/VTL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 14344.0,
+    "peRatio": 14.1,
+    "description": "Vardhman textiles is engaged in the business of manufacturing Yarn, Fabric, Acrylic Fiber and Garments, the Group has over the years developed as a business conglomerate with a presence in India and in 75 countries across the globe. [1]",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for VTL.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -53854,7 +53856,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.412470953566791,
-      "observedAdjCloseRatio": 1.4124705881627908,
+      "observedAdjCloseRatio": 1.4124707422321319,
       "symbol": "VTL.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 650,

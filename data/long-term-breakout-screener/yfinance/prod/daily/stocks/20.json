@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:20",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": 21.4,
     "description": "Established in the year 1984 and a part of $1000 million Aarti Group of Industries, Aarti Drugs Ltd. (ADL) is engaged into manufacturing and selling Active Pharmaceutical Ingredients (API's), Pharma Intermediates, Specialty Chemicals as well as Formulations. [1] It is exporting its API's and Speciality chemicals to over 100 countries across the globe. [2]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for AARTIDRUGS.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3418",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "VEEDOL",
     "companyName": "Veedol Corporat",
     "screenerCompanyLink": "https://www.screener.in/company/VEEDOL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2280.0,
+    "peRatio": 10.0,
+    "description": "Veedol Corporation Ltd, formerly Tide Water Oil Co. (India) Ltd, manufactures and markets automotive, OEM and industrial lubricants, greases, transmission fluids, coolants, EV fluids and vehicle-care products under the Veedol and ENEOS brands. It operates five Indian plants, has subsidiaries in the UK and UAE and sells across 70+ countries. [1] [2]",
     "dataQualityWarnings": [
-      "Dropped 2 malformed or conflicting daily row(s)."
+      "Dropped 2 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for VEEDOL.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1804",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "KMCSHIL",
     "companyName": "KMC Speciality",
     "screenerCompanyLink": "https://www.screener.in/company/KMCSHIL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2870.0,
+    "peRatio": 46.9,
+    "description": "Incorporated in 1982, KMC Speciality Hospitals (India) is in the healthcare sector running, operating, maintaining multi-specialty hospital in Trichy. The company belongs to the Kauvery Hospitals group. The Company is primarily engaged in the business of rendering medical and healthcare services.",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for KMCSHIL.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

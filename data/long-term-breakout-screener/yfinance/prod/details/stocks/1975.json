@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1975",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": 14552.0,
     "peRatio": 15.7,
     "description": "CIE Automotive Limited is a subsidiary of CIE Automotive S.A, Spain. Mahindra Vehicle Manufacturing Ltd. was a significant shareholder in the company. The company is engaged in the business of production and sale of automotive components to original equipment manufacturers and other customers in India and overseas. [1]",
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for CIEINDIA.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

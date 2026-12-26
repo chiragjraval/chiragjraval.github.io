@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:702",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "CONCOR",
     "companyName": "Container Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/CONCOR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 30465.0,
+    "peRatio": 25.0,
+    "description": "Container Corporation Of India (CONCOR) is engaged in the business of providing inland transportation of containers by rail. It also covers the Management of Ports, Air cargo complexes and establishes cold chains. [1]",
     "dataQualityWarnings": [
       "Yahoo split 1.25:1 on 2017-04-05 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.25:1 on 2019-02-04 matched multiple price boundaries; left unchanged.",
-      "Yahoo split 1.25:1 on 2025-07-04 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.25:1 on 2025-07-04 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for CONCOR.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

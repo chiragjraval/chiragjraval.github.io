@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1977",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "MAHLIFE",
     "companyName": "Mahindra Life.",
     "screenerCompanyLink": "https://www.screener.in/company/MAHLIFE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 6053.0,
+    "peRatio": 21.7,
+    "description": "Mahindra Lifespace Developers Ltd was incorporated in 1999, it is engaged in the business of development of the real estate, residential facilities, commercial complexes and through its subsidiary companies is involved in various infrastructure projects including the development of SEZs and Industrial Clusters. [1] [2]",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for MAHLIFE.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -53270,7 +53272,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 3.0,
       "observedCloseRatio": 3.165123371154999,
-      "observedAdjCloseRatio": 3.1651234452214534,
+      "observedAdjCloseRatio": 3.1651229488068986,
       "symbol": "MAHLIFE.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 577,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:375",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "BAJAJHLDNG",
     "companyName": "Bajaj Holdings",
     "screenerCompanyLink": "https://www.screener.in/company/BAJAJHLDNG/consolidated/",
-    "marketCap": 126604.0,
-    "peRatio": 13.6,
-    "description": "Incorporated in 2024, Bajaj Holdings & Investment Ltd is an Investment and Credit Company [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for BAJAJHLDNG.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 375: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

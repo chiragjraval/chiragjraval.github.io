@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1458",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "INDOBORAX",
     "companyName": "Indo Borax & Ch.",
     "screenerCompanyLink": "https://www.screener.in/company/INDOBORAX/consolidated/",
-    "marketCap": 1268.0,
-    "peRatio": 29.8,
-    "description": "Incorporated in 1980, Indo Borax & Chemicals Ltd is in the business of manufacturing Boron and Lithium products [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for INDOBORAX.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1458: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

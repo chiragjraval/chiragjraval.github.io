@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2217",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": 67.3,
     "description": "Navin Fluorine International Ltd is primary engaged in producing refrigeration gases, inorganic fluorides, specialty organofluorines and offers contract research and manufacturing services. [1] Its portfolio includes 50+ fluorinated compounds developed over the years. [2]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for NAVINFLUOR.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

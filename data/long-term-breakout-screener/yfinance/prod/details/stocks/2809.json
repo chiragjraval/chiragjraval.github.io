@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2809",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "RECLTD",
     "companyName": "REC Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/RECLTD/consolidated/",
-    "marketCap": 73691.0,
-    "peRatio": 4.88,
-    "description": "REC is a Central Public Sector Undertaking under the Ministry of Power involved in financing projects in the complete power sector value chain from generation to distribution. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for RECLTD.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2809: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274565",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": 39.1,
     "description": "Sky Gold Limited is engaged in the business of designing, manufacturing, and marketing gold jewellery. The co. follows a B2B model where the products are mainly sold to mid-range jewellers and boutique stores who sell these products through online platforms and retail stores. [1] [2] [3]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for SKYGOLD.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

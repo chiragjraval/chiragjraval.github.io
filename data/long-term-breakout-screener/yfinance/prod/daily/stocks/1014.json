@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1014",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "FILATEX",
     "companyName": "Filatex India",
     "screenerCompanyLink": "https://www.screener.in/company/FILATEX/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4578.0,
+    "peRatio": 23.1,
+    "description": "Filatex India Ltd. is engaged in the manufacturing and trading of synthetic yarn and textiles such as Polyester Chips, Narrow Fabrics etc. [1]",
     "dataQualityWarnings": [
-      "NSE: Dropped 2 malformed or conflicting daily row(s)."
+      "NSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for FILATEX.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

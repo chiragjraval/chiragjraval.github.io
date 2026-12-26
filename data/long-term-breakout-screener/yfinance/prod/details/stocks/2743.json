@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2743",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "RESPONIND",
     "companyName": "Responsive Ind",
     "screenerCompanyLink": "https://www.screener.in/company/RESPONIND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3476.0,
+    "peRatio": 63.2,
+    "description": "Responsive Industries Limited, incorporated in 1982 is a leading India-based manufacturer of polyvinyl chloride (PVC)-based products. [1]",
     "dataQualityWarnings": [
       "Dropped 3 malformed or conflicting daily row(s).",
       "Ignored invalid Yahoo adjusted close on 2004-08-20.",
@@ -552,7 +552,8 @@
       "Ignored invalid Yahoo adjusted close on 2006-10-09.",
       "Ignored invalid Yahoo adjusted close on 2006-10-10.",
       "Ignored invalid Yahoo adjusted close on 2006-10-11.",
-      "Ignored invalid Yahoo adjusted close on 2006-10-12."
+      "Ignored invalid Yahoo adjusted close on 2006-10-12.",
+      "Screener weekly closes did not confirm a stable price-scale change for RESPONIND.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

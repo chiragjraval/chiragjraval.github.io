@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:904",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "ELECTCAST",
     "companyName": "Electrost.Cast.",
     "screenerCompanyLink": "https://www.screener.in/company/ELECTCAST/consolidated/",
-    "marketCap": 3437.0,
-    "peRatio": 26.1,
-    "description": "Electrosteel Castings is engaged in the business of manufacturing Ductile Iron (DI) Pipes, Ductile Iron Fittings (DIF), Cast Iron (CI) Pipes and produces and supplies Pig Iron. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for ELECTCAST.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 904: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

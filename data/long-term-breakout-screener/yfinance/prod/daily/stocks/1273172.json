@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1273172",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": 32583.0,
     "peRatio": 53.8,
     "description": "Dr. Lal PathLabs Limited is one of India’s leading consumer healthcare brand in diagnostic services. It has an integrated nationwide network, where patients and healthcare providers are offered a broad range of diagnostic and related healthcare tests and services for use in: core testing, patient diagnosis and the prevention, monitoring and treatment of disease and other health conditions. The services of DLPL are aimed at individual patients, hospitals and other healthcare providers and corporates. [1]",
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for LALPATHLAB.NS; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

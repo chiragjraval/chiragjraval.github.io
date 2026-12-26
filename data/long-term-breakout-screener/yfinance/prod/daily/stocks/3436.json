@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3436",
     "type": "stock",
@@ -13,7 +13,8 @@
     "description": "Incorporated in 1992, Titan Biotech Ltd manufacturer and exporter of the Biological products [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Yahoo split 1.25:1 on 2026-10-23 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.25:1 on 2026-10-23 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for TITANBIO.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

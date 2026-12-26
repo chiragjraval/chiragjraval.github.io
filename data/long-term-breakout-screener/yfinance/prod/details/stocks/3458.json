@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3458",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "TARIL",
     "companyName": "T R I L",
     "screenerCompanyLink": "https://www.screener.in/company/TARIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 8189.0,
+    "peRatio": 26.9,
+    "description": "Transformers and Rectifiers (India) Ltd. is a manufacturer of Power, Furnace and Rectifier Transformers. [1]",
     "dataQualityWarnings": [
       "BSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Yahoo split 1.11111:1 on 2013-06-13 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.11111:1 on 2013-06-13 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for TARIL.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

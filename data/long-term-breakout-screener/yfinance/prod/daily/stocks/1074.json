@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1074",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "GAIL",
     "companyName": "GAIL (India)",
     "screenerCompanyLink": "https://www.screener.in/company/GAIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 118753.0,
+    "peRatio": 9.41,
+    "description": "Incorporated in 1984, GAIL, a Government of India undertaking, is an integrated natural gas company in India. It owns over 11,500 km of natural gas pipelines, over 2300 km of LPG pipelines, six LPG gas-processing units and a petrochemicals facility. It also has a joint-venture interest in Petronet LNG Ltd, Ratnagiri Gas and Power Pvt Ltd, and in the CGD business in several cities. GAIL has wholly owned subsidiaries in Singapore and the US for expanding its presence outside India in the segments of LNG, petrochemical trading and shale gas assets.",
     "dataQualityWarnings": [
       "Yahoo split 1.33333:1 on 2017-03-09 matched multiple price boundaries; left unchanged.",
-      "Yahoo split 1.33333:1 on 2018-03-27 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.33333:1 on 2018-03-27 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for GAIL.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

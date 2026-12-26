@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1274184",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "GICRE",
     "companyName": "General Insuranc",
     "screenerCompanyLink": "https://www.screener.in/company/GICRE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 56053.0,
+    "peRatio": 6.25,
+    "description": "General Insurance Corporation of India is engaged in the business of Reinsurance.(Source : 201903 Annual Report Page No:87)",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for GICRE.NS; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

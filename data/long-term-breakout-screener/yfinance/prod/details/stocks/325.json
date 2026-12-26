@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:325",
     "type": "stock",
@@ -14,7 +14,8 @@
     "dataQualityWarnings": [
       "Dropped 7 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Yahoo split 2:1 on 2015-07-20 matched multiple price boundaries; left unchanged."
+      "Yahoo split 2:1 on 2015-07-20 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for AUROPHARMA.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -23084,7 +23085,7 @@
       "boundaryDate": "2003-10-27",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9734203218655617,
-      "observedAdjCloseRatio": 1.9734201330361556,
+      "observedAdjCloseRatio": 1.9734196824561352,
       "symbol": "AUROPHARMA.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2023,

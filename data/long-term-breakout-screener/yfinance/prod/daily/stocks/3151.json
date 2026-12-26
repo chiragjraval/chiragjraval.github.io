@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3151",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "SPICEJET",
     "companyName": "SpiceJet",
     "screenerCompanyLink": "https://www.screener.in/company/SPICEJET/consolidated/",
-    "marketCap": null,
+    "marketCap": 1222.0,
     "peRatio": null,
-    "description": null,
+    "description": "SpiceJet Ltd is principally engaged in the business of providing air transport services for the carriage of passengers and cargo. [1]",
     "dataQualityWarnings": [
-      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Screener weekly closes did not confirm a stable price-scale change for SPICEJET.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

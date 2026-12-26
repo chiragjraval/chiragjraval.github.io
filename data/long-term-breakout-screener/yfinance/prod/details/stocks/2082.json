@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2082",
     "type": "stock",
@@ -13,7 +13,9 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 17 malformed or conflicting daily row(s).",
-      "Yahoo split 10:1 on 2026-09-25 matched multiple price boundaries; left unchanged."
+      "Yahoo split 10:1 on 2026-09-25 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for REMAGNET.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2082: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

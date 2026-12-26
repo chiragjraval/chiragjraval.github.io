@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1162",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "GPIL",
     "companyName": "Godawari Power",
     "screenerCompanyLink": "https://www.screener.in/company/GPIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 14080.0,
+    "peRatio": 18.6,
+    "description": "Godawari Power & Ispat is mainly engaged in the business of Mining of Iron Ore and Manufacturing of Iron Ore Pellets, Sponge Iron, Steel Billets, Wire Rods, H.B. Wire and Ferro Alloys with generation of Electricity.",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for GPIL.NS; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -15940,7 +15942,7 @@
       "boundaryDate": "2024-01-01",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.878811008596777,
-      "observedAdjCloseRatio": 4.878811034163357,
+      "observedAdjCloseRatio": 4.878810946371029,
       "symbol": "GPIL.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 4364,

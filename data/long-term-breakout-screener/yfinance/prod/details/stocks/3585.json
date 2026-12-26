@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3585",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "WABAG",
     "companyName": "Va Tech Wabag",
     "screenerCompanyLink": "https://www.screener.in/company/WABAG/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 11540.0,
+    "peRatio": 27.6,
+    "description": "Va Tech Wabag Ltd is engaged in the business of water treatment field. Its principal activities include design, supply, installation, construction and operational management of drinking water, waste water treatment, industrial water treatment and desalination plants. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for WABAG.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1387",
     "type": "stock",
@@ -8,12 +8,14 @@
     "companyCode": "IDBI",
     "companyName": "IDBI Bank",
     "screenerCompanyLink": "https://www.screener.in/company/IDBI/consolidated/",
-    "marketCap": 78041.0,
-    "peRatio": 9.4,
-    "description": "IDBI Bank is engaged in the business of Monetary intermediation of commercial banks, saving banks, postal savings bank and discount houses.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 19 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for IDBI.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1387: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

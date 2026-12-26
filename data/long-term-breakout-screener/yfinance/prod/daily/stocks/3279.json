@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3279",
     "type": "stock",
@@ -11,7 +11,10 @@
     "marketCap": null,
     "peRatio": null,
     "description": null,
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for SUPREMEIND.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3279: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {
@@ -53854,7 +53857,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9346573243377456,
-      "observedAdjCloseRatio": 1.9346572817487246,
+      "observedAdjCloseRatio": 1.934657624076392,
       "symbol": "SUPREMEIND.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 650,

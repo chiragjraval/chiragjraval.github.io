@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1326",
     "type": "stock",
@@ -8,11 +8,13 @@
     "companyCode": "HIRECT",
     "companyName": "Hirect",
     "screenerCompanyLink": "https://www.screener.in/company/HIRECT/consolidated/",
-    "marketCap": 2288.0,
-    "peRatio": 74.7,
-    "description": "HRL  manufactures power electronic equipment such as converters, inverters, propulsion system, rectifiers and railway transformation equipment like traction transformer for locomotive, motors, various types of panels for locomotive  switch board cabinet, regulated battery charger,  inverters and modular pantry. The manufacturing facilities are in Mumbai and Nasik, Maharashtra, and Dehradun, Uttarakhand, and its registered office is in Mumbai.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Screener weekly closes did not confirm a stable price-scale change for HIRECT.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1326: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

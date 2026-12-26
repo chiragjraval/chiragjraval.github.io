@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2872",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "SANDUMA",
     "companyName": "Sandur Manganese",
     "screenerCompanyLink": "https://www.screener.in/company/SANDUMA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7396.0,
+    "peRatio": 8.64,
+    "description": "The Sandur Manganese & Iron Ores Limited (SMIORE), the flagship company of the Karnataka based Sandur Group, incorporated in 1954. Company is involved in mining of low phosphorous manganese and iron ore in the Hosapete Ballari region of Karnataka. In addition, Company manufactures ferro-alloys (silico-Manganese and ferro manganese) and coke at its plant in Vyasankare, near Hospet. [1] It is the 3rd Largest Manganese ore miner in India. [2]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for SANDUMA.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

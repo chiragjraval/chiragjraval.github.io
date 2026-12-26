@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3711",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "VSTIND",
     "companyName": "VST Industries",
     "screenerCompanyLink": "https://www.screener.in/company/VSTIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": []
+    "marketCap": 3171.0,
+    "peRatio": 12.2,
+    "description": "VST Industries is engaged inter-alia in manufacture and trading of Cigarettes, Tobacco and Tobacco products.(Source : 202003 Annual Report Page No: 93)",
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for VSTIND.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

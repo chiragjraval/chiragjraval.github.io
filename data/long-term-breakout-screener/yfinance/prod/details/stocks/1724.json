@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1724",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "KARURVYSYA",
     "companyName": "Karur Vysya Bank",
     "screenerCompanyLink": "https://www.screener.in/company/KARURVYSYA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 29809.0,
+    "peRatio": 10.1,
+    "description": "Karur Vysya Bank is engaged in providing a wide range of banking and financial services including commercial banking and treasury operations. [1]",
     "dataQualityWarnings": [
       "Dropped 36 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 1.1:1 on 2018-08-14 matched multiple price boundaries; left unchanged.",
-      "Yahoo split 1.2:1 on 2025-08-26 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.2:1 on 2025-08-26 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for KARURVYSYA.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

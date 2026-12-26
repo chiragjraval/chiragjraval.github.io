@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3354",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "TANFACIND",
     "companyName": "Tanfac Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/TANFACIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7385.0,
+    "peRatio": 106.0,
+    "description": "Incorporated in 1972, Tanfac Industries Ltd is amongst the leading producers of Hydrofluoric Acid and its derivatives.",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for TANFACIND.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

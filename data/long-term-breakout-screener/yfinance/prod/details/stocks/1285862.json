@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1285862",
     "type": "stock",
@@ -8,10 +8,13 @@
     "companyCode": "BUILDPRO",
     "companyName": "Shankara Buildpro",
     "screenerCompanyLink": "https://www.screener.in/company/BUILDPRO/consolidated/",
-    "marketCap": 1860.0,
-    "peRatio": 12.4,
-    "description": "SBL operates 94 retail showrooms, 36 fulfillment centers, and 20 warehouses, spread across southern and western India, where it sells building and home improvement products of many renowned brands. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 184 of 237 irregular observations); no inferred adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1285862: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {

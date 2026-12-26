@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:596",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "CEATLTD",
     "companyName": "CEAT",
     "screenerCompanyLink": "https://www.screener.in/company/CEATLTD/consolidated/",
-    "marketCap": 14270.0,
-    "peRatio": 25.0,
-    "description": "CEAT, established in 1958, is one of the largest tyre manufacturers and one of the fastest-growing tyre companies in India. CEAT became a part of the RPG Group in 1982. It is amongst the Top 25 best workplaces in Manufacturing by GPTW for 2022. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 596: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",

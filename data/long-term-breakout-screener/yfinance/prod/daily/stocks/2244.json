@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2244",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "NEULANDLAB",
     "companyName": "Neuland Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/NEULANDLAB/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 30375.0,
+    "peRatio": 67.1,
+    "description": "Neuland Laboratories is engaged in manufacturing and selling of bulk drugs and caters to both domestic and international markets. [1]",
     "dataQualityWarnings": [
       "Dropped 2 malformed or conflicting daily row(s).",
-      "NSE: Dropped 2 malformed or conflicting daily row(s)."
+      "NSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for NEULANDLAB.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

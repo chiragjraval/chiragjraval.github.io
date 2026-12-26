@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1165",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "GODREJIND",
     "companyName": "Godrej Industrie",
     "screenerCompanyLink": "https://www.screener.in/company/GODREJIND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 35511.0,
+    "peRatio": 23.4,
+    "description": "Godrej Industries is one of the holding companies of Godrej Group. It is one of the leading manufacturers of oleochemicals on a standalone basis. Godrej Industries is promoter of Godrej Agrovet Ltd and Godrej Properties Ltd. It also has stake in Godrej Consumer Products Ltd [1] .",
     "dataQualityWarnings": [
       "BSE history quality issue: too_short.",
-      "Yahoo split 1.0008:1 on 2015-01-05 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.0008:1 on 2015-01-05 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for GODREJIND.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

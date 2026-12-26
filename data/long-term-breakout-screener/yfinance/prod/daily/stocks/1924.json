@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1924",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "LUPIN",
     "companyName": "Lupin",
     "screenerCompanyLink": "https://www.screener.in/company/LUPIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 97085.0,
+    "peRatio": 17.2,
+    "description": "Lupin is an innovation-led transnational pharmaceutical company headquartered in Mumbai. Lupin develops and commercializes a wide range of branded and generic formulations, biotechnology products, and APIs in over 100 markets in the U.S., India, South Africa, and across the Asia Pacific (APAC), Latin America (LATAM), Europe, and Middle East regions.",
     "dataQualityWarnings": [
       "BSE history quality issue: too_short.",
-      "Yahoo split 2:1 on 2006-08-11 matched multiple price boundaries; left unchanged."
+      "Yahoo split 2:1 on 2006-08-11 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for LUPIN.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

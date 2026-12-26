@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2709",
     "type": "stock",
@@ -11,7 +11,9 @@
     "marketCap": 2686.0,
     "peRatio": 9.05,
     "description": "Refex Industries Limited specializes in trading eco-friendly refrigerant gases and providing comprehensive solutions for responsible coal procurement and ash disposal. [1]",
-    "dataQualityWarnings": []
+    "dataQualityWarnings": [
+      "Screener weekly closes did not confirm a stable price-scale change for REFEX.BO; no automatic adjustment was applied."
+    ]
   },
   "asOfWeek": "2026-12-24",
   "daily": {

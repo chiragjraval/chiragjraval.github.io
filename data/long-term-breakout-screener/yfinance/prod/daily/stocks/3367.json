@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3367",
     "type": "stock",
@@ -12,7 +12,9 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "NSE: Dropped 43 malformed or conflicting daily row(s)."
+      "NSE: Dropped 43 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for TATACONSUM.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3367: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -72632,7 +72634,7 @@
       "boundaryDate": "1992-10-09",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.4158416155704925,
-      "observedAdjCloseRatio": 1.4158416841081527,
+      "observedAdjCloseRatio": 1.4158416128673705,
       "symbol": "TATACONSUM.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 461,

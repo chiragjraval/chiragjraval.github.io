@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1883",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "BCG",
     "companyName": "Brightcom Group",
     "screenerCompanyLink": "https://www.screener.in/company/BCG/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1616.0,
+    "peRatio": 1.55,
+    "description": "Incorporated in 2010, Brightcom Group Ltd (formerly Lycos Internet Ltd) offers digital marketing solutions to businesses, agencies and online publishers worldwide [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Yahoo split 1.25:1 on 2021-08-18 matched multiple price boundaries; left unchanged."
+      "Yahoo split 1.25:1 on 2021-08-18 matched multiple price boundaries; left unchanged.",
+      "Screener weekly closes did not confirm a stable price-scale change for BCG.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

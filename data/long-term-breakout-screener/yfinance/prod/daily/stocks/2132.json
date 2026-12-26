@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:2132",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "MOTHERSON",
     "companyName": "Samvardh. Mothe.",
     "screenerCompanyLink": "https://www.screener.in/company/MOTHERSON/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 174786.0,
+    "peRatio": 35.7,
+    "description": "Motherson Sumi Systems is engaged primarily in the manufacturer and sale of components to automotive original equipment manufacturers. [1]",
     "dataQualityWarnings": [
       "Ignored invalid Yahoo adjusted close on 2002-07-01.",
       "Ignored invalid Yahoo adjusted close on 2002-07-02.",
@@ -95,7 +95,8 @@
       "NSE: Ignored invalid Yahoo adjusted close on 2002-08-22.",
       "NSE: Ignored invalid Yahoo adjusted close on 2002-08-23.",
       "NSE: Ignored invalid Yahoo adjusted close on 2002-08-26.",
-      "NSE: Ignored invalid Yahoo adjusted close on 2002-08-27."
+      "NSE: Ignored invalid Yahoo adjusted close on 2002-08-27.",
+      "Screener weekly closes did not confirm a stable price-scale change for MOTHERSON.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -48755,7 +48756,7 @@
       "boundaryDate": "2020-03-12",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.3203526490552602,
-      "observedAdjCloseRatio": 1.2897015864371686,
+      "observedAdjCloseRatio": 1.2897014954305102,
       "symbol": "MOTHERSON.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 4400,

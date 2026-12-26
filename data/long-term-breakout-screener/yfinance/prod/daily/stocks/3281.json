@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3281",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "SPLPETRO",
     "companyName": "Supreme Petroch.",
     "screenerCompanyLink": "https://www.screener.in/company/SPLPETRO/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 11688.0,
+    "peRatio": 21.8,
+    "description": "Supreme Petrochem Ltd (SPL) is a petrochemical company engaged in the business of manufacturing Polystyrene, Compounds of Styrenics and other Polymers. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for SPLPETRO.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:3788",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "ZEEL",
     "companyName": "Zee Entertainmen",
     "screenerCompanyLink": "https://www.screener.in/company/ZEEL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5312.0,
+    "peRatio": 29.8,
+    "description": "Zee Entertainment Enterprises is mainly in the following businesses: Broadcasting of Satellite Television Channels, Space Selling agent for other satellite television channels, and Sale of Media Content i.e. programs / film rights / feeds /music rights.",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ZEEL.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",

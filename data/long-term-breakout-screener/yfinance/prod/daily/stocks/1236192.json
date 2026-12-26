@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T12:15:32",
+  "generatedAt": "2026-12-26T16:20:17",
   "entity": {
     "id": "stock:1236192",
     "type": "stock",
@@ -12,7 +12,8 @@
     "peRatio": 11.5,
     "description": "Magellanic Cloud Ltd is a technology group operating through subsidiaries across IT/ITES, AI-enabled e-surveillance and drones/UAVs. Motivity Labs and JNIT provide digital engineering and staffing; IVIS/Provigil deliver surveillance platforms, monitoring and systems integration; Scandron develops drones, while Finoux adds fintech capabilities. The group serves enterprises and public-infrastructure customers in India and overseas. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for MCLOUD.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2026-12-24",
