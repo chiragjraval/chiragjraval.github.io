@@ -77,7 +77,7 @@ Unit fixture `test_peak_breakout_buffer_exit_and_fundamental_join`:
 
 ## Confirmed enhancement decisions recorded for later phases
 
-- Breakout logic stays weekly; peaks use weekly `high`, breakout confirmed when weekly `close` is strictly higher than peak `high` (existing 2% buffer and 50-week close EMA entry filter remain as additional gates).
+- Breakout logic stays weekly; peaks use weekly `high`, breakout confirmed when weekly `close` is strictly higher than peak `high` (existing 2% buffer remains, and the entry filter requires close above weekly Supertrend rather than EMA50; close-only indices without Supertrend retain the EMA50 fallback).
 - Open trades trail weekly Supertrend and close on the first weekly close below weekly Supertrend.
 - Supertrend parameters: ATR period 10, multiplier 3.0, applied to adjusted daily and aggregated weekly OHLC.
 - HLC 50-EMAs: `ema50High`, `ema50Close` (compatibility alias `ema50`), `ema50Low`; null until 50 valid observations.

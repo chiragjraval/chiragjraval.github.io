@@ -58,7 +58,8 @@ Enhance the YFinance-backed Long-Term Breakout Screener while preserving the exi
 
 - Breakout detection remains weekly and must use the weekly peak `high`.
 - A breakout is accepted only when the weekly `close` is strictly higher than the previous peak's `high`.
-- The existing 2% breakout buffer and 50-week close EMA entry filter must remain in force unless the requirements explicitly replace them.
+- The existing 2% breakout buffer must remain in force unless the requirements explicitly replace it.
+- Breakout confirmation requires the weekly close to be above the weekly Supertrend value, replacing the 50-week close EMA entry filter. Close-only indices without Supertrend data retain the close-above-EMA50 entry fallback.
 - Once a trade opens, its trail is the weekly Supertrend value.
 - A trade closes on the first weekly candle whose close is below weekly Supertrend.
 - Daily Supertrend and daily HLC EMAs are indicator calculations for charting; they do not trigger breakouts or exits.
@@ -162,8 +163,8 @@ Enhance the YFinance-backed Long-Term Breakout Screener while preserving the exi
 - [x] Compare current weekly close with the previous peak high.
 - [x] Accept the breakout only when close is strictly or inclusively above peak high according to the approved threshold:
   - Requirements state higher than the peak high.
-  - Keep the existing 2% and 50-EMA rules only if they remain an approved additional gate.
-- [x] For current behavior, preserve 2% and close-above-EMA filters unless explicitly changed.
+  - Keep the existing 2% breakout buffer as an additional gate.
+- [x] Require the breakout close to be above weekly Supertrend, replacing the close-above-EMA50 entry filter; keep the EMA50 fallback only for close-only indices without Supertrend data.
 - [x] Keep sub-threshold closes from consuming or moving the same peak.
 - [x] Set entry price to the qualifying candle close.
 
@@ -527,4 +528,4 @@ This is the final enhancement phase. Do not start it until Phases 0-8 are comple
 | 2026-12-26 | Planning | Clarified volume candles as standard OHLC candles with body thickness based on volume | TradingView reference added; no implementation changes made |
 | 2026-12-26 | 0 | Baseline behavior, data contract, chart behavior, and representative fixture outputs recorded in `phase-0-baseline.md` | Python 71 passed; LTB frontend 34 passed; shared frontend 30 passed |
 | 2026-12-26 | 1 | Added Wilder ATR (10) + Supertrend (3.0) and HLC 50-EMAs to analytics, weekly/daily stock JSON contracts, validation, and parity allowlists | Python 74 passed; fixture boundary and generated JSON checks added |
-| 2026-12-26 | 2 | Switched peaks to weekly highs, breakouts to weekly close vs peak high (2% + EMA50 gates retained), exits to first weekly close below weekly Supertrend, added indicator metadata, and bumped schemaVersion to 4 | Python 76 passed; high/close breakout and Supertrend exit tests added; fixture contract revalidated |
+| 2026-12-26 | 2 | Switched peaks to weekly highs, breakouts to weekly close vs peak high (2% buffer + close-above-Supertrend gate, with EMA50 fallback for close-only indices), exits to first weekly close below weekly Supertrend, added indicator metadata, and bumped schemaVersion to 4 | Python 77 passed; high/close breakout and Supertrend entry/exit tests added; fixture contract revalidated |

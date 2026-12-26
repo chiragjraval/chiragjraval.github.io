@@ -3,7 +3,8 @@
 The calculations intentionally mirror the Java implementation (EMA50, dual
 momentum percentile scores, quarterly TTM durability) while the YFinance
 enhancement detects peaks from weekly highs, confirms weekly breakouts from
-closes, and trails trades using weekly Supertrend.
+closes above the prior peak high and weekly Supertrend, and trails trades
+using weekly Supertrend.
 """
 
 from __future__ import annotations
@@ -615,6 +616,13 @@ def _peak_high(row: IndicatorRow) -> float:
     return row.high if row.high is not None else row.price
 
 
+def _passes_breakout_entry_filter(row: IndicatorRow) -> bool:
+    """Require close above weekly Supertrend; close-only indices fall back to EMA50."""
+    if row.supertrend is not None:
+        return row.price > row.supertrend
+    return row.ema50 is not None and row.price > row.ema50
+
+
 def _prefer_oldest_peak(existing: AnalyzedBreakout, candidate: AnalyzedBreakout) -> AnalyzedBreakout:
     if candidate.weeks_to_break != existing.weeks_to_break:
         return candidate if candidate.weeks_to_break > existing.weeks_to_break else existing
@@ -659,8 +667,7 @@ def analyze_breakouts(
         for candidate_index in range(index + 1, size):
             candidate = series.row(candidate_index)
             cleared_peak_buffer = candidate.price - breakout_threshold >= -THRESHOLD_EPSILON
-            above_ema50 = candidate.ema50 is not None and candidate.price > candidate.ema50
-            if cleared_peak_buffer and above_ema50:
+            if cleared_peak_buffer and _passes_breakout_entry_filter(candidate):
                 breakout_index = candidate_index
                 break
         if breakout_index < 0:

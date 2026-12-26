@@ -384,6 +384,40 @@ def test_high_based_peak_and_close_above_peak_high_breakout() -> None:
     assert event.return_pct == pytest.approx((111.0 / 112.5 - 1.0) * 100.0)
 
 
+def test_breakout_requires_close_above_supertrend_instead_of_ema50() -> None:
+    closes = [90.0] * 26
+    highs = [95.0] * 26
+    closes[5] = 100.0
+    highs[5] = 100.0
+    # Clears the peak-high buffer, but close is not above Supertrend yet.
+    closes[12] = 103.0
+    # Close beats Supertrend and sits below EMA50, proving EMA50 is not the gate.
+    closes[13] = 105.0
+    emas = [80.0] * 26
+    emas[12] = 200.0
+    emas[13] = 200.0
+    supers = [1.0] * 26
+    supers[12] = 104.0
+    supers[13] = 104.0
+    series = IndicatorSeries(
+        tuple(
+            _make_series(
+                26,
+                closes=closes,
+                highs=highs,
+                emas=emas,
+                supertrends=supers,
+            )
+        )
+    )
+    analysis = analyze_breakouts(series, date(2025, 7, 4), "stock:1")
+    assert len(analysis.breakouts) == 1
+    event = analysis.breakouts[0]
+    assert event.breakout_date == series.row(13).date
+    assert event.entry_price == pytest.approx(105.0)
+    assert event.status == "OPEN"
+
+
 def test_supertrend_exit_ignores_ema50_and_open_trade_uses_latest_close() -> None:
     closes = [90.0] * 26
     highs = [95.0] * 26
