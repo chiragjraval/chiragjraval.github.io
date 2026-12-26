@@ -150,51 +150,51 @@ Enhance the YFinance-backed Long-Term Breakout Screener while preserving the exi
 
 ### 7.1 High-based peak detection
 
-- [ ] Replace the peak comparison price source with weekly candle `high`.
-- [ ] Keep the 5-neighbor local peak rule on weekly candles.
-- [ ] Store `peakPrice` as the peak candle's high.
-- [ ] Preserve `peakDate` and existing duplicate-breakout resolution.
-- [ ] Recalculate ATH from the peak at peak formation time, not from a later candle.
+- [x] Replace the peak comparison price source with weekly candle `high`.
+- [x] Keep the 5-neighbor local peak rule on weekly candles.
+- [x] Store `peakPrice` as the peak candle's high.
+- [x] Preserve `peakDate` and existing duplicate-breakout resolution.
+- [x] Recalculate ATH from the peak at peak formation time, not from a later candle.
 
 ### 7.2 Close-based breakout confirmation
 
-- [ ] Scan forward only on weekly candles.
-- [ ] Compare current weekly close with the previous peak high.
-- [ ] Accept the breakout only when close is strictly or inclusively above peak high according to the approved threshold:
+- [x] Scan forward only on weekly candles.
+- [x] Compare current weekly close with the previous peak high.
+- [x] Accept the breakout only when close is strictly or inclusively above peak high according to the approved threshold:
   - Requirements state higher than the peak high.
   - Keep the existing 2% and 50-EMA rules only if they remain an approved additional gate.
-- [ ] For current behavior, preserve 2% and close-above-EMA filters unless explicitly changed.
-- [ ] Keep sub-threshold closes from consuming or moving the same peak.
-- [ ] Set entry price to the qualifying candle close.
+- [x] For current behavior, preserve 2% and close-above-EMA filters unless explicitly changed.
+- [x] Keep sub-threshold closes from consuming or moving the same peak.
+- [x] Set entry price to the qualifying candle close.
 
 ### 7.3 Weekly Supertrend trade exit
 
-- [ ] Remove close/EMA50 trail dependency for YFinance enhanced trades after approval.
-- [ ] Scan after the breakout candle for the first weekly close below weekly Supertrend.
-- [ ] Close the trade on that candle.
-- [ ] Store exit date and exit close.
-- [ ] Keep open trades as OPEN with exit date set to `asOfWeek` and latest close used as provisional exit.
-- [ ] Recalculate hold weeks and return percentage against the Supertrend exit or open latest close.
-- [ ] Retain existing ATH, long-term, short-term, momentum, and fundamentals joins.
+- [x] Remove close/EMA50 trail dependency for YFinance enhanced trades after approval.
+- [x] Scan after the breakout candle for the first weekly close below weekly Supertrend.
+- [x] Close the trade on that candle.
+- [x] Store exit date and exit close.
+- [x] Keep open trades as OPEN with exit date set to `asOfWeek` and latest close used as provisional exit.
+- [x] Recalculate hold weeks and return percentage against the Supertrend exit or open latest close.
+- [x] Retain existing ATH, long-term, short-term, momentum, and fundamentals joins.
 
 ### 7.4 Contract and validation updates
 
-- [ ] Add or update weekly stock columns for Supertrend and HLC EMAs.
-- [ ] Add daily stock columns for Supertrend and HLC EMAs.
-- [ ] Keep `price`/`close` compatibility where appropriate.
-- [ ] Add schema fields for indicator direction and period metadata.
-- [ ] Add `schemaVersion` bump to the YFinance detail and summary contracts.
-- [ ] Update JSON validation and parity checks.
-- [ ] Ensure retry-failed and partial merge preserve all new fields.
+- [x] Add or update weekly stock columns for Supertrend and HLC EMAs.
+- [x] Add daily stock columns for Supertrend and HLC EMAs.
+- [x] Keep `price`/`close` compatibility where appropriate.
+- [x] Add schema fields for indicator direction and period metadata.
+- [x] Add `schemaVersion` bump to the YFinance detail and summary contracts.
+- [x] Update JSON validation and parity checks.
+- [x] Ensure retry-failed and partial merge preserve all new fields.
 
 **Phase 2 exit criteria**
 
-- [ ] Peak tests prove high-based peaks and close-based confirmation.
-- [ ] Trade tests prove Supertrend entry/exit behavior.
-- [ ] Existing ATH and short/long-term classification tests remain stable except for explicitly changed values.
-- [ ] Contract validation passes for weekly and daily documents.
-- [ ] Commit and push the Phase 2 changes.
-- [ ] Mark completed Phase 2 checklist items and update the Progress Log.
+- [x] Peak tests prove high-based peaks and close-based confirmation.
+- [x] Trade tests prove Supertrend entry/exit behavior.
+- [x] Existing ATH and short/long-term classification tests remain stable except for explicitly changed values.
+- [x] Contract validation passes for weekly and daily documents.
+- [x] Commit and push the Phase 2 changes.
+- [x] Mark completed Phase 2 checklist items and update the Progress Log.
 
 ## 8. Phase 3 - Dataset and pipeline integration
 
@@ -527,3 +527,4 @@ This is the final enhancement phase. Do not start it until Phases 0-8 are comple
 | 2026-12-26 | Planning | Clarified volume candles as standard OHLC candles with body thickness based on volume | TradingView reference added; no implementation changes made |
 | 2026-12-26 | 0 | Baseline behavior, data contract, chart behavior, and representative fixture outputs recorded in `phase-0-baseline.md` | Python 71 passed; LTB frontend 34 passed; shared frontend 30 passed |
 | 2026-12-26 | 1 | Added Wilder ATR (10) + Supertrend (3.0) and HLC 50-EMAs to analytics, weekly/daily stock JSON contracts, validation, and parity allowlists | Python 74 passed; fixture boundary and generated JSON checks added |
+| 2026-12-26 | 2 | Switched peaks to weekly highs, breakouts to weekly close vs peak high (2% + EMA50 gates retained), exits to first weekly close below weekly Supertrend, added indicator metadata, and bumped schemaVersion to 4 | Python 76 passed; high/close breakout and Supertrend exit tests added; fixture contract revalidated |

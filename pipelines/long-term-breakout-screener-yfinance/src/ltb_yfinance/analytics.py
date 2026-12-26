@@ -1,8 +1,9 @@
 """Analytics ported from the Java Long-Term Breakout pipeline.
 
 The calculations intentionally mirror the Java implementation (EMA50, dual
-momentum percentile scores, quarterly TTM durability, peaks, breakouts and
-EMA50 trail exits) so fixture output is comparable between both pipelines.
+momentum percentile scores, quarterly TTM durability) while the YFinance
+enhancement detects peaks from weekly highs, confirms weekly breakouts from
+closes, and trails trades using weekly Supertrend.
 """
 
 from __future__ import annotations
@@ -48,6 +49,18 @@ class IndicatorRow:
     ema50_low: float | None = None
     supertrend: float | None = None
     supertrend_direction: str | None = None
+    high: float | None = None
+    low: float | None = None
+
+
+def indicator_metadata() -> dict[str, object]:
+    """Return the persisted indicator period and direction contract metadata."""
+    return {
+        "emaPeriod": EMA_PERIOD,
+        "supertrendAtrPeriod": SUPERTREND_ATR_PERIOD,
+        "supertrendMultiplier": SUPERTREND_MULTIPLIER,
+        "supertrendDirectionValues": [TREND_UP, TREND_DOWN],
+    }
 
 
 @dataclass(frozen=True)
@@ -456,6 +469,8 @@ def compute_indicator_series(
 
         volume = volumes[index] if volumes is not None else None
         volume_ema = volume_ema50[index] if volume_ema50 is not None else None
+        high = highs[index] if highs is not None else None
+        low = lows[index] if lows is not None else None
         hlc = hlc_rows[index]
         rows.append(
             IndicatorRow(
@@ -476,6 +491,8 @@ def compute_indicator_series(
                 ema50_low=hlc.ema50_low,
                 supertrend=hlc.supertrend,
                 supertrend_direction=hlc.supertrend_direction,
+                high=high,
+                low=low,
             )
         )
 
@@ -593,6 +610,11 @@ def find_latest_on_or_before(
     return None
 
 
+def _peak_high(row: IndicatorRow) -> float:
+    """Use the weekly candle high when available; close-only indices use close."""
+    return row.high if row.high is not None else row.price
+
+
 def _prefer_oldest_peak(existing: AnalyzedBreakout, candidate: AnalyzedBreakout) -> AnalyzedBreakout:
     if candidate.weeks_to_break != existing.weeks_to_break:
         return candidate if candidate.weeks_to_break > existing.weeks_to_break else existing
@@ -615,10 +637,13 @@ def analyze_breakouts(
     breakouts: list[AnalyzedBreakout] = []
 
     for index in range(PEAK_NEIGHBOR_WEEKS, size - PEAK_NEIGHBOR_WEEKS):
-        peak_price = series.row(index).price
+        peak_price = _peak_high(series.row(index))
         is_peak = True
         for offset in range(1, PEAK_NEIGHBOR_WEEKS + 1):
-            if peak_price <= series.row(index - offset).price or peak_price <= series.row(index + offset).price:
+            if (
+                peak_price <= _peak_high(series.row(index - offset))
+                or peak_price <= _peak_high(series.row(index + offset))
+            ):
                 is_peak = False
                 break
         if not is_peak:
@@ -626,7 +651,7 @@ def analyze_breakouts(
 
         prior_ath = -math.inf
         for ath_index in range(0, index + 1):
-            prior_ath = max(prior_ath, series.row(ath_index).price)
+            prior_ath = max(prior_ath, _peak_high(series.row(ath_index)))
         is_ath = peak_price >= prior_ath - THRESHOLD_EPSILON
 
         breakout_threshold = peak_price * (1.0 + BREAKOUT_MIN_PCT / 100.0)
@@ -669,7 +694,7 @@ def analyze_breakouts(
         exit_index = -1
         for candidate_index in range(breakout_index + 1, size):
             candidate = series.row(candidate_index)
-            if candidate.ema50 is not None and candidate.price < candidate.ema50:
+            if candidate.supertrend is not None and candidate.price < candidate.supertrend:
                 exit_index = candidate_index
                 break
         status = "CLOSED" if exit_index >= 0 else "OPEN"

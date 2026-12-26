@@ -23,12 +23,13 @@ from .analytics import (
     compute_durability,
     compute_hlc_indicators,
     compute_indicator_series,
+    indicator_metadata,
 )
 from .models import CollectedStock, DataQuality, IndexData, IndicesConfig
 from .timeutils import completed_week_cutoff, format_generated_at, up_to_date, week_stamp_friday
 from .yfinance_client import ADJUSTMENT_MODE
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 GENERATED_BY = "ltb-yfinance"
 PRICE_SOURCE = "yfinance"
 INDEX_PRICE_SOURCE = "screener"
@@ -426,6 +427,7 @@ def build_stock_outputs(
         "selectedExchange": stock.selected_exchange,
         "appliedOverrides": [dict(item) for item in stock.applied_overrides],
         "appliedSplitAdjustments": [dict(item) for item in stock.applied_split_adjustments],
+        "indicatorMetadata": indicator_metadata(),
     }
 
     this_week_breakouts = [
@@ -507,6 +509,7 @@ def build_stock_daily_output(
         "selectedExchange": stock.selected_exchange,
         "appliedOverrides": [dict(item) for item in stock.applied_overrides],
         "appliedSplitAdjustments": [dict(item) for item in stock.applied_split_adjustments],
+        "indicatorMetadata": indicator_metadata(),
     }
 
 

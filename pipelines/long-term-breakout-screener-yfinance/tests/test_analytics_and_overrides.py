@@ -249,6 +249,9 @@ def test_peak_breakout_buffer_exit_and_fundamental_join() -> None:
                 absolute_score=None,
                 relative_score=None,
                 momentum_score=88.0 if index == 12 else None,
+                high=price,
+                supertrend=101.0 if index == 13 else 80.0,
+                supertrend_direction="DOWN" if index == 13 else "UP",
             )
         )
     series = IndicatorSeries(tuple(rows))
@@ -287,6 +290,139 @@ def test_peak_breakout_buffer_exit_and_fundamental_join() -> None:
     assert event.fundamentals_quarter == date(2025, 1, 31)
     assert event.sales_durability == pytest.approx(100.0)
     assert event.net_profit_durability == pytest.approx(100.0)
+
+
+def _make_series(
+    count: int,
+    *,
+    closes: list[float],
+    highs: list[float] | None = None,
+    emas: list[float] | None = None,
+    supertrends: list[float | None] | None = None,
+) -> list[IndicatorRow]:
+    start = date(2025, 1, 3)
+    rows: list[IndicatorRow] = []
+    for index in range(count):
+        close = closes[index]
+        high = highs[index] if highs is not None else close
+        ema = emas[index] if emas is not None else 80.0
+        supertrend = supertrends[index] if supertrends is not None else 1.0
+        rows.append(
+            IndicatorRow(
+                date=start + timedelta(days=7 * index),
+                price=close,
+                ema50=ema,
+                volume=1000.0,
+                volume_ema50=1000.0,
+                roc13=None,
+                roc26=None,
+                roc52=None,
+                benchmark_roc26=None,
+                relative_return=None,
+                absolute_score=None,
+                relative_score=None,
+                momentum_score=None,
+                high=high,
+                supertrend=supertrend,
+                supertrend_direction=None if supertrend is None else "UP",
+            )
+        )
+    return rows
+
+
+def test_high_based_peak_and_close_above_peak_high_breakout() -> None:
+    closes = [90.0] * 26
+    highs = [95.0] * 26
+    emas = [80.0] * 26
+    # Earlier high (outside the peak's 5-week neighbor window) makes it non-ATH.
+    highs[2] = 120.0
+    # Peak candle: high 110, close 100. Neighbors must stay below 110.
+    highs[10] = 110.0
+    closes[10] = 100.0
+    # Sub-threshold close still above peak close but below 110 * 1.02.
+    closes[16] = 112.0
+    highs[16] = 113.0
+    emas[16] = 95.0
+    # First qualifying close strictly above peak high with 2% buffer and EMA50.
+    closes[17] = 112.5
+    highs[17] = 114.0
+    emas[17] = 95.0
+    supers = [80.0] * 26
+    supers[18] = 115.0
+    closes[18] = 111.0
+    emas[18] = 70.0  # still above EMA, proving exit uses Supertrend only
+
+    series = IndicatorSeries(
+        tuple(
+            _make_series(
+                26,
+                closes=closes,
+                highs=highs,
+                emas=emas,
+                supertrends=supers,
+            )
+        )
+    )
+    analysis = analyze_breakouts(series, date(2025, 7, 4), "stock:1")
+
+    broken = [peak for peak in analysis.peaks if peak.status == "BROKEN"]
+    assert len(broken) == 1
+    assert broken[0].date == series.row(10).date
+    assert broken[0].price == pytest.approx(110.0)
+    assert broken[0].breakout_date == series.row(17).date
+
+    event = analysis.breakouts[0]
+    assert event.peak_price == pytest.approx(110.0)
+    assert event.breakout_date == series.row(17).date
+    assert event.entry_price == pytest.approx(112.5)
+    assert event.weeks_to_break == 7
+    assert event.is_ath is False
+    assert event.status == "CLOSED"
+    assert event.exit_date == series.row(18).date
+    assert event.exit_price == pytest.approx(111.0)
+    assert event.hold_weeks == 1
+    assert event.return_pct == pytest.approx((111.0 / 112.5 - 1.0) * 100.0)
+
+
+def test_supertrend_exit_ignores_ema50_and_open_trade_uses_latest_close() -> None:
+    closes = [90.0] * 26
+    highs = [95.0] * 26
+    closes[5] = 100.0
+    highs[5] = 100.0
+    closes[12] = 103.0
+    highs[12] = 104.0
+    # Close falls below EMA50 after breakout but stays above Supertrend.
+    closes[13] = 99.0
+    highs[13] = 100.0
+    supers: list[float | None] = [80.0] * 26
+    supers[13] = 95.0
+    for index in range(14, 26):
+        supers[index] = None  # warm-up / missing Supertrend cannot trigger an exit
+    closes[14] = 50.0
+    closes[25] = 50.0
+    emas = [80.0] * 26
+    emas[13] = 105.0
+
+    series = IndicatorSeries(
+        tuple(
+            _make_series(
+                26,
+                closes=closes,
+                highs=highs,
+                emas=emas,
+                supertrends=supers,
+            )
+        )
+    )
+    analysis = analyze_breakouts(series, date(2025, 7, 4), "stock:1")
+    assert len(analysis.breakouts) == 1
+    event = analysis.breakouts[0]
+    assert event.status == "OPEN"
+    assert event.breakout_date == series.row(12).date
+    assert event.exit_date == date(2025, 7, 4)
+    assert event.exit_price == pytest.approx(50.0)
+    assert event.hold_weeks == 13
+    assert event.return_pct == pytest.approx((50.0 / 103.0 - 1.0) * 100.0)
 
 
 def test_override_loader_validates_schema_and_duplicate_keys(tmp_path: Path) -> None:

@@ -2,9 +2,10 @@
 
 Contract parity is the gate: the new yfinance dataset must publish the same
 required files/entities/columns as the Java dataset, with only the documented
-schema-v3 additives (OHLC columns, daily files, source/adjustment metadata, and
-mapping/override/data-quality audit metadata). Price-derived value differences
-are reported as diagnostics, not as contract failures.
+additives (OHLC columns, HLC EMA/Supertrend indicator fields, daily files,
+source/adjustment metadata, indicator metadata, and mapping/override/data-quality
+audit metadata). Price-derived value differences are reported as diagnostics,
+not as contract failures.
 """
 
 from __future__ import annotations
@@ -20,10 +21,12 @@ from pathlib import Path
 from typing import Any, Sequence
 
 from .config import DEFAULT_OVERRIDES_FILE
+from .dataset import SCHEMA_VERSION
 from .mapping import build_unresolved_report, load_mapping, summarize_mapping
 from .overrides import load_overrides
 
 REPORT_SCHEMA_VERSION = 1
+SUPPORTED_OLD_SCHEMA_VERSIONS = frozenset({3, SCHEMA_VERSION})
 ROUNDING_TOLERANCE = 0.01
 
 REQUIRED_SUMMARY_KEYS = (
@@ -150,6 +153,7 @@ ALLOWED_STOCK_DETAIL_ADDITIVE = frozenset(
         "appliedOverrides",
         "appliedSplitAdjustments",
         "dataQualityWarnings",
+        "indicatorMetadata",
     }
 )
 REQUIRED_INDEX_DETAIL_KEYS = (
@@ -252,7 +256,7 @@ DAILY_COLUMNS = (
     "supertrendDirection",
 )
 
-# Fields that legacy Java datasets may have emitted but the current schema-v3
+# Fields that legacy Java datasets may have emitted but the current schema-v4
 # public contract intentionally does not publish. They are ignored only on the
 # old side; a current dataset must not add them back.
 LEGACY_OLD_ONLY_FIELDS = frozenset({"cagrPct"})
@@ -623,9 +627,12 @@ def _check_daily_document(
         "daily",
         "appliedOverrides",
         "appliedSplitAdjustments",
+        "indicatorMetadata",
     ):
         if key not in detail:
             errors.append(f"{label}: missing required field '{key}'")
+    if "indicatorMetadata" in detail and not isinstance(detail.get("indicatorMetadata"), dict):
+        errors.append(f"{label}: indicatorMetadata must be an object")
     daily = detail.get("daily")
     if not isinstance(daily, dict):
         errors.append(f"{label}: daily must be an object")
@@ -827,11 +834,14 @@ def build_parity_report(
             errors,
             observed_additive,
         )
-        if old_summary.get("schemaVersion") != new_summary.get("schemaVersion"):
+        old_version = old_summary.get("schemaVersion")
+        new_version = new_summary.get("schemaVersion")
+        if new_version != SCHEMA_VERSION:
             errors.append(
-                "summary.json: schemaVersion differs "
-                f"(old={old_summary.get('schemaVersion')}, new={new_summary.get('schemaVersion')})"
+                f"summary.json: new schemaVersion must be {SCHEMA_VERSION} (got {new_version})"
             )
+        if old_version not in SUPPORTED_OLD_SCHEMA_VERSIONS:
+            errors.append(f"summary.json: unsupported old schemaVersion {old_version}")
         _check_keys(
             "summary.json.benchmark",
             old_summary.get("benchmark"),
@@ -866,11 +876,14 @@ def build_parity_report(
             errors,
             observed_additive,
         )
-        if old_breakouts.get("schemaVersion") != new_breakouts.get("schemaVersion"):
+        old_version = old_breakouts.get("schemaVersion")
+        new_version = new_breakouts.get("schemaVersion")
+        if new_version != SCHEMA_VERSION:
             errors.append(
-                "breakouts.json: schemaVersion differs "
-                f"(old={old_breakouts.get('schemaVersion')}, new={new_breakouts.get('schemaVersion')})"
+                f"breakouts.json: new schemaVersion must be {SCHEMA_VERSION} (got {new_version})"
             )
+        if old_version not in SUPPORTED_OLD_SCHEMA_VERSIONS:
+            errors.append(f"breakouts.json: unsupported old schemaVersion {old_version}")
         old_events = old_breakouts.get("breakouts")
         new_events = new_breakouts.get("breakouts")
         if not isinstance(old_events, list) or not isinstance(new_events, list):
@@ -1262,9 +1275,9 @@ def build_parity_report(
                 {_normalize_additive_label(label) for label in observed_additive}
             ),
             "expectedAdditiveNotes": [
-                "Schema-v3 additive metadata: priceSource/indexPriceSource/adjustmentMode/generatedBy.",
-                "Stock summaries add dailyFile and data-quality warnings; stock details add OHLC columns and override/selection/data-quality audit metadata.",
-                "New dataset adds daily OHLCV files and dataQuality.mapping; zero or more active overrides are audited in stock details.",
+                "Schema-v4 additive metadata: priceSource/indexPriceSource/adjustmentMode/generatedBy.",
+                "Stock summaries add dailyFile and data-quality warnings; stock details add OHLC columns, HLC EMA/Supertrend indicator fields, indicatorMetadata, and override/selection/data-quality audit metadata.",
+                "New dataset adds daily OHLCV indicator files and dataQuality.mapping; zero or more active overrides are audited in stock details.",
             ],
         },
         "valueDiagnostics": {
@@ -1330,7 +1343,7 @@ def build_parity_report(
             "mapping": mapping_info,
         },
         "notes": [
-            "Contract parity checks required Java baseline fields/files/columns as a subset of the new schema-v3 contract, plus documented additive OHLC/daily/source/audit metadata.",
+            "Contract parity checks required Java baseline fields/files/columns as a subset of the new schema-v4 contract, plus documented additive OHLC/daily/indicator/source/audit metadata.",
             "Weekly row-count and latest-date differences across sources are value diagnostics, not contract failures; date ordering and row widths are still validated.",
             "Price and momentum differences are expected where yfinance and Screener use different price sources or adjustment conventions.",
             "Small numeric differences (<= 0.01) in quarterly fundamentals reflect Java output rounding vs Python full-precision serialization; larger differences should be reviewed.",

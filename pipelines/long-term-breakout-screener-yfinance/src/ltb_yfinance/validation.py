@@ -1,4 +1,4 @@
-"""Contract validation for the yfinance Long-Term Breakout dataset (schema v3)."""
+"""Contract validation for the yfinance Long-Term Breakout dataset (schema v4)."""
 
 from __future__ import annotations
 
@@ -8,7 +8,14 @@ from datetime import date
 from pathlib import Path
 from typing import Any, Sequence
 
-from .analytics import LONG_TERM_MIN_WEEKS
+from .analytics import (
+    EMA_PERIOD,
+    LONG_TERM_MIN_WEEKS,
+    SUPERTREND_ATR_PERIOD,
+    SUPERTREND_MULTIPLIER,
+    TREND_DOWN,
+    TREND_UP,
+)
 from .dataset import (
     ADJUSTMENT_MODE,
     GENERATED_BY,
@@ -188,6 +195,28 @@ def _validate_weekly(
         _score_or_none(row[momentum_index], f"{ctx}.momentumScore")
 
 
+def _validate_indicator_metadata(metadata: Any, ctx: str) -> None:
+    _require(isinstance(metadata, dict), f"{ctx} must be an object")
+    _require(
+        _integer(metadata.get("emaPeriod"), f"{ctx}.emaPeriod") == EMA_PERIOD,
+        f"{ctx}.emaPeriod must be {EMA_PERIOD}",
+    )
+    _require(
+        _integer(metadata.get("supertrendAtrPeriod"), f"{ctx}.supertrendAtrPeriod")
+        == SUPERTREND_ATR_PERIOD,
+        f"{ctx}.supertrendAtrPeriod must be {SUPERTREND_ATR_PERIOD}",
+    )
+    _nearly_equal(
+        _number(metadata.get("supertrendMultiplier"), f"{ctx}.supertrendMultiplier"),
+        SUPERTREND_MULTIPLIER,
+        f"{ctx}.supertrendMultiplier must be {SUPERTREND_MULTIPLIER}",
+    )
+    _require(
+        metadata.get("supertrendDirectionValues") == [TREND_UP, TREND_DOWN],
+        f"{ctx}.supertrendDirectionValues must be [{TREND_UP!r}, {TREND_DOWN!r}]",
+    )
+
+
 def _validate_applied_overrides(applied_overrides: Any, ctx: str) -> None:
     _require(isinstance(applied_overrides, list), f"{ctx} must be an array")
     for index, item in enumerate(applied_overrides):
@@ -293,7 +322,10 @@ def _validate_stock_entity(entity: Any, ctx: str, expected_id: str, *, type_name
 
 def _validate_stock_daily_document(daily_document: Any, ctx: str, expected_id: str) -> None:
     _require(isinstance(daily_document, dict), f"{ctx} must not be null")
-    _require(daily_document.get("schemaVersion") == SCHEMA_VERSION, f"{ctx}.schemaVersion must be 3")
+    _require(
+        daily_document.get("schemaVersion") == SCHEMA_VERSION,
+        f"{ctx}.schemaVersion must be {SCHEMA_VERSION}",
+    )
     _nonblank(daily_document.get("generatedAt"), f"{ctx}.generatedAt")
     as_of_week = _date_text(daily_document.get("asOfWeek"), f"{ctx}.asOfWeek")
     _validate_stock_entity(daily_document.get("entity"), f"{ctx}.entity", expected_id, type_name="stock")
@@ -320,6 +352,7 @@ def _validate_stock_daily_document(daily_document: Any, ctx: str, expected_id: s
             daily_document["appliedSplitAdjustments"],
             f"{ctx}.appliedSplitAdjustments",
         )
+    _validate_indicator_metadata(daily_document.get("indicatorMetadata"), f"{ctx}.indicatorMetadata")
 
     daily = daily_document.get("daily")
     _require(isinstance(daily, dict), f"{ctx}.daily must not be null")
@@ -426,7 +459,10 @@ def _validate_detail_breakouts(breakouts: Any, ctx: str) -> None:
 
 def _validate_stock_detail(detail: Any, ctx: str, expected_id: str) -> None:
     _require(isinstance(detail, dict), f"{ctx} must not be null")
-    _require(detail.get("schemaVersion") == SCHEMA_VERSION, f"{ctx}.schemaVersion must be 3")
+    _require(
+        detail.get("schemaVersion") == SCHEMA_VERSION,
+        f"{ctx}.schemaVersion must be {SCHEMA_VERSION}",
+    )
     _nonblank(detail.get("generatedAt"), f"{ctx}.generatedAt")
     _date_text(detail.get("asOfWeek"), f"{ctx}.asOfWeek")
     entity = detail.get("entity")
@@ -454,11 +490,15 @@ def _validate_stock_detail(detail: Any, ctx: str, expected_id: str) -> None:
             detail["appliedSplitAdjustments"],
             f"{ctx}.appliedSplitAdjustments",
         )
+    _validate_indicator_metadata(detail.get("indicatorMetadata"), f"{ctx}.indicatorMetadata")
 
 
 def _validate_index_detail(detail: Any, ctx: str, expected_id: str) -> None:
     _require(isinstance(detail, dict), f"{ctx} must not be null")
-    _require(detail.get("schemaVersion") == SCHEMA_VERSION, f"{ctx}.schemaVersion must be 3")
+    _require(
+        detail.get("schemaVersion") == SCHEMA_VERSION,
+        f"{ctx}.schemaVersion must be {SCHEMA_VERSION}",
+    )
     _nonblank(detail.get("generatedAt"), f"{ctx}.generatedAt")
     _date_text(detail.get("asOfWeek"), f"{ctx}.asOfWeek")
     entity = detail.get("entity")
@@ -641,7 +681,10 @@ def _validate_index_summary(dataset: AssembledDataset, as_of_week: date, index: 
 def _validate_flat_breakouts(dataset: AssembledDataset, summary: dict[str, Any]) -> None:
     breakouts = dataset.breakouts
     _require(isinstance(breakouts, dict), "breakouts document must not be null")
-    _require(breakouts.get("schemaVersion") == SCHEMA_VERSION, "breakouts.schemaVersion must be 3")
+    _require(
+        breakouts.get("schemaVersion") == SCHEMA_VERSION,
+        f"breakouts.schemaVersion must be {SCHEMA_VERSION}",
+    )
     _nonblank(breakouts.get("generatedAt"), "breakouts.generatedAt")
     _require(breakouts.get("generatedAt") == summary.get("generatedAt"), "breakouts.generatedAt must match summary.generatedAt")
     _require(breakouts.get("asOfWeek") == summary.get("asOfWeek"), "breakouts.asOfWeek must match summary.asOfWeek")
@@ -697,7 +740,10 @@ def validate_dataset(dataset: AssembledDataset) -> None:
     _require(dataset is not None, "dataset must not be null")
     summary = dataset.summary
     _require(isinstance(summary, dict), "summary must not be null")
-    _require(summary.get("schemaVersion") == SCHEMA_VERSION, "summary.schemaVersion must be 3")
+    _require(
+        summary.get("schemaVersion") == SCHEMA_VERSION,
+        f"summary.schemaVersion must be {SCHEMA_VERSION}",
+    )
     _nonblank(summary.get("generatedAt"), "summary.generatedAt")
     _require(summary.get("priceSource") == PRICE_SOURCE, f"summary.priceSource must be {PRICE_SOURCE!r}")
     _require(summary.get("indexPriceSource") == INDEX_PRICE_SOURCE, f"summary.indexPriceSource must be {INDEX_PRICE_SOURCE!r}")

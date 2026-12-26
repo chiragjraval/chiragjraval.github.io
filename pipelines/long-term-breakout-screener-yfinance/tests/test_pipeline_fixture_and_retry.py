@@ -124,7 +124,7 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
 
     summary = _read_json(output_dir / "summary.json")
     breakouts = _read_json(output_dir / "breakouts.json")
-    assert summary["schemaVersion"] == 3
+    assert summary["schemaVersion"] == 4
     assert summary["generatedAt"] == "2026-12-18T21:00:00"
     assert summary["asOfWeek"] == "2026-12-11"
     assert len(summary["weeklyDates"]) == 140
@@ -161,7 +161,7 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert xyz["isLongTermBreakoutThisWeek"] is True
     assert len(xyz["thisWeekBreakouts"]) == 1
     assert xyz["longTermBreakoutCount"] == 2
-    assert xyz["openTradeCount"] == 2
+    assert xyz["openTradeCount"] == 1
     xyz_week = xyz["thisWeekBreakouts"][0]
     assert xyz_week["eventId"] == "stock:2726:2025-09-19:2026-12-11"
     assert xyz_week["weeksToBreak"] == 64
@@ -183,7 +183,7 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert abc["thisWeekBreakouts"][0]["exitPrice"] == pytest.approx(103.0)
 
     xyz_detail = _read_json(output_dir / "details/stocks/2726.json")
-    assert xyz_detail["schemaVersion"] == 3
+    assert xyz_detail["schemaVersion"] == 4
     assert xyz_detail["generatedAt"] == "2026-12-18T21:00:00"
     assert xyz_detail["entity"]["id"] == "stock:2726"
     assert "XYZ Ltd manufactures widgets" in xyz_detail["entity"]["description"]
@@ -250,9 +250,15 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert xyz_detail["selectedSymbol"] == "XYZ.NS"
     assert xyz_detail["selectedExchange"] == "NSE"
     assert xyz_detail["appliedOverrides"] == []
+    assert xyz_detail["indicatorMetadata"] == {
+        "emaPeriod": 50,
+        "supertrendAtrPeriod": 10,
+        "supertrendMultiplier": 3.0,
+        "supertrendDirectionValues": ["UP", "DOWN"],
+    }
 
     xyz_daily = _read_json(output_dir / "daily/stocks/2726.json")
-    assert xyz_daily["schemaVersion"] == 3
+    assert xyz_daily["schemaVersion"] == 4
     assert xyz_daily["generatedAt"] == "2026-12-18T21:00:00"
     assert xyz_daily["asOfWeek"] == "2026-12-11"
     assert xyz_daily["entity"] == xyz_detail["entity"]
@@ -262,6 +268,7 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert xyz_daily["adjustmentMode"] == "yfinance_auto_adjust_false"
     assert xyz_daily["generatedBy"] == "ltb-yfinance"
     assert xyz_daily["appliedOverrides"] == []
+    assert xyz_daily["indicatorMetadata"] == xyz_detail["indicatorMetadata"]
     assert xyz_daily["daily"]["columns"] == [
         "date",
         "open",
@@ -310,7 +317,7 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert len(abc_daily["daily"]["rows"]) == 140
     assert not (output_dir / "daily/stocks/nifty-50.json").exists()
 
-    assert breakouts["schemaVersion"] == 3
+    assert breakouts["schemaVersion"] == 4
     assert breakouts["generatedAt"] == "2026-12-18T21:00:00"
     assert breakouts["asOfWeek"] == "2026-12-11"
     assert breakouts["priceSource"] == "yfinance"
@@ -329,8 +336,10 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     earlier = next(event for event in flat if event["breakoutYear"] == 2025)
     assert earlier["weeksToBreak"] >= 50
     assert earlier["isLongTerm"] is True
-    assert earlier["holdWeeks"] == 69
-    assert earlier["exitPrice"] == pytest.approx(160.0)
+    assert earlier["status"] == "CLOSED"
+    assert earlier["exitDate"] == "2025-10-10"
+    assert earlier["holdWeeks"] == 8
+    assert earlier["exitPrice"] == pytest.approx(132.0)
 
     indices = {index["indexId"]: index for index in summary["indices"]}
     assert set(indices) == {"nifty-50", "nifty-500", "nifty-midcap-150", "nifty-smallcap-250"}
@@ -733,11 +742,16 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
     assert abc_detail["generatedAt"] == "2026-12-18T21:30:00"
     assert abc_detail["selectedSymbol"] == "ABC.NS"
     assert abc_detail["weekly"]["columns"][:6] == ["date", "price", "open", "high", "low", "close"]
+    assert len(abc_detail["weekly"]["columns"]) == 14
+    assert len(abc_detail["weekly"]["rows"][-1]) == 14
+    assert abc_detail["indicatorMetadata"]["emaPeriod"] == 50
     abc_daily = _read_json(output_dir / "daily/stocks/100.json")
     assert abc_daily["generatedAt"] == "2026-12-18T21:30:00"
     assert abc_daily["selectedSymbol"] == "ABC.NS"
     assert abc_daily["entity"] == abc_detail["entity"]
     assert len(abc_daily["daily"]["rows"]) == 140
+    assert len(abc_daily["daily"]["columns"]) == 11
+    assert abc_daily["indicatorMetadata"] == abc_detail["indicatorMetadata"]
 
     merged_breakouts = _read_json(output_dir / "breakouts.json")
     assert merged_breakouts["generatedAt"] == "2026-12-18T21:30:00"
