@@ -28,4 +28,9 @@ The Long-Term Breakout Screener and NHB Residex implementations are examples
 of this separation: a Java pipeline writes static JSON, a React/Vite app reads
 it, and a scoped workflow publishes only the app and production data paths.
 The Long-Term Breakout Screener runs Friday 21:00 IST (`30 15 * * 5` UTC).
+The parallel YFinance LTB workflow runs Friday 21:15 IST (`45 15 * * 5` UTC);
+it publishes to its own `data/long-term-breakout-screener/yfinance/` path and
+does not replace the Java pipeline's dataset. It uses one selected exchange
+history per stock, not summed NSE+BSE volumes, and applies split adjustments to
+OHLCV before weekly aggregation.
 The NHB Residex workflow runs Friday 21:00 IST (`30 15 * * 5` UTC).

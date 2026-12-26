@@ -6,23 +6,20 @@ financial analytics apps. The planned canonical host is
 in place until the manual rename and cutover are approved.
 
 ```text
-public/                                Personal home and Financial Data Lab pages
-shared/config/site.js                  Site identity, navigation, and route registry
-shared/ui/site-shell.js                Framework-neutral navigation shell
-shared/theme/tokens.css                Shared colors, typography, and content styles
-apps/common-screener-components/       Source-only shared React components and SVG chart primitives
-apps/long-term-breakout-screener/      React/Vite long-term breakout screener interface
-  |                                    Fetches static JSON; no application backend
-data/long-term-breakout-screener/{test,prod}
-  ^                                    Weekly summary, stock breakouts, and detail JSON
-pipelines/long-term-breakout-screener/ Java 25 / Maven executable collector and analyzer
-  |
-pipelines/common-screener-components/  Java library shared by screener pipelines
-  |                                    HTTP pacing/retry, Screener parsers, indicators, JSON I/O
-apps/nhb-residex-comparison/           React/Vite NHB and NIFTY comparison interface
-  |                                    Fetches static JSON; no application backend
-data/nhb-residex/{test,dev,prod}       City and weekly benchmark JSON
-pipelines/nhb-residex/                 Java 25 / Maven collection and normalization
+public/                                      Personal home and Financial Data Lab pages
+shared/config/site.js                        Site identity, navigation, and route registry
+shared/ui/site-shell.js                      Framework-neutral navigation shell
+shared/theme/tokens.css                      Shared colors, typography, and content styles
+apps/common-screener-components/             Shared React components and SVG chart primitives
+apps/long-term-breakout-screener/            React/Vite app; selects one static JSON source
+  reads data/long-term-breakout-screener/prod/          Java/Screener dataset
+  reads data/long-term-breakout-screener/yfinance/prod/ Python/YFinance dataset
+pipelines/long-term-breakout-screener/       Java/Maven collector and analyzer
+pipelines/long-term-breakout-screener-yfinance/ Python collector and analyzer
+pipelines/common-screener-components/        Java library shared by Java pipelines
+apps/nhb-residex-comparison/                 React/Vite NHB and NIFTY comparison app
+data/nhb-residex/{test,dev,prod}/            City and weekly benchmark JSON
+pipelines/nhb-residex/                       Java collection and normalization
 ```
 
 ## Responsibilities
@@ -57,8 +54,20 @@ pipelines/nhb-residex/                 Java 25 / Maven collection and normalizat
   50-week EMA exits, returns for all breakout events, ATH classification,
   dual momentum, and sequential TTM fundamental durability, then writes static
   JSON under `data/long-term-breakout-screener/{test,prod}`. Pipelines do not
-  commit or publish data. `pipelines/nhb-residex/` independently collects and
-  normalizes NHB city and benchmark series.
+  commit or publish data.
+  `pipelines/long-term-breakout-screener-yfinance/` is an independent Python
+  pipeline that retains Screener for the universe, fundamentals, and indices,
+  and uses yfinance for stock daily OHLCV. It selects one exchange's history
+  per stock (the candidate with the longer usable history); it does not combine
+  NSE and BSE volume. Its daily bars are adjusted before weekly aggregation:
+  split corrections apply consistently to OHLC and inversely to volume, while
+  configured corporate-action overrides can specify a separate volume factor.
+  Screener company-profile requests use a separate, slower pacing/cooldown
+  policy to reduce rate limiting.
+  It writes the parallel dataset under
+  `data/long-term-breakout-screener/yfinance/{test,prod}`. The two LTB pipelines
+  do not overwrite each other's data. `pipelines/nhb-residex/` independently
+  collects and normalizes NHB city and benchmark series.
 - **Deployment:** `.github/workflows/nhb-site.yml` builds the static site and
   NHB app, while `.github/workflows/deploy.yml` overlays only selected paths
   onto `gh-pages`. `.github/workflows/long-term-breakout-screener.yml` builds
@@ -85,7 +94,18 @@ The Long-Term Breakout Screener reads schema version 3 JSON:
 - `details/stocks/<screenerCompanyId>.json` and
   `details/indices/<indexId>.json`: columnar weekly price/EMA50/volume/momentum
   and quarterly fundamental series, peaks, and breakout summaries for lazy
-  row-expansion charts. Only those weekly columns are produced.
+  row-expansion charts in the Java dataset.
+
+The parallel YFinance source keeps schema version 3 compatibility and adds
+source/adjustment metadata, OHLC columns, and daily files at
+`daily/stocks/<screenerCompanyId>.json`. It uses `auto_adjust=False`; split
+adjustments are applied only when supported by Yahoo action metadata or
+corroborating Screener weekly prices, and explicit verified overrides are
+recorded for audit. Dividend-adjusted `Adj Close` is not used to adjust
+published OHLC. Its weekly stock bars use first open, maximum high, minimum
+low, last close, and summed volume from the selected exchange series. Indices
+remain Screener-sourced. The frontend source toggle defaults to YFinance
+(OHLC); the Screener dataset remains available as the alternate source.
 
 Stock and index detail rows load on demand through the common data client;
 the summary and breakouts payloads are validated before rendering. Indices are
@@ -117,8 +137,9 @@ opens the mobile drawer.
 Expanded stock/index charts provide quick range pills (`1Y`, `3Y`, `5Y`, `10Y`,
 `All`) alongside the dual-handle custom slider. The default range is the last 5
 years or the full available history when shorter; `Reset range` returns to
-`All`. Breakout markers and detail tables follow the shared filters, while all
-horizontal peak lines from detail `peaks` remain visible.
+`All`. Breakout markers and detail tables follow the shared filters; broken-peak
+connectors follow visible breakout events, while unbroken peaks remain as
+context.
 
 Breakout Analysis combines year pills and compact `From`/`To` date inputs in one
 row; a custom date range overrides the year pills. A compact totals line

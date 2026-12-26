@@ -101,6 +101,8 @@ existing `/data/long-term-breakout-screener/prod/` path untouched:
   Setting the variable to `false` hides the source toggle but does not change
   the default source. Both the yfinance workflow and the existing LTB workflow
   build the shared app with both data-source URLs and this toggle flag.
+- The yfinance workflow is scheduled Friday 21:15 IST (`45 15 * * 5` UTC),
+  separately from the Java LTB workflow's Friday 21:00 IST schedule.
 
 ### YFinance controlled rollout
 
@@ -111,17 +113,19 @@ existing `/data/long-term-breakout-screener/prod/` path untouched:
    collect and publish `/data/long-term-breakout-screener/yfinance/prod/` and
    deploy the site. Confirm validation succeeds, the mapping status commit is
    only metadata, and `artifact/reports/parity-report.json` is uploaded.
-3. Verify the site still defaults to **Screener**, switching to **YFinance
-   (OHLC)** loads the new path, a positive mapping failure rate shows the
-   warning banner, and the **About data sources, adjustments and mapping** help
-   panel documents source, adjustment, demerger override, and retry behavior.
+3. Verify the site defaults to **YFinance (OHLC)** and loads the new path;
+   switch to **Screener** to confirm the original dataset still works. A
+   positive mapping failure rate should show the warning banner. Confirm the
+   **About data sources, adjustments and mapping** panel explains source,
+   adjustment, demerger override, and retry behavior.
 4. Monitor scheduled runs and `Update yfinance mapping status [skip ci]`
    commits. After offline mapping fixes, dispatch `retry_failed=true` to rerun
    only failed/unresolved entries and merge them into the existing dataset.
 5. Rollback: set the repository Actions variable
    `LTB_YFINANCE_SOURCE_TOGGLE_ENABLED=false` to hide the toggle, or revert the
-   frontend workflow changes. The old Screener source and production data path
-   remain the default and are not modified by yfinance publication.
+   frontend workflow changes. The Java Screener production data path remains
+   available and is not modified by yfinance publication; hiding the toggle
+   alone does not switch the default away from YFinance.
 
 [`nhb-residex.yml`](../.github/workflows/nhb-residex.yml) collects and
 publishes all-city NHB production data. It runs on the Friday 21:00 IST
