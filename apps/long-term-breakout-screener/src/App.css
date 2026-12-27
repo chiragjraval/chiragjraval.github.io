@@ -1758,3 +1758,22 @@
 .ltb-icon-segment:disabled {
   opacity: 0.45;
 }
+
+/* Phase 7: responsive/a11y polish */
+.ltb-watchlist-pane {
+  scroll-margin-top: 1rem;
+}
+.ltb-watchlist-row.is-selected .ltb-watchlist-name {
+  color: var(--fdl-color-brand-strong);
+}
+.ltb-watchlist-row:focus-visible,
+.ltb-back-to-list:focus-visible,
+.ltb-segment-button:focus-visible,
+.ltb-icon-segment:focus-visible {
+  outline: 2px solid var(--fdl-color-brand);
+  outline-offset: 1px;
+}
+@media (max-width: 700px) {
+  .ltb-detail-stats { gap: 0.3rem; }
+  .ltb-chip { font-size: 0.72rem; }
+}
