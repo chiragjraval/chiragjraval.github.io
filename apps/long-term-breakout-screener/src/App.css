@@ -873,8 +873,16 @@
   stroke-width: 2.5px;
 }
 
+.ltb-exit-label.is-positive {
+  fill: #166534;
+}
+
 .ltb-exit-label.is-negative {
   fill: #991b1b;
+}
+
+.ltb-exit-label.is-neutral {
+  fill: var(--fdl-color-muted);
 }
 
 /* Combined chart tooltip */
@@ -1725,4 +1733,28 @@
   .ltb-stock-chart-workspace {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+/* Phase 5: icon chart controls */
+.ltb-icon-segment {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.35rem;
+}
+.ltb-control-icon {
+  display: block;
+  flex: 0 0 auto;
+}
+.ltb-icon-segment-text {
+  font-size: 0.72rem;
+  line-height: 1;
+}
+.ltb-indicator-label {
+  font-size: 0.72rem;
+}
+.ltb-indicator-toggle.is-checked {
+  color: var(--fdl-color-text);
+}
+.ltb-icon-segment:disabled {
+  opacity: 0.45;
 }

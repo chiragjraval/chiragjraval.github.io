@@ -226,8 +226,11 @@ export default function IndexPriceMomentumChart({
                 if (!event?.breakoutDate || !Number.isFinite(event.entryPrice)) {
                   return null;
                 }
+                const row = weekly.find((r) => r.date === event.breakoutDate);
+                const candleLow = Number.isFinite(row?.low) ? row.low : (Number.isFinite(row?.close) ? row.close : (Number.isFinite(row?.price) ? row.price : event.entryPrice));
                 const x = frame.xForDate(event.breakoutDate);
-                const y = yPrice(event.entryPrice);
+                const baseY = Number.isFinite(candleLow) ? yPrice(candleLow) : yPrice(event.entryPrice);
+                const y = clampLabelPosition(baseY + 12, pricePane.top + 10, pricePane.bottom - 14);
                 if (![x, y].every(Number.isFinite)) {
                   return null;
                 }
@@ -253,24 +256,23 @@ export default function IndexPriceMomentumChart({
                 ) {
                   return null;
                 }
+                const row = weekly.find((r) => r.date === event.exitDate);
+                const candleLow = Number.isFinite(row?.low) ? row.low : (Number.isFinite(row?.close) ? row.close : (Number.isFinite(row?.price) ? row.price : event.exitPrice));
                 const x = frame.xForDate(event.exitDate);
-                const y = yPrice(event.exitPrice);
-                const label = formatExitLabel(event);
+                const baseY = Number.isFinite(candleLow) ? yPrice(candleLow) : yPrice(event.exitPrice);
+                const y = clampLabelPosition(baseY + 12, pricePane.top + 10, pricePane.bottom - 14);
                 if (![x, y].every(Number.isFinite)) {
                   return null;
                 }
-                const anchor = x > plot.right - 110
-                  ? 'end'
-                  : x < plot.left + 110
-                    ? 'start'
-                    : 'middle';
                 const textX = clampLabelPosition(x, plot.left + 2, plot.right - 2);
-                const preferredY = y - 9;
-                const labelY = clampLabelPosition(
-                  preferredY < pricePane.top + 12 ? y + 17 : preferredY,
-                  pricePane.top + 11,
-                  pricePane.bottom - 5,
-                );
+                const labelY = clampLabelPosition(y + 12, pricePane.top + 12, pricePane.bottom - 2);
+                const pct = event.returnPct;
+                const label = Number.isFinite(pct)
+                  ? `${Math.abs(pct) < 0.05 ? '0' : (Math.abs(pct) >= 10 || Number.isInteger(Math.round(pct * 10) / 10) ? String(Math.round(pct)) : (Math.round(pct * 10) / 10).toFixed(1))}%`.replace(/^-0%$/, '0%')
+                  : null;
+                const labelClass = !Number.isFinite(pct) || Math.abs(pct) < 0.05
+                  ? 'is-neutral'
+                  : pct < 0 ? 'is-negative' : 'is-positive';
                 return (
                   <React.Fragment key={`exit-${event.eventId || index}`}>
                     <PointMarker
@@ -285,10 +287,10 @@ export default function IndexPriceMomentumChart({
                     />
                     {label && (
                       <text
-                        className={`ltb-exit-label ${event.returnPct < 0 ? 'is-negative' : 'is-positive'}`}
+                        className={`ltb-exit-label ${labelClass}`}
                         x={textX}
                         y={labelY}
-                        textAnchor={anchor}
+                        textAnchor="middle"
                       >
                         {label}
                       </text>

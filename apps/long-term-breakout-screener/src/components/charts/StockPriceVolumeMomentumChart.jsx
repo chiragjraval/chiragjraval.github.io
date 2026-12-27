@@ -152,6 +152,7 @@ export default function StockPriceVolumeMomentumChart({
           date: event.exitDate,
           price: event.exitPrice,
           isLongTerm: Boolean(event.isLongTerm),
+          returnPct: event.returnPct,
           label: formatExitLabel(event),
           isNegative: event.returnPct < 0,
         });
@@ -412,8 +413,12 @@ export default function StockPriceVolumeMomentumChart({
               )}
 
               {tradeMarkers.entries.map((marker) => {
+                if (!isInDomain(marker.date)) return null;
+                const row = activeRows.find((r) => r.date === marker.date) || weekly.find((r) => r.date === marker.date);
                 const x = frame.xForDate(marker.date);
-                const y = yPrice(marker.price);
+                const candleLow = Number.isFinite(row?.low) ? row.low : (Number.isFinite(row?.close) ? row.close : (Number.isFinite(row?.price) ? row.price : marker.price));
+                const baseY = Number.isFinite(candleLow) ? yPrice(candleLow) : yPrice(marker.price);
+                const y = clampLabelPosition(baseY + 12, pricePane.top + 10, pricePane.bottom - 14);
                 if (![x, y].every(Number.isFinite)) {
                   return null;
                 }
@@ -436,24 +441,24 @@ export default function StockPriceVolumeMomentumChart({
                 if (!isInDomain(marker.date)) {
                   return null;
                 }
+                const row = activeRows.find((r) => r.date === marker.date) || weekly.find((r) => r.date === marker.date);
                 const x = frame.xForDate(marker.date);
-                const y = yPrice(marker.price);
+                const candleLow = Number.isFinite(row?.low) ? row.low : (Number.isFinite(row?.close) ? row.close : (Number.isFinite(row?.price) ? row.price : marker.price));
+                const baseY = Number.isFinite(candleLow) ? yPrice(candleLow) : yPrice(marker.price);
+                const y = clampLabelPosition(baseY + 12, pricePane.top + 10, pricePane.bottom - 14);
                 if (![x, y].every(Number.isFinite)) {
                   return null;
                 }
-                const anchor = x > plot.right - 110
-                  ? 'end'
-                  : x < plot.left + 110
-                    ? 'start'
-                    : 'middle';
                 const textX = clampLabelPosition(x, plot.left + 2, plot.right - 2);
-                const preferredY = y - 9;
-                const labelY = clampLabelPosition(
-                  preferredY < pricePane.top + 12 ? y + 17 : preferredY,
-                  pricePane.top + 11,
-                  pricePane.bottom - 5,
-                );
+                const labelY = clampLabelPosition(y + 12, pricePane.top + 12, pricePane.bottom - 2);
                 const exitSize = marker.isLongTerm ? 4.2 : 3.4;
+                const pct = marker.returnPct;
+                const label = Number.isFinite(pct)
+                  ? `${Math.abs(pct) < 0.05 ? '0' : (Math.abs(pct) >= 10 || Number.isInteger(Math.round(pct * 10) / 10) ? String(Math.round(pct)) : (Math.round(pct * 10) / 10).toFixed(1))}%`.replace(/^-0%$/, '0%')
+                  : null;
+                const labelClass = !Number.isFinite(pct) || Math.abs(pct) < 0.05
+                  ? 'is-neutral'
+                  : pct < 0 ? 'is-negative' : 'is-positive';
                 return (
                   <React.Fragment key={marker.key}>
                     <PointMarker
@@ -466,14 +471,14 @@ export default function StockPriceVolumeMomentumChart({
                       strokeWidth={0.85}
                       opacity={marker.isLongTerm ? 1 : 0.78}
                     />
-                    {marker.label && (
+                    {label && (
                       <text
-                        className={`ltb-exit-label ${marker.isNegative ? 'is-negative' : 'is-positive'}`}
+                        className={`ltb-exit-label ${labelClass}`}
                         x={textX}
                         y={labelY}
-                        textAnchor={anchor}
+                        textAnchor="middle"
                       >
-                        {marker.label}
+                        {label}
                       </text>
                     )}
                   </React.Fragment>
@@ -500,9 +505,21 @@ export default function StockPriceVolumeMomentumChart({
                 y={(row) => (Number.isFinite(row.volume) ? yVolume(row.volume) : null)}
                 value={(row) => row.volume}
                 baselineY={volumePane.bottom}
-                width={barWidth}
-                fill={COLORS.volume}
-                opacity={0.65}
+                width={resolvedStyle === 'closeLine' ? barWidth : simpleBaseline}
+                fill={(row) => {
+                  const close = getRowClose(row);
+                  const open = Number.isFinite(row.open) ? row.open : null;
+                  if (Number.isFinite(open) && Number.isFinite(close)) {
+                    return close >= open ? COLORS.netProfit : COLORS.netProfitNegative;
+                  }
+                  const idx = activeRows.indexOf(row);
+                  const prevClose = idx > 0 ? getRowClose(activeRows[idx - 1]) : null;
+                  if (Number.isFinite(prevClose) && Number.isFinite(close)) {
+                    return close >= prevClose ? COLORS.netProfit : COLORS.netProfitNegative;
+                  }
+                  return COLORS.volume;
+                }}
+                opacity={0.72}
               />
               {hasWeeklyVolumeEma && (
                 <LineSeries
