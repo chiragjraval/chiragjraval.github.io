@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286272",
     "type": "stock",
@@ -11,10 +11,7 @@
     "marketCap": 4397.0,
     "peRatio": 28.3,
     "description": "Incorporated in March 2005, SFC Environmental Technologies Limited is an environmental technology company engaged in providing technology, design, engineering, manufacturing, supply, installation, and commissioning solutions for wastewater treatment, wastewater recycling and reuse, and solid waste treatment. [1]",
-    "dataQualityWarnings": [
-      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
-      "BSE history quality issue: too_short."
-    ]
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -28,18 +25,138 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
+        "2026-11-08",
+        413.1499938964844,
+        355.1000061035156,
+        478.3999938964844,
+        355.1000061035156,
+        413.1499938964844,
+        null,
+        56034254,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-11-13",
+        480.6000061035156,
+        419.54998779296875,
+        486.79998779296875,
+        405.0,
+        480.6000061035156,
+        null,
+        6341112,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-11-20",
+        442.25,
+        468.0,
+        474.54998779296875,
+        416.04998779296875,
+        442.25,
+        null,
+        3654204,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-11-27",
+        426.20001220703125,
+        446.0,
+        448.8999938964844,
+        408.79998779296875,
+        426.20001220703125,
+        null,
+        2236797,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-04",
+        459.54998779296875,
+        427.0,
+        510.1000061035156,
+        419.20001220703125,
+        459.54998779296875,
+        null,
+        11244959,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-11",
+        461.45001220703125,
+        459.0,
+        479.5,
+        421.04998779296875,
+        461.45001220703125,
+        null,
+        4990876,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-18",
+        463.5,
+        463.0,
+        489.8999938964844,
+        435.04998779296875,
+        463.5,
+        null,
+        4454742,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
         "2026-12-24",
         448.8500061035156,
-        471.3999938964844,
-        471.3999938964844,
+        461.95001220703125,
+        502.79998779296875,
         444.0,
         448.8500061035156,
         null,
-        322753,
+        2811666,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -157,5 +274,14 @@
   "selectedSymbol": "SFCTECH.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1272317",
     "type": "stock",
@@ -25,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +41,10 @@
         786.7999877929688,
         null,
         51959384,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +58,10 @@
         null,
         34007305,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +73,10 @@
         906.3499755859375,
         null,
         11988966,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +90,10 @@
         null,
         80480076,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +105,10 @@
         1019.7999877929688,
         null,
         24596675,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +122,10 @@
         null,
         12523622,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +137,10 @@
         950.0,
         null,
         10493105,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +154,10 @@
         null,
         17763505,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +169,10 @@
         1045.25,
         null,
         6886031,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +186,11 @@
         null,
         7119741,
         null,
-        null
+        null,
+        null,
+        null,
+        1580.0999633789063,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -158,7 +202,11 @@
         null,
         2677331,
         null,
-        null
+        null,
+        null,
+        null,
+        1505.037522583008,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -170,7 +218,11 @@
         null,
         5419557,
         null,
-        null
+        null,
+        null,
+        null,
+        1505.037522583008,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -182,7 +234,11 @@
         null,
         2607437,
         null,
-        null
+        null,
+        null,
+        null,
+        1442.022152935791,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -194,7 +250,11 @@
         null,
         2244508,
         null,
-        null
+        null,
+        null,
+        null,
+        1362.3649144488527,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -206,7 +266,11 @@
         null,
         1201056,
         null,
-        null
+        null,
+        null,
+        null,
+        1300.7584339902955,
+        "DOWN"
       ]
     ]
   },
@@ -342,5 +406,14 @@
   "selectedSymbol": "KANOHAR.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

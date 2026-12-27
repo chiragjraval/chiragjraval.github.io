@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286337",
     "type": "stock",
@@ -8,12 +8,11 @@
     "companyCode": "LALBABA",
     "companyName": "Lalbaba Engineering",
     "screenerCompanyLink": "https://www.screener.in/company/LALBABA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6718.0,
+    "peRatio": 113.0,
+    "description": "Incorporated in 2006, Lalbaba Engineering is an engineering solutions company, specializing in high-performance seamless tubes, precision forgings, and integrated rail systems. [1]",
     "dataQualityWarnings": [
-      "NSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1286337: HTTP Error 429: Too Many Requests"
+      "NSE history quality issue: too_short."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -28,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -41,6 +44,10 @@
         null,
         290978,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -52,6 +59,10 @@
         565.7999877929688,
         null,
         715068,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -109,5 +120,14 @@
   "selectedSymbol": "LALBABA.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

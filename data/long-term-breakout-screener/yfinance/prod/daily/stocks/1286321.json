@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286321",
     "type": "stock",
@@ -21,7 +21,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -30,7 +35,12 @@
         753.5999755859375,
         685.0999755859375,
         753.5999755859375,
-        231657
+        231657,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-14",
@@ -38,7 +48,12 @@
         828.9500122070312,
         733.5,
         757.0999755859375,
-        314123
+        314123,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-15",
@@ -46,7 +61,12 @@
         769.4000244140625,
         681.4000244140625,
         692.3499755859375,
-        95871
+        95871,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-16",
@@ -54,7 +74,12 @@
         761.5499877929688,
         700.0,
         761.5499877929688,
-        193655
+        193655,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-17",
@@ -62,7 +87,12 @@
         795.0,
         745.0,
         786.0999755859375,
-        93008
+        93008,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-18",
@@ -70,7 +100,12 @@
         810.0,
         767.0,
         781.2999877929688,
-        29564
+        29564,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-21",
@@ -78,7 +113,12 @@
         793.0,
         762.3499755859375,
         782.5999755859375,
-        33004
+        33004,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-22",
@@ -86,7 +126,12 @@
         788.75,
         747.25,
         754.0499877929688,
-        26267
+        26267,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-23",
@@ -94,7 +139,12 @@
         765.0999755859375,
         742.0,
         749.7999877929688,
-        9197
+        9197,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-24",
@@ -102,7 +152,12 @@
         762.5,
         734.0,
         752.1500244140625,
-        7630
+        7630,
+        null,
+        null,
+        null,
+        586.8799926757813,
+        "UP"
       ]
     ]
   },
@@ -112,5 +167,14 @@
   "selectedSymbol": "TMCINDIA.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

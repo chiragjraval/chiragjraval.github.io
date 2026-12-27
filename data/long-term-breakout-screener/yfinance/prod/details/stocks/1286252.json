@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286252",
     "type": "stock",
@@ -28,7 +28,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -40,6 +44,10 @@
         266.6000061035156,
         null,
         42169549,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -53,6 +61,10 @@
         null,
         7720999,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -64,6 +76,10 @@
         261.0,
         null,
         2726161,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -77,6 +93,10 @@
         null,
         7927561,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -88,6 +108,10 @@
         288.0,
         null,
         2248040,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -101,6 +125,10 @@
         null,
         1474813,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -112,6 +140,10 @@
         310.54998779296875,
         null,
         2810961,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -125,6 +157,10 @@
         null,
         3625509,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -136,6 +172,10 @@
         314.95001220703125,
         null,
         2396030,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -149,7 +189,11 @@
         null,
         1138740,
         null,
-        null
+        null,
+        null,
+        null,
+        193.92996978759766,
+        "UP"
       ]
     ]
   },
@@ -245,5 +289,14 @@
   "selectedSymbol": "HDFIRE.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

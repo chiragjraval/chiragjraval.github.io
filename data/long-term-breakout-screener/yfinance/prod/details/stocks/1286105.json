@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286105",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "LALITHAA",
     "companyName": "Lalithaa Jewel",
     "screenerCompanyLink": "https://www.screener.in/company/LALITHAA/",
-    "marketCap": 15288.0,
-    "peRatio": 15.0,
-    "description": "Incorporated in November 1985, Lalithaa Jewellery Mart Limited is a jewellery retail company with a strong regional presence across South India. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1286105: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -25,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +43,10 @@
         265.239990234375,
         null,
         179028034,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +60,10 @@
         null,
         88300949,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +75,10 @@
         338.6000061035156,
         null,
         61734751,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +92,10 @@
         null,
         14786205,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +107,10 @@
         366.3500061035156,
         null,
         48144718,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +124,10 @@
         null,
         27420340,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +139,10 @@
         382.6000061035156,
         null,
         22870652,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +156,10 @@
         null,
         16012177,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +171,10 @@
         342.75,
         null,
         8888825,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +188,11 @@
         null,
         12774522,
         null,
-        null
+        null,
+        null,
+        null,
+        207.50302734374998,
+        "UP"
       ],
       [
         "2026-11-08",
@@ -158,7 +204,11 @@
         null,
         8232102,
         null,
-        null
+        null,
+        null,
+        null,
+        226.4327264404297,
+        "UP"
       ],
       [
         "2026-11-13",
@@ -170,7 +220,11 @@
         null,
         12022356,
         null,
-        null
+        null,
+        null,
+        null,
+        231.26194067382812,
+        "UP"
       ],
       [
         "2026-11-20",
@@ -182,7 +236,11 @@
         null,
         24350227,
         null,
-        null
+        null,
+        null,
+        null,
+        231.26194067382812,
+        "UP"
       ],
       [
         "2026-11-27",
@@ -194,7 +252,11 @@
         null,
         10800956,
         null,
-        null
+        null,
+        null,
+        null,
+        231.26194067382812,
+        "UP"
       ],
       [
         "2026-12-04",
@@ -206,7 +268,11 @@
         null,
         12092595,
         null,
-        null
+        null,
+        null,
+        null,
+        231.26194067382812,
+        "UP"
       ],
       [
         "2026-12-11",
@@ -218,7 +284,11 @@
         null,
         9847235,
         null,
-        null
+        null,
+        null,
+        null,
+        231.26194067382812,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -230,7 +300,11 @@
         null,
         12994844,
         null,
-        null
+        null,
+        null,
+        null,
+        231.26194067382812,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -242,7 +316,11 @@
         null,
         11773922,
         null,
-        null
+        null,
+        null,
+        null,
+        231.26194067382812,
+        "UP"
       ]
     ]
   },
@@ -372,8 +450,8 @@
   },
   "peaks": [
     {
-      "peakDate": "2026-10-01",
-      "peakPrice": 387.8500061035156,
+      "peakDate": "2026-10-09",
+      "peakPrice": 414.1000061035156,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -385,5 +463,14 @@
   "selectedSymbol": "LALITHAA.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

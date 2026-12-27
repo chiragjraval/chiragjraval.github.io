@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286149",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "ARCIL",
     "companyName": "A R C I",
     "screenerCompanyLink": "https://www.screener.in/company/ARCIL/consolidated/",
-    "marketCap": 3974.0,
-    "peRatio": 10.1,
-    "description": "ARCIL is India's first and one of the largest asset reconstruction companies, focused on acquiring and resolving non-performing assets (NPAs) and stressed loans from banks and financial institutions",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1286149: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -25,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +43,10 @@
         136.3699951171875,
         null,
         37357404,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +60,10 @@
         null,
         31257107,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +75,10 @@
         139.9199981689453,
         null,
         9124630,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +92,10 @@
         null,
         25699896,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +107,10 @@
         138.85000610351562,
         null,
         5119540,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +124,10 @@
         null,
         3911090,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +139,10 @@
         120.19999694824219,
         null,
         8514437,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +156,10 @@
         null,
         3725573,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +171,10 @@
         129.27999877929688,
         null,
         4369063,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +188,11 @@
         null,
         2323623,
         null,
-        null
+        null,
+        null,
+        null,
+        180.27399749755858,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -158,7 +204,11 @@
         null,
         1327207,
         null,
-        null
+        null,
+        null,
+        null,
+        169.96560104370116,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -170,7 +220,11 @@
         null,
         2106274,
         null,
-        null
+        null,
+        null,
+        null,
+        169.96560104370116,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -182,7 +236,11 @@
         null,
         1730393,
         null,
-        null
+        null,
+        null,
+        null,
+        169.96560104370116,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -194,7 +252,11 @@
         null,
         1849272,
         null,
-        null
+        null,
+        null,
+        null,
+        169.96560104370116,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -206,7 +268,11 @@
         null,
         3657462,
         null,
-        null
+        null,
+        null,
+        null,
+        164.0224484412079,
+        "DOWN"
       ]
     ]
   },
@@ -342,5 +408,14 @@
   "selectedSymbol": "ARCIL.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286049",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "CMLL",
     "companyName": "Caliber Mining",
     "screenerCompanyLink": "https://www.screener.in/company/CMLL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286049: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 3570.0,
+    "peRatio": 21.0,
+    "description": "Incorporated in 2014, Caliber Mining and Logistics Limited is an integrated service provider specializing in coal extraction and coal logistics. [1] It is into Contract Mining and Logistics related business activities.",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         528.2000122070312,
         null,
         23156167,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         55015718,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         599.4500122070312,
         null,
         8311915,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         4548030,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         529.6500244140625,
         null,
         3441241,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         1555364,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         503.04998779296875,
         null,
         2055869,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         1638888,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         477.70001220703125,
         null,
         1038856,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         1912735,
         null,
-        null
+        null,
+        null,
+        null,
+        327.5099792480469,
+        "UP"
       ],
       [
         "2026-10-01",
@@ -160,7 +202,11 @@
         null,
         2058222,
         null,
-        null
+        null,
+        null,
+        null,
+        363.533984375,
+        "UP"
       ],
       [
         "2026-10-09",
@@ -172,7 +218,11 @@
         null,
         1412156,
         null,
-        null
+        null,
+        null,
+        null,
+        363.533984375,
+        "UP"
       ],
       [
         "2026-10-16",
@@ -184,7 +234,11 @@
         null,
         36043894,
         null,
-        null
+        null,
+        null,
+        null,
+        407.58075946044914,
+        "UP"
       ],
       [
         "2026-10-23",
@@ -196,7 +250,11 @@
         null,
         2167277,
         null,
-        null
+        null,
+        null,
+        null,
+        407.58075946044914,
+        "UP"
       ],
       [
         "2026-10-30",
@@ -208,7 +266,11 @@
         null,
         962280,
         null,
-        null
+        null,
+        null,
+        null,
+        407.58075946044914,
+        "UP"
       ],
       [
         "2026-11-08",
@@ -220,7 +282,11 @@
         null,
         1132108,
         null,
-        null
+        null,
+        null,
+        null,
+        407.58075946044914,
+        "UP"
       ],
       [
         "2026-11-13",
@@ -232,7 +298,11 @@
         null,
         1036982,
         null,
-        null
+        null,
+        null,
+        null,
+        407.58075946044914,
+        "UP"
       ],
       [
         "2026-11-20",
@@ -244,7 +314,11 @@
         null,
         5101472,
         null,
-        null
+        null,
+        null,
+        null,
+        407.58075946044914,
+        "UP"
       ],
       [
         "2026-11-27",
@@ -256,7 +330,11 @@
         null,
         702649,
         null,
-        null
+        null,
+        null,
+        null,
+        407.58075946044914,
+        "UP"
       ],
       [
         "2026-12-04",
@@ -268,7 +346,11 @@
         null,
         817676,
         null,
-        null
+        null,
+        null,
+        null,
+        407.58075946044914,
+        "UP"
       ],
       [
         "2026-12-11",
@@ -280,7 +362,11 @@
         null,
         7058045,
         null,
-        null
+        null,
+        null,
+        null,
+        413.6499003668927,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -292,7 +378,11 @@
         null,
         1181295,
         null,
-        null
+        null,
+        null,
+        null,
+        432.16239751282063,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -304,7 +394,11 @@
         null,
         556500,
         null,
-        null
+        null,
+        null,
+        null,
+        432.16239751282063,
+        "UP"
       ]
     ]
   },
@@ -435,7 +529,7 @@
   "peaks": [
     {
       "peakDate": "2026-10-16",
-      "peakPrice": 582.3499755859375,
+      "peakPrice": 653.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -447,5 +541,14 @@
   "selectedSymbol": "CMLL.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

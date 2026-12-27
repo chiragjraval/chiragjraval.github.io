@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286043",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "KUSUMGAR",
     "companyName": "Kusumgar",
     "screenerCompanyLink": "https://www.screener.in/company/KUSUMGAR/consolidated/",
-    "marketCap": 5683.0,
-    "peRatio": 44.4,
-    "description": "Incorporated in 1990, Kusumgar Ltd is a manufacturer of woven, coated, and laminated synthetic fabrics known as engineered fabrics. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1286043: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -25,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +43,10 @@
         575.7000122070312,
         null,
         29373560,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +60,10 @@
         null,
         5543505,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +75,10 @@
         582.8499755859375,
         null,
         3294876,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +92,10 @@
         null,
         6488370,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +107,10 @@
         601.8499755859375,
         null,
         4072579,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +124,10 @@
         null,
         1988411,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +139,10 @@
         563.0999755859375,
         null,
         2042789,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +156,10 @@
         null,
         1464677,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +171,10 @@
         568.0999755859375,
         null,
         696523,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +188,11 @@
         null,
         1050148,
         null,
-        null
+        null,
+        null,
+        null,
+        393.744970703125,
+        "UP"
       ],
       [
         "2026-09-25",
@@ -158,7 +204,11 @@
         null,
         2727674,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-10-01",
@@ -170,7 +220,11 @@
         null,
         742300,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-10-09",
@@ -182,7 +236,11 @@
         null,
         1617362,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-10-16",
@@ -194,7 +252,11 @@
         null,
         1739875,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-10-23",
@@ -206,7 +268,11 @@
         null,
         1283914,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-10-30",
@@ -218,7 +284,11 @@
         null,
         850396,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-11-08",
@@ -230,7 +300,11 @@
         null,
         862589,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-11-13",
@@ -242,7 +316,11 @@
         null,
         303024,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-11-20",
@@ -254,7 +332,11 @@
         null,
         675266,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-11-27",
@@ -266,7 +348,11 @@
         null,
         689568,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-12-04",
@@ -278,7 +364,11 @@
         null,
         618950,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-12-11",
@@ -290,7 +380,11 @@
         null,
         536961,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -302,7 +396,11 @@
         null,
         826396,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -314,7 +412,11 @@
         null,
         336140,
         null,
-        null
+        null,
+        null,
+        null,
+        445.82047363281254,
+        "UP"
       ]
     ]
   },
@@ -445,7 +547,7 @@
   "peaks": [
     {
       "peakDate": "2026-09-25",
-      "peakPrice": 626.7000122070312,
+      "peakPrice": 652.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -457,5 +559,14 @@
   "selectedSymbol": "KUSUMGAR.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

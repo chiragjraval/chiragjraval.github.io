@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1269345",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "526331",
     "companyName": "Advance Multi.",
     "screenerCompanyLink": "https://www.screener.in/company/526331/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1269345: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 1083.0,
+    "peRatio": 62.8,
+    "description": "Incorporated in 1979, Advance Multitech Ltd is engaged in the textile business. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         56.65999984741211,
         null,
         310,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         190,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         95.62000274658203,
         null,
         225,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         475,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         177.5,
         null,
         450,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         460,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         275.1000061035156,
         null,
         609,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         1409,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         399.04998779296875,
         null,
         18766,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         7826,
         null,
-        null
+        null,
+        null,
+        null,
+        333.4099998474121,
+        "UP"
       ],
       [
         "2026-11-20",
@@ -160,7 +202,11 @@
         null,
         25890,
         null,
-        null
+        null,
+        null,
+        null,
+        423.40898551940916,
+        "UP"
       ],
       [
         "2026-11-27",
@@ -172,7 +218,11 @@
         null,
         10507,
         null,
-        null
+        null,
+        null,
+        null,
+        542.0481132125855,
+        "UP"
       ],
       [
         "2026-12-04",
@@ -184,7 +234,11 @@
         null,
         11125,
         null,
-        null
+        null,
+        null,
+        null,
+        678.5182774772644,
+        "UP"
       ],
       [
         "2026-12-11",
@@ -196,7 +250,11 @@
         null,
         25072,
         null,
-        null
+        null,
+        null,
+        null,
+        678.5182774772644,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -208,7 +266,11 @@
         null,
         46195,
         null,
-        null
+        null,
+        null,
+        null,
+        678.5182774772644,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -220,7 +282,11 @@
         null,
         15168,
         null,
-        null
+        null,
+        null,
+        null,
+        678.5182774772644,
+        "UP"
       ]
     ]
   },
@@ -1356,5 +1422,14 @@
   "selectedSymbol": "ADVMULT.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

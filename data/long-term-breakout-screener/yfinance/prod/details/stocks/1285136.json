@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1285136",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "OBSCP",
     "companyName": "OBSC Perfection",
     "screenerCompanyLink": "https://www.screener.in/company/OBSCP/",
-    "marketCap": 2259.0,
-    "peRatio": 58.9,
-    "description": "Incorporated in 2017, OBSC Perfection Ltd manufactures a wide range of precision metal components [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete."
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
+      "Failed to fetch Screener market cap for company 1285136: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -27,18 +28,26 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
         "2026-12-24",
-        828.0,
+        830.0,
         841.0,
         841.9500122070312,
         824.0,
-        828.0,
+        830.0,
         null,
         9200,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -296,5 +305,14 @@
   "selectedSymbol": "OBSCP-SM.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286332",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "VERITASFIN",
     "companyName": "Veritas Finance",
     "screenerCompanyLink": "https://www.screener.in/company/VERITASFIN/",
-    "marketCap": 4709.0,
-    "peRatio": 14.2,
-    "description": "Incorporated in April 2015, Veritas Finance Limited is a Reserve Bank of India (RBI)-registered, non-deposit-taking NBFC classified under the NBFC-Middle Layer category. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "NSE history quality issue: too_short."
+      "NSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286332: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -27,7 +28,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -40,6 +45,10 @@
         null,
         157841,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -51,6 +60,10 @@
         301.6499938964844,
         null,
         103539,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -128,5 +141,14 @@
   "selectedSymbol": "VERITASFIN.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

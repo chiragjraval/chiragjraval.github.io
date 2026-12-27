@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286349",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "HOTELPOLO",
     "companyName": "Hotel Polo Towers",
     "screenerCompanyLink": "https://www.screener.in/company/HOTELPOLO/consolidated/",
-    "marketCap": 1626.0,
-    "peRatio": 85.9,
-    "description": "Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286349: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -24,7 +25,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -32,8 +38,13 @@
         240.0,
         264.0,
         238.1999969482422,
-        242.0,
-        4678084
+        240.0,
+        4678118,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -43,5 +54,14 @@
   "selectedSymbol": "HOTELPOLO.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

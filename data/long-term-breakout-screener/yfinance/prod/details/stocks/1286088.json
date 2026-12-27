@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286088",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "DHOOTTRANS",
     "companyName": "Dhoot Transmission",
     "screenerCompanyLink": "https://www.screener.in/company/DHOOTTRANS/consolidated/",
-    "marketCap": 39179.0,
-    "peRatio": 87.9,
-    "description": "Dhoot Transmission Limited is a global Tier-1 manufacturer of integrated electrical systems, specialising across eight product families: wiring and cable systems, interconnect components, mechanical control systems, electronics and sensors, EV systems, switches and interfaces, protection and insulation, and power solutions. [1] From a single facility to a global network of manufacturing and engineering operations, the company delivers integrated electrical systems across automotive, electric vehicles, industrial equipment, agriculture, marine, railways, medical devices, and consumer applications.",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1286088: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -25,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +43,10 @@
         1478.949951171875,
         null,
         82686316,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +60,10 @@
         null,
         22473571,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +75,10 @@
         1615.699951171875,
         null,
         19308063,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +92,10 @@
         null,
         12570415,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +107,10 @@
         1590.699951171875,
         null,
         12632080,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +124,10 @@
         null,
         7623070,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +139,10 @@
         1443.4000244140625,
         null,
         2914482,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +156,10 @@
         null,
         6060245,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +171,10 @@
         1551.800048828125,
         null,
         4300375,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +188,11 @@
         null,
         2074500,
         null,
-        null
+        null,
+        null,
+        null,
+        2127.5100341796874,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -158,7 +204,11 @@
         null,
         2952546,
         null,
-        null
+        null,
+        null,
+        null,
+        2127.5100341796874,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -170,7 +220,11 @@
         null,
         4164773,
         null,
-        null
+        null,
+        null,
+        null,
+        2127.5100341796874,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -182,7 +236,11 @@
         null,
         3745858,
         null,
-        null
+        null,
+        null,
+        null,
+        2127.5100341796874,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -194,7 +252,11 @@
         null,
         2256265,
         null,
-        null
+        null,
+        null,
+        null,
+        2127.5100341796874,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -206,7 +268,11 @@
         null,
         1605308,
         null,
-        null
+        null,
+        null,
+        null,
+        2127.5100341796874,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -218,7 +284,11 @@
         null,
         1562994,
         null,
-        null
+        null,
+        null,
+        null,
+        2127.5100341796874,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -230,7 +300,11 @@
         null,
         3681506,
         null,
-        null
+        null,
+        null,
+        null,
+        2127.5100341796874,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -242,7 +316,11 @@
         null,
         1924125,
         null,
-        null
+        null,
+        null,
+        null,
+        2127.5100341796874,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -254,7 +332,11 @@
         null,
         1349548,
         null,
-        null
+        null,
+        null,
+        null,
+        2127.5100341796874,
+        "DOWN"
       ]
     ]
   },
@@ -390,5 +472,14 @@
   "selectedSymbol": "DHOOTTRANS.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

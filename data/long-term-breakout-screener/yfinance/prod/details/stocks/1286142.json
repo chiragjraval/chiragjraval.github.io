@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286142",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "DEEPA",
     "companyName": "Deepa Jewellers",
     "screenerCompanyLink": "https://www.screener.in/company/DEEPA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286142: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 1667.0,
+    "peRatio": 14.5,
+    "description": "Incorporated in 2016, Deepa Jewellers Ltd. is engaged in the retail and wholesale trading of gold and diamond jewellery, offering a wide range of traditional and contemporary designs. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         185.86000061035156,
         null,
         73598644,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         15746248,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         213.1199951171875,
         null,
         28062688,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         22079746,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         245.52999877929688,
         null,
         48172846,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         19748552,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         230.13999938964844,
         null,
         20495169,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         18470302,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         214.6199951171875,
         null,
         6835830,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         4383461,
         null,
-        null
+        null,
+        null,
+        null,
+        111.49800109863281,
+        "UP"
       ],
       [
         "2026-11-20",
@@ -160,7 +202,11 @@
         null,
         5207916,
         null,
-        null
+        null,
+        null,
+        null,
+        111.49800109863281,
+        "UP"
       ],
       [
         "2026-11-27",
@@ -172,7 +218,11 @@
         null,
         4917820,
         null,
-        null
+        null,
+        null,
+        null,
+        111.49800109863281,
+        "UP"
       ],
       [
         "2026-12-04",
@@ -184,7 +234,11 @@
         null,
         2760186,
         null,
-        null
+        null,
+        null,
+        null,
+        111.49800109863281,
+        "UP"
       ],
       [
         "2026-12-11",
@@ -196,7 +250,11 @@
         null,
         3478834,
         null,
-        null
+        null,
+        null,
+        null,
+        111.49800109863281,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -208,7 +266,11 @@
         null,
         2083261,
         null,
-        null
+        null,
+        null,
+        null,
+        111.49800109863281,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -220,7 +282,11 @@
         null,
         2187677,
         null,
-        null
+        null,
+        null,
+        null,
+        111.49800109863281,
+        "UP"
       ]
     ]
   },
@@ -350,8 +416,8 @@
   },
   "peaks": [
     {
-      "peakDate": "2026-10-16",
-      "peakPrice": 251.11000061035156,
+      "peakDate": "2026-10-23",
+      "peakPrice": 277.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -363,5 +429,14 @@
   "selectedSymbol": "DEEPA.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

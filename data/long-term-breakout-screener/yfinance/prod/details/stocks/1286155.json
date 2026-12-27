@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286155",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "RENTOMOJO",
     "companyName": "Rentomojo",
     "screenerCompanyLink": "https://www.screener.in/company/RENTOMOJO/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286155: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 6573.0,
+    "peRatio": 84.4,
+    "description": "Incorporated in April 2012, Rentomojo Ltd is a D2C online rental and subscription platform for furniture and appliances in India [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         512.75,
         null,
         81131673,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         27537497,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         524.5999755859375,
         null,
         9150125,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         36077079,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         581.2999877929688,
         null,
         9625967,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         3845042,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         542.2000122070312,
         null,
         2867223,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         4222580,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         611.7000122070312,
         null,
         18345517,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         2209215,
         null,
-        null
+        null,
+        null,
+        null,
+        826.5450256347656,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -160,7 +202,11 @@
         null,
         2016215,
         null,
-        null
+        null,
+        null,
+        null,
+        786.5830310058593,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -172,7 +218,11 @@
         null,
         2388070,
         null,
-        null
+        null,
+        null,
+        null,
+        786.5830310058593,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -184,7 +234,11 @@
         null,
         3069855,
         null,
-        null
+        null,
+        null,
+        null,
+        786.5830310058593,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -196,7 +250,11 @@
         null,
         5916061,
         null,
-        null
+        null,
+        null,
+        null,
+        786.5830310058593,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -208,7 +266,11 @@
         null,
         3268254,
         null,
-        null
+        null,
+        null,
+        null,
+        786.5830310058593,
+        "DOWN"
       ]
     ]
   },
@@ -344,5 +406,14 @@
   "selectedSymbol": "RENTOMOJO.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

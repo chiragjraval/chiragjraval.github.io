@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286327",
     "type": "stock",
@@ -23,7 +23,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -32,7 +37,12 @@
         232.0,
         220.39999389648438,
         223.5500030517578,
-        85858
+        85858,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-17",
@@ -40,7 +50,12 @@
         231.0,
         211.10000610351562,
         227.39999389648438,
-        98807
+        98807,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-18",
@@ -48,7 +63,12 @@
         233.60000610351562,
         183.0,
         229.39999389648438,
-        111973
+        111973,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-21",
@@ -56,7 +76,12 @@
         237.60000610351562,
         225.39999389648438,
         229.75,
-        58429
+        58429,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-22",
@@ -64,7 +89,12 @@
         235.60000610351562,
         223.14999389648438,
         231.5,
-        62267
+        62267,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-23",
@@ -72,7 +102,12 @@
         258.75,
         230.0,
         250.10000610351562,
-        256524
+        256524,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-24",
@@ -80,7 +115,12 @@
         262.45001220703125,
         243.60000610351562,
         259.3500061035156,
-        96832
+        96832,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -90,5 +130,14 @@
   "selectedSymbol": "MILEGEARS.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

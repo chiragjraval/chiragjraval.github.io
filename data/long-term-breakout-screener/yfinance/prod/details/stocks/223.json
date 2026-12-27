@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:223",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "544786",
     "companyName": "Schneider APW",
     "screenerCompanyLink": "https://www.screener.in/company/544786/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 223: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 1491.0,
+    "peRatio": 47.6,
+    "description": "Incorporated in 1994, Schneider Electric President Systems Ltd deals in standard and customized enclosure systems for IT environments. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         2356.25,
         null,
         189042,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         37611,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         2309.699951171875,
         null,
         78956,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         68195,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         1949.050048828125,
         null,
         94940,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         18980,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         1942.9000244140625,
         null,
         58792,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         17273,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         1706.800048828125,
         null,
         25249,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         47114,
         null,
-        null
+        null,
+        null,
+        null,
+        968.4449829101563,
+        "UP"
       ],
       [
         "2026-10-01",
@@ -160,7 +202,11 @@
         null,
         34154,
         null,
-        null
+        null,
+        null,
+        null,
+        1233.245467529297,
+        "UP"
       ],
       [
         "2026-10-09",
@@ -172,7 +218,11 @@
         null,
         34598,
         null,
-        null
+        null,
+        null,
+        null,
+        1233.245467529297,
+        "UP"
       ],
       [
         "2026-10-16",
@@ -184,7 +234,11 @@
         null,
         11103,
         null,
-        null
+        null,
+        null,
+        null,
+        1233.245467529297,
+        "UP"
       ],
       [
         "2026-10-23",
@@ -196,7 +250,11 @@
         null,
         15811,
         null,
-        null
+        null,
+        null,
+        null,
+        1233.245467529297,
+        "UP"
       ],
       [
         "2026-10-30",
@@ -208,7 +266,11 @@
         null,
         30049,
         null,
-        null
+        null,
+        null,
+        null,
+        1233.245467529297,
+        "UP"
       ],
       [
         "2026-11-08",
@@ -220,7 +282,11 @@
         null,
         44221,
         null,
-        null
+        null,
+        null,
+        null,
+        1233.245467529297,
+        "UP"
       ],
       [
         "2026-11-13",
@@ -232,7 +298,11 @@
         null,
         35595,
         null,
-        null
+        null,
+        null,
+        null,
+        1233.245467529297,
+        "UP"
       ],
       [
         "2026-11-20",
@@ -244,7 +314,11 @@
         null,
         53177,
         null,
-        null
+        null,
+        null,
+        null,
+        2016.3194782810601,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -256,7 +330,11 @@
         null,
         19101,
         null,
-        null
+        null,
+        null,
+        null,
+        1888.5049987146729,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -268,7 +346,11 @@
         null,
         64709,
         null,
-        null
+        null,
+        null,
+        null,
+        1888.5049987146729,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -280,7 +362,11 @@
         null,
         14303,
         null,
-        null
+        null,
+        null,
+        null,
+        1888.5049987146729,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -292,7 +378,11 @@
         null,
         17622,
         null,
-        null
+        null,
+        null,
+        null,
+        1884.5715453081139,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -304,7 +394,11 @@
         null,
         9605,
         null,
-        null
+        null,
+        null,
+        null,
+        1837.5618883358961,
+        "DOWN"
       ]
     ]
   },
@@ -795,7 +889,7 @@
   "peaks": [
     {
       "peakDate": "2026-10-01",
-      "peakPrice": 2052.25,
+      "peakPrice": 2194.89990234375,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -807,5 +901,14 @@
   "selectedSymbol": "SELECTRIC.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

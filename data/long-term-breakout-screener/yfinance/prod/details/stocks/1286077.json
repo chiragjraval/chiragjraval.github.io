@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286077",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "ARDEE",
     "companyName": "Ardee Industries",
     "screenerCompanyLink": "https://www.screener.in/company/ARDEE/",
-    "marketCap": 1127.0,
-    "peRatio": 15.2,
-    "description": "Incorporated in 1993, Ardee Industries Limited focusses on the sustainable recovery and recycling of end-of- life energy storage products and non-ferrous scrap. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1286077: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -25,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +43,10 @@
         59.150001525878906,
         null,
         172338849,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +60,10 @@
         null,
         45293051,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +75,10 @@
         61.15999984741211,
         null,
         37870311,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +92,10 @@
         null,
         16891742,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +107,10 @@
         50.90999984741211,
         null,
         18122935,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +124,10 @@
         null,
         13757376,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +139,10 @@
         51.65999984741211,
         null,
         23658913,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +156,10 @@
         null,
         11055577,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +171,10 @@
         47.869998931884766,
         null,
         8890063,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +188,11 @@
         null,
         8023105,
         null,
-        null
+        null,
+        null,
+        null,
+        67.46700134277344,
+        "DOWN"
       ],
       [
         "2026-10-23",
@@ -158,7 +204,11 @@
         null,
         6974123,
         null,
-        null
+        null,
+        null,
+        null,
+        63.99930130004883,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -170,7 +220,11 @@
         null,
         5155928,
         null,
-        null
+        null,
+        null,
+        null,
+        61.31786978149414,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -182,7 +236,11 @@
         null,
         7820841,
         null,
-        null
+        null,
+        null,
+        null,
+        61.31786978149414,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -194,7 +252,11 @@
         null,
         9601394,
         null,
-        null
+        null,
+        null,
+        null,
+        61.31786978149414,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -206,7 +268,11 @@
         null,
         10077702,
         null,
-        null
+        null,
+        null,
+        null,
+        59.47638740243531,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -218,7 +284,11 @@
         null,
         6636082,
         null,
-        null
+        null,
+        null,
+        null,
+        55.61424880715027,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -230,7 +300,11 @@
         null,
         10715037,
         null,
-        null
+        null,
+        null,
+        null,
+        55.61424880715027,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -242,7 +316,11 @@
         null,
         2907827,
         null,
-        null
+        null,
+        null,
+        null,
+        54.96339097150534,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -254,7 +332,11 @@
         null,
         2455544,
         null,
-        null
+        null,
+        null,
+        null,
+        53.42955015774103,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -266,7 +348,11 @@
         null,
         3214361,
         null,
-        null
+        null,
+        null,
+        null,
+        50.64659594305336,
+        "DOWN"
       ]
     ]
   },
@@ -402,5 +488,14 @@
   "selectedSymbol": "ARDEE.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

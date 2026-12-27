@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286096",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "SHIPROCKET",
     "companyName": "Shiprocket",
     "screenerCompanyLink": "https://www.screener.in/company/SHIPROCKET/consolidated/",
-    "marketCap": null,
+    "marketCap": 8514.0,
     "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286096: HTTP Error 429: Too Many Requests"
-    ]
+    "description": "Shiprocket Ltd is an API-led, merchant- first e-commerce enablement platform for Indian MSMEs and large retailers, spanning domestic/cross-border shipping, fulfilment, checkout, marketing, omnichannel commerce, hyperlocal delivery and finance facilitation. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         140.80999755859375,
         null,
         398000927,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         74060512,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         135.9199981689453,
         null,
         91219266,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         54637275,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         121.58999633789062,
         null,
         19166178,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         18801319,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         119.9800033569336,
         null,
         8474102,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         21820822,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         129.91000366210938,
         null,
         23093399,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         5790289,
         null,
-        null
+        null,
+        null,
+        null,
+        170.31100311279297,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -160,7 +202,11 @@
         null,
         7139938,
         null,
-        null
+        null,
+        null,
+        null,
+        169.49490104675294,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -172,7 +218,11 @@
         null,
         21363669,
         null,
-        null
+        null,
+        null,
+        null,
+        169.49490104675294,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -184,7 +234,11 @@
         null,
         8899747,
         null,
-        null
+        null,
+        null,
+        null,
+        169.49490104675294,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -196,7 +250,11 @@
         null,
         16997890,
         null,
-        null
+        null,
+        null,
+        null,
+        164.9385211405182,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -208,7 +266,11 @@
         null,
         16686682,
         null,
-        null
+        null,
+        null,
+        null,
+        151.93667227658844,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -220,7 +282,11 @@
         null,
         71628934,
         null,
-        null
+        null,
+        null,
+        null,
+        151.93667227658844,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -232,7 +298,11 @@
         null,
         10115226,
         null,
-        null
+        null,
+        null,
+        null,
+        151.93667227658844,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -244,7 +314,11 @@
         null,
         14582533,
         null,
-        null
+        null,
+        null,
+        null,
+        151.93667227658844,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -256,7 +330,11 @@
         null,
         4142408,
         null,
-        null
+        null,
+        null,
+        null,
+        151.93667227658844,
+        "DOWN"
       ]
     ]
   },
@@ -384,7 +462,14 @@
       ]
     ]
   },
-  "peaks": [],
+  "peaks": [
+    {
+      "peakDate": "2026-11-08",
+      "peakPrice": 142.3800048828125,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    }
+  ],
   "breakouts": [],
   "priceSource": "yfinance",
   "adjustmentMode": "yfinance_auto_adjust_false",
@@ -392,5 +477,14 @@
   "selectedSymbol": "SHIPROCKET.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

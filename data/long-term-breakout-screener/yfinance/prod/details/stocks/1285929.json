@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1285929",
     "type": "stock",
@@ -25,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +41,10 @@
         155.99000549316406,
         null,
         12521226,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +58,10 @@
         null,
         5340172,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +73,10 @@
         180.8699951171875,
         null,
         28785022,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +90,10 @@
         null,
         26352312,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +105,10 @@
         181.5500030517578,
         null,
         14756944,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +122,10 @@
         null,
         44047519,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +137,10 @@
         232.52999877929688,
         null,
         81829561,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +154,10 @@
         null,
         24291473,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +169,10 @@
         237.6300048828125,
         null,
         18287819,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +186,11 @@
         null,
         13618072,
         null,
-        null
+        null,
+        null,
+        null,
+        157.78901214599608,
+        "UP"
       ],
       [
         "2026-06-12",
@@ -158,7 +202,11 @@
         null,
         17666063,
         null,
-        null
+        null,
+        null,
+        null,
+        157.78901214599608,
+        "UP"
       ],
       [
         "2026-06-19",
@@ -170,7 +218,11 @@
         null,
         24320908,
         null,
-        null
+        null,
+        null,
+        null,
+        172.7475958557129,
+        "UP"
       ],
       [
         "2026-06-25",
@@ -182,7 +234,11 @@
         null,
         36503089,
         null,
-        null
+        null,
+        null,
+        null,
+        175.4683387420654,
+        "UP"
       ],
       [
         "2026-07-03",
@@ -194,7 +250,11 @@
         null,
         29969038,
         null,
-        null
+        null,
+        null,
+        null,
+        179.36501072723388,
+        "UP"
       ],
       [
         "2026-07-10",
@@ -206,7 +266,11 @@
         null,
         14122596,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-07-17",
@@ -218,7 +282,11 @@
         null,
         17116993,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-07-24",
@@ -230,7 +298,11 @@
         null,
         23873842,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-07-31",
@@ -242,7 +314,11 @@
         null,
         8066971,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-08-07",
@@ -254,7 +330,11 @@
         null,
         7448781,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-08-14",
@@ -266,7 +346,11 @@
         null,
         5342341,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-08-21",
@@ -278,7 +362,11 @@
         null,
         9460626,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-08-28",
@@ -290,7 +378,11 @@
         null,
         4281480,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-09-04",
@@ -302,7 +394,11 @@
         null,
         13492826,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-09-11",
@@ -314,7 +410,11 @@
         null,
         11481901,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-09-18",
@@ -326,7 +426,11 @@
         null,
         7407363,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-09-25",
@@ -338,7 +442,11 @@
         null,
         5675199,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-10-01",
@@ -350,7 +458,11 @@
         null,
         6590973,
         null,
-        null
+        null,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-10-09",
@@ -362,7 +474,11 @@
         null,
         5181858,
         null,
-        50.0
+        50.0,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-10-16",
@@ -374,7 +490,11 @@
         null,
         2511632,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        185.6615060229187,
+        "UP"
       ],
       [
         "2026-10-23",
@@ -386,7 +506,11 @@
         null,
         4903793,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        253.1677091310024,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -398,7 +522,11 @@
         null,
         5303820,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        248.28393916394708,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -410,7 +538,11 @@
         null,
         3931542,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        243.0070390830016,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -422,7 +554,11 @@
         null,
         5275863,
         null,
-        8.333333333333334
+        8.333333333333334,
+        null,
+        null,
+        243.0070390830016,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -434,7 +570,11 @@
         null,
         4268313,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        243.0070390830016,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -446,7 +586,11 @@
         null,
         2489762,
         null,
-        12.5
+        12.5,
+        null,
+        null,
+        238.80350187572446,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -458,7 +602,11 @@
         null,
         40153796,
         null,
-        44.44444444444444
+        44.44444444444444,
+        null,
+        null,
+        238.80350187572446,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -470,7 +618,11 @@
         null,
         4016549,
         null,
-        30.0
+        30.0,
+        null,
+        null,
+        238.80350187572446,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -482,7 +634,11 @@
         null,
         36399605,
         null,
-        54.54545454545455
+        54.54545454545455,
+        null,
+        null,
+        238.80350187572446,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -494,7 +650,11 @@
         null,
         13759327,
         null,
-        45.83333333333333
+        45.83333333333333,
+        null,
+        null,
+        238.80350187572446,
+        "DOWN"
       ]
     ]
   },
@@ -664,18 +824,52 @@
   },
   "peaks": [
     {
+      "peakDate": "2026-05-15",
+      "peakPrice": 263.6499938964844,
+      "status": "BROKEN",
+      "breakoutDate": "2026-07-03"
+    },
+    {
       "peakDate": "2026-07-03",
-      "peakPrice": 277.5,
+      "peakPrice": 283.69000244140625,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
   ],
-  "breakouts": [],
+  "breakouts": [
+    {
+      "eventId": "stock:1285929:2026-05-15:2026-07-03",
+      "peakDate": "2026-05-15",
+      "peakPrice": 263.6499938964844,
+      "breakoutDate": "2026-07-03",
+      "entryPrice": 277.5,
+      "weeksToBreak": 7,
+      "isLongTerm": false,
+      "isAth": true,
+      "status": "CLOSED",
+      "exitDate": "2026-10-23",
+      "exitPrice": 183.97000122070312,
+      "holdWeeks": 16,
+      "returnPct": -33.704504064611484,
+      "momentumScore": null,
+      "fundamentalsScore": 75.0,
+      "fundamentalsQuarter": "2026-06-30"
+    }
+  ],
   "priceSource": "yfinance",
   "adjustmentMode": "yfinance_auto_adjust_false",
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "CMPDI.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

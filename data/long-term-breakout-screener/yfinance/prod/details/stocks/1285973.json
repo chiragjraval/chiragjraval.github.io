@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1285973",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "BAGMANE",
     "companyName": "Bagmane Prime REIT",
     "screenerCompanyLink": "https://www.screener.in/company/BAGMANE/consolidated/",
-    "marketCap": 36672.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Bagmane REIT has been registered with SEBI on July 15, 2025 as a real estate investment trust. The principal place of business of REIT is situated at Bagmane Tech Park, Bangalore. It owns and manages premium Grade A+ business parks in Bangalore. [1]",
+    "description": null,
     "dataQualityWarnings": [
-      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1285973: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -27,7 +28,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +44,10 @@
         104.0999984741211,
         null,
         2187556,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +61,10 @@
         null,
         668435,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +76,10 @@
         103.4000015258789,
         null,
         247253,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +93,10 @@
         null,
         291191,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +108,10 @@
         103.33999633789062,
         null,
         227624,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +125,10 @@
         null,
         383578,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +140,10 @@
         102.91999816894531,
         null,
         195893,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +157,10 @@
         null,
         314572,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +172,10 @@
         103.37999725341797,
         null,
         407446,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +189,11 @@
         null,
         186005,
         null,
-        null
+        null,
+        null,
+        null,
+        99.29700012207032,
+        "UP"
       ],
       [
         "2026-07-24",
@@ -160,7 +205,11 @@
         null,
         86555,
         null,
-        null
+        null,
+        null,
+        null,
+        100.17379844665527,
+        "UP"
       ],
       [
         "2026-07-31",
@@ -172,7 +221,11 @@
         null,
         66602,
         null,
-        null
+        null,
+        null,
+        null,
+        100.26791800689698,
+        "UP"
       ],
       [
         "2026-08-07",
@@ -184,7 +237,11 @@
         null,
         840705,
         null,
-        null
+        null,
+        null,
+        null,
+        100.26791800689698,
+        "UP"
       ],
       [
         "2026-08-14",
@@ -196,7 +253,11 @@
         null,
         1997221,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-08-21",
@@ -208,7 +269,11 @@
         null,
         90505,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-08-28",
@@ -220,7 +285,11 @@
         null,
         2004197,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-09-04",
@@ -232,7 +301,11 @@
         null,
         120224,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-09-11",
@@ -244,7 +317,11 @@
         null,
         88908,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-09-18",
@@ -256,7 +333,11 @@
         null,
         409658,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-09-25",
@@ -268,7 +349,11 @@
         null,
         77023,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-10-01",
@@ -280,7 +365,11 @@
         null,
         190603,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-10-09",
@@ -292,7 +381,11 @@
         null,
         1121829,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-10-16",
@@ -304,7 +397,11 @@
         null,
         44008,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-10-23",
@@ -316,7 +413,11 @@
         null,
         460030,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-10-30",
@@ -328,7 +429,11 @@
         null,
         156418,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-11-08",
@@ -340,7 +445,11 @@
         null,
         46124,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-11-13",
@@ -352,7 +461,11 @@
         null,
         32957,
         null,
-        null
+        null,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-11-20",
@@ -364,7 +477,11 @@
         null,
         156177,
         null,
-        50.0
+        50.0,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-11-27",
@@ -376,7 +493,11 @@
         null,
         425427,
         null,
-        25.0
+        25.0,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-12-04",
@@ -388,7 +509,11 @@
         null,
         713335,
         null,
-        50.0
+        50.0,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-12-11",
@@ -400,7 +525,11 @@
         null,
         68546,
         null,
-        100.0
+        100.0,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -412,7 +541,11 @@
         null,
         1272066,
         null,
-        90.0
+        90.0,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -424,7 +557,11 @@
         null,
         18636,
         null,
-        100.0
+        100.0,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
       ]
     ]
   },
@@ -554,8 +691,8 @@
   },
   "peaks": [
     {
-      "peakDate": "2026-09-25",
-      "peakPrice": 111.4800033569336,
+      "peakDate": "2026-10-01",
+      "peakPrice": 112.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -567,5 +704,14 @@
   "selectedSymbol": "BAGMANE.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

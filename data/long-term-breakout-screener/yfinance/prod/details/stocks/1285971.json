@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1285971",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "KISSHT",
     "companyName": "Onemi Technology",
     "screenerCompanyLink": "https://www.screener.in/company/KISSHT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1285971: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 6382.0,
+    "peRatio": 16.8,
+    "description": "Incorporated in 2016, OnEMI Technology Solutions Limited is a technology-enabled lender in India, primarily offering digital loans through its mobile application for various consumption and business needs. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         208.6300048828125,
         null,
         64104155,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         35230103,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         231.74000549316406,
         null,
         39998890,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         20312382,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         269.8500061035156,
         null,
         16694055,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         18037381,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         295.70001220703125,
         null,
         12464472,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         8539919,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         311.6000061035156,
         null,
         21971384,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         16401013,
         null,
-        null
+        null,
+        null,
+        null,
+        197.12499237060547,
+        "UP"
       ],
       [
         "2026-07-17",
@@ -160,7 +202,11 @@
         null,
         8529746,
         null,
-        null
+        null,
+        null,
+        null,
+        205.69250411987304,
+        "UP"
       ],
       [
         "2026-07-24",
@@ -172,7 +218,11 @@
         null,
         7701103,
         null,
-        null
+        null,
+        null,
+        null,
+        214.20074394226074,
+        "UP"
       ],
       [
         "2026-07-31",
@@ -184,7 +234,11 @@
         null,
         11029824,
         null,
-        null
+        null,
+        null,
+        null,
+        214.20074394226074,
+        "UP"
       ],
       [
         "2026-08-07",
@@ -196,7 +250,11 @@
         null,
         8085619,
         null,
-        null
+        null,
+        null,
+        null,
+        214.20074394226074,
+        "UP"
       ],
       [
         "2026-08-14",
@@ -208,7 +266,11 @@
         null,
         7274689,
         null,
-        null
+        null,
+        null,
+        null,
+        214.20074394226074,
+        "UP"
       ],
       [
         "2026-08-21",
@@ -220,7 +282,11 @@
         null,
         5294784,
         null,
-        null
+        null,
+        null,
+        null,
+        214.20074394226074,
+        "UP"
       ],
       [
         "2026-08-28",
@@ -232,7 +298,11 @@
         null,
         4960962,
         null,
-        null
+        null,
+        null,
+        null,
+        214.20074394226074,
+        "UP"
       ],
       [
         "2026-09-04",
@@ -244,7 +314,11 @@
         null,
         6537434,
         null,
-        null
+        null,
+        null,
+        null,
+        214.20074394226074,
+        "UP"
       ],
       [
         "2026-09-11",
@@ -256,7 +330,11 @@
         null,
         8531791,
         null,
-        null
+        null,
+        null,
+        null,
+        223.63210436008663,
+        "UP"
       ],
       [
         "2026-09-18",
@@ -268,7 +346,11 @@
         null,
         12990474,
         null,
-        null
+        null,
+        null,
+        null,
+        248.97640582593345,
+        "UP"
       ],
       [
         "2026-09-25",
@@ -280,7 +362,11 @@
         null,
         7420956,
         null,
-        null
+        null,
+        null,
+        null,
+        248.97640582593345,
+        "UP"
       ],
       [
         "2026-10-01",
@@ -292,7 +378,11 @@
         null,
         9010048,
         null,
-        null
+        null,
+        null,
+        null,
+        254.31988713209205,
+        "UP"
       ],
       [
         "2026-10-09",
@@ -304,7 +394,11 @@
         null,
         4691175,
         null,
-        null
+        null,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-10-16",
@@ -316,7 +410,11 @@
         null,
         2774724,
         null,
-        null
+        null,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-10-23",
@@ -328,7 +426,11 @@
         null,
         4422611,
         null,
-        null
+        null,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-10-30",
@@ -340,7 +442,11 @@
         null,
         7074002,
         null,
-        null
+        null,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-11-08",
@@ -352,7 +458,11 @@
         null,
         8371485,
         null,
-        null
+        null,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-11-13",
@@ -364,7 +474,11 @@
         null,
         3628811,
         null,
-        100.0
+        100.0,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-11-20",
@@ -376,7 +490,11 @@
         null,
         5036739,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-11-27",
@@ -388,7 +506,11 @@
         null,
         4582976,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-12-04",
@@ -400,7 +522,11 @@
         null,
         3400316,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-12-11",
@@ -412,7 +538,11 @@
         null,
         3059604,
         null,
-        20.0
+        20.0,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -424,7 +554,11 @@
         null,
         2449723,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -436,7 +570,11 @@
         null,
         1398308,
         null,
-        14.285714285714286
+        14.285714285714286,
+        null,
+        null,
+        274.17039506194925,
+        "UP"
       ]
     ]
   },
@@ -606,24 +744,52 @@
   },
   "peaks": [
     {
-      "peakDate": "2026-07-24",
-      "peakPrice": 340.1499938964844,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "peakDate": "2026-07-31",
+      "peakPrice": 351.5,
+      "status": "BROKEN",
+      "breakoutDate": "2026-10-01"
     },
     {
-      "peakDate": "2026-10-01",
-      "peakPrice": 371.1499938964844,
+      "peakDate": "2026-10-09",
+      "peakPrice": 388.1499938964844,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
   ],
-  "breakouts": [],
+  "breakouts": [
+    {
+      "eventId": "stock:1285971:2026-07-31:2026-10-01",
+      "peakDate": "2026-07-31",
+      "peakPrice": 351.5,
+      "breakoutDate": "2026-10-01",
+      "entryPrice": 371.1499938964844,
+      "weeksToBreak": 9,
+      "isLongTerm": false,
+      "isAth": true,
+      "status": "OPEN",
+      "exitDate": "2026-12-24",
+      "exitPrice": 311.6499938964844,
+      "holdWeeks": 12,
+      "returnPct": -16.031254473520175,
+      "momentumScore": null,
+      "fundamentalsScore": 100.0,
+      "fundamentalsQuarter": "2026-09-30"
+    }
+  ],
   "priceSource": "yfinance",
   "adjustmentMode": "yfinance_auto_adjust_false",
   "generatedBy": "ltb-yfinance",
   "selectedSymbol": "KISSHT.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

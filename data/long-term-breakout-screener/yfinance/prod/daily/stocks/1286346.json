@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286346",
     "type": "stock",
@@ -24,7 +24,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -32,8 +37,13 @@
         71.51000213623047,
         73.69999694824219,
         68.06999969482422,
-        73.0199966430664,
-        8422367
+        73.05000305175781,
+        8423102,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -43,5 +53,14 @@
   "selectedSymbol": "SILLVERTON.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

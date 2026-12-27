@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286319",
     "type": "stock",
@@ -28,7 +28,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -41,6 +45,10 @@
         null,
         549414,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -52,6 +60,10 @@
         147.9499969482422,
         null,
         246948,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -149,5 +161,14 @@
   "selectedSymbol": "TRAVELPLUS.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

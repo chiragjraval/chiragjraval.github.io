@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286314",
     "type": "stock",
@@ -28,7 +28,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -40,6 +44,10 @@
         94.69999694824219,
         null,
         354733,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -53,6 +61,10 @@
         null,
         436970,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -64,6 +76,10 @@
         103.05000305175781,
         null,
         506122,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -161,5 +177,14 @@
   "selectedSymbol": "SWARA.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

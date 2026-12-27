@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286273",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "EDELALTS",
     "companyName": "EAAA India",
     "screenerCompanyLink": "https://www.screener.in/company/EDELALTS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286273: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 12290.0,
+    "peRatio": 42.2,
+    "description": "EAAA India Alternatives Ltd (formerly Edelweiss Alternative Asset Advisors Limited) is an asset management company. It collects money from HNIs, institutions and investors through investment funds, invests that money in businesses, infra structure, real estate and debt opportunities, and earns fees and investment-linked returns.",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         1682.199951171875,
         null,
         8310270,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         1660879,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         1895.9000244140625,
         null,
         592568,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         345671,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         1970.699951171875,
         null,
         496637,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         752492,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -112,6 +138,10 @@
         null,
         359919,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -123,6 +153,10 @@
         1900.800048828125,
         null,
         169411,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -220,5 +254,14 @@
   "selectedSymbol": "EDELALTS.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

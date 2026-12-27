@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1285484",
     "type": "stock",
@@ -27,18 +27,26 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
         "2026-12-24",
-        1687.75,
+        1682.5,
         1743.949951171875,
         1743.949951171875,
         1677.050048828125,
-        1687.75,
+        1682.5,
         null,
         10375,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -256,5 +264,14 @@
   "selectedSymbol": "MONOLITH-SM.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

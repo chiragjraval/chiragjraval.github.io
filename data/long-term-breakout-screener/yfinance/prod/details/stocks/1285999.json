@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1285999",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "CMRGREEN",
     "companyName": "CMR Green Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/CMRGREEN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1285999: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 4144.0,
+    "peRatio": 17.5,
+    "description": "CMR Green Technologies Limited is a non-ferrous metal recycling company engaged in processing, manufacturing and selling recycled aluminium alloys in ingot and liquid form, zinc alloy ingots, aluminium billets, dross, and segregated furnace-ready scrap of metals such as stainless steel, copper, brass, zinc, lead and magnesium.",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         252.0399932861328,
         null,
         55367870,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         18695373,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         246.6999969482422,
         null,
         23959316,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         16141050,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         223.5,
         null,
         7136525,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         4555937,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         218.0500030517578,
         null,
         3275394,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         3740546,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         225.60000610351562,
         null,
         4903791,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         4403099,
         null,
-        null
+        null,
+        null,
+        null,
+        287.03098449707034,
+        "DOWN"
       ],
       [
         "2026-08-21",
@@ -160,7 +202,11 @@
         null,
         3775711,
         null,
-        null
+        null,
+        null,
+        null,
+        276.53088439941405,
+        "DOWN"
       ],
       [
         "2026-08-28",
@@ -172,7 +218,11 @@
         null,
         3415188,
         null,
-        null
+        null,
+        null,
+        null,
+        276.53088439941405,
+        "DOWN"
       ],
       [
         "2026-09-04",
@@ -184,7 +234,11 @@
         null,
         2757624,
         null,
-        null
+        null,
+        null,
+        null,
+        276.53088439941405,
+        "DOWN"
       ],
       [
         "2026-09-11",
@@ -196,7 +250,11 @@
         null,
         2002043,
         null,
-        null
+        null,
+        null,
+        null,
+        276.53088439941405,
+        "DOWN"
       ],
       [
         "2026-09-18",
@@ -208,7 +266,11 @@
         null,
         2633338,
         null,
-        null
+        null,
+        null,
+        null,
+        276.53088439941405,
+        "DOWN"
       ],
       [
         "2026-09-25",
@@ -220,7 +282,11 @@
         null,
         2423990,
         null,
-        null
+        null,
+        null,
+        null,
+        276.53088439941405,
+        "DOWN"
       ],
       [
         "2026-10-01",
@@ -232,7 +298,11 @@
         null,
         2267963,
         null,
-        null
+        null,
+        null,
+        null,
+        276.53088439941405,
+        "DOWN"
       ],
       [
         "2026-10-09",
@@ -244,7 +314,11 @@
         null,
         1188768,
         null,
-        null
+        null,
+        null,
+        null,
+        276.53088439941405,
+        "DOWN"
       ],
       [
         "2026-10-16",
@@ -256,7 +330,11 @@
         null,
         1035557,
         null,
-        null
+        null,
+        null,
+        null,
+        271.1814954288462,
+        "DOWN"
       ],
       [
         "2026-10-23",
@@ -268,7 +346,11 @@
         null,
         2321073,
         null,
-        null
+        null,
+        null,
+        null,
+        264.73884713718223,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -280,7 +362,11 @@
         null,
         733654,
         null,
-        null
+        null,
+        null,
+        null,
+        251.6639614469015,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -292,7 +378,11 @@
         null,
         1573557,
         null,
-        null
+        null,
+        null,
+        null,
+        251.6639614469015,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -304,7 +394,11 @@
         null,
         2689713,
         null,
-        null
+        null,
+        null,
+        null,
+        251.6639614469015,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -316,7 +410,11 @@
         null,
         825691,
         null,
-        null
+        null,
+        null,
+        null,
+        251.6639614469015,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -328,7 +426,11 @@
         null,
         611024,
         null,
-        null
+        null,
+        null,
+        null,
+        251.6639614469015,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -340,7 +442,11 @@
         null,
         1042525,
         null,
-        null
+        null,
+        null,
+        null,
+        248.3669273448419,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -352,7 +458,11 @@
         null,
         705820,
         null,
-        null
+        null,
+        null,
+        null,
+        244.78674477271122,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -364,7 +474,11 @@
         null,
         2541567,
         null,
-        100.0
+        100.0,
+        null,
+        null,
+        244.78674477271122,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -376,7 +490,11 @@
         null,
         684791,
         null,
-        25.0
+        25.0,
+        null,
+        null,
+        239.5379100096705,
+        "DOWN"
       ]
     ]
   },
@@ -546,14 +664,14 @@
   },
   "peaks": [
     {
-      "peakDate": "2026-09-18",
-      "peakPrice": 231.8699951171875,
+      "peakDate": "2026-09-25",
+      "peakPrice": 238.85000610351562,
       "status": "UNBROKEN",
       "breakoutDate": null
     },
     {
       "peakDate": "2026-11-13",
-      "peakPrice": 220.74000549316406,
+      "peakPrice": 230.97999572753906,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -565,5 +683,14 @@
   "selectedSymbol": "CMRGREEN.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

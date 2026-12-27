@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1285226",
     "type": "stock",
@@ -8,13 +8,12 @@
     "companyCode": "CAPINVIT",
     "companyName": "Capital Infra",
     "screenerCompanyLink": "https://www.screener.in/company/CAPINVIT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4016.0,
+    "peRatio": 8.35,
+    "description": "Incorporated in 2023, Capital Infra Trust is registered as an irrevocable trust and as an InvIT [1]",
     "dataQualityWarnings": [
       "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
-      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Failed to fetch Screener market cap for company 1285226: HTTP Error 429: Too Many Requests"
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -25,7 +24,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -33,8 +37,13 @@
         80.0,
         81.44999694824219,
         79.61000061035156,
-        80.58999633789062,
-        210034
+        79.80000305175781,
+        210034,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -44,5 +53,14 @@
   "selectedSymbol": "CAPINVIT.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

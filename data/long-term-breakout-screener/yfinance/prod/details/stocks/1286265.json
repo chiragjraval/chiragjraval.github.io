@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286265",
     "type": "stock",
@@ -27,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +43,10 @@
         735.9500122070312,
         null,
         1164851,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +60,10 @@
         null,
         841824,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +75,10 @@
         938.3499755859375,
         null,
         1144832,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +92,10 @@
         null,
         158435,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +107,10 @@
         856.5999755859375,
         null,
         72466,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +124,10 @@
         null,
         144279,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +139,10 @@
         933.0,
         null,
         255958,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +156,10 @@
         null,
         110168,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +171,10 @@
         892.7000122070312,
         null,
         137810,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -232,5 +272,14 @@
   "selectedSymbol": "PARASHLTH.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

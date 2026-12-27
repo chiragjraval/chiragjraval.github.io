@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286336",
     "type": "stock",
@@ -23,7 +23,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -32,7 +37,12 @@
         196.6999969482422,
         187.85000610351562,
         190.6999969482422,
-        537201
+        537201,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-21",
@@ -40,7 +50,12 @@
         200.89999389648438,
         189.75,
         198.0500030517578,
-        255146
+        255146,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-22",
@@ -48,7 +63,12 @@
         203.6999969482422,
         194.14999389648438,
         198.39999389648438,
-        226520
+        226520,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-23",
@@ -56,7 +76,12 @@
         206.75,
         196.5,
         205.39999389648438,
-        343752
+        343752,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-24",
@@ -64,7 +89,12 @@
         214.5,
         206.4499969482422,
         213.14999389648438,
-        134066
+        134066,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -74,5 +104,14 @@
   "selectedSymbol": "FIBE.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

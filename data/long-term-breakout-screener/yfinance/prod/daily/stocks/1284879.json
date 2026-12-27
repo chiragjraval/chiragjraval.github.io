@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1284879",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "UTSSAV",
     "companyName": "Utssav CZ Gold",
     "screenerCompanyLink": "https://www.screener.in/company/UTSSAV/",
-    "marketCap": 1692.0,
-    "peRatio": 24.6,
-    "description": "Incorporated in 2007, Utssav CZ Gold Jewels Ltd in the business of Jewellery made of precious metals and semiprecious stones [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete."
+      "Limited price history: 1 valid daily bar(s); indicator history may be incomplete.",
+      "Failed to fetch Screener market cap for company 1284879: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -23,7 +24,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -32,7 +38,12 @@
         346.0,
         338.3999938964844,
         338.3999938964844,
-        24400
+        24400,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -42,5 +53,14 @@
   "selectedSymbol": "UTSSAV-SM.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

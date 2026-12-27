@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286101",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "BLEL",
     "companyName": "Behari Lal Engg.",
     "screenerCompanyLink": "https://www.screener.in/company/BLEL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286101: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 1640.0,
+    "peRatio": 24.0,
+    "description": "Incorporated in 1995, Behari Lal Engineering Ltd. is an integrated iron and steel manufacturing company specialising in customised engineering solutions. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         494.95001220703125,
         null,
         67982605,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         17140819,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         453.1499938964844,
         null,
         6483753,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         7593112,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         440.3999938964844,
         null,
         2138798,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         3689942,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         467.95001220703125,
         null,
         17965893,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         7026364,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         505.04998779296875,
         null,
         7694218,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         2065435,
         null,
-        null
+        null,
+        null,
+        null,
+        643.5999908447266,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -160,7 +202,11 @@
         null,
         1162139,
         null,
-        null
+        null,
+        null,
+        null,
+        620.6299942016601,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -172,7 +218,11 @@
         null,
         699882,
         null,
-        null
+        null,
+        null,
+        null,
+        616.8769938659668,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -184,7 +234,11 @@
         null,
         787110,
         null,
-        null
+        null,
+        null,
+        null,
+        605.5992981414795,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -196,7 +250,11 @@
         null,
         1156769,
         null,
-        null
+        null,
+        null,
+        null,
+        583.2318640548706,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -208,7 +266,11 @@
         null,
         1074726,
         null,
-        null
+        null,
+        null,
+        null,
+        540.5911880253601,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -220,7 +282,11 @@
         null,
         6970249,
         null,
-        null
+        null,
+        null,
+        null,
+        540.5911880253601,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -232,7 +298,11 @@
         null,
         596005,
         null,
-        null
+        null,
+        null,
+        null,
+        540.5911880253601,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -244,7 +314,11 @@
         null,
         848856,
         null,
-        null
+        null,
+        null,
+        null,
+        529.6289789543986,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -256,7 +330,11 @@
         null,
         762641,
         null,
-        null
+        null,
+        null,
+        null,
+        511.9360883831775,
+        "DOWN"
       ]
     ]
   },
@@ -387,7 +465,7 @@
   "peaks": [
     {
       "peakDate": "2026-10-16",
-      "peakPrice": 505.04998779296875,
+      "peakPrice": 534.7999877929688,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -399,5 +477,14 @@
   "selectedSymbol": "BLEL.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

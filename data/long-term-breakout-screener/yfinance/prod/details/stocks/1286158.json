@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286158",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "MPIMANIPAL",
     "companyName": "Manipal Payment",
     "screenerCompanyLink": "https://www.screener.in/company/MPIMANIPAL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286158: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 6479.0,
+    "peRatio": 25.3,
+    "description": "Incorporated in 2008, Manipal Payment & Identity Solutions Limited provides the payment solutions, identification solutions, secure solutions, and smart tagging and Internet of Things (IoT) solutions to banks, fintechs, & NBFC's. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         341.3500061035156,
         null,
         10232282,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         12572354,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         401.3999938964844,
         null,
         21538678,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         6083798,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         330.3999938964844,
         null,
         2888392,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         2398886,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         302.3999938964844,
         null,
         1720965,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         2547101,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         322.1499938964844,
         null,
         2055480,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         836708,
         null,
-        null
+        null,
+        null,
+        null,
+        168.4400177001953,
+        "UP"
       ],
       [
         "2026-11-27",
@@ -160,7 +202,11 @@
         null,
         568298,
         null,
-        null
+        null,
+        null,
+        null,
+        176.65101318359376,
+        "UP"
       ],
       [
         "2026-12-04",
@@ -172,7 +218,11 @@
         null,
         416736,
         null,
-        null
+        null,
+        null,
+        null,
+        178.37090942382812,
+        "UP"
       ],
       [
         "2026-12-11",
@@ -184,7 +234,11 @@
         null,
         2503947,
         null,
-        null
+        null,
+        null,
+        null,
+        188.02381329345704,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -196,7 +250,11 @@
         null,
         2474637,
         null,
-        null
+        null,
+        null,
+        null,
+        188.02381329345704,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -208,7 +266,11 @@
         null,
         1097155,
         null,
-        null
+        null,
+        null,
+        null,
+        188.02381329345704,
+        "UP"
       ]
     ]
   },
@@ -344,5 +406,14 @@
   "selectedSymbol": "MPIMANIPAL.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

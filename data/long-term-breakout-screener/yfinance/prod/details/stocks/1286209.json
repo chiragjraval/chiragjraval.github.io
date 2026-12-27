@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286209",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "RUNWALENTR",
     "companyName": "Runwal Enterpri.",
     "screenerCompanyLink": "https://www.screener.in/company/RUNWALENTR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286209: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 4212.0,
+    "peRatio": 37.5,
+    "description": "Incorporated in February 2016, Runwal Enterprises Limited is a real estate developer with a presence across the full spectrum of real estate development, with a focus on residential projects. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         262.54998779296875,
         null,
         16812034,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         2578549,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         213.5500030517578,
         null,
         1034348,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         2846993,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         210.6300048828125,
         null,
         446788,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         502625,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         253.58999633789062,
         null,
         537948,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         637512,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         265.1600036621094,
         null,
         385255,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         1473449,
         null,
-        null
+        null,
+        null,
+        null,
+        165.13499908447267,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -160,7 +202,11 @@
         null,
         1195811,
         null,
-        null
+        null,
+        null,
+        null,
+        180.95650817871095,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -172,7 +218,11 @@
         null,
         1836548,
         null,
-        null
+        null,
+        null,
+        null,
+        188.39935070800783,
+        "UP"
       ]
     ]
   },
@@ -308,5 +358,14 @@
   "selectedSymbol": "RUNWALENTR.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

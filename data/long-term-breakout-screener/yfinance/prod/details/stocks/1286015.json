@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286015",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "VEDPOWER",
     "companyName": "Vedanta Power",
     "screenerCompanyLink": "https://www.screener.in/company/VEDPOWER/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286015: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 12208.0,
+    "peRatio": 33.4,
+    "description": "Vedanta Power is the power generation business of Vedanta Group. It operates large thermal power assets and supplies electricity to industries and state utilities across India.",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         41.029998779296875,
         null,
         424373132,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         130356552,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         45.709999084472656,
         null,
         620267559,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         238018288,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         37.900001525878906,
         null,
         148841644,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         100682030,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         34.52000045776367,
         null,
         118739997,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         103131177,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         36.540000915527344,
         null,
         168796446,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         65760014,
         null,
-        null
+        null,
+        null,
+        null,
+        50.3689998626709,
+        "DOWN"
       ],
       [
         "2026-08-28",
@@ -160,7 +202,11 @@
         null,
         86125556,
         null,
-        null
+        null,
+        null,
+        null,
+        50.3689998626709,
+        "DOWN"
       ],
       [
         "2026-09-04",
@@ -172,7 +218,11 @@
         null,
         58221963,
         null,
-        null
+        null,
+        null,
+        null,
+        48.0725389137268,
+        "DOWN"
       ],
       [
         "2026-09-11",
@@ -184,7 +234,11 @@
         null,
         46034954,
         null,
-        null
+        null,
+        null,
+        null,
+        45.942784602737426,
+        "DOWN"
       ],
       [
         "2026-09-18",
@@ -196,7 +250,11 @@
         null,
         49225678,
         null,
-        null
+        null,
+        null,
+        null,
+        43.62550561603546,
+        "DOWN"
       ],
       [
         "2026-09-25",
@@ -208,7 +266,11 @@
         null,
         75697581,
         null,
-        null
+        null,
+        null,
+        null,
+        43.35945421138382,
+        "DOWN"
       ],
       [
         "2026-10-01",
@@ -220,7 +282,11 @@
         null,
         76879791,
         null,
-        null
+        null,
+        null,
+        null,
+        43.35945421138382,
+        "DOWN"
       ],
       [
         "2026-10-09",
@@ -232,7 +298,11 @@
         null,
         47820385,
         null,
-        null
+        null,
+        null,
+        null,
+        42.71245948592792,
+        "DOWN"
       ],
       [
         "2026-10-16",
@@ -244,7 +314,11 @@
         null,
         327214947,
         null,
-        null
+        null,
+        null,
+        null,
+        42.71245948592792,
+        "DOWN"
       ],
       [
         "2026-10-23",
@@ -256,7 +330,11 @@
         null,
         70999954,
         null,
-        null
+        null,
+        null,
+        null,
+        41.45669163085199,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -268,7 +346,11 @@
         null,
         348331337,
         null,
-        null
+        null,
+        null,
+        null,
+        41.45669163085199,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -280,7 +362,11 @@
         null,
         405295855,
         null,
-        null
+        null,
+        null,
+        null,
+        41.45669163085199,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -292,7 +378,11 @@
         null,
         63166770,
         null,
-        null
+        null,
+        null,
+        null,
+        41.45669163085199,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -304,7 +394,11 @@
         null,
         80393478,
         null,
-        null
+        null,
+        null,
+        null,
+        41.45669163085199,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -316,7 +410,11 @@
         null,
         35155789,
         null,
-        null
+        null,
+        null,
+        null,
+        41.45669163085199,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -328,7 +426,11 @@
         null,
         63966623,
         null,
-        null
+        null,
+        null,
+        null,
+        41.45669163085199,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -340,7 +442,11 @@
         null,
         64584991,
         null,
-        null
+        null,
+        null,
+        null,
+        41.45669163085199,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -352,7 +458,11 @@
         null,
         139782371,
         null,
-        null
+        null,
+        null,
+        null,
+        41.45669163085199,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -364,7 +474,11 @@
         null,
         49468984,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        41.45669163085199,
+        "DOWN"
       ]
     ]
   },
@@ -514,14 +628,8 @@
   },
   "peaks": [
     {
-      "peakDate": "2026-08-28",
-      "peakPrice": 36.63999938964844,
-      "status": "UNBROKEN",
-      "breakoutDate": null
-    },
-    {
       "peakDate": "2026-11-08",
-      "peakPrice": 35.33000183105469,
+      "peakPrice": 37.040000915527344,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -533,5 +641,14 @@
   "selectedSymbol": "VEDPOWER.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

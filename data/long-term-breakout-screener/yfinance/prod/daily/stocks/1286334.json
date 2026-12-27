@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286334",
     "type": "stock",
@@ -8,12 +8,11 @@
     "companyCode": "PRISMOYO",
     "companyName": "Oravel Stays",
     "screenerCompanyLink": "https://www.screener.in/company/PRISMOYO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 30427.0,
+    "peRatio": 29.5,
+    "description": "Incorporated in 2012, Oravel Stays Ltd is a multinational hospitality company that operates a technology-driven platform connecting property owners with travelers. [1]",
     "dataQualityWarnings": [
-      "NSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1286334: HTTP Error 429: Too Many Requests"
+      "NSE history quality issue: too_short."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -24,7 +23,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -33,7 +37,12 @@
         15.600000381469727,
         14.510000228881836,
         15.100000381469727,
-        31032878
+        31032878,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-22",
@@ -41,7 +50,12 @@
         15.680000305175781,
         14.770000457763672,
         15.100000381469727,
-        16323744
+        16323744,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-23",
@@ -49,7 +63,12 @@
         15.399999618530273,
         14.760000228881836,
         15.09000015258789,
-        9389985
+        9389985,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-24",
@@ -57,7 +76,12 @@
         17.850000381469727,
         14.9399995803833,
         17.239999771118164,
-        42400665
+        42400665,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -67,5 +91,14 @@
   "selectedSymbol": "PRISMOYO.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

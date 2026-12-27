@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286174",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "HEROMOTORS",
     "companyName": "Hero Motors",
     "screenerCompanyLink": "https://www.screener.in/company/HEROMOTORS/consolidated/",
-    "marketCap": 4747.0,
-    "peRatio": 92.5,
-    "description": "Incorporated in April 1998, Hero Motors Limited is an automotive technology company engaged in designing, developing, manufacturing, and supplying engineered powertrain solutions to automotive original equipment manufacturers (OEMs). [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1286174: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -25,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +43,10 @@
         141.69000244140625,
         null,
         390099233,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +60,10 @@
         null,
         424020908,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +75,10 @@
         158.47999572753906,
         null,
         291745192,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +92,10 @@
         null,
         115295611,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +107,10 @@
         110.76000213623047,
         null,
         63073971,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +124,10 @@
         null,
         84205668,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +139,10 @@
         120.2300033569336,
         null,
         45651580,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +156,10 @@
         null,
         18833954,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +171,10 @@
         119.12999725341797,
         null,
         30054792,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +188,11 @@
         null,
         9690299,
         null,
-        null
+        null,
+        null,
+        null,
+        190.38800125122071,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -158,7 +204,11 @@
         null,
         14504427,
         null,
-        null
+        null,
+        null,
+        null,
+        184.07020179748537,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -170,7 +220,11 @@
         null,
         11143893,
         null,
-        null
+        null,
+        null,
+        null,
+        174.70468132781983,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -182,7 +236,11 @@
         null,
         27761202,
         null,
-        null
+        null,
+        null,
+        null,
+        173.2692149497986,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -194,7 +252,11 @@
         null,
         22026980,
         null,
-        null
+        null,
+        null,
+        null,
+        162.48279409568786,
+        "DOWN"
       ]
     ]
   },
@@ -330,5 +392,14 @@
   "selectedSymbol": "HEROMOTORS.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

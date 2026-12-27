@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286323",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "GUJVICTORY",
     "companyName": "Gujarat Victory Forgings",
     "screenerCompanyLink": "https://www.screener.in/company/GUJVICTORY/consolidated/",
-    "marketCap": 1274.0,
-    "peRatio": 25.6,
-    "description": "Incorporated in September 1990, Gujarat Victory Forgings Limited manufactures non-ferrous metal products through the processing and recycling of metal scrap. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "NSE history quality issue: too_short."
+      "NSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286323: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -23,7 +24,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -32,7 +38,12 @@
         155.5,
         122.0,
         150.0,
-        193609
+        193609,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-16",
@@ -40,7 +51,12 @@
         149.5,
         146.89999389648438,
         148.0500030517578,
-        48790
+        48790,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-17",
@@ -48,7 +64,12 @@
         169.0,
         146.10000610351562,
         163.85000610351562,
-        385830
+        385830,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-18",
@@ -56,7 +77,12 @@
         173.25,
         161.1999969482422,
         165.0,
-        372182
+        372182,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-21",
@@ -64,7 +90,12 @@
         175.89999389648438,
         162.0,
         165.0500030517578,
-        231133
+        231133,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-22",
@@ -72,7 +103,12 @@
         170.1999969482422,
         162.35000610351562,
         168.0500030517578,
-        247308
+        247308,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-23",
@@ -80,7 +116,12 @@
         174.1999969482422,
         165.0500030517578,
         168.5500030517578,
-        182322
+        182322,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-24",
@@ -88,7 +129,12 @@
         176.5500030517578,
         167.39999389648438,
         172.5500030517578,
-        152702
+        152702,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -98,5 +144,14 @@
   "selectedSymbol": "GUJVICTORY.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

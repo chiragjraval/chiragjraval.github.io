@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286277",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "MKJEWELS",
     "companyName": "M. K. Sons Fine",
     "screenerCompanyLink": "https://www.screener.in/company/MKJEWELS/",
-    "marketCap": 1014.0,
-    "peRatio": 17.4,
-    "description": "Incorporated in 2012, M. K. Sons Fine Jewels Ltd. is engaged in the retail sale of gold, diamond, and Cubic Zirconia jewellery through its showroom net work across Mumbai and Ahmedabad. [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1286277: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -25,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +43,10 @@
         158.0800018310547,
         null,
         27169060,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +60,10 @@
         null,
         10723917,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +75,10 @@
         162.91000366210938,
         null,
         6761416,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +92,10 @@
         null,
         3120780,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +107,10 @@
         160.5,
         null,
         4092536,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +124,10 @@
         null,
         3048420,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -110,6 +140,10 @@
         null,
         4805754,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -121,6 +155,10 @@
         180.05999755859375,
         null,
         4231467,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -218,5 +256,14 @@
   "selectedSymbol": "MKJEWELS.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

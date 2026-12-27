@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286354",
     "type": "stock",
@@ -29,18 +29,26 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
         "2026-12-24",
-        503.79998779296875,
+        500.54998779296875,
         509.0,
         526.0,
         495.04998779296875,
-        503.79998779296875,
+        500.54998779296875,
         null,
-        73214057,
+        73231917,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -118,5 +126,14 @@
   "selectedSymbol": "CARLINDIA.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

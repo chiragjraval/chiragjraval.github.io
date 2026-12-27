@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286121",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "AUGMONT",
     "companyName": "Augmont Enterpri",
     "screenerCompanyLink": "https://www.screener.in/company/AUGMONT/consolidated/",
-    "marketCap": 7934.0,
-    "peRatio": 23.0,
-    "description": "Augmont operates one of India’s largest gold and silver ecosystems, supporting high‑volume transactions through technology, supply chains, and institutional- grade processes.",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1286121: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -25,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +43,10 @@
         901.5,
         null,
         30744232,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +60,10 @@
         null,
         7220258,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +75,10 @@
         874.3499755859375,
         null,
         3004005,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +92,10 @@
         null,
         3230952,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +107,10 @@
         1195.199951171875,
         null,
         8184763,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +124,10 @@
         null,
         4058752,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +139,10 @@
         1343.0,
         null,
         3124472,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +156,10 @@
         null,
         862897,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +171,10 @@
         993.4000244140625,
         null,
         1967157,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +188,11 @@
         null,
         3114417,
         null,
-        null
+        null,
+        null,
+        null,
+        1442.0899658203125,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -158,7 +204,11 @@
         null,
         1407807,
         null,
-        null
+        null,
+        null,
+        null,
+        1377.940985107422,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -170,7 +220,11 @@
         null,
         810988,
         null,
-        null
+        null,
+        null,
+        null,
+        1348.3943658447265,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -182,7 +236,11 @@
         null,
         1001371,
         null,
-        null
+        null,
+        null,
+        null,
+        1290.999951843262,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -194,7 +252,11 @@
         null,
         785007,
         null,
-        null
+        null,
+        null,
+        null,
+        1290.999951843262,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -206,7 +268,11 @@
         null,
         622987,
         null,
-        null
+        null,
+        null,
+        null,
+        1290.999951843262,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -218,7 +284,11 @@
         null,
         916054,
         null,
-        null
+        null,
+        null,
+        null,
+        1227.6648537182007,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -230,7 +300,11 @@
         null,
         787991,
         null,
-        null
+        null,
+        null,
+        null,
+        1214.0083781120056,
+        "DOWN"
       ]
     ]
   },
@@ -361,7 +435,7 @@
   "peaks": [
     {
       "peakDate": "2026-10-16",
-      "peakPrice": 1343.0,
+      "peakPrice": 1404.5999755859375,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -373,5 +447,14 @@
   "selectedSymbol": "AUGMONT.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

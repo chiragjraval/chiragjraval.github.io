@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286152",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "GLASSWALL",
     "companyName": "Glass Wall Syst.",
     "screenerCompanyLink": "https://www.screener.in/company/GLASSWALL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286152: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 2097.0,
+    "peRatio": 23.4,
+    "description": "Incorporated in 2002, Glass Wall Systems (India) Limited is a façade solutions and fenestration provider with operations across the world. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         269.510009765625,
         null,
         188675042,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         211535464,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         270.3999938964844,
         null,
         38213819,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         38108169,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         242.60000610351562,
         null,
         10298765,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         7339599,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         211.85000610351562,
         null,
         4944102,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         9503048,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         256.20001220703125,
         null,
         5283458,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         11862211,
         null,
-        null
+        null,
+        null,
+        null,
+        139.21499938964843,
+        "UP"
       ],
       [
         "2026-11-27",
@@ -160,7 +202,11 @@
         null,
         4351557,
         null,
-        null
+        null,
+        null,
+        null,
+        139.21499938964843,
+        "UP"
       ],
       [
         "2026-12-04",
@@ -172,7 +218,11 @@
         null,
         5777828,
         null,
-        null
+        null,
+        null,
+        null,
+        139.21499938964843,
+        "UP"
       ],
       [
         "2026-12-11",
@@ -184,7 +234,11 @@
         null,
         34066779,
         null,
-        null
+        null,
+        null,
+        null,
+        149.24125835876464,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -196,7 +250,11 @@
         null,
         3652089,
         null,
-        null
+        null,
+        null,
+        null,
+        149.24125835876464,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -208,7 +266,11 @@
         null,
         1566890,
         null,
-        null
+        null,
+        null,
+        null,
+        149.24125835876464,
+        "UP"
       ]
     ]
   },
@@ -336,14 +398,7 @@
       ]
     ]
   },
-  "peaks": [
-    {
-      "peakDate": "2026-11-20",
-      "peakPrice": 277.5,
-      "status": "UNBROKEN",
-      "breakoutDate": null
-    }
-  ],
+  "peaks": [],
   "breakouts": [],
   "priceSource": "yfinance",
   "adjustmentMode": "yfinance_auto_adjust_false",
@@ -351,5 +406,14 @@
   "selectedSymbol": "GLASSWALL.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

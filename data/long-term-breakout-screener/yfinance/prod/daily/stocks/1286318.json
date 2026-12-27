@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286318",
     "type": "stock",
@@ -23,7 +23,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -32,7 +37,12 @@
         518.7000122070312,
         495.5,
         509.5,
-        197535
+        197535,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-15",
@@ -40,7 +50,12 @@
         526.4000244140625,
         489.04998779296875,
         495.8999938964844,
-        120264
+        120264,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-16",
@@ -48,7 +63,12 @@
         508.6000061035156,
         484.8999938964844,
         491.6000061035156,
-        85319
+        85319,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-17",
@@ -56,7 +76,12 @@
         498.6000061035156,
         480.29998779296875,
         487.0,
-        93883
+        93883,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-18",
@@ -64,7 +89,12 @@
         503.20001220703125,
         478.79998779296875,
         486.0,
-        92806
+        92806,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-21",
@@ -72,7 +102,12 @@
         513.5,
         488.04998779296875,
         509.1000061035156,
-        118368
+        118368,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-22",
@@ -80,7 +115,12 @@
         543.0,
         510.6499938964844,
         529.75,
-        156494
+        156494,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-23",
@@ -88,7 +128,12 @@
         562.1500244140625,
         527.7999877929688,
         551.2999877929688,
-        122277
+        122277,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-24",
@@ -96,7 +141,12 @@
         584.0,
         521.4000244140625,
         562.75,
-        187513
+        187513,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -106,5 +156,14 @@
   "selectedSymbol": "INTEGRIS.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

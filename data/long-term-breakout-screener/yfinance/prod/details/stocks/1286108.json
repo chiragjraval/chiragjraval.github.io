@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286108",
     "type": "stock",
@@ -27,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +43,10 @@
         91.7300033569336,
         null,
         120922996,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +60,10 @@
         null,
         32104136,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +75,10 @@
         101.30000305175781,
         null,
         81338132,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +92,10 @@
         null,
         17433036,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +107,10 @@
         91.36000061035156,
         null,
         16289740,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +124,10 @@
         null,
         9351088,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +139,10 @@
         93.02999877929688,
         null,
         15640249,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +156,10 @@
         null,
         23165074,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +171,10 @@
         95.23999786376953,
         null,
         29858455,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +188,11 @@
         null,
         9617559,
         null,
-        null
+        null,
+        null,
+        null,
+        132.26100006103516,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -160,7 +204,11 @@
         null,
         9559495,
         null,
-        null
+        null,
+        null,
+        null,
+        131.2374024963379,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -172,7 +220,11 @@
         null,
         2922846,
         null,
-        null
+        null,
+        null,
+        null,
+        127.23016348266601,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -184,7 +236,11 @@
         null,
         10481129,
         null,
-        null
+        null,
+        null,
+        null,
+        120.45964576110839,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -196,7 +252,11 @@
         null,
         6091441,
         null,
-        null
+        null,
+        null,
+        null,
+        111.17118431304931,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -208,7 +268,11 @@
         null,
         3265629,
         null,
-        null
+        null,
+        null,
+        null,
+        106.94906405068969,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -220,7 +284,11 @@
         null,
         4801940,
         null,
-        null
+        null,
+        null,
+        null,
+        106.94906405068969,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -232,7 +300,11 @@
         null,
         2148391,
         null,
-        null
+        null,
+        null,
+        null,
+        104.62418980281157,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -244,7 +316,11 @@
         null,
         2466862,
         null,
-        null
+        null,
+        null,
+        null,
+        97.47877063942495,
+        "DOWN"
       ]
     ]
   },
@@ -352,7 +428,14 @@
       ]
     ]
   },
-  "peaks": [],
+  "peaks": [
+    {
+      "peakDate": "2026-10-23",
+      "peakPrice": 106.4000015258789,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    }
+  ],
   "breakouts": [],
   "priceSource": "yfinance",
   "adjustmentMode": "yfinance_auto_adjust_false",
@@ -360,5 +443,14 @@
   "selectedSymbol": "SHANKESH.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

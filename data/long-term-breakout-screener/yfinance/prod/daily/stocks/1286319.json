@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286319",
     "type": "stock",
@@ -24,7 +24,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -33,7 +38,12 @@
         169.0,
         156.75,
         159.8000030517578,
-        79754
+        79754,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-15",
@@ -41,7 +51,12 @@
         159.9499969482422,
         144.39999389648438,
         146.75,
-        77451
+        77451,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-16",
@@ -49,7 +64,12 @@
         151.35000610351562,
         141.35000610351562,
         143.75,
-        58942
+        58942,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-17",
@@ -57,7 +77,12 @@
         159.75,
         141.10000610351562,
         158.0,
-        200243
+        200243,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-18",
@@ -65,7 +90,12 @@
         170.0,
         155.10000610351562,
         163.1999969482422,
-        133024
+        133024,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-21",
@@ -73,7 +103,12 @@
         171.64999389648438,
         160.6999969482422,
         168.89999389648438,
-        83096
+        83096,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-22",
@@ -81,7 +116,12 @@
         175.10000610351562,
         157.5,
         160.1999969482422,
-        105854
+        105854,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-23",
@@ -89,7 +129,12 @@
         163.35000610351562,
         150.3000030517578,
         157.14999389648438,
-        38874
+        38874,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-24",
@@ -97,7 +142,12 @@
         157.85000610351562,
         146.60000610351562,
         147.9499969482422,
-        19124
+        19124,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -107,5 +157,14 @@
   "selectedSymbol": "TRAVELPLUS.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286013",
     "type": "stock",
@@ -25,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +41,10 @@
         25.56999969482422,
         null,
         542725790,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +58,10 @@
         null,
         229159101,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +73,10 @@
         40.52000045776367,
         null,
         682120639,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +90,10 @@
         null,
         456350106,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +105,10 @@
         33.869998931884766,
         null,
         280616951,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +122,10 @@
         null,
         147864156,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +137,10 @@
         32.279998779296875,
         null,
         133409422,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +154,10 @@
         null,
         249138532,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +169,10 @@
         36.869998931884766,
         null,
         238582286,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +186,11 @@
         null,
         149834107,
         null,
-        null
+        null,
+        null,
+        null,
+        54.961997985839844,
+        "DOWN"
       ],
       [
         "2026-08-28",
@@ -158,7 +202,11 @@
         null,
         180161980,
         null,
-        null
+        null,
+        null,
+        null,
+        54.961997985839844,
+        "DOWN"
       ],
       [
         "2026-09-04",
@@ -170,7 +218,11 @@
         null,
         122880739,
         null,
-        null
+        null,
+        null,
+        null,
+        53.557569370269775,
+        "DOWN"
       ],
       [
         "2026-09-11",
@@ -182,7 +234,11 @@
         null,
         95531919,
         null,
-        null
+        null,
+        null,
+        null,
+        50.5193131198883,
+        "DOWN"
       ],
       [
         "2026-09-18",
@@ -194,7 +250,11 @@
         null,
         76095448,
         null,
-        null
+        null,
+        null,
+        null,
+        47.38688349399567,
+        "DOWN"
       ],
       [
         "2026-09-25",
@@ -206,7 +266,11 @@
         null,
         90024567,
         null,
-        null
+        null,
+        null,
+        null,
+        47.38688349399567,
+        "DOWN"
       ],
       [
         "2026-10-01",
@@ -218,7 +282,11 @@
         null,
         129859390,
         null,
-        null
+        null,
+        null,
+        null,
+        47.27202601885414,
+        "DOWN"
       ],
       [
         "2026-10-09",
@@ -230,7 +298,11 @@
         null,
         95530112,
         null,
-        null
+        null,
+        null,
+        null,
+        43.90582185675755,
+        "DOWN"
       ],
       [
         "2026-10-16",
@@ -242,7 +314,11 @@
         null,
         82720754,
         null,
-        null
+        null,
+        null,
+        null,
+        42.85274052938868,
+        "DOWN"
       ],
       [
         "2026-10-23",
@@ -254,7 +330,11 @@
         null,
         51269948,
         null,
-        null
+        null,
+        null,
+        null,
+        40.91496689606651,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -266,7 +346,11 @@
         null,
         156162505,
         null,
-        null
+        null,
+        null,
+        null,
+        39.31047029038319,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -278,7 +362,11 @@
         null,
         86871065,
         null,
-        null
+        null,
+        null,
+        null,
+        39.26592352455899,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -290,7 +378,11 @@
         null,
         37664189,
         null,
-        null
+        null,
+        null,
+        null,
+        38.29333097755353,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -302,7 +394,11 @@
         null,
         63005143,
         null,
-        null
+        null,
+        null,
+        null,
+        36.19449800568319,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -314,7 +410,11 @@
         null,
         47047866,
         null,
-        null
+        null,
+        null,
+        null,
+        34.53304848358777,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -326,7 +426,11 @@
         null,
         44233926,
         null,
-        null
+        null,
+        null,
+        null,
+        34.04824253278149,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -338,7 +442,11 @@
         null,
         30633233,
         null,
-        null
+        null,
+        null,
+        null,
+        33.47191855034684,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -350,7 +458,11 @@
         null,
         53731178,
         null,
-        null
+        null,
+        null,
+        null,
+        32.42022783209194,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -362,7 +474,11 @@
         null,
         44971851,
         null,
-        0.0
+        0.0,
+        null,
+        null,
+        30.278203618371272,
+        "DOWN"
       ]
     ]
   },
@@ -492,8 +608,8 @@
   },
   "peaks": [
     {
-      "peakDate": "2026-08-28",
-      "peakPrice": 38.59000015258789,
+      "peakDate": "2026-08-14",
+      "peakPrice": 40.70000076293945,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -505,5 +621,14 @@
   "selectedSymbol": "VISL.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

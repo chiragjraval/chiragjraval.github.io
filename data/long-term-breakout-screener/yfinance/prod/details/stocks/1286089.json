@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286089",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "MOLBIO",
     "companyName": "Molbio Diagnosti",
     "screenerCompanyLink": "https://www.screener.in/company/MOLBIO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286089: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 17254.0,
+    "peRatio": 238.0,
+    "description": "Molbio Diagnostics is an innovative point- of-care (POC) diagnostics company that develops affordable, rapid, and accurate diagnostic solutions for infectious and non-communicable diseases. Its flagship product, Truenat, is a portable, battery-powered PCR testing platform that delivers results within an hour. Designed for use in resource-limited settings, it enables quick and decentralised disease diagnosis at the point of care. Through its wholly owned subsidiary, Bigtec Labs, Molbio has strong research and development capabilities focused on creating diagnostic platforms for point-of- care (POC) testing. From product development to large-scale deployment, the company aims to improve access to reliable and affordable healthcare for everyone. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         1098.449951171875,
         null,
         39265351,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         10025839,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         1160.5,
         null,
         4569070,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         44192241,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         1288.300048828125,
         null,
         17107114,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         6837921,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         1513.0999755859375,
         null,
         13053817,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         8421539,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         1574.4000244140625,
         null,
         10821059,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         5472585,
         null,
-        null
+        null,
+        null,
+        null,
+        2201.705078125,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -160,7 +202,11 @@
         null,
         2661443,
         null,
-        null
+        null,
+        null,
+        null,
+        2044.3245544433594,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -172,7 +218,11 @@
         null,
         3012646,
         null,
-        null
+        null,
+        null,
+        null,
+        2044.3245544433594,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -184,7 +234,11 @@
         null,
         5160472,
         null,
-        null
+        null,
+        null,
+        null,
+        2044.3245544433594,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -196,7 +250,11 @@
         null,
         2575281,
         null,
-        null
+        null,
+        null,
+        null,
+        2044.3245544433594,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -208,7 +266,11 @@
         null,
         1450667,
         null,
-        null
+        null,
+        null,
+        null,
+        2044.3245544433594,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -220,7 +282,11 @@
         null,
         2211424,
         null,
-        null
+        null,
+        null,
+        null,
+        2044.3245544433594,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -232,7 +298,11 @@
         null,
         1301650,
         null,
-        null
+        null,
+        null,
+        null,
+        2044.3245544433594,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -244,7 +314,11 @@
         null,
         1357369,
         null,
-        null
+        null,
+        null,
+        null,
+        2044.3245544433594,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -256,7 +330,11 @@
         null,
         937325,
         null,
-        null
+        null,
+        null,
+        null,
+        2031.5818253862835,
+        "DOWN"
       ]
     ]
   },
@@ -384,14 +462,7 @@
       ]
     ]
   },
-  "peaks": [
-    {
-      "peakDate": "2026-10-16",
-      "peakPrice": 1574.4000244140625,
-      "status": "UNBROKEN",
-      "breakoutDate": null
-    }
-  ],
+  "peaks": [],
   "breakouts": [],
   "priceSource": "yfinance",
   "adjustmentMode": "yfinance_auto_adjust_false",
@@ -399,5 +470,14 @@
   "selectedSymbol": "MOLBIO.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

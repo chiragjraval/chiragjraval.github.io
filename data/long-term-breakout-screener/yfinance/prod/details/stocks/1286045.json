@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286045",
     "type": "stock",
@@ -27,7 +27,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +43,10 @@
         764.2999877929688,
         null,
         1894800,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +60,10 @@
         null,
         2092000,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +75,10 @@
         813.0999755859375,
         null,
         990400,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +92,10 @@
         null,
         452800,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +107,10 @@
         827.5,
         null,
         1059200,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +124,10 @@
         null,
         941600,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +139,10 @@
         1054.75,
         null,
         829600,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +156,10 @@
         null,
         692800,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +171,10 @@
         1235.25,
         null,
         482000,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +188,11 @@
         null,
         485600,
         null,
-        null
+        null,
+        null,
+        null,
+        1627.2499450683595,
+        "DOWN"
       ],
       [
         "2026-10-01",
@@ -160,7 +204,11 @@
         null,
         322000,
         null,
-        null
+        null,
+        null,
+        null,
+        1553.9749505615234,
+        "DOWN"
       ],
       [
         "2026-10-09",
@@ -172,7 +220,11 @@
         null,
         385600,
         null,
-        null
+        null,
+        null,
+        null,
+        1538.9974506225587,
+        "DOWN"
       ],
       [
         "2026-10-16",
@@ -184,7 +236,11 @@
         null,
         255600,
         null,
-        null
+        null,
+        null,
+        null,
+        1466.102716546631,
+        "DOWN"
       ],
       [
         "2026-10-23",
@@ -196,7 +252,11 @@
         null,
         342400,
         null,
-        null
+        null,
+        null,
+        null,
+        1395.1924448919679,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -208,7 +268,11 @@
         null,
         221200,
         null,
-        null
+        null,
+        null,
+        null,
+        1373.123200402771,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -220,7 +284,11 @@
         null,
         287600,
         null,
-        null
+        null,
+        null,
+        null,
+        1362.9758583898379,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -232,7 +300,11 @@
         null,
         526800,
         null,
-        null
+        null,
+        null,
+        null,
+        1325.8832743819087,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -244,7 +316,11 @@
         null,
         1945100,
         null,
-        null
+        null,
+        null,
+        null,
+        1151.0924506058273,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -256,7 +332,11 @@
         null,
         256700,
         null,
-        null
+        null,
+        null,
+        null,
+        1086.3932031038382,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -268,7 +348,11 @@
         null,
         529400,
         null,
-        null
+        null,
+        null,
+        null,
+        1086.3932031038382,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -280,7 +364,11 @@
         null,
         355000,
         null,
-        null
+        null,
+        null,
+        null,
+        1086.3932031038382,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -292,7 +380,11 @@
         null,
         267100,
         null,
-        null
+        null,
+        null,
+        null,
+        1086.3932031038382,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -304,7 +396,11 @@
         null,
         395800,
         null,
-        null
+        null,
+        null,
+        null,
+        1086.3932031038382,
+        "DOWN"
       ]
     ]
   },
@@ -374,8 +470,8 @@
   },
   "peaks": [
     {
-      "peakDate": "2026-09-18",
-      "peakPrice": 1235.25,
+      "peakDate": "2026-09-25",
+      "peakPrice": 1306.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -387,5 +483,14 @@
   "selectedSymbol": "MILLWORKS.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

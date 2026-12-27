@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286290",
     "type": "stock",
@@ -8,13 +8,10 @@
     "companyCode": "IGLSPIRITS",
     "companyName": "IGL Spirits",
     "screenerCompanyLink": "https://www.screener.in/company/IGLSPIRITS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1286290: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 4161.0,
+    "peRatio": 16.8,
+    "description": "Incorporated in 2024, IGL Spirits Ltd is in the potable spirits and biofuels business. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -28,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -40,6 +41,10 @@
         852.280029296875,
         null,
         1082232,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -53,6 +58,10 @@
         null,
         368687,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -64,6 +73,10 @@
         796.0700073242188,
         null,
         384437,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -77,6 +90,10 @@
         null,
         377188,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -88,6 +105,10 @@
         752.0,
         null,
         642628,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -101,6 +122,10 @@
         null,
         315491,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -113,6 +138,10 @@
         null,
         345649,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -124,6 +153,10 @@
         620.7999877929688,
         null,
         188820,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ]
@@ -221,5 +254,14 @@
   "selectedSymbol": "IGLSPIRITS.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

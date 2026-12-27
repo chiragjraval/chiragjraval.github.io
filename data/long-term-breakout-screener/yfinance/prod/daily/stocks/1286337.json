@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286337",
     "type": "stock",
@@ -8,12 +8,11 @@
     "companyCode": "LALBABA",
     "companyName": "Lalbaba Engineering",
     "screenerCompanyLink": "https://www.screener.in/company/LALBABA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6718.0,
+    "peRatio": 113.0,
+    "description": "Incorporated in 2006, Lalbaba Engineering is an engineering solutions company, specializing in high-performance seamless tubes, precision forgings, and integrated rail systems. [1]",
     "dataQualityWarnings": [
-      "NSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1286337: HTTP Error 429: Too Many Requests"
+      "NSE history quality issue: too_short."
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -24,7 +23,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -33,7 +37,12 @@
         532.2999877929688,
         503.6000061035156,
         509.95001220703125,
-        290978
+        290978,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-21",
@@ -41,7 +50,12 @@
         514.0,
         487.20001220703125,
         492.20001220703125,
-        165511
+        165511,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-22",
@@ -49,7 +63,12 @@
         501.5,
         474.0,
         489.29998779296875,
-        131913
+        131913,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-23",
@@ -57,7 +76,12 @@
         534.0,
         485.70001220703125,
         530.2999877929688,
-        167820
+        167820,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-24",
@@ -65,7 +89,12 @@
         577.2999877929688,
         521.75,
         565.7999877929688,
-        249824
+        249824,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
@@ -75,5 +104,14 @@
   "selectedSymbol": "LALBABA.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

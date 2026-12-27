@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286106",
     "type": "stock",
@@ -25,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +41,10 @@
         429.75,
         null,
         31801283,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +58,10 @@
         null,
         17970940,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +73,10 @@
         407.79998779296875,
         null,
         12695290,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +90,10 @@
         null,
         15349528,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +105,10 @@
         437.45001220703125,
         null,
         5856472,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +122,10 @@
         null,
         2498487,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +137,10 @@
         440.20001220703125,
         null,
         2376192,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +154,10 @@
         null,
         2155701,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +169,10 @@
         390.6000061035156,
         null,
         1078884,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +186,11 @@
         null,
         1711018,
         null,
-        null
+        null,
+        null,
+        null,
+        607.3850250244141,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -158,7 +202,11 @@
         null,
         1311360,
         null,
-        null
+        null,
+        null,
+        null,
+        600.5065246582031,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -170,7 +218,11 @@
         null,
         1487824,
         null,
-        null
+        null,
+        null,
+        null,
+        600.5065246582031,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -182,7 +234,11 @@
         null,
         3891539,
         null,
-        null
+        null,
+        null,
+        null,
+        600.5065246582031,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -194,7 +250,11 @@
         null,
         3557058,
         null,
-        null
+        null,
+        null,
+        null,
+        600.5065246582031,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -206,7 +266,11 @@
         null,
         1842049,
         null,
-        null
+        null,
+        null,
+        null,
+        600.5065246582031,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -218,7 +282,11 @@
         null,
         3019060,
         null,
-        null
+        null,
+        null,
+        null,
+        600.5065246582031,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -230,7 +298,11 @@
         null,
         914777,
         null,
-        null
+        null,
+        null,
+        null,
+        600.5065246582031,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -242,7 +314,11 @@
         null,
         1126879,
         null,
-        null
+        null,
+        null,
+        null,
+        600.5065246582031,
+        "DOWN"
       ]
     ]
   },
@@ -298,5 +374,14 @@
   "selectedSymbol": "SUNSHINE.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

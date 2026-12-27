@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286115",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "GAJA",
     "companyName": "Gaja Alternative Asset",
     "screenerCompanyLink": "https://www.screener.in/company/GAJA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286115: HTTP Error 429: Too Many Requests"
-    ]
+    "marketCap": 1680.0,
+    "peRatio": 16.5,
+    "description": "Incorporated in 1999, Gaja Alternative Asset Management Ltd is an alternative asset management company and fund manager. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         158.66000366210938,
         null,
         77192022,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         15091695,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         152.60000610351562,
         null,
         5325486,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         2255812,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         142.25999450683594,
         null,
         23036509,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         1505297,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         147.07000732421875,
         null,
         1938814,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         983864,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         116.12999725341797,
         null,
         1338832,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         1384651,
         null,
-        null
+        null,
+        null,
+        null,
+        180.43899993896486,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -160,7 +202,11 @@
         null,
         4281830,
         null,
-        null
+        null,
+        null,
+        null,
+        180.43899993896486,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -172,7 +218,11 @@
         null,
         800602,
         null,
-        null
+        null,
+        null,
+        null,
+        180.43899993896486,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -184,7 +234,11 @@
         null,
         897979,
         null,
-        null
+        null,
+        null,
+        null,
+        180.43899993896486,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -196,7 +250,11 @@
         null,
         17477224,
         null,
-        null
+        null,
+        null,
+        null,
+        180.43899993896486,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -208,7 +266,11 @@
         null,
         1343148,
         null,
-        null
+        null,
+        null,
+        null,
+        178.71439817736814,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -220,7 +282,11 @@
         null,
         1126860,
         null,
-        null
+        null,
+        null,
+        null,
+        175.45645933619383,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -232,7 +298,11 @@
         null,
         646572,
         null,
-        null
+        null,
+        null,
+        null,
+        169.93731563035766,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -244,7 +314,11 @@
         null,
         457116,
         null,
-        null
+        null,
+        null,
+        null,
+        163.9290821141969,
+        "DOWN"
       ]
     ]
   },
@@ -380,5 +454,14 @@
   "selectedSymbol": "GAJA.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

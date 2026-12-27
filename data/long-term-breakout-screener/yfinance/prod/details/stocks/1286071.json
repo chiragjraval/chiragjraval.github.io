@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286071",
     "type": "stock",
@@ -8,12 +8,10 @@
     "companyCode": "MVELECTRO",
     "companyName": "MV Electrosystems",
     "screenerCompanyLink": "https://www.screener.in/company/MVELECTRO/",
-    "marketCap": null,
+    "marketCap": 1888.0,
     "peRatio": null,
-    "description": null,
-    "dataQualityWarnings": [
-      "Failed to fetch Screener market cap for company 1286071: HTTP Error 429: Too Many Requests"
-    ]
+    "description": "Incorporated in 2009, MV Electrosystems Ltd. is engaged in engaged in the design, development, assembly and manufacturing of electrical & power electronics equipment. [1]",
+    "dataQualityWarnings": []
   },
   "asOfWeek": "2026-12-24",
   "weekly": {
@@ -27,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -39,6 +41,10 @@
         611.7000122070312,
         null,
         31289609,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -52,6 +58,10 @@
         null,
         11991655,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -63,6 +73,10 @@
         591.1500244140625,
         null,
         3452086,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -76,6 +90,10 @@
         null,
         45140979,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -87,6 +105,10 @@
         729.7000122070312,
         null,
         26964240,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -100,6 +122,10 @@
         null,
         65333502,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -111,6 +137,10 @@
         832.75,
         null,
         9580652,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -124,6 +154,10 @@
         null,
         8989520,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -135,6 +169,10 @@
         836.9500122070312,
         null,
         4036212,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -148,7 +186,11 @@
         null,
         12502160,
         null,
-        null
+        null,
+        null,
+        null,
+        1309.5399780273438,
+        "DOWN"
       ],
       [
         "2026-10-16",
@@ -160,7 +202,11 @@
         null,
         32454019,
         null,
-        null
+        null,
+        null,
+        null,
+        1309.5399780273438,
+        "DOWN"
       ],
       [
         "2026-10-23",
@@ -172,7 +218,11 @@
         null,
         5924695,
         null,
-        null
+        null,
+        null,
+        null,
+        1286.847387084961,
+        "DOWN"
       ],
       [
         "2026-10-30",
@@ -184,7 +234,11 @@
         null,
         6025394,
         null,
-        null
+        null,
+        null,
+        null,
+        1176.8776325073243,
+        "DOWN"
       ],
       [
         "2026-11-08",
@@ -196,7 +250,11 @@
         null,
         3987329,
         null,
-        null
+        null,
+        null,
+        null,
+        1152.2748851257325,
+        "DOWN"
       ],
       [
         "2026-11-13",
@@ -208,7 +266,11 @@
         null,
         6869999,
         null,
-        null
+        null,
+        null,
+        null,
+        1152.2748851257325,
+        "DOWN"
       ],
       [
         "2026-11-20",
@@ -220,7 +282,11 @@
         null,
         19844264,
         null,
-        null
+        null,
+        null,
+        null,
+        1152.2748851257325,
+        "DOWN"
       ],
       [
         "2026-11-27",
@@ -232,7 +298,11 @@
         null,
         1730882,
         null,
-        null
+        null,
+        null,
+        null,
+        1137.729804525702,
+        "DOWN"
       ],
       [
         "2026-12-04",
@@ -244,7 +314,11 @@
         null,
         1282709,
         null,
-        null
+        null,
+        null,
+        null,
+        1094.5567935555537,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -256,7 +330,11 @@
         null,
         1317506,
         null,
-        null
+        null,
+        null,
+        null,
+        1054.9986056550765,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -268,7 +346,11 @@
         null,
         804283,
         null,
-        null
+        null,
+        null,
+        null,
+        1008.3112756071469,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -280,7 +362,11 @@
         null,
         7013339,
         null,
-        null
+        null,
+        null,
+        null,
+        1008.3112756071469,
+        "DOWN"
       ]
     ]
   },
@@ -391,7 +477,7 @@
   "peaks": [
     {
       "peakDate": "2026-10-16",
-      "peakPrice": 937.4000244140625,
+      "peakPrice": 1015.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -403,5 +489,14 @@
   "selectedSymbol": "MVELECTRO.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

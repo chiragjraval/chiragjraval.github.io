@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286187",
     "type": "stock",
@@ -25,7 +25,11 @@
       "ema50",
       "volume",
       "volumeEma50",
-      "momentumScore"
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -37,6 +41,10 @@
         134.3000030517578,
         null,
         66018230,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -50,6 +58,10 @@
         null,
         7672935,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -61,6 +73,10 @@
         127.80999755859375,
         null,
         2988313,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -74,6 +90,10 @@
         null,
         8653021,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -85,6 +105,10 @@
         121.16999816894531,
         null,
         4375155,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -98,6 +122,10 @@
         null,
         5285290,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -109,6 +137,10 @@
         131.6199951171875,
         null,
         1334470,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -122,6 +154,10 @@
         null,
         2116337,
         null,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       [
@@ -133,6 +169,10 @@
         125.66999816894531,
         null,
         2388390,
+        null,
+        null,
+        null,
+        null,
         null,
         null
       ],
@@ -146,7 +186,11 @@
         null,
         3505250,
         null,
-        null
+        null,
+        null,
+        null,
+        85.91700820922851,
+        "UP"
       ],
       [
         "2026-12-11",
@@ -158,7 +202,11 @@
         null,
         2740575,
         null,
-        null
+        null,
+        null,
+        null,
+        90.52830802917481,
+        "UP"
       ],
       [
         "2026-12-18",
@@ -170,7 +218,11 @@
         null,
         8639721,
         null,
-        null
+        null,
+        null,
+        null,
+        96.30598259735108,
+        "UP"
       ],
       [
         "2026-12-24",
@@ -182,7 +234,11 @@
         null,
         4733405,
         null,
-        null
+        null,
+        null,
+        null,
+        99.77888241500854,
+        "UP"
       ]
     ]
   },
@@ -310,14 +366,7 @@
       ]
     ]
   },
-  "peaks": [
-    {
-      "peakDate": "2026-11-08",
-      "peakPrice": 137.64999389648438,
-      "status": "UNBROKEN",
-      "breakoutDate": null
-    }
-  ],
+  "peaks": [],
   "breakouts": [],
   "priceSource": "yfinance",
   "adjustmentMode": "yfinance_auto_adjust_false",
@@ -325,5 +374,14 @@
   "selectedSymbol": "VARMORA.NS",
   "selectedExchange": "NSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }

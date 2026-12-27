@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-26T16:20:17",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-27T10:32:24",
   "entity": {
     "id": "stock:1286294",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "CRYSTALCP",
     "companyName": "Crystal Crop",
     "screenerCompanyLink": "https://www.screener.in/company/CRYSTALCP/consolidated/",
-    "marketCap": 3260.0,
-    "peRatio": 20.1,
-    "description": "Incorporated in 1994, Crystal Crop Protection is a crop solutions company with agrochemicals and seeds as its core offerings. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "NSE history quality issue: too_short."
+      "NSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286294: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2026-12-24",
@@ -23,7 +24,12 @@
       "high",
       "low",
       "close",
-      "volume"
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
     ],
     "rows": [
       [
@@ -32,7 +38,12 @@
         277.8999938964844,
         261.8999938964844,
         263.54998779296875,
-        238873
+        238873,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-11-30",
@@ -40,7 +51,12 @@
         266.0,
         243.14999389648438,
         246.89999389648438,
-        128716
+        128716,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-01",
@@ -48,7 +64,12 @@
         255.25,
         243.35000610351562,
         252.1999969482422,
-        293336
+        293336,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-02",
@@ -56,7 +77,12 @@
         256.29998779296875,
         248.5500030517578,
         252.3000030517578,
-        116749
+        116749,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-03",
@@ -64,7 +90,12 @@
         253.5,
         246.0500030517578,
         251.25,
-        72363
+        72363,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-04",
@@ -72,7 +103,12 @@
         259.1000061035156,
         249.1999969482422,
         255.1999969482422,
-        64332
+        64332,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-07",
@@ -80,7 +116,12 @@
         260.79998779296875,
         254.8000030517578,
         255.4499969482422,
-        19312
+        19312,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-08",
@@ -88,7 +129,12 @@
         260.70001220703125,
         255.5,
         257.04998779296875,
-        25557
+        25557,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-09",
@@ -96,7 +142,12 @@
         265.5,
         248.85000610351562,
         252.8000030517578,
-        104170
+        104170,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       [
         "2026-12-10",
@@ -104,7 +155,12 @@
         249.60000610351562,
         241.0,
         243.14999389648438,
-        53153
+        53153,
+        null,
+        null,
+        null,
+        279.9649993896484,
+        "DOWN"
       ],
       [
         "2026-12-11",
@@ -112,7 +168,12 @@
         247.0,
         236.9499969482422,
         242.5,
-        51672
+        51672,
+        null,
+        null,
+        null,
+        276.18849609375,
+        "DOWN"
       ],
       [
         "2026-12-14",
@@ -120,7 +181,12 @@
         242.5500030517578,
         235.10000610351562,
         236.5,
-        59149
+        59149,
+        null,
+        null,
+        null,
+        271.85215151977536,
+        "DOWN"
       ],
       [
         "2026-12-15",
@@ -128,7 +194,12 @@
         240.0,
         231.0,
         233.4499969482422,
-        22784
+        22784,
+        null,
+        null,
+        null,
+        267.9244322479248,
+        "DOWN"
       ],
       [
         "2026-12-16",
@@ -136,7 +207,12 @@
         235.9499969482422,
         223.0,
         225.64999389648438,
-        32388
+        32388,
+        null,
+        null,
+        null,
+        262.54198658172606,
+        "DOWN"
       ],
       [
         "2026-12-17",
@@ -144,7 +220,12 @@
         227.64999389648438,
         218.1999969482422,
         224.35000610351562,
-        28799
+        28799,
+        null,
+        null,
+        null,
+        255.5202838036804,
+        "DOWN"
       ],
       [
         "2026-12-18",
@@ -152,7 +233,12 @@
         229.35000610351562,
         222.10000610351562,
         226.64999389648438,
-        33980
+        33980,
+        null,
+        null,
+        null,
+        255.5202838036804,
+        "DOWN"
       ],
       [
         "2026-12-21",
@@ -160,7 +246,12 @@
         226.6999969482422,
         216.1999969482422,
         219.64999389648438,
-        16978
+        16978,
+        null,
+        null,
+        null,
+        252.95968053710908,
+        "DOWN"
       ],
       [
         "2026-12-22",
@@ -168,7 +259,12 @@
         218.9499969482422,
         205.0,
         206.60000610351562,
-        46021
+        46021,
+        null,
+        null,
+        null,
+        244.72871187304662,
+        "DOWN"
       ],
       [
         "2026-12-23",
@@ -176,7 +272,12 @@
         210.4499969482422,
         202.9499969482422,
         208.3000030517578,
-        19616
+        19616,
+        null,
+        null,
+        null,
+        238.42833900727516,
+        "DOWN"
       ],
       [
         "2026-12-24",
@@ -184,7 +285,12 @@
         208.64999389648438,
         199.0,
         200.0500030517578,
-        29874
+        29874,
+        null,
+        null,
+        null,
+        235.27550297031715,
+        "DOWN"
       ]
     ]
   },
@@ -194,5 +300,14 @@
   "selectedSymbol": "CRYSTALCP.BO",
   "selectedExchange": "BSE",
   "appliedOverrides": [],
-  "appliedSplitAdjustments": []
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
 }
