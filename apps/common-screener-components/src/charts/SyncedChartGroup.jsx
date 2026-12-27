@@ -229,16 +229,23 @@ export default function SyncedChartGroup({
   const anchorY = pointer?.y ?? 24;
   const showTooltip = activeDate != null && renderTooltip != null;
   const resolvedTooltipMaxWidth = Math.max(0, Math.min(tooltipMaxWidth, width - 16));
-  const tooltipContent = showTooltip
+  const tooltipResult = showTooltip
     ? (typeof renderTooltip === 'function'
       ? renderTooltip({
         activeDate,
         activeIndex,
         dates: normalizedDates,
         domain,
+        anchorX,
+        anchorY,
+        containerWidth: width,
+        containerHeight,
       })
       : renderTooltip)
     : null;
+  const tooltipList = Array.isArray(tooltipResult)
+    ? tooltipResult.filter(Boolean)
+    : (tooltipResult ? [{ key: 'primary', content: tooltipResult, anchorX, anchorY, maxWidth: resolvedTooltipMaxWidth }] : []);
   const startPercent = lastIndex > 0 ? (resolvedRange.startIndex / lastIndex) * 100 : 0;
   const endPercent = lastIndex > 0 ? (resolvedRange.endIndex / lastIndex) * 100 : 100;
 
@@ -339,17 +346,18 @@ export default function SyncedChartGroup({
           </div>
         )}
         {children}
-        {showTooltip && (
+        {tooltipList.map((item, index) => (
           <ChartTooltip
-            anchorX={anchorX}
-            anchorY={anchorY}
+            key={item.key || `tooltip-${index}`}
+            anchorX={Number.isFinite(item.anchorX) ? item.anchorX : anchorX}
+            anchorY={Number.isFinite(item.anchorY) ? item.anchorY : anchorY}
             containerWidth={width}
             containerHeight={containerHeight}
-            maxWidth={resolvedTooltipMaxWidth}
+            maxWidth={Number.isFinite(item.maxWidth) ? item.maxWidth : resolvedTooltipMaxWidth}
           >
-            {tooltipContent}
+            {item.content ?? item}
           </ChartTooltip>
-        )}
+        ))}
       </div>
     </SyncedChartContext.Provider>
   );
