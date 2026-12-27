@@ -10,23 +10,6 @@ function Icon({ children }) {
   );
 }
 
-function DurationIcon({ type }) {
-  if (type === 'daily') {
-    return (
-      <Icon>
-        <circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
-        <path d="M10 6.5V10l2.5 2" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-      </Icon>
-    );
-  }
-  return (
-    <Icon>
-      <rect x="3" y="4" width="14" height="12" rx="2" fill="none" stroke="currentColor" strokeWidth="1.5" />
-      <path d="M3 8h14M7 3v3M13 3v3" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    </Icon>
-  );
-}
-
 function StyleIcon({ type }) {
   if (type === 'closeLine') {
     return (
@@ -135,13 +118,30 @@ export default function StockChartControls({
   rangeEndIndex = 0,
   onRangeChange,
 }) {
-  const idPrefix = `ltb-chart-controls-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  useId(); // keep hook order stable
   const controlsTarget = chartId || undefined;
   const visibility = indicatorVisibility || {};
   const availability = indicatorAvailability || {};
   const lastIndex = Math.max(0, dates.length - 1);
   const safeEnd = Math.min(lastIndex, Math.max(0, rangeEndIndex));
   const safeStart = Math.min(safeEnd, Math.max(0, rangeStartIndex));
+  const spanYears = useMemo(
+    () => (dates.length > 1 ? yearsBetween(dates[0], dates[dates.length - 1]) : 0),
+    [dates],
+  );
+
+  const presetAvailability = useMemo(() => {
+    const map = {};
+    for (const preset of RANGE_PRESETS) {
+      if (preset.years == null) {
+        map[preset.id] = true;
+      } else {
+        // Enable when available history is at least the preset span (small tolerance).
+        map[preset.id] = spanYears >= (preset.years - 0.05);
+      }
+    }
+    return map;
+  }, [spanYears]);
 
   const activePreset = useMemo(() => {
     if (dates.length < 2) return 'all';
@@ -159,11 +159,14 @@ export default function StockChartControls({
 
   function applyRangePreset(presetId) {
     const preset = RANGE_PRESETS.find((p) => p.id === presetId);
-    if (!preset) return;
+    if (!preset || !presetAvailability[presetId]) return;
     const end = lastIndex;
     const start = preset.years == null ? 0 : findStartIndexForYears(dates, preset.years);
     onRangeChange?.({ startIndex: start, endIndex: end });
   }
+
+  const startPercent = lastIndex > 0 ? (safeStart / lastIndex) * 100 : 0;
+  const endPercent = lastIndex > 0 ? (safeEnd / lastIndex) * 100 : 100;
 
   return (
     <div className="ltb-chart-controls ltb-chart-controls-row" role="group" aria-label="Stock chart controls">
@@ -279,12 +282,15 @@ export default function StockChartControls({
           <div className="ltb-segmented-control" role="group" aria-label="Date range">
             {RANGE_PRESETS.map((preset) => {
               const active = activePreset === preset.id;
+              const available = presetAvailability[preset.id] !== false;
               return (
                 <button
                   key={preset.id}
                   type="button"
                   className={`ltb-segment-button${active ? ' is-active' : ''}`}
                   aria-pressed={active}
+                  disabled={!available}
+                  title={!available ? `Not enough history for ${preset.label}.` : preset.label}
                   onClick={() => applyRangePreset(preset.id)}
                 >
                   {preset.label}
@@ -294,17 +300,38 @@ export default function StockChartControls({
           </div>
           {dates.length > 1 && (
             <div className="ltb-range-slider-wrap">
+              <div className="ltb-range-track" aria-hidden="true" />
+              <div
+                className="ltb-range-selection"
+                aria-hidden="true"
+                style={{ left: `${startPercent}%`, width: `${Math.max(0, endPercent - startPercent)}%` }}
+              />
               <input
                 type="range"
-                className="ltb-range-slider"
+                className="ltb-range-slider ltb-range-slider-start"
                 min={0}
                 max={lastIndex}
                 step={1}
                 value={safeStart}
                 aria-label="Range start"
                 onChange={(e) => {
-                  const next = Math.min(Number(e.target.value), safeEnd - 1 >= 0 ? safeEnd - 1 : safeEnd);
-                  onRangeChange?.({ startIndex: Math.max(0, next), endIndex: safeEnd });
+                  const next = Number(e.target.value);
+                  const maxStart = Math.max(0, safeEnd - 1);
+                  onRangeChange?.({ startIndex: Math.min(next, maxStart), endIndex: safeEnd });
+                }}
+              />
+              <input
+                type="range"
+                className="ltb-range-slider ltb-range-slider-end"
+                min={0}
+                max={lastIndex}
+                step={1}
+                value={safeEnd}
+                aria-label="Range end"
+                onChange={(e) => {
+                  const next = Number(e.target.value);
+                  const minEnd = Math.min(lastIndex, safeStart + 1);
+                  onRangeChange?.({ startIndex: safeStart, endIndex: Math.max(next, minEnd) });
                 }}
               />
             </div>

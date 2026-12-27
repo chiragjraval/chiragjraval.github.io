@@ -2011,16 +2011,7 @@
   gap: 0.5rem;
 }
 
-.ltb-range-slider-wrap {
-  min-width: 120px;
-  max-width: 180px;
-  flex: 1 1 120px;
-}
-
-.ltb-range-slider {
-  width: 100%;
-  accent-color: var(--fdl-color-brand);
-}
+.ltb-range-slider-wrap { min-width: 120px; flex: 1 1 140px; }
 
 .ltb-company-name-link {
   color: inherit;
@@ -2091,5 +2082,95 @@
   .ltb-chart-controls-row .ltb-chart-control-group {
     padding-left: 0;
     padding-right: 1rem;
+  }
+}
+/* Chart range compact dual slider */
+.ltb-chart-control-group-range {
+  flex: 1 1 22rem;
+  min-width: 16rem;
+}
+
+.ltb-chart-control-group-range .ltb-range-control {
+  width: 100%;
+  flex-wrap: nowrap;
+}
+
+.ltb-range-slider-wrap {
+  position: relative;
+  min-width: 140px;
+  flex: 1 1 140px;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.ltb-range-track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: 999px;
+  background: #d7e2ec;
+}
+
+.ltb-range-selection {
+  position: absolute;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--fdl-color-brand);
+}
+
+.ltb-range-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  height: 1.5rem;
+  left: 0;
+  margin: 0;
+  padding: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.ltb-range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #fff;
+  border: 2px solid var(--fdl-color-brand);
+  border-radius: 999px;
+  cursor: pointer;
+  height: 14px;
+  pointer-events: auto;
+  width: 14px;
+}
+
+.ltb-range-slider::-moz-range-thumb {
+  background: #fff;
+  border: 2px solid var(--fdl-color-brand);
+  border-radius: 999px;
+  cursor: pointer;
+  height: 14px;
+  pointer-events: auto;
+  width: 14px;
+}
+
+.ltb-range-slider::-webkit-slider-runnable-track {
+  background: transparent;
+}
+
+.ltb-range-slider::-moz-range-track {
+  background: transparent;
+}
+
+.ltb-segment-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1100px) {
+  .ltb-chart-control-group-range .ltb-range-control {
+    flex-wrap: wrap;
   }
 }

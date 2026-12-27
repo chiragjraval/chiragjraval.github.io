@@ -472,7 +472,6 @@ export default function StockDetailPanel({
                   type="button"
                   className="ltb-info-icon"
                   aria-label={`About ${companyName}`}
-                  title={entity.description}
                 >
                   i
                 </button>
