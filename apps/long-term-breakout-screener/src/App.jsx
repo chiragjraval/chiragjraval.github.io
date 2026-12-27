@@ -194,9 +194,9 @@ export default function App() {
     <div className="site-page ltb-page">
       <TopbarMeta summary={state.summary} dataSource={activeDataSource} />
 
-      <div className="ltb-top-strip">
-        <div className="ltb-top-strip-warning">
-          {mappingFailureNotice ? (
+      {mappingFailureNotice && (
+        <div className="ltb-top-strip">
+          <div className="ltb-top-strip-warning">
             <div className="ltb-mapping-warning" role="status" aria-live="polite">
               <span className="fdl-badge is-warning">Mapping warning</span>
               <span className="ltb-mapping-warning-message">{mappingFailureNotice.message}</span>
@@ -204,24 +204,9 @@ export default function App() {
                 <span className="ltb-mapping-warning-detail">{mappingFailureNotice.detail}</span>
               )}
             </div>
-          ) : (
-            <div className="ltb-top-strip-spacer" aria-hidden="true" />
-          )}
+          </div>
         </div>
-        <div className="ltb-top-strip-about">
-          <details className="ltb-data-help ltb-data-help-inline">
-            <summary>About data</summary>
-            <div className="ltb-data-help-grid">
-              {LTB_DATA_HELP_ITEMS.map((item) => (
-                <div key={item.id} className="ltb-data-help-item">
-                  <h2>{item.title}</h2>
-                  <p>{item.body}</p>
-                </div>
-              ))}
-            </div>
-          </details>
-        </div>
-      </div>
+      )}
 
       {state.status === 'ready' && (
         <div className="ltb-controls-block">
@@ -311,6 +296,20 @@ export default function App() {
           )}
         </div>
       )}
+
+      <div className="ltb-page-bottom">
+        <details className="ltb-data-help">
+          <summary>About data</summary>
+          <div className="ltb-data-help-grid">
+            {LTB_DATA_HELP_ITEMS.map((item) => (
+              <div key={item.id} className="ltb-data-help-item">
+                <h2>{item.title}</h2>
+                <p>{item.body}</p>
+              </div>
+            ))}
+          </div>
+        </details>
+      </div>
     </div>
   );
 }

@@ -1955,3 +1955,11 @@
     padding-right: 1rem;
   }
 }
+.ltb-page-bottom {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-start;
+}
+.ltb-page-bottom .ltb-data-help {
+  width: 100%;
+}
