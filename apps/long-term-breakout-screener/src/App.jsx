@@ -229,8 +229,6 @@ export default function App() {
             filters={sharedFilters}
             onChange={handleSharedFiltersChange}
             maxWeeks={maxWeeks}
-            priceScaleMode={priceScaleMode}
-            onPriceScaleChange={handlePriceScaleChange}
             dataSource={activeDataSource}
             dataSources={DATA_SOURCES}
             showDataSourceToggle={ltbShowSourceToggle}
