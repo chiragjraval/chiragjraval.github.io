@@ -24,6 +24,16 @@ Dividends, Stock Splits`.
 - `yfinance/NSEI_daily_2026-12-01_2026-12-23.csv`
   - Small daily index sample for `^NSEI`; verifies index OHLCV shape.
   - Index source decision still keeps Screener as the initial pipeline index source.
+- `pipeline/yfinance/ABC.NS.csv` and `pipeline/yfinance/XYZ.NS.csv`
+  - Deterministic synthetic 140-week fixture series for the local ABC (`100`) and
+    XYZ (`2726`) pipeline companies.
+  - Bars carry varied open/high/low/close values, mixed bullish/bearish
+    candles, visible wicks, and non-monotonic volume with low-volume stretches
+    and high-volume event spikes (up to ~1.2M-1.5M) so chart styling and
+    volume-candle widths can be visually verified.
+  - Key breakout/peak/exit dates and prices used by the pipeline contract tests
+    are intentionally preserved, including XYZ's 2025 long-term trade and
+    ABC/XYZ December 2026 breakouts.
 
 ## Screener weekly chart fixtures
 

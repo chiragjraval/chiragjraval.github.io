@@ -58,6 +58,33 @@ def _write_csv(path: Path, rows: list[tuple[str, float, float, float, float, flo
             writer.writerow(row)
 
 
+def test_rich_stock_fixtures_have_varied_ohlcv_and_non_monotonic_volume() -> None:
+    fixture_dir = ROOT / "tests" / "fixtures" / "pipeline" / "yfinance"
+    for symbol in ("ABC", "XYZ"):
+        with (fixture_dir / f"{symbol}.NS.csv").open(encoding="utf-8", newline="") as handle:
+            rows = list(csv.DictReader(handle))
+        assert len(rows) == 140
+        opens = [float(row["Open"]) for row in rows]
+        highs = [float(row["High"]) for row in rows]
+        lows = [float(row["Low"]) for row in rows]
+        closes = [float(row["Close"]) for row in rows]
+        volumes = [int(row["Volume"]) for row in rows]
+
+        assert len(set(opens)) > 1
+        assert len(set(highs)) > 1
+        assert len(set(lows)) > 1
+        assert len(set(closes)) > 1
+        assert any(close > open_ for open_, close in zip(opens, closes, strict=True))
+        assert any(close < open_ for open_, close in zip(opens, closes, strict=True))
+        assert any(
+            high > max(open_, close) and low < min(open_, close)
+            for open_, high, low, close in zip(opens, highs, lows, closes, strict=True)
+        )
+        assert len(set(volumes)) > 50
+        assert any(current < previous for previous, current in zip(volumes, volumes[1:], strict=True))
+        assert max(volumes) >= min(volumes) * 8
+
+
 def test_fixture_screener_universe_and_company_attributes() -> None:
     client = ScreenerClient(FixtureScreenerTransport(JAVA_FIXTURES))
     universe = client.fetch_universe(

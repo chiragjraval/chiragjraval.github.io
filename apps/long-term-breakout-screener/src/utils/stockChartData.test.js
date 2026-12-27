@@ -51,7 +51,7 @@ test('volume candle widths are bounded, monotonic, and never thinner than simple
     { volume: 200 },
     { volume: 400 },
   ];
-  const simpleBaseline = computeBarWidth(xPositions, { min: 1.2, max: 12, ratio: 0.62 });
+  const simpleBaseline = computeBarWidth(xPositions, { min: 1.2, max: 12, ratio: 0.42 });
   const maxBody = Math.max(
     simpleBaseline,
     computeBarWidth(xPositions, { min: 2, max: 16, ratio: 0.9 }),
@@ -61,6 +61,7 @@ test('volume candle widths are bounded, monotonic, and never thinner than simple
   assert.equal(widths.length, rows.length);
   assert.ok(Math.abs(widths[0] - simpleBaseline) < 1e-9);
   assert.ok(Math.abs(widths[3] - maxBody) < 1e-9);
+  assert.ok(widths[3] >= simpleBaseline * 2);
   assert.ok(widths[0] < widths[1]);
   assert.ok(widths[1] < widths[2]);
   assert.ok(widths[2] < widths[3]);
@@ -84,7 +85,7 @@ test('volume candle widths normalize against the active series and stay stable a
     { volume: 100 },
   ];
   const sparseX = [0, 10, 20, 30, 40];
-  const simpleBaseline = computeBarWidth(sparseX, { min: 1.2, max: 12, ratio: 0.62 });
+  const simpleBaseline = computeBarWidth(sparseX, { min: 1.2, max: 12, ratio: 0.42 });
   const sparseWidths = buildCandleWidths(sparseRows, sparseX, 'volumeCandles');
   assert.deepEqual(
     sparseWidths.slice(0, 4),
@@ -114,7 +115,7 @@ test('volume candle widths normalize against the active series and stay stable a
 test('non-volume candle styles use a constant simple-candle baseline width', () => {
   const xPositions = [0, 10, 20];
   const rows = [{ volume: 100 }, { volume: 500 }, { volume: 900 }];
-  const expected = computeBarWidth(xPositions, { min: 1.2, max: 12, ratio: 0.62 });
+  const expected = computeBarWidth(xPositions, { min: 1.2, max: 12, ratio: 0.42 });
   for (const style of ['simpleCandles', 'closeLine', undefined]) {
     assert.deepEqual(buildCandleWidths(rows, xPositions, style), [expected, expected, expected]);
   }

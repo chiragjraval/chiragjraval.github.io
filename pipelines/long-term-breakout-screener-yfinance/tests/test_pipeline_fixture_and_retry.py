@@ -1519,7 +1519,7 @@ def test_daily_persistence_uses_overridden_bars_and_as_of_week_cutoff(tmp_path: 
         103.0,
         103.0,
         103.0,
-        241000,
+        1180000,
     ]
     assert len(rows_by_date["2026-12-04"]) == 11
     assert rows_by_date["2026-12-04"][8] is not None

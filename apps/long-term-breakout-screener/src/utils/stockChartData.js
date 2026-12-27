@@ -55,7 +55,7 @@ export function buildCandleWidths(rows, xPositions, style, referenceRows = rows)
   if (list.length === 0) {
     return [];
   }
-  const simpleBaseline = computeBarWidth(xPositions, { min: 1.2, max: 12, ratio: 0.62 });
+  const simpleBaseline = computeBarWidth(xPositions, { min: 1.2, max: 12, ratio: 0.42 });
   if (style !== 'volumeCandles') {
     return list.map(() => simpleBaseline);
   }
@@ -63,7 +63,8 @@ export function buildCandleWidths(rows, xPositions, style, referenceRows = rows)
   // Volume is normalized against the full active-timeframe series so zooming
   // or panning a visible window does not re-rank the candles. Widths are
   // bounded relative to the active timeframe spacing and never thinner than
-  // the simple-candle baseline.
+  // the simple-candle baseline. The baseline is intentionally narrow enough
+  // that high-volume bodies stay visibly wider without overlapping neighbors.
   const maxBody = Math.max(
     simpleBaseline,
     computeBarWidth(xPositions, { min: 2, max: 16, ratio: 0.9 }),
