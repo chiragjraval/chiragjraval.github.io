@@ -1,7 +1,6 @@
 import React, { useId, useMemo, useState } from 'react';
 import {
   formatInteger,
-  formatPrice,
   formatScore,
 } from '../utils/formatting.js';
 import { IndexDetailLoader } from './IndexDetailPanel.jsx';
@@ -43,18 +42,23 @@ export default function IndicesTab({
             ariaLabel="Indices watchlist"
             countLabel={`${formatInteger(indices.length)}`}
             emptyMessage="No indices are available in this dataset."
-            renderItem={(row) => (
-              <>
-                <div className="ltb-watchlist-row-top">
-                  <span className="ltb-watchlist-name">{row.name || row.indexId}</span>
-                  {row.isBreakoutThisWeek ? <span className="ltb-watchlist-dot" aria-label="Breakout this week" title="Breakout this week"></span> : null}
+            renderItem={(row) => {
+              const totalBreakouts = row.breakoutCount ?? 0;
+              return (
+                <div className="ltb-watchlist-compact">
+                  <div className="ltb-watchlist-row-top">
+                    <div className="ltb-watchlist-left">
+                      <span className="ltb-watchlist-name">{row.name || row.indexId}</span>
+                    </div>
+                    <span className="ltb-watchlist-return">{formatInteger(totalBreakouts)}</span>
+                  </div>
+                  <div className="ltb-watchlist-row-meta">
+                    <span>M {formatScore(row.latestMomentumScore)}</span>
+                    <span>F {formatScore(row.latestFundamentalsScore)}</span>
+                  </div>
                 </div>
-                <div className="ltb-watchlist-row-meta">
-                  <span>{formatPrice(row.latestPrice)}</span>
-                  <span>M {formatScore(row.latestMomentumScore)}</span>
-                </div>
-              </>
-            )}
+              );
+            }}
           />
         </div>
 

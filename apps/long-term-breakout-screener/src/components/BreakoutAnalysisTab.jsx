@@ -1,5 +1,4 @@
 import React, { useEffect, useId, useMemo, useState } from 'react';
-import { StatusBadge } from '@common-screener';
 import {
   buildStockLookup,
   createDefaultFilters,
@@ -19,6 +18,8 @@ import {
 import {
   formatDate,
   formatInteger,
+  formatMarketCap,
+  formatScore,
   formatSignedPercent,
   formatWeeks,
 } from '../utils/formatting.js';
@@ -198,19 +199,23 @@ export default function BreakoutAnalysisTab({
               renderItem={(row) => {
                 const ret = row.returnPct;
                 return (
-                  <>
+                  <div className="ltb-watchlist-compact">
                     <div className="ltb-watchlist-row-top">
-                      <span className="ltb-watchlist-name">{row.companyName || row.companyCode}</span>
-                      <StatusBadge status={row.status} />
-                    </div>
-                    <div className="ltb-watchlist-row-meta">
-                      <span>{formatDate(row.breakoutDate)}</span>
-                      <span>{formatWeeks(row.weeksToBreak)}</span>
-                      <span className={Number.isFinite(ret) ? (ret < 0 ? 'ltb-negative' : ret > 0 ? 'ltb-positive' : '') : ''}>
+                      <div className="ltb-watchlist-left">
+                        <span className="ltb-watchlist-name">{row.companyName || row.companyCode}</span>
+                        <span className="ltb-watchlist-meta-item">{formatMarketCap(row.marketCap)}</span>
+                        <span className="ltb-watchlist-meta-item">{formatWeeks(row.weeksToBreak)}</span>
+                      </div>
+                      <span className={`ltb-watchlist-return ${Number.isFinite(ret) ? (ret < 0 ? 'ltb-negative' : ret > 0 ? 'ltb-positive' : '') : ''}`}>
                         {Number.isFinite(ret) ? formatSignedPercent(ret) : '—'}
                       </span>
                     </div>
-                  </>
+                    <div className="ltb-watchlist-row-meta">
+                      <span>{formatDate(row.breakoutDate)}</span>
+                      <span>M {formatScore(row.momentumScore)}</span>
+                      <span>F {formatScore(row.fundamentalsScore)}</span>
+                    </div>
+                  </div>
                 );
               }}
             />

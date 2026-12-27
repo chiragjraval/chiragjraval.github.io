@@ -6,7 +6,15 @@ import {
   getRecentWeeks,
   groupBreakoutsByWeek,
 } from '../utils/breakoutFilters.js';
-import { formatDate, formatInteger, formatPrice, formatScore, formatShortDate, formatWeeks } from '../utils/formatting.js';
+import {
+  formatDate,
+  formatInteger,
+  formatMarketCap,
+  formatScore,
+  formatShortDate,
+  formatSignedPercent,
+  formatWeeks,
+} from '../utils/formatting.js';
 import WatchlistPanel from './WatchlistPanel.jsx';
 import { StockDetailLoader } from './StockDetailPanel.jsx';
 
@@ -84,8 +92,6 @@ export default function ThisWeekTab({
     return companies.size;
   }, [weekEvents]);
 
-  const skippedCount = summary?.dataQuality?.skippedStocks?.length || 0;
-  const missingFundamentals = summary?.dataQuality?.stocksWithMissingFundamentals || 0;
   const totalStocks = Number.isFinite(summary?.totalStocks) ? summary.totalStocks : stocks.length;
   let emptyMessage = 'No stocks matched the current filters for this week.';
   if (weekEvents.length === 0) {
@@ -98,38 +104,26 @@ export default function ThisWeekTab({
 
   return (
     <section className="ltb-tab-panel" aria-label="Weekly breakouts">
-      <div className="ltb-week-nav">
-        <div className="ltb-week-pills-wrap">
-          <div className="ltb-week-nav-head">
-            <span className="ltb-week-nav-label">Recent weeks</span>
-            <span className="ltb-muted">Latest 12 weeks</span>
-          </div>
-          <div
-            className="ltb-week-pills"
-            role="group"
-            aria-label="Recent weekly breakout dates"
-          >
-            {recentWeeksNewestFirst.map((week) => {
-              const count = (groupedByWeek[week] || []).length;
-              const active = week === activeWeek;
-              return (
-                <button
-                  key={week}
-                  type="button"
-                  className={`fdl-pill ltb-week-pill${active ? ' is-active' : ''}`}
-                  aria-pressed={active}
-                  onClick={() => setSelectedWeek(week)}
-                >
-                  <span className="ltb-week-pill-date">{formatShortDate(week)}</span>
-                  <span className="ltb-week-pill-count">{formatInteger(count)}</span>
-                </button>
-              );
-            })}
-          </div>
+      <div className="ltb-week-nav ltb-week-nav-compact">
+        <div className="ltb-week-pills" role="group" aria-label="Recent weekly breakout dates">
+          {recentWeeksNewestFirst.map((week) => {
+            const active = week === activeWeek;
+            return (
+              <button
+                key={week}
+                type="button"
+                className={`fdl-pill ltb-week-pill${active ? ' is-active' : ''}`}
+                aria-pressed={active}
+                onClick={() => setSelectedWeek(week)}
+              >
+                <span className="ltb-week-pill-date">{formatShortDate(week)}</span>
+              </button>
+            );
+          })}
         </div>
 
-        <div className="fdl-field ltb-week-select">
-          <label htmlFor={`${idPrefix}-earlier-weeks`}>Earlier weeks</label>
+        <div className="ltb-week-select ltb-week-select-compact">
+          <label className="sr-only" htmlFor={`${idPrefix}-earlier-weeks`}>Earlier weeks</label>
           <select
             id={`${idPrefix}-earlier-weeks`}
             className="fdl-input"
@@ -141,17 +135,12 @@ export default function ThisWeekTab({
               }
             }}
           >
-            <option value="">
-              {earlierWeeks.length > 0 ? 'Select an earlier week' : 'No earlier weeks'}
-            </option>
-            {earlierWeeks.map((week) => {
-              const count = (groupedByWeek[week] || []).length;
-              return (
-                <option key={week} value={week}>
-                  {formatDate(week)} — {formatInteger(count)} {count === 1 ? 'breakout' : 'breakouts'}
-                </option>
-              );
-            })}
+            <option value="">{earlierWeeks.length > 0 ? 'Earlier weeks' : 'No earlier weeks'}</option>
+            {earlierWeeks.map((week) => (
+              <option key={week} value={week}>
+                {formatDate(week)}
+              </option>
+            ))}
           </select>
         </div>
       </div>
@@ -176,18 +165,24 @@ export default function ThisWeekTab({
             emptyMessage={emptyMessage}
             renderItem={(row) => {
               const { stock, primaryEvent } = row;
+              const ret = primaryEvent?.returnPct;
               return (
-                <>
+                <div className="ltb-watchlist-compact">
                   <div className="ltb-watchlist-row-top">
-                    <span className="ltb-watchlist-name">{stock.companyName || stock.companyCode}</span>
-                    <span className="ltb-watchlist-score">{formatScore(primaryEvent?.momentumScore)}</span>
+                    <div className="ltb-watchlist-left">
+                      <span className="ltb-watchlist-name">{stock.companyName || stock.companyCode}</span>
+                      <span className="ltb-watchlist-meta-item">{formatMarketCap(stock.marketCap)}</span>
+                      <span className="ltb-watchlist-meta-item">{formatWeeks(primaryEvent?.weeksToBreak)}</span>
+                    </div>
+                    <span className={`ltb-watchlist-return ${Number.isFinite(ret) ? (ret < 0 ? 'ltb-negative' : ret > 0 ? 'ltb-positive' : '') : ''}`}>
+                      {Number.isFinite(ret) ? formatSignedPercent(ret) : '—'}
+                    </span>
                   </div>
                   <div className="ltb-watchlist-row-meta">
-                    <span>{stock.companyCode}</span>
-                    <span>{formatPrice(primaryEvent?.entryPrice)}</span>
-                    <span>{formatWeeks(primaryEvent?.weeksToBreak)}</span>
+                    <span>M {formatScore(primaryEvent?.momentumScore)}</span>
+                    <span>F {formatScore(primaryEvent?.fundamentalsScore)}</span>
                   </div>
-                </>
+                </div>
               );
             }}
           />
@@ -202,7 +197,7 @@ export default function ThisWeekTab({
               summaryStock={selectedRow.stock}
               thisWeekEvents={selectedRow.allEvents}
               priceScaleMode={priceScaleMode}
-                    onPriceScaleChange={onPriceScaleChange}
+              onPriceScaleChange={onPriceScaleChange}
               sharedFilters={sharedFilters}
             />
           ) : (
@@ -210,24 +205,6 @@ export default function ThisWeekTab({
           )}
         </div>
       </div>
-
-      {(skippedCount > 0 || missingFundamentals > 0) && (
-        <p className="ltb-data-note">
-          Data quality:{' '}
-          {skippedCount > 0 && (
-            <>
-              {formatInteger(skippedCount)} {skippedCount === 1 ? 'stock' : 'stocks'} skipped due to non-weekly price data
-            </>
-          )}
-          {skippedCount > 0 && missingFundamentals > 0 ? ' · ' : ''}
-          {missingFundamentals > 0 && (
-            <>
-              {formatInteger(missingFundamentals)} {missingFundamentals === 1 ? 'stock' : 'stocks'} with missing fundamentals
-            </>
-          )}
-          . Skipped stocks are excluded from breakouts and analysis.
-        </p>
-      )}
     </section>
   );
 }

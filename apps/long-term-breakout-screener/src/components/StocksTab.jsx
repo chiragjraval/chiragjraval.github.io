@@ -1,9 +1,8 @@
 import React, { useId, useMemo, useState } from 'react';
-import { StatusBadge } from '@common-screener';
 import { filterStocks } from '../utils/breakoutFilters.js';
 import {
   formatInteger,
-  formatPrice,
+  formatMarketCap,
   formatScore,
 } from '../utils/formatting.js';
 import { StockDetailLoader } from './StockDetailPanel.jsx';
@@ -66,19 +65,24 @@ export default function StocksTab({
             ariaLabel="Stocks watchlist"
             countLabel={`${formatInteger(rows.length)}`}
             emptyMessage={emptyMessage}
-            renderItem={(row) => (
-              <>
-                <div className="ltb-watchlist-row-top">
-                  <span className="ltb-watchlist-name">{row.companyName || row.companyCode}</span>
-                  {row.isLongTermBreakoutThisWeek ? <span className="ltb-watchlist-dot" aria-label="Breakout this week" title="Breakout this week"></span> : null}
+            renderItem={(row) => {
+              const totalBreakouts = row.longTermBreakoutCount ?? row.breakoutCount ?? 0;
+              return (
+                <div className="ltb-watchlist-compact">
+                  <div className="ltb-watchlist-row-top">
+                    <div className="ltb-watchlist-left">
+                      <span className="ltb-watchlist-name">{row.companyName || row.companyCode}</span>
+                      <span className="ltb-watchlist-meta-item">{formatMarketCap(row.marketCap)}</span>
+                    </div>
+                    <span className="ltb-watchlist-return">{formatInteger(totalBreakouts)}</span>
+                  </div>
+                  <div className="ltb-watchlist-row-meta">
+                    <span>M {formatScore(row.latestMomentumScore)}</span>
+                    <span>F {formatScore(row.latestFundamentalsScore)}</span>
+                  </div>
                 </div>
-                <div className="ltb-watchlist-row-meta">
-                  <span>{row.companyCode}</span>
-                  <span>{formatPrice(row.latestPrice)}</span>
-                  <span>M {formatScore(row.latestMomentumScore)}</span>
-                </div>
-              </>
-            )}
+              );
+            }}
           />
         </div>
 
