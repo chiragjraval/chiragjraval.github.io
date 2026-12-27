@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { alignSeries, HOUSING_SERIES } from './utils/alignSeries.js';
 import { loadBenchmark, loadCity, loadManifest } from './utils/dataClient.js';
 import {
@@ -241,26 +242,20 @@ export default function App() {
     setSelection(EMPTY_SELECTION);
   }
 
+  const topbarMetaHost = typeof document !== 'undefined' ? document.getElementById('nhb-topbar-meta') : null;
+
   return (
     <div className="site-page nhb-page">
-      <header className="nhb-heading">
-        <p className="page-eyebrow">Financial Data Lab</p>
-        <h1>NHB Residex comparison</h1>
-        <p className="page-intro">
-          Compare quarterly NHB city prices with weekly NIFTY index observations.
-          Each quarter uses the latest benchmark value on or before its end date.
-        </p>
-      </header>
-
-      {refreshLabel && (
-        <p className="nhb-data-status">
-          <span className="nhb-chip nhb-chip-refresh">
-            Data refreshed:{' '}
-            <time dateTime={manifest.generatedAt} title={manifest.generatedAt}>
+      {topbarMetaHost && refreshLabel && createPortal(
+        <div className="nhb-topbar-meta" aria-label="Dataset metadata">
+          <span className="ltb-meta-item">
+            <span className="ltb-meta-label">Data refreshed</span>
+            <time className="ltb-meta-value" dateTime={manifest.generatedAt} title={manifest.generatedAt}>
               {refreshLabel}
             </time>
           </span>
-        </p>
+        </div>,
+        topbarMetaHost,
       )}
 
       {loadingManifest && <p className="nhb-notice" role="status">Loading available cities and benchmarks…</p>}
