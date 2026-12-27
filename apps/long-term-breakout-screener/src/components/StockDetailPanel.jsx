@@ -529,7 +529,7 @@ export default function StockDetailPanel({
           rangeStartIndex={chartRange.startIndex}
           rangeEndIndex={chartRange.endIndex}
           onRangeChange={setChartRange}
-          renderTooltip={({ activeDate, anchorX, containerWidth }) => {
+          renderTooltip={({ activeDate, anchorX, anchorY, containerWidth }) => {
             const common = {
               activeDate,
               weekly: chartData.weekly,
@@ -542,12 +542,12 @@ export default function StockDetailPanel({
               duration: effectiveDuration,
               indicatorVisibility: visibility,
             };
-            const leftMax = Math.min(320, Math.max(220, Math.floor(containerWidth * 0.3)));
-            const rightX = Math.min(containerWidth - 24, Math.max((anchorX || 0) + 24, Math.floor(containerWidth * 0.66)));
-            return [
-              { key: 'price', content: <StockPriceVolumeTooltip {...common} />, anchorX, maxWidth: leftMax },
-              { key: 'fundamentals', content: <StockFundamentalsMomentumTooltip {...common} />, anchorX: rightX, anchorY: 24, maxWidth: leftMax },
-            ];
+            const maxWidth = Math.min(320, Math.max(220, Math.floor(containerWidth * 0.3)));
+            const isRightColumn = Number.isFinite(anchorX) && anchorX > containerWidth * 0.62;
+            if (isRightColumn) {
+              return [{ key: 'fundamentals', content: <StockFundamentalsMomentumTooltip {...common} />, anchorX, anchorY, maxWidth }];
+            }
+            return [{ key: 'price', content: <StockPriceVolumeTooltip {...common} />, anchorX, anchorY, maxWidth }];
           }}
           className="ltb-synced-charts"
         >

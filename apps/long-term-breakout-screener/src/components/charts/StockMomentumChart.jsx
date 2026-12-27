@@ -28,8 +28,8 @@ export default function StockMomentumChart({
 
   return (
     <ChartFrame
-      height={(width) => (width < 520 ? 120 : 140)}
-      margins={{ ...STOCK_CHART_MARGINS, top: 12, bottom: 28 }}
+      height={(width) => (width < 520 ? 108 : 124)}
+      margins={{ ...STOCK_CHART_MARGINS, top: 12, bottom: 36 }}
       ariaLabel={`${entity.companyName || entity.companyCode || 'Stock'} momentum score chart`}
     >
       {(frame) => {

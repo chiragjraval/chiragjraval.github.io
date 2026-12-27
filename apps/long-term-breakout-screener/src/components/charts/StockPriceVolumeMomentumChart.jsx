@@ -279,6 +279,19 @@ export default function StockPriceVolumeMomentumChart({
                 : simpleBaseline;
             })
             : scaleRows.map(() => simpleBaseline);
+        const candleWidthByDate = new Map();
+        if (resolvedStyle === 'volumeCandles') {
+          scaleRows.forEach((row, index) => {
+            if (row?.date) {
+              candleWidthByDate.set(String(row.date), candleWidths[index] ?? simpleBaseline);
+            }
+          });
+        }
+        const volumeBarWidth = resolvedStyle === 'closeLine'
+          ? barWidth
+          : resolvedStyle === 'volumeCandles'
+            ? (row) => candleWidthByDate.get(String(row?.date)) ?? simpleBaseline
+            : simpleBaseline;
         const tickFormatter = effectiveDuration === 'daily'
           ? formatShortDate
           : formatMonthYear;
@@ -505,7 +518,7 @@ export default function StockPriceVolumeMomentumChart({
                 y={(row) => (Number.isFinite(row.volume) ? yVolume(row.volume) : null)}
                 value={(row) => row.volume}
                 baselineY={volumePane.bottom}
-                width={resolvedStyle === 'closeLine' ? barWidth : simpleBaseline}
+                width={volumeBarWidth}
                 fill={(row) => {
                   const close = getRowClose(row);
                   const open = Number.isFinite(row.open) ? row.open : null;

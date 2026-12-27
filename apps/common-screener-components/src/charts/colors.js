@@ -24,7 +24,7 @@ export const COLORS = Object.freeze({
   supertrendUp: '#1b8a5a',
   supertrendDown: '#c0392b',
   peak: '#b45309',
-  peakUnbroken: '#94a3b8',
+  peakUnbroken: '#92400e',
   entry: '#145da0',
   exit: '#c0392b',
   volume: '#9bb8d0',

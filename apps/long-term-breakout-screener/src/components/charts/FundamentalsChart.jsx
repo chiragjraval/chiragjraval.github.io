@@ -35,7 +35,7 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp }) 
 
   return (
     <ChartFrame
-      height={(width) => (width < 520 ? 260 : 300)}
+      height={(width) => (width < 520 ? 284 : 348)}
       margins={STOCK_CHART_MARGINS}
       ariaLabel={`${entity.companyName || entity.companyCode || 'Stock'} quarterly revenue, net profit and fundamental durability chart`}
     >
