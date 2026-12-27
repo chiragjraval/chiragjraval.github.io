@@ -5,9 +5,6 @@ import { LTB_DATA_HELP_ITEMS } from '../utils/dataSource.js';
 export default function AppHeader({
   summary,
   dataSource = null,
-  dataSources = [],
-  showDataSourceToggle = false,
-  onDataSourceChange,
   mappingFailureNotice = null,
   tabs = [],
   activeTab,
@@ -18,44 +15,58 @@ export default function AppHeader({
   const asOfWeek = summary?.asOfWeek ? formatDate(summary.asOfWeek) : null;
   const refreshed = summary?.generatedAt ? formatDateTime(summary.generatedAt) : null;
   return (
-    <header className="page-heading ltb-heading">
-      <p className="page-eyebrow">Stock Screeners</p>
-      <h1>Long-Term Breakout Screener</h1>
-      <p className="page-intro">
-        Weekly peak breakout candidates with momentum and fundamental durability context.
-        Long-term events have at least 50 weeks from the prior peak to the breakout week.
-      </p>
-
-      {summary && (
-        <div className="ltb-meta" aria-label="Dataset metadata">
-          {asOfWeek && (
-            <span className="ltb-meta-item">
-              <span className="ltb-meta-label">As of week</span>
-              {asOfWeek}
-            </span>
-          )}
-          {refreshed && (
-            <span className="ltb-meta-item">
-              <span className="ltb-meta-label">Refreshed</span>
-              {refreshed}
-            </span>
-          )}
-          {benchmark && (
-            <span className="ltb-meta-item">
-              <span className="ltb-meta-label">Momentum benchmark</span>
-              {benchmark}
-            </span>
-          )}
-          {dataSource && (
-            <span className="ltb-meta-item">
-              <span className="ltb-meta-label">Data source</span>
-              <span className={`fdl-badge ltb-source-badge${dataSource.id === 'yfinance' ? ' is-info' : ''}`}>
-                {dataSource.label}
-              </span>
-            </span>
-          )}
+    <header className="page-heading ltb-heading ltb-heading-compact">
+      <div className="ltb-header-top">
+        <div className="ltb-brand-block">
+          <p className="page-eyebrow">Stock Screeners</p>
+          <div className="ltb-title-row">
+            <h1>Long-Term Breakout Screener</h1>
+            <span className="ltb-title-sub">Weekly breakouts with momentum and fundamental context</span>
+          </div>
         </div>
-      )}
+
+        {summary && (
+          <div className="ltb-meta ltb-meta-compact" aria-label="Dataset metadata">
+            {asOfWeek && (
+              <span className="ltb-meta-item">
+                <span className="ltb-meta-label">As of</span>
+                {asOfWeek}
+              </span>
+            )}
+            {refreshed && (
+              <span className="ltb-meta-item">
+                <span className="ltb-meta-label">Refreshed</span>
+                {refreshed}
+              </span>
+            )}
+            {benchmark && (
+              <span className="ltb-meta-item">
+                <span className="ltb-meta-label">Benchmark</span>
+                {benchmark}
+              </span>
+            )}
+            {dataSource && (
+              <span className="ltb-meta-item">
+                <span className="ltb-meta-label">Source</span>
+                <span className={`fdl-badge ltb-source-badge${dataSource.id === 'yfinance' ? ' is-info' : ''}`}>
+                  {dataSource.label}
+                </span>
+              </span>
+            )}
+            <details className="ltb-data-help ltb-data-help-inline">
+              <summary>About data</summary>
+              <div className="ltb-data-help-grid">
+                {LTB_DATA_HELP_ITEMS.map((item) => (
+                  <div key={item.id} className="ltb-data-help-item">
+                    <h2>{item.title}</h2>
+                    <p>{item.body}</p>
+                  </div>
+                ))}
+              </div>
+            </details>
+          </div>
+        )}
+      </div>
 
       {mappingFailureNotice && (
         <div className="ltb-mapping-warning" role="status" aria-live="polite">
@@ -64,40 +75,6 @@ export default function AppHeader({
           {mappingFailureNotice.detail && (
             <span className="ltb-mapping-warning-detail">{mappingFailureNotice.detail}</span>
           )}
-        </div>
-      )}
-
-      <details className="ltb-data-help">
-        <summary>About data sources, adjustments and mapping</summary>
-        <div className="ltb-data-help-grid">
-          {LTB_DATA_HELP_ITEMS.map((item) => (
-            <div key={item.id} className="ltb-data-help-item">
-              <h2>{item.title}</h2>
-              <p>{item.body}</p>
-            </div>
-          ))}
-        </div>
-      </details>
-
-      {showDataSourceToggle && dataSources.length > 1 && (
-        <div className="ltb-data-source-control">
-          <span className="ltb-price-scale-label">Data source</span>
-          <div className="ltb-segmented-control" role="group" aria-label="Data source">
-            {dataSources.map((source) => {
-              const active = source.id === dataSource?.id;
-              return (
-                <button
-                  key={source.id}
-                  type="button"
-                  className={`ltb-segment-button${active ? ' is-active' : ''}`}
-                  aria-pressed={active}
-                  onClick={() => onDataSourceChange?.(source.id)}
-                >
-                  {source.label}
-                </button>
-              );
-            })}
-          </div>
         </div>
       )}
 

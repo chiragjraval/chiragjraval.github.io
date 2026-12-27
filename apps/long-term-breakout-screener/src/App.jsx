@@ -150,9 +150,6 @@ export default function App() {
       <AppHeader
         summary={state.summary}
         dataSource={activeDataSource}
-        dataSources={DATA_SOURCES}
-        showDataSourceToggle={ltbShowSourceToggle}
-        onDataSourceChange={handleDataSourceChange}
         mappingFailureNotice={mappingFailureNotice}
         tabs={state.status === 'ready' ? TABS : []}
         activeTab={activeTab}
@@ -164,6 +161,10 @@ export default function App() {
             maxWeeks={maxWeeks}
             priceScaleMode={priceScaleMode}
             onPriceScaleChange={handlePriceScaleChange}
+            dataSource={activeDataSource}
+            dataSources={DATA_SOURCES}
+            showDataSourceToggle={ltbShowSourceToggle}
+            onDataSourceChange={handleDataSourceChange}
           />
         ) : null}
       />
