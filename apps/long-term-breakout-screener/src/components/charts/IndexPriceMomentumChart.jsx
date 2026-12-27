@@ -15,10 +15,12 @@ import {
   paddedExtent,
 } from '@common-screener';
 import { parseWeekly } from '../../utils/detailData.js';
+import { hasCompleteOhlc } from '../../utils/stockChartData.js';
 import {
   INDEX_CHART_MARGINS,
   buildDateTicks,
   clampLabelPosition,
+  computeBarWidth,
   splitPlotHeight,
 } from '../../utils/chartLayout.js';
 import {
@@ -26,6 +28,7 @@ import {
   formatMonthYear,
   formatNumber,
 } from '../../utils/formatting.js';
+import CandlestickSeries from './CandlestickSeries.jsx';
 
 function indexPriceTickFormatter(value) {
   return formatNumber(value, Math.abs(value) >= 1000 ? 0 : 1);
@@ -45,6 +48,7 @@ export default function IndexPriceMomentumChart({
   const peaks = Array.isArray(detail?.peaks) ? detail.peaks : [];
   const entity = detail?.entity || {};
   const asOfWeek = detail?.asOfWeek || weeklyDates[weeklyDates.length - 1] || null;
+  const supportsOhlc = hasCompleteOhlc(weekly);
 
   return (
     <ChartFrame
@@ -69,6 +73,12 @@ export default function IndexPriceMomentumChart({
 
         const priceValues = [];
         for (const row of scaleRows) {
+          if (supportsOhlc) {
+            if (Number.isFinite(row.high)) priceValues.push(row.high);
+            if (Number.isFinite(row.low)) priceValues.push(row.low);
+            if (Number.isFinite(row.open)) priceValues.push(row.open);
+            if (Number.isFinite(row.close)) priceValues.push(row.close);
+          }
           if (Number.isFinite(row.price)) priceValues.push(row.price);
           if (Number.isFinite(row.ema50)) priceValues.push(row.ema50);
         }
@@ -123,6 +133,9 @@ export default function IndexPriceMomentumChart({
           : -1;
         const activeRow = activeIndex >= 0 ? weekly[activeIndex] : null;
         const activeX = activeRow ? frame.xForDate(activeRow.date) : null;
+        const barRows = scaleRows.length > 1 ? scaleRows : weekly;
+        const xPositions = barRows.map((row) => frame.xForDate(row.date));
+        const candleWidth = computeBarWidth(xPositions, { min: 2, max: 12, ratio: 0.62, maxGapRatio: 0.78 });
 
         return (
           <>
@@ -182,13 +195,23 @@ export default function IndexPriceMomentumChart({
                 );
               })}
 
-              <LineSeries
-                data={weekly}
-                x={(row) => frame.xForDate(row.date)}
-                y={(row) => (row.price == null ? null : yPrice(row.price))}
-                stroke={COLORS.price}
-                strokeWidth={1.7}
-              />
+              {supportsOhlc ? (
+                <CandlestickSeries
+                  rows={scaleRows}
+                  x={(row) => frame.xForDate(row.date)}
+                  y={(value) => yPrice(value)}
+                  width={candleWidth}
+                  wickWidth={1}
+                />
+              ) : (
+                <LineSeries
+                  data={weekly}
+                  x={(row) => frame.xForDate(row.date)}
+                  y={(row) => (row.price == null ? null : yPrice(row.price))}
+                  stroke={COLORS.price}
+                  strokeWidth={1.7}
+                />
+              )}
               <LineSeries
                 data={weekly}
                 x={(row) => frame.xForDate(row.date)}
@@ -274,10 +297,10 @@ export default function IndexPriceMomentumChart({
                 );
               })}
 
-              {activeRow && Number.isFinite(activeX) && activeRow.price != null && (
+              {activeRow && Number.isFinite(activeX) && (Number.isFinite(activeRow.close) || Number.isFinite(activeRow.price)) && (
                 <PointMarker
                   x={activeX}
-                  y={yPrice(activeRow.price)}
+                  y={yPrice(Number.isFinite(activeRow.close) ? activeRow.close : activeRow.price)}
                   size={3.2}
                   fill={COLORS.price}
                   stroke={COLORS.surface}

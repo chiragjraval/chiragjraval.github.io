@@ -12,6 +12,7 @@ import {
   buildBreakoutMatches,
   buildChartData,
 } from '../utils/detailData.js';
+import { hasCompleteOhlc } from '../utils/stockChartData.js';
 import { filterBreakouts } from '../utils/breakoutFilters.js';
 import {
   formatDate,
@@ -249,6 +250,7 @@ export default function IndexDetailPanel({
       : chartData.breakouts),
     [chartData.breakouts, sharedFilters],
   );
+  const supportsOhlc = hasCompleteOhlc(chartData.weekly);
   const entity = detail?.entity || summaryIndex || {};
   const latestRow = chartData.weekly[chartData.weekly.length - 1] || null;
   const name = entity.name || summaryIndex?.name || entity.indexId || 'Index';
@@ -314,7 +316,7 @@ export default function IndexDetailPanel({
           className="ltb-synced-charts"
         >
           <div className="ltb-chart-legend" aria-label="Index chart legend">
-            <LegendLine color={COLORS.price} label="Price" />
+            <LegendLine color={COLORS.price} label={supportsOhlc ? 'OHLC candles' : 'Price'} />
             <LegendLine color={COLORS.ema50} label="EMA 50W trail" dashed />
             <LegendLine color={COLORS.peak} label="Broken peak to breakout" dashed />
             <LegendMarker color={COLORS.entry} label="Breakout entry" direction="up" />

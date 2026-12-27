@@ -129,3 +129,23 @@ test('price domain collection keeps valid OHLC and omits unavailable or invalid 
   );
   assert.deepEqual(collectPriceDomainValues(null), []);
 });
+
+test('index chart OHLC detection falls back for close-only and accepts valid OHLC rows', () => {
+  const closeOnlyIndexRows = [
+    { date: '2026-01-02', price: 100, ema50: 98, momentumScore: 70 },
+    { date: '2026-01-09', price: 105, ema50: 99, momentumScore: 72 },
+  ];
+  assert.equal(hasCompleteOhlc(closeOnlyIndexRows), false);
+
+  const ohlcIndexRows = [
+    { date: '2026-01-02', open: 99, high: 101, low: 98, close: 100, price: 100, ema50: 98 },
+    { date: '2026-01-09', open: 100, high: 106, low: 99, close: 105, price: 105, ema50: 99 },
+  ];
+  assert.equal(hasCompleteOhlc(ohlcIndexRows), true);
+
+  const invalidOhlcRows = [
+    { date: '2026-01-02', open: 99, high: 101, low: 98, close: 100 },
+    { date: '2026-01-09', open: 100, high: null, low: 99, close: 105 },
+  ];
+  assert.equal(hasCompleteOhlc(invalidOhlcRows), false);
+});
