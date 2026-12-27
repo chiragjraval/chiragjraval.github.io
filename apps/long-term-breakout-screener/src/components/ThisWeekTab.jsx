@@ -6,8 +6,9 @@ import {
   getRecentWeeks,
   groupBreakoutsByWeek,
 } from '../utils/breakoutFilters.js';
-import { formatDate, formatInteger, formatShortDate } from '../utils/formatting.js';
-import WeeklyBreakoutGrid from './WeeklyBreakoutGrid.jsx';
+import { formatDate, formatInteger, formatPrice, formatScore, formatShortDate, formatWeeks } from '../utils/formatting.js';
+import WatchlistPanel from './WatchlistPanel.jsx';
+import { StockDetailLoader } from './StockDetailPanel.jsx';
 
 export default function ThisWeekTab({
   summary,
@@ -18,6 +19,7 @@ export default function ThisWeekTab({
 }) {
   const idPrefix = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const [selectedWeek, setSelectedWeek] = useState('');
+  const [pickedId, setPickedId] = useState(null);
 
   const stocks = useMemo(
     () => (Array.isArray(summary?.stocks) ? summary.stocks : []),
@@ -63,6 +65,12 @@ export default function ThisWeekTab({
     }),
     [stocks, filteredBreakoutEvents, activeWeek],
   );
+
+  const getRowId = (row, index) => row.id ?? row.stock?.id ?? row.stock?.screenerCompanyId ?? index;
+  const selectedId = rows.some((row, index) => getRowId(row, index) === pickedId)
+    ? pickedId
+    : (rows[0] ? getRowId(rows[0], 0) : null);
+  const selectedRow = rows.find((row, index) => getRowId(row, index) === selectedId) || null;
 
   const stocksWithBreakoutsInWeek = useMemo(() => {
     const companies = new Set();
@@ -151,17 +159,55 @@ export default function ThisWeekTab({
         Showing <strong>{formatInteger(rows.length)}</strong>{' '}
         {rows.length === 1 ? 'stock' : 'stocks'} of{' '}
         <strong>{formatInteger(stocksWithBreakoutsInWeek)}</strong> with breakouts in the week of{' '}
-        <strong>{formatDate(activeWeek)}</strong> ·{' '}
-        {formatInteger(totalStocks)} stocks analyzed in total. Expand a row to view charts and all past breakouts.
+        <strong>{formatDate(activeWeek)}</strong>. {formatInteger(totalStocks)} stocks analyzed.
       </p>
 
-      <WeeklyBreakoutGrid
-        rows={rows}
-        dataClient={dataClient}
-        priceScaleMode={priceScaleMode}
-        sharedFilters={sharedFilters}
-        emptyMessage={emptyMessage}
-      />
+      <div className="ltb-dashboard-split">
+        <div className="ltb-watchlist-pane" id={`${idPrefix}-watchlist`}>
+          <WatchlistPanel
+            items={rows}
+            selectedId={selectedId}
+            onSelect={(id) => setPickedId(id)}
+            getItemId={getRowId}
+            getItemLabel={(row) => row.stock?.companyName || row.stock?.companyCode || 'Stock'}
+            ariaLabel="Weekly breakout watchlist"
+            countLabel={`${formatInteger(rows.length)} ${rows.length === 1 ? 'stock' : 'stocks'}`}
+            emptyMessage={emptyMessage}
+            renderItem={(row) => {
+              const { stock, primaryEvent } = row;
+              return (
+                <>
+                  <div className="ltb-watchlist-row-top">
+                    <span className="ltb-watchlist-name">{stock.companyName || stock.companyCode}</span>
+                    <span className="ltb-watchlist-score">{formatScore(primaryEvent?.momentumScore)}</span>
+                  </div>
+                  <div className="ltb-watchlist-row-meta">
+                    <span>{stock.companyCode}</span>
+                    <span>{formatPrice(primaryEvent?.entryPrice)}</span>
+                    <span>{formatWeeks(primaryEvent?.weeksToBreak)}</span>
+                  </div>
+                </>
+              );
+            }}
+          />
+        </div>
+
+        <div className="ltb-detail-pane">
+          <a className="ltb-back-to-list" href={`#${idPrefix}-watchlist`}>Back to list</a>
+          {selectedRow ? (
+            <StockDetailLoader
+              detailFile={selectedRow.stock.detailFile}
+              dataClient={dataClient}
+              summaryStock={selectedRow.stock}
+              thisWeekEvents={selectedRow.allEvents}
+              priceScaleMode={priceScaleMode}
+              sharedFilters={sharedFilters}
+            />
+          ) : (
+            <div className="ltb-empty-detail">{emptyMessage}</div>
+          )}
+        </div>
+      </div>
 
       {(skippedCount > 0 || missingFundamentals > 0) && (
         <p className="ltb-data-note">

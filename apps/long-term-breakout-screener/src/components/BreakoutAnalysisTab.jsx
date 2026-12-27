@@ -1,5 +1,5 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { ExpandableGrid, StatusBadge } from '@common-screener';
+import React, { useEffect, useId, useMemo, useState } from 'react';
+import { StatusBadge } from '@common-screener';
 import {
   buildStockLookup,
   createDefaultFilters,
@@ -19,45 +19,13 @@ import {
 import {
   formatDate,
   formatInteger,
-  formatPrice,
-  formatScore,
   formatSignedPercent,
   formatWeeks,
 } from '../utils/formatting.js';
 import AnalysisAlignedCharts from './AnalysisAlignedCharts.jsx';
 import FilterPanel from './FilterPanel.jsx';
 import { StockDetailLoader } from './StockDetailPanel.jsx';
-
-function valueCell(value, formatter) {
-  if (!Number.isFinite(value)) {
-    return '—';
-  }
-  return (
-    <span className={value < 0 ? 'ltb-negative' : value > 0 ? 'ltb-positive' : ''}>
-      {formatter(value)}
-    </span>
-  );
-}
-
-function AthBadge({ event }) {
-  if (!event?.isAth) {
-    return <span className="ltb-muted">—</span>;
-  }
-  return <StatusBadge label="ATH" tone="info" title="All-time-high breakout" />;
-}
-
-function HoldWeeksCell({ event }) {
-  if (!event || !Number.isFinite(event.holdWeeks)) {
-    return '—';
-  }
-  const status = event.status === 'OPEN' ? 'Open' : 'Closed';
-  const label = `${status} trade held for ${event.holdWeeks} ${event.holdWeeks === 1 ? 'week' : 'weeks'}`;
-  return (
-    <span className="ltb-hold-value" title={label} aria-label={label}>
-      {formatWeeks(event.holdWeeks)}
-    </span>
-  );
-}
+import WatchlistPanel from './WatchlistPanel.jsx';
 
 export default function BreakoutAnalysisTab({
   breakouts,
@@ -66,6 +34,7 @@ export default function BreakoutAnalysisTab({
   priceScaleMode = 'log',
   sharedFilters,
 }) {
+  const idPrefix = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const events = useMemo(
     () => (Array.isArray(breakouts) ? breakouts : []),
     [breakouts],
@@ -76,6 +45,7 @@ export default function BreakoutAnalysisTab({
   );
   const years = useMemo(() => getDistinctBreakoutYears(events), [events]);
   const [filters, setFilters] = useState(() => createDefaultFilters());
+  const [pickedId, setPickedId] = useState(null);
   const activeFilters = useMemo(
     () => ({ ...sharedFilters, ...filters }),
     [sharedFilters, filters],
@@ -168,108 +138,19 @@ export default function BreakoutAnalysisTab({
     };
   }, [benchmarkDetailFile, dataClient]);
 
-  const columns = useMemo(() => [
-    {
-      key: 'companyName',
-      header: 'Company',
-      accessor: (row) => row.companyName || row.companyCode,
-      render: (row) => {
-        const screenerCompanyLink = findStockForBreakout(row, stockLookup)?.screenerCompanyLink
-          || row.screenerCompanyLink;
-        return (
-          <div className="ltb-company-cell">
-            {screenerCompanyLink ? (
-              <a
-                className="ltb-company-link"
-                href={screenerCompanyLink}
-                target="_blank"
-                rel="noreferrer noopener"
-              >
-                {row.companyName || row.companyCode}
-              </a>
-            ) : (
-              <span className="ltb-company-name">{row.companyName || row.companyCode}</span>
-            )}
-            <span className="ltb-muted ltb-company-code">{row.companyCode}</span>
-          </div>
-        );
-      },
-    },
-    {
-      key: 'breakoutDate',
-      header: 'Breakout date',
-      render: (row) => formatDate(row.breakoutDate),
-    },
-    {
-      key: 'peakDate',
-      header: 'Peak date',
-      render: (row) => formatDate(row.peakDate),
-    },
-    {
-      key: 'weeksToBreak',
-      header: 'Weeks',
-      align: 'right',
-      render: (row) => formatWeeks(row.weeksToBreak),
-    },
-    {
-      key: 'isLongTerm',
-      header: 'Term',
-      render: (row) => (
-        <StatusBadge
-          label={row.isLongTerm ? 'Long-term' : 'Short-term'}
-          tone={row.isLongTerm ? 'brand' : 'neutral'}
-        />
-      ),
-    },
-    {
-      key: 'isAth',
-      header: 'ATH',
-      align: 'center',
-      render: (row) => <AthBadge event={row} />,
-    },
-    {
-      key: 'entryPrice',
-      header: 'Entry',
-      align: 'right',
-      render: (row) => formatPrice(row.entryPrice),
-    },
-    {
-      key: 'momentumScore',
-      header: 'Momentum',
-      align: 'right',
-      render: (row) => formatScore(row.momentumScore),
-    },
-    {
-      key: 'fundamentalsScore',
-      header: 'Fundamentals',
-      align: 'right',
-      render: (row) => formatScore(row.fundamentalsScore),
-    },
-    {
-      key: 'status',
-      header: 'Status',
-      render: (row) => <StatusBadge status={row.status} />,
-    },
-    {
-      key: 'holdWeeks',
-      header: 'Hold',
-      align: 'right',
-      render: (row) => <HoldWeeksCell event={row} />,
-    },
-    {
-      key: 'returnPct',
-      header: 'Return %',
-      align: 'right',
-      render: (row) => valueCell(row.returnPct, (value) => formatSignedPercent(value)),
-    },
-  ], [stockLookup]);
+  const getRowId = (row, index) => row.eventId || `${row.screenerCompanyId || row.companyCode || 'row'}-${row.breakoutDate || index}`;
+  const selectedId = filtered.some((row, index) => getRowId(row, index) === pickedId)
+    ? pickedId
+    : (filtered[0] ? getRowId(filtered[0], 0) : null);
+  const selectedRow = filtered.find((row, index) => getRowId(row, index) === selectedId) || null;
+  const selectedStock = selectedRow ? findStockForBreakout(selectedRow, stockLookup) : null;
 
   return (
     <section className="ltb-tab-panel ltb-analysis" aria-label="Breakout analysis">
       <p className="ltb-result-line">
         <strong>{formatInteger(events.length)}</strong> stock breakouts across{' '}
         {formatInteger(years.length)} breakout years. The default minimum duration is 50 weeks;
-        lower the duration filter to include short-term events. Indices are excluded from this analysis.
+        lower the duration filter to include short-term events. Indices are excluded.
       </p>
 
       <FilterPanel
@@ -302,35 +183,58 @@ export default function BreakoutAnalysisTab({
 
       <div className="ltb-analysis-table">
         <p className="ltb-subheading">Matching breakouts</p>
-        <ExpandableGrid
-          columns={columns}
-          rows={filtered}
-          getRowId={(row, index) => row.eventId || index}
-          getRowLabel={(row) => `${row.companyName || row.companyCode || 'Stock'} breakout ${formatDate(row.breakoutDate)}`}
-          renderExpanded={(row) => {
-            const summaryStock = findStockForBreakout(row, stockLookup);
-            const fallbackDetailFile = row.screenerCompanyId != null
-              ? `details/stocks/${row.screenerCompanyId}.json`
-              : undefined;
-            return (
+        <div className="ltb-dashboard-split">
+          <div className="ltb-watchlist-pane" id={`${idPrefix}-watchlist`}>
+            <WatchlistPanel
+              items={filtered}
+              selectedId={selectedId}
+              onSelect={(id) => setPickedId(id)}
+              getItemId={getRowId}
+              getItemLabel={(row) => row.companyName || row.companyCode || 'Stock'}
+              ariaLabel="Matching breakouts watchlist"
+              countLabel={`${formatInteger(filtered.length)}`}
+              emptyMessage="No stock breakouts match the current filters."
+              renderItem={(row) => {
+                const ret = row.returnPct;
+                return (
+                  <>
+                    <div className="ltb-watchlist-row-top">
+                      <span className="ltb-watchlist-name">{row.companyName || row.companyCode}</span>
+                      <StatusBadge status={row.status} />
+                    </div>
+                    <div className="ltb-watchlist-row-meta">
+                      <span>{formatDate(row.breakoutDate)}</span>
+                      <span>{formatWeeks(row.weeksToBreak)}</span>
+                      <span className={Number.isFinite(ret) ? (ret < 0 ? 'ltb-negative' : ret > 0 ? 'ltb-positive' : '') : ''}>
+                        {Number.isFinite(ret) ? formatSignedPercent(ret) : '—'}
+                      </span>
+                    </div>
+                  </>
+                );
+              }}
+            />
+          </div>
+
+          <div className="ltb-detail-pane">
+            <a className="ltb-back-to-list" href={`#${idPrefix}-watchlist`}>Back to list</a>
+            {selectedRow ? (
               <StockDetailLoader
-                detailFile={summaryStock?.detailFile || fallbackDetailFile}
+                detailFile={selectedStock?.detailFile || (selectedRow.screenerCompanyId != null ? `details/stocks/${selectedRow.screenerCompanyId}.json` : undefined)}
                 dataClient={dataClient}
-                summaryStock={summaryStock || {
-                  companyName: row.companyName,
-                  companyCode: row.companyCode,
-                  screenerCompanyLink: row.screenerCompanyLink,
+                summaryStock={selectedStock || {
+                  companyName: selectedRow.companyName,
+                  companyCode: selectedRow.companyCode,
+                  screenerCompanyLink: selectedRow.screenerCompanyLink,
                 }}
-                thisWeekEvents={summaryStock?.thisWeekBreakouts}
+                thisWeekEvents={selectedStock?.thisWeekBreakouts}
                 priceScaleMode={priceScaleMode}
                 sharedFilters={activeFilters}
               />
-            );
-          }}
-          defaultSort={{ key: 'breakoutDate', direction: 'desc' }}
-          ariaLabel="Matching stock breakouts"
-          emptyMessage="No stock breakouts match the current filters."
-        />
+            ) : (
+              <div className="ltb-empty-detail">No stock breakouts match the current filters.</div>
+            )}
+          </div>
+        </div>
       </div>
     </section>
   );
