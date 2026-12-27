@@ -10,7 +10,7 @@ using weekly Supertrend.
 from __future__ import annotations
 
 import math
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date
 from typing import Callable, Iterable, Sequence
 
@@ -77,6 +77,14 @@ class HlcIndicatorRow:
 class SupertrendPoint:
     value: float | None
     direction: str | None
+
+
+@dataclass(frozen=True)
+class IndicatorIssue:
+    indicator: str
+    index: int
+    reason: str
+    date: date | None = None
 
 
 @dataclass(frozen=True)
@@ -161,7 +169,76 @@ def _finite_or_none(value: float | None) -> float | None:
     return numeric if math.isfinite(numeric) else None
 
 
-def calculate_ema(values: Sequence[float | None], period: int) -> list[float | None]:
+def _describe_value(value: object) -> str:
+    if value is None:
+        return "null"
+    if isinstance(value, float):
+        if math.isnan(value):
+            return "NaN"
+        if math.isinf(value):
+            return "Infinity" if value > 0 else "-Infinity"
+    return repr(value)
+
+
+def _record_issue(
+    issue_sink: list[IndicatorIssue] | None,
+    indicator: str | None,
+    index: int,
+    reason: str,
+) -> None:
+    if issue_sink is not None and indicator:
+        issue_sink.append(IndicatorIssue(indicator=indicator, index=index, reason=reason))
+
+
+def _positive_finite(value: float) -> bool:
+    return math.isfinite(value) and value > 0
+
+
+def format_indicator_warnings(
+    issues: Sequence[IndicatorIssue],
+    *,
+    timeframe: str,
+) -> tuple[str, ...]:
+    """Summarize derived-indicator validation issues into concise entity warnings."""
+    grouped: dict[tuple[str, str], dict[str, object]] = {}
+    for issue in issues:
+        if issue.date is None:
+            continue
+        base_reason = issue.reason.split(" (received ", 1)[0]
+        key = (issue.indicator, base_reason)
+        entry = grouped.setdefault(key, {"reason": issue.reason, "dates": []})
+        entry["dates"].append(issue.date)
+    warnings: list[str] = []
+    for (indicator, _base_reason), entry in grouped.items():
+        reason = str(entry["reason"])
+        unique_dates = sorted(set(entry["dates"]))
+        if len(unique_dates) <= 3:
+            date_text = ", ".join(day.isoformat() for day in unique_dates)
+        else:
+            date_text = (
+                ", ".join(day.isoformat() for day in unique_dates[:3])
+                + f", and {len(unique_dates) - 3} more"
+            )
+        paired_note = ""
+        if indicator == "supertrend":
+            paired_note = "; supertrendDirection cleared where present"
+        elif indicator == "supertrendDirection":
+            paired_note = "; supertrend also cleared"
+        warnings.append(
+            f"{timeframe} {indicator} set to null on {len(unique_dates)} date(s) "
+            f"({date_text}): {reason}{paired_note}."
+        )
+    return tuple(warnings)
+
+
+def calculate_ema(
+    values: Sequence[float | None],
+    period: int,
+    *,
+    issue_sink: list[IndicatorIssue] | None = None,
+    indicator: str | None = None,
+    require_positive: bool = True,
+) -> list[float | None]:
     if period < 1:
         raise ValueError("period must be positive")
     result: list[float | None] = []
@@ -169,7 +246,15 @@ def calculate_ema(values: Sequence[float | None], period: int) -> list[float | N
     warmup_sum = 0.0
     warmup_count = 0
     ema: float | None = None
-    for raw in values:
+
+    def invalid_reason(candidate: float, index: int) -> str | None:
+        if not math.isfinite(candidate):
+            return f"calculated value is not finite (received {_describe_value(candidate)})"
+        if require_positive and candidate <= 0:
+            return f"calculated value must be positive (received {_describe_value(candidate)})"
+        return None
+
+    for index, raw in enumerate(values):
         value = _finite_or_none(raw)
         if value is None:
             warmup_sum = 0.0
@@ -181,13 +266,31 @@ def calculate_ema(values: Sequence[float | None], period: int) -> list[float | N
             warmup_sum += value
             warmup_count += 1
             if warmup_count == period:
-                ema = warmup_sum / period
-                result.append(ema)
+                candidate = warmup_sum / period
+                reason = invalid_reason(candidate, index)
+                if reason is not None:
+                    _record_issue(issue_sink, indicator, index, reason)
+                    warmup_sum = 0.0
+                    warmup_count = 0
+                    ema = None
+                    result.append(None)
+                else:
+                    ema = candidate
+                    result.append(ema)
             else:
                 result.append(None)
         else:
-            ema = value * multiplier + ema * (1.0 - multiplier)
-            result.append(ema)
+            candidate = value * multiplier + ema * (1.0 - multiplier)
+            reason = invalid_reason(candidate, index)
+            if reason is not None:
+                _record_issue(issue_sink, indicator, index, reason)
+                warmup_sum = 0.0
+                warmup_count = 0
+                ema = None
+                result.append(None)
+            else:
+                ema = candidate
+                result.append(ema)
     return result
 
 
@@ -196,6 +299,9 @@ def calculate_atr(
     lows: Sequence[float | None],
     closes: Sequence[float | None],
     period: int,
+    *,
+    issue_sink: list[IndicatorIssue] | None = None,
+    indicator: str | None = None,
 ) -> list[float | None]:
     """Wilder's Average True Range with explicit warm-up resets."""
     if period < 1:
@@ -224,17 +330,55 @@ def calculate_atr(
                 abs(high - previous_close),
                 abs(low - previous_close),
             )
+        if not math.isfinite(true_range):
+            _record_issue(
+                issue_sink,
+                indicator,
+                index,
+                f"true range calculation is not finite (received {_describe_value(true_range)})",
+            )
+            true_ranges = []
+            previous_close = None
+            atr = None
+            result.append(None)
+            continue
         previous_close = close
         if atr is None:
             true_ranges.append(true_range)
             if len(true_ranges) == period:
-                atr = sum(true_ranges) / period
-                result.append(atr)
+                candidate = sum(true_ranges) / period
+                if not math.isfinite(candidate):
+                    _record_issue(
+                        issue_sink,
+                        indicator,
+                        index,
+                        f"ATR calculation is not finite (received {_describe_value(candidate)})",
+                    )
+                    true_ranges = []
+                    previous_close = None
+                    atr = None
+                    result.append(None)
+                else:
+                    atr = candidate
+                    result.append(atr)
             else:
                 result.append(None)
         else:
-            atr = ((atr * (period - 1)) + true_range) / period
-            result.append(atr)
+            candidate = ((atr * (period - 1)) + true_range) / period
+            if not math.isfinite(candidate):
+                _record_issue(
+                    issue_sink,
+                    indicator,
+                    index,
+                    f"ATR calculation is not finite (received {_describe_value(candidate)})",
+                )
+                true_ranges = []
+                previous_close = None
+                atr = None
+                result.append(None)
+            else:
+                atr = candidate
+                result.append(atr)
     return result
 
 
@@ -245,6 +389,7 @@ def calculate_supertrend(
     *,
     period: int = SUPERTREND_ATR_PERIOD,
     multiplier: float = SUPERTREND_MULTIPLIER,
+    issue_sink: list[IndicatorIssue] | None = None,
 ) -> list[SupertrendPoint]:
     """Calculate the classic Supertrend line and direction for each bar."""
     if period < 1:
@@ -253,7 +398,14 @@ def calculate_supertrend(
         raise ValueError("multiplier must be finite and positive")
     if not (len(highs) == len(lows) == len(closes)):
         raise ValueError("highs, lows, and closes must have the same length")
-    atr_values = calculate_atr(highs, lows, closes, period)
+    atr_values = calculate_atr(
+        highs,
+        lows,
+        closes,
+        period,
+        issue_sink=issue_sink,
+        indicator="supertrend",
+    )
     points: list[SupertrendPoint] = []
     final_upper: float | None = None
     final_lower: float | None = None
@@ -290,9 +442,33 @@ def calculate_supertrend(
                 direction = TREND_UP
         previous_close = close
         value = final_lower if direction == TREND_UP else final_upper
+        if direction not in (TREND_UP, TREND_DOWN):
+            _record_issue(
+                issue_sink,
+                "supertrendDirection",
+                index,
+                f"expected UP or DOWN (received {_describe_value(direction)})",
+            )
+            points.append(SupertrendPoint(value=None, direction=None))
+            continue
         if not math.isfinite(value):
-            value = None
-            direction = None
+            _record_issue(
+                issue_sink,
+                "supertrend",
+                index,
+                f"calculated value is not finite (received {_describe_value(value)})",
+            )
+            points.append(SupertrendPoint(value=None, direction=None))
+            continue
+        if value <= 0:
+            _record_issue(
+                issue_sink,
+                "supertrend",
+                index,
+                f"calculated value must be positive (received {_describe_value(value)})",
+            )
+            points.append(SupertrendPoint(value=None, direction=None))
+            continue
         points.append(SupertrendPoint(value=value, direction=direction))
     return points
 
@@ -305,11 +481,22 @@ def compute_hlc_indicators(
     ema_period: int = EMA_PERIOD,
     atr_period: int = SUPERTREND_ATR_PERIOD,
     multiplier: float = SUPERTREND_MULTIPLIER,
+    issue_sink: list[IndicatorIssue] | None = None,
 ) -> list[HlcIndicatorRow]:
     """Compute close EMA plus optional HLC EMAs and Supertrend."""
     if ema_period < 1:
         raise ValueError("ema_period must be positive")
-    ema50 = calculate_ema(closes, ema_period)
+    if highs is not None and not (len(highs) == len(closes)):
+        raise ValueError("highs, lows, and closes must have the same length")
+    if lows is not None and not (len(lows) == len(closes)):
+        raise ValueError("highs, lows, and closes must have the same length")
+    ema50 = calculate_ema(
+        closes,
+        ema_period,
+        issue_sink=issue_sink,
+        indicator="ema50",
+        require_positive=True,
+    )
     if highs is None and lows is None:
         return [
             HlcIndicatorRow(
@@ -323,16 +510,27 @@ def compute_hlc_indicators(
         ]
     if highs is None or lows is None:
         raise ValueError("highs and lows must be provided together")
-    if not (len(highs) == len(lows) == len(closes)):
-        raise ValueError("highs, lows, and closes must have the same length")
-    ema50_high = calculate_ema(highs, ema_period)
-    ema50_low = calculate_ema(lows, ema_period)
+    ema50_high = calculate_ema(
+        highs,
+        ema_period,
+        issue_sink=issue_sink,
+        indicator="ema50High",
+        require_positive=True,
+    )
+    ema50_low = calculate_ema(
+        lows,
+        ema_period,
+        issue_sink=issue_sink,
+        indicator="ema50Low",
+        require_positive=True,
+    )
     supertrend_points = calculate_supertrend(
         highs,
         lows,
         closes,
         period=atr_period,
         multiplier=multiplier,
+        issue_sink=issue_sink,
     )
     return [
         HlcIndicatorRow(
@@ -370,7 +568,8 @@ def _roc(closes: Sequence[float | None], index: int, window: int) -> float | Non
     previous = closes[prior]
     if current is None or previous is None or current <= 0 or previous <= 0:
         return None
-    return current / previous - 1.0
+    value = current / previous - 1.0
+    return value if math.isfinite(value) else None
 
 
 def _require_ascending(dates: Sequence[date], name: str) -> None:
@@ -394,6 +593,7 @@ def compute_indicator_series(
     ema_period: int = EMA_PERIOD,
     atr_period: int = SUPERTREND_ATR_PERIOD,
     supertrend_multiplier: float = SUPERTREND_MULTIPLIER,
+    issue_sink: list[IndicatorIssue] | None = None,
 ) -> IndicatorSeries:
     if not dates:
         raise ValueError("dates must not be empty")
@@ -410,6 +610,7 @@ def compute_indicator_series(
     _require_ascending(dates, "dates")
     _require_ascending(benchmark_dates, "benchmarkDates")
 
+    local_issues: list[IndicatorIssue] = []
     hlc_rows = compute_hlc_indicators(
         highs,
         lows,
@@ -417,11 +618,24 @@ def compute_indicator_series(
         ema_period=ema_period,
         atr_period=atr_period,
         multiplier=supertrend_multiplier,
+        issue_sink=local_issues,
     )
     volume_ema50: list[float | None] | None = None
     if volumes is not None:
         numeric_volumes = [0.0 if value is None or not math.isfinite(value) else value for value in volumes]
-        volume_ema50 = calculate_ema(numeric_volumes, ema_period)
+        volume_issues: list[IndicatorIssue] = []
+        volume_ema50 = calculate_ema(
+            numeric_volumes,
+            ema_period,
+            issue_sink=volume_issues,
+            indicator="volumeEma50",
+            require_positive=False,
+        )
+        local_issues.extend(volume_issues)
+    if issue_sink is not None:
+        for issue in local_issues:
+            issue_date = dates[issue.index] if 0 <= issue.index < len(dates) else None
+            issue_sink.append(replace(issue, date=issue_date))
 
     benchmark_roc26 = [_roc(benchmark_closes, index, RELATIVE_MOMENTUM_WINDOW) for index in range(len(benchmark_closes))]
 
@@ -616,10 +830,12 @@ def _peak_high(row: IndicatorRow) -> float:
     return row.high if row.high is not None else row.price
 
 
-def _passes_breakout_entry_filter(row: IndicatorRow) -> bool:
+def _passes_breakout_entry_filter(row: IndicatorRow, *, allow_ema_fallback: bool) -> bool:
     """Require close above weekly Supertrend; close-only indices fall back to EMA50."""
     if row.supertrend is not None:
         return row.price > row.supertrend
+    if not allow_ema_fallback:
+        return False
     return row.ema50 is not None and row.price > row.ema50
 
 
@@ -640,6 +856,7 @@ def analyze_breakouts(
     if not entity_id_prefix or not entity_id_prefix.strip():
         raise ValueError("entity_id_prefix must not be blank")
     quarterly = list(quarterly_rows or [])
+    allow_ema_fallback = entity_id_prefix.startswith("index:")
     size = len(series)
     peaks: list[DetectedPeak] = []
     breakouts: list[AnalyzedBreakout] = []
@@ -667,7 +884,10 @@ def analyze_breakouts(
         for candidate_index in range(index + 1, size):
             candidate = series.row(candidate_index)
             cleared_peak_buffer = candidate.price - breakout_threshold >= -THRESHOLD_EPSILON
-            if cleared_peak_buffer and _passes_breakout_entry_filter(candidate):
+            if cleared_peak_buffer and _passes_breakout_entry_filter(
+                candidate,
+                allow_ema_fallback=allow_ema_fallback,
+            ):
                 breakout_index = candidate_index
                 break
         if breakout_index < 0:

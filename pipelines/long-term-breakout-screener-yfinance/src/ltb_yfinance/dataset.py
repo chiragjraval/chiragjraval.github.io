@@ -14,8 +14,11 @@ from pathlib import Path
 from typing import Any, Mapping, Sequence
 
 from .analytics import (
+    TREND_DOWN,
+    TREND_UP,
     AnalyzedBreakout,
     HlcIndicatorRow,
+    IndicatorIssue,
     IndicatorRow,
     IndicatorSeries,
     QuarterlyDurabilityRow,
@@ -23,6 +26,7 @@ from .analytics import (
     compute_durability,
     compute_hlc_indicators,
     compute_indicator_series,
+    format_indicator_warnings,
     indicator_metadata,
 )
 from .models import CollectedStock, DataQuality, IndexData, IndicesConfig
@@ -143,6 +147,333 @@ def _volume_cell(volume: float | None) -> int | float | None:
     if volume == rounded:
         return int(rounded)
     return volume
+
+
+def _describe_issue_value(value: Any) -> str:
+    if value is None:
+        return "null"
+    if isinstance(value, float):
+        if math.isnan(value):
+            return "NaN"
+        if math.isinf(value):
+            return "Infinity" if value > 0 else "-Infinity"
+    return repr(value)
+
+
+def _normalize_positive_indicator(
+    value: Any,
+    *,
+    field: str,
+    index: int,
+    date_value: date,
+    issues: list[IndicatorIssue],
+) -> float | None:
+    if value is None:
+        return None
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        issues.append(
+            IndicatorIssue(
+                field,
+                index,
+                f"calculated value is not numeric (received {_describe_issue_value(value)})",
+                date_value,
+            )
+        )
+        return None
+    numeric = float(value)
+    if not math.isfinite(numeric):
+        issues.append(
+            IndicatorIssue(
+                field,
+                index,
+                f"calculated value is not finite (received {_describe_issue_value(numeric)})",
+                date_value,
+            )
+        )
+        return None
+    if numeric <= 0:
+        issues.append(
+            IndicatorIssue(
+                field,
+                index,
+                f"calculated value must be positive (received {_describe_issue_value(numeric)})",
+                date_value,
+            )
+        )
+        return None
+    return numeric
+
+
+def _normalize_finite_indicator(
+    value: Any,
+    *,
+    field: str,
+    index: int,
+    date_value: date,
+    issues: list[IndicatorIssue],
+    non_negative: bool = False,
+) -> float | None:
+    if value is None:
+        return None
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        issues.append(
+            IndicatorIssue(
+                field,
+                index,
+                f"calculated value is not numeric (received {_describe_issue_value(value)})",
+                date_value,
+            )
+        )
+        return None
+    numeric = float(value)
+    if not math.isfinite(numeric):
+        issues.append(
+            IndicatorIssue(
+                field,
+                index,
+                f"calculated value is not finite (received {_describe_issue_value(numeric)})",
+                date_value,
+            )
+        )
+        return None
+    if non_negative and numeric < 0:
+        issues.append(
+            IndicatorIssue(
+                field,
+                index,
+                f"calculated value must be non-negative (received {_describe_issue_value(numeric)})",
+                date_value,
+            )
+        )
+        return None
+    return numeric
+
+
+def _normalize_score_indicator(
+    value: Any,
+    *,
+    field: str,
+    index: int,
+    date_value: date,
+    issues: list[IndicatorIssue],
+) -> float | None:
+    numeric = _normalize_finite_indicator(
+        value,
+        field=field,
+        index=index,
+        date_value=date_value,
+        issues=issues,
+    )
+    if numeric is not None and not 0.0 <= numeric <= 100.0:
+        issues.append(
+            IndicatorIssue(
+                field,
+                index,
+                f"calculated value must be within 0..100 (received {_describe_issue_value(numeric)})",
+                date_value,
+            )
+        )
+        return None
+    return numeric
+
+
+def _normalize_supertrend_pair(
+    raw_value: Any,
+    raw_direction: Any,
+    *,
+    index: int,
+    date_value: date,
+    issues: list[IndicatorIssue],
+) -> tuple[float | None, str | None]:
+    value = _normalize_positive_indicator(
+        raw_value,
+        field="supertrend",
+        index=index,
+        date_value=date_value,
+        issues=issues,
+    )
+    value_invalid = raw_value is not None and value is None
+    if value is not None:
+        if raw_direction in (TREND_UP, TREND_DOWN):
+            return value, raw_direction
+        if raw_direction is None:
+            reason = "direction is missing for a non-null supertrend value"
+        else:
+            reason = f"expected UP or DOWN (received {_describe_issue_value(raw_direction)})"
+        issues.append(IndicatorIssue("supertrendDirection", index, reason, date_value))
+        return None, None
+    if raw_direction is not None and not value_invalid:
+        if raw_direction not in (TREND_UP, TREND_DOWN):
+            reason = f"expected UP or DOWN (received {_describe_issue_value(raw_direction)})"
+        else:
+            reason = "direction is present while supertrend value is null"
+        issues.append(IndicatorIssue("supertrendDirection", index, reason, date_value))
+    return None, None
+
+
+def _normalize_hlc_indicators(
+    indicators: Sequence[Any],
+    dates: Sequence[date],
+    issues: list[IndicatorIssue],
+) -> list[HlcIndicatorRow]:
+    if len(indicators) != len(dates):
+        raise ValueError("daily OHLC bars and indicator rows are misaligned")
+    normalized: list[HlcIndicatorRow] = []
+    for index, (indicator, date_value) in enumerate(zip(indicators, dates)):
+        ema50_high = _normalize_positive_indicator(
+            getattr(indicator, "ema50_high", None),
+            field="ema50High",
+            index=index,
+            date_value=date_value,
+            issues=issues,
+        )
+        ema50_low = _normalize_positive_indicator(
+            getattr(indicator, "ema50_low", None),
+            field="ema50Low",
+            index=index,
+            date_value=date_value,
+            issues=issues,
+        )
+        ema50 = _normalize_positive_indicator(
+            getattr(indicator, "ema50", None),
+            field="ema50",
+            index=index,
+            date_value=date_value,
+            issues=issues,
+        )
+        supertrend, direction = _normalize_supertrend_pair(
+            getattr(indicator, "supertrend", None),
+            getattr(indicator, "supertrend_direction", None),
+            index=index,
+            date_value=date_value,
+            issues=issues,
+        )
+        normalized.append(
+            HlcIndicatorRow(
+                ema50_high=ema50_high,
+                ema50_low=ema50_low,
+                ema50=ema50,
+                supertrend=supertrend,
+                supertrend_direction=direction,
+            )
+        )
+    return normalized
+
+
+def _normalize_weekly_series(
+    series: IndicatorSeries,
+    issues: list[IndicatorIssue],
+) -> IndicatorSeries:
+    rows: list[IndicatorRow] = []
+    for index, row in enumerate(series.rows):
+        date_value = row.date
+        ema50 = _normalize_positive_indicator(
+            getattr(row, "ema50", None),
+            field="ema50",
+            index=index,
+            date_value=date_value,
+            issues=issues,
+        )
+        ema50_high = _normalize_positive_indicator(
+            getattr(row, "ema50_high", None),
+            field="ema50High",
+            index=index,
+            date_value=date_value,
+            issues=issues,
+        )
+        ema50_low = _normalize_positive_indicator(
+            getattr(row, "ema50_low", None),
+            field="ema50Low",
+            index=index,
+            date_value=date_value,
+            issues=issues,
+        )
+        supertrend, direction = _normalize_supertrend_pair(
+            getattr(row, "supertrend", None),
+            getattr(row, "supertrend_direction", None),
+            index=index,
+            date_value=date_value,
+            issues=issues,
+        )
+        volume_ema50 = _normalize_finite_indicator(
+            getattr(row, "volume_ema50", None),
+            field="volumeEma50",
+            index=index,
+            date_value=date_value,
+            issues=issues,
+            non_negative=True,
+        )
+        momentum_score = _normalize_score_indicator(
+            getattr(row, "momentum_score", None),
+            field="momentumScore",
+            index=index,
+            date_value=date_value,
+            issues=issues,
+        )
+        rows.append(
+            replace(
+                row,
+                ema50=ema50,
+                ema50_high=ema50_high,
+                ema50_low=ema50_low,
+                supertrend=supertrend,
+                supertrend_direction=direction,
+                volume_ema50=volume_ema50,
+                momentum_score=momentum_score,
+            )
+        )
+    return IndicatorSeries(tuple(rows))
+
+
+def _fallback_weekly_series(bars: Sequence[Any]) -> IndicatorSeries:
+    rows = [
+        IndicatorRow(
+            date=bar.date,
+            price=float(bar.close),
+            ema50=None,
+            volume=bar.volume,
+            volume_ema50=None,
+            roc13=None,
+            roc26=None,
+            roc52=None,
+            benchmark_roc26=None,
+            relative_return=None,
+            absolute_score=None,
+            relative_score=None,
+            momentum_score=None,
+            ema50_high=None,
+            ema50_low=None,
+            supertrend=None,
+            supertrend_direction=None,
+            high=bar.high,
+            low=bar.low,
+        )
+        for bar in bars
+    ]
+    return IndicatorSeries(tuple(rows))
+
+
+def _fallback_daily_indicators(bars: Sequence[Any]) -> list[HlcIndicatorRow]:
+    return [
+        HlcIndicatorRow(
+            ema50_high=None,
+            ema50_low=None,
+            ema50=None,
+            supertrend=None,
+            supertrend_direction=None,
+        )
+        for _ in bars
+    ]
+
+
+def _summarize_affected_dates(dates: Sequence[date]) -> str:
+    unique_dates = sorted(set(dates))
+    if len(unique_dates) <= 3:
+        return ", ".join(day.isoformat() for day in unique_dates)
+    return (
+        ", ".join(day.isoformat() for day in unique_dates[:3])
+        + f", and {len(unique_dates) - 3} more"
+    )
 
 
 def _compare_numeric_ids(left: str, right: str) -> int:
@@ -350,14 +681,18 @@ def _flat_breakout_dict(
     }
 
 
-def build_stock_outputs(
+def _prepare_weekly_stock_analysis(
     stock: CollectedStock,
     benchmark_dates: Sequence[date],
     benchmark_closes: Sequence[float],
     as_of_week: date,
-    generated_at: str,
-) -> tuple[dict[str, Any], dict[str, Any], list[dict[str, Any]]]:
-    """Build summary row, detail document, and flat breakouts for one stock."""
+) -> tuple[
+    list[Any],
+    IndicatorSeries,
+    list[QuarterlyDurabilityRow],
+    Any,
+    tuple[str, ...],
+]:
     benchmark_dates_by_week = {
         week_stamp_friday(benchmark_date): benchmark_date
         for benchmark_date in benchmark_dates
@@ -374,16 +709,28 @@ def build_stock_outputs(
     lows = [bar.low for bar in bars]
     closes = [bar.close for bar in bars]
     volumes: list[float | None] = [bar.volume for bar in bars]
-    series = compute_indicator_series(
-        dates,
-        closes,
-        volumes,
-        benchmark_dates,
-        benchmark_closes,
-        highs=highs,
-        lows=lows,
-        is_benchmark=False,
-    )
+    issues: list[IndicatorIssue] = []
+    try:
+        raw_series = compute_indicator_series(
+            dates,
+            closes,
+            volumes,
+            benchmark_dates,
+            benchmark_closes,
+            highs=highs,
+            lows=lows,
+            is_benchmark=False,
+            issue_sink=issues,
+        )
+        series = _normalize_weekly_series(raw_series, issues)
+        indicator_warnings = format_indicator_warnings(issues, timeframe="weekly")
+    except (ValueError, ArithmeticError) as exc:
+        series = _fallback_weekly_series(bars)
+        indicator_warnings = (
+            "weekly derived indicators (ema50, ema50High, ema50Low, supertrend) set to null on "
+            f"{len(set(dates))} date(s) ({_summarize_affected_dates(dates)}): indicator calculation "
+            f"failed ({type(exc).__name__}: {exc}); supertrendDirection also cleared.",
+        )
     quarterly_rows = compute_durability(stock.quarterly_results)
     analysis = analyze_breakouts(
         series,
@@ -391,13 +738,59 @@ def build_stock_outputs(
         f"stock:{stock.entity.screener_company_id}",
         quarterly_rows,
     )
+    return bars, series, quarterly_rows, analysis, indicator_warnings
 
+
+def _prepare_daily_stock_indicators(
+    stock: CollectedStock,
+    as_of_week: date,
+) -> tuple[list[Any], list[HlcIndicatorRow], tuple[str, ...]]:
+    daily_bars = [bar for bar in stock.daily_bars if bar.date <= as_of_week]
+    if not daily_bars:
+        raise NoWeeklyDataError(
+            f"no daily prices on or before asOfWeek {as_of_week.isoformat()}"
+        )
+    dates = [bar.date for bar in daily_bars]
+    issues: list[IndicatorIssue] = []
+    local_issues: list[IndicatorIssue] = []
+    try:
+        raw_indicators = compute_hlc_indicators(
+            [bar.high for bar in daily_bars],
+            [bar.low for bar in daily_bars],
+            [bar.close for bar in daily_bars],
+            issue_sink=local_issues,
+        )
+        for issue in local_issues:
+            issue_date = dates[issue.index] if 0 <= issue.index < len(dates) else None
+            issues.append(replace(issue, date=issue_date))
+        daily_indicators = _normalize_hlc_indicators(raw_indicators, dates, issues)
+        indicator_warnings = format_indicator_warnings(issues, timeframe="daily")
+    except (ValueError, ArithmeticError) as exc:
+        daily_indicators = _fallback_daily_indicators(daily_bars)
+        indicator_warnings = (
+            "daily derived indicators (ema50, ema50High, ema50Low, supertrend) set to null on "
+            f"{len(set(dates))} date(s) ({_summarize_affected_dates(dates)}): indicator calculation "
+            f"failed ({type(exc).__name__}: {exc}); supertrendDirection also cleared.",
+        )
+    return daily_bars, daily_indicators, indicator_warnings
+
+
+def _render_stock_outputs(
+    stock: CollectedStock,
+    as_of_week: date,
+    generated_at: str,
+    bars: Sequence[Any],
+    series: IndicatorSeries,
+    quarterly_rows: Sequence[QuarterlyDurabilityRow],
+    analysis: Any,
+    data_quality_warnings: Sequence[str],
+) -> tuple[dict[str, Any], dict[str, Any], list[dict[str, Any]]]:
     attributes = stock.attributes
     market_cap = attributes.market_cap if attributes is not None else None
     pe_ratio = attributes.pe_ratio if attributes is not None else None
     description = attributes.description if attributes is not None else None
     company_id = stock.entity.screener_company_id
-    data_quality_warnings = _stock_data_quality_warnings(stock, as_of_week)
+    warnings = list(data_quality_warnings)
 
     detail_entity = {
         "id": f"stock:{company_id}",
@@ -409,7 +802,7 @@ def build_stock_outputs(
         "marketCap": _json_ready(market_cap),
         "peRatio": _json_ready(pe_ratio),
         "description": description,
-        "dataQualityWarnings": data_quality_warnings,
+        "dataQualityWarnings": list(warnings),
     }
     detail = {
         "schemaVersion": SCHEMA_VERSION,
@@ -457,28 +850,20 @@ def build_stock_outputs(
         "thisWeekBreakouts": this_week_breakouts,
         "longTermBreakoutCount": long_term_count,
         "openTradeCount": open_trade_count,
-        "dataQualityWarnings": data_quality_warnings,
+        "dataQualityWarnings": list(warnings),
     }
     flat_breakouts = [_flat_breakout_dict(stock, event, market_cap) for event in analysis.breakouts]
     return summary, detail, flat_breakouts
 
 
-def build_stock_daily_output(
+def _render_stock_daily_output(
     stock: CollectedStock,
     as_of_week: date,
     generated_at: str,
+    daily_bars: Sequence[Any],
+    daily_indicators: Sequence[HlcIndicatorRow],
+    data_quality_warnings: Sequence[str],
 ) -> dict[str, Any]:
-    """Build the persisted adjusted daily OHLCV document for one stock."""
-    daily_bars = [bar for bar in stock.daily_bars if bar.date <= as_of_week]
-    if not daily_bars:
-        raise NoWeeklyDataError(
-            f"no daily prices on or before asOfWeek {as_of_week.isoformat()}"
-        )
-    daily_indicators = compute_hlc_indicators(
-        [bar.high for bar in daily_bars],
-        [bar.low for bar in daily_bars],
-        [bar.close for bar in daily_bars],
-    )
     attributes = stock.attributes
     company_id = stock.entity.screener_company_id
     entity = {
@@ -491,7 +876,7 @@ def build_stock_daily_output(
         "marketCap": _json_ready(attributes.market_cap if attributes is not None else None),
         "peRatio": _json_ready(attributes.pe_ratio if attributes is not None else None),
         "description": attributes.description if attributes is not None else None,
-        "dataQualityWarnings": _stock_data_quality_warnings(stock, as_of_week),
+        "dataQualityWarnings": list(data_quality_warnings),
     }
     return {
         "schemaVersion": SCHEMA_VERSION,
@@ -511,6 +896,98 @@ def build_stock_daily_output(
         "appliedSplitAdjustments": [dict(item) for item in stock.applied_split_adjustments],
         "indicatorMetadata": indicator_metadata(),
     }
+
+
+def build_stock_outputs(
+    stock: CollectedStock,
+    benchmark_dates: Sequence[date],
+    benchmark_closes: Sequence[float],
+    as_of_week: date,
+    generated_at: str,
+) -> tuple[dict[str, Any], dict[str, Any], list[dict[str, Any]]]:
+    """Build summary row, detail document, and flat breakouts for one stock."""
+    bars, series, quarterly_rows, analysis, indicator_warnings = _prepare_weekly_stock_analysis(
+        stock,
+        benchmark_dates,
+        benchmark_closes,
+        as_of_week,
+    )
+    warnings = _stock_data_quality_warnings(stock, as_of_week)
+    warnings.extend(indicator_warnings)
+    return _render_stock_outputs(
+        stock,
+        as_of_week,
+        generated_at,
+        bars,
+        series,
+        quarterly_rows,
+        analysis,
+        warnings,
+    )
+
+
+def build_stock_daily_output(
+    stock: CollectedStock,
+    as_of_week: date,
+    generated_at: str,
+) -> dict[str, Any]:
+    """Build the persisted adjusted daily OHLCV document for one stock."""
+    daily_bars, daily_indicators, indicator_warnings = _prepare_daily_stock_indicators(
+        stock,
+        as_of_week,
+    )
+    warnings = _stock_data_quality_warnings(stock, as_of_week)
+    warnings.extend(indicator_warnings)
+    return _render_stock_daily_output(
+        stock,
+        as_of_week,
+        generated_at,
+        daily_bars,
+        daily_indicators,
+        warnings,
+    )
+
+
+def build_stock_documents(
+    stock: CollectedStock,
+    benchmark_dates: Sequence[date],
+    benchmark_closes: Sequence[float],
+    as_of_week: date,
+    generated_at: str,
+) -> tuple[dict[str, Any], dict[str, Any], list[dict[str, Any]], dict[str, Any]]:
+    """Build stock summary/detail/daily documents with one shared warning list."""
+    bars, series, quarterly_rows, analysis, weekly_warnings = _prepare_weekly_stock_analysis(
+        stock,
+        benchmark_dates,
+        benchmark_closes,
+        as_of_week,
+    )
+    daily_bars, daily_indicators, daily_warnings = _prepare_daily_stock_indicators(
+        stock,
+        as_of_week,
+    )
+    warnings = _stock_data_quality_warnings(stock, as_of_week)
+    warnings.extend(weekly_warnings)
+    warnings.extend(daily_warnings)
+    summary, detail, flat_breakouts = _render_stock_outputs(
+        stock,
+        as_of_week,
+        generated_at,
+        bars,
+        series,
+        quarterly_rows,
+        analysis,
+        warnings,
+    )
+    daily_detail = _render_stock_daily_output(
+        stock,
+        as_of_week,
+        generated_at,
+        daily_bars,
+        daily_indicators,
+        warnings,
+    )
+    return summary, detail, flat_breakouts, daily_detail
 
 
 def build_index_outputs(
@@ -641,14 +1118,18 @@ def assemble_dataset(
     flat_breakouts: list[dict[str, Any]] = []
     for stock in sorted_stocks:
         try:
-            stock_summary, stock_detail, stock_breakouts = build_stock_outputs(
+            (
+                stock_summary,
+                stock_detail,
+                stock_breakouts,
+                stock_daily_detail,
+            ) = build_stock_documents(
                 stock,
                 benchmark_dates,
                 benchmark_closes,
                 as_of_week,
                 generated_at,
             )
-            stock_daily_detail = build_stock_daily_output(stock, as_of_week, generated_at)
         except NoWeeklyDataError as exc:
             data_quality.record_skipped_stock(stock.entity, stock.entity.company_code, str(exc))
             continue

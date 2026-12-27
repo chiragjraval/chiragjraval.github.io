@@ -5,12 +5,15 @@ import json
 import re
 import shutil
 import threading
+from dataclasses import replace
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
 
+import ltb_yfinance.dataset as dataset_module
 import ltb_yfinance.pipeline as pipeline_module
+from ltb_yfinance.analytics import IndicatorSeries
 from ltb_yfinance.cli import main, parse_args
 from ltb_yfinance.config import (
     DEFAULT_FIXTURE_MAPPING_FILE,
@@ -941,6 +944,283 @@ def test_retry_failed_requires_existing_output(tmp_path: Path) -> None:
         run(config)
 
 
+def test_invalid_derived_indicator_values_become_null_with_shared_warnings(
+    tmp_path: Path,
+    monkeypatch,
+) -> None:
+    original_series = dataset_module.compute_indicator_series
+    original_daily = dataset_module.compute_hlc_indicators
+
+    def injected_series(*args, **kwargs):
+        series = original_series(*args, **kwargs)
+        if (
+            kwargs.get("is_benchmark") is False
+            and len(args) > 1
+            and args[1]
+            and args[1][0] == pytest.approx(60.0)
+        ):
+            rows = list(series.rows)
+            rows[50] = replace(
+                rows[50],
+                ema50=float("nan"),
+                ema50_high=float("inf"),
+                ema50_low=0.0,
+                supertrend=0.0,
+                supertrend_direction="UP",
+                volume_ema50=-5.0,
+                momentum_score=150.0,
+            )
+            return IndicatorSeries(tuple(rows))
+        return series
+
+    def injected_daily(*args, **kwargs):
+        rows = original_daily(*args, **kwargs)
+        if len(args) > 2 and args[2] and args[2][0] == pytest.approx(60.0):
+            normalized = list(rows)
+            normalized[20] = replace(
+                normalized[20],
+                ema50_high=float("nan"),
+                ema50_low=float("-inf"),
+                ema50=0.0,
+                supertrend=float("inf"),
+                supertrend_direction="DOWN",
+            )
+            return normalized
+        return rows
+
+    monkeypatch.setattr(dataset_module, "compute_indicator_series", injected_series)
+    monkeypatch.setattr(dataset_module, "compute_hlc_indicators", injected_daily)
+
+    output_dir = tmp_path / "out"
+    result = run_pipeline(_fixture_config(output_dir))
+    validate_output_directory(output_dir)
+
+    stocks = {stock["screenerCompanyId"]: stock for stock in result.dataset.summary["stocks"]}
+    xyz = stocks["2726"]
+    warnings = xyz["dataQualityWarnings"]
+    for fragment in (
+        "weekly ema50 set to null on 1 date(s)",
+        "weekly ema50High set to null on 1 date(s)",
+        "weekly ema50Low set to null on 1 date(s)",
+        "weekly supertrend set to null on 1 date(s)",
+        "weekly volumeEma50 set to null on 1 date(s)",
+        "weekly momentumScore set to null on 1 date(s)",
+        "daily ema50 set to null on 1 date(s)",
+        "daily supertrend set to null on 1 date(s)",
+    ):
+        assert any(fragment in warning for warning in warnings), fragment
+
+    detail = _read_json(output_dir / "details/stocks/2726.json")
+    daily = _read_json(output_dir / "daily/stocks/2726.json")
+    assert detail["entity"]["dataQualityWarnings"] == warnings
+    assert daily["entity"]["dataQualityWarnings"] == warnings
+
+    weekly_row = detail["weekly"]["rows"][50]
+    assert all(value is not None for value in weekly_row[:6])
+    assert weekly_row[7] is not None
+    assert weekly_row[6] is None
+    assert weekly_row[8:14] == [None] * 6
+    assert any(
+        weekly_row[0] in warning
+        for warning in warnings
+        if "weekly supertrend set to null" in warning
+    )
+
+    daily_row = daily["daily"]["rows"][20]
+    assert all(value is not None for value in daily_row[:6])
+    assert daily_row[6:11] == [None] * 5
+    assert any(
+        daily_row[0] in warning
+        for warning in warnings
+        if "daily supertrend set to null" in warning
+    )
+
+    abc = stocks["100"]
+    assert not any("derived indicators" in warning for warning in abc["dataQualityWarnings"])
+    assert not any("set to null" in warning for warning in abc["dataQualityWarnings"])
+    abc_detail = _read_json(output_dir / "details/stocks/100.json")
+    assert any(value is not None for value in abc_detail["weekly"]["rows"][-1][10:14])
+
+
+def test_expected_indicator_calculation_failure_is_isolated_per_stock(
+    tmp_path: Path,
+    monkeypatch,
+) -> None:
+    original_series = dataset_module.compute_indicator_series
+    original_daily = dataset_module.compute_hlc_indicators
+
+    def failing_series(*args, **kwargs):
+        if (
+            kwargs.get("is_benchmark") is False
+            and len(args) > 1
+            and args[1]
+            and args[1][0] == pytest.approx(60.0)
+        ):
+            raise ValueError("synthetic weekly indicator failure")
+        return original_series(*args, **kwargs)
+
+    def failing_daily(*args, **kwargs):
+        if len(args) > 2 and args[2] and args[2][0] == pytest.approx(60.0):
+            raise OverflowError("synthetic daily indicator failure")
+        return original_daily(*args, **kwargs)
+
+    monkeypatch.setattr(dataset_module, "compute_indicator_series", failing_series)
+    monkeypatch.setattr(dataset_module, "compute_hlc_indicators", failing_daily)
+
+    output_dir = tmp_path / "out"
+    result = run_pipeline(_fixture_config(output_dir))
+    validate_output_directory(output_dir)
+
+    stocks = {stock["screenerCompanyId"]: stock for stock in result.dataset.summary["stocks"]}
+    xyz = stocks["2726"]
+    warnings = xyz["dataQualityWarnings"]
+    assert any(
+        "weekly derived indicators" in warning
+        and "synthetic weekly indicator failure" in warning
+        for warning in warnings
+    )
+    assert any(
+        "daily derived indicators" in warning
+        and "synthetic daily indicator failure" in warning
+        for warning in warnings
+    )
+    detail = _read_json(output_dir / "details/stocks/2726.json")
+    daily = _read_json(output_dir / "daily/stocks/2726.json")
+    assert detail["entity"]["dataQualityWarnings"] == warnings
+    assert daily["entity"]["dataQualityWarnings"] == warnings
+    weekly_rows = detail["weekly"]["rows"]
+    assert len(weekly_rows) == 140
+    assert all(weekly_rows[0][column] is not None for column in range(6))
+    assert weekly_rows[0][7] is not None
+    assert all(
+        row[column] is None
+        for row in weekly_rows
+        for column in (6, 8, 9, 10, 11, 12, 13)
+    )
+    daily_rows = daily["daily"]["rows"]
+    assert len(daily_rows) == 140
+    assert all(daily_rows[0][column] is not None for column in range(6))
+    assert all(row[column] is None for row in daily_rows for column in range(6, 11))
+
+    abc = stocks["100"]
+    assert not any("derived indicators" in warning for warning in abc["dataQualityWarnings"])
+    abc_detail = _read_json(output_dir / "details/stocks/100.json")
+    assert any(value is not None for value in abc_detail["weekly"]["rows"][-1][10:14])
+
+
+def test_unexpected_indicator_programming_error_is_not_swallowed(
+    tmp_path: Path,
+    monkeypatch,
+) -> None:
+    original_series = dataset_module.compute_indicator_series
+
+    def failing_series(*args, **kwargs):
+        if (
+            kwargs.get("is_benchmark") is False
+            and len(args) > 1
+            and args[1]
+            and args[1][0] == pytest.approx(60.0)
+        ):
+            raise RuntimeError("programming bug")
+        return original_series(*args, **kwargs)
+
+    monkeypatch.setattr(dataset_module, "compute_indicator_series", failing_series)
+    with pytest.raises(RuntimeError, match="programming bug"):
+        run_pipeline(_fixture_config(tmp_path / "out"))
+
+
+def test_retry_failed_preserves_indicator_warnings_across_outputs(
+    tmp_path: Path,
+    monkeypatch,
+) -> None:
+    mapping_path = tmp_path / "mapping.json"
+    mapping = _read_json(DEFAULT_FIXTURE_MAPPING_FILE)
+    mapping["stocks"]["100"] = {
+        "companyCode": "ABC",
+        "companyName": "ABC & Co",
+        "yfinanceSymbols": {"NSE": "MISSING.NS", "BSE": "MISSING.BO"},
+        "status": "unresolved",
+        "lastRunStatus": "failed",
+        "lastCheckedAt": "2026-12-18T00:00:00+05:30",
+        "lastError": "offline mapping correction required",
+        "failureCount": 1,
+    }
+    mapping_path.write_text(json.dumps(mapping, indent=2) + "\n", encoding="utf-8")
+
+    output_dir = tmp_path / "out"
+    initial_result = run_pipeline(
+        _fixture_config(output_dir, mapping_file=mapping_path, save_mapping=True)
+    )
+    assert [stock["screenerCompanyId"] for stock in initial_result.dataset.summary["stocks"]] == ["2726"]
+
+    persisted_mapping = _read_json(mapping_path)
+    persisted_mapping["stocks"]["100"]["yfinanceSymbols"] = {
+        "NSE": "ABC.NS",
+        "BSE": "ABC.BO",
+    }
+    mapping_path.write_text(
+        json.dumps(persisted_mapping, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    original_series = dataset_module.compute_indicator_series
+    original_daily = dataset_module.compute_hlc_indicators
+
+    def injected_series(*args, **kwargs):
+        series = original_series(*args, **kwargs)
+        if (
+            kwargs.get("is_benchmark") is False
+            and len(args) > 1
+            and args[1]
+            and args[1][0] == pytest.approx(90.0)
+        ):
+            rows = list(series.rows)
+            rows[50] = replace(rows[50], supertrend=float("nan"), supertrend_direction="UP")
+            return IndicatorSeries(tuple(rows))
+        return series
+
+    def injected_daily(*args, **kwargs):
+        rows = original_daily(*args, **kwargs)
+        if len(args) > 2 and args[2] and args[2][0] == pytest.approx(90.0):
+            normalized = list(rows)
+            normalized[20] = replace(
+                normalized[20],
+                supertrend=-3.0,
+                supertrend_direction="DOWN",
+            )
+            return normalized
+        return rows
+
+    monkeypatch.setattr(dataset_module, "compute_indicator_series", injected_series)
+    monkeypatch.setattr(dataset_module, "compute_hlc_indicators", injected_daily)
+
+    retry_result = run(
+        _fixture_config(
+            output_dir,
+            mapping_file=mapping_path,
+            save_mapping=True,
+            retry_failed=True,
+            fixed_now=datetime(2026, 12, 18, 16, 0, tzinfo=timezone.utc),
+        )
+    )
+    validate_output_directory(output_dir)
+    assert retry_result.updated_stock_ids == ["100"]
+
+    merged_summary = _read_json(output_dir / "summary.json")
+    stocks = {stock["screenerCompanyId"]: stock for stock in merged_summary["stocks"]}
+    warnings = stocks["100"]["dataQualityWarnings"]
+    assert any("weekly supertrend set to null" in warning for warning in warnings)
+    assert any("daily supertrend set to null" in warning for warning in warnings)
+    abc_detail = _read_json(output_dir / "details/stocks/100.json")
+    abc_daily = _read_json(output_dir / "daily/stocks/100.json")
+    assert abc_detail["entity"]["dataQualityWarnings"] == warnings
+    assert abc_daily["entity"]["dataQualityWarnings"] == warnings
+    assert abc_detail["weekly"]["rows"][50][12] is None
+    assert abc_detail["weekly"]["rows"][50][13] is None
+    assert abc_daily["daily"]["rows"][20][9] is None
+    assert abc_daily["daily"]["rows"][20][10] is None
+
+
 def test_validation_rejects_corrupted_contract_fields(tmp_path: Path) -> None:
     output_dir = tmp_path / "out"
     run_pipeline(_fixture_config(output_dir))
@@ -1095,6 +1375,31 @@ def test_validation_rejects_corrupted_contract_fields(tmp_path: Path) -> None:
     bad = copy.deepcopy(dataset)
     bad.stock_details["2726"]["weekly"]["rows"][-1][12] = float("nan")
     with pytest.raises(DatasetValidationError, match="supertrend must be finite"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["weekly"]["rows"][-1][6] = 0.0
+    with pytest.raises(DatasetValidationError, match="weekly.ema50 must be finite and positive"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["weekly"]["rows"][-1][8] = -1.0
+    with pytest.raises(DatasetValidationError, match="weekly.volumeEma50 must be finite and non-negative"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.index_details["nifty-50"]["weekly"]["rows"][-1][2] = 0.0
+    with pytest.raises(DatasetValidationError, match="weekly.ema50 must be finite and positive"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_daily_details["2726"]["daily"]["rows"][-1][8] = -1.0
+    with pytest.raises(DatasetValidationError, match="daily.ema50 must be finite and positive"):
+        validate_dataset(bad)
+
+    bad = copy.deepcopy(dataset)
+    bad.stock_details["2726"]["entity"]["dataQualityWarnings"] = "not-an-array"
+    with pytest.raises(DatasetValidationError, match="dataQualityWarnings"):
         validate_dataset(bad)
 
     bad = copy.deepcopy(dataset)

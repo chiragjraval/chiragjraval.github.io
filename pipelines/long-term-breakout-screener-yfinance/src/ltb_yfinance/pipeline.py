@@ -18,8 +18,7 @@ from .dataset import (
     RetryStockUpdate,
     apply_retry_merge,
     assemble_dataset,
-    build_stock_daily_output,
-    build_stock_outputs,
+    build_stock_documents,
     load_dataset,
     write_dataset,
     write_retry_dataset,
@@ -470,14 +469,13 @@ def _build_retry_update(
     if stock is None:
         return None, failure or "no usable yfinance history", local_warnings
     try:
-        summary_row, detail, flat_breakouts = build_stock_outputs(
+        summary_row, detail, flat_breakouts, daily_detail = build_stock_documents(
             stock,
             benchmark_dates,
             benchmark_closes,
             as_of_week,
             generated_at,
         )
-        daily_detail = build_stock_daily_output(stock, as_of_week, generated_at)
     except NoWeeklyDataError as exc:
         return None, str(exc), local_warnings
     return (

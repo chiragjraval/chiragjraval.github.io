@@ -83,6 +83,13 @@ def _positive_or_none(value: Any, field: str) -> float | None:
     return _positive(value, field)
 
 
+def _nonnegative_or_none(value: Any, field: str) -> float | None:
+    numeric = _number_or_none(value, field)
+    if numeric is not None:
+        _require(numeric >= 0, f"{field} must be finite and non-negative")
+    return numeric
+
+
 def _validate_supertrend(
     value: Any,
     direction: Any,
@@ -170,7 +177,7 @@ def _validate_weekly(
             _require(current_date > previous_date, f"{ctx} dates must be strictly ascending")
         previous_date = current_date
         price = _positive(row[1], f"{ctx}.price")
-        _finite_or_none(row[6] if stock_columns else row[2], f"{ctx}.ema50")
+        _positive_or_none(row[6] if stock_columns else row[2], f"{ctx}.ema50")
         if stock_columns:
             open_price = _positive(row[2], f"{ctx}.open")
             high_price = _positive(row[3], f"{ctx}.high")
@@ -188,7 +195,7 @@ def _validate_weekly(
             volume = _number_or_none(row[7], f"{ctx}.volume")
             if volume is not None:
                 _require(volume >= 0, f"{ctx}.volume must be finite and non-negative")
-            _finite_or_none(row[8], f"{ctx}.volumeEma50")
+            _nonnegative_or_none(row[8], f"{ctx}.volumeEma50")
             _positive_or_none(row[10], f"{ctx}.ema50High")
             _positive_or_none(row[11], f"{ctx}.ema50Low")
             _validate_supertrend(row[12], row[13], ctx)
@@ -475,6 +482,12 @@ def _validate_stock_detail(detail: Any, ctx: str, expected_id: str) -> None:
     _nonblank(entity.get("screenerCompanyLink"), f"{ctx}.entity.screenerCompanyLink")
     _finite_or_none(entity.get("marketCap"), f"{ctx}.entity.marketCap")
     _finite_or_none(entity.get("peRatio"), f"{ctx}.entity.peRatio")
+    quality_warnings = entity.get("dataQualityWarnings", [])
+    _require(
+        isinstance(quality_warnings, list)
+        and all(isinstance(item, str) and item.strip() for item in quality_warnings),
+        f"{ctx}.entity.dataQualityWarnings must be an array of non-empty strings",
+    )
     _validate_weekly(detail.get("weekly"), STOCK_WEEKLY_COLUMNS, f"{ctx}.weekly", stock_columns=True)
     _validate_quarterly(detail.get("quarterly"), f"{ctx}.quarterly")
     _validate_peaks(detail.get("peaks"), f"{ctx}.peaks")

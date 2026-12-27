@@ -7,6 +7,7 @@ from pathlib import Path
 import pytest
 
 from ltb_yfinance.analytics import (
+    IndicatorIssue,
     IndicatorRow,
     IndicatorSeries,
     analyze_breakouts,
@@ -16,6 +17,7 @@ from ltb_yfinance.analytics import (
     compute_durability,
     compute_hlc_indicators,
     compute_indicator_series,
+    format_indicator_warnings,
     percent_strictly_lower,
 )
 from ltb_yfinance.models import DailyBar, QuarterlyResult
@@ -495,6 +497,87 @@ def test_close_only_index_entry_uses_ema50_fallback_and_never_uses_ema_exit() ->
     assert event.exit_price == pytest.approx(90.0)
     assert event.hold_weeks == 12
     assert event.return_pct == pytest.approx((90.0 / 105.0 - 1.0) * 100.0)
+
+def test_nonpositive_supertrend_is_nullified_and_reported() -> None:
+    issues: list[IndicatorIssue] = []
+    points = calculate_supertrend(
+        [10.0],
+        [1.0],
+        [6.0],
+        period=1,
+        multiplier=2.0,
+        issue_sink=issues,
+    )
+    assert points[0].value is None
+    assert points[0].direction is None
+    assert issues
+    assert issues[0].indicator == "supertrend"
+    assert "must be positive" in issues[0].reason
+
+    start = date(2025, 1, 3)
+    dates = [start + timedelta(days=7 * index) for index in range(10)]
+    weekly_issues: list[IndicatorIssue] = []
+    series = compute_indicator_series(
+        dates,
+        [6.0] * 10,
+        [1000.0] * 10,
+        dates,
+        [100.0] * 10,
+        highs=[10.0] * 10,
+        lows=[1.0] * 10,
+        is_benchmark=False,
+        issue_sink=weekly_issues,
+    )
+    assert series.row(9).supertrend is None
+    assert series.row(9).supertrend_direction is None
+    assert len(weekly_issues) == 1
+    assert weekly_issues[0].date == dates[9]
+    warnings = format_indicator_warnings(weekly_issues, timeframe="weekly")
+    assert warnings == (
+        "weekly supertrend set to null on 1 date(s) (2025-03-07): "
+        "calculated value must be positive (received -21.5); "
+        "supertrendDirection cleared where present.",
+    )
+
+
+def test_invalid_calculated_ema_is_nullified_and_reported() -> None:
+    issues: list[IndicatorIssue] = []
+    ema = calculate_ema(
+        [2.0, 0.0, -1.0],
+        1,
+        issue_sink=issues,
+        indicator="ema50",
+        require_positive=True,
+    )
+    assert ema == [2.0, None, None]
+    assert [issue.indicator for issue in issues] == ["ema50", "ema50"]
+    assert all("must be positive" in issue.reason for issue in issues)
+
+
+def test_stock_with_null_weekly_supertrend_cannot_qualify_breakout_entry() -> None:
+    closes = [90.0] * 26
+    highs = [95.0] * 26
+    closes[5] = 100.0
+    highs[5] = 100.0
+    closes[12] = 103.0
+    closes[13] = 105.0
+    series = IndicatorSeries(
+        tuple(
+            _make_series(
+                26,
+                closes=closes,
+                highs=highs,
+                emas=[80.0] * 26,
+                supertrends=[None] * 26,
+            )
+        )
+    )
+    analysis = analyze_breakouts(series, date(2025, 7, 4), "stock:1")
+    assert analysis.breakouts == ()
+    broken = [peak for peak in analysis.peaks if peak.status == "BROKEN"]
+    assert broken == []
+    assert any(peak.status == "UNBROKEN" for peak in analysis.peaks)
+
 
 def test_override_loader_validates_schema_and_duplicate_keys(tmp_path: Path) -> None:
     empty_path = Path(__file__).resolve().parents[1] / "config" / "corporate-action-overrides.json"

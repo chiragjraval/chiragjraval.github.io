@@ -4,6 +4,14 @@ function isFiniteNumber(value) {
   return typeof value === 'number' && Number.isFinite(value);
 }
 
+function isPositiveFiniteNumber(value) {
+  return isFiniteNumber(value) && value > 0;
+}
+
+function positiveFiniteOrNull(value) {
+  return isPositiveFiniteNumber(value) ? value : null;
+}
+
 export function getRowClose(row) {
   if (!row) {
     return null;
@@ -38,28 +46,37 @@ export function hasCompleteOhlc(rows) {
   return list.length > 0 && list.every((row) => getRowOhlc(row) !== null);
 }
 
-export function buildCandleWidths(rows, xPositions, style) {
+function volumeValue(row) {
+  return isFiniteNumber(row?.volume) && row.volume > 0 ? row.volume : 0;
+}
+
+export function buildCandleWidths(rows, xPositions, style, referenceRows = rows) {
   const list = Array.isArray(rows) ? rows : [];
   if (list.length === 0) {
     return [];
   }
+  const simpleBaseline = computeBarWidth(xPositions, { min: 1.2, max: 12, ratio: 0.62 });
   if (style !== 'volumeCandles') {
-    const width = computeBarWidth(xPositions, { min: 1.2, max: 12, ratio: 0.62 });
-    return list.map(() => width);
+    return list.map(() => simpleBaseline);
   }
 
-  const maxBody = computeBarWidth(xPositions, { min: 1.5, max: 14, ratio: 0.72 });
-  const minBody = Math.max(1, Math.min(maxBody, maxBody * 0.22));
-  const volumes = list.map((row) => (
-    isFiniteNumber(row?.volume) && row.volume > 0 ? row.volume : 0
-  ));
-  const maxVolume = Math.max(...volumes, 0);
+  // Volume is normalized against the full active-timeframe series so zooming
+  // or panning a visible window does not re-rank the candles. Widths are
+  // bounded relative to the active timeframe spacing and never thinner than
+  // the simple-candle baseline.
+  const maxBody = Math.max(
+    simpleBaseline,
+    computeBarWidth(xPositions, { min: 2, max: 16, ratio: 0.9 }),
+  );
+  const referenceList = Array.isArray(referenceRows) ? referenceRows : list;
+  const maxVolume = Math.max(...referenceList.map(volumeValue), 0);
   if (maxVolume <= 0) {
-    return list.map(() => minBody);
+    return list.map(() => simpleBaseline);
   }
-  return volumes.map((volume) => (
-    minBody + ((maxBody - minBody) * (volume / maxVolume))
-  ));
+  return list.map((row) => {
+    const ratio = volumeValue(row) / maxVolume;
+    return simpleBaseline + ((maxBody - simpleBaseline) * ratio);
+  });
 }
 
 export function normalizeSupertrendDirection(value) {
@@ -75,7 +92,7 @@ export function buildSupertrendSegments(rows) {
   let current = null;
   for (const row of rows || []) {
     const direction = normalizeSupertrendDirection(row?.supertrendDirection);
-    const value = isFiniteNumber(row?.supertrend) ? row.supertrend : null;
+    const value = positiveFiniteOrNull(row?.supertrend);
     if (!direction || value == null) {
       current = null;
       continue;
@@ -90,5 +107,31 @@ export function buildSupertrendSegments(rows) {
 }
 
 export function hasIndicatorValues(rows, key) {
-  return (rows || []).some((row) => isFiniteNumber(row?.[key]));
+  return (rows || []).some((row) => isPositiveFiniteNumber(row?.[key]));
+}
+
+export function collectPriceDomainValues(rows, indicatorVisibility = {}) {
+  const values = [];
+  const visibility = indicatorVisibility || {};
+  for (const row of rows || []) {
+    const ohlc = getRowOhlc(row);
+    if (ohlc) {
+      values.push(ohlc.high, ohlc.low, ohlc.open, ohlc.close);
+    } else {
+      const close = getRowClose(row);
+      if (close != null) {
+        values.push(close);
+      }
+    }
+    for (const key of ['supertrend', 'ema50High', 'ema50', 'ema50Low']) {
+      if (visibility[key] === false) {
+        continue;
+      }
+      const value = positiveFiniteOrNull(row?.[key]);
+      if (value != null) {
+        values.push(value);
+      }
+    }
+  }
+  return values;
 }

@@ -31,8 +31,8 @@ import {
 import {
   buildCandleWidths,
   buildSupertrendSegments,
+  collectPriceDomainValues,
   getRowClose,
-  getRowOhlc,
   hasCompleteOhlc,
   hasIndicatorValues,
 } from '../../utils/stockChartData.js';
@@ -196,30 +196,9 @@ export default function StockPriceVolumeMomentumChart({
         const visibleDates = activeDates.filter(isInDomain);
         const tickDates = visibleDates.length > 0 ? visibleDates : activeDates;
 
-        const priceValues = [];
+        const priceValues = collectPriceDomainValues(scaleRows, visibility);
         const volumeValues = [];
         for (const row of scaleRows) {
-          const ohlc = getRowOhlc(row);
-          if (ohlc) {
-            priceValues.push(ohlc.high, ohlc.low, ohlc.open, ohlc.close);
-          } else {
-            const close = getRowClose(row);
-            if (close != null) {
-              priceValues.push(close);
-            }
-          }
-          if (visibility.supertrend && Number.isFinite(row.supertrend)) {
-            priceValues.push(row.supertrend);
-          }
-          if (visibility.ema50High && Number.isFinite(row.ema50High)) {
-            priceValues.push(row.ema50High);
-          }
-          if (visibility.ema50Close && Number.isFinite(row.ema50)) {
-            priceValues.push(row.ema50);
-          }
-          if (visibility.ema50Low && Number.isFinite(row.ema50Low)) {
-            priceValues.push(row.ema50Low);
-          }
           if (Number.isFinite(row.volume)) {
             volumeValues.push(row.volume);
           }
@@ -272,9 +251,16 @@ export default function StockPriceVolumeMomentumChart({
           scaleXPositions,
           { min: 0.6, max: 6, ratio: 0.7 },
         );
+        const activeXPositions = activeRows.map((row) => frame.xForDate(row.date));
+        const allCandleWidths = resolvedStyle === 'closeLine'
+          ? []
+          : buildCandleWidths(activeRows, activeXPositions, resolvedStyle);
+        const visibleCandleWidths = activeRows
+          .map((row, index) => (isInDomain(row.date) ? allCandleWidths[index] : null))
+          .filter((width) => width != null);
         const candleWidths = resolvedStyle === 'closeLine'
           ? []
-          : buildCandleWidths(scaleRows, scaleXPositions, resolvedStyle);
+          : (visibleRows.length > 0 ? visibleCandleWidths : allCandleWidths);
         const tickFormatter = effectiveDuration === 'daily'
           ? formatShortDate
           : formatMonthYear;
@@ -376,7 +362,7 @@ export default function StockPriceVolumeMomentumChart({
                   key={`supertrend-${segment.direction}-${segment.data[0]?.date || index}`}
                   data={segment.data}
                   x={(row) => frame.xForDate(row.date)}
-                  y={(row) => (row.supertrend == null ? null : yPrice(row.supertrend))}
+                  y={(row) => (Number.isFinite(row.supertrend) && row.supertrend > 0 ? yPrice(row.supertrend) : null)}
                   stroke={segment.direction === 'UP'
                     ? COLORS.supertrendUp
                     : COLORS.supertrendDown}
@@ -388,7 +374,7 @@ export default function StockPriceVolumeMomentumChart({
                 <LineSeries
                   data={activeRows}
                   x={(row) => frame.xForDate(row.date)}
-                  y={(row) => (row.ema50High == null ? null : yPrice(row.ema50High))}
+                  y={(row) => (Number.isFinite(row.ema50High) && row.ema50High > 0 ? yPrice(row.ema50High) : null)}
                   stroke={COLORS.ema50High}
                   strokeWidth={1.2}
                   strokeDasharray="4 3"
@@ -399,7 +385,7 @@ export default function StockPriceVolumeMomentumChart({
                 <LineSeries
                   data={activeRows}
                   x={(row) => frame.xForDate(row.date)}
-                  y={(row) => (row.ema50 == null ? null : yPrice(row.ema50))}
+                  y={(row) => (Number.isFinite(row.ema50) && row.ema50 > 0 ? yPrice(row.ema50) : null)}
                   stroke={COLORS.ema50Close}
                   strokeWidth={1.2}
                   strokeDasharray="4 3"
@@ -410,7 +396,7 @@ export default function StockPriceVolumeMomentumChart({
                 <LineSeries
                   data={activeRows}
                   x={(row) => frame.xForDate(row.date)}
-                  y={(row) => (row.ema50Low == null ? null : yPrice(row.ema50Low))}
+                  y={(row) => (Number.isFinite(row.ema50Low) && row.ema50Low > 0 ? yPrice(row.ema50Low) : null)}
                   stroke={COLORS.ema50Low}
                   strokeWidth={1.2}
                   strokeDasharray="4 3"
@@ -504,7 +490,7 @@ export default function StockPriceVolumeMomentumChart({
               <BarSeries
                 data={activeRows}
                 x={(row) => frame.xForDate(row.date)}
-                y={(row) => (row.volume == null ? null : yVolume(row.volume))}
+                y={(row) => (Number.isFinite(row.volume) ? yVolume(row.volume) : null)}
                 value={(row) => row.volume}
                 baselineY={volumePane.bottom}
                 width={barWidth}
@@ -515,7 +501,7 @@ export default function StockPriceVolumeMomentumChart({
                 <LineSeries
                   data={weekly}
                   x={(row) => frame.xForDate(row.date)}
-                  y={(row) => (row.volumeEma50 == null ? null : yVolume(row.volumeEma50))}
+                  y={(row) => (Number.isFinite(row.volumeEma50) ? yVolume(row.volumeEma50) : null)}
                   stroke={COLORS.volumeEma}
                   strokeWidth={1.15}
                   opacity={0.9}
@@ -525,18 +511,18 @@ export default function StockPriceVolumeMomentumChart({
               <AreaSeries
                 data={weekly}
                 x={(row) => frame.xForDate(row.date)}
-                y={(row) => (row.momentumScore == null ? null : yMomentum(row.momentumScore))}
+                y={(row) => (Number.isFinite(row.momentumScore) ? yMomentum(row.momentumScore) : null)}
                 baselineY={momentumPane.bottom}
                 fill={COLORS.momentumFill}
               />
               <LineSeries
                 data={weekly}
                 x={(row) => frame.xForDate(row.date)}
-                y={(row) => (row.momentumScore == null ? null : yMomentum(row.momentumScore))}
+                y={(row) => (Number.isFinite(row.momentumScore) ? yMomentum(row.momentumScore) : null)}
                 stroke={COLORS.momentum}
                 strokeWidth={1.5}
               />
-              {activeRow && Number.isFinite(activeX) && activeRow.momentumScore != null && (
+              {activeRow && Number.isFinite(activeX) && Number.isFinite(activeRow.momentumScore) && (
                 <PointMarker
                   x={activeX}
                   y={yMomentum(activeRow.momentumScore)}

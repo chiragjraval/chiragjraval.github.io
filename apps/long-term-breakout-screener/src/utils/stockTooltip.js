@@ -11,8 +11,12 @@ function finiteNumber(value) {
   return typeof value === 'number' && Number.isFinite(value) ? value : null;
 }
 
+function positiveFiniteNumber(value) {
+  return finiteNumber(value) != null && value > 0 ? value : null;
+}
+
 export function formatSupertrendValue(indicator) {
-  const value = finiteNumber(indicator?.value);
+  const value = positiveFiniteNumber(indicator?.value);
   if (value == null) {
     return formatPrice(null);
   }
@@ -45,7 +49,7 @@ export function buildStockTooltipModel({
   const visibility = indicatorVisibility || {};
   const isVisible = (key) => visibility[key] !== false;
 
-  const supertrendValue = finiteNumber(activeRow?.supertrend);
+  const supertrendValue = positiveFiniteNumber(activeRow?.supertrend);
   const indicators = [
     {
       key: 'supertrend',
@@ -60,19 +64,19 @@ export function buildStockTooltipModel({
       key: 'ema50High',
       label: 'EMA 50 high',
       visible: isVisible('ema50High'),
-      value: finiteNumber(activeRow?.ema50High),
+      value: positiveFiniteNumber(activeRow?.ema50High),
     },
     {
       key: 'ema50Close',
       label: 'EMA 50 close',
       visible: isVisible('ema50Close'),
-      value: finiteNumber(activeRow?.ema50),
+      value: positiveFiniteNumber(activeRow?.ema50),
     },
     {
       key: 'ema50Low',
       label: 'EMA 50 low',
       visible: isVisible('ema50Low'),
-      value: finiteNumber(activeRow?.ema50Low),
+      value: positiveFiniteNumber(activeRow?.ema50Low),
     },
   ];
 

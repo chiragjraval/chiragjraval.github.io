@@ -172,6 +172,26 @@ test('stock tooltip model reports missing and non-finite indicators as null valu
     [null, null, null, null],
   );
   assert.equal(dailyNonFinite.indicators[0].direction, null);
+
+  const nonPositive = buildStockTooltipModel({
+    activeDate: '2025-10-03',
+    weekly: [{
+      date: '2025-10-03',
+      price: 100,
+      supertrend: 0,
+      supertrendDirection: 'UP',
+      ema50High: -1,
+      ema50: 0,
+      ema50Low: Infinity,
+    }],
+    weeklyDates: ['2025-10-03'],
+  });
+  assert.deepEqual(
+    nonPositive.indicators.map((indicator) => indicator.value),
+    [null, null, null, null],
+  );
+  assert.equal(nonPositive.indicators[0].direction, null);
+  assert.equal(formatSupertrendValue({ value: -5, direction: 'UP' }), formatPrice(null));
 });
 
 test('stock tooltip model uses daily rows while retaining nearest weekly metrics and falls back to weekly', () => {
