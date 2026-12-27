@@ -1,4 +1,4 @@
-import { siteConfig } from "../config/site.js";
+﻿import { siteConfig } from "../config/site.js";
 
 const shellStyles = `
   :host {
@@ -30,7 +30,7 @@ const shellStyles = `
     gap: 0.75rem;
     grid-column: 1 / -1;
     min-height: var(--shell-topbar-height);
-    padding: 0 0.85rem;
+    padding: 0.5rem 0.85rem;
     position: sticky;
     top: 0;
     z-index: 12;
@@ -72,7 +72,28 @@ const shellStyles = `
     color: var(--fdl-color-text, #17324d);
     font-size: 0.9rem;
     font-weight: 700;
+    min-width: 0;
+    overflow: hidden;
     text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .topbar-brand:hover {
+    color: var(--fdl-color-brand-strong, #0b3c70);
+  }
+
+  .topbar-right {
+    align-items: center;
+    display: flex;
+    flex: 0 1 auto;
+    gap: 0.75rem;
+    margin-left: auto;
+    min-width: 0;
+  }
+
+  .topbar-right[hidden] {
+    display: none !important;
   }
 
   .sidebar {
@@ -162,6 +183,22 @@ const shellStyles = `
       display: block;
     }
 
+    .topbar {
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.75rem;
+    }
+
+    .topbar-brand {
+      flex: 1 1 10rem;
+      white-space: normal;
+    }
+
+    .topbar-right {
+      flex-basis: 100%;
+      margin-left: 0;
+    }
+
     .sidebar {
       height: calc(100dvh - var(--shell-topbar-height));
       left: 0;
@@ -237,6 +274,10 @@ function writeSidebarCollapsed(collapsed) {
 }
 
 class FdlSiteShell extends HTMLElement {
+  static get observedAttributes() {
+    return ["page-title"];
+  }
+
   constructor() {
     super();
     this.attachShadow({ mode: "open" });
@@ -278,8 +319,23 @@ class FdlSiteShell extends HTMLElement {
     const topbarBrand = document.createElement("a");
     topbarBrand.className = "topbar-brand";
     topbarBrand.href = "/";
-    topbarBrand.textContent = siteConfig.name;
-    topbar.append(menuButton, topbarBrand);
+    topbarBrand.textContent = this.getTopbarTitle();
+
+    const topbarRight = document.createElement("div");
+    topbarRight.className = "topbar-right";
+    topbarRight.hidden = true;
+    const topbarRightSlot = document.createElement("slot");
+    topbarRightSlot.name = "topbar-right";
+    topbarRightSlot.addEventListener("slotchange", () => {
+      const hasContent = topbarRightSlot.assignedNodes({ flatten: true }).some((node) => {
+        if (node.nodeType === Node.ELEMENT_NODE) return true;
+        return node.nodeType === Node.TEXT_NODE && node.textContent.trim().length > 0;
+      });
+      topbarRight.hidden = !hasContent;
+    });
+    topbarRight.append(topbarRightSlot);
+
+    topbar.append(menuButton, topbarBrand, topbarRight);
 
     const sidebar = document.createElement("aside");
     sidebar.className = "sidebar";
@@ -346,8 +402,20 @@ class FdlSiteShell extends HTMLElement {
     this.menuButton = menuButton;
     this.sidebar = sidebar;
     this.backdrop = backdrop;
+    this.topbarBrand = topbarBrand;
     this.setSidebarCollapsed(readSidebarCollapsed(), { persist: false });
     this.handleViewportChange();
+  }
+
+  attributeChangedCallback(name) {
+    if (name === "page-title" && this.topbarBrand) {
+      this.topbarBrand.textContent = this.getTopbarTitle();
+    }
+  }
+
+  getTopbarTitle() {
+    const pageTitle = (this.getAttribute("page-title") || "").trim();
+    return pageTitle ? `${siteConfig.name} - ${pageTitle}` : siteConfig.name;
   }
 
   isMobileView() {
