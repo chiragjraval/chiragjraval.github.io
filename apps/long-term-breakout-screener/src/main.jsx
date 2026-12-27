@@ -9,7 +9,11 @@ import './App.css';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <fdl-site-shell active-path="/financial-data-lab/long-term-breakout-screener/">
+    <fdl-site-shell
+      active-path="/financial-data-lab/long-term-breakout-screener/"
+      page-title="Long-Term Breakout Screener"
+    >
+      <div id="ltb-topbar-meta" slot="topbar-right" className="ltb-topbar-meta-host"></div>
       <App />
     </fdl-site-shell>
   </React.StrictMode>,
