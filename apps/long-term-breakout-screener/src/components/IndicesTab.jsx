@@ -11,6 +11,7 @@ export default function IndicesTab({
   summary,
   dataClient,
   priceScaleMode = 'log',
+  onPriceScaleChange,
   sharedFilters,
 }) {
   const idPrefix = useId().replace(/[^a-zA-Z0-9_-]/g, '');
@@ -65,6 +66,7 @@ export default function IndicesTab({
               dataClient={dataClient}
               summaryIndex={selectedRow}
               priceScaleMode={priceScaleMode}
+                  onPriceScaleChange={onPriceScaleChange}
               sharedFilters={sharedFilters}
             />
           ) : (

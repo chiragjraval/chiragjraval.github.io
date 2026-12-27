@@ -263,23 +263,20 @@ export default function IndexDetailPanel({
       <div className="ltb-detail-head">
         <div className="ltb-detail-heading">
           <p className="ltb-detail-title">
-            {name}
+            {screenerLink ? (
+              <a
+                className="ltb-company-link ltb-company-name-link"
+                href={screenerLink}
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                {name}
+              </a>
+            ) : (
+              <span>{name}</span>
+            )}
             {indexId && <span className="ltb-muted"> · {indexId}</span>}
           </p>
-          <p className="ltb-detail-description">
-            Index price and momentum history with peak breakout markers and EMA 50W trail exits.
-            Fundamentals and volume are not shown for indices.
-          </p>
-          {screenerLink && (
-            <a
-              className="ltb-company-link"
-              href={screenerLink}
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              View on Screener.in
-            </a>
-          )}
         </div>
         <div className="ltb-detail-stats">
           <span className="ltb-chip">

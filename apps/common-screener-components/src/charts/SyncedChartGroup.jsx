@@ -40,12 +40,18 @@ export default function SyncedChartGroup({
   zoomable = false,
   rangePresets = CHART_RANGE_PRESETS,
   defaultRangeYears = DEFAULT_CHART_RANGE_YEARS,
+  showRangeControls = true,
+  compactRangeControls = false,
+  rangeStartIndex: controlledRangeStartIndex,
+  rangeEndIndex: controlledRangeEndIndex,
+  onRangeChange,
   className = '',
   children,
 }) {
   const normalizedDates = useMemo(() => sortUniqueDates(dates), [dates]);
   const rangeId = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const lastIndex = Math.max(0, normalizedDates.length - 1);
+  const isRangeControlled = Number.isFinite(controlledRangeStartIndex) && Number.isFinite(controlledRangeEndIndex);
   const [range, setRange] = useState(() => {
     const initial = resolveDefaultChartRange(normalizedDates, defaultRangeYears);
     return {
@@ -94,9 +100,12 @@ export default function SyncedChartGroup({
     });
   }, [normalizedDates, defaultRangeYears]);
 
+  const effectiveRange = isRangeControlled
+    ? { startIndex: controlledRangeStartIndex, endIndex: controlledRangeEndIndex }
+    : range;
   const resolvedRange = useMemo(
-    () => resolveVisibleDateRange(normalizedDates, range.startIndex, range.endIndex),
-    [normalizedDates, range.startIndex, range.endIndex],
+    () => resolveVisibleDateRange(normalizedDates, effectiveRange.startIndex, effectiveRange.endIndex),
+    [normalizedDates, effectiveRange.startIndex, effectiveRange.endIndex],
   );
   const domain = resolvedRange.domain;
 
@@ -128,13 +137,18 @@ export default function SyncedChartGroup({
 
   const updateVisibleRange = useCallback((startIndex, endIndex) => {
     const resolved = resolveVisibleDateRange(normalizedDates, startIndex, endIndex);
-    setRange((current) => (
-      current.startIndex === resolved.startIndex && current.endIndex === resolved.endIndex
-        ? current
-        : { startIndex: resolved.startIndex, endIndex: resolved.endIndex }
-    ));
+    if (!isRangeControlled) {
+      setRange((current) => (
+        current.startIndex === resolved.startIndex && current.endIndex === resolved.endIndex
+          ? current
+          : { startIndex: resolved.startIndex, endIndex: resolved.endIndex }
+      ));
+    }
+    if (onRangeChange) {
+      onRangeChange({ startIndex: resolved.startIndex, endIndex: resolved.endIndex });
+    }
     clearActiveDate();
-  }, [normalizedDates, clearActiveDate]);
+  }, [normalizedDates, clearActiveDate, isRangeControlled, onRangeChange]);
 
   const canZoom = zoomable && normalizedDates.length > 2;
   const activePreset = deriveRangePreset(
@@ -255,7 +269,7 @@ export default function SyncedChartGroup({
         ref={containerRef}
         className={`fdl-synced-chart-group ${className}`.trim()}
       >
-        {canZoom && (
+        {canZoom && showRangeControls && (
           <div className="fdl-chart-range" role="group" aria-label="Chart date range zoom">
             <div className="fdl-chart-range-head">
               <div className="fdl-chart-range-summary">

@@ -15,6 +15,7 @@ export default function ThisWeekTab({
   breakouts = [],
   dataClient,
   priceScaleMode = 'log',
+  onPriceScaleChange,
   sharedFilters,
 }) {
   const idPrefix = useId().replace(/[^a-zA-Z0-9_-]/g, '');
@@ -201,6 +202,7 @@ export default function ThisWeekTab({
               summaryStock={selectedRow.stock}
               thisWeekEvents={selectedRow.allEvents}
               priceScaleMode={priceScaleMode}
+                    onPriceScaleChange={onPriceScaleChange}
               sharedFilters={sharedFilters}
             />
           ) : (

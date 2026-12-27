@@ -1963,3 +1963,133 @@
 .ltb-page-bottom .ltb-data-help {
   width: 100%;
 }
+/* Phase 4: chart controls + detail header */
+.ltb-chart-controls-row {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 0;
+  margin-bottom: 0.75rem;
+}
+
+.ltb-chart-controls-row .ltb-chart-control-group {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0 0.9rem;
+  min-width: 0;
+}
+
+.ltb-chart-controls-row .ltb-chart-control-group:first-child {
+  padding-left: 0;
+}
+
+.ltb-chart-controls-row .ltb-chart-control-group + .ltb-chart-control-group {
+  border-left: 1px solid var(--fdl-color-border);
+}
+
+.ltb-chart-control-label {
+  color: var(--fdl-color-muted);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.ltb-icon-segment-text-only {
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.ltb-range-control {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ltb-range-slider-wrap {
+  min-width: 120px;
+  max-width: 180px;
+  flex: 1 1 120px;
+}
+
+.ltb-range-slider {
+  width: 100%;
+  accent-color: var(--fdl-color-brand);
+}
+
+.ltb-company-name-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(20, 93, 160, 0.35);
+}
+
+.ltb-company-name-link:hover {
+  color: var(--fdl-color-brand);
+}
+
+.ltb-info-tooltip-wrap {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0.4rem;
+  position: relative;
+}
+
+.ltb-info-icon {
+  align-items: center;
+  background: #eef4fa;
+  border: 1px solid var(--fdl-color-border);
+  border-radius: 999px;
+  color: var(--fdl-color-brand-strong);
+  cursor: help;
+  display: inline-flex;
+  font-size: 0.65rem;
+  font-weight: 700;
+  height: 1.1rem;
+  justify-content: center;
+  line-height: 1;
+  padding: 0;
+  width: 1.1rem;
+}
+
+.ltb-info-tooltip {
+  background: #17324d;
+  border-radius: 0.4rem;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.18);
+  color: #fff;
+  display: none;
+  font-size: 0.72rem;
+  font-weight: 400;
+  left: 0;
+  line-height: 1.45;
+  max-width: min(28rem, 70vw);
+  padding: 0.5rem 0.65rem;
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  white-space: normal;
+  width: max-content;
+  z-index: 20;
+}
+
+.ltb-info-tooltip-wrap:hover .ltb-info-tooltip,
+.ltb-info-tooltip-wrap:focus-within .ltb-info-tooltip {
+  display: block;
+}
+
+.ltb-data-quality-bottom {
+  margin-top: 1rem;
+}
+
+@media (max-width: 1100px) {
+  .ltb-chart-controls-row .ltb-chart-control-group + .ltb-chart-control-group {
+    border-left: 0;
+  }
+  .ltb-chart-controls-row .ltb-chart-control-group {
+    padding-left: 0;
+    padding-right: 1rem;
+  }
+}

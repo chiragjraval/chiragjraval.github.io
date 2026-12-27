@@ -266,6 +266,7 @@ export default function App() {
               breakouts={state.breakouts.breakouts}
               dataClient={dataClient}
               priceScaleMode={priceScaleMode}
+              onPriceScaleChange={handlePriceScaleChange}
               sharedFilters={sharedFilters}
             />
           )}
@@ -275,6 +276,7 @@ export default function App() {
               summary={state.summary}
               dataClient={dataClient}
               priceScaleMode={priceScaleMode}
+              onPriceScaleChange={handlePriceScaleChange}
               sharedFilters={sharedFilters}
             />
           )}
@@ -283,6 +285,7 @@ export default function App() {
               summary={state.summary}
               dataClient={dataClient}
               priceScaleMode={priceScaleMode}
+              onPriceScaleChange={handlePriceScaleChange}
               sharedFilters={sharedFilters}
             />
           )}
@@ -291,6 +294,7 @@ export default function App() {
               summary={state.summary}
               dataClient={dataClient}
               priceScaleMode={priceScaleMode}
+              onPriceScaleChange={handlePriceScaleChange}
               sharedFilters={sharedFilters}
             />
           )}

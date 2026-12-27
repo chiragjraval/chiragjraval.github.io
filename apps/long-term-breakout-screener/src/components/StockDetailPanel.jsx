@@ -35,7 +35,7 @@ import {
 import StockPriceVolumeMomentumChart from './charts/StockPriceVolumeMomentumChart.jsx';
 import FundamentalsChart from './charts/FundamentalsChart.jsx';
 import StockMomentumChart from './charts/StockMomentumChart.jsx';
-import StockChartControls from './StockChartControls.jsx';
+import StockChartControls, { getDefaultChartRange } from './StockChartControls.jsx';
 
 function LegendLine({ color, label, dashed = false }) {
   return (
@@ -342,11 +342,13 @@ export default function StockDetailPanel({
   summaryStock,
   thisWeekEvents,
   priceScaleMode = 'log',
+  onPriceScaleChange,
   sharedFilters,
 }) {
   const chartData = useMemo(() => buildChartData(detail, daily), [detail, daily]);
   const chartId = `ltb-stock-chart-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const [preferences, setPreferences] = useState(() => readChartPreferences());
+  const [chartRange, setChartRange] = useState({ startIndex: 0, endIndex: 0 });
   const visibleBreakouts = useMemo(
     () => (sharedFilters
       ? filterBreakouts(chartData.breakouts, sharedFilters)
@@ -380,6 +382,12 @@ export default function StockDetailPanel({
   const chartDates = effectiveDuration === 'daily'
     ? chartData.dailyDates
     : chartData.weeklyDates;
+
+  useEffect(() => {
+    const next = getDefaultChartRange(chartDates);
+    setChartRange({ startIndex: next.startIndex, endIndex: next.endIndex });
+  }, [chartDates.join('|')]);
+
   const supportsOhlc = hasCompleteOhlc(activeRows);
   const effectiveChartStyle = preferences.chartStyle !== 'closeLine' && supportsOhlc
     ? preferences.chartStyle
@@ -412,13 +420,32 @@ export default function StockDetailPanel({
   }
 
   function toggleIndicator(key) {
-    savePreferences((current) => ({
-      ...current,
-      indicatorVisibility: {
-        ...current.indicatorVisibility,
-        [key]: !current.indicatorVisibility[key],
-      },
-    }));
+    savePreferences((current) => {
+      if (key === 'ema50Hlc') {
+        const currentValue = Boolean(
+          current.indicatorVisibility.ema50High
+          || current.indicatorVisibility.ema50Close
+          || current.indicatorVisibility.ema50Low,
+        );
+        const next = !currentValue;
+        return {
+          ...current,
+          indicatorVisibility: {
+            ...current.indicatorVisibility,
+            ema50High: next,
+            ema50Close: next,
+            ema50Low: next,
+          },
+        };
+      }
+      return {
+        ...current,
+        indicatorVisibility: {
+          ...current.indicatorVisibility,
+          [key]: !current.indicatorVisibility[key],
+        },
+      };
+    });
   }
 
   return (
@@ -426,20 +453,33 @@ export default function StockDetailPanel({
       <div className="ltb-detail-head">
         <div className="ltb-detail-heading">
           <p className="ltb-detail-title">
-            {companyName}
+            {screenerLink ? (
+              <a
+                className="ltb-company-link ltb-company-name-link"
+                href={screenerLink}
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                {companyName}
+              </a>
+            ) : (
+              <span>{companyName}</span>
+            )}
             {companyCode && <span className="ltb-muted"> · {companyCode}</span>}
+            {entity.description && (
+              <span className="ltb-info-tooltip-wrap">
+                <button
+                  type="button"
+                  className="ltb-info-icon"
+                  aria-label={`About ${companyName}`}
+                  title={entity.description}
+                >
+                  i
+                </button>
+                <span className="ltb-info-tooltip" role="tooltip">{entity.description}</span>
+              </span>
+            )}
           </p>
-          {entity.description && <p className="ltb-detail-description">{entity.description}</p>}
-          {screenerLink && (
-            <a
-              className="ltb-company-link"
-              href={screenerLink}
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              View on Screener.in
-            </a>
-          )}
         </div>
         <div className="ltb-detail-stats">
           <span className="ltb-chip">
@@ -461,47 +501,7 @@ export default function StockDetailPanel({
         </div>
       </div>
 
-      {dataQualityWarnings.length > 0 && (
-        <div className="ltb-data-note ltb-data-warning-note" role="note">
-          <strong>Price data quality notes:</strong>
-          <ul>
-            {dataQualityWarnings.map((warning, index) => (
-              <li key={`${index}-${warning}`}>{warning}</li>
-            ))}
-          </ul>
-        </div>
-      )}
 
-      {Array.isArray(visibleThisWeekEvents) && visibleThisWeekEvents.length > 0 && (
-        <div className="ltb-week-events">
-          <p className="ltb-subheading">Breakouts this week</p>
-          <div className="ltb-week-event-list">
-            {visibleThisWeekEvents.map((event, index) => (
-              <div key={event.eventId || index} className="ltb-week-event">
-                <StatusBadge
-                  label={event.isLongTerm ? 'Long-term' : 'Short-term'}
-                  tone={event.isLongTerm ? 'brand' : 'neutral'}
-                />
-                {event.isAth && (
-                  <StatusBadge label="ATH" tone="info" title="All-time-high breakout" />
-                )}
-                <span>
-                  Peak {formatDate(event.peakDate)} @ {formatPrice(event.peakPrice)} · broke{' '}
-                  {formatDate(event.breakoutDate)} @ {formatPrice(event.entryPrice)} ·{' '}
-                  {formatWeeks(event.weeksToBreak)}
-                  {Number.isFinite(event.holdWeeks) && ` · Hold ${formatWeeks(event.holdWeeks)}`}
-                </span>
-                <StatusBadge status={event.status} />
-                {Number.isFinite(event.returnPct) && (
-                  <span className={event.returnPct < 0 ? 'ltb-negative' : 'ltb-positive'}>
-                    {formatSignedPercent(event.returnPct)}
-                  </span>
-                )}
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
 
       <div className="ltb-charts-card">
         <StockChartControls
@@ -515,11 +515,21 @@ export default function StockDetailPanel({
           onDurationChange={selectDuration}
           onStyleChange={selectChartStyle}
           onToggleIndicator={toggleIndicator}
+          priceScaleMode={priceScaleMode}
+          onPriceScaleChange={onPriceScaleChange}
+          dates={chartDates}
+          rangeStartIndex={chartRange.startIndex}
+          rangeEndIndex={chartRange.endIndex}
+          onRangeChange={setChartRange}
         />
 
         <SyncedChartGroup
           dates={chartDates}
           zoomable
+          showRangeControls={false}
+          rangeStartIndex={chartRange.startIndex}
+          rangeEndIndex={chartRange.endIndex}
+          onRangeChange={setChartRange}
           renderTooltip={({ activeDate, anchorX, containerWidth }) => {
             const common = {
               activeDate,
@@ -616,6 +626,17 @@ export default function StockDetailPanel({
           emptyMessage="No past breakouts in this dataset."
         />
       </div>
+
+      {dataQualityWarnings.length > 0 && (
+        <div className="ltb-data-note ltb-data-warning-note ltb-data-quality-bottom" role="note">
+          <strong>Price data quality notes:</strong>
+          <ul>
+            {dataQualityWarnings.map((warning, index) => (
+              <li key={`${index}-${warning}`}>{warning}</li>
+            ))}
+          </ul>
+        </div>
+      )}
     </div>
   );
 }
@@ -626,6 +647,7 @@ export function StockDetailLoader({
   summaryStock,
   thisWeekEvents,
   priceScaleMode = 'log',
+  onPriceScaleChange,
   sharedFilters,
 }) {
   const summaryDailyFile = summaryStock?.dailyFile || '';
@@ -754,6 +776,7 @@ export function StockDetailLoader({
       summaryStock={summaryStock}
       thisWeekEvents={thisWeekEvents}
       priceScaleMode={priceScaleMode}
+      onPriceScaleChange={onPriceScaleChange}
       sharedFilters={sharedFilters}
     />
   );

@@ -13,6 +13,7 @@ export default function StocksTab({
   summary,
   dataClient,
   priceScaleMode = 'log',
+  onPriceScaleChange,
   sharedFilters,
 }) {
   const idPrefix = useId().replace(/[^a-zA-Z0-9_-]/g, '');
@@ -90,6 +91,7 @@ export default function StocksTab({
               summaryStock={selectedRow}
               thisWeekEvents={selectedRow.thisWeekBreakouts}
               priceScaleMode={priceScaleMode}
+                    onPriceScaleChange={onPriceScaleChange}
               sharedFilters={sharedFilters}
             />
           ) : (
