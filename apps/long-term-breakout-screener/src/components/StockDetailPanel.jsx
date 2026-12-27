@@ -34,6 +34,7 @@ import {
 } from '../utils/formatting.js';
 import StockPriceVolumeMomentumChart from './charts/StockPriceVolumeMomentumChart.jsx';
 import FundamentalsChart from './charts/FundamentalsChart.jsx';
+import StockMomentumChart from './charts/StockMomentumChart.jsx';
 import StockChartControls from './StockChartControls.jsx';
 
 function LegendLine({ color, label, dashed = false }) {
@@ -572,51 +573,66 @@ export default function StockDetailPanel({
           )}
           className="ltb-synced-charts"
         >
-          <div className="ltb-chart-legend" aria-label="Price chart legend">
-            <LegendLine
-              color={COLORS.price}
-              label={effectiveChartStyle === 'closeLine' ? 'Close' : 'OHLC candles'}
-            />
-            {visibility.supertrend && indicatorAvailability.supertrend && (
-              <>
-                <LegendLine color={COLORS.supertrendUp} label="Supertrend up" />
-                <LegendLine color={COLORS.supertrendDown} label="Supertrend down" />
-              </>
-            )}
-            {visibility.ema50High && indicatorAvailability.ema50High && (
-              <LegendLine color={COLORS.ema50High} label="EMA 50 high" dashed />
-            )}
-            {visibility.ema50Close && indicatorAvailability.ema50Close && (
-              <LegendLine color={COLORS.ema50Close} label="EMA 50 close" dashed />
-            )}
-            {visibility.ema50Low && indicatorAvailability.ema50Low && (
-              <LegendLine color={COLORS.ema50Low} label="EMA 50 low" dashed />
-            )}
-            <LegendLine color={COLORS.peak} label="Broken peak to breakout" dashed />
-            <LegendLine color={COLORS.peakUnbroken} label="Unbroken peak" dashed />
-            <LegendMarker color={COLORS.entry} label="Entry" direction="up" />
-            <LegendMarker color={COLORS.exit} label="Exit / latest" direction="down" />
+          <div className="ltb-stock-chart-workspace">
+            <div className="ltb-stock-chart-main">
+              <div className="ltb-chart-legend" aria-label="Price chart legend">
+                <LegendLine
+                  color={COLORS.price}
+                  label={effectiveChartStyle === 'closeLine' ? 'Close' : 'OHLC candles'}
+                />
+                {visibility.supertrend && indicatorAvailability.supertrend && (
+                  <>
+                    <LegendLine color={COLORS.supertrendUp} label="Supertrend up" />
+                    <LegendLine color={COLORS.supertrendDown} label="Supertrend down" />
+                  </>
+                )}
+                {visibility.ema50High && indicatorAvailability.ema50High && (
+                  <LegendLine color={COLORS.ema50High} label="EMA 50 high" dashed />
+                )}
+                {visibility.ema50Close && indicatorAvailability.ema50Close && (
+                  <LegendLine color={COLORS.ema50Close} label="EMA 50 close" dashed />
+                )}
+                {visibility.ema50Low && indicatorAvailability.ema50Low && (
+                  <LegendLine color={COLORS.ema50Low} label="EMA 50 low" dashed />
+                )}
+                <LegendLine color={COLORS.peak} label="Broken peak to breakout" dashed />
+                <LegendLine color={COLORS.peakUnbroken} label="Unbroken peak" dashed />
+                <LegendMarker color={COLORS.entry} label="Entry" direction="up" />
+                <LegendMarker color={COLORS.exit} label="Exit / latest" direction="down" />
+              </div>
+              <StockPriceVolumeMomentumChart
+                id={chartId}
+                detail={detail}
+                weekly={chartData.weekly}
+                daily={chartData.daily}
+                breakouts={visibleBreakouts}
+                priceScaleMode={priceScaleMode}
+                duration={effectiveDuration}
+                chartStyle={preferences.chartStyle}
+                indicatorVisibility={visibility}
+              />
+            </div>
+
+            <div className="ltb-stock-chart-side">
+              <div className="ltb-chart-legend ltb-chart-legend-fundamentals" aria-label="Fundamentals chart legend">
+                <LegendBar color={COLORS.revenue} label="Revenue TTM" />
+                <LegendBar color={COLORS.netProfit} label="Net profit TTM" />
+                <LegendBar color={COLORS.netProfitNegative} label="Net loss TTM" />
+                <LegendLine color={COLORS.salesDurability} label="Sales durability" />
+                <LegendLine color={COLORS.netProfitDurability} label="Net profit durability" />
+                <LegendLine color={COLORS.fundamentalsScore} label="Composite score" dashed />
+              </div>
+              <FundamentalsChart detail={detail} quarterly={chartData.quarterly} />
+              <div className="ltb-chart-legend" aria-label="Momentum score legend">
+                <LegendLine color={COLORS.momentum} label="Momentum score" />
+              </div>
+              <StockMomentumChart
+                detail={detail}
+                weekly={chartData.weekly}
+                duration={effectiveDuration}
+              />
+            </div>
           </div>
-          <StockPriceVolumeMomentumChart
-            id={chartId}
-            detail={detail}
-            weekly={chartData.weekly}
-            daily={chartData.daily}
-            breakouts={visibleBreakouts}
-            priceScaleMode={priceScaleMode}
-            duration={effectiveDuration}
-            chartStyle={preferences.chartStyle}
-            indicatorVisibility={visibility}
-          />
-          <div className="ltb-chart-legend ltb-chart-legend-fundamentals" aria-label="Fundamentals chart legend">
-            <LegendBar color={COLORS.revenue} label="Revenue TTM" />
-            <LegendBar color={COLORS.netProfit} label="Net profit TTM" />
-            <LegendBar color={COLORS.netProfitNegative} label="Net loss TTM" />
-            <LegendLine color={COLORS.salesDurability} label="Sales durability" />
-            <LegendLine color={COLORS.netProfitDurability} label="Net profit durability" />
-            <LegendLine color={COLORS.fundamentalsScore} label="Composite score" dashed />
-          </div>
-          <FundamentalsChart detail={detail} quarterly={chartData.quarterly} />
         </SyncedChartGroup>
       </div>
 

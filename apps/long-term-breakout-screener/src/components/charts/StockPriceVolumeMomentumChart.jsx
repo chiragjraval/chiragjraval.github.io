@@ -179,22 +179,22 @@ export default function StockPriceVolumeMomentumChart({
     ? ` with ${visibleIndicatorLabels.join(', ')}`
     : '';
   const priceScaleLabel = priceScaleMode === 'linear' ? 'linear' : 'logarithmic';
-  const chartAriaLabel = `${entity.companyName || entity.companyCode || 'Stock'} ${effectiveDuration} ${styleLabel(resolvedStyle).toLowerCase()} price, volume and momentum chart${indicatorLabel}, ${priceScaleLabel} price scale`;
+  const chartAriaLabel = `${entity.companyName || entity.companyCode || 'Stock'} ${effectiveDuration} ${styleLabel(resolvedStyle).toLowerCase()} price and volume chart${indicatorLabel}, ${priceScaleLabel} price scale`;
 
   return (
     <ChartFrame
       id={id}
-      height={(width) => (width < 520 ? 480 : 580)}
+      height={(width) => (width < 520 ? 360 : 440)}
       margins={STOCK_CHART_MARGINS}
       ariaLabel={chartAriaLabel}
       resolveXMapping={volumeXResolver}
     >
       {(frame) => {
         const { plot } = frame;
-        const [pricePane, volumePane, momentumPane] = splitPlotHeight(
+        const [pricePane, volumePane] = splitPlotHeight(
           plot,
-          [0.56, 0.22, 0.22],
-          22,
+          [0.8, 0.2],
+          18,
         );
         const domainStart = frame.domain?.[0];
         const domainEnd = frame.domain?.[1];
@@ -256,8 +256,6 @@ export default function StockPriceVolumeMomentumChart({
         const volumeTicks = niceTicks(volumeDomain[0], volumeDomain[1], 2);
         const yVolume = linearScale(volumeDomain, [volumePane.bottom, volumePane.top]);
 
-        const yMomentum = linearScale([0, 100], [momentumPane.bottom, momentumPane.top]);
-
         const scaleXPositions = scaleRows.map((row) => frame.xForDate(row.date));
         const barWidth = computeBarWidth(
           scaleXPositions,
@@ -317,16 +315,6 @@ export default function StockPriceVolumeMomentumChart({
               ticks={volumeTicks}
               formatTick={(value) => formatCompactNumber(value, 1)}
               title="Volume"
-            />
-            <Pane
-              top={momentumPane.top}
-              bottom={momentumPane.bottom}
-              left={plot.left}
-              right={plot.right}
-              yScale={yMomentum}
-              ticks={[0, 50, 100]}
-              formatTick={(value) => formatNumber(value, 0)}
-              title="Momentum score"
               showXAxis
               xTicks={xTicks}
             />
@@ -524,31 +512,6 @@ export default function StockPriceVolumeMomentumChart({
                   stroke={COLORS.volumeEma}
                   strokeWidth={1.15}
                   opacity={0.9}
-                />
-              )}
-
-              <AreaSeries
-                data={weekly}
-                x={(row) => frame.xForDate(row.date)}
-                y={(row) => (Number.isFinite(row.momentumScore) ? yMomentum(row.momentumScore) : null)}
-                baselineY={momentumPane.bottom}
-                fill={COLORS.momentumFill}
-              />
-              <LineSeries
-                data={weekly}
-                x={(row) => frame.xForDate(row.date)}
-                y={(row) => (Number.isFinite(row.momentumScore) ? yMomentum(row.momentumScore) : null)}
-                stroke={COLORS.momentum}
-                strokeWidth={1.5}
-              />
-              {activeRow && Number.isFinite(activeX) && Number.isFinite(activeRow.momentumScore) && (
-                <PointMarker
-                  x={activeX}
-                  y={yMomentum(activeRow.momentumScore)}
-                  size={3.2}
-                  fill={COLORS.momentum}
-                  stroke={COLORS.surface}
-                  strokeWidth={1}
                 />
               )}
             </g>
