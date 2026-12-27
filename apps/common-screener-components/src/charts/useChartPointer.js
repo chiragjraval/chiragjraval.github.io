@@ -16,6 +16,8 @@ export function useChartPointer(options = {}) {
     onLeave,
     clampToPlot = false,
     disabled = false,
+    dateForX,
+    xForDate,
   } = options;
   const activePointerIdRef = useRef(null);
   const pointerTypeRef = useRef('mouse');
@@ -40,9 +42,11 @@ export function useChartPointer(options = {}) {
       dates,
       domain: resolvedDomain,
       clampToPlot: clamp || clampToPlot,
+      dateForX,
+      xForDate,
     });
     if (onPointerChange) {
-      onPointerChange(event.clientX, event.clientY);
+      onPointerChange(event.clientX, event.clientY, result);
     }
     if (onActiveDateChange) {
       onActiveDateChange(result.date ?? null);
@@ -56,6 +60,8 @@ export function useChartPointer(options = {}) {
     dates,
     resolvedDomain,
     clampToPlot,
+    dateForX,
+    xForDate,
     onPointerChange,
     onActiveDateChange,
   ]);

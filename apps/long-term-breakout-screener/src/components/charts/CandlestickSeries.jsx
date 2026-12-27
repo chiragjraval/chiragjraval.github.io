@@ -29,7 +29,7 @@ export default function CandlestickSeries({
           return null;
         }
         const bodyWidth = Math.max(
-          1,
+          0,
           Number.isFinite(widths?.[index]) ? widths[index] : 2,
         );
         const bodyTop = Math.min(yOpen, yClose);

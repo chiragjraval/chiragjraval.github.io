@@ -1,5 +1,3 @@
-import { computeBarWidth } from './chartLayout.js';
-
 function isFiniteNumber(value) {
   return typeof value === 'number' && Number.isFinite(value);
 }
@@ -44,40 +42,6 @@ export function getRowOhlc(row) {
 export function hasCompleteOhlc(rows) {
   const list = Array.isArray(rows) ? rows : [];
   return list.length > 0 && list.every((row) => getRowOhlc(row) !== null);
-}
-
-function volumeValue(row) {
-  return isFiniteNumber(row?.volume) && row.volume > 0 ? row.volume : 0;
-}
-
-export function buildCandleWidths(rows, xPositions, style, referenceRows = rows) {
-  const list = Array.isArray(rows) ? rows : [];
-  if (list.length === 0) {
-    return [];
-  }
-  const simpleBaseline = computeBarWidth(xPositions, { min: 1.2, max: 12, ratio: 0.42 });
-  if (style !== 'volumeCandles') {
-    return list.map(() => simpleBaseline);
-  }
-
-  // Volume is normalized against the full active-timeframe series so zooming
-  // or panning a visible window does not re-rank the candles. Widths are
-  // bounded relative to the active timeframe spacing and never thinner than
-  // the simple-candle baseline. The baseline is intentionally narrow enough
-  // that high-volume bodies stay visibly wider without overlapping neighbors.
-  const maxBody = Math.max(
-    simpleBaseline,
-    computeBarWidth(xPositions, { min: 2, max: 16, ratio: 0.9 }),
-  );
-  const referenceList = Array.isArray(referenceRows) ? referenceRows : list;
-  const maxVolume = Math.max(...referenceList.map(volumeValue), 0);
-  if (maxVolume <= 0) {
-    return list.map(() => simpleBaseline);
-  }
-  return list.map((row) => {
-    const ratio = volumeValue(row) / maxVolume;
-    return simpleBaseline + ((maxBody - simpleBaseline) * ratio);
-  });
 }
 
 export function normalizeSupertrendDirection(value) {

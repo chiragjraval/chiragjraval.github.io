@@ -38,6 +38,8 @@ export function nearestDateForClientX({
   dates,
   domain,
   clampToPlot = true,
+  dateForX,
+  xForDate,
 }) {
   const local = clientPointToLocal(
     clientX,
@@ -58,6 +60,22 @@ export function nearestDateForClientX({
     sortedDates[0],
     sortedDates[sortedDates.length - 1],
   ];
+  if (typeof dateForX === 'function') {
+    const clampedX = plotLeft + ratio * (plotRight - plotLeft);
+    const date = dateForX(clampedX);
+    if (date == null) {
+      return { ratio: null, index: -1, date: null };
+    }
+    const index = sortedDates.findIndex((entry) => String(entry) === String(date));
+    if (index < 0) {
+      return { ratio: null, index: -1, date: null };
+    }
+    const centerX = typeof xForDate === 'function' ? xForDate(date) : NaN;
+    const dateRatio = Number.isFinite(centerX) && plotRight !== plotLeft
+      ? clamp((centerX - plotLeft) / (plotRight - plotLeft), 0, 1)
+      : ratio;
+    return { ratio: dateRatio, index, date };
+  }
   const index = indexFromRatio(sortedDates, resolvedDomain, ratio, 'nearest');
   if (index < 0) {
     return { ratio, index: -1, date: null };

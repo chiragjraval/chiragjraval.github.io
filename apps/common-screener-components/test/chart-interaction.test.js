@@ -79,6 +79,37 @@ test('pointer helpers map client coordinates to nearest weekly date', () => {
   assert.equal(before.index, -1);
 });
 
+test('pointer helpers support custom non-uniform candle center mappings', () => {
+  const dates = ['d1', 'd2', 'd3'];
+  const centers = { d1: 60, d2: 110, d3: 300 };
+  const bounds = { left: 100, top: 20, width: 400, height: 200 };
+  // Local x = 280: close to d3's rendered center (300) while still past
+  // d2's time-ratio position claim (about 170). The custom mapping must win.
+  const result = nearestDateForClientX({
+    clientX: 380,
+    bounds,
+    layoutWidth: 400,
+    layoutHeight: 200,
+    plotLeft: 50,
+    plotRight: 350,
+    dates,
+    domain: ['d1', 'd3'],
+    dateForX: (x) => {
+      let best = null;
+      for (const date of dates) {
+        if (best == null || Math.abs(centers[date] - x) < Math.abs(centers[best] - x)) {
+          best = date;
+        }
+      }
+      return best;
+    },
+    xForDate: (date) => centers[date],
+  });
+  assert.equal(result.date, 'd3');
+  assert.equal(result.index, 2);
+  assert.ok(Math.abs(result.ratio - (300 - 50) / 300) < 1e-9);
+});
+
 test('chart colors mirror the core theme tokens', () => {
   assert.equal(COLORS.brand, '#145da0');
   assert.equal(COLORS.accent, '#38a3a5');

@@ -23,13 +23,15 @@ import {
 } from '../../utils/chartPreferences.js';
 import {
   STOCK_CHART_MARGINS,
+  VOLUME_CANDLE_LAYOUT_DEFAULTS,
   buildDateTicks,
   clampLabelPosition,
   computeBarWidth,
+  createVolumeCandleXScale,
+  filterRowsInDomain,
   splitPlotHeight,
 } from '../../utils/chartLayout.js';
 import {
-  buildCandleWidths,
   buildSupertrendSegments,
   collectPriceDomainValues,
   getRowClose,
@@ -83,6 +85,15 @@ export default function StockPriceVolumeMomentumChart({
   const resolvedStyle = requestedStyle !== 'closeLine' && hasCompleteOhlc(activeRows)
     ? requestedStyle
     : 'closeLine';
+  const volumeXResolver = useMemo(() => {
+    if (resolvedStyle !== 'volumeCandles') {
+      return undefined;
+    }
+    return (context) => createVolumeCandleXScale(activeRows, {
+      ...VOLUME_CANDLE_LAYOUT_DEFAULTS,
+      ...context,
+    });
+  }, [resolvedStyle, activeRows]);
   const visibility = useMemo(
     () => normalizeIndicatorVisibility(indicatorVisibility),
     [indicatorVisibility],
@@ -176,6 +187,7 @@ export default function StockPriceVolumeMomentumChart({
       height={(width) => (width < 520 ? 480 : 580)}
       margins={STOCK_CHART_MARGINS}
       ariaLabel={chartAriaLabel}
+      resolveXMapping={volumeXResolver}
     >
       {(frame) => {
         const { plot } = frame;
@@ -191,7 +203,7 @@ export default function StockPriceVolumeMomentumChart({
           && (!domainStart || date >= domainStart)
           && (!domainEnd || date <= domainEnd)
         );
-        const visibleRows = activeRows.filter((row) => isInDomain(row.date));
+        const visibleRows = filterRowsInDomain(activeRows, frame.domain);
         const scaleRows = visibleRows.length > 0 ? visibleRows : activeRows;
         const visibleDates = activeDates.filter(isInDomain);
         const tickDates = visibleDates.length > 0 ? visibleDates : activeDates;
@@ -251,16 +263,23 @@ export default function StockPriceVolumeMomentumChart({
           scaleXPositions,
           { min: 0.6, max: 6, ratio: 0.7 },
         );
-        const activeXPositions = activeRows.map((row) => frame.xForDate(row.date));
-        const allCandleWidths = resolvedStyle === 'closeLine'
-          ? []
-          : buildCandleWidths(activeRows, activeXPositions, resolvedStyle);
-        const visibleCandleWidths = activeRows
-          .map((row, index) => (isInDomain(row.date) ? allCandleWidths[index] : null))
-          .filter((width) => width != null);
+        const simpleBaseline = computeBarWidth(
+          scaleXPositions,
+          { min: 1.2, max: 12, ratio: 0.42 },
+        );
+        const volumeLayoutByDate = resolvedStyle === 'volumeCandles'
+          ? frame.xMapping?.byDate
+          : null;
         const candleWidths = resolvedStyle === 'closeLine'
           ? []
-          : (visibleRows.length > 0 ? visibleCandleWidths : allCandleWidths);
+          : resolvedStyle === 'volumeCandles'
+            ? scaleRows.map((row) => {
+              const entry = volumeLayoutByDate?.get(String(row.date));
+              return entry && Number.isFinite(entry.width)
+                ? entry.width
+                : simpleBaseline;
+            })
+            : scaleRows.map(() => simpleBaseline);
         const tickFormatter = effectiveDuration === 'daily'
           ? formatShortDate
           : formatMonthYear;

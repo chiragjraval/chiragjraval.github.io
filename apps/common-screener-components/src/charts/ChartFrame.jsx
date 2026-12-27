@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useId, useMemo, useRef } from 'react';
+import React, { createContext, useCallback, useContext, useId, useMemo, useRef } from 'react';
 import Crosshair from './Crosshair.jsx';
 import { useSyncedChart } from './SyncedChartGroup.jsx';
 import { clamp, dateDomain, toTimestamp } from './scales.js';
@@ -35,6 +35,7 @@ export default function ChartFrame({
   ariaLabel,
   className = '',
   showCrosshair = true,
+  resolveXMapping,
   children,
 }) {
   const synced = useSyncedChart();
@@ -74,7 +75,7 @@ export default function ChartFrame({
   const endTime = toTimestamp(resolvedDomain[1]);
   const hasTimeDomain = Number.isFinite(startTime) && Number.isFinite(endTime);
 
-  const xForTime = (time) => {
+  const defaultXForTime = useCallback((time) => {
     if (!Number.isFinite(time) || !hasTimeDomain) {
       return plot.left;
     }
@@ -85,8 +86,59 @@ export default function ChartFrame({
     // the visible edges instead of stacking them on the axis boundary.
     const ratio = (time - startTime) / (endTime - startTime);
     return plot.left + ratio * plot.width;
-  };
-  const xForDate = (value) => xForTime(toTimestamp(value));
+  }, [plot.left, plot.width, startTime, endTime, hasTimeDomain]);
+  const defaultXForDate = useCallback(
+    (value) => defaultXForTime(toTimestamp(value)),
+    [defaultXForTime],
+  );
+  const customXMapping = useMemo(() => {
+    if (typeof resolveXMapping !== 'function') {
+      return null;
+    }
+    return resolveXMapping({
+      plot,
+      dates: resolvedDates,
+      domain: resolvedDomain,
+      width,
+      height: resolvedHeight,
+      fallbackXForDate: defaultXForDate,
+    });
+  }, [
+    resolveXMapping,
+    plot,
+    resolvedDates,
+    resolvedDomain,
+    width,
+    resolvedHeight,
+    defaultXForDate,
+  ]);
+  const xForTime = defaultXForTime;
+  const xForDate = customXMapping?.xForDate || defaultXForDate;
+  const dateForX = customXMapping?.dateForX;
+  const updatePointerFromClient = synced?.updatePointerFromClient;
+  const handlePointerChange = useCallback((clientX, clientY, result) => {
+    if (!updatePointerFromClient) {
+      return;
+    }
+    if (!customXMapping || !result?.date) {
+      updatePointerFromClient(clientX, clientY);
+      return;
+    }
+    const svg = svgRef.current;
+    if (!svg || typeof svg.getBoundingClientRect !== 'function') {
+      updatePointerFromClient(clientX, clientY);
+      return;
+    }
+    const centerX = xForDate(result.date);
+    if (!Number.isFinite(centerX)) {
+      updatePointerFromClient(clientX, clientY);
+      return;
+    }
+    const bounds = svg.getBoundingClientRect();
+    const renderedWidth = bounds.width || width;
+    const clientCenterX = bounds.left + (centerX / Math.max(1, width)) * renderedWidth;
+    updatePointerFromClient(clientCenterX, clientY);
+  }, [updatePointerFromClient, customXMapping, xForDate, width]);
 
   const pointerHandlers = useChartPointer({
     svgRef,
@@ -97,8 +149,10 @@ export default function ChartFrame({
     width,
     height: resolvedHeight,
     onActiveDateChange: synced?.setActiveDate,
-    onPointerChange: synced?.updatePointerFromClient,
+    onPointerChange: handlePointerChange,
     onLeave: synced?.clearActiveDate,
+    dateForX: customXMapping ? dateForX : undefined,
+    xForDate: customXMapping ? xForDate : undefined,
   });
 
   const activeDate = synced?.activeDate ?? null;
@@ -115,6 +169,7 @@ export default function ChartFrame({
     activeIndex: synced?.activeIndex ?? -1,
     xForDate,
     xForTime,
+    xMapping: customXMapping,
     plotClipId: clipId,
     plotClipPath,
   }), [
@@ -125,8 +180,9 @@ export default function ChartFrame({
     resolvedDomain,
     activeDate,
     synced?.activeIndex,
-    startTime,
-    endTime,
+    xForDate,
+    xForTime,
+    customXMapping,
     clipId,
     plotClipPath,
   ]);
