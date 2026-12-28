@@ -29,7 +29,7 @@ def usage() -> str:
        [--max-pages N] [--max-entities N] [--request-delay-ms MS]
        [--output-dir PATH] [--fixture-dir PATH] [--yfinance-fixture-dir PATH]
        [--cache-dir PATH] [--retry-failed] [--save-mapping|--no-save-mapping]
-       [--now ISO_TIMESTAMP] [--min-bars N] [--help]
+       [--now ISO_TIMESTAMP] [--min-bars N] [--shared-data-dir PATH] [--help]
 
   --live                  Fetch live Screener data and live yfinance daily history
   --fixtures              Use TEST-only fixture data (Screener HTML/JSON + yfinance CSVs)
@@ -52,6 +52,7 @@ def usage() -> str:
   --no-save-mapping       Do not persist mapping status updates
   --now ISO_TIMESTAMP     Deterministic run timestamp (testing/reproduction)
   --min-bars N            Minimum usable daily bars per yfinance exchange candidate (default: 2)
+  --shared-data-dir PATH  Run strategy only from a shared yfinance-screener-data artifact (no live fetch)
   -h, --help              Show this help
 """
 
@@ -78,6 +79,7 @@ def parse_args(argv: Sequence[str]) -> PipelineConfig:
     min_bars = 2
     yfinance_max_attempts = 3
     yfinance_backoff_seconds = 1.0
+    shared_data_dir: Path | None = None
 
     def require_value(index: int, option: str) -> str:
         if index >= len(argv):
@@ -245,6 +247,49 @@ def _parse_datetime(value: str) -> datetime:
 
 def main(argv: Sequence[str] | None = None) -> int:
     args = list(sys.argv[1:] if argv is None else argv)
+    # Strategy-only mode: consume a precomputed shared yfinance-screener-data artifact.
+    if "--shared-data-dir" in args:
+        i = args.index("--shared-data-dir")
+        if i + 1 >= len(args):
+            log_message("Missing value for --shared-data-dir", file=sys.stderr)
+            return 2
+        shared_data_dir = Path(args[i + 1])
+        remaining = args[:i] + args[i + 2:]
+        output_dir = None
+        indices_file = None
+        fixed_now = None
+        help_flag = "--help" in remaining or "-h" in remaining
+        if help_flag:
+            print(usage())
+            return 0
+        j = 0
+        while j < len(remaining):
+            opt = remaining[j]
+            if opt == "--output-dir":
+                output_dir = Path(remaining[j + 1]); j += 2
+            elif opt == "--indices-file":
+                indices_file = Path(remaining[j + 1]); j += 2
+            elif opt == "--now":
+                fixed_now = _parse_datetime(remaining[j + 1]); j += 2
+            elif opt in {"--fixtures", "--live", "--confirm-prod", "--retry-failed", "--save-mapping", "--no-save-mapping"}:
+                j += 1
+            elif opt in {"-e", "--environment", "--query-link", "--mapping-file", "--overrides-file", "--max-pages", "--max-entities", "--request-delay-ms", "--fixture-dir", "--yfinance-fixture-dir", "--cache-dir", "--min-bars"}:
+                j += 2
+            else:
+                j += 1
+        try:
+            from .strategy_from_shared import run_strategy_from_shared_data
+            result = run_strategy_from_shared_data(
+                shared_data_dir,
+                output_dir or (Path.cwd() / "data/long-term-breakout-screener/yfinance/test"),
+                indices_file=indices_file or DEFAULT_INDICES_FILE,
+                fixed_now=fixed_now,
+            )
+        except Exception as exc:
+            log_message(f"Pipeline failed: {exc}", file=sys.stderr)
+            return 1
+        log_message(f"Strategy complete from shared data: outputDir={result.output_dir}")
+        return 0
     try:
         config = parse_args(args)
     except ValueError as exc:
