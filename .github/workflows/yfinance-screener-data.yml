@@ -89,9 +89,10 @@ jobs:
         run: |
           python -m yfinance_screener_data --fixtures -e TEST --output-dir "$GITHUB_WORKSPACE/data/yfinance-screener-data/test" --now 2026-12-27T15:29:28+05:30
           python - <<'PY'
+          import os
           from pathlib import Path
           from yfinance_screener_data.validation import validate_output_directory
-          validate_output_directory(Path('..').resolve() / 'data/yfinance-screener-data/test' if False else Path(r'''$GITHUB_WORKSPACE''') / 'data/yfinance-screener-data/test')
+          validate_output_directory(Path(os.environ['GITHUB_WORKSPACE']) / 'data/yfinance-screener-data/test')
           print('ok')
           PY
       - name: Collect and validate live production shared data
