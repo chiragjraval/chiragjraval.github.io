@@ -128,7 +128,7 @@ def test_mapping_diff_report_and_validation_report(tmp_path: Path) -> None:
     assert (artifact / "data/long-term-breakout-screener/yfinance/test/daily/stocks/100.json").is_file()
     assert (
         artifact
-        / "mapping/pipelines/long-term-breakout-screener-yfinance/tests/fixtures/pipeline/yfinance-symbol-map.json"
+        / "mapping/pipelines/long-term-breakout-screener/tests/fixtures/pipeline/yfinance-symbol-map.json"
     ).is_file()
     assert (artifact / "reports/unresolved-mapping-initial.json").is_file()
     assert (artifact / "reports/unresolved-mapping-final.json").is_file()
@@ -151,14 +151,14 @@ def test_mapping_diff_report_and_validation_report(tmp_path: Path) -> None:
     direct_report = build_validation_report(
         artifact / "data/long-term-breakout-screener/yfinance/test",
         mapping_path=artifact
-        / "mapping/pipelines/long-term-breakout-screener-yfinance/tests/fixtures/pipeline/yfinance-symbol-map.json",
+        / "mapping/pipelines/long-term-breakout-screener/tests/fixtures/pipeline/yfinance-symbol-map.json",
     )
     assert direct_report["mappingFileSummary"]["failed"] == 0
 
     mapping_report_path = tmp_path / "mapping-report.json"
     written = write_mapping_report(
         artifact
-        / "mapping/pipelines/long-term-breakout-screener-yfinance/tests/fixtures/pipeline/yfinance-symbol-map.json",
+        / "mapping/pipelines/long-term-breakout-screener/tests/fixtures/pipeline/yfinance-symbol-map.json",
         mapping_report_path,
     )
     assert written["entries"] == []

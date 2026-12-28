@@ -1,4 +1,4 @@
-name: Long-Term Breakout Screener (YFinance)
+﻿name: Long-Term Breakout Screener (YFinance)
 
 on:
   schedule:
@@ -33,10 +33,10 @@ on:
       - .github/workflows/deploy.yml
       - apps/common-screener-components/**
       - apps/long-term-breakout-screener/**
-      - pipelines/long-term-breakout-screener-yfinance/src/**
-      - pipelines/long-term-breakout-screener-yfinance/tests/**
-      - pipelines/long-term-breakout-screener-yfinance/pyproject.toml
-      - pipelines/long-term-breakout-screener-yfinance/config/corporate-action-overrides.json
+      - pipelines/long-term-breakout-screener/src/**
+      - pipelines/long-term-breakout-screener/tests/**
+      - pipelines/long-term-breakout-screener/pyproject.toml
+      - pipelines/long-term-breakout-screener/config/corporate-action-overrides.json
       - shared/**
 
 permissions:
@@ -57,14 +57,14 @@ jobs:
         with:
           python-version: '3.13'
           cache: pip
-          cache-dependency-path: pipelines/long-term-breakout-screener-yfinance/pyproject.toml
+          cache-dependency-path: pipelines/long-term-breakout-screener/pyproject.toml
       - name: Install yfinance pipeline dependencies
-        working-directory: pipelines/long-term-breakout-screener-yfinance
+        working-directory: pipelines/long-term-breakout-screener
         run: |
           python -m pip install --upgrade pip
           python -m pip install -e ".[dev]"
       - name: Run fixture-only pytest
-        working-directory: pipelines/long-term-breakout-screener-yfinance
+        working-directory: pipelines/long-term-breakout-screener
         run: python -m pytest -q
 
   build_site:
@@ -133,19 +133,19 @@ jobs:
         with:
           python-version: '3.13'
           cache: pip
-          cache-dependency-path: pipelines/long-term-breakout-screener-yfinance/pyproject.toml
+          cache-dependency-path: pipelines/long-term-breakout-screener/pyproject.toml
       - name: Install yfinance pipeline dependencies
-        working-directory: pipelines/long-term-breakout-screener-yfinance
+        working-directory: pipelines/long-term-breakout-screener
         run: |
           python -m pip install --upgrade pip
           python -m pip install -e ".[dev]"
       - name: Save base mapping for guardrail diff
         run: |
           mkdir -p "$RUNNER_TEMP/ltb-yfinance"
-          cp pipelines/long-term-breakout-screener-yfinance/config/yfinance-symbol-map.json "$RUNNER_TEMP/ltb-yfinance/mapping-before.json"
+          cp pipelines/long-term-breakout-screener/config/yfinance-symbol-map.json "$RUNNER_TEMP/ltb-yfinance/mapping-before.json"
       - name: Run test-mode fixture full + retry-failed smoke
         if: inputs.test_mode == true
-        working-directory: pipelines/long-term-breakout-screener-yfinance
+        working-directory: pipelines/long-term-breakout-screener
         run: |
           python -m ltb_yfinance.ci run-test-mode \
             --work-dir "$RUNNER_TEMP/ltb-yfinance/test-mode-work" \
@@ -173,7 +173,7 @@ jobs:
           fi
       - name: Collect and validate live production yfinance data
         if: inputs.test_mode != true
-        working-directory: pipelines/long-term-breakout-screener-yfinance
+        working-directory: pipelines/long-term-breakout-screener
         run: |
           if [[ "${{ inputs.retry_failed }}" == "true" ]]; then
             python -m ltb_yfinance --live -e PROD --confirm-prod --retry-failed
@@ -185,7 +185,7 @@ jobs:
       - name: Validate mapping guardrail diff and assemble live artifacts
         if: inputs.test_mode != true
         run: |
-          MAPPING_PATH="pipelines/long-term-breakout-screener-yfinance/config/yfinance-symbol-map.json"
+          MAPPING_PATH="pipelines/long-term-breakout-screener/config/yfinance-symbol-map.json"
           DATASET_DIR="$GITHUB_WORKSPACE/data/long-term-breakout-screener/yfinance/prod"
           python -m ltb_yfinance.ci validate-mapping-diff \
             --before "$RUNNER_TEMP/ltb-yfinance/mapping-before.json" \
@@ -200,13 +200,13 @@ jobs:
             --output-file "$GITHUB_WORKSPACE/artifact/reports/unresolved-mapping-report.json"
           mkdir -p \
             "$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener/yfinance" \
-            "$GITHUB_WORKSPACE/artifact/mapping/pipelines/long-term-breakout-screener-yfinance/config"
+            "$GITHUB_WORKSPACE/artifact/mapping/pipelines/long-term-breakout-screener/config"
           cp -a "$DATASET_DIR" "$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener/yfinance/"
           cp "$MAPPING_PATH" \
-            "$GITHUB_WORKSPACE/artifact/mapping/pipelines/long-term-breakout-screener-yfinance/config/yfinance-symbol-map.json"
+            "$GITHUB_WORKSPACE/artifact/mapping/pipelines/long-term-breakout-screener/config/yfinance-symbol-map.json"
       - name: Generate shadow parity report against old production dataset
         if: inputs.test_mode != true
-        working-directory: pipelines/long-term-breakout-screener-yfinance
+        working-directory: pipelines/long-term-breakout-screener
         run: |
           OLD_DATASET="$RUNNER_TEMP/ltb-yfinance/old-prod/data/long-term-breakout-screener/prod"
           REPORT_DIR="$GITHUB_WORKSPACE/artifact/reports"
@@ -300,11 +300,11 @@ jobs:
         with:
           python-version: '3.13'
           cache: pip
-          cache-dependency-path: pipelines/long-term-breakout-screener-yfinance/pyproject.toml
+          cache-dependency-path: pipelines/long-term-breakout-screener/pyproject.toml
       - name: Install yfinance pipeline dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install -e ./pipelines/long-term-breakout-screener-yfinance
+          python -m pip install -e ./pipelines/long-term-breakout-screener
       - uses: actions/download-artifact@v4
         with:
           name: ltb-yfinance-mapping-update
@@ -312,9 +312,9 @@ jobs:
       - name: Validate mapping status diff
         run: |
           if [[ "${{ inputs.test_mode }}" == "true" ]]; then
-            MAPPING_PATH="pipelines/long-term-breakout-screener-yfinance/tests/fixtures/pipeline/yfinance-symbol-map.json"
+            MAPPING_PATH="pipelines/long-term-breakout-screener/tests/fixtures/pipeline/yfinance-symbol-map.json"
           else
-            MAPPING_PATH="pipelines/long-term-breakout-screener-yfinance/config/yfinance-symbol-map.json"
+            MAPPING_PATH="pipelines/long-term-breakout-screener/config/yfinance-symbol-map.json"
           fi
           UPDATED_PATH="incoming/mapping/$MAPPING_PATH"
           test -f "$UPDATED_PATH"
@@ -326,9 +326,9 @@ jobs:
         run: |
           set -euo pipefail
           if [[ "${{ inputs.test_mode }}" == "true" ]]; then
-            MAPPING_PATH="pipelines/long-term-breakout-screener-yfinance/tests/fixtures/pipeline/yfinance-symbol-map.json"
+            MAPPING_PATH="pipelines/long-term-breakout-screener/tests/fixtures/pipeline/yfinance-symbol-map.json"
           else
-            MAPPING_PATH="pipelines/long-term-breakout-screener-yfinance/config/yfinance-symbol-map.json"
+            MAPPING_PATH="pipelines/long-term-breakout-screener/config/yfinance-symbol-map.json"
           fi
           UPDATED_PATH="incoming/mapping/$MAPPING_PATH"
           if cmp -s "$MAPPING_PATH" "$UPDATED_PATH"; then
@@ -416,3 +416,4 @@ jobs:
       include-ltb-site: ${{ needs.build_site.result == 'success' }}
       include-ltb-data: false
       include-ltb-yfinance-data: ${{ needs.build_yfinance_data.result == 'success' }}
+

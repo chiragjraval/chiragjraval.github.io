@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import csv
 import json
@@ -46,7 +46,7 @@ from ltb_yfinance.validation import _validate_applied_split_adjustments
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parents[1]
-JAVA_FIXTURES = REPO / "pipelines" / "long-term-breakout-screener" / "src" / "test" / "resources" / "fixtures"
+JAVA_FIXTURES = REPO / "pipelines" / "long-term-breakout-screener-archive" / "src" / "test" / "resources" / "fixtures"
 
 
 def _write_csv(path: Path, rows: list[tuple[str, float, float, float, float, float]]) -> None:
@@ -993,3 +993,4 @@ def test_screener_corroboration_requires_three_week_comparison_windows() -> None
     assert short_result.bars == tuple(bars)
     assert short_result.audit == ()
     assert short_result.warnings
+

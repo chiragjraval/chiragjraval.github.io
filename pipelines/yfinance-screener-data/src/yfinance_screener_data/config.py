@@ -20,7 +20,7 @@ DEFAULT_MAPPING_FILE = PIPELINE_ROOT / "config" / "yfinance-symbol-map.json"
 DEFAULT_OVERRIDES_FILE = PIPELINE_ROOT / "config" / "corporate-action-overrides.json"
 # Reuse existing Screener fixtures for source parsing compatibility.
 DEFAULT_SCREENER_FIXTURE_DIR = (
-    REPO_ROOT / "pipelines" / "long-term-breakout-screener" / "src" / "test" / "resources" / "fixtures"
+    REPO_ROOT / "pipelines" / "long-term-breakout-screener-archive" / "src" / "test" / "resources" / "fixtures"
 )
 DEFAULT_YFINANCE_FIXTURE_DIR = PIPELINE_ROOT / "tests" / "fixtures" / "pipeline" / "yfinance"
 DEFAULT_FIXTURE_MAPPING_FILE = PIPELINE_ROOT / "tests" / "fixtures" / "pipeline" / "yfinance-symbol-map.json"

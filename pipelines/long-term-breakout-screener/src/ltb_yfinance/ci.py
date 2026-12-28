@@ -313,7 +313,7 @@ def run_test_mode_smoke(*, work_dir: str | Path, artifact_dir: str | Path) -> di
         artifact
         / "mapping"
         / "pipelines"
-        / "long-term-breakout-screener-yfinance"
+        / "long-term-breakout-screener"
         / "tests"
         / "fixtures"
         / "pipeline"
