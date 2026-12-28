@@ -87,6 +87,38 @@ def _has_retryable_fetch_error(fetched: _StockCandidateFetch | Exception) -> boo
     )
 
 
+def _report_company_status(
+    completed: int,
+    total: int,
+    entity: ScreenerEntityRef,
+    *,
+    position: int,
+    operation: str,
+    status: str,
+    reason: str | None = None,
+) -> None:
+    result = f" status={status}"
+    if reason:
+        result += f"; reason={reason}"
+    log_message(
+        f"{operation}: completed {completed}/{total}; company {position}/{total} "
+        f"{entity.company_name} [companyId={entity.screener_company_id}]{result}"
+    )
+
+
+def _report_company_completion(
+    operation: str,
+    total: int,
+    *,
+    collected: int,
+    skipped: int,
+) -> None:
+    log_message(
+        f"{operation} progress: completed {total}/{total} companies; "
+        f"collected={collected}, skipped={skipped}"
+    )
+
+
 def _now_aware(config: PipelineConfig) -> datetime:
     if config.fixed_now is not None:
         now = config.fixed_now
@@ -314,8 +346,17 @@ def run_pipeline(config: PipelineConfig, *, now: datetime | None = None, sleep: 
         pending.append((current, entity))
 
     candidate_fetches: dict[int, tuple[ScreenerEntityRef, _StockCandidateFetch | Exception]] = {}
+    fetched_count = 0
     for current, entity, fetched in _fetch_company_candidates_concurrently(pending, mapping_store=mapping_store, yfinance_client=yfinance_client, min_bars=config.min_bars):
         candidate_fetches[current] = (entity, fetched)
+        fetched_count += 1
+        if isinstance(fetched, Exception):
+            _report_company_status(fetched_count, len(pending), entity, position=current, operation="YFinance fetch", status="failed", reason=str(fetched))
+        else:
+            ok = [c for c in fetched.candidates if not c.has_error and c.bars > 0]
+            status = "fetched" if ok else "no_candidate"
+            reason = f"candidates={len(fetched.candidates)} usable={len(ok)}"
+            _report_company_status(fetched_count, len(pending), entity, position=current, operation="YFinance fetch", status=status, reason=reason)
 
     with ThreadPoolExecutor(max_workers=_COMPANY_FETCH_WORKERS) as executor:
         collection_futures = {
@@ -330,14 +371,21 @@ def run_pipeline(config: PipelineConfig, *, now: datetime | None = None, sleep: 
 
     collected_stocks: list[CollectedStock] = []
     failed_targets: list[tuple[str, str]] = []
+    collected_count = 0
+    skipped_count = 0
     for current, entity in enumerate(entities, start=1):
         stock, reason = company_results.get(current, (None, "not processed"))
         if stock is not None:
             collected_stocks.append(stock)
+            collected_count += 1
+            _report_company_status(collected_count + skipped_count, len(entities), entity, position=current, operation="YFinance collection", status="collected", reason=f"symbol={stock.selected_symbol}")
         else:
             failure_reason = reason or "no usable yfinance history"
             data_quality.record_skipped_stock(entity, entity.company_code, failure_reason)
             failed_targets.append((entity.screener_company_id, failure_reason))
+            skipped_count += 1
+            _report_company_status(collected_count + skipped_count, len(entities), entity, position=current, operation="YFinance collection", status="skipped", reason=failure_reason)
+    _report_company_completion("YFinance collection", len(entities), collected=collected_count, skipped=skipped_count)
 
     mapping_stats = summarize_mapping(mapping_store)
     dataset = assemble_dataset(indices_config, collected_indices, collected_stocks, data_quality, run_at, mapping_store=mapping_store, mapping_stats=mapping_stats)
@@ -379,8 +427,14 @@ def run_retry_pipeline(config: PipelineConfig, *, now: datetime | None = None, s
         pending.append((position, _entity_for_retry(target.id, mapping_store.stocks[target.id], existing)))
 
     candidate_fetches: dict[int, tuple[ScreenerEntityRef, _StockCandidateFetch | Exception]] = {}
+    log_message(f"YFinance retry: starting {len(pending)} companies")
     for current, entity, fetched in _fetch_company_candidates_concurrently(pending, mapping_store=mapping_store, yfinance_client=yfinance_client, min_bars=config.min_bars):
         candidate_fetches[current] = (entity, fetched)
+        if isinstance(fetched, Exception):
+            _report_company_status(current, len(pending), entity, position=current, operation="YFinance retry fetch", status="failed", reason=str(fetched))
+        else:
+            ok = [c for c in fetched.candidates if not c.has_error and c.bars > 0]
+            _report_company_status(current, len(pending), entity, position=current, operation="YFinance retry fetch", status="fetched" if ok else "no_candidate", reason=f"candidates={len(fetched.candidates)} usable={len(ok)}")
 
     updates: dict[str, RetryStockUpdate] = {}
     failed_targets: list[tuple[str, str]] = []
@@ -401,12 +455,15 @@ def run_retry_pipeline(config: PipelineConfig, *, now: datetime | None = None, s
         warnings.extend(local_warnings)
         cid = entity.screener_company_id
         if stock is None:
-            failed_targets.append((cid, failure or "no usable yfinance history"))
+            reason = failure or "no usable yfinance history"
+            failed_targets.append((cid, reason))
+            _report_company_status(current, len(pending), entity, position=current, operation="YFinance retry", status="skipped", reason=reason)
             continue
         try:
             record = build_stock_record(stock, benchmark_dates, benchmark_closes, as_of_week, generated_at)
         except NoUsableSeriesError as exc:
             failed_targets.append((cid, str(exc)))
+            _report_company_status(current, len(pending), entity, position=current, operation="YFinance retry", status="skipped", reason=str(exc))
             continue
         updates[cid] = RetryStockUpdate(
             screener_company_id=cid,
@@ -423,6 +480,8 @@ def run_retry_pipeline(config: PipelineConfig, *, now: datetime | None = None, s
             },
             had_missing_fundamentals=not stock.quarterly_results,
         )
+        _report_company_status(current, len(pending), entity, position=current, operation="YFinance retry", status="collected", reason=f"symbol={stock.selected_symbol}")
+    _report_company_completion("YFinance retry", len(pending), collected=len(updates), skipped=len(failed_targets))
 
     mapping_stats = summarize_mapping(mapping_store)
     merged = apply_retry_merge(existing, updates, mapping_stats, generated_at)
