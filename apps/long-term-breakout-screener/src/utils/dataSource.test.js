@@ -141,7 +141,7 @@ test('data help text documents sources, adjustments, overrides, and mapping retr
   const text = LTB_DATA_HELP_ITEMS.map((item) => `${item.title} ${item.body}`).join(' ');
   assert.equal(LTB_DATA_HELP_ITEMS.length, 4);
   assert.match(text, /YFinance \(OHLC\) is the default source/);
-  assert.match(text, /Screener remains available as an alternate/);
+  assert.match(text, /canonical strategy dataset path/);
   assert.match(text, /YFinance \(OHLC\)/);
   assert.match(text, /Indices remain Screener-sourced/);
   assert.match(text, /auto_adjust=False/);
