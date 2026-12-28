@@ -23,6 +23,11 @@ on:
         required: false
         type: boolean
         default: false
+      include-ltb-shared-data:
+        description: Download and replace the production shared yfinance-screener dataset
+        required: false
+        type: boolean
+        default: false
       include-ltb-site:
         description: Download and replace the Long-Term Breakout Screener app
         required: false
@@ -72,6 +77,11 @@ jobs:
         with:
           name: ltb-yfinance-data-prod
           path: incoming/ltb-yfinance-data
+      - uses: actions/download-artifact@v4
+        if: inputs.include-ltb-shared-data
+        with:
+          name: ltb-shared-data-prod
+          path: incoming/ltb-shared-data
       - name: Replace only the selected Pages paths
         run: |
           if [[ "${{ inputs.include-nhb-data }}" == "true" ]]; then
@@ -92,8 +102,8 @@ jobs:
           if [[ "${{ inputs.include-ltb-data }}" == "true" ]]; then
             test -f incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json
             test -f incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json
-            jq -e 'if .schemaVersion == 3 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) then true else error("Invalid LTB summary artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json > /dev/null
-            jq -e 'if .schemaVersion == 3 and (.breakouts | type == "array") then true else error("Invalid LTB breakouts artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json > /dev/null
+            jq -e 'if (.schemaVersion == 3 or .schemaVersion == 4) and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) then true else error("Invalid LTB summary artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json > /dev/null
+            jq -e 'if (.schemaVersion == 3 or .schemaVersion == 4) and (.breakouts | type == "array") then true else error("Invalid LTB breakouts artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json > /dev/null
           fi
           if [[ "${{ inputs.include-ltb-yfinance-data }}" == "true" ]]; then
             YF_ROOT="incoming/ltb-yfinance-data/long-term-breakout-screener/yfinance/prod"
@@ -114,6 +124,17 @@ jobs:
               test -f "$YF_ROOT/$daily_file"
               jq -e 'if .schemaVersion == 4 and (.daily.columns == ["date","open","high","low","close","volume","ema50High","ema50Low","ema50","supertrend","supertrendDirection"]) and (.appliedOverrides | type == "array") and '"$INDICATOR_METADATA"' then true else error("Invalid LTB yfinance daily artifact") end' "$YF_ROOT/$daily_file" > /dev/null
             done < <(jq -r '.stocks[].dailyFile' "$YF_ROOT/summary.json")
+          fi
+          if [[ "${{ inputs.include-ltb-shared-data }}" == "true" ]]; then
+            SD_ROOT="incoming/ltb-shared-data/data/yfinance-screener-data/prod"
+            test -f "$SD_ROOT/manifest.json"
+            test -f "$SD_ROOT/universe.json"
+            test -f "$SD_ROOT/quality.json"
+            jq -e 'if .schemaVersion == 1 and .dataset == "yfinance-screener-data" and (.asOfWeek | type == "string" and length > 0) then true else error("Invalid shared screener manifest") end' "$SD_ROOT/manifest.json" > /dev/null
+            jq -e 'if .schemaVersion == 1 and (.entities | type == "array") then true else error("Invalid shared screener universe") end' "$SD_ROOT/universe.json" > /dev/null
+            jq -e 'if .schemaVersion == 1 and (.mapping | type == "object") then true else error("Invalid shared screener quality") end' "$SD_ROOT/quality.json" > /dev/null
+            test -d "$SD_ROOT/stocks" && find "$SD_ROOT/stocks" -type f -name '*.json' | grep -q .
+            test -d "$SD_ROOT/indices" && find "$SD_ROOT/indices" -type f -name '*.json' | grep -q .
           fi
           if [[ "${{ inputs.include-nhb-data }}" == "true" ]]; then
             rm -rf gh-pages/data/nhb-residex/prod
@@ -147,6 +168,11 @@ jobs:
             rm -rf gh-pages/data/long-term-breakout-screener/yfinance/prod
             mkdir -p gh-pages/data/long-term-breakout-screener/yfinance
             cp -a incoming/ltb-yfinance-data/long-term-breakout-screener/yfinance/prod gh-pages/data/long-term-breakout-screener/yfinance/
+          fi
+          if [[ "${{ inputs.include-ltb-shared-data }}" == "true" ]]; then
+            rm -rf gh-pages/data/yfinance-screener-data/prod
+            mkdir -p gh-pages/data/yfinance-screener-data
+            cp -a incoming/ltb-shared-data/data/yfinance-screener-data/prod gh-pages/data/yfinance-screener-data/
           fi
           git -C gh-pages config user.name "github-actions[bot]"
           git -C gh-pages config user.email "41898282+github-actions[bot]@users.noreply.github.com"

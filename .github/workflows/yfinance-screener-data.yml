@@ -1,0 +1,152 @@
+﻿name: YFinance Screener Shared Data
+
+on:
+  schedule:
+    - cron: '30 15 * * 5'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Run live production collection and publish validated shared data
+        required: true
+        type: boolean
+        default: false
+      test_mode:
+        description: Run fixture workflow smoke without live network or deployment
+        required: true
+        type: boolean
+        default: false
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/yfinance-screener-data.yml
+      - .github/workflows/deploy.yml
+      - pipelines/yfinance-screener-data/**
+      - shared/**
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yfinance-screener-shared-data
+  cancel-in-progress: false
+
+jobs:
+  verify_pipeline:
+    name: Verify shared data pipeline (fixture tests)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: pipelines/yfinance-screener-data/pyproject.toml
+      - name: Install dependencies
+        working-directory: pipelines/yfinance-screener-data
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: Run fixture-only pytest
+        working-directory: pipelines/yfinance-screener-data
+        run: python -m pytest -q
+
+  build_shared_data:
+    name: Collect and validate shared data
+    needs: verify_pipeline
+    if: >-
+      (
+        github.event_name == 'schedule' &&
+        github.ref == 'refs/heads/main' &&
+        vars.PAGES_DEPLOYMENT_ENABLED == 'true'
+      ) ||
+      (
+        github.event_name == 'workflow_dispatch' &&
+        (
+          inputs.test_mode == true ||
+          (github.ref == 'refs/heads/main' && inputs.publish == true)
+        )
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: pipelines/yfinance-screener-data/pyproject.toml
+      - name: Install dependencies
+        working-directory: pipelines/yfinance-screener-data
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: Run fixture test-mode shared data smoke
+        if: inputs.test_mode == true
+        working-directory: pipelines/yfinance-screener-data
+        run: |
+          python -m yfinance_screener_data --fixtures -e TEST --output-dir "$GITHUB_WORKSPACE/data/yfinance-screener-data/test" --now 2026-12-27T15:29:28+05:30
+          python - <<'PY'
+          from pathlib import Path
+          from yfinance_screener_data.validation import validate_output_directory
+          validate_output_directory(Path('..').resolve() / 'data/yfinance-screener-data/test' if False else Path(r'''$GITHUB_WORKSPACE''') / 'data/yfinance-screener-data/test')
+          print('ok')
+          PY
+      - name: Collect and validate live production shared data
+        if: inputs.test_mode != true
+        working-directory: pipelines/yfinance-screener-data
+        run: |
+          python -m yfinance_screener_data --live -e PROD --confirm-prod
+          python - <<'PY'
+          from pathlib import Path, PurePosixPath
+          import os
+          from yfinance_screener_data.validation import validate_output_directory
+          validate_output_directory(Path(os.environ['GITHUB_WORKSPACE']) / 'data/yfinance-screener-data/prod')
+          print('ok')
+          PY
+      - name: Assemble shared data artifact
+        run: |
+          if [[ "${{ inputs.test_mode }}" == "true" ]]; then
+            ENV=test
+          else
+            ENV=prod
+          fi
+          mkdir -p "$GITHUB_WORKSPACE/artifact/data/yfinance-screener-data"
+          cp -a "$GITHUB_WORKSPACE/data/yfinance-screener-data/$ENV" "$GITHUB_WORKSPACE/artifact/data/yfinance-screener-data/"
+      - uses: actions/upload-artifact@v4
+        if: inputs.test_mode != true
+        with:
+          name: ltb-shared-data-prod
+          path: artifact/data/
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: inputs.test_mode == true
+        with:
+          name: ltb-shared-data-test
+          path: artifact/data/
+          if-no-files-found: error
+          retention-days: 7
+
+  deploy:
+    name: Deploy shared data
+    needs: [verify_pipeline, build_shared_data]
+    if: >-
+      always() &&
+      github.ref == 'refs/heads/main' &&
+      !cancelled() &&
+      needs.verify_pipeline.result == 'success' &&
+      needs.build_shared_data.result == 'success' &&
+      inputs.test_mode != true
+    permissions:
+      contents: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      include-nhb-data: false
+      include-nhb-site: false
+      include-ltb-site: false
+      include-ltb-data: false
+      include-ltb-yfinance-data: false
+      include-ltb-shared-data: true

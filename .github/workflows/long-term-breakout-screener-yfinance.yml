@@ -1,4 +1,4 @@
-﻿name: Long-Term Breakout Screener (YFinance)
+﻿name: Long-Term Breakout Strategy (YFinance Shared Data)
 
 on:
   schedule:
@@ -6,49 +6,51 @@ on:
   workflow_dispatch:
     inputs:
       publish:
-        description: Run a live production collection and publish validated yfinance data
+        description: Run strategy from production shared data and publish validated LTB dataset
         required: true
         type: boolean
         default: false
       publish_site:
-        description: Build and publish the screener app only (no data collection)
-        required: true
-        type: boolean
-        default: false
-      retry_failed:
-        description: Retry failed/unresolved mappings and merge into the existing production dataset
+        description: Build and publish the screener app only (no strategy data run)
         required: true
         type: boolean
         default: false
       test_mode:
-        description: Run fixture full + retry-failed workflow smoke without live network or deployment
+        description: Run fixture shared-data + strategy smoke without live network or deployment
         required: true
         type: boolean
         default: false
+  workflow_run:
+    workflows: ["YFinance Screener Shared Data"]
+    types: [completed]
   push:
     branches:
       - main
     paths:
       - .github/workflows/long-term-breakout-screener-yfinance.yml
+      - .github/workflows/yfinance-screener-data.yml
       - .github/workflows/deploy.yml
       - apps/common-screener-components/**
       - apps/long-term-breakout-screener/**
       - pipelines/long-term-breakout-screener/src/**
       - pipelines/long-term-breakout-screener/tests/**
       - pipelines/long-term-breakout-screener/pyproject.toml
-      - pipelines/long-term-breakout-screener/config/corporate-action-overrides.json
+      - pipelines/long-term-breakout-screener/config/**
       - shared/**
 
 permissions:
   contents: read
 
 concurrency:
-  group: long-term-breakout-screener-yfinance
+  group: long-term-breakout-screener-strategy
   cancel-in-progress: false
 
 jobs:
   verify_pipeline:
-    name: Verify yfinance pipeline (fixture tests)
+    name: Verify strategy pipeline (fixture tests)
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -58,7 +60,7 @@ jobs:
           python-version: '3.13'
           cache: pip
           cache-dependency-path: pipelines/long-term-breakout-screener/pyproject.toml
-      - name: Install yfinance pipeline dependencies
+      - name: Install strategy pipeline dependencies
         working-directory: pipelines/long-term-breakout-screener
         run: |
           python -m pip install --upgrade pip
@@ -105,10 +107,16 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-  build_yfinance_data:
-    name: Collect and validate yfinance data
+  build_strategy_data:
+    name: Build and validate LTB strategy data
     needs: verify_pipeline
     if: >-
+      (
+        github.event_name == 'workflow_run' &&
+        github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == 'main' &&
+        vars.PAGES_DEPLOYMENT_ENABLED == 'true'
+      ) ||
       (
         github.event_name == 'schedule' &&
         github.ref == 'refs/heads/main' &&
@@ -118,14 +126,11 @@ jobs:
         github.event_name == 'workflow_dispatch' &&
         (
           inputs.test_mode == true ||
-          (
-            github.ref == 'refs/heads/main' &&
-            (inputs.publish == true || inputs.retry_failed == true)
-          )
+          (github.ref == 'refs/heads/main' && inputs.publish == true)
         )
       )
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - name: Set up Python 3.13
@@ -133,277 +138,104 @@ jobs:
         with:
           python-version: '3.13'
           cache: pip
-          cache-dependency-path: pipelines/long-term-breakout-screener/pyproject.toml
-      - name: Install yfinance pipeline dependencies
-        working-directory: pipelines/long-term-breakout-screener
-        run: |
-          python -m pip install --upgrade pip
-          python -m pip install -e ".[dev]"
-      - name: Save base mapping for guardrail diff
-        run: |
-          mkdir -p "$RUNNER_TEMP/ltb-yfinance"
-          cp pipelines/long-term-breakout-screener/config/yfinance-symbol-map.json "$RUNNER_TEMP/ltb-yfinance/mapping-before.json"
-      - name: Run test-mode fixture full + retry-failed smoke
-        if: inputs.test_mode == true
-        working-directory: pipelines/long-term-breakout-screener
-        run: |
-          python -m ltb_yfinance.ci run-test-mode \
-            --work-dir "$RUNNER_TEMP/ltb-yfinance/test-mode-work" \
-            --artifact-dir "$GITHUB_WORKSPACE/artifact"
-      - name: Restore gh-pages production datasets for parity and retry
-        if: inputs.test_mode != true
-        run: |
-          set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/ltb-yfinance/old-prod"
-          if git fetch --depth=1 origin gh-pages:refs/remotes/origin/gh-pages; then
-            if git cat-file -e origin/gh-pages:data/long-term-breakout-screener/prod/summary.json 2>/dev/null; then
-              git archive origin/gh-pages data/long-term-breakout-screener/prod | tar -x -C "$RUNNER_TEMP/ltb-yfinance/old-prod"
-            else
-              echo "Old production LTB dataset not found on gh-pages; parity baseline unavailable."
-            fi
-            if [[ "${{ inputs.retry_failed }}" == "true" ]]; then
-              git archive origin/gh-pages data/long-term-breakout-screener/yfinance/prod | tar -x
-              test -f data/long-term-breakout-screener/yfinance/prod/summary.json
-            fi
-          elif [[ "${{ inputs.retry_failed }}" == "true" ]]; then
-            echo "gh-pages branch is required to restore the existing yfinance production dataset for retry_failed." >&2
-            exit 1
-          else
-            echo "gh-pages branch not available; parity baseline unavailable."
-          fi
-      - name: Collect and validate live production yfinance data
-        if: inputs.test_mode != true
-        working-directory: pipelines/long-term-breakout-screener
-        run: |
-          if [[ "${{ inputs.retry_failed }}" == "true" ]]; then
-            python -m ltb_yfinance --live -e PROD --confirm-prod --retry-failed
-          else
-            python -m ltb_yfinance --live -e PROD --confirm-prod
-          fi
-          python -m ltb_yfinance.ci validate-output \
-            --output-dir "$GITHUB_WORKSPACE/data/long-term-breakout-screener/yfinance/prod"
-      - name: Validate mapping guardrail diff and assemble live artifacts
-        if: inputs.test_mode != true
-        run: |
-          MAPPING_PATH="pipelines/long-term-breakout-screener/config/yfinance-symbol-map.json"
-          DATASET_DIR="$GITHUB_WORKSPACE/data/long-term-breakout-screener/yfinance/prod"
-          python -m ltb_yfinance.ci validate-mapping-diff \
-            --before "$RUNNER_TEMP/ltb-yfinance/mapping-before.json" \
-            --after "$MAPPING_PATH" \
-            --report-file "$GITHUB_WORKSPACE/artifact/reports/mapping-diff-report.json"
-          python -m ltb_yfinance.ci write-validation-report \
-            --output-dir "$DATASET_DIR" \
-            --mapping-file "$MAPPING_PATH" \
-            --output-file "$GITHUB_WORKSPACE/artifact/reports/validation-report.json"
-          python -m ltb_yfinance.ci write-mapping-report \
-            --mapping-file "$MAPPING_PATH" \
-            --output-file "$GITHUB_WORKSPACE/artifact/reports/unresolved-mapping-report.json"
-          mkdir -p \
-            "$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener/yfinance" \
-            "$GITHUB_WORKSPACE/artifact/mapping/pipelines/long-term-breakout-screener/config"
-          cp -a "$DATASET_DIR" "$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener/yfinance/"
-          cp "$MAPPING_PATH" \
-            "$GITHUB_WORKSPACE/artifact/mapping/pipelines/long-term-breakout-screener/config/yfinance-symbol-map.json"
-      - name: Generate shadow parity report against old production dataset
-        if: inputs.test_mode != true
-        working-directory: pipelines/long-term-breakout-screener
-        run: |
-          OLD_DATASET="$RUNNER_TEMP/ltb-yfinance/old-prod/data/long-term-breakout-screener/prod"
-          REPORT_DIR="$GITHUB_WORKSPACE/artifact/reports"
-          mkdir -p "$REPORT_DIR"
-          if [[ -f "$OLD_DATASET/summary.json" ]]; then
-            python -m ltb_yfinance.parity \
-              --old-dir "$OLD_DATASET" \
-              --new-dir "$GITHUB_WORKSPACE/data/long-term-breakout-screener/yfinance/prod" \
-              --mapping-file "config/yfinance-symbol-map.json" \
-              --overrides-file "config/corporate-action-overrides.json" \
-              --output-file "$REPORT_DIR/parity-report.json"
-          else
-            printf '%s\n' '{"status":"unavailable","reason":"old production dataset not found on gh-pages"}' > "$REPORT_DIR/parity-report-unavailable.json"
-            echo "Parity report skipped because old production dataset is unavailable."
-          fi
-      - name: Verify dataset artifact shape and OHLC contracts
-        run: |
-          DATA_ROOT="$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener/yfinance"
-          if [[ "${{ inputs.test_mode }}" == "true" ]]; then
-            DATASET="$DATA_ROOT/test"
-          else
-            DATASET="$DATA_ROOT/prod"
-          fi
-          test -f "$DATASET/summary.json"
-          test -f "$DATASET/breakouts.json"
-          INDICATOR_METADATA='(.indicatorMetadata.emaPeriod == 50) and (.indicatorMetadata.supertrendAtrPeriod == 10) and (.indicatorMetadata.supertrendMultiplier == 3) and (.indicatorMetadata.supertrendDirectionValues == ["UP","DOWN"])'
-          jq -e 'if .schemaVersion == 4 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) and (.priceSource == "yfinance") and (.indexPriceSource == "screener") and (.dataQuality.mapping | type == "object" and has("failureRate")) then true else error("Invalid yfinance summary artifact") end' "$DATASET/summary.json" > /dev/null
-          jq -e 'if .schemaVersion == 4 and (.breakouts | type == "array") and (.priceSource == "yfinance") then true else error("Invalid yfinance breakouts artifact") end' "$DATASET/breakouts.json" > /dev/null
-          test -d "$DATASET/details/stocks" && find "$DATASET/details/stocks" -type f -name '*.json' | grep -q .
-          test -d "$DATASET/details/indices" && find "$DATASET/details/indices" -type f -name '*.json' | grep -q .
-          test -d "$DATASET/daily/stocks" && find "$DATASET/daily/stocks" -type f -name '*.json' | grep -q .
-          while IFS= read -r detail_file; do
-            test -f "$DATASET/$detail_file"
-            jq -e 'if .schemaVersion == 4 and (.weekly.columns | index("date") != null and index("price") != null and index("open") != null and index("high") != null and index("low") != null and index("close") != null and index("volume") != null and index("ema50High") != null and index("ema50Low") != null and index("supertrend") != null and index("supertrendDirection") != null) and (.appliedOverrides | type == "array") and '"$INDICATOR_METADATA"' then true else error("Invalid yfinance stock detail artifact") end' "$DATASET/$detail_file" > /dev/null
-          done < <(jq -r '.stocks[].detailFile' "$DATASET/summary.json")
-          while IFS= read -r daily_file; do
-            test -f "$DATASET/$daily_file"
-            jq -e 'if .schemaVersion == 4 and (.daily.columns == ["date","open","high","low","close","volume","ema50High","ema50Low","ema50","supertrend","supertrendDirection"]) and (.appliedOverrides | type == "array") and '"$INDICATOR_METADATA"' then true else error("Invalid yfinance daily artifact") end' "$DATASET/$daily_file" > /dev/null
-          done < <(jq -r '.stocks[].dailyFile' "$DATASET/summary.json")
-      - uses: actions/upload-artifact@v4
-        if: inputs.test_mode != true
-        with:
-          name: ltb-yfinance-data-prod
-          path: artifact/data/
-          if-no-files-found: error
-          retention-days: 7
-      - uses: actions/upload-artifact@v4
-        if: inputs.test_mode == true
-        with:
-          name: ltb-yfinance-data-test
-          path: artifact/data/
-          if-no-files-found: error
-          retention-days: 7
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ltb-yfinance-mapping-update
-          path: artifact/mapping/
-          if-no-files-found: error
-          retention-days: 7
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ltb-yfinance-reports
-          path: artifact/reports/
-          if-no-files-found: error
-          retention-days: 7
-
-  commit_mapping_updates:
-    name: Commit mapping status updates
-    needs: [verify_pipeline, build_yfinance_data]
-    if: >-
-      always() &&
-      needs.verify_pipeline.result == 'success' &&
-      needs.build_yfinance_data.result == 'success' &&
-      (
-        (github.event_name == 'workflow_dispatch' && inputs.test_mode == true) ||
-        (
-          github.ref == 'refs/heads/main' &&
-          (
-            (github.event_name == 'schedule' && vars.PAGES_DEPLOYMENT_ENABLED == 'true') ||
-            (github.event_name == 'workflow_dispatch' && (inputs.publish == true || inputs.retry_failed == true))
-          )
-        )
-      )
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-      - name: Set up Python 3.13
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.13'
-          cache: pip
-          cache-dependency-path: pipelines/long-term-breakout-screener/pyproject.toml
-      - name: Install yfinance pipeline dependencies
+          cache-dependency-path: |
+            pipelines/long-term-breakout-screener/pyproject.toml
+            pipelines/yfinance-screener-data/pyproject.toml
+      - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install -e ./pipelines/long-term-breakout-screener
-      - uses: actions/download-artifact@v4
-        with:
-          name: ltb-yfinance-mapping-update
-          path: incoming/mapping
-      - name: Validate mapping status diff
+          python -m pip install -e ./pipelines/yfinance-screener-data
+      - name: Run test-mode fixture shared+strategy smoke
+        if: inputs.test_mode == true
         run: |
-          if [[ "${{ inputs.test_mode }}" == "true" ]]; then
-            MAPPING_PATH="pipelines/long-term-breakout-screener/tests/fixtures/pipeline/yfinance-symbol-map.json"
-          else
-            MAPPING_PATH="pipelines/long-term-breakout-screener/config/yfinance-symbol-map.json"
-          fi
-          UPDATED_PATH="incoming/mapping/$MAPPING_PATH"
-          test -f "$UPDATED_PATH"
-          python -m ltb_yfinance.ci validate-mapping-diff \
-            --before "$MAPPING_PATH" \
-            --after "$UPDATED_PATH" \
-            --report-file "$RUNNER_TEMP/mapping-diff-report.json"
-      - name: Commit allowed mapping update
+          python -m yfinance_screener_data --fixtures -e TEST --output-dir "$GITHUB_WORKSPACE/data/yfinance-screener-data/test" --now 2026-12-27T15:29:28+05:30
+          python -m ltb_yfinance --shared-data-dir "$GITHUB_WORKSPACE/data/yfinance-screener-data/test" --output-dir "$GITHUB_WORKSPACE/data/long-term-breakout-screener/test" --indices-file "$GITHUB_WORKSPACE/pipelines/long-term-breakout-screener/config/indices.json" --now 2026-12-27T15:29:28+05:30
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from ltb_yfinance.validation import validate_output_directory
+          validate_output_directory(Path(os.environ['GITHUB_WORKSPACE']) / 'data/long-term-breakout-screener/test')
+          print('ok')
+          PY
+      - name: Restore shared production data from gh-pages
+        if: inputs.test_mode != true
         run: |
           set -euo pipefail
+          git fetch --depth=1 origin gh-pages:refs/remotes/origin/gh-pages
+          git archive origin/gh-pages data/yfinance-screener-data/prod | tar -x
+          test -f data/yfinance-screener-data/prod/manifest.json
+      - name: Run strategy from shared production data
+        if: inputs.test_mode != true
+        run: |
+          python -m ltb_yfinance --shared-data-dir "$GITHUB_WORKSPACE/data/yfinance-screener-data/prod" --output-dir "$GITHUB_WORKSPACE/data/long-term-breakout-screener/prod" --indices-file "$GITHUB_WORKSPACE/pipelines/long-term-breakout-screener/config/indices.json"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from ltb_yfinance.validation import validate_output_directory
+          validate_output_directory(Path(os.environ['GITHUB_WORKSPACE']) / 'data/long-term-breakout-screener/prod')
+          print('ok')
+          PY
+      - name: Assemble strategy data artifact
+        run: |
           if [[ "${{ inputs.test_mode }}" == "true" ]]; then
-            MAPPING_PATH="pipelines/long-term-breakout-screener/tests/fixtures/pipeline/yfinance-symbol-map.json"
+            ENV=test
           else
-            MAPPING_PATH="pipelines/long-term-breakout-screener/config/yfinance-symbol-map.json"
+            ENV=prod
           fi
-          UPDATED_PATH="incoming/mapping/$MAPPING_PATH"
-          if cmp -s "$MAPPING_PATH" "$UPDATED_PATH"; then
-            echo "No mapping status changes to commit."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          cp "$UPDATED_PATH" "$MAPPING_PATH"
-          git add -- "$MAPPING_PATH"
-          STAGED="$(git diff --cached --name-only)"
-          if [[ "$STAGED" != "$MAPPING_PATH" ]]; then
-            echo "Unexpected staged files: $STAGED" >&2
-            exit 1
-          fi
-          git commit -m "Update yfinance mapping status [skip ci]"
-          if [[ "${{ inputs.test_mode }}" == "true" ]]; then
-            echo "Test-mode dry-run mapping commit created (not pushed):"
-            git show --stat --oneline HEAD
-            exit 0
-          fi
-          BRANCH="${GITHUB_REF_NAME:-main}"
-          for attempt in 1 2; do
-            if git push origin "HEAD:${BRANCH}"; then
-              echo "Pushed mapping update to ${BRANCH}."
-              exit 0
-            fi
-            if [[ "$attempt" == "1" ]]; then
-              git fetch origin "${BRANCH}"
-              if ! git rebase "origin/${BRANCH}"; then
-                git rebase --abort || true
-                echo "Mapping update could not be rebased onto origin/${BRANCH}." >&2
-                exit 1
-              fi
-              git show "HEAD^:${MAPPING_PATH}" > "$RUNNER_TEMP/mapping-rebased-base.json"
-              python -m ltb_yfinance.ci validate-mapping-diff \
-                --before "$RUNNER_TEMP/mapping-rebased-base.json" \
-                --after "$MAPPING_PATH"
-            else
-              echo "Failed to push mapping update after retry." >&2
-              exit 1
-            fi
-          done
+          mkdir -p "$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener"
+          cp -a "$GITHUB_WORKSPACE/data/long-term-breakout-screener/$ENV" "$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener/"
+          test -f "$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener/$ENV/summary.json"
+          test -f "$GITHUB_WORKSPACE/artifact/data/long-term-breakout-screener/$ENV/breakouts.json"
+      - uses: actions/upload-artifact@v4
+        if: inputs.test_mode != true
+        with:
+          name: ltb-data-prod
+          path: artifact/data/
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: inputs.test_mode == true
+        with:
+          name: ltb-strategy-data-test
+          path: artifact/data/
+          if-no-files-found: error
+          retention-days: 7
 
   deploy:
-    name: Deploy yfinance screener artifacts
-    needs: [verify_pipeline, build_site, build_yfinance_data, commit_mapping_updates]
+    name: Deploy strategy artifacts
+    needs: [verify_pipeline, build_site, build_strategy_data]
     if: >-
       always() &&
       github.ref == 'refs/heads/main' &&
       !cancelled() &&
       (
         (
+          github.event_name == 'workflow_run' &&
+          github.event.workflow_run.conclusion == 'success' &&
+          needs.verify_pipeline.result == 'success' &&
+          needs.build_strategy_data.result == 'success'
+        ) ||
+        (
           github.event_name == 'schedule' &&
           vars.PAGES_DEPLOYMENT_ENABLED == 'true' &&
           needs.verify_pipeline.result == 'success' &&
-          needs.build_yfinance_data.result == 'success' &&
-          needs.commit_mapping_updates.result == 'success'
+          needs.build_strategy_data.result == 'success'
         ) ||
         (
           github.event_name == 'workflow_dispatch' &&
           inputs.test_mode != true &&
           inputs.publish_site == true &&
           inputs.publish != true &&
-          inputs.retry_failed != true &&
           needs.verify_pipeline.result == 'success' &&
           needs.build_site.result == 'success'
         ) ||
         (
           github.event_name == 'workflow_dispatch' &&
           inputs.test_mode != true &&
-          (inputs.publish == true || inputs.retry_failed == true) &&
+          inputs.publish == true &&
           needs.verify_pipeline.result == 'success' &&
-          needs.build_yfinance_data.result == 'success' &&
-          needs.commit_mapping_updates.result == 'success' &&
+          needs.build_strategy_data.result == 'success' &&
           (needs.build_site.result == 'success' || needs.build_site.result == 'skipped')
         )
       )
@@ -414,6 +246,6 @@ jobs:
       include-nhb-data: false
       include-nhb-site: false
       include-ltb-site: ${{ needs.build_site.result == 'success' }}
-      include-ltb-data: false
-      include-ltb-yfinance-data: ${{ needs.build_yfinance_data.result == 'success' }}
-
+      include-ltb-data: ${{ needs.build_strategy_data.result == 'success' }}
+      include-ltb-yfinance-data: false
+      include-ltb-shared-data: false
