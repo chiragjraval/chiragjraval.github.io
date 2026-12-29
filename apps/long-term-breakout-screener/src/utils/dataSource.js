@@ -6,7 +6,7 @@ export const LTB_DATA_HELP_ITEMS = Object.freeze([
   Object.freeze({
     id: 'sources',
     title: 'Data sources',
-    body: 'YFinance (OHLC) is the default source, built from yfinance daily OHLCV and weekly prices. The canonical strategy dataset path (/data/long-term-breakout-screener/prod/) is retained as the alternate source during migration and will carry the promoted Python strategy output after cutover. Indices remain Screener-sourced in both views.',
+    body: 'The default dataset is the promoted Python pipeline output (yfinance OHLCV + Screener fundamentals/indices), published at the canonical path /data/long-term-breakout-screener/prod/. Indices remain Screener-sourced.',
   }),
   Object.freeze({
     id: 'adjustments',
@@ -90,7 +90,7 @@ export function resolveLtbDataSources({ env = {}, isDev = false, baseUrl = '/' }
     : '/data/long-term-breakout-screener/prod/';
   const defaultYfinance = isDev
     ? `${devBase}ltb-data/yfinance/test/`
-    : '/data/long-term-breakout-screener/yfinance/prod/';
+    : '/data/long-term-breakout-screener/prod/';
 
   return {
     yfinance: {

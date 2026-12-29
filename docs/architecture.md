@@ -1,4 +1,4 @@
-# Architecture
+﻿# Architecture
 
 This repository contains a static personal website and independently built
 financial analytics apps. The planned canonical host is
@@ -16,7 +16,7 @@ apps/long-term-breakout-screener/            React/Vite app; selects one static 
   reads data/long-term-breakout-screener/yfinance/prod/ Python/YFinance dataset
 pipelines/long-term-breakout-screener/       Java/Maven collector and analyzer
 pipelines/long-term-breakout-screener-yfinance/ Python collector and analyzer
-pipelines/common-screener-components/        Java library shared by Java pipelines
+(removed; shared pipeline code lives per pipeline)/        Java library shared by Java pipelines
 apps/nhb-residex-comparison/                 React/Vite NHB and NIFTY comparison app
 data/nhb-residex/{test,dev,prod}/            City and weekly benchmark JSON
 pipelines/nhb-residex/                       Java collection and normalization
@@ -44,7 +44,7 @@ pipelines/nhb-residex/                       Java collection and normalization
   `ChartTooltip`) with quick range presets and a dual-handle custom range
   slider, and reusable grid/filter/stat/status components. It is not
   independently deployed; apps consume it through a Vite source alias.
-- **Pipelines and data:** `pipelines/common-screener-components/` is a Maven
+- **Pipelines and data:** `(removed; shared pipeline code lives per pipeline)/` is a Maven
   library aggregator module used by screener collectors. It provides HTTP
   pacing and retry, Screener query/chart/attribute extractors, EMA/percentile
   utilities, and JSON mapper/atomic writer helpers.
@@ -194,7 +194,7 @@ weighted composite price divided by the matched index-point value.
 - `mvn test` runs fixture-only tests for all Maven modules (`common-screener-components`,
   `long-term-breakout-screener`, and `nhb-residex`) without live network
   requests. The targeted screener test command is
-  `mvn -B -pl pipelines/common-screener-components,pipelines/long-term-breakout-screener -am test`.
+  `mvn -B -pl (removed; shared pipeline code lives per pipeline),pipelines/long-term-breakout-screener -am test`.
 - New pipeline live runs use two steps because `exec:java` with `-am` executes
   on parent/common modules: first
   `mvn -B -pl pipelines/long-term-breakout-screener -am install -DskipTests`,
@@ -213,3 +213,4 @@ weighted composite price divided by the matched index-point value.
 - Scheduled data workflows refresh data without rebuilding the frontend;
   `deploy.yml` overlays only explicitly requested paths.
 - The Maven root is an aggregator, not the owner of the frontend lifecycle.
+

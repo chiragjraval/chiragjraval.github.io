@@ -37,7 +37,7 @@ test('source registry resolves production and dev defaults plus environment over
   assert.deepEqual(production.yfinance, {
     id: 'yfinance',
     label: 'YFinance (OHLC)',
-    baseUrl: '/data/long-term-breakout-screener/yfinance/prod/',
+    baseUrl: '/data/long-term-breakout-screener/prod/',
   });
 
   const development = resolveLtbDataSources({
@@ -140,9 +140,8 @@ test('mapping failure notice is yfinance-only and reflects positive failure rate
 test('data help text documents sources, adjustments, overrides, and mapping retries', () => {
   const text = LTB_DATA_HELP_ITEMS.map((item) => `${item.title} ${item.body}`).join(' ');
   assert.equal(LTB_DATA_HELP_ITEMS.length, 4);
-  assert.match(text, /YFinance \(OHLC\) is the default source/);
-  assert.match(text, /canonical strategy dataset path/);
-  assert.match(text, /YFinance \(OHLC\)/);
+  assert.match(text, /promoted Python pipeline output/);
+  assert.match(text, /canonical path \/data\/long-term-breakout-screener\/prod\//);
   assert.match(text, /Indices remain Screener-sourced/);
   assert.match(text, /auto_adjust=False/);
   assert.match(text, /dividends are not adjusted/);

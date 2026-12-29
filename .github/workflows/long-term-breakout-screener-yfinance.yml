@@ -30,7 +30,6 @@ on:
       - .github/workflows/long-term-breakout-screener-yfinance.yml
       - .github/workflows/yfinance-screener-data.yml
       - .github/workflows/deploy.yml
-      - apps/common-screener-components/**
       - apps/long-term-breakout-screener/**
       - pipelines/long-term-breakout-screener/src/**
       - pipelines/long-term-breakout-screener/tests/**

@@ -1,17 +1,17 @@
-# Chirag Raval - Financial Data Lab
+﻿# Chirag Raval - Financial Data Lab
 
-A personal website and a collection of focused financial analytics tools. Java
-pipelines produce static JSON consumed by independently built React/Vite
-frontends and published to GitHub Pages through scoped workflows. The planned
-canonical host is `https://chiragjraval.github.io/`; the repository rename and
-live route cutover are gated on local validation and user approval.
+A personal website and a collection of focused financial analytics tools.
+Pipelines produce static JSON consumed by independently built React/Vite
+frontends and published to GitHub Pages through scoped workflows.
 
 ## Tech and layout
 
-- **Java 25 / Maven:** shared screener library at
-  `pipelines/common-screener-components`; executable pipelines at
-  `pipelines/long-term-breakout-screener` and `pipelines/nhb-residex`; generated
-  data under `data/long-term-breakout-screener/{test,prod}` and
+- **Python / Java:** Python pipelines at
+  `pipelines/yfinance-screener-data` (shared ingestion) and
+  `pipelines/long-term-breakout-screener` (strategy); Java pipeline at
+  `pipelines/nhb-residex`; generated data under
+  `data/yfinance-screener-data/{test,prod}`,
+  `data/long-term-breakout-screener/{test,prod}`, and
   `data/nhb-residex/{test,dev,prod}`.
 - **React 18 / Vite:** Long-Term Breakout Screener at
   `apps/long-term-breakout-screener` (custom SVG charts) and NHB Residex
@@ -22,53 +22,51 @@ live route cutover are gated on local validation and user approval.
   Data Lab landing page, and legacy-route transition pages.
   `shared/ui/site-shell.js`, `shared/config/site.js`, and `shared/theme/` hold
   the shared navigation shell, route registry, and design tokens.
-- **Workflows:** `.github/workflows/long-term-breakout-screener.yml` tests,
-  builds, collects, and publishes the new app/data; `.github/workflows/nhb-site.yml`
-  builds and publishes the static site and NHB app;
-  `.github/workflows/nhb-residex.yml` publishes NHB production data; and
+- **Workflows:** `.github/workflows/yfinance-screener-data.yml` collects shared
+  yfinance/screener data; `.github/workflows/long-term-breakout-screener-yfinance.yml`
+  builds the LTB strategy output from shared data and publishes it;
+  `.github/workflows/nhb-site.yml` builds and publishes the static site and NHB
+  app; `.github/workflows/nhb-residex.yml` publishes NHB production data; and
   `.github/workflows/deploy.yml` performs serialized, path-scoped Pages
   overlays.
 
-Target routes after the approved cutover:
+Target routes:
 
 - `/` - personal home
 - `/financial-data-lab/` - Financial Data Lab
 - `/financial-data-lab/long-term-breakout-screener/` - Long-Term Breakout Screener
 - `/financial-data-lab/nhb-residex/` - NHB Residex Comparison
+- `/data/yfinance-screener-data/prod/` - shared yfinance-screener data
 - `/data/long-term-breakout-screener/prod/` - LTB production JSON
 - `/data/nhb-residex/prod/` - NHB Residex and NIFTY JSON
 
 ## Handy commands
 
-Run Java commands from the repository root. The default mode is fixture/test
-mode and performs no live network requests.
+Python pipelines (fixture/test mode, no live network):
 
 ```powershell
-# Fixture-only tests for all Maven modules
-mvn test
+# Shared data pipeline
+cd pipelines/yfinance-screener-data
+python -m pytest -q
+python -m yfinance_screener_data --fixtures -e TEST --output-dir ../../data/yfinance-screener-data/test --now 2026-12-27T15:29:28+05:30
 
-# Targeted LTB Java fixture tests
-mvn -B -pl pipelines/common-screener-components,pipelines/long-term-breakout-screener -am test
+# LTB strategy from shared data
+cd ../long-term-breakout-screener
+python -m pytest -q
+python -m ltb_yfinance --shared-data-dir ../../data/yfinance-screener-data/test --output-dir ../../data/long-term-breakout-screener/test --indices-file config/indices.json --now 2026-12-27T15:29:28+05:30
+```
 
-# Local synthetic LTB test output, then live TEST smoke collection
-mvn -B -pl pipelines/long-term-breakout-screener -am install -DskipTests
-mvn -B -pl pipelines/long-term-breakout-screener exec:java "-Dexec.args=--fixtures -e TEST"
-mvn -B -pl pipelines/long-term-breakout-screener exec:java "-Dexec.args=--live -e TEST --max-pages 1"
+NHB (Java/Maven, from repo root):
 
-# NHB fixture tests and local synthetic output (offline)
+```powershell
 mvn -pl pipelines/nhb-residex test
 mvn -pl pipelines/nhb-residex exec:java
 ```
 
-Use the two-step install then `exec:java` commands for the LTB pipeline; the
-second command omits `-am` so Maven runs only the intended module. Live source
-requests require `--live`; production runs additionally require
-`-e PROD --confirm-prod`.
-
-Frontend commands:
+Frontend:
 
 ```powershell
-# Long-Term Breakout Screener (predev copies ignored test data for local dev)
+# Long-Term Breakout Screener
 Set-Location apps/long-term-breakout-screener
 npm ci
 npm test
@@ -87,25 +85,10 @@ npm run dev
 npm run build
 ```
 
-The frontend build uses Node.js 24.11.1 and npm. Production builds load data
-from `/data/long-term-breakout-screener/prod/` and `/data/nhb-residex/prod/`;
-test data is never included in a build or deployment artifact.
-
-## Scheduling and deployment gates
-
-The Long-Term Breakout Screener and NHB Residex data workflows are scheduled
-Friday 21:00 IST (`30 15 * * 5` UTC). Scheduled collection and push-triggered
-site deployment remain disabled until the repository Actions variable
-`PAGES_DEPLOYMENT_ENABLED` is set to the lowercase string `true`; setting the
-variable is optional and does not itself trigger a run. Production collection
-requires `--live -e PROD --confirm-prod` and workflow validation before
-publication. A manual LTB dispatch can use `publish=true` (production data
-collection and deployment) or `publish_site=true` (app build and deployment
-only); the NHB data workflow requires an explicit `publish=true` dispatch and
-`PAGES_DEPLOYMENT_ENABLED=true`. Pipelines write JSON only; publishing is
-handled by workflows.
-
-See [architecture](docs/architecture.md), [deployment](docs/deployment.md), and
-[adding apps and data](docs/adding-apps-and-data.md). Older restructure records
-are kept in [docs/repo-restructure-summary.md](docs/repo-restructure-summary.md)
-and [docs/repo-restructure-contracts.md](docs/repo-restructure-contracts.md).
+The frontend build uses Node.js 24.11.1 and npm. `npm test` is the fast default
+(fixture/component tests only); no live network is required. The predev copy
+step makes local `npm run dev` use ignored test data. Production builds set
+`VITE_BASE_PATH` per app, and Pages is deployed with a `404.html` copy of
+`index.html` so SPA routes and lazy chunks work with SPA fallback routing.
+Public routes omit the repository prefix because the site is expected to be
+served from the user-site root.

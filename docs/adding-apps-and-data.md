@@ -1,4 +1,4 @@
-# Adding apps and data
+﻿# Adding apps and data
 
 Keep application assets, generated data, and pipeline code in separate paths. Avoid a shared build or deployment step that replaces unrelated site content.
 
@@ -17,7 +17,7 @@ available until the repository rename and approved Pages cutover.
 
 ## Add a pipeline and dataset
 
-1. Put pipeline sources under `pipelines/<pipeline-id>/`; add a Maven module to the root `pom.xml` only when the pipeline uses Maven. Put shared Java collectors, parsers, indicators, and JSON helpers in a library module such as `pipelines/common-screener-components/` and depend on it from executable pipelines.
+1. Put pipeline sources under `pipelines/<pipeline-id>/`; add a Maven module to the root `pom.xml` only when the pipeline uses Maven. Put shared Java collectors, parsers, indicators, and JSON helpers in a library module such as `(removed; shared pipeline code lives per pipeline)/` and depend on it from executable pipelines.
 2. Write generated datasets under `data/<dataset-id>/{test,prod}`. Define and document the summary/breakouts/detail JSON contract consumed by the corresponding app. The Long-Term Breakout Screener writes schema version 3 `summary.json`, `breakouts.json`, and lazy-loaded `details/stocks/<screenerCompanyId>.json` / `details/indices/<indexId>.json`; index config is editable at `pipelines/long-term-breakout-screener/config/indices.json`. Its parallel yfinance pipeline publishes schema version 4 additive documents (OHLC, daily files, Supertrend/HLC EMA indicators, and `indicatorMetadata`), while the frontend accepts both schema versions 3 and 4 during rollout. Analysis charts derive benchmark calendar-year returns from the matching index detail already present in the dataset, so no separate benchmark endpoint is required.
 3. Keep local/test outputs ignored and out of published artifacts. Make production mode explicit; pipelines should write outputs, not perform Git operations or deployment.
 4. Require live-network and production safety gates for executable collectors (`--live`, `-e PROD`, `--confirm-prod`, and workflow `PAGES_DEPLOYMENT_ENABLED=true` for scheduled/automatic publication). For Maven executable modules, install first and then run `exec:java` without `-am` so the goal runs only on the intended module.
@@ -34,3 +34,4 @@ does not replace the Java pipeline's dataset. It uses one selected exchange
 history per stock, not summed NSE+BSE volumes, and applies split adjustments to
 OHLCV before weekly aggregation.
 The NHB Residex workflow runs Friday 21:00 IST (`30 15 * * 5` UTC).
+
