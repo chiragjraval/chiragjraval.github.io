@@ -5,7 +5,6 @@ import {
   ExpandableGrid,
   LoadingState,
   StatusBadge,
-  SyncedChartGroup,
 } from '@common-screener';
 import { buildChartData } from '../utils/detailData.js';
 import { filterBreakouts } from '../utils/breakoutFilters.js';
@@ -110,131 +109,6 @@ function HoldWeeksCell({ event }) {
     <span className="ltb-hold-value" title={label} aria-label={label}>
       {formatWeeks(event.holdWeeks)}
     </span>
-  );
-}
-
-function StockPriceVolumeTooltip({
-  activeDate,
-  weekly,
-  weeklyDates,
-  daily,
-  dailyDates,
-  breakouts,
-  duration,
-  indicatorVisibility,
-}) {
-  const model = buildStockTooltipModel({
-    activeDate,
-    weekly,
-    weeklyDates,
-    daily,
-    dailyDates,
-    quarterly: [],
-    quarterlyDates: [],
-    breakouts,
-    duration,
-    indicatorVisibility,
-  });
-  const { isDaily, activeRow, weeklyRow, matches, ohlc, close } = model;
-  return (
-    <div className="ltb-tooltip">
-      <div className="ltb-tooltip-head">
-        <strong>{formatDate(activeDate)}</strong>
-        <span>{isDaily ? 'Daily' : 'Week ending'} · Price/Volume</span>
-      </div>
-      {activeRow && (
-        <div className="ltb-tooltip-grid">
-          {ohlc ? (
-            <>
-              <TooltipRow label="Open" value={formatPrice(ohlc.open)} />
-              <TooltipRow label="High" value={formatPrice(ohlc.high)} />
-              <TooltipRow label="Low" value={formatPrice(ohlc.low)} />
-              <TooltipRow label="Close" value={formatPrice(ohlc.close)} />
-            </>
-          ) : (
-            <TooltipRow label="Price" value={formatPrice(close)} />
-          )}
-          <TooltipRow label="Volume" value={model.volume == null ? '—' : formatNumber(model.volume, 0)} />
-          {model.visibleIndicators.map((indicator) => (
-            <TooltipRow
-              key={indicator.key}
-              label={indicator.label}
-              value={indicator.key === 'supertrend' ? formatSupertrendValue(indicator) : formatPrice(indicator.value)}
-            />
-          ))}
-          <TooltipRow label="Volume EMA 50W" value={weeklyRow?.volumeEma50 == null ? '—' : formatNumber(weeklyRow.volumeEma50, 0)} />
-        </div>
-      )}
-      {matches.length > 0 && (
-        <div className="ltb-tooltip-block">
-          <p className="ltb-tooltip-block-title">Breakout</p>
-          {matches.map((event, index) => (
-            <div key={event.eventId || index} className="ltb-tooltip-breakout">
-              <div className="ltb-tooltip-breakout-head">
-                <StatusBadge label={event.isLongTerm ? 'Long-term' : 'Short-term'} tone={event.isLongTerm ? 'brand' : 'neutral'} />
-                {event.isAth && <StatusBadge label="ATH" tone="info" title="All-time-high breakout" />}
-                <StatusBadge status={event.status} />
-              </div>
-              <div className="ltb-tooltip-grid">
-                <TooltipRow label="Entry" value={formatDate(event.breakoutDate) + ' @ ' + formatPrice(event.entryPrice)} />
-                {Number.isFinite(event.returnPct) && <TooltipRow label="Total return" value={formatSignedPercent(event.returnPct)} />}
-              </div>
-            </div>
-          ))}
-        </div>
-      )}
-    </div>
-  );
-}
-
-function StockFundamentalsMomentumTooltip({
-  activeDate,
-  weekly,
-  weeklyDates,
-  daily,
-  dailyDates,
-  quarterly,
-  quarterlyDates,
-  duration,
-  indicatorVisibility,
-}) {
-  const model = buildStockTooltipModel({
-    activeDate,
-    weekly,
-    weeklyDates,
-    daily,
-    dailyDates,
-    quarterly,
-    quarterlyDates,
-    breakouts: [],
-    duration,
-    indicatorVisibility,
-  });
-  const { isDaily, weeklyRow, quarterRow } = model;
-  return (
-    <div className="ltb-tooltip">
-      <div className="ltb-tooltip-head">
-        <strong>{formatDate(activeDate)}</strong>
-        <span>Fundamentals / Momentum</span>
-      </div>
-      <div className="ltb-tooltip-grid">
-        <TooltipRow label="Momentum score" value={formatScore(weeklyRow?.momentumScore)} />
-      </div>
-      <div className="ltb-tooltip-block">
-        <p className="ltb-tooltip-block-title">Fundamentals{quarterRow ? ' · ' + formatQuarter(quarterRow.date) : ''}</p>
-        {quarterRow ? (
-          <div className="ltb-tooltip-grid">
-            <TooltipRow label="Sales TTM" value={formatCrore(quarterRow.salesTtm)} />
-            <TooltipRow label="Net profit TTM" value={formatCrore(quarterRow.netProfitTtm)} />
-            <TooltipRow label="Sales durability" value={quarterRow.salesDurability == null ? '—' : formatPercent(quarterRow.salesDurability, { digits: 1 })} />
-            <TooltipRow label="Net profit durability" value={quarterRow.netProfitDurability == null ? '—' : formatPercent(quarterRow.netProfitDurability, { digits: 1 })} />
-            <TooltipRow label="Fundamentals score" value={formatScore(quarterRow.fundamentalsScore)} />
-          </div>
-        ) : (
-          <p className="ltb-tooltip-empty">No reported quarter on or before this {isDaily ? 'date' : 'week'}.</p>
-        )}
-      </div>
-    </div>
   );
 }
 
@@ -522,35 +396,7 @@ export default function StockDetailPanel({
           onRangeChange={setChartRange}
         />
 
-        <SyncedChartGroup
-          dates={chartDates}
-          zoomable
-          showRangeControls={false}
-          rangeStartIndex={chartRange.startIndex}
-          rangeEndIndex={chartRange.endIndex}
-          onRangeChange={setChartRange}
-          renderTooltip={({ activeDate, anchorX, anchorY, containerWidth }) => {
-            const common = {
-              activeDate,
-              weekly: chartData.weekly,
-              weeklyDates: chartData.weeklyDates,
-              daily: chartData.daily,
-              dailyDates: chartData.dailyDates,
-              quarterly: chartData.quarterly,
-              quarterlyDates: chartData.quarterlyDates,
-              breakouts: visibleBreakouts,
-              duration: effectiveDuration,
-              indicatorVisibility: visibility,
-            };
-            const maxWidth = Math.min(320, Math.max(220, Math.floor(containerWidth * 0.3)));
-            const isRightColumn = Number.isFinite(anchorX) && anchorX > containerWidth * 0.62;
-            if (isRightColumn) {
-              return [{ key: 'fundamentals', content: <StockFundamentalsMomentumTooltip {...common} />, anchorX, anchorY, maxWidth }];
-            }
-            return [{ key: 'price', content: <StockPriceVolumeTooltip {...common} />, anchorX, anchorY, maxWidth }];
-          }}
-          className="ltb-synced-charts"
-        >
+        <div className="ltb-synced-charts">
           <div className="ltb-stock-chart-workspace">
             <div className="ltb-stock-chart-main">
               <div className="ltb-chart-legend" aria-label="Price chart legend">
@@ -591,6 +437,7 @@ export default function StockDetailPanel({
                 rangeStartIndex={chartRange.startIndex}
                 rangeEndIndex={chartRange.endIndex}
                 onRangeChange={setChartRange}
+                group={chartId}
               />
             </div>
 
@@ -603,7 +450,7 @@ export default function StockDetailPanel({
                 <LegendLine color={COLORS.netProfitDurability} label="Net profit durability" />
                 <LegendLine color={COLORS.fundamentalsScore} label="Composite score" dashed />
               </div>
-              <FundamentalsChart detail={detail} quarterly={chartData.quarterly} />
+              <FundamentalsChart detail={detail} quarterly={chartData.quarterly} group={chartId} />
               <div className="ltb-chart-legend" aria-label="Momentum score legend">
                 <LegendLine color={COLORS.momentum} label="Momentum score" />
               </div>
@@ -611,10 +458,11 @@ export default function StockDetailPanel({
                 detail={detail}
                 weekly={chartData.weekly}
                 duration={effectiveDuration}
+                group={chartId}
               />
             </div>
           </div>
-        </SyncedChartGroup>
+        </div>
       </div>
 
       <div className="ltb-detail-table">

@@ -1,235 +1,54 @@
-import React, { useMemo } from 'react';
-import {
-  BarSeries,
-  ChartFrame,
-  COLORS,
-  LineSeries,
-  Pane,
-  PointMarker,
-  floorIndex,
-  linearScale,
-  niceTicks,
-} from '@common-screener';
-import { parseQuarterly } from '../../utils/detailData.js';
-import {
-  STOCK_CHART_MARGINS,
-  buildDateTicks,
-  computeBarWidth,
-} from '../../utils/chartLayout.js';
-import {
-  formatCompactNumber,
-  formatMonthYear,
-  formatNumber,
-} from '../../utils/formatting.js';
+﻿import React, { useMemo } from 'react';
+import EChart from './EChart.jsx';
+import { COLORS } from '@common-screener';
+import { formatCompactNumber, formatDate, formatNumber, formatPercent, formatQuarter } from '../../utils/formatting.js';
 
-export default function FundamentalsChart({ detail, quarterly: quarterlyProp }) {
-  const quarterly = useMemo(
-    () => quarterlyProp || parseQuarterly(detail),
-    [quarterlyProp, detail],
-  );
-  const quarterlyDates = useMemo(
-    () => quarterly.map((row) => row.date).filter(Boolean),
-    [quarterly],
-  );
+function toNum(v){ const n=Number(v); return Number.isFinite(n)?n:null; }
+
+export default function FundamentalsChart({ detail, quarterly: quarterlyProp, group }) {
+  const quarterly = useMemo(() => Array.isArray(quarterlyProp) ? quarterlyProp : [], [quarterlyProp]);
+  const dates = useMemo(() => quarterly.map((r)=>r?.date).filter(Boolean), [quarterly]);
   const entity = detail?.entity || {};
 
-  return (
-    <ChartFrame
-      height={(width) => (width < 520 ? 284 : 348)}
-      margins={STOCK_CHART_MARGINS}
-      ariaLabel={`${entity.companyName || entity.companyCode || 'Stock'} quarterly revenue, net profit and fundamental durability chart`}
-    >
-      {(frame) => {
-        const { plot } = frame;
-        const domainStart = frame.domain?.[0];
-        const domainEnd = frame.domain?.[1];
-        const isInDomain = (date) => (
-          date != null
-          && (!domainStart || date >= domainStart)
-          && (!domainEnd || date <= domainEnd)
-        );
-        const quarterlyInDomain = quarterly.filter((row) => isInDomain(row.date));
-        const scaleQuarterly = quarterlyInDomain.length > 0 ? quarterlyInDomain : quarterly;
-        const tickDates = frame.dates.filter(isInDomain);
-        const moneyValues = [];
-        for (const row of scaleQuarterly) {
-          if (Number.isFinite(row.salesTtm)) moneyValues.push(row.salesTtm);
-          if (Number.isFinite(row.netProfitTtm)) moneyValues.push(row.netProfitTtm);
+  const option = useMemo(() => {
+    const sales = quarterly.map(r => toNum(r.salesTtm));
+    const profit = quarterly.map(r => toNum(r.netProfitTtm));
+    const moneyVals = [...sales, ...profit].filter(v=>v!=null);
+    let min = Math.min(0, ...moneyVals);
+    let max = Math.max(1, ...moneyVals);
+    if (min === max) { min -= 1; max += 1; }
+    const pad = (max-min)*0.08; min -= pad; max += pad;
+
+    return {
+      animation:false,
+      grid:{ left:62, right:48, top:28, bottom:34 },
+      tooltip:{ trigger:'axis', confine:true, axisPointer:{type:'cross'},
+        formatter:(params)=>{
+          const p=Array.isArray(params)?params:[]; const date=p[0]?.axisValue; const row=quarterly.find(r=>r.date===date);
+          if(!row) return '';
+          return `<div style="font-weight:700;margin-bottom:4px">${formatQuarter(row.date)} (${formatDate(row.date)})</div>
+          Sales TTM: ${formatCompactNumber(row.salesTtm)}<br/>
+          Net profit TTM: ${formatCompactNumber(row.netProfitTtm)}<br/>
+          Sales durability: ${row.salesDurability==null?'—':formatPercent(row.salesDurability,{digits:1})}<br/>
+          Net profit durability: ${row.netProfitDurability==null?'—':formatPercent(row.netProfitDurability,{digits:1})}<br/>
+          Fundamentals score: ${row.fundamentalsScore==null?'—':formatNumber(row.fundamentalsScore,0)}`;
         }
-        let minMoney = 0;
-        let maxMoney = 0;
-        for (const value of moneyValues) {
-          if (value < minMoney) minMoney = value;
-          if (value > maxMoney) maxMoney = value;
-        }
-        const lowerMoney = minMoney < 0 ? minMoney * 1.1 : 0;
-        let upperMoney = maxMoney > 0 ? maxMoney * 1.1 : 0;
-        if (lowerMoney === 0 && upperMoney === 0) {
-          upperMoney = 1;
-        }
-        const leftDomain = [lowerMoney, upperMoney];
-        const leftTicks = niceTicks(leftDomain[0], leftDomain[1], 4);
-        const yLeft = linearScale(leftDomain, [plot.bottom, plot.top]);
-        const baselineY = yLeft(0);
+      },
+      xAxis:{ type:'category', data:dates, axisLabel:{color:'#7a766f', hideOverlap:true, formatter:(v)=>{ const d=new Date(v+'T00:00:00Z'); return Number.isNaN(d.getTime())?v:String(d.getUTCFullYear()); }}, axisLine:{lineStyle:{color:'#ddd7cf'}}, axisTick:{show:false} },
+      yAxis:[
+        { type:'value', min, max, axisLabel:{color:'#7a766f', formatter:(v)=>formatCompactNumber(v)}, splitLine:{lineStyle:{color:'#efe9e1'}} },
+        { type:'value', min:0, max:100, axisLabel:{color:'#7a766f', formatter:(v)=>formatNumber(v,0)}, splitLine:{show:false} },
+      ],
+      series:[
+        { id:'sales', name:'Revenue TTM', type:'bar', stack:'fundamentals', data:sales.map((v,i)=>({value:v, itemStyle:{color:COLORS.revenue}})), barMaxWidth:18 },
+        { id:'profit', name:'Net profit TTM', type:'bar', stack:'fundamentals', data:profit.map((v,i)=>({value:v, itemStyle:{color:(v!=null && v<0)?COLORS.netProfitNegative:COLORS.netProfit}})), barMaxWidth:18 },
+        { id:'sales-dur', name:'Sales durability', type:'line', yAxisIndex:1, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.salesDurability,width:1.5}, itemStyle:{color:COLORS.salesDurability}, data:quarterly.map(r=>[r.date,toNum(r.salesDurability)]) },
+        { id:'profit-dur', name:'Net profit durability', type:'line', yAxisIndex:1, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.netProfitDurability,width:1.5}, itemStyle:{color:COLORS.netProfitDurability}, data:quarterly.map(r=>[r.date,toNum(r.netProfitDurability)]) },
+        { id:'score', name:'Fundamentals score', type:'line', yAxisIndex:1, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.fundamentalsScore,width:1.4,type:'dashed'}, itemStyle:{color:COLORS.fundamentalsScore}, data:quarterly.map(r=>[r.date,toNum(r.fundamentalsScore)]) },
+      ],
+      dataZoom:[{type:'inside',xAxisIndex:0,filterMode:'none',zoomOnMouseWheel:true,moveOnMouseMove:true,moveOnMouseWheel:false}],
+    };
+  }, [quarterly, dates]);
 
-        const yRight = linearScale([0, 100], [plot.bottom, plot.top]);
-
-        const barRows = quarterlyInDomain.length > 1 ? quarterlyInDomain : quarterly;
-        const xPositions = barRows.map((row) => frame.xForDate(row.date));
-        const barWidth = computeBarWidth(xPositions, {
-          min: 3,
-          max: 18,
-          ratio: 0.62,
-          maxGapRatio: 0.78,
-        });
-
-        const xTicks = buildDateTicks(
-          tickDates.length > 0 ? tickDates : frame.dates,
-          frame.xForDate,
-          frame.width < 480 ? 4 : 7,
-        ).map((tick) => ({ ...tick, label: formatMonthYear(tick.date) }));
-
-        const activeIndex = frame.activeDate
-          ? floorIndex(quarterlyDates, frame.activeDate)
-          : -1;
-        const activeQuarter = activeIndex >= 0 ? quarterly[activeIndex] : null;
-        const activeQuarterX = activeQuarter ? frame.xForDate(activeQuarter.date) : null;
-
-        return (
-          <>
-            <Pane
-              top={plot.top}
-              bottom={plot.bottom}
-              left={plot.left}
-              right={plot.right}
-              yScale={yLeft}
-              ticks={leftTicks}
-              formatTick={(value) => formatCompactNumber(value, 1)}
-              title="Revenue & Net Profit TTM (₹ Cr) · durability (%)"
-              showXAxis
-              xTicks={xTicks}
-            />
-
-            <g className="fdl-pane ltb-right-axis" aria-hidden="true">
-              <line
-                className="fdl-axis-line"
-                x1={plot.right}
-                x2={plot.right}
-                y1={plot.top}
-                y2={plot.bottom}
-              />
-              {[0, 50, 100].map((tick) => {
-                const y = yRight(tick);
-                return (
-                  <g key={`right-tick-${tick}`}>
-                    <line
-                      className="fdl-axis-line"
-                      x1={plot.right}
-                      x2={plot.right + 4}
-                      y1={y}
-                      y2={y}
-                    />
-                    <text
-                      className="fdl-axis-tick"
-                      x={plot.right + 8}
-                      y={y + 3}
-                      textAnchor="start"
-                    >
-                      {`${formatNumber(tick, 0)}%`}
-                    </text>
-                  </g>
-                );
-              })}
-            </g>
-
-            <g clipPath={frame.plotClipPath}>
-              <BarSeries
-                data={quarterly}
-                x={(row) => frame.xForDate(row.date)}
-                y={(row) => (row.salesTtm == null ? null : yLeft(row.salesTtm))}
-                value={(row) => row.salesTtm}
-                baselineY={baselineY}
-                width={barWidth}
-                fill={COLORS.revenue}
-                opacity={0.82}
-                getKey={(row, index) => `sales-${row.date || index}`}
-              />
-              <BarSeries
-                data={quarterly}
-                x={(row) => frame.xForDate(row.date)}
-                y={(row) => (row.netProfitTtm == null ? null : yLeft(row.netProfitTtm))}
-                value={(row) => row.netProfitTtm}
-                baselineY={baselineY}
-                width={barWidth}
-                fill={(row) => (
-                  row.netProfitTtm < 0 ? COLORS.netProfitNegative : COLORS.netProfit
-                )}
-                opacity={0.95}
-                getKey={(row, index) => `profit-${row.date || index}`}
-              />
-
-              <LineSeries
-                data={quarterly}
-                x={(row) => frame.xForDate(row.date)}
-                y={(row) => (row.salesDurability == null ? null : yRight(row.salesDurability))}
-                stroke={COLORS.salesDurability}
-                strokeWidth={1.75}
-              />
-              <LineSeries
-                data={quarterly}
-                x={(row) => frame.xForDate(row.date)}
-                y={(row) => (row.netProfitDurability == null ? null : yRight(row.netProfitDurability))}
-                stroke={COLORS.netProfitDurability}
-                strokeWidth={1.55}
-              />
-              <LineSeries
-                data={quarterly}
-                x={(row) => frame.xForDate(row.date)}
-                y={(row) => (row.fundamentalsScore == null ? null : yRight(row.fundamentalsScore))}
-                stroke={COLORS.fundamentalsScore}
-                strokeWidth={1.25}
-                strokeDasharray="4 3"
-                opacity={0.9}
-              />
-
-              {activeQuarter && Number.isFinite(activeQuarterX) && (
-                <>
-                  {Number.isFinite(activeQuarter.salesDurability) && (
-                    <PointMarker
-                      x={activeQuarterX}
-                      y={yRight(activeQuarter.salesDurability)}
-                      size={3.6}
-                      fill={COLORS.salesDurability}
-                      stroke={COLORS.surface}
-                      strokeWidth={1}
-                    />
-                  )}
-                  {Number.isFinite(activeQuarter.netProfitDurability) && (
-                    <PointMarker
-                      x={activeQuarterX}
-                      y={yRight(activeQuarter.netProfitDurability)}
-                      size={3.6}
-                      fill={COLORS.netProfitDurability}
-                      stroke={COLORS.surface}
-                      strokeWidth={1}
-                    />
-                  )}
-                  {Number.isFinite(activeQuarter.fundamentalsScore) && (
-                    <PointMarker
-                      x={activeQuarterX}
-                      y={yRight(activeQuarter.fundamentalsScore)}
-                      size={3.2}
-                      fill={COLORS.fundamentalsScore}
-                      stroke={COLORS.surface}
-                      strokeWidth={1}
-                    />
-                  )}
-                </>
-              )}
-            </g>
-          </>
-        );
-      }}
-    </ChartFrame>
-  );
+  return <EChart option={option} style={{width:'100%',height:'320px'}} group={group} ariaLabel={`${entity.companyName||entity.companyCode||'Stock'} quarterly fundamentals chart`} />;
 }
