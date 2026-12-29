@@ -1,7 +1,7 @@
 ﻿import { COLORS } from '../../../common-screener-components/src/charts/colors.js';
 import { formatCompactNumber, formatExitLabel, formatMonthYear, formatNumber, formatShortDate } from './formatting.js';
 import { normalizeIndicatorVisibility } from './chartPreferences.js';
-import { collectPriceDomainValues, getRowClose, getRowOhlc, hasCompleteOhlc, hasIndicatorValues } from './stockChartData.js';
+import { collectPriceDomainValues, getRowClose, getRowOhlc, hasMeaningfulOhlc, hasIndicatorValues } from './stockChartData.js';
 
 function toNum(v) { const n = Number(v); return Number.isFinite(n) ? n : null; }
 
@@ -43,11 +43,14 @@ export function buildStockPriceVolumeOption({
   const last = Math.max(0, dates.length - 1);
   const start = Math.max(0, Math.min(Number(rangeStartIndex) || 0, last));
   const end = Math.max(start, Math.min(Number(rangeEndIndex ?? last) || last, last));
+  const visibleCount = Math.max(1, end - start + 1);
+  // filterMode:'none' keeps peak lines visible but breaks auto bar width; compute explicit width.
+  const autoBarWidth = Math.max(1, Math.min(18, Math.floor((860 / visibleCount) * 0.68)));
   const visible = list.slice(start, end + 1);
   const scaleRows = visible.length > 0 ? visible : list;
 
   const visibility = normalizeIndicatorVisibility(indicatorVisibility);
-  const supportsOhlc = hasCompleteOhlc(list);
+  const supportsOhlc = hasMeaningfulOhlc(list);
   const useCandles = chartStyle !== 'closeLine' && supportsOhlc;
   const useVolumeWidth = chartStyle === 'volumeCandles' && supportsOhlc;
 
@@ -160,7 +163,8 @@ export function buildStockPriceVolumeOption({
       itemStyle: { color: COLORS.candleUp, color0: COLORS.candleDown, borderColor: COLORS.candleUp, borderColor0: COLORS.candleDown },
       encode: { x: 0, y: [1,2,3,4] },
       data: list.map((r) => [r.date, toNum(r.open), toNum(r.close), toNum(r.low), toNum(r.high)]),
-      barMaxWidth: 14,
+      barMaxWidth: 18,
+      barWidth: autoBarWidth,
       z: 3,
     });
   } else {
@@ -191,10 +195,25 @@ export function buildStockPriceVolumeOption({
   if (showEmaClose) series.push({ id:'ema-close', name:'EMA 50 close', type:'line', xAxisIndex:0,yAxisIndex:0, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.ema50Close,width:1.15,type:'dashed'}, itemStyle:{color:COLORS.ema50Close}, data:list.map(r=>[r.date,toNum(r.ema50)]), z:2 });
   if (showEmaLow) series.push({ id:'ema-low', name:'EMA 50 low', type:'line', xAxisIndex:0,yAxisIndex:0, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.ema50Low,width:1.15,type:'dashed'}, itemStyle:{color:COLORS.ema50Low}, data:list.map(r=>[r.date,toNum(r.ema50Low)]), z:2 });
 
-  // Peak lines - attach to first price series so it renders reliably
-  if (markLines.length > 0 && series.length > 0) {
-    series[0].markLine = { symbol:['none','none'], silent:true, label:{show:false}, data:markLines };
-  }
+  // Peak lines as regular line series (renders even when zoomed past endpoints)
+  markLines.forEach((pair, i) => {
+    const a = pair[0]; const b = pair[1];
+    series.push({
+      id: 'peak-' + i,
+      name: 'Peak',
+      type: 'line',
+      xAxisIndex: 0,
+      yAxisIndex: 0,
+      silent: true,
+      showSymbol: false,
+      animation: false,
+      clip: false,
+      lineStyle: a.lineStyle || { color: '#999', type: 'dashed', width: 1 },
+      data: [[a.xAxis, a.yAxis], [b.xAxis, b.yAxis]],
+      tooltip: { show: false },
+      z: 1,
+    });
+  });
   // Markers
   if (entryData.length > 0) series.push({ id:'entries', name:'Entry', type:'scatter', xAxisIndex:0,yAxisIndex:0, data:entryData, z:5, tooltip:{show:false} });
   if (exitData.length > 0) series.push({ id:'exits', name:'Exit', type:'scatter', xAxisIndex:0,yAxisIndex:0, data:exitData, z:5, tooltip:{show:false} });
@@ -203,7 +222,8 @@ export function buildStockPriceVolumeOption({
   series.push({
     id: 'volume', name: 'Volume', type: 'bar', xAxisIndex:1, yAxisIndex:1,
     data: list.map((r) => ({ value:[r.date, Math.max(0,toNum(r.volume)||0)], itemStyle:{ color: (toNum(r.close) ?? toNum(r.price) ?? 0) >= (toNum(r.open) ?? toNum(r.close) ?? 0) ? 'rgba(63,158,124,0.55)' : 'rgba(214,93,93,0.55)' } })),
-    barMaxWidth: 14,
+    barMaxWidth: 18,
+      barWidth: autoBarWidth,
     z: 2,
   });
   const volumeEmaSource = weeklyRows && weeklyRows.length ? weeklyRows : list;

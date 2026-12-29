@@ -5,14 +5,11 @@ import {
   ExpandableGrid,
   LoadingState,
   StatusBadge,
-  SyncedChartGroup,
-  nearestIndex,
 } from '@common-screener';
 import {
-  buildBreakoutMatches,
   buildChartData,
 } from '../utils/detailData.js';
-import { hasCompleteOhlc } from '../utils/stockChartData.js';
+import { hasMeaningfulOhlc } from '../utils/stockChartData.js';
 import { filterBreakouts } from '../utils/breakoutFilters.js';
 import {
   formatDate,
@@ -174,8 +171,11 @@ export default function IndexDetailPanel({
   detail,
   summaryIndex,
   priceScaleMode = 'log',
+  onPriceScaleChange,
   sharedFilters,
 }) {
+  const [scaleMode, setScaleMode] = useState(priceScaleMode);
+  useEffect(() => { setScaleMode(priceScaleMode); }, [priceScaleMode]);
   const chartData = useMemo(() => buildChartData(detail), [detail]);
   const visibleBreakouts = useMemo(
     () => (sharedFilters
@@ -183,7 +183,7 @@ export default function IndexDetailPanel({
       : chartData.breakouts),
     [chartData.breakouts, sharedFilters],
   );
-  const supportsOhlc = hasCompleteOhlc(chartData.weekly);
+  const supportsOhlc = hasMeaningfulOhlc(chartData.weekly);
   const entity = detail?.entity || summaryIndex || {};
   const latestRow = chartData.weekly[chartData.weekly.length - 1] || null;
   const name = entity.name || summaryIndex?.name || entity.indexId || 'Index';
@@ -230,8 +230,16 @@ export default function IndexDetailPanel({
           </span>
         </div>
       </div>
-
       <div className="ltb-charts-card">
+        <div className="ltb-chart-controls ltb-chart-controls-row" role="group" aria-label="Index chart controls">
+          <div className="ltb-chart-control-group">
+            <span className="ltb-chart-control-label">Scale</span>
+            <div className="ltb-segmented-control" role="group" aria-label="Price scale">
+              <button type="button" className={`ltb-segment-button${scaleMode !== 'linear' ? ' is-active' : ''}`} aria-pressed={scaleMode !== 'linear'} onClick={() => { setScaleMode('log'); onPriceScaleChange?.('log'); }}>Log</button>
+              <button type="button" className={`ltb-segment-button${scaleMode === 'linear' ? ' is-active' : ''}`} aria-pressed={scaleMode === 'linear'} onClick={() => { setScaleMode('linear'); onPriceScaleChange?.('linear'); }}>Linear</button>
+            </div>
+          </div>
+        </div>
         <div className="ltb-synced-charts">
           <div className="ltb-chart-legend" aria-label="Index chart legend">
             <LegendLine color={COLORS.price} label={supportsOhlc ? 'OHLC candles' : 'Price'} />

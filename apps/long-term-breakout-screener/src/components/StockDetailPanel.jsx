@@ -13,7 +13,7 @@ import {
   writeChartPreferences,
 } from '../utils/chartPreferences.js';
 import {
-  hasCompleteOhlc,
+  hasMeaningfulOhlc,
   hasIndicatorValues,
 } from '../utils/stockChartData.js';
 import {
@@ -262,7 +262,7 @@ export default function StockDetailPanel({
     setChartRange({ startIndex: next.startIndex, endIndex: next.endIndex });
   }, [chartDates.join('|')]);
 
-  const supportsOhlc = hasCompleteOhlc(activeRows);
+  const supportsOhlc = hasMeaningfulOhlc(activeRows);
   const effectiveChartStyle = preferences.chartStyle !== 'closeLine' && supportsOhlc
     ? preferences.chartStyle
     : 'closeLine';

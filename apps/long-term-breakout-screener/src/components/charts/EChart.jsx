@@ -12,6 +12,7 @@ export default function EChart({
   notMerge = false,
   lazyUpdate = true,
   replaceMerge,
+  chartRef: externalChartRef,
 }) {
   const containerRef = useRef(null);
   const chartRef = useRef(null);
@@ -25,6 +26,7 @@ export default function EChart({
 
     const chart = echarts.init(el, undefined, { renderer: 'canvas' });
     chartRef.current = chart;
+    if (externalChartRef) externalChartRef.current = chart;
     if (group) {
       chart.group = group;
       echarts.connect(group);
@@ -50,6 +52,7 @@ export default function EChart({
       else window.removeEventListener('resize', handleResize);
       if (!chart.isDisposed()) chart.dispose();
       chartRef.current = null;
+      if (externalChartRef) externalChartRef.current = null;
     };
   }, [group]);
 

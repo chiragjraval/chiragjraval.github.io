@@ -44,6 +44,16 @@ export function hasCompleteOhlc(rows) {
   return list.length > 0 && list.every((row) => getRowOhlc(row) !== null);
 }
 
+export function hasMeaningfulOhlc(rows) {
+  const list = Array.isArray(rows) ? rows : [];
+  if (!hasCompleteOhlc(list)) return false;
+  // Treat flat OHLC (all O==H==L==C across rows) as close-only data.
+  return list.some((row) => {
+    const ohlc = getRowOhlc(row);
+    return ohlc && (ohlc.high !== ohlc.low || ohlc.open !== ohlc.close);
+  });
+}
+
 export function normalizeSupertrendDirection(value) {
   if (value == null || value === '') {
     return null;
