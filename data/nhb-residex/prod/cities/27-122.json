@@ -1,497 +1,552 @@
 {
-  "city" : {
-    "stateId" : "27",
-    "stateName" : "Maharashtra",
-    "cityId" : "122",
-    "cityName" : "Thane"
+  "city": {
+    "stateId": "27",
+    "stateName": "Maharashtra",
+    "cityId": "122",
+    "cityName": "Thane"
   },
-  "valueUnit" : "INR per sq. ft.",
-  "source" : "NHB Residex",
-  "observations" : [ {
-    "quarterEnd" : "2013-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 10501.0,
-    "weightedAverageLessThan60" : 10309.0,
-    "weightedAverage60To110" : 10660.0,
-    "weightedAverageGreaterThan110" : 12513.0,
-    "hfcIndex" : 74.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2013-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 11011.0,
-    "weightedAverageLessThan60" : 10750.0,
-    "weightedAverage60To110" : 11279.0,
-    "weightedAverageGreaterThan110" : 13210.0,
-    "hfcIndex" : 77.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2013-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 11429.0,
-    "weightedAverageLessThan60" : 11197.0,
-    "weightedAverage60To110" : 11651.0,
-    "weightedAverageGreaterThan110" : 13548.0,
-    "hfcIndex" : 80.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2014-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 11895.0,
-    "weightedAverageLessThan60" : 11667.0,
-    "weightedAverage60To110" : 12131.0,
-    "weightedAverageGreaterThan110" : 13803.0,
-    "hfcIndex" : 83.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2014-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 12133.0,
-    "weightedAverageLessThan60" : 11932.0,
-    "weightedAverage60To110" : 12363.0,
-    "weightedAverageGreaterThan110" : 13579.0,
-    "hfcIndex" : 85.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2014-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 12163.0,
-    "weightedAverageLessThan60" : 12013.0,
-    "weightedAverage60To110" : 12303.0,
-    "weightedAverageGreaterThan110" : 13577.0,
-    "hfcIndex" : 85.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2014-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 12352.0,
-    "weightedAverageLessThan60" : 12160.0,
-    "weightedAverage60To110" : 12551.0,
-    "weightedAverageGreaterThan110" : 13958.0,
-    "hfcIndex" : 87.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2015-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 12673.0,
-    "weightedAverageLessThan60" : 12407.0,
-    "weightedAverage60To110" : 12983.0,
-    "weightedAverageGreaterThan110" : 14550.0,
-    "hfcIndex" : 89.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2015-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 12972.0,
-    "weightedAverageLessThan60" : 12681.0,
-    "weightedAverage60To110" : 13271.0,
-    "weightedAverageGreaterThan110" : 15429.0,
-    "hfcIndex" : 91.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2015-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 13448.0,
-    "weightedAverageLessThan60" : 13149.0,
-    "weightedAverage60To110" : 13768.0,
-    "weightedAverageGreaterThan110" : 15837.0,
-    "hfcIndex" : 94.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2015-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 13716.0,
-    "weightedAverageLessThan60" : 13400.0,
-    "weightedAverage60To110" : 14090.0,
-    "weightedAverageGreaterThan110" : 15897.0,
-    "hfcIndex" : 96.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2016-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 13989.0,
-    "weightedAverageLessThan60" : 13779.0,
-    "weightedAverage60To110" : 14148.0,
-    "weightedAverageGreaterThan110" : 16355.0,
-    "hfcIndex" : 98.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2016-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 14207.0,
-    "weightedAverageLessThan60" : 13958.0,
-    "weightedAverage60To110" : 14444.0,
-    "weightedAverageGreaterThan110" : 16527.0,
-    "hfcIndex" : 100.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2016-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 14352.0,
-    "weightedAverageLessThan60" : 13962.0,
-    "weightedAverage60To110" : 14858.0,
-    "weightedAverageGreaterThan110" : 16587.0,
-    "hfcIndex" : 101.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2016-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 14391.0,
-    "weightedAverageLessThan60" : 13968.0,
-    "weightedAverage60To110" : 14942.0,
-    "weightedAverageGreaterThan110" : 16785.0,
-    "hfcIndex" : 101.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2017-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 14451.0,
-    "weightedAverageLessThan60" : 13879.0,
-    "weightedAverage60To110" : 15282.0,
-    "weightedAverageGreaterThan110" : 16785.0,
-    "hfcIndex" : 102.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2017-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 14109.0,
-    "weightedAverageLessThan60" : 13543.0,
-    "weightedAverage60To110" : 14936.0,
-    "weightedAverageGreaterThan110" : 16345.0,
-    "hfcIndex" : 99.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2017-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 13848.0,
-    "weightedAverageLessThan60" : 13332.0,
-    "weightedAverage60To110" : 14570.0,
-    "weightedAverageGreaterThan110" : 16240.0,
-    "hfcIndex" : 97.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2017-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 14163.0,
-    "weightedAverageLessThan60" : 13681.0,
-    "weightedAverage60To110" : 14816.0,
-    "weightedAverageGreaterThan110" : 16622.0,
-    "hfcIndex" : 99.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2018-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 14289.0,
-    "weightedAverageLessThan60" : 13796.0,
-    "weightedAverage60To110" : 14959.0,
-    "weightedAverageGreaterThan110" : 16773.0,
-    "hfcIndex" : 100.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2018-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 14794.0,
-    "weightedAverageLessThan60" : 14330.0,
-    "weightedAverage60To110" : 15252.0,
-    "weightedAverageGreaterThan110" : 16918.0,
-    "hfcIndex" : 103.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2018-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 15268.0,
-    "weightedAverageLessThan60" : 14956.0,
-    "weightedAverage60To110" : 15515.0,
-    "weightedAverageGreaterThan110" : 17095.0,
-    "hfcIndex" : 107.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2018-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 15279.0,
-    "weightedAverageLessThan60" : 15078.0,
-    "weightedAverage60To110" : 15419.0,
-    "weightedAverageGreaterThan110" : 16574.0,
-    "hfcIndex" : 107.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2019-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 15372.0,
-    "weightedAverageLessThan60" : 15230.0,
-    "weightedAverage60To110" : 15434.0,
-    "weightedAverageGreaterThan110" : 16526.0,
-    "hfcIndex" : 107.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2019-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 15520.0,
-    "weightedAverageLessThan60" : 15372.0,
-    "weightedAverage60To110" : 15499.0,
-    "weightedAverageGreaterThan110" : 17268.0,
-    "hfcIndex" : 108.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2019-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 15931.0,
-    "weightedAverageLessThan60" : 15873.0,
-    "weightedAverage60To110" : 15755.0,
-    "weightedAverageGreaterThan110" : 17685.0,
-    "hfcIndex" : 111.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2019-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16203.0,
-    "weightedAverageLessThan60" : 15964.0,
-    "weightedAverage60To110" : 16296.0,
-    "weightedAverageGreaterThan110" : 18212.0,
-    "hfcIndex" : 113.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2020-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16500.0,
-    "weightedAverageLessThan60" : 16345.0,
-    "weightedAverage60To110" : 16477.0,
-    "weightedAverageGreaterThan110" : 18349.0,
-    "hfcIndex" : 115.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2020-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16733.0,
-    "weightedAverageLessThan60" : 16569.0,
-    "weightedAverage60To110" : 16788.0,
-    "weightedAverageGreaterThan110" : 18177.0,
-    "hfcIndex" : 117.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2020-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16281.0,
-    "weightedAverageLessThan60" : 16067.0,
-    "weightedAverage60To110" : 16457.0,
-    "weightedAverageGreaterThan110" : 17489.0,
-    "hfcIndex" : 114.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2020-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16299.0,
-    "weightedAverageLessThan60" : 16253.0,
-    "weightedAverage60To110" : 16189.0,
-    "weightedAverageGreaterThan110" : 17504.0,
-    "hfcIndex" : 114.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2021-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16011.0,
-    "weightedAverageLessThan60" : 16006.0,
-    "weightedAverage60To110" : 15781.0,
-    "weightedAverageGreaterThan110" : 17548.0,
-    "hfcIndex" : 112.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2021-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16116.0,
-    "weightedAverageLessThan60" : 16105.0,
-    "weightedAverage60To110" : 15908.0,
-    "weightedAverageGreaterThan110" : 17577.0,
-    "hfcIndex" : 113.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2021-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16132.0,
-    "weightedAverageLessThan60" : 16122.0,
-    "weightedAverage60To110" : 15883.0,
-    "weightedAverageGreaterThan110" : 17847.0,
-    "hfcIndex" : 113.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2021-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16086.0,
-    "weightedAverageLessThan60" : 16056.0,
-    "weightedAverage60To110" : 15846.0,
-    "weightedAverageGreaterThan110" : 17959.0,
-    "hfcIndex" : 112.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2022-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16208.0,
-    "weightedAverageLessThan60" : 16118.0,
-    "weightedAverage60To110" : 16090.0,
-    "weightedAverageGreaterThan110" : 17956.0,
-    "hfcIndex" : 113.0,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2022-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16264.0,
-    "weightedAverageLessThan60" : 16174.0,
-    "weightedAverage60To110" : 16149.0,
-    "weightedAverageGreaterThan110" : 17994.0,
-    "hfcIndex" : 113.64,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2022-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16377.0,
-    "weightedAverageLessThan60" : 16198.0,
-    "weightedAverage60To110" : 16424.0,
-    "weightedAverageGreaterThan110" : 18031.0,
-    "hfcIndex" : 114.43,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2022-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16593.0,
-    "weightedAverageLessThan60" : 16409.0,
-    "weightedAverage60To110" : 16623.0,
-    "weightedAverageGreaterThan110" : 18406.0,
-    "hfcIndex" : 115.94,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2023-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16709.0,
-    "weightedAverageLessThan60" : 16590.0,
-    "weightedAverage60To110" : 16604.0,
-    "weightedAverageGreaterThan110" : 18699.0,
-    "hfcIndex" : 116.75,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2023-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16733.0,
-    "weightedAverageLessThan60" : 16528.0,
-    "weightedAverage60To110" : 16744.0,
-    "weightedAverageGreaterThan110" : 18913.0,
-    "hfcIndex" : 116.92,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2023-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 16984.0,
-    "weightedAverageLessThan60" : 16699.0,
-    "weightedAverage60To110" : 17096.0,
-    "weightedAverageGreaterThan110" : 19377.0,
-    "hfcIndex" : 118.67,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2023-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 17080.0,
-    "weightedAverageLessThan60" : 16677.0,
-    "weightedAverage60To110" : 17401.0,
-    "weightedAverageGreaterThan110" : 19431.0,
-    "hfcIndex" : 119.34,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2024-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 17502.0,
-    "weightedAverageLessThan60" : 16829.0,
-    "weightedAverage60To110" : 18249.0,
-    "weightedAverageGreaterThan110" : 20062.0,
-    "hfcIndex" : 122.29,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2024-06-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 17799.0,
-    "weightedAverageLessThan60" : 17056.0,
-    "weightedAverage60To110" : 18686.0,
-    "weightedAverageGreaterThan110" : 20230.0,
-    "hfcIndex" : 124.37,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2024-09-30",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 18008.0,
-    "weightedAverageLessThan60" : 17280.0,
-    "weightedAverage60To110" : 18938.0,
-    "weightedAverageGreaterThan110" : 20000.0,
-    "hfcIndex" : 125.82,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2024-12-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 18453.0,
-    "weightedAverageLessThan60" : 17626.0,
-    "weightedAverage60To110" : 19511.0,
-    "weightedAverageGreaterThan110" : 20706.0,
-    "hfcIndex" : 128.94,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2025-03-31",
-    "baseYear" : "2017-18",
-    "weightedAverageComposite" : 18559.0,
-    "weightedAverageLessThan60" : 17707.0,
-    "weightedAverage60To110" : 19630.0,
-    "weightedAverageGreaterThan110" : 20999.0,
-    "hfcIndex" : 129.67,
-    "sourceEndpoint" : "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2025-06-30",
-    "baseYear" : "2024-25",
-    "weightedAverageComposite" : 18387.0,
-    "weightedAverageLessThan60" : 17670.0,
-    "weightedAverage60To110" : 19749.0,
-    "weightedAverageGreaterThan110" : 21364.0,
-    "hfcIndex" : 100.11,
-    "sourceEndpoint" : "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2025-09-30",
-    "baseYear" : "2024-25",
-    "weightedAverageComposite" : 18290.0,
-    "weightedAverageLessThan60" : 17466.0,
-    "weightedAverage60To110" : 19930.0,
-    "weightedAverageGreaterThan110" : 21300.0,
-    "hfcIndex" : 99.58,
-    "sourceEndpoint" : "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2025-12-31",
-    "baseYear" : "2024-25",
-    "weightedAverageComposite" : 18469.0,
-    "weightedAverageLessThan60" : 17532.0,
-    "weightedAverage60To110" : 20415.0,
-    "weightedAverageGreaterThan110" : 21432.0,
-    "hfcIndex" : 100.56,
-    "sourceEndpoint" : "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2026-03-31",
-    "baseYear" : "2024-25",
-    "weightedAverageComposite" : 18785.0,
-    "weightedAverageLessThan60" : 17837.0,
-    "weightedAverage60To110" : 20749.0,
-    "weightedAverageGreaterThan110" : 21788.0,
-    "hfcIndex" : 102.27,
-    "sourceEndpoint" : "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2026-06-30",
-    "baseYear" : "2024-25",
-    "weightedAverageComposite" : 19032.0,
-    "weightedAverageLessThan60" : 18095.0,
-    "weightedAverage60To110" : 21084.0,
-    "weightedAverageGreaterThan110" : 21377.0,
-    "hfcIndex" : 103.62,
-    "sourceEndpoint" : "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
-  }, {
-    "quarterEnd" : "2026-09-30",
-    "baseYear" : "2024-25",
-    "weightedAverageComposite" : 19517.0,
-    "weightedAverageLessThan60" : 18650.0,
-    "weightedAverage60To110" : 21427.0,
-    "weightedAverageGreaterThan110" : 21615.0,
-    "hfcIndex" : 106.26,
-    "sourceEndpoint" : "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
-  } ]
+  "valueUnit": "INR per sq. ft.",
+  "source": "NHB Residex",
+  "observations": [
+    {
+      "quarterEnd": "2013-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 10501,
+      "weightedAverageLessThan60": 10309,
+      "weightedAverage60To110": 10660,
+      "weightedAverageGreaterThan110": 12513,
+      "hfcIndex": 74,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2013-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 11011,
+      "weightedAverageLessThan60": 10750,
+      "weightedAverage60To110": 11279,
+      "weightedAverageGreaterThan110": 13210,
+      "hfcIndex": 77,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2013-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 11429,
+      "weightedAverageLessThan60": 11197,
+      "weightedAverage60To110": 11651,
+      "weightedAverageGreaterThan110": 13548,
+      "hfcIndex": 80,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2014-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 11895,
+      "weightedAverageLessThan60": 11667,
+      "weightedAverage60To110": 12131,
+      "weightedAverageGreaterThan110": 13803,
+      "hfcIndex": 83,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2014-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 12133,
+      "weightedAverageLessThan60": 11932,
+      "weightedAverage60To110": 12363,
+      "weightedAverageGreaterThan110": 13579,
+      "hfcIndex": 85,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2014-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 12163,
+      "weightedAverageLessThan60": 12013,
+      "weightedAverage60To110": 12303,
+      "weightedAverageGreaterThan110": 13577,
+      "hfcIndex": 85,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2014-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 12352,
+      "weightedAverageLessThan60": 12160,
+      "weightedAverage60To110": 12551,
+      "weightedAverageGreaterThan110": 13958,
+      "hfcIndex": 87,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2015-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 12673,
+      "weightedAverageLessThan60": 12407,
+      "weightedAverage60To110": 12983,
+      "weightedAverageGreaterThan110": 14550,
+      "hfcIndex": 89,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2015-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 12972,
+      "weightedAverageLessThan60": 12681,
+      "weightedAverage60To110": 13271,
+      "weightedAverageGreaterThan110": 15429,
+      "hfcIndex": 91,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2015-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 13448,
+      "weightedAverageLessThan60": 13149,
+      "weightedAverage60To110": 13768,
+      "weightedAverageGreaterThan110": 15837,
+      "hfcIndex": 94,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2015-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 13716,
+      "weightedAverageLessThan60": 13400,
+      "weightedAverage60To110": 14090,
+      "weightedAverageGreaterThan110": 15897,
+      "hfcIndex": 96,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2016-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 13989,
+      "weightedAverageLessThan60": 13779,
+      "weightedAverage60To110": 14148,
+      "weightedAverageGreaterThan110": 16355,
+      "hfcIndex": 98,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2016-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 14207,
+      "weightedAverageLessThan60": 13958,
+      "weightedAverage60To110": 14444,
+      "weightedAverageGreaterThan110": 16527,
+      "hfcIndex": 100,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2016-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 14352,
+      "weightedAverageLessThan60": 13962,
+      "weightedAverage60To110": 14858,
+      "weightedAverageGreaterThan110": 16587,
+      "hfcIndex": 101,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2016-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 14391,
+      "weightedAverageLessThan60": 13968,
+      "weightedAverage60To110": 14942,
+      "weightedAverageGreaterThan110": 16785,
+      "hfcIndex": 101,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2017-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 14451,
+      "weightedAverageLessThan60": 13879,
+      "weightedAverage60To110": 15282,
+      "weightedAverageGreaterThan110": 16785,
+      "hfcIndex": 102,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2017-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 14109,
+      "weightedAverageLessThan60": 13543,
+      "weightedAverage60To110": 14936,
+      "weightedAverageGreaterThan110": 16345,
+      "hfcIndex": 99,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2017-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 13848,
+      "weightedAverageLessThan60": 13332,
+      "weightedAverage60To110": 14570,
+      "weightedAverageGreaterThan110": 16240,
+      "hfcIndex": 97,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2017-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 14163,
+      "weightedAverageLessThan60": 13681,
+      "weightedAverage60To110": 14816,
+      "weightedAverageGreaterThan110": 16622,
+      "hfcIndex": 99,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2018-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 14289,
+      "weightedAverageLessThan60": 13796,
+      "weightedAverage60To110": 14959,
+      "weightedAverageGreaterThan110": 16773,
+      "hfcIndex": 100,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2018-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 14794,
+      "weightedAverageLessThan60": 14330,
+      "weightedAverage60To110": 15252,
+      "weightedAverageGreaterThan110": 16918,
+      "hfcIndex": 103,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2018-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 15268,
+      "weightedAverageLessThan60": 14956,
+      "weightedAverage60To110": 15515,
+      "weightedAverageGreaterThan110": 17095,
+      "hfcIndex": 107,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2018-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 15279,
+      "weightedAverageLessThan60": 15078,
+      "weightedAverage60To110": 15419,
+      "weightedAverageGreaterThan110": 16574,
+      "hfcIndex": 107,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2019-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 15372,
+      "weightedAverageLessThan60": 15230,
+      "weightedAverage60To110": 15434,
+      "weightedAverageGreaterThan110": 16526,
+      "hfcIndex": 107,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2019-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 15520,
+      "weightedAverageLessThan60": 15372,
+      "weightedAverage60To110": 15499,
+      "weightedAverageGreaterThan110": 17268,
+      "hfcIndex": 108,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2019-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 15931,
+      "weightedAverageLessThan60": 15873,
+      "weightedAverage60To110": 15755,
+      "weightedAverageGreaterThan110": 17685,
+      "hfcIndex": 111,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2019-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16203,
+      "weightedAverageLessThan60": 15964,
+      "weightedAverage60To110": 16296,
+      "weightedAverageGreaterThan110": 18212,
+      "hfcIndex": 113,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2020-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16500,
+      "weightedAverageLessThan60": 16345,
+      "weightedAverage60To110": 16477,
+      "weightedAverageGreaterThan110": 18349,
+      "hfcIndex": 115,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2020-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16733,
+      "weightedAverageLessThan60": 16569,
+      "weightedAverage60To110": 16788,
+      "weightedAverageGreaterThan110": 18177,
+      "hfcIndex": 117,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2020-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16281,
+      "weightedAverageLessThan60": 16067,
+      "weightedAverage60To110": 16457,
+      "weightedAverageGreaterThan110": 17489,
+      "hfcIndex": 114,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2020-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16299,
+      "weightedAverageLessThan60": 16253,
+      "weightedAverage60To110": 16189,
+      "weightedAverageGreaterThan110": 17504,
+      "hfcIndex": 114,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2021-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16011,
+      "weightedAverageLessThan60": 16006,
+      "weightedAverage60To110": 15781,
+      "weightedAverageGreaterThan110": 17548,
+      "hfcIndex": 112,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2021-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16116,
+      "weightedAverageLessThan60": 16105,
+      "weightedAverage60To110": 15908,
+      "weightedAverageGreaterThan110": 17577,
+      "hfcIndex": 113,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2021-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16132,
+      "weightedAverageLessThan60": 16122,
+      "weightedAverage60To110": 15883,
+      "weightedAverageGreaterThan110": 17847,
+      "hfcIndex": 113,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2021-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16086,
+      "weightedAverageLessThan60": 16056,
+      "weightedAverage60To110": 15846,
+      "weightedAverageGreaterThan110": 17959,
+      "hfcIndex": 112,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2022-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16208,
+      "weightedAverageLessThan60": 16118,
+      "weightedAverage60To110": 16090,
+      "weightedAverageGreaterThan110": 17956,
+      "hfcIndex": 113,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2022-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16264,
+      "weightedAverageLessThan60": 16174,
+      "weightedAverage60To110": 16149,
+      "weightedAverageGreaterThan110": 17994,
+      "hfcIndex": 113.64,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2022-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16377,
+      "weightedAverageLessThan60": 16198,
+      "weightedAverage60To110": 16424,
+      "weightedAverageGreaterThan110": 18031,
+      "hfcIndex": 114.43,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2022-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16593,
+      "weightedAverageLessThan60": 16409,
+      "weightedAverage60To110": 16623,
+      "weightedAverageGreaterThan110": 18406,
+      "hfcIndex": 115.94,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2023-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16709,
+      "weightedAverageLessThan60": 16590,
+      "weightedAverage60To110": 16604,
+      "weightedAverageGreaterThan110": 18699,
+      "hfcIndex": 116.75,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2023-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16733,
+      "weightedAverageLessThan60": 16528,
+      "weightedAverage60To110": 16744,
+      "weightedAverageGreaterThan110": 18913,
+      "hfcIndex": 116.92,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2023-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 16984,
+      "weightedAverageLessThan60": 16699,
+      "weightedAverage60To110": 17096,
+      "weightedAverageGreaterThan110": 19377,
+      "hfcIndex": 118.67,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2023-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 17080,
+      "weightedAverageLessThan60": 16677,
+      "weightedAverage60To110": 17401,
+      "weightedAverageGreaterThan110": 19431,
+      "hfcIndex": 119.34,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2024-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 17502,
+      "weightedAverageLessThan60": 16829,
+      "weightedAverage60To110": 18249,
+      "weightedAverageGreaterThan110": 20062,
+      "hfcIndex": 122.29,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2024-06-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 17799,
+      "weightedAverageLessThan60": 17056,
+      "weightedAverage60To110": 18686,
+      "weightedAverageGreaterThan110": 20230,
+      "hfcIndex": 124.37,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2024-09-30",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 18008,
+      "weightedAverageLessThan60": 17280,
+      "weightedAverage60To110": 18938,
+      "weightedAverageGreaterThan110": 20000,
+      "hfcIndex": 125.82,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2024-12-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 18453,
+      "weightedAverageLessThan60": 17626,
+      "weightedAverage60To110": 19511,
+      "weightedAverageGreaterThan110": 20706,
+      "hfcIndex": 128.94,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2025-03-31",
+      "baseYear": "2017-18",
+      "weightedAverageComposite": 18559,
+      "weightedAverageLessThan60": 17707,
+      "weightedAverage60To110": 19630,
+      "weightedAverageGreaterThan110": 20999,
+      "hfcIndex": 129.67,
+      "sourceEndpoint": "/DashboardBY2018/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2025-06-30",
+      "baseYear": "2024-25",
+      "weightedAverageComposite": 18387,
+      "weightedAverageLessThan60": 17670,
+      "weightedAverage60To110": 19749,
+      "weightedAverageGreaterThan110": 21364,
+      "hfcIndex": 100.11,
+      "sourceEndpoint": "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2025-09-30",
+      "baseYear": "2024-25",
+      "weightedAverageComposite": 18290,
+      "weightedAverageLessThan60": 17466,
+      "weightedAverage60To110": 19930,
+      "weightedAverageGreaterThan110": 21300,
+      "hfcIndex": 99.58,
+      "sourceEndpoint": "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2025-12-31",
+      "baseYear": "2024-25",
+      "weightedAverageComposite": 18469,
+      "weightedAverageLessThan60": 17532,
+      "weightedAverage60To110": 20415,
+      "weightedAverageGreaterThan110": 21432,
+      "hfcIndex": 100.56,
+      "sourceEndpoint": "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2026-03-31",
+      "baseYear": "2024-25",
+      "weightedAverageComposite": 18785,
+      "weightedAverageLessThan60": 17837,
+      "weightedAverage60To110": 20749,
+      "weightedAverageGreaterThan110": 21788,
+      "hfcIndex": 102.27,
+      "sourceEndpoint": "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2026-06-30",
+      "baseYear": "2024-25",
+      "weightedAverageComposite": 19032,
+      "weightedAverageLessThan60": 18095,
+      "weightedAverage60To110": 21084,
+      "weightedAverageGreaterThan110": 21377,
+      "hfcIndex": 103.62,
+      "sourceEndpoint": "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
+    },
+    {
+      "quarterEnd": "2026-09-30",
+      "baseYear": "2024-25",
+      "weightedAverageComposite": 19517,
+      "weightedAverageLessThan60": 18650,
+      "weightedAverage60To110": 21427,
+      "weightedAverageGreaterThan110": 21615,
+      "hfcIndex": 106.26,
+      "sourceEndpoint": "/DashboardBY2024/Get_NHBResiCersai_PriceTrend"
+    }
+  ]
 }
