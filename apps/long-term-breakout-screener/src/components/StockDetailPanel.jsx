@@ -588,6 +588,9 @@ export default function StockDetailPanel({
                 duration={effectiveDuration}
                 chartStyle={preferences.chartStyle}
                 indicatorVisibility={visibility}
+                rangeStartIndex={chartRange.startIndex}
+                rangeEndIndex={chartRange.endIndex}
+                onRangeChange={setChartRange}
               />
             </div>
 
