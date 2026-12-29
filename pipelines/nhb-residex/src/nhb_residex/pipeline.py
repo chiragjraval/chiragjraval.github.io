@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .config import APPROVED_BENCHMARKS
-from .http_transport import FixtureHttpTransport, RetryingHttpTransport
+from .http_transport import FixtureHttpTransport, PlaywrightHttpTransport
 from .models import BenchmarkSeries
 from .nhb_client import NhbResidexClient
 from .output import write_all
@@ -52,7 +52,7 @@ def run(options: PipelineOptions) -> dict:
     shared = load_shared_index_dataset(options.shared_data_dir)
     benchmarks: list[BenchmarkSeries] = list(shared.benchmarks)
 
-    transport = FixtureHttpTransport(options.fixture_root) if options.fixtures else RetryingHttpTransport()
+    transport = FixtureHttpTransport(options.fixture_root) if options.fixtures else PlaywrightHttpTransport()
     try:
         client = NhbResidexClient(transport)
         cities = client.fetch_all_cities(max_cities)

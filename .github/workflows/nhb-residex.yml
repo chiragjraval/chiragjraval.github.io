@@ -89,8 +89,11 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install -e ./pipelines/nhb-residex
+          python -m pip install -e "./pipelines/nhb-residex[live]"
           python -m pip install -e ./pipelines/yfinance-screener-data
+      - name: Install Playwright browser (live only)
+        if: inputs.test_mode != true
+        run: python -m playwright install --with-deps chromium
       - name: Build shared fixture data and run NHB fixture smoke
         if: inputs.test_mode == true
         run: |
