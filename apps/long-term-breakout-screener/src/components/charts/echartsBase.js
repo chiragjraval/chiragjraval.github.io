@@ -1,5 +1,5 @@
 ﻿import * as echartsCore from 'echarts/core';
-import { BarChart, CandlestickChart, CustomChart, LineChart } from 'echarts/charts';
+import { BarChart, CandlestickChart, CustomChart, LineChart, ScatterChart } from 'echarts/charts';
 import {
   DataZoomComponent,
   DataZoomInsideComponent,
@@ -19,6 +19,7 @@ echartsCore.use([
   CandlestickChart,
   CustomChart,
   LineChart,
+  ScatterChart,
   DataZoomComponent,
   DataZoomInsideComponent,
   DataZoomSliderComponent,
