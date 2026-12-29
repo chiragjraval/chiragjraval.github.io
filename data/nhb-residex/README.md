@@ -5,6 +5,11 @@ Test and development outputs are local-only and ignored by Git. Production
 output is not ignored, so reviewed baseline data can be committed with the
 feature. The pipeline itself never performs Git operations.
 
+The active collector is the Python pipeline at `pipelines/nhb-residex/`. It
+collects NHB city observations from NHB Residex APIs and reads approved index
+benchmarks from the shared `data/yfinance-screener-data/{test,prod}` dataset
+(validated before use). It does not fetch index prices from Screener.
+
 ## Files
 
 - `manifest.json` identifies the schema version, generation time, available
@@ -12,8 +17,9 @@ feature. The pipeline itself never performs Git operations.
   content hashes.
 - `cities/<state-id>-<city-id>.json` contains the state/city identity and
   quarterly NHB observations.
-- `benchmarks/<benchmark-id>.json` contains weekly index observations from the
-  Screener `Index Price` dataset.
+- `benchmarks/<benchmark-id>.json` contains weekly index observations sourced
+  from the shared YFinance/Screener-data dataset (`Index Price`, mapped to NHB
+  `date`/`value` records).
 
 ## Value semantics
 
@@ -31,17 +37,18 @@ feature. The pipeline itself never performs Git operations.
   or before that quarter end; it must not look ahead or interpolate.
 
 The checked-in parser and sample-pipeline fixtures are synthetic test inputs,
-not production observations. Run the pipeline in its default fixture mode to
-create a local one-city test dataset. Use `--live` to make source requests;
-production output additionally requires `--confirm-prod`.
+not production observations. Run the Python pipeline in fixture mode to
+create a local one-city test dataset using a shared fixture dataset
+(`--shared-data-dir`). Use `--live` to make source requests; production output
+additionally requires `--confirm-prod`.
 
 Live HTTP requests are separated by at least 500 ms. HTTP 429, 5xx, and
 transient I/O failures are retried up to five attempts with exponential
 backoff and jitter; other 4xx responses fail immediately. The GitHub Actions
-workflow is scheduled for Saturdays at 01:00 UTC (06:30 India time), but runs
-only after this workflow is committed to the default branch, on `main`, and
-when `PAGES_DEPLOYMENT_ENABLED=true`. Monitor the initial full-universe runs
-for NHB throttling or incomplete responses.
+workflow runs after successful `YFinance Shared Data` publication (or manual
+protected dispatch), validates the shared production index dataset, and only
+then collects/publishes NHB data on `main` when `PAGES_DEPLOYMENT_ENABLED=true`.
+Monitor initial full-universe runs for NHB throttling or incomplete responses.
 
 NHB may return older-quarter rows without carpet-area prices from a newer
 base-year endpoint. Those rows are logged and skipped so a valid observation

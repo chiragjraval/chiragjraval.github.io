@@ -7,11 +7,7 @@
     <version>1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <modules>
-        <module>pipelines/common-screener-components</module>
-        <module>pipelines/long-term-breakout-screener-archive</module>
-        <module>pipelines/nhb-residex</module>
-    </modules>
+    <!-- No active Java/Maven pipeline modules. NHB Residex pipeline migrated to Python under pipelines/nhb-residex. -->
 
     <properties>
         <environment>test</environment>

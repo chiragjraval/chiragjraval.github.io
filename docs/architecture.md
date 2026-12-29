@@ -191,10 +191,9 @@ weighted composite price divided by the matched index-point value.
 
 ## Build boundaries
 
-- `mvn test` runs fixture-only tests for all Maven modules (`common-screener-components`,
-  `long-term-breakout-screener`, and `nhb-residex`) without live network
-  requests. The targeted screener test command is
-  `mvn -B -pl (removed; shared pipeline code lives per pipeline),pipelines/long-term-breakout-screener -am test`.
+- Java/Maven pipeline modules are retired from active builds. Active pipeline
+  tests are Python fixture tests (`pipelines/yfinance-screener-data`,
+  `pipelines/long-term-breakout-screener`, `pipelines/nhb-residex`).
 - New pipeline live runs use two steps because `exec:java` with `-am` executes
   on parent/common modules: first
   `mvn -B -pl pipelines/long-term-breakout-screener -am install -DskipTests`,
@@ -205,14 +204,16 @@ weighted composite price divided by the matched index-point value.
 - `npm test` / `npm run build` in `apps/long-term-breakout-screener` run the
   frontend independently; `npm test` in `apps/common-screener-components` runs
   pure shared-module tests. Neither test command requires a browser.
-- `mvn -pl pipelines/nhb-residex test` runs fixture-only tests. Running the
-  NHB pipeline uses synthetic fixtures by default; `--live` is required for
-  source requests, and production additionally requires `--confirm-prod`.
+- `python -m pytest -q pipelines/nhb-residex/tests` runs fixture-only NHB
+  tests. The Python NHB pipeline reads approved index benchmarks from a
+  validated shared `yfinance-screener-data` dataset (`--shared-data-dir`) and
+  uses NHB fixtures by default; `--live` is required for source requests, and
+  production additionally requires `-e PROD --confirm-prod`.
 - `apps/nhb-residex-comparison` is independently tested and built; local
   development copies generated test data into its ignored public directory.
 - Scheduled data workflows refresh data without rebuilding the frontend;
   `deploy.yml` overlays only explicitly requested paths.
-- The Maven root is an aggregator, not the owner of the frontend lifecycle.
+- The Maven root is retained only for historical context; active pipeline/frontend lifecycles are run per project.
 
 
 

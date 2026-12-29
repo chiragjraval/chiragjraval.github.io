@@ -56,11 +56,15 @@ python -m pytest -q
 python -m ltb_yfinance --shared-data-dir ../../data/yfinance-screener-data/test --output-dir ../../data/long-term-breakout-screener/test --indices-file config/indices.json --now 2026-12-27T15:29:28+05:30
 ```
 
-NHB (Java/Maven, from repo root):
+NHB Residex (Python, from repo root):
 
 ```powershell
-mvn -pl pipelines/nhb-residex test
-mvn -pl pipelines/nhb-residex exec:java
+python -m pip install -e "./pipelines/nhb-residex[dev]"
+python -m pytest -q pipelines/nhb-residex/tests
+
+# Fixture smoke (requires shared fixture data)
+python -m yfinance_screener_data --fixtures -e TEST --output-dir data/yfinance-screener-data/test --now 2026-12-27T15:29:28+05:30
+python -m nhb_residex --fixtures -e TEST --shared-data-dir data/yfinance-screener-data/test
 ```
 
 Frontend:
