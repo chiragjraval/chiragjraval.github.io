@@ -46,7 +46,7 @@ from ltb_yfinance.validation import _validate_applied_split_adjustments
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parents[1]
-JAVA_FIXTURES = REPO / "pipelines" / "long-term-breakout-screener-archive" / "src" / "test" / "resources" / "fixtures"
+JAVA_FIXTURES = ROOT / "tests" / "fixtures" / "screener-java"
 
 
 def _write_csv(path: Path, rows: list[tuple[str, float, float, float, float, float]]) -> None:
