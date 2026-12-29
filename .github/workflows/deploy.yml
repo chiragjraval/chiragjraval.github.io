@@ -1,4 +1,4 @@
-﻿name: Deploy Pages
+name: Deploy Pages
 
 on:
   workflow_call:
@@ -15,11 +15,6 @@ on:
         default: false
       include-ltb-data:
         description: Download and replace the production Long-Term Breakout Screener dataset
-        required: false
-        type: boolean
-        default: false
-      include-ltb-yfinance-data:
-        description: Download and replace the production Long-Term Breakout Screener yfinance dataset
         required: false
         type: boolean
         default: false
@@ -73,11 +68,6 @@ jobs:
           name: ltb-data-prod
           path: incoming/ltb-data
       - uses: actions/download-artifact@v4
-        if: inputs.include-ltb-yfinance-data
-        with:
-          name: ltb-yfinance-data-prod
-          path: incoming/ltb-yfinance-data
-      - uses: actions/download-artifact@v4
         if: inputs.include-ltb-shared-data
         with:
           name: ltb-shared-data-prod
@@ -108,26 +98,6 @@ jobs:
             test -f "$LTB_ROOT/breakouts.json"
             jq -e 'if (.schemaVersion == 3 or .schemaVersion == 4) and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) then true else error("Invalid LTB summary artifact") end' "$LTB_ROOT/summary.json" > /dev/null
             jq -e 'if (.schemaVersion == 3 or .schemaVersion == 4) and (.breakouts | type == "array") then true else error("Invalid LTB breakouts artifact") end' "$LTB_ROOT/breakouts.json" > /dev/null
-          fi
-          if [[ "${{ inputs.include-ltb-yfinance-data }}" == "true" ]]; then
-            YF_ROOT="incoming/ltb-yfinance-data/long-term-breakout-screener/yfinance/prod"
-            test -f "$YF_ROOT/summary.json"
-            test -f "$YF_ROOT/breakouts.json"
-            INDICATOR_METADATA='(.indicatorMetadata.emaPeriod == 50) and (.indicatorMetadata.supertrendAtrPeriod == 10) and (.indicatorMetadata.supertrendMultiplier == 3) and (.indicatorMetadata.supertrendDirectionValues == ["UP","DOWN"])'
-            jq -e 'if .schemaVersion == 4 and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) and (.priceSource == "yfinance") and (.indexPriceSource == "screener") and (.generatedBy == "ltb-yfinance") and (.dataQuality.mapping | type == "object" and has("failureRate")) then true else error("Invalid LTB yfinance summary artifact") end' "$YF_ROOT/summary.json" > /dev/null
-            jq -e 'if .schemaVersion == 4 and (.breakouts | type == "array") and (.priceSource == "yfinance") and (.indexPriceSource == "screener") and (.generatedBy == "ltb-yfinance") then true else error("Invalid LTB yfinance breakouts artifact") end' "$YF_ROOT/breakouts.json" > /dev/null
-            test -d "$YF_ROOT/details/stocks" && find "$YF_ROOT/details/stocks" -type f -name '*.json' | grep -q .
-            test -d "$YF_ROOT/details/indices" && find "$YF_ROOT/details/indices" -type f -name '*.json' | grep -q .
-            test -d "$YF_ROOT/daily/stocks" && find "$YF_ROOT/daily/stocks" -type f -name '*.json' | grep -q .
-            jq -e 'if (.stocks | all((.detailFile | type == "string" and length > 0) and (.dailyFile | type == "string" and length > 0))) then true else error("Invalid LTB yfinance stock file references") end' "$YF_ROOT/summary.json" > /dev/null
-            while IFS= read -r detail_file; do
-              test -f "$YF_ROOT/$detail_file"
-              jq -e 'if .schemaVersion == 4 and (.weekly.columns | index("date") != null and index("price") != null and index("open") != null and index("high") != null and index("low") != null and index("close") != null and index("volume") != null and index("ema50High") != null and index("ema50Low") != null and index("supertrend") != null and index("supertrendDirection") != null) and (.appliedOverrides | type == "array") and '"$INDICATOR_METADATA"' then true else error("Invalid LTB yfinance stock detail artifact") end' "$YF_ROOT/$detail_file" > /dev/null
-            done < <(jq -r '.stocks[].detailFile' "$YF_ROOT/summary.json")
-            while IFS= read -r daily_file; do
-              test -f "$YF_ROOT/$daily_file"
-              jq -e 'if .schemaVersion == 4 and (.daily.columns == ["date","open","high","low","close","volume","ema50High","ema50Low","ema50","supertrend","supertrendDirection"]) and (.appliedOverrides | type == "array") and '"$INDICATOR_METADATA"' then true else error("Invalid LTB yfinance daily artifact") end' "$YF_ROOT/$daily_file" > /dev/null
-            done < <(jq -r '.stocks[].dailyFile' "$YF_ROOT/summary.json")
           fi
           if [[ "${{ inputs.include-ltb-shared-data }}" == "true" ]]; then
             SD_ROOT="incoming/ltb-shared-data/data/yfinance-screener-data/prod"
@@ -174,11 +144,6 @@ jobs:
             rm -rf gh-pages/data/long-term-breakout-screener/prod
             mkdir -p gh-pages/data/long-term-breakout-screener
             cp -a "$LTB_SRC" gh-pages/data/long-term-breakout-screener/prod
-          fi
-          if [[ "${{ inputs.include-ltb-yfinance-data }}" == "true" ]]; then
-            rm -rf gh-pages/data/long-term-breakout-screener/yfinance/prod
-            mkdir -p gh-pages/data/long-term-breakout-screener/yfinance
-            cp -a incoming/ltb-yfinance-data/long-term-breakout-screener/yfinance/prod gh-pages/data/long-term-breakout-screener/yfinance/
           fi
           if [[ "${{ inputs.include-ltb-shared-data }}" == "true" ]]; then
             SD_SRC="incoming/ltb-shared-data/data/yfinance-screener-data/prod"

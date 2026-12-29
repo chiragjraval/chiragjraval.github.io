@@ -13,7 +13,7 @@ shared/theme/tokens.css                      Shared colors, typography, and cont
 apps/common-screener-components/             Shared React components and SVG chart primitives
 apps/long-term-breakout-screener/            React/Vite app; selects one static JSON source
   reads data/long-term-breakout-screener/prod/          Java/Screener dataset
-  reads data/long-term-breakout-screener/yfinance/prod/ Python/YFinance dataset
+  reads `/data/long-term-breakout-screener/prod/` canonical strategy dataset (Python/YFinance pipeline)
 pipelines/long-term-breakout-screener/       Java/Maven collector and analyzer
 pipelines/long-term-breakout-screener/  Python LTB strategy pipeline
 (removed; shared pipeline code lives per pipeline)/        Java library shared by Java pipelines
@@ -213,5 +213,6 @@ weighted composite price divided by the matched index-point value.
 - Scheduled data workflows refresh data without rebuilding the frontend;
   `deploy.yml` overlays only explicitly requested paths.
 - The Maven root is an aggregator, not the owner of the frontend lifecycle.
+
 
 

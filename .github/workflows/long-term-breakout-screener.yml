@@ -251,7 +251,6 @@ jobs:
       include-nhb-site: false
       include-ltb-site: ${{ needs.build_site.result == 'success' }}
       include-ltb-data: ${{ needs.build_strategy_data.result == 'success' }}
-      include-ltb-yfinance-data: false
       include-ltb-shared-data: false
 
 

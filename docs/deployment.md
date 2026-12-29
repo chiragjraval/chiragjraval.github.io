@@ -11,7 +11,6 @@ rename and cutover are:
 | Long-Term Breakout Screener | `/financial-data-lab/long-term-breakout-screener/` |
 | NHB Residex Comparison | `/financial-data-lab/nhb-residex/` |
 | Long-Term Breakout production data | `/data/long-term-breakout-screener/prod/` |
-| Long-Term Breakout yfinance production data | `/data/long-term-breakout-screener/yfinance/prod/` |
 | NHB and NIFTY production data | `/data/nhb-residex/prod/` |
 
 Until cutover, the live site remains at
@@ -37,10 +36,9 @@ dispatch deploys without that gate.
 - [`deploy.yml`](../.github/workflows/deploy.yml) downloads the requested
   artifacts and overlays only the selected `gh-pages` paths. It preserves
   unrelated content and serializes branch updates. Scoped inputs
-  `include-ltb-site`, `include-ltb-data`, and `include-ltb-yfinance-data`
+  `include-ltb-site`, `include-ltb-data`, and `include-ltb-shared-data`
   replace only `/financial-data-lab/long-term-breakout-screener/`,
   `/data/long-term-breakout-screener/prod/`, and
-  `/data/long-term-breakout-screener/yfinance/prod/` respectively.
 
 [`long-term-breakout-screener.yml`](../.github/workflows/long-term-breakout-screener.yml)
 is the dedicated workflow for the app and dataset:
@@ -70,7 +68,6 @@ existing `/data/long-term-breakout-screener/prod/` path untouched:
 
 - It validates the Python pipeline with fixture-only `pytest`, builds the app
   with both Screener and YFinance data-source URLs, and publishes only the new
-  `/data/long-term-breakout-screener/yfinance/prod/` dataset when scheduled
   (`45 15 * * 5` UTC) with `PAGES_DEPLOYMENT_ENABLED=true` or manually
   dispatched with `publish=true`. Both the workflow artifact check and
   `deploy.yml` require schema version 4 `summary.json`/`breakouts.json`,
@@ -133,7 +130,6 @@ untouched until validation succeeds.
    artifact/report set without deployment. Confirm the schema version 4
    artifact checks and parity tests pass.
 4. Dispatch `long-term-breakout-screener.yml` with `publish=true` to
-   collect and publish `/data/long-term-breakout-screener/yfinance/prod/` and
    deploy the site. When the site build and dataset both succeed, `deploy.yml`
    applies `include-ltb-site` and `include-ltb-yfinance-data` in one `gh-pages`
    commit; if the compatible frontend was already published, the data update
@@ -193,4 +189,5 @@ in GitHub before enabling the variable. Do not run a local production scrape as
 a substitute. Legacy `/stock-screeners/` and
 `/daily_custom_stock_screener/stock-screeners/` URLs redirect to the new LTB
 route; direct links to former stock-screener data paths are not duplicated.
+
 
