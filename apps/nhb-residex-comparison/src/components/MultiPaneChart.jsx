@@ -13,7 +13,8 @@ function formatDate(value){ if(!value) return ''; const d=new Date(`${value}T00:
 function toNum(v){ const n=Number(v); return Number.isFinite(n)?n:null; }
 function pct(a,b){ if(!Number.isFinite(a)||!Number.isFinite(b)||b===0) return null; return ((a-b)/b)*100; }
 
-export default function MultiPaneChart({ data, series, benchmarkName, formatRawValue, selection, onSelectIndex, onSelectRange }) {
+export default function MultiPaneChart({ data, housingSeries, series, benchmarkName, formatRawValue, selection, onSelectIndex, onSelectRange }) {
+  const seriesList = housingSeries || series || [];
   const [hiddenPanes, setHiddenPanes] = useState({});
   const [focusPane, setFocusPane] = useState(null);
   const chartRef = useRef(null);
@@ -38,7 +39,7 @@ export default function MultiPaneChart({ data, series, benchmarkName, formatRawV
       yAxes.push({ type:'value', gridIndex:i, scale:true, axisLabel:{color:'#7a766f', formatter:(v)=> pane.id==='relative'?Number(v).toFixed(3):pane.id==='rebased'?Number(v).toFixed(0):String(Math.round(v)) }, splitLine:{lineStyle:{color:'#efe9e1'}}, name:pane.label, nameLocation:'end', nameTextStyle:{color:'#6b655d',fontSize:11,align:'left',padding:[0,0,0,-40]} });
       const makeLine = (name, color, key, dash) => ({ name: `${pane.id}:${name}`, type:'line', xAxisIndex:i, yAxisIndex:i, showSymbol:false, connectNulls:false, data:(data||[]).map(r=>[r.quarterEnd, toNum(r[key])]), lineStyle:{color,width:1.8,type:dash?'dashed':'solid'}, itemStyle:{color} });
       // housing series
-      for(const s of series||[]){
+      for(const s of seriesList){
         let key = null;
         if(pane.id==='raw') key = `price_${s.id}`;
         if(pane.id==='rebased') key = `rebased_${s.id}`;
@@ -80,7 +81,7 @@ export default function MultiPaneChart({ data, series, benchmarkName, formatRawV
           if(!row) return '';
           let html = `<div style="font-weight:700;margin-bottom:4px">${formatDate(date)} (${formatQuarterLabel(date)})</div>`;
           if(row.benchmarkDate && row.benchmarkDate !== row.quarterEnd) html += `<div style="color:#777">Benchmark: ${formatDate(row.benchmarkDate)}</div>`;
-          for(const s of series||[]){ const raw = toNum(row[`price_${s.id}`]); const reb = toNum(row[`rebased_${s.id}`]); const rel = toNum(row[`ratio_${s.id}`]); html += `<div><span style="color:${s.color}">●</span> ${s.label}: ${raw==null?'n/a':(formatRawValue?formatRawValue(raw):raw)}${reb==null?'':' | rebased '+reb.toFixed(1)}${rel==null?'':' | rel '+rel.toFixed(3)}</div>`; }
+          for(const s of seriesList){ const raw = toNum(row[`price_${s.id}`]); const reb = toNum(row[`rebased_${s.id}`]); const rel = toNum(row[`ratio_${s.id}`]); html += `<div><span style="color:${s.color}">●</span> ${s.label}: ${raw==null?'n/a':(formatRawValue?formatRawValue(raw):raw)}${reb==null?'':' | rebased '+reb.toFixed(1)}${rel==null?'':' | rel '+rel.toFixed(3)}</div>`; }
           const b = toNum(row.benchmarkValue); const br = toNum(row.benchmarkRebased);
           html += `<div><span style="color:#78716c">●</span> ${benchmarkName||'Benchmark'}: ${b==null?'n/a':(formatRawValue?formatRawValue(b):b)}${br==null?'':' | rebased '+br.toFixed(1)}</div>`;
           return html;

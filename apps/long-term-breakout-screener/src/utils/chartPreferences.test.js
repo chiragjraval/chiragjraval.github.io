@@ -24,11 +24,11 @@ function createStorage(initial = {}) {
   };
 }
 
-test('chart preferences default to weekly, volume candles, and all indicators visible', () => {
+test('chart preferences default to weekly, simple candles, and all indicators visible', () => {
   const read = readChartPreferences(createStorage());
   assert.deepEqual(read, {
     duration: 'weekly',
-    chartStyle: 'volumeCandles',
+    chartStyle: 'simpleCandles',
     indicatorVisibility: {
       supertrend: true,
       ema50High: true,
@@ -37,7 +37,7 @@ test('chart preferences default to weekly, volume candles, and all indicators vi
     },
   });
   assert.equal(DEFAULT_CHART_PREFERENCES.duration, 'weekly');
-  assert.equal(DEFAULT_CHART_PREFERENCES.chartStyle, 'volumeCandles');
+  assert.equal(DEFAULT_CHART_PREFERENCES.chartStyle, 'simpleCandles');
   assert.deepEqual(DEFAULT_INDICATOR_VISIBILITY, read.indicatorVisibility);
 });
 
@@ -63,18 +63,21 @@ test('chart duration preference reads, writes, and normalizes persisted values',
 
 test('chart style preference reads, writes, and normalizes persisted values', () => {
   const storage = createStorage();
-  for (const style of ['simpleCandles', 'volumeCandles', 'closeLine']) {
+  for (const style of ['simpleCandles', 'closeLine']) {
     const written = writeChartPreferences({ chartStyle: style }, storage);
     assert.equal(written.chartStyle, style);
     assert.equal(storage.values.get(LTB_CHART_STYLE_STORAGE_KEY), style);
     assert.equal(readChartPreferences(storage).chartStyle, style);
   }
 
+  // Legacy/invalid values fall back to default (simpleCandles).
+  storage.values.set(LTB_CHART_STYLE_STORAGE_KEY, 'volumeCandles');
+  assert.equal(readChartPreferences(storage).chartStyle, 'simpleCandles');
   storage.values.set(LTB_CHART_STYLE_STORAGE_KEY, 'bars');
-  assert.equal(readChartPreferences(storage).chartStyle, 'volumeCandles');
+  assert.equal(readChartPreferences(storage).chartStyle, 'simpleCandles');
   assert.equal(
     writeChartPreferences({ chartStyle: 'area' }, storage).chartStyle,
-    'volumeCandles',
+    'simpleCandles',
   );
 });
 
@@ -123,7 +126,7 @@ test('invalid preference storage falls back safely and reports write failures', 
   });
   assert.deepEqual(readChartPreferences(storage), {
     duration: 'weekly',
-    chartStyle: 'volumeCandles',
+    chartStyle: 'simpleCandles',
     indicatorVisibility: { ...DEFAULT_INDICATOR_VISIBILITY },
   });
 
@@ -137,7 +140,7 @@ test('invalid preference storage falls back safely and reports write failures', 
   };
   assert.deepEqual(readChartPreferences(failingStorage), {
     duration: 'weekly',
-    chartStyle: 'volumeCandles',
+    chartStyle: 'simpleCandles',
     indicatorVisibility: { ...DEFAULT_INDICATOR_VISIBILITY },
   });
   const result = writeChartPreferences(

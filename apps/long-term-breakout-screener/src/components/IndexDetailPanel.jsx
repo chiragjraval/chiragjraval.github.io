@@ -78,73 +78,6 @@ function HoldWeeksCell({ event }) {
   );
 }
 
-function IndexTooltip({ activeDate, weekly, weeklyDates, breakouts }) {
-  const weeklyIndex = nearestIndex(weeklyDates, activeDate);
-  const row = weeklyIndex >= 0 ? weekly[weeklyIndex] : null;
-  const matches = buildBreakoutMatches(breakouts, activeDate);
-
-  return (
-    <div className="ltb-tooltip">
-      <div className="ltb-tooltip-head">
-        <strong>{formatDate(activeDate)}</strong>
-        <span>Week ending</span>
-      </div>
-      {row && (
-        <div className="ltb-tooltip-grid">
-          <TooltipRow label="Price" value={formatPrice(row.price)} />
-          <TooltipRow label="EMA 50W trail" value={formatPrice(row.ema50)} />
-          <TooltipRow label="Momentum score" value={formatScore(row.momentumScore)} />
-        </div>
-      )}
-      {matches.length > 0 && (
-        <div className="ltb-tooltip-block">
-          <p className="ltb-tooltip-block-title">Breakout</p>
-          {matches.map((event, index) => {
-            const flags = [];
-            if (event.breakoutDate === activeDate) {
-              flags.push('Entry week');
-            }
-            if (event.exitDate && event.exitDate === activeDate) {
-              flags.push(event.status === 'OPEN' ? 'Latest week (open)' : 'Exit week');
-            }
-            if (
-              event.breakoutDate
-              && activeDate > event.breakoutDate
-              && (!event.exitDate || activeDate < event.exitDate)
-            ) {
-              flags.push('Inside trade');
-            }
-            return (
-              <div key={event.eventId || index} className="ltb-tooltip-breakout">
-                <div className="ltb-tooltip-breakout-head">
-                  <StatusBadge
-                    label={event.isLongTerm ? 'Long-term' : 'Short-term'}
-                    tone={event.isLongTerm ? 'brand' : 'neutral'}
-                  />
-                  {event.isAth && (
-                    <StatusBadge label="ATH" tone="info" title="All-time-high breakout" />
-                  )}
-                  <StatusBadge status={event.status} />
-                  {flags.length > 0 && <span className="ltb-tooltip-muted">{flags.join(' · ')}</span>}
-                </div>
-                <div className="ltb-tooltip-grid">
-                  <TooltipRow label="Peak" value={`${formatDate(event.peakDate)} @ ${formatPrice(event.peakPrice)}`} />
-                  <TooltipRow label="Entry" value={`${formatDate(event.breakoutDate)} @ ${formatPrice(event.entryPrice)}`} />
-                  <TooltipRow label="Weeks to break" value={formatWeeks(event.weeksToBreak)} />
-                  <TooltipRow label="Hold" value={formatWeeks(event.holdWeeks)} />
-                  {Number.isFinite(event.returnPct) && (
-                    <TooltipRow label="Total return" value={formatSignedPercent(event.returnPct)} />
-                  )}
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      )}
-    </div>
-  );
-}
-
 function indexBreakoutColumns() {
   return [
     {
@@ -311,7 +244,7 @@ export default function IndexDetailPanel({
             detail={detail}
             weekly={chartData.weekly}
             breakouts={visibleBreakouts}
-            priceScaleMode={priceScaleMode}
+            priceScaleMode={scaleMode}
           />
         </div>
       </div>

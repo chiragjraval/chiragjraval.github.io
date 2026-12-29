@@ -191,9 +191,9 @@ export function buildStockPriceVolumeOption({
   if (showEmaClose) series.push({ id:'ema-close', name:'EMA 50 close', type:'line', xAxisIndex:0,yAxisIndex:0, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.ema50Close,width:1.15,type:'dashed'}, itemStyle:{color:COLORS.ema50Close}, data:list.map(r=>[r.date,toNum(r.ema50)]), z:2 });
   if (showEmaLow) series.push({ id:'ema-low', name:'EMA 50 low', type:'line', xAxisIndex:0,yAxisIndex:0, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.ema50Low,width:1.15,type:'dashed'}, itemStyle:{color:COLORS.ema50Low}, data:list.map(r=>[r.date,toNum(r.ema50Low)]), z:2 });
 
-  // Peak lines
-  if (markLines.length > 0) {
-    series.push({ id:'peaks', name:'Peaks', type:'line', xAxisIndex:0,yAxisIndex:0, data:[], silent:true, markLine:{ symbol:['none','none'], silent:true, label:{show:false}, data:markLines }, z:1 });
+  // Peak lines - attach to first price series so it renders reliably
+  if (markLines.length > 0 && series.length > 0) {
+    series[0].markLine = { symbol:['none','none'], silent:true, label:{show:false}, data:markLines };
   }
   // Markers
   if (entryData.length > 0) series.push({ id:'entries', name:'Entry', type:'scatter', xAxisIndex:0,yAxisIndex:0, data:entryData, z:5, tooltip:{show:false} });

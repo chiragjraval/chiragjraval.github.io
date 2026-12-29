@@ -5,7 +5,6 @@ export const LTB_CHART_INDICATORS_STORAGE_KEY = 'fdl.ltb.chartIndicators';
 export const LTB_CHART_DURATIONS = Object.freeze(['weekly', 'daily']);
 export const LTB_CHART_STYLES = Object.freeze([
   'simpleCandles',
-  'volumeCandles',
   'closeLine',
 ]);
 export const LTB_INDICATOR_KEYS = Object.freeze([
@@ -17,7 +16,6 @@ export const LTB_INDICATOR_KEYS = Object.freeze([
 
 export const LTB_CHART_STYLE_OPTIONS = Object.freeze([
   Object.freeze({ id: 'simpleCandles', label: 'Simple candles' }),
-  Object.freeze({ id: 'volumeCandles', label: 'Volume candles' }),
   Object.freeze({ id: 'closeLine', label: 'Close line' }),
 ]);
 
@@ -37,7 +35,7 @@ export const DEFAULT_INDICATOR_VISIBILITY = Object.freeze({
 
 export const DEFAULT_CHART_PREFERENCES = Object.freeze({
   duration: 'weekly',
-  chartStyle: 'volumeCandles',
+  chartStyle: 'simpleCandles',
   indicatorVisibility: DEFAULT_INDICATOR_VISIBILITY,
 });
 
