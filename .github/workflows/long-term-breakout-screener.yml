@@ -236,6 +236,11 @@ jobs:
           needs.verify_pipeline.result == 'success' &&
           needs.build_strategy_data.result == 'success' &&
           (needs.build_site.result == 'success' || needs.build_site.result == 'skipped')
+        ) ||
+        (
+          github.event_name == 'push' &&
+          needs.verify_pipeline.result == 'success' &&
+          needs.build_site.result == 'success'
         )
       )
     permissions:
