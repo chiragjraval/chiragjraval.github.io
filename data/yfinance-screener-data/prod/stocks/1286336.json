@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T07:58:01",
+  "asOfWeek": "2026-12-24",
+  "entity": {
+    "id": "stock:1286336",
+    "type": "stock",
+    "screenerCompanyId": "1286336",
+    "companyCode": "FIBE",
+    "companyName": "Social Worth",
+    "screenerCompanyLink": "https://www.screener.in/company/FIBE/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
+  },
+  "selectedSymbol": "FIBE.BO",
+  "selectedExchange": "BSE",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        196.1999969482422,
+        196.6999969482422,
+        187.85000610351562,
+        190.6999969482422,
+        537201,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-21",
+        190.0,
+        200.89999389648438,
+        189.75,
+        198.0500030517578,
+        255146,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-22",
+        194.14999389648438,
+        203.6999969482422,
+        194.14999389648438,
+        198.39999389648438,
+        226520,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-23",
+        197.5,
+        206.75,
+        196.5,
+        205.39999389648438,
+        343752,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        206.75,
+        214.5,
+        206.4499969482422,
+        213.14999389648438,
+        134066,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "weekly": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "volumeEma50",
+      "momentumScore",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        196.1999969482422,
+        196.6999969482422,
+        187.85000610351562,
+        190.6999969482422,
+        537201,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        190.0,
+        214.5,
+        189.75,
+        213.14999389648438,
+        959484,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-09-30",
+        698.58,
+        100.0,
+        40.45,
+        18.01,
+        698.58,
+        282.57561000000004,
+        125.81425800000002,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        1101.54,
+        100.0,
+        45.99,
+        20.39,
+        1101.54,
+        506.598246,
+        224.604006,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "provenance": {
+    "priceSource": "yfinance",
+    "adjustmentMode": "yfinance_auto_adjust_false",
+    "appliedOverrides": [],
+    "appliedSplitAdjustments": []
+  },
+  "dataQualityWarnings": [
+    "Dropped 1 incomplete daily row(s).",
+    "NSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1286336: HTTP Error 429: Too Many Requests"
+  ],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

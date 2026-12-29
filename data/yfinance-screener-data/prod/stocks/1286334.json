@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T07:58:01",
+  "asOfWeek": "2026-12-24",
+  "entity": {
+    "id": "stock:1286334",
+    "type": "stock",
+    "screenerCompanyId": "1286334",
+    "companyCode": "PRISMOYO",
+    "companyName": "Oravel Stays",
+    "screenerCompanyLink": "https://www.screener.in/company/PRISMOYO/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
+  },
+  "selectedSymbol": "PRISMOYO.BO",
+  "selectedExchange": "BSE",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-21",
+        14.989999771118164,
+        15.600000381469727,
+        14.510000228881836,
+        15.100000381469727,
+        31032878,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-22",
+        15.25,
+        15.680000305175781,
+        14.770000457763672,
+        15.100000381469727,
+        16323744,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-23",
+        15.399999618530273,
+        15.399999618530273,
+        14.760000228881836,
+        15.09000015258789,
+        9389985,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        15.100000381469727,
+        17.850000381469727,
+        14.9399995803833,
+        17.239999771118164,
+        42400665,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "weekly": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "volumeEma50",
+      "momentumScore",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        14.989999771118164,
+        17.850000381469727,
+        14.510000228881836,
+        17.239999771118164,
+        99147272,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-06-30",
+        2078.46,
+        100.0,
+        28.56,
+        14.49,
+        2078.46,
+        593.608176,
+        301.168854,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-06-30",
+        2813.89,
+        100.0,
+        24.51,
+        12.55,
+        2813.89,
+        689.684439,
+        353.143195,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "provenance": {
+    "priceSource": "yfinance",
+    "adjustmentMode": "yfinance_auto_adjust_false",
+    "appliedOverrides": [],
+    "appliedSplitAdjustments": []
+  },
+  "dataQualityWarnings": [
+    "Dropped 1 incomplete daily row(s).",
+    "NSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1286334: HTTP Error 429: Too Many Requests"
+  ],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

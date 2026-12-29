@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T07:58:01",
+  "asOfWeek": "2026-12-24",
+  "entity": {
+    "id": "stock:1286335",
+    "type": "stock",
+    "screenerCompanyId": "1286335",
+    "companyCode": "ATOMBERG",
+    "companyName": "Atomberg Tech",
+    "screenerCompanyLink": "https://www.screener.in/company/ATOMBERG/consolidated/",
+    "marketCap": 9877.0,
+    "peRatio": null,
+    "description": "Business Overview: [1] Founded in 2012 Atomberg is a deep-tech, research and development led company that builds next-generation consumer appliances for Indian households. It also designs, manufactures and supply proprietary and critical components such as motors and controllers to enterprise customers, with applications across, through its subsidiary Atomberg Innovation Pvt. Ltd."
+  },
+  "selectedSymbol": "ATOMBERG.BO",
+  "selectedExchange": "BSE",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-21",
+        181.0,
+        184.89999389648438,
+        168.5,
+        171.5500030517578,
+        2036963,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-22",
+        170.0,
+        184.5,
+        166.64999389648438,
+        168.5,
+        2686181,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-23",
+        168.5,
+        177.0,
+        164.35000610351562,
+        173.39999389648438,
+        1909393,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        170.0,
+        174.8000030517578,
+        169.10000610351562,
+        172.9499969482422,
+        901737,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "weekly": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "volumeEma50",
+      "momentumScore",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        181.0,
+        184.89999389648438,
+        164.35000610351562,
+        172.9499969482422,
+        7534274,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": []
+  },
+  "provenance": {
+    "priceSource": "yfinance",
+    "adjustmentMode": "yfinance_auto_adjust_false",
+    "appliedOverrides": [],
+    "appliedSplitAdjustments": []
+  },
+  "dataQualityWarnings": [
+    "Dropped 1 incomplete daily row(s).",
+    "NSE history quality issue: too_short."
+  ],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

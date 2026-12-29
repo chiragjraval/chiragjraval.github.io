@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T07:58:01",
+  "asOfWeek": "2026-12-24",
+  "entity": {
+    "id": "stock:1286332",
+    "type": "stock",
+    "screenerCompanyId": "1286332",
+    "companyCode": "VERITASFIN",
+    "companyName": "Veritas Finance",
+    "screenerCompanyLink": "https://www.screener.in/company/VERITASFIN/",
+    "marketCap": 4625.0,
+    "peRatio": 14.0,
+    "description": "Incorporated in April 2015, Veritas Finance Limited is a Reserve Bank of India (RBI)-registered, non-deposit-taking NBFC classified under the NBFC-Middle Layer category. [1]"
+  },
+  "selectedSymbol": "VERITASFIN.BO",
+  "selectedExchange": "BSE",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-17",
+        312.0,
+        321.8999938964844,
+        295.95001220703125,
+        311.04998779296875,
+        131515,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-18",
+        311.04998779296875,
+        315.54998779296875,
+        303.0,
+        305.0,
+        26326,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-21",
+        305.0,
+        311.5,
+        302.5,
+        304.3999938964844,
+        22887,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-22",
+        300.20001220703125,
+        305.3500061035156,
+        293.0,
+        303.8500061035156,
+        56138,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-23",
+        303.29998779296875,
+        313.0,
+        303.29998779296875,
+        307.8500061035156,
+        15328,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        309.29998779296875,
+        313.6000061035156,
+        297.75,
+        301.6499938964844,
+        9186,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "weekly": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "volumeEma50",
+      "momentumScore",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        312.0,
+        321.8999938964844,
+        295.95001220703125,
+        305.0,
+        157841,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        305.0,
+        313.6000061035156,
+        293.0,
+        301.6499938964844,
+        103539,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2026-06-30",
+        527.36,
+        100.0,
+        57.21,
+        18.03,
+        527.36,
+        301.70265600000005,
+        95.083008,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        566.57,
+        100.0,
+        60.86,
+        20.14,
+        566.57,
+        344.814502,
+        114.10719800000001,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "provenance": {
+    "priceSource": "yfinance",
+    "adjustmentMode": "yfinance_auto_adjust_false",
+    "appliedOverrides": [],
+    "appliedSplitAdjustments": []
+  },
+  "dataQualityWarnings": [
+    "Dropped 1 incomplete daily row(s).",
+    "NSE history quality issue: too_short."
+  ],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

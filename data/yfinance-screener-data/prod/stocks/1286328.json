@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T07:58:01",
+  "asOfWeek": "2026-12-24",
+  "entity": {
+    "id": "stock:1286328",
+    "type": "stock",
+    "screenerCompanyId": "1286328",
+    "companyCode": "INCRDFIN",
+    "companyName": "Incred Holdings",
+    "screenerCompanyLink": "https://www.screener.in/company/INCRDFIN/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
+  },
+  "selectedSymbol": "INCRDFIN.BO",
+  "selectedExchange": "BSE",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-17",
+        150.14999389648438,
+        159.0,
+        141.0,
+        144.9499969482422,
+        2113774,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-18",
+        144.64999389648438,
+        152.85000610351562,
+        138.3000030517578,
+        147.25,
+        1384523,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-21",
+        149.0,
+        150.5,
+        143.1999969482422,
+        149.14999389648438,
+        609579,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-22",
+        147.0500030517578,
+        152.0500030517578,
+        136.0,
+        142.85000610351562,
+        4655010,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-23",
+        140.0,
+        146.64999389648438,
+        135.0,
+        145.39999389648438,
+        4268276,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        138.89999389648438,
+        149.5,
+        138.89999389648438,
+        147.64999389648438,
+        283887,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "weekly": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "volumeEma50",
+      "momentumScore",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        150.14999389648438,
+        159.0,
+        138.3000030517578,
+        147.25,
+        3498297,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        149.0,
+        152.0500030517578,
+        135.0,
+        147.64999389648438,
+        9816752,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-09-30",
+        1204.8,
+        100.0,
+        58.5,
+        16.08,
+        1204.8,
+        704.808,
+        193.73183999999998,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        1607.45,
+        100.0,
+        63.4,
+        19.94,
+        1607.45,
+        1019.1233,
+        320.52553000000006,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "provenance": {
+    "priceSource": "yfinance",
+    "adjustmentMode": "yfinance_auto_adjust_false",
+    "appliedOverrides": [],
+    "appliedSplitAdjustments": []
+  },
+  "dataQualityWarnings": [
+    "Dropped 1 incomplete daily row(s).",
+    "NSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1286328: HTTP Error 429: Too Many Requests"
+  ],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}
