@@ -14,6 +14,7 @@ export default function StockPriceVolumeMomentumChart({
   indicatorVisibility,
   rangeStartIndex = 0,
   rangeEndIndex,
+  group,
 }) {
   const rows = duration === 'daily' && Array.isArray(daily) && daily.length > 0 ? daily : weekly;
   const optionMemo = useMemo(() => buildStockPriceVolumeOption({
@@ -36,6 +37,7 @@ export default function StockPriceVolumeMomentumChart({
         option={optionMemo.option}
         style={{ width: '100%', height: `${optionMemo.height}px` }}
         ariaLabel={`${detail?.entity?.companyName || detail?.entity?.companyCode || 'Stock'} price and volume chart`}
+        group={group}
         notMerge={false}
         lazyUpdate={true}
       />

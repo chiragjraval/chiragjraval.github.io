@@ -1,126 +1,20 @@
-import {
-  CartesianGrid,
-  Legend,
-  Line,
-  LineChart,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from 'recharts';
-import ChartFrame from './ChartFrame.jsx';
-import ChartSelectionOverlay from './ChartSelectionOverlay.jsx';
-import {
-  BENCHMARK_COLOR,
-  CHART_MARGIN,
-  TOOLTIP_CONTENT_STYLE,
-  TOOLTIP_POSITION,
-  TOOLTIP_WRAPPER_STYLE,
-  Y_AXIS_TICK,
-} from './chartOptions.js';
-import {
-  ChartInteractionBridge,
-  useChartRangeInteraction,
-} from './useChartRangeInteraction.js';
-
-const SYNC_ID = 'nhb-residex-date';
-
-export default function RawSeriesChart({
-  data,
-  housingSeries,
-  benchmarkName,
-  selection,
-  onSelectIndex,
-  onSelectRange,
-}) {
-  const {
-    apiRef,
-    previewSelection,
-    handleClick,
-    handleMouseDown,
-    handleMouseMove,
-    handleMouseUp,
-    handleTouchStart,
-    handleTouchMove,
-    handleTouchEnd,
-  } = useChartRangeInteraction({ data, onSelectIndex, onSelectRange });
-  const overlaySelection = previewSelection ?? selection;
-
-  return (
-    <ChartFrame
-      label="Raw value (INR/sq. ft. or index points)"
-      ariaLabel="Selected NHB carpet-area prices and matched index values by quarter"
-    >
-      <ResponsiveContainer width="100%" height="100%">
-        <LineChart
-          className="nhb-selectable-chart"
-          data={data}
-          margin={CHART_MARGIN}
-          syncId={SYNC_ID}
-          syncMethod="value"
-          onClick={handleClick}
-          onMouseDown={handleMouseDown}
-          onMouseMove={handleMouseMove}
-          onMouseUp={handleMouseUp}
-          onTouchStart={handleTouchStart}
-          onTouchMove={handleTouchMove}
-          onTouchEnd={handleTouchEnd}
-        >
-          <CartesianGrid strokeDasharray="3 3" />
-          <ChartInteractionBridge apiRef={apiRef} />
-          <ChartSelectionOverlay data={data} selection={overlaySelection} />
-          <XAxis
-            dataKey="quarterEnd"
-            tickFormatter={formatQuarter}
-            angle={-45}
-            textAnchor="end"
-            height={50}
-          />
-          <YAxis width={56} tick={Y_AXIS_TICK} />
-          <Tooltip
-            cursor={{ stroke: '#587086', strokeWidth: 1, strokeDasharray: '4 4' }}
-            position={TOOLTIP_POSITION}
-            contentStyle={TOOLTIP_CONTENT_STYLE}
-            wrapperStyle={TOOLTIP_WRAPPER_STYLE}
-            formatter={(value, name) => [
-              Number(value).toLocaleString('en-IN', { maximumFractionDigits: 2 }),
-              name,
-            ]}
-            labelFormatter={(label, payload) => {
-              const benchmarkDate = payload?.[0]?.payload?.benchmarkDate;
-              return benchmarkDate
-                ? `Q end: ${label} · ${benchmarkName}: ${benchmarkDate}`
-                : `Q end: ${label}`;
-            }}
-          />
-          <Legend />
-          {housingSeries.map((series) => (
-            <Line
-              key={series.id}
-              type="monotone"
-              dataKey={`price_${series.id}`}
-              name={`${series.label} (INR per sq. ft.)`}
-              stroke={series.color}
-              dot={{ r: 1.5 }}
-              activeDot={{ r: 4 }}
-            />
-          ))}
-          <Line
-            type="monotone"
-            dataKey="benchmarkValue"
-            name={`${benchmarkName} (index points)`}
-            stroke={BENCHMARK_COLOR}
-            strokeDasharray="5 3"
-            dot={{ r: 1.5 }}
-            activeDot={{ r: 4 }}
-          />
-        </LineChart>
-      </ResponsiveContainer>
-    </ChartFrame>
-  );
-}
-
-function formatQuarter(value) {
-  const [year, month] = value.split('-');
-  return `${year.slice(-2)} Q${Math.ceil(Number(month) / 3)}`;
+﻿import React, { useMemo } from 'react';
+import EChart from './EChart.jsx';
+function toNum(v){ const n=Number(v); return Number.isFinite(n)?n:null; }
+function q(v){ if(!v) return ''; const [y,m]=String(v).split('-'); return `${y} Q${Math.ceil(Number(m)/3)}`; }
+export default function RawSeriesChart({ data, housingSeries, benchmarkName, selection, onSelectIndex }) {
+  const quarters = (data||[]).map(r=>r.quarterEnd);
+  const option = useMemo(()=>({
+    animation:false, grid:{left:62,right:18,top:20,bottom:34}, tooltip:{trigger:'axis',confine:true},
+    xAxis:{type:'category',data:quarters,axisLabel:{color:'#7a766f',formatter:q,hideOverlap:true},axisLine:{lineStyle:{color:'#ddd7cf'}}},
+    yAxis:{type:'value',scale:true,axisLabel:{color:'#7a766f'},splitLine:{lineStyle:{color:'#efe9e1'}}},
+    dataZoom:[{type:'inside',xAxisIndex:0,filterMode:'none'}],
+    series:[
+      ...(housingSeries||[]).map(s=>({name:s.label,type:'line',showSymbol:false,connectNulls:false,data:(data||[]).map(r=>[r.quarterEnd,toNum(r[`price_${s.id}`])]),lineStyle:{color:s.color,width:1.8},itemStyle:{color:s.color}})),
+      {name:benchmarkName||'Benchmark',type:'line',showSymbol:false,connectNulls:false,data:(data||[]).map(r=>[r.quarterEnd,toNum(r.benchmarkValue)]),lineStyle:{color:'#78716c',width:1.8,type:'dashed'},itemStyle:{color:'#78716c'}},
+      ...(selection&&selection.startIndex>=0&&quarters[selection.startIndex]?[{name:'selection',type:'line',data:[],silent:true,markArea:{silent:true,itemStyle:{color:'rgba(70,115,170,0.08)'},data:[[ {xAxis:quarters[Math.max(0,selection.startIndex)]},{xAxis:quarters[Math.min(quarters.length-1,selection.endIndex)]} ]]}}]:[])
+    ]
+  }),[data,housingSeries,benchmarkName,selection,quarters]);
+  const onEvents = useMemo(()=>({click:(p)=>{const idx=quarters.indexOf(p?.name ?? p?.value?.[0]); if(idx>=0) onSelectIndex?.(idx);}}),[quarters,onSelectIndex]);
+  return (<div className="fdl-chart-shell"><p className="ltb-chart-label">Raw value (INR/sq. ft. or index points)</p><EChart option={option} style={{width:'100%',height:'320px'}} ariaLabel="Raw NHB values chart" onEvents={onEvents} /></div>);
 }
