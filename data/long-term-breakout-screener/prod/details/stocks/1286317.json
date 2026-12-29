@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-29T13:28:01",
+  "entity": {
+    "id": "stock:1286317",
+    "type": "stock",
+    "screenerCompanyId": "1286317",
+    "companyCode": "ENCUBE",
+    "companyName": "Encube Ethicals",
+    "screenerCompanyLink": "https://www.screener.in/company/ENCUBE/consolidated/",
+    "marketCap": 33365.0,
+    "peRatio": 78.0,
+    "description": "Encube Ethicals Limited is a global pharmaceutical formulations company specialising in technically complex topical and transdermal dosage forms. [1]",
+    "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        993.5999755859375,
+        1005.0,
+        1018.75,
+        920.0,
+        993.5999755859375,
+        null,
+        1620297,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-24",
+        1103.25,
+        998.5499877929688,
+        1114.8499755859375,
+        975.6500244140625,
+        1103.25,
+        null,
+        1043970,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": []
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "ENCUBE.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

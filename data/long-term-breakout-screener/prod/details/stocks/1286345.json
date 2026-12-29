@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-29T13:28:01",
+  "entity": {
+    "id": "stock:1286345",
+    "type": "stock",
+    "screenerCompanyId": "1286345",
+    "companyCode": "SVATANTRA",
+    "companyName": "Svatantra Micro",
+    "screenerCompanyLink": "https://www.screener.in/company/SVATANTRA/consolidated/",
+    "marketCap": 10283.0,
+    "peRatio": 8.65,
+    "description": "Incorporated in February 2012, Svatantra Microfin Ltd is an NBFC-MFI that provides financial services to the low-income and underserved communities across India. [1]",
+    "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        112.05000305175781,
+        111.19999694824219,
+        113.8499984741211,
+        111.05000305175781,
+        112.05000305175781,
+        null,
+        922688,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-09-30",
+        1794.21,
+        100.0,
+        43.24,
+        8.84,
+        1794.21,
+        775.816404,
+        158.608164,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        2774.91,
+        100.0,
+        60.0,
+        25.06,
+        2774.91,
+        1664.9459999999997,
+        695.392446,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "SVATANTRA.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

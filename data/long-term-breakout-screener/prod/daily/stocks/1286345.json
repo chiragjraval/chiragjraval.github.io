@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-29T13:28:01",
+  "entity": {
+    "id": "stock:1286345",
+    "type": "stock",
+    "screenerCompanyId": "1286345",
+    "companyCode": "SVATANTRA",
+    "companyName": "Svatantra Micro",
+    "screenerCompanyLink": "https://www.screener.in/company/SVATANTRA/consolidated/",
+    "marketCap": 10283.0,
+    "peRatio": 8.65,
+    "description": "Incorporated in February 2012, Svatantra Microfin Ltd is an NBFC-MFI that provides financial services to the low-income and underserved communities across India. [1]",
+    "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-24",
+        111.19999694824219,
+        113.8499984741211,
+        111.05000305175781,
+        112.05000305175781,
+        922688,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "SVATANTRA.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

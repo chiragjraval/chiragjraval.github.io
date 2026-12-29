@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-29T13:28:01",
+  "entity": {
+    "id": "stock:1284636",
+    "type": "stock",
+    "screenerCompanyId": "1284636",
+    "companyCode": "SEITINVIT",
+    "companyName": "Sustainable Ener",
+    "screenerCompanyLink": "https://www.screener.in/company/SEITINVIT/consolidated/",
+    "marketCap": 3917.0,
+    "peRatio": 36.5,
+    "description": "Incorporated in 2023, Sustainable Energy  Infra Trust operates as an infrastructure investment trust [1]",
+    "dataQualityWarnings": []
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-18",
+        120.8499984741211,
+        120.9000015258789,
+        120.8499984741211,
+        120.9000015258789,
+        425000,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "SEITINVIT-IV.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-29T13:28:01",
+  "entity": {
+    "id": "stock:1284686",
+    "type": "stock",
+    "screenerCompanyId": "1284686",
+    "companyCode": "NDRINVIT",
+    "companyName": "NDR INVIT Trust",
+    "screenerCompanyLink": "https://www.screener.in/company/NDRINVIT/consolidated/",
+    "marketCap": 7392.0,
+    "peRatio": 76.6,
+    "description": "Incorporated in 2023, NDR InvIT is an infrastructure investment trust which provides logistics and warehousing solutions [1]",
+    "dataQualityWarnings": []
+  },
+  "asOfWeek": "2026-12-24",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-23",
+        146.0,
+        146.0,
+        146.0,
+        146.0,
+        1225000,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "NDRINVIT-IV.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}
