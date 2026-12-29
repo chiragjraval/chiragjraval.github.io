@@ -100,10 +100,14 @@ jobs:
             test -f incoming/ltb-site/financial-data-lab/long-term-breakout-screener/index.html
           fi
           if [[ "${{ inputs.include-ltb-data }}" == "true" ]]; then
-            test -f incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json
-            test -f incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json
-            jq -e 'if (.schemaVersion == 3 or .schemaVersion == 4) and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) then true else error("Invalid LTB summary artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/summary.json > /dev/null
-            jq -e 'if (.schemaVersion == 3 or .schemaVersion == 4) and (.breakouts | type == "array") then true else error("Invalid LTB breakouts artifact") end' incoming/ltb-data/data/long-term-breakout-screener/prod/breakouts.json > /dev/null
+            LTB_ROOT="incoming/ltb-data/data/long-term-breakout-screener/prod"
+            if [[ ! -f "$LTB_ROOT/summary.json" && -f "incoming/ltb-data/long-term-breakout-screener/prod/summary.json" ]]; then
+              LTB_ROOT="incoming/ltb-data/long-term-breakout-screener/prod"
+            fi
+            test -f "$LTB_ROOT/summary.json"
+            test -f "$LTB_ROOT/breakouts.json"
+            jq -e 'if (.schemaVersion == 3 or .schemaVersion == 4) and (.asOfWeek | type == "string" and length > 0) and (.stocks | type == "array" and length > 0) then true else error("Invalid LTB summary artifact") end' "$LTB_ROOT/summary.json" > /dev/null
+            jq -e 'if (.schemaVersion == 3 or .schemaVersion == 4) and (.breakouts | type == "array") then true else error("Invalid LTB breakouts artifact") end' "$LTB_ROOT/breakouts.json" > /dev/null
           fi
           if [[ "${{ inputs.include-ltb-yfinance-data }}" == "true" ]]; then
             YF_ROOT="incoming/ltb-yfinance-data/long-term-breakout-screener/yfinance/prod"
@@ -127,6 +131,9 @@ jobs:
           fi
           if [[ "${{ inputs.include-ltb-shared-data }}" == "true" ]]; then
             SD_ROOT="incoming/ltb-shared-data/data/yfinance-screener-data/prod"
+            if [[ ! -f "$SD_ROOT/manifest.json" && -f "incoming/ltb-shared-data/manifest.json" ]]; then
+              SD_ROOT="incoming/ltb-shared-data"
+            fi
             test -f "$SD_ROOT/manifest.json"
             test -f "$SD_ROOT/universe.json"
             test -f "$SD_ROOT/quality.json"
@@ -160,9 +167,13 @@ jobs:
             cp -a incoming/ltb-site/financial-data-lab/long-term-breakout-screener gh-pages/financial-data-lab/
           fi
           if [[ "${{ inputs.include-ltb-data }}" == "true" ]]; then
+            LTB_SRC="incoming/ltb-data/data/long-term-breakout-screener/prod"
+            if [[ ! -d "$LTB_SRC" && -d "incoming/ltb-data/long-term-breakout-screener/prod" ]]; then
+              LTB_SRC="incoming/ltb-data/long-term-breakout-screener/prod"
+            fi
             rm -rf gh-pages/data/long-term-breakout-screener/prod
             mkdir -p gh-pages/data/long-term-breakout-screener
-            cp -a incoming/ltb-data/data/long-term-breakout-screener/prod gh-pages/data/long-term-breakout-screener/
+            cp -a "$LTB_SRC" gh-pages/data/long-term-breakout-screener/prod
           fi
           if [[ "${{ inputs.include-ltb-yfinance-data }}" == "true" ]]; then
             rm -rf gh-pages/data/long-term-breakout-screener/yfinance/prod
@@ -170,9 +181,13 @@ jobs:
             cp -a incoming/ltb-yfinance-data/long-term-breakout-screener/yfinance/prod gh-pages/data/long-term-breakout-screener/yfinance/
           fi
           if [[ "${{ inputs.include-ltb-shared-data }}" == "true" ]]; then
+            SD_SRC="incoming/ltb-shared-data/data/yfinance-screener-data/prod"
+            if [[ ! -d "$SD_SRC" && -f "incoming/ltb-shared-data/manifest.json" ]]; then
+              SD_SRC="incoming/ltb-shared-data"
+            fi
             rm -rf gh-pages/data/yfinance-screener-data/prod
             mkdir -p gh-pages/data/yfinance-screener-data
-            cp -a incoming/ltb-shared-data/data/yfinance-screener-data/prod gh-pages/data/yfinance-screener-data/
+            cp -a "$SD_SRC" gh-pages/data/yfinance-screener-data/prod
           fi
           git -C gh-pages config user.name "github-actions[bot]"
           git -C gh-pages config user.email "41898282+github-actions[bot]@users.noreply.github.com"

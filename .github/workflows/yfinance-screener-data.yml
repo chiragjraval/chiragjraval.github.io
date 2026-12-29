@@ -120,14 +120,14 @@ jobs:
         if: inputs.test_mode != true
         with:
           name: ltb-shared-data-prod
-          path: artifact/data/
+          path: artifact/
           if-no-files-found: error
           retention-days: 7
       - uses: actions/upload-artifact@v4
         if: inputs.test_mode == true
         with:
           name: ltb-shared-data-test
-          path: artifact/data/
+          path: artifact/
           if-no-files-found: error
           retention-days: 7
 
