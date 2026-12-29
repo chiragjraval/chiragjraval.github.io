@@ -299,19 +299,7 @@ export default function IndexDetailPanel({
       </div>
 
       <div className="ltb-charts-card">
-        <SyncedChartGroup
-          dates={chartData.weeklyDates}
-          zoomable
-          renderTooltip={({ activeDate }) => (
-            <IndexTooltip
-              activeDate={activeDate}
-              weekly={chartData.weekly}
-              weeklyDates={chartData.weeklyDates}
-              breakouts={visibleBreakouts}
-            />
-          )}
-          className="ltb-synced-charts"
-        >
+        <div className="ltb-synced-charts">
           <div className="ltb-chart-legend" aria-label="Index chart legend">
             <LegendLine color={COLORS.price} label={supportsOhlc ? 'OHLC candles' : 'Price'} />
             <LegendLine color={COLORS.ema50} label="EMA 50W trail" dashed />
@@ -325,7 +313,7 @@ export default function IndexDetailPanel({
             breakouts={visibleBreakouts}
             priceScaleMode={priceScaleMode}
           />
-        </SyncedChartGroup>
+        </div>
       </div>
 
       <div className="ltb-detail-table">
