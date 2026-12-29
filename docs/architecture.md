@@ -1,4 +1,4 @@
-﻿# Architecture
+# Architecture
 
 This repository contains a static personal website and independently built
 financial analytics apps. The planned canonical host is
@@ -16,10 +16,10 @@ apps/long-term-breakout-screener/            React/Vite app; selects one static 
   reads `/data/long-term-breakout-screener/prod/` canonical strategy dataset (Python/YFinance pipeline)
 pipelines/long-term-breakout-screener/       Java/Maven collector and analyzer
 pipelines/long-term-breakout-screener/  Python LTB strategy pipeline
-(removed; shared pipeline code lives per pipeline)/        Java library shared by Java pipelines
+
 apps/nhb-residex-comparison/                 React/Vite NHB and NIFTY comparison app
 data/nhb-residex/{test,dev,prod}/            City and weekly benchmark JSON
-pipelines/nhb-residex/                       Java collection and normalization
+pipelines/nhb-residex/                       Python collector (NHB + shared index data)
 ```
 
 ## Responsibilities
@@ -44,7 +44,7 @@ pipelines/nhb-residex/                       Java collection and normalization
   `ChartTooltip`) with quick range presets and a dual-handle custom range
   slider, and reusable grid/filter/stat/status components. It is not
   independently deployed; apps consume it through a Vite source alias.
-- **Pipelines and data:** `(removed; shared pipeline code lives per pipeline)/` is a Maven
+- **Pipelines and data:** `shared pipeline code (per pipeline)` is a Maven
   library aggregator module used by screener collectors. It provides HTTP
   pacing and retry, Screener query/chart/attribute extractors, EMA/percentile
   utilities, and JSON mapper/atomic writer helpers.
