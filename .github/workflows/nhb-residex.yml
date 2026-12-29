@@ -1,15 +1,30 @@
-﻿name: NHB Residex Data
+name: NHB Residex Data
 
 on:
-  schedule:
-    - cron: '30 15 * * 5'
+  workflow_run:
+    workflows: ["YFinance Shared Data"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       publish:
-        description: Run a live all-city collection and publish validated production data
+        description: Run a live NHB collection from validated published shared prod data and publish NHB data
         required: true
         type: boolean
         default: false
+      test_mode:
+        description: Run fixture shared-data + NHB smoke without live network or deployment
+        required: true
+        type: boolean
+        default: false
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/nhb-residex.yml
+      - .github/workflows/yfinance-screener-data.yml
+      - .github/workflows/deploy.yml
+      - pipelines/nhb-residex/**
+      - pipelines/yfinance-screener-data/**
 
 permissions:
   contents: read
@@ -19,42 +34,170 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  collect-and-publish:
+  verify_pipeline:
+    name: Verify NHB pipeline (fixture tests)
     if: >-
-      github.ref == 'refs/heads/main' &&
-      vars.PAGES_DEPLOYMENT_ENABLED == 'true' &&
-      (github.event_name == 'schedule' || inputs.publish == true)
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Set up JDK 25
-        uses: actions/setup-java@v4
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
         with:
-          java-version: '25'
-          distribution: temurin
-          cache: maven
-      - name: Collect and validate production data
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: pipelines/nhb-residex/pyproject.toml
+      - name: Install NHB pipeline dependencies
+        working-directory: pipelines/nhb-residex
         run: |
-          mvn -B -pl pipelines/nhb-residex compile exec:java "-Dexec.args=--live -e PROD --confirm-prod"
-          test -f data/nhb-residex/prod/manifest.json
-          jq -e '.schemaVersion == 1 and (.cities | type == "array" and length > 0) and (.benchmarks | type == "array" and length == 4)' data/nhb-residex/prod/manifest.json > /dev/null
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: Run fixture-only pytest
+        working-directory: pipelines/nhb-residex
+        run: python -m pytest -q
+
+  build_nhb_data:
+    name: Collect and validate NHB data
+    needs: verify_pipeline
+    if: >-
+      (
+        github.event_name == 'workflow_run' &&
+        github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == 'main' &&
+        vars.PAGES_DEPLOYMENT_ENABLED == 'true'
+      ) ||
+      (
+        github.event_name == 'workflow_dispatch' &&
+        (
+          inputs.test_mode == true ||
+          (github.ref == 'refs/heads/main' && inputs.publish == true && vars.PAGES_DEPLOYMENT_ENABLED == 'true')
+        )
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: |
+            pipelines/nhb-residex/pyproject.toml
+            pipelines/yfinance-screener-data/pyproject.toml
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ./pipelines/nhb-residex
+          python -m pip install -e ./pipelines/yfinance-screener-data
+      - name: Build shared fixture data and run NHB fixture smoke
+        if: inputs.test_mode == true
+        run: |
+          python -m yfinance_screener_data --fixtures -e TEST --output-dir "$GITHUB_WORKSPACE/data/yfinance-screener-data/test" --now 2026-12-27T15:29:28+05:30
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from yfinance_screener_data.validation import validate_output_directory
+          validate_output_directory(Path(os.environ['GITHUB_WORKSPACE']) / 'data/yfinance-screener-data/test')
+          print('shared fixture data ok')
+          PY
+          python -m nhb_residex --fixtures -e TEST --shared-data-dir "$GITHUB_WORKSPACE/data/yfinance-screener-data/test" --output-dir "$GITHUB_WORKSPACE/data/nhb-residex/test" --fixture-root "$GITHUB_WORKSPACE/pipelines/nhb-residex/sample-data"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          root = Path(os.environ['GITHUB_WORKSPACE']) / 'data/nhb-residex/test'
+          manifest = json.loads((root / 'manifest.json').read_text(encoding='utf-8'))
+          assert manifest['schemaVersion'] == 1
+          assert len(manifest['cities']) > 0
+          assert len(manifest['benchmarks']) == 4
+          ids = [b['id'] for b in manifest['benchmarks']]
+          assert ids == ['nifty-50','nifty-500','nifty-midcap-150','nifty-smallcap-250']
+          for entry in manifest['cities'] + manifest['benchmarks']:
+              assert (root / entry['file']).is_file()
+          print('nhb fixture output ok')
+          PY
+      - name: Restore shared production data from gh-pages
+        if: inputs.test_mode != true
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin gh-pages:refs/remotes/origin/gh-pages
+          git archive origin/gh-pages data/yfinance-screener-data/prod | tar -x
+          test -f data/yfinance-screener-data/prod/manifest.json
+      - name: Validate shared production index inputs
+        if: inputs.test_mode != true
+        run: |
+          python -m nhb_residex --validate-shared-indices-only --shared-data-dir "$GITHUB_WORKSPACE/data/yfinance-screener-data/prod"
+      - name: Collect and validate live production NHB data
+        if: inputs.test_mode != true
+        run: |
+          python -m nhb_residex --live -e PROD --confirm-prod --shared-data-dir "$GITHUB_WORKSPACE/data/yfinance-screener-data/prod" --output-dir "$GITHUB_WORKSPACE/data/nhb-residex/prod"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          root = Path(os.environ['GITHUB_WORKSPACE']) / 'data/nhb-residex/prod'
+          manifest = json.loads((root / 'manifest.json').read_text(encoding='utf-8'))
+          assert manifest['schemaVersion'] == 1
+          assert len(manifest['cities']) > 0
+          assert len(manifest['benchmarks']) == 4
+          ids = [b['id'] for b in manifest['benchmarks']]
+          assert ids == ['nifty-50','nifty-500','nifty-midcap-150','nifty-smallcap-250']
+          for entry in manifest['cities'] + manifest['benchmarks']:
+              assert (root / entry['file']).is_file()
+          print('nhb prod output ok')
+          PY
       - name: Assemble NHB data artifact
         run: |
-          mkdir -p artifact/data/nhb-residex
-          cp -a data/nhb-residex/prod artifact/data/nhb-residex/
+          if [[ "${{ inputs.test_mode }}" == "true" ]]; then
+            ENV=test
+          else
+            ENV=prod
+          fi
+          mkdir -p "$GITHUB_WORKSPACE/artifact/data/nhb-residex"
+          cp -a "$GITHUB_WORKSPACE/data/nhb-residex/$ENV" "$GITHUB_WORKSPACE/artifact/data/nhb-residex/"
+          test -f "$GITHUB_WORKSPACE/artifact/data/nhb-residex/$ENV/manifest.json"
       - uses: actions/upload-artifact@v4
+        if: inputs.test_mode != true
         with:
           name: nhb-residex-data-prod
           path: artifact/
           if-no-files-found: error
           retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: inputs.test_mode == true
+        with:
+          name: nhb-residex-data-test
+          path: artifact/
+          if-no-files-found: error
+          retention-days: 7
 
   deploy:
-    needs: collect-and-publish
-    if: needs.collect-and-publish.result == 'success'
+    name: Deploy NHB data
+    needs: [verify_pipeline, build_nhb_data]
+    if: >-
+      always() &&
+      !cancelled() &&
+      (
+        (
+          github.event_name == 'workflow_run' &&
+          github.event.workflow_run.conclusion == 'success' &&
+          github.event.workflow_run.head_branch == 'main' &&
+          vars.PAGES_DEPLOYMENT_ENABLED == 'true' &&
+          needs.verify_pipeline.result == 'success' &&
+          needs.build_nhb_data.result == 'success'
+        ) ||
+        (
+          github.event_name == 'workflow_dispatch' &&
+          inputs.test_mode != true &&
+          inputs.publish == true &&
+          github.ref == 'refs/heads/main' &&
+          vars.PAGES_DEPLOYMENT_ENABLED == 'true' &&
+          needs.verify_pipeline.result == 'success' &&
+          needs.build_nhb_data.result == 'success'
+        )
+      )
     permissions:
       contents: write
     uses: ./.github/workflows/deploy.yml
     with:
       include-nhb-data: true
-
