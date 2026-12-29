@@ -1,4 +1,4 @@
-name: Deploy Pages artifact
+﻿name: Deploy Pages
 
 on:
   workflow_call:
@@ -198,3 +198,4 @@ jobs:
             git -C gh-pages commit -m "Deploy Pages artifacts from $GITHUB_SHA"
             git -C gh-pages push origin HEAD:gh-pages
           fi
+

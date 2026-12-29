@@ -1,4 +1,4 @@
-# Deployment
+﻿# Deployment
 
 The target is a GitHub Pages user site at
 `https://chiragjraval.github.io/`. Its routes after the approved repository
@@ -64,7 +64,7 @@ is the dedicated workflow for the app and dataset:
 - The workflow is scheduled Friday 21:00 IST (`30 15 * * 5` UTC) and uses the
   same live/confirm-prod safety gates as the other data workflows.
 
-[`long-term-breakout-screener-yfinance.yml`](../.github/workflows/long-term-breakout-screener-yfinance.yml)
+[`long-term-breakout-screener.yml`](../.github/workflows/long-term-breakout-screener.yml)
 is the parallel yfinance-backed workflow. It leaves the Java LTB workflow and
 existing `/data/long-term-breakout-screener/prod/` path untouched:
 
@@ -128,11 +128,11 @@ untouched until validation succeeds.
    schema 3 and schema 4) and the updated workflow validators are published
    before any schema version 4 dataset replaces production. The Java/Screener
    dataset and workflow remain on schema version 3.
-3. Dispatch `long-term-breakout-screener-yfinance.yml` with `test_mode=true`
+3. Dispatch `long-term-breakout-screener.yml` with `test_mode=true`
    to run the fixture full + retry-failed pipeline smoke and upload the test
    artifact/report set without deployment. Confirm the schema version 4
    artifact checks and parity tests pass.
-4. Dispatch `long-term-breakout-screener-yfinance.yml` with `publish=true` to
+4. Dispatch `long-term-breakout-screener.yml` with `publish=true` to
    collect and publish `/data/long-term-breakout-screener/yfinance/prod/` and
    deploy the site. When the site build and dataset both succeed, `deploy.yml`
    applies `include-ltb-site` and `include-ltb-yfinance-data` in one `gh-pages`
@@ -172,7 +172,7 @@ Do not rename the repository or publish the new routes until local parity
 checks are complete and the repository owner approves the cutover.
 
 1. Confirm the repository name `chiragjraval.github.io` is available and
-   rename this repository in **Settings → General → Repository name**.
+   rename this repository in **Settings â†’ General â†’ Repository name**.
 2. Confirm GitHub Pages publishes from the `gh-pages` branch at its root.
    Confirm Actions can write repository contents and branch protection permits
    the publisher.
@@ -193,3 +193,4 @@ in GitHub before enabling the variable. Do not run a local production scrape as
 a substitute. Legacy `/stock-screeners/` and
 `/daily_custom_stock_screener/stock-screeners/` URLs redirect to the new LTB
 route; direct links to former stock-screener data paths are not duplicated.
+

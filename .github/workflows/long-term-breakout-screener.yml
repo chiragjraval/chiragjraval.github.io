@@ -1,4 +1,4 @@
-﻿name: Long-Term Breakout Strategy (YFinance Shared Data)
+﻿name: Long-Term Breakout Screener
 
 on:
   schedule:
@@ -21,13 +21,13 @@ on:
         type: boolean
         default: false
   workflow_run:
-    workflows: ["YFinance Screener Shared Data"]
+    workflows: ["YFinance Shared Data"]
     types: [completed]
   push:
     branches:
       - main
     paths:
-      - .github/workflows/long-term-breakout-screener-yfinance.yml
+      - .github/workflows/long-term-breakout-screener.yml
       - .github/workflows/yfinance-screener-data.yml
       - .github/workflows/deploy.yml
       - apps/long-term-breakout-screener/**
@@ -248,3 +248,5 @@ jobs:
       include-ltb-data: ${{ needs.build_strategy_data.result == 'success' }}
       include-ltb-yfinance-data: false
       include-ltb-shared-data: false
+
+

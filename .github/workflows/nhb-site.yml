@@ -1,4 +1,4 @@
-name: NHB Site
+﻿name: NHB Site & App
 
 on:
   push:
@@ -69,3 +69,4 @@ jobs:
     with:
       include-nhb-data: false
       include-nhb-site: true
+

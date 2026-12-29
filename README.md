@@ -23,7 +23,7 @@ frontends and published to GitHub Pages through scoped workflows.
   `shared/ui/site-shell.js`, `shared/config/site.js`, and `shared/theme/` hold
   the shared navigation shell, route registry, and design tokens.
 - **Workflows:** `.github/workflows/yfinance-screener-data.yml` collects shared
-  yfinance/screener data; `.github/workflows/long-term-breakout-screener-yfinance.yml`
+  yfinance/screener data; `.github/workflows/long-term-breakout-screener.yml`
   builds the LTB strategy output from shared data and publishes it;
   `.github/workflows/nhb-site.yml` builds and publishes the static site and NHB
   app; `.github/workflows/nhb-residex.yml` publishes NHB production data; and
@@ -92,3 +92,4 @@ step makes local `npm run dev` use ignored test data. Production builds set
 `index.html` so SPA routes and lazy chunks work with SPA fallback routing.
 Public routes omit the repository prefix because the site is expected to be
 served from the user-site root.
+

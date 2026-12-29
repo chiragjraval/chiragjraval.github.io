@@ -1,4 +1,4 @@
-name: NHB Residex Data
+﻿name: NHB Residex Data
 
 on:
   schedule:
@@ -57,3 +57,4 @@ jobs:
     uses: ./.github/workflows/deploy.yml
     with:
       include-nhb-data: true
+

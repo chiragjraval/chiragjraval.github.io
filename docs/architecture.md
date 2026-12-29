@@ -15,7 +15,7 @@ apps/long-term-breakout-screener/            React/Vite app; selects one static 
   reads data/long-term-breakout-screener/prod/          Java/Screener dataset
   reads data/long-term-breakout-screener/yfinance/prod/ Python/YFinance dataset
 pipelines/long-term-breakout-screener/       Java/Maven collector and analyzer
-pipelines/long-term-breakout-screener-yfinance/ Python collector and analyzer
+pipelines/long-term-breakout-screener/  Python LTB strategy pipeline
 (removed; shared pipeline code lives per pipeline)/        Java library shared by Java pipelines
 apps/nhb-residex-comparison/                 React/Vite NHB and NIFTY comparison app
 data/nhb-residex/{test,dev,prod}/            City and weekly benchmark JSON
@@ -55,7 +55,7 @@ pipelines/nhb-residex/                       Java collection and normalization
   dual momentum, and sequential TTM fundamental durability, then writes static
   JSON under `data/long-term-breakout-screener/{test,prod}`. Pipelines do not
   commit or publish data.
-  `pipelines/long-term-breakout-screener-yfinance/` is an independent Python
+  `pipelines/long-term-breakout-screener/` is an independent Python
   pipeline that retains Screener for the universe, fundamentals, and indices,
   and uses yfinance for stock daily OHLCV. It selects one exchange's history
   per stock (the candidate with the longer usable history); it does not combine
@@ -213,4 +213,5 @@ weighted composite price divided by the matched index-point value.
 - Scheduled data workflows refresh data without rebuilding the frontend;
   `deploy.yml` overlays only explicitly requested paths.
 - The Maven root is an aggregator, not the owner of the frontend lifecycle.
+
 
