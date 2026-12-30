@@ -2,7 +2,6 @@ import React, { useId } from 'react';
 import {
   SHARED_FILTER_PRESETS,
   applySharedFilterPreset,
-  createDefaultSharedFilters,
   getSharedFilterGroupState,
   matchSharedFilterPreset,
   setSharedAthFilter,
@@ -85,7 +84,7 @@ export default function SharedFilterPanel({
   const hasDataSourceToggle = showDataSourceToggle && dataSources.length > 1;
 
   return (
-    <div className="ltb-shared-filters" aria-label="Shared screener filters">
+    <div className="ltb-shared-filters is-open" aria-label="Shared screener filters">
       <div className="ltb-filter-bar">
         {hasDataSourceToggle && (
           <FilterGroup label="Price Source">

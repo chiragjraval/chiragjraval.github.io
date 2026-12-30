@@ -54,6 +54,9 @@ export default function StocksTab({
         </p>
       </div>
 
+      {rows.length === 0 ? (
+        <div className="ltb-empty-detail ltb-empty-detail-block">{emptyMessage}</div>
+      ) : (
       <div className="ltb-dashboard-split">
         <div className="ltb-watchlist-pane" id={`${idPrefix}-watchlist`}>
           <WatchlistPanel
@@ -103,6 +106,7 @@ export default function StocksTab({
           )}
         </div>
       </div>
+      )}
     </section>
   );
 }

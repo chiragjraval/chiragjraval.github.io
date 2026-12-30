@@ -154,6 +154,9 @@ export default function ThisWeekTab({
         <strong>{formatDate(activeWeek)}</strong>. {formatInteger(totalStocks)} stocks analyzed.
       </p>
 
+      {rows.length === 0 ? (
+        <div className="ltb-empty-detail ltb-empty-detail-block">{emptyMessage}</div>
+      ) : (
       <div className="ltb-dashboard-split">
         <div className="ltb-watchlist-pane" id={`${idPrefix}-watchlist`}>
           <WatchlistPanel
@@ -207,6 +210,7 @@ export default function ThisWeekTab({
           )}
         </div>
       </div>
+      )}
     </section>
   );
 }

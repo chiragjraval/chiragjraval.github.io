@@ -31,6 +31,9 @@ export default function IndicesTab({
         <strong>{formatInteger(indices.length)}</strong> indices tracked. Indices do not contribute to This Week counts or breakout analysis.
       </p>
 
+      {indices.length === 0 ? (
+        <div className="ltb-empty-detail ltb-empty-detail-block">{"No indices are available in this dataset."}</div>
+      ) : (
       <div className="ltb-dashboard-split">
         <div className="ltb-watchlist-pane" id={`${idPrefix}-watchlist`}>
           <WatchlistPanel
@@ -78,6 +81,7 @@ export default function IndicesTab({
           )}
         </div>
       </div>
+      )}
     </section>
   );
 }

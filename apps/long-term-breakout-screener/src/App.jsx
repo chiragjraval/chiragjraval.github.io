@@ -13,7 +13,10 @@ import {
 } from './utils/dataSource.js';
 import {
   getMaxWeeksToBreak,
+  getSharedFilterGroupState,
+  matchSharedFilterPreset,
   readSharedFilters,
+  SHARED_FILTER_PRESETS,
   writeSharedFilters,
 } from './utils/breakoutFilters.js';
 import { formatDate, formatDateTime } from './utils/formatting.js';
@@ -96,6 +99,7 @@ function TopbarMeta({ summary, dataSource }) {
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('this-week');
+  const [railCollapsed, setRailCollapsed] = useState(false);
   const [activeDataSourceId, setActiveDataSourceId] = useState(() => (
     ltbShowSourceToggle ? readDataSource() : LTB_DEFAULT_DATA_SOURCE
   ));
@@ -189,9 +193,20 @@ export default function App() {
 
   const maxWeeks = getMaxWeeksToBreak(state.breakouts?.breakouts);
   const mappingFailureNotice = getMappingFailureNotice(state.summary, activeDataSourceId);
+  const filterGroupState = getSharedFilterGroupState(sharedFilters);
+  const activePresetId = matchSharedFilterPreset(sharedFilters);
+  const activePreset = SHARED_FILTER_PRESETS.find((p) => p.id === activePresetId);
+  const filterChips = [
+    activePreset ? activePreset.label : 'Custom',
+    filterGroupState.type === 'ath' ? 'ATH' : filterGroupState.type === 'non-ath' ? 'Non-ATH' : 'All types',
+    filterGroupState.duration === 'long-term' ? 'Long-Term' : filterGroupState.duration === 'short-term' ? 'Short-Term' : 'All durations',
+    `Dur >=${sharedFilters.minWeeks ?? 1}w`,
+    `Mom >=${sharedFilters.minMomentum ?? 0}`,
+    `Fund >=${sharedFilters.minFundamentals ?? 0}`,
+  ];
 
   return (
-    <div className="site-page ltb-page">
+    <div className="site-page ltb-page ltb-page-workspace">
       <TopbarMeta summary={state.summary} dataSource={activeDataSource} />
 
       {mappingFailureNotice && (
@@ -208,111 +223,143 @@ export default function App() {
         </div>
       )}
 
-      {state.status === 'ready' && (
-        <div className="ltb-controls-block">
-          <SharedFilterPanel
-            filters={sharedFilters}
-            onChange={handleSharedFiltersChange}
-            maxWeeks={maxWeeks}
-            dataSource={activeDataSource}
-            dataSources={DATA_SOURCES}
-            showDataSourceToggle={ltbShowSourceToggle}
-            onDataSourceChange={handleDataSourceChange}
-          />
-        </div>
-      )}
-
-      {state.status === 'ready' && (
-        <div className="fdl-tab-bar ltb-tabs" role="tablist" aria-label="Screener views">
-          {TABS.map((tab) => (
-            <button
-              key={tab.id}
-              type="button"
-              role="tab"
-              id={`ltb-tab-${tab.id}`}
-              aria-selected={activeTab === tab.id}
-              aria-controls={`ltb-panel-${tab.id}`}
-              className={`fdl-tab${activeTab === tab.id ? ' is-active' : ''}`}
-              onClick={() => setActiveTab(tab.id)}
-            >
-              {tab.label}
+      <div className={`ltb-workspace${railCollapsed ? ' is-rail-collapsed' : ''}`}>
+        {!railCollapsed && (
+        <aside className="ltb-rail" aria-label="Screener controls">
+          <div className="ltb-rail-section ltb-rail-section-collapse">
+            <button type="button" className="ltb-rail-collapse-btn" onClick={() => setRailCollapsed(true)} aria-label="Collapse sidebar" title="Collapse sidebar">
+              ◀ Hide panel
             </button>
-          ))}
-        </div>
-      )}
-
-      {state.status === 'loading' && (
-        <LoadingState message="Loading breakout screener data…" />
-      )}
-
-      {state.status === 'error' && (
-        <ErrorState
-          title="Could not load breakout screener data"
-          message={state.error?.message || 'Unknown error while loading summary and breakout files.'}
-          onRetry={retry}
-        />
-      )}
-
-      {state.status === 'ready' && (
-        <div
-          key={activeDataSourceId}
-          id={`ltb-panel-${activeTab}`}
-          role="tabpanel"
-          aria-labelledby={`ltb-tab-${activeTab}`}
-        >
-          {activeTab === 'this-week' && (
-            <ThisWeekTab
-              summary={state.summary}
-              breakouts={state.breakouts.breakouts}
-              dataClient={dataClient}
-              priceScaleMode={priceScaleMode}
-              onPriceScaleChange={handlePriceScaleChange}
-              sharedFilters={sharedFilters}
-            />
-          )}
-          {activeTab === 'analysis' && (
-            <BreakoutAnalysisTab
-              breakouts={state.breakouts.breakouts}
-              summary={state.summary}
-              dataClient={dataClient}
-              priceScaleMode={priceScaleMode}
-              onPriceScaleChange={handlePriceScaleChange}
-              sharedFilters={sharedFilters}
-            />
-          )}
-          {activeTab === 'stocks' && (
-            <StocksTab
-              summary={state.summary}
-              dataClient={dataClient}
-              priceScaleMode={priceScaleMode}
-              onPriceScaleChange={handlePriceScaleChange}
-              sharedFilters={sharedFilters}
-            />
-          )}
-          {activeTab === 'indices' && (
-            <IndicesTab
-              summary={state.summary}
-              dataClient={dataClient}
-              priceScaleMode={priceScaleMode}
-              onPriceScaleChange={handlePriceScaleChange}
-              sharedFilters={sharedFilters}
-            />
-          )}
-        </div>
-      )}
-
-      <div className="ltb-page-bottom">
-        <details className="ltb-data-help">
-          <summary>About data</summary>
-          <div className="ltb-data-help-grid">
-            {LTB_DATA_HELP_ITEMS.map((item) => (
-              <div key={item.id} className="ltb-data-help-item">
-                <h2>{item.title}</h2>
-                <p>{item.body}</p>
-              </div>
-            ))}
           </div>
-        </details>
+
+          <div className="ltb-rail-section">
+            <p className="ltb-rail-title">Views</p>
+            <div className="ltb-rail-tabs" role="tablist" aria-label="Screener views">
+              {TABS.map((tab) => (
+                <button
+                  key={tab.id}
+                  type="button"
+                  role="tab"
+                  id={`ltb-tab-${tab.id}`}
+                  aria-selected={activeTab === tab.id}
+                  aria-controls={`ltb-panel-${tab.id}`}
+                  className={`ltb-rail-tab${activeTab === tab.id ? ' is-active' : ''}`}
+                  onClick={() => setActiveTab(tab.id)}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {state.status === 'ready' && (
+            <div className="ltb-rail-section ltb-rail-filters">
+              <p className="ltb-rail-title">Filters</p>
+              <SharedFilterPanel
+                filters={sharedFilters}
+                onChange={handleSharedFiltersChange}
+                maxWeeks={maxWeeks}
+                dataSource={activeDataSource}
+                dataSources={DATA_SOURCES}
+                showDataSourceToggle={ltbShowSourceToggle}
+                onDataSourceChange={handleDataSourceChange}
+              />
+            </div>
+          )}
+
+          <div className="ltb-rail-bottom">
+            <details className="ltb-data-help">
+              <summary>About data</summary>
+              <div className="ltb-data-help-grid">
+                {LTB_DATA_HELP_ITEMS.map((item) => (
+                  <div key={item.id} className="ltb-data-help-item">
+                    <h2>{item.title}</h2>
+                    <p>{item.body}</p>
+                  </div>
+                ))}
+              </div>
+            </details>
+          </div>
+        </aside>
+        )}
+
+        <main className="ltb-main">
+          <div className="ltb-main-topbar">
+            {railCollapsed && (
+              <button type="button" className="ltb-rail-expand-btn" onClick={() => setRailCollapsed(false)} aria-label="Show sidebar" title="Show sidebar">
+                ▶ Views &amp; filters
+              </button>
+            )}
+            {state.status === 'ready' && (
+              <div className="ltb-active-filters" aria-label="Active filters">
+                {filterChips.map((chip, i) => (
+                  <span key={i} className={`fdl-badge ltb-filter-chip${i === 0 && !activePresetId ? ' is-warning' : ''}`}>{chip}</span>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {state.status === 'loading' && (
+            <LoadingState message="Loading breakout screener data." />
+          )}
+
+          {state.status === 'error' && (
+            <ErrorState
+              title="Could not load breakout screener data"
+              message={state.error?.message || 'Unknown error while loading summary and breakout files.'}
+              onRetry={retry}
+            />
+          )}
+
+          {state.status === 'ready' && (
+            <div
+              key={activeDataSourceId}
+              id={`ltb-panel-${activeTab}`}
+              role="tabpanel"
+              aria-labelledby={`ltb-tab-${activeTab}`}
+              className="ltb-tab-host"
+            >
+              {activeTab === 'this-week' && (
+                <ThisWeekTab
+                  summary={state.summary}
+                  breakouts={state.breakouts.breakouts}
+                  dataClient={dataClient}
+                  priceScaleMode={priceScaleMode}
+                  onPriceScaleChange={handlePriceScaleChange}
+                  sharedFilters={sharedFilters}
+                />
+              )}
+              {activeTab === 'analysis' && (
+                <BreakoutAnalysisTab
+                  breakouts={state.breakouts.breakouts}
+                  summary={state.summary}
+                  dataClient={dataClient}
+                  priceScaleMode={priceScaleMode}
+                  onPriceScaleChange={handlePriceScaleChange}
+                  sharedFilters={sharedFilters}
+                />
+              )}
+              {activeTab === 'stocks' && (
+                <StocksTab
+                  summary={state.summary}
+                  dataClient={dataClient}
+                  priceScaleMode={priceScaleMode}
+                  onPriceScaleChange={handlePriceScaleChange}
+                  sharedFilters={sharedFilters}
+                />
+              )}
+              {activeTab === 'indices' && (
+                <IndicesTab
+                  summary={state.summary}
+                  dataClient={dataClient}
+                  priceScaleMode={priceScaleMode}
+                  onPriceScaleChange={handlePriceScaleChange}
+                  sharedFilters={sharedFilters}
+                />
+              )}
+            </div>
+          )}
+        </main>
       </div>
     </div>
   );
