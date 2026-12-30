@@ -45,7 +45,9 @@ export default function AnalysisAlignedCharts({
 
   const openTrades = Array.isArray(weeklyOpen?.points)
     ? weeklyOpen.points
-    : (Array.isArray(weeklyOpen) ? weeklyOpen : (Array.isArray(weeklyOpenTrades) ? weeklyOpenTrades : []));
+    : Array.isArray(weeklyOpen?.weeks)
+      ? weeklyOpen.weeks
+      : (Array.isArray(weeklyOpen) ? weeklyOpen : (Array.isArray(weeklyOpenTrades) ? weeklyOpenTrades : []));
   const xYears = yearList.map((y) => String(y));
 
   const option = useMemo(() => {
@@ -69,19 +71,19 @@ export default function AnalysisAlignedCharts({
     return {
       animation:false,
       grid:[
-        {left:56,right:20,top:28,height:120},
-        {left:56,right:20,top:190,height:120},
-        {left:56,right:20,top:352,height:120},
-        {left:56,right:20,top:514,height:120},
+        {left:58,right:'54%',top:56,height:200},
+        {left:'56%',right:24,top:56,height:200},
+        {left:58,right:'54%',top:340,height:200},
+        {left:'56%',right:24,top:340,height:200},
       ],
       axisPointer:{link:[{xAxisIndex:[0,1,2,3]}]},
       tooltip:{trigger:'axis',confine:true,axisPointer:{type:'shadow'}},
-      legend:{top:0, textStyle:{color:'#666055',fontSize:11}},
+      legend:{top:4, left:'center', itemGap:14, textStyle:{color:'#666055',fontSize:11}},
       xAxis:[
         {type:'category',gridIndex:0,data:xYears,axisLabel:{show:false},axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false}},
         {type:'category',gridIndex:1,data:xYears,axisLabel:{show:false},axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false}},
-        {type:'category',gridIndex:2,data:xYears,axisLabel:{show:false},axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false}},
-        {type:'category',gridIndex:3,data:xYears,axisLabel:{color:'#7a766f'},axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false}},
+        {type:'category',gridIndex:2,data:xYears,axisLabel:{color:'#7a766f',hideOverlap:true},axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false}},
+        {type:'category',gridIndex:3,data:xYears,axisLabel:{color:'#7a766f',hideOverlap:true},axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false}},
       ],
       yAxis:[
         {type:'value',gridIndex:0,minInterval:1,axisLabel:{color:'#7a766f'},splitLine:{lineStyle:{color:'#efe9e1'}},name:'Breakouts',nameTextStyle:{color:'#7a766f',fontSize:10}},
@@ -105,7 +107,7 @@ export default function AnalysisAlignedCharts({
 
   return (
     <div className="ltb-analysis-charts">
-      <EChart option={option} style={{width:'100%',height:'680px'}} ariaLabel="Breakout analysis charts" />
+      <EChart option={option} style={{width:'100%',height:'620px'}} ariaLabel="Breakout analysis charts" />
       {benchmarkStatus === 'unavailable' && <p className="ltb-muted" style={{marginTop:8}}>Benchmark data unavailable.</p>}
     </div>
   );
