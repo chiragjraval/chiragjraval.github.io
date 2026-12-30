@@ -917,3 +917,12 @@
 @media (max-width: 760px) {
   .nhb-topbar-meta { justify-content: flex-start; }
 }
+
+
+/* NHB chart layout */
+.nhb-chart-row { display: grid; gap: 16px; margin-top: 12px; }
+.nhb-chart-row-full { grid-template-columns: 1fr; }
+.nhb-chart-row-split { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.nhb-chart-panel { min-width: 0; border: 1px solid var(--fdl-border-light, #e7e1d9); border-radius: 10px; padding: 10px; background: #fff; }
+.nhb-chart-panel-head h3 { margin: 0 0 4px; font-size: 0.95rem; color: var(--fdl-text-muted, #666055); }
+@media (max-width: 900px) { .nhb-chart-row-split { grid-template-columns: 1fr; } }

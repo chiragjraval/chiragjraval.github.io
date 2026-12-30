@@ -368,10 +368,9 @@ export default function App() {
                   <div>
                     <h2 id="comparison-chart-heading">Housing versus index</h2>
                     <p className="nhb-muted">
-                      All three views share one quarter axis. Hover or tap for a combined
-                      tooltip. Drag across any pane on desktop, or use two fingers on a touch
-                      screen to select and adjust a range. Use the pane controls to hide or
-                      maximize a view.
+                      Rebased values are shown on top for direct comparison. Relative and raw
+                      views are shown below. Hover or tap for details, and drag across a chart
+                      to select a range.
                     </p>
                   </div>
                 </div>
