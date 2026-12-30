@@ -97,16 +97,7 @@ function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkNam
 
   const option = useMemo(() => buildPaneOption({ paneId, paneLabel, quarters, data, seriesList, benchmarkName, formatRawValue, selection }), [paneId, paneLabel, quarters, data, seriesList, benchmarkName, formatRawValue, selection]);
 
-  const onEvents = useMemo(() => ({
-    click: (params) => {
-      if (!onSelectIndex) return;
-      const idxFromData = Number.isFinite(params?.dataIndex) ? params.dataIndex : -1;
-      const date = params?.name || params?.value?.[0];
-      const idxFromDate = quarters.indexOf(date);
-      const idx = idxFromData >= 0 ? idxFromData : idxFromDate;
-      if (idx >= 0) onSelectIndex(idx);
-    }
-  }), [onSelectIndex, quarters]);
+  const onEvents = useMemo(() => ({}), []);
 
   return (
     <div
@@ -114,8 +105,9 @@ function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkNam
       style={{touchAction:'manipulation', userSelect:'none'}}
       onMouseDown={(e)=>{
         const chart=chartRef.current; if(!chart) return;
-        const rect=e.currentTarget.getBoundingClientRect();
-        dragRef.current={startX:e.clientX-rect.left, rectLeft:rect.left, startY:e.clientY-rect.top, active:false, moved:false};
+        const dom = typeof chart.getDom === 'function' ? chart.getDom() : e.currentTarget;
+        const rect=dom.getBoundingClientRect();
+        dragRef.current={startX:e.clientX-rect.left, rectLeft:rect.left, active:false, moved:false};
       }}
       onMouseMove={(e)=>{
         const drag = dragRef.current; if(!drag) return;
@@ -125,6 +117,8 @@ function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkNam
       onMouseUp={(e)=>{
         const drag = dragRef.current; const chart=chartRef.current;
         if(!drag || !chart) { dragRef.current=null; return; }
+        const dom = typeof chart.getDom === 'function' ? chart.getDom() : e.currentTarget;
+        const rect = dom.getBoundingClientRect();
         const toIndex = (xPixel) => {
           let p = chart.convertFromPixel({xAxisIndex:0}, xPixel);
           if (p == null) p = chart.convertFromPixel({xAxisIndex:0}, [xPixel, 0]);
@@ -132,16 +126,17 @@ function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkNam
           const idx = Number(p);
           return Number.isFinite(idx) ? Math.round(idx) : -1;
         };
-        const x2 = e.clientX-drag.rectLeft;
-        if (drag.active && Math.abs(x2-drag.startX) > 4 && onSelectRange) {
+        const x2 = e.clientX-rect.left;
+        const moved = Math.abs(x2 - drag.startX) > 4;
+        if (moved && onSelectRange) {
           const i1 = toIndex(drag.startX);
           const i2 = toIndex(x2);
           if (i1 >= 0 && i2 >= 0) {
-            const s = Math.max(0, Math.min(quarters.length-1, Math.min(i1,i2)));
-            const en = Math.max(0, Math.min(quarters.length-1, Math.max(i1,i2)));
-            onSelectRange(s,en);
+            const sIdx = Math.max(0, Math.min(quarters.length-1, Math.min(i1,i2)));
+            const eIdx = Math.max(0, Math.min(quarters.length-1, Math.max(i1,i2)));
+            onSelectRange(sIdx,eIdx);
           }
-        } else if (!drag.moved && onSelectIndex) {
+        } else if (!moved && onSelectIndex) {
           const idx = toIndex(drag.startX);
           if (idx>=0 && idx<quarters.length) onSelectIndex(idx);
         }
