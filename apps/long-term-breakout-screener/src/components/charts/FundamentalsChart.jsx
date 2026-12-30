@@ -3,7 +3,7 @@ import EChart from './EChart.jsx';
 import { COLORS } from '@common-screener';
 import { formatCompactNumber, formatDate, formatNumber, formatPercent, formatQuarter } from '../../utils/formatting.js';
 
-function toNum(v){ const n=Number(v); return Number.isFinite(n)?n:null; }
+function toNum(v){ if (v == null || v === '') return null; const n=Number(v); return Number.isFinite(n)?n:null; }
 
 export default function FundamentalsChart({ detail, quarterly: quarterlyProp, group }) {
   const quarterly = useMemo(() => Array.isArray(quarterlyProp) ? quarterlyProp : [], [quarterlyProp]);
@@ -11,9 +11,14 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp, gr
   const entity = detail?.entity || {};
 
   const option = useMemo(() => {
-    const sales = quarterly.map(r => toNum(r.salesTtm));
-    const profit = quarterly.map(r => toNum(r.netProfitTtm));
-    const moneyVals = [...sales, ...profit].filter(v=>v!=null);
+    const rows = quarterly.map((r) => {
+      const sales = toNum(r.salesTtm);
+      const profit = toNum(r.netProfitTtm);
+      // Profit is part of sales: show profit at base and (sales - profit) on top.
+      const remainder = (sales != null && profit != null) ? (sales - profit) : (sales != null && profit == null ? sales : null);
+      return { sales, profit, remainder };
+    });
+    const moneyVals = rows.flatMap(r => [r.sales, r.profit, r.remainder]).filter(v => v != null);
     let min = Math.min(0, ...moneyVals);
     let max = Math.max(1, ...moneyVals);
     if (min === max) { min -= 1; max += 1; }
@@ -29,9 +34,9 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp, gr
           return `<div style="font-weight:700;margin-bottom:4px">${formatQuarter(row.date)} (${formatDate(row.date)})</div>
           Sales TTM: ${formatCompactNumber(row.salesTtm)}<br/>
           Net profit TTM: ${formatCompactNumber(row.netProfitTtm)}<br/>
-          Sales durability: ${row.salesDurability==null?'—':formatPercent(row.salesDurability,{digits:1})}<br/>
-          Net profit durability: ${row.netProfitDurability==null?'—':formatPercent(row.netProfitDurability,{digits:1})}<br/>
-          Fundamentals score: ${row.fundamentalsScore==null?'—':formatNumber(row.fundamentalsScore,0)}`;
+          Sales durability: ${row.salesDurability==null?'-':formatPercent(row.salesDurability,{digits:1})}<br/>
+          Net profit durability: ${row.netProfitDurability==null?'-':formatPercent(row.netProfitDurability,{digits:1})}<br/>
+          Fundamentals score: ${row.fundamentalsScore==null?'-':formatNumber(row.fundamentalsScore,0)}`;
         }
       },
       xAxis:{ type:'category', data:dates, axisLabel:{color:'#7a766f', hideOverlap:true, formatter:(v)=>{ const d=new Date(v+'T00:00:00Z'); return Number.isNaN(d.getTime())?v:String(d.getUTCFullYear()); }}, axisLine:{lineStyle:{color:'#ddd7cf'}}, axisTick:{show:false} },
@@ -40,8 +45,8 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp, gr
         { type:'value', min:0, max:100, axisLabel:{color:'#7a766f', formatter:(v)=>formatNumber(v,0)}, splitLine:{show:false} },
       ],
       series:[
-        { id:'sales', name:'Revenue TTM', type:'bar', stack:'fundamentals', data:sales.map((v,i)=>({value:v, itemStyle:{color:COLORS.revenue}})), barMaxWidth:18 },
-        { id:'profit', name:'Net profit TTM', type:'bar', stack:'fundamentals', data:profit.map((v,i)=>({value:v, itemStyle:{color:(v!=null && v<0)?COLORS.netProfitNegative:COLORS.netProfit}})), barMaxWidth:18 },
+        { id:'profit', name:'Net profit TTM', type:'bar', stack:'fundamentals', data:rows.map((r)=>({value:r.profit, itemStyle:{color:(r.profit!=null && r.profit<0)?COLORS.netProfitNegative:COLORS.netProfit}})), barMaxWidth:18 },
+        { id:'sales-remainder', name:'Revenue (ex-profit)', type:'bar', stack:'fundamentals', data:rows.map((r)=>({value:r.remainder, itemStyle:{color:COLORS.revenue}})), barMaxWidth:18 },
         { id:'sales-dur', name:'Sales durability', type:'line', yAxisIndex:1, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.salesDurability,width:1.5}, itemStyle:{color:COLORS.salesDurability}, data:quarterly.map(r=>[r.date,toNum(r.salesDurability)]) },
         { id:'profit-dur', name:'Net profit durability', type:'line', yAxisIndex:1, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.netProfitDurability,width:1.5}, itemStyle:{color:COLORS.netProfitDurability}, data:quarterly.map(r=>[r.date,toNum(r.netProfitDurability)]) },
         { id:'score', name:'Fundamentals score', type:'line', yAxisIndex:1, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.fundamentalsScore,width:1.4,type:'dashed'}, itemStyle:{color:COLORS.fundamentalsScore}, data:quarterly.map(r=>[r.date,toNum(r.fundamentalsScore)]) },

@@ -3,7 +3,7 @@ import EChart from './charts/EChart.jsx';
 import { COLORS, EmptyState, formatPercent, formatSignedPercent } from '@common-screener';
 import { buildBenchmarkYearlyReturns, buildYearlyBreakoutMetrics } from '../utils/analysisMetrics.js';
 
-function toNum(v){ const n=Number(v); return Number.isFinite(n)?n:null; }
+function toNum(v){ if (v == null || v === '') return null; const n=Number(v); return Number.isFinite(n)?n:null; }
 function asMap(v){
   if (v instanceof Map) return v;
   if (Array.isArray(v)) {

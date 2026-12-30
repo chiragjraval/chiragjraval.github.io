@@ -4,7 +4,7 @@ import { COLORS } from '@common-screener';
 import { formatMonthYear, formatNumber } from '../../utils/formatting.js';
 import { getRowClose, getRowOhlc, hasCompleteOhlc } from '../../utils/stockChartData.js';
 
-function toNum(v){ const n=Number(v); return Number.isFinite(n)?n:null; }
+function toNum(v){ if (v == null || v === '') return null; const n=Number(v); return Number.isFinite(n)?n:null; }
 function yDomain(values, isLog){ const clean=values.filter(v=>Number.isFinite(v)&&(!isLog||v>0)); if(clean.length===0) return isLog?[1,10]:[0,1]; let min=Math.min(...clean), max=Math.max(...clean); if(min===max){const pad=min===0?1:Math.abs(min)*0.1; min-=pad; max+=pad;} const pad=(max-min)*0.06; min-=pad; max+=pad; if(isLog){min=Math.max(min,Math.min(...clean)*0.9); if(min<=0) min=Math.min(...clean)*0.9;} if(!isLog&&min>0&&min/max<0.2) min=0; return [min,max]; }
 
 export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, breakouts: breakoutsProp, priceScaleMode='log' }) {

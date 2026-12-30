@@ -3,7 +3,7 @@ import EChart from './EChart.jsx';
 import { COLORS } from '@common-screener';
 import { formatMonthYear, formatShortDate } from '../../utils/formatting.js';
 
-function toNum(v){ const n=Number(v); return Number.isFinite(n)?n:null; }
+function toNum(v){ if (v == null || v === '') return null; const n=Number(v); return Number.isFinite(n)?n:null; }
 
 export default function StockMomentumChart({ detail, weekly: weeklyProp, duration = 'weekly', group }) {
   const weekly = useMemo(()=> Array.isArray(weeklyProp)?weeklyProp:[], [weeklyProp]);

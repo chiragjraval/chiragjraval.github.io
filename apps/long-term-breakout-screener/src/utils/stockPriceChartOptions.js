@@ -3,7 +3,7 @@ import { formatCompactNumber, formatExitLabel, formatMonthYear, formatNumber, fo
 import { normalizeIndicatorVisibility } from './chartPreferences.js';
 import { collectPriceDomainValues, getRowClose, getRowOhlc, hasMeaningfulOhlc, hasIndicatorValues } from './stockChartData.js';
 
-function toNum(v) { const n = Number(v); return Number.isFinite(n) ? n : null; }
+function toNum(v) { if (v == null || v === '') return null; const n = Number(v); return Number.isFinite(n) ? n : null; }
 
 function formatPriceValue(value) {
   const n = toNum(value);
@@ -68,12 +68,12 @@ export function buildStockPriceVolumeOption({
   const canUseLog = priceScaleMode === 'log' && visibleValues.length > 0 && visibleValues.every((v) => v > 0);
   const [yMin, yMax] = yDomain(visibleValues, canUseLog);
 
-  const volumeValues = scaleRows.map((r) => Math.max(0, toNum(r.volume) || 0));
+  const volumeValues = scaleRows.map((r) => { const v = toNum(r.volume); return v != null && v >= 0 ? v : null; }).filter((v) => v != null);
   const maxVolume = Math.max(1, ...volumeValues);
   const volumeMaxDomain = maxVolume * 1.15;
 
-  const volumes = list.map((r) => Math.max(0, toNum(r.volume) || 0));
-  const maxVolAll = Math.max(1, ...volumes);
+  const volumes = list.map((r) => { const v = toNum(r.volume); return v != null && v >= 0 ? v : null; });
+  const maxVolAll = Math.max(1, ...volumes.filter((v) => v != null));
 
   const showSupertrend = visibility.supertrend && hasIndicatorValues(list, 'supertrend');
   const showEmaHigh = visibility.ema50High && hasIndicatorValues(list, 'ema50High');
@@ -125,7 +125,7 @@ export function buildStockPriceVolumeOption({
       yAxisIndex: 0,
       renderItem: (params, api) => {
         const date = api.value(0);
-        const open = api.value(1); const close = api.value(2); const low = api.value(3); const high = api.value(4); const vol = Math.max(0, api.value(5) || 0);
+        const open = api.value(1); const close = api.value(2); const low = api.value(3); const high = api.value(4); const rawVol = api.value(5); const vol = Number.isFinite(rawVol) && rawVol >= 0 ? rawVol : 0;
         if ([open,close,low,high].some((v) => !Number.isFinite(v))) return null;
         const pOpen = api.coord([date, open]);
         const pClose = api.coord([date, close]);
@@ -147,7 +147,7 @@ export function buildStockPriceVolumeOption({
       },
       dimensions: ['date','open','close','low','high','volume'],
       encode: { x: 0, y: [1,2,3,4], tooltip: [1,2,3,4,5] },
-      data: list.map((r) => [r.date, toNum(r.open), toNum(r.close), toNum(r.low), toNum(r.high), Math.max(0, toNum(r.volume) || 0)]),
+      data: list.map((r) => { const vol = toNum(r.volume); return [r.date, toNum(r.open), toNum(r.close), toNum(r.low), toNum(r.high), vol != null && vol >= 0 ? vol : null]; }),
       clip: true,
       z: 3,
     });
@@ -232,7 +232,10 @@ export function buildStockPriceVolumeOption({
   // Volume bars
   series.push({
     id: 'volume', name: 'Volume', type: 'bar', xAxisIndex:1, yAxisIndex:1,
-    data: list.map((r) => ({ value:[r.date, Math.max(0,toNum(r.volume)||0)], itemStyle:{ color: (toNum(r.close) ?? toNum(r.price) ?? 0) >= (toNum(r.open) ?? toNum(r.close) ?? 0) ? 'rgba(63,158,124,0.55)' : 'rgba(214,93,93,0.55)' } })),
+    data: list.map((r) => {
+      const vol = toNum(r.volume);
+      return { value:[r.date, vol != null && vol >= 0 ? vol : null], itemStyle:{ color: (toNum(r.close) ?? toNum(r.price) ?? 0) >= (toNum(r.open) ?? toNum(r.close) ?? 0) ? 'rgba(63,158,124,0.55)' : 'rgba(214,93,93,0.55)' } };
+    }),
     barMaxWidth: 18,
     z: 2,
   });
