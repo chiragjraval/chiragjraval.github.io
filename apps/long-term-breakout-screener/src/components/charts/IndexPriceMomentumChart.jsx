@@ -23,11 +23,10 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, br
     for(const e of breakouts){ if(toNum(e?.entryPrice)!=null) vals.push(toNum(e.entryPrice)); if(toNum(e?.exitPrice)!=null) vals.push(toNum(e.exitPrice)); }
     const canUseLog = priceScaleMode==='log' && vals.length>0 && vals.every(v=>v>0);
     const [yMin,yMax] = yDomain(vals, canUseLog);
-    const visibleCount = Math.max(1, weekly.length);
-    const autoBarWidth = Math.max(1, Math.min(18, Math.floor((860 / visibleCount) * 0.68)));
+
     const series=[];
     if (supportsOhlc) {
-      series.push({ id:'price', name:'OHLC', type:'candlestick', xAxisIndex:0,yAxisIndex:0, barMaxWidth:18, barWidth:autoBarWidth, itemStyle:{color:COLORS.candleUp,color0:COLORS.candleDown,borderColor:COLORS.candleUp,borderColor0:COLORS.candleDown}, data: weekly.map(r=>[r.date,toNum(r.open),toNum(r.close),toNum(r.low),toNum(r.high)]) });
+      series.push({ id:'price', name:'OHLC', type:'candlestick', xAxisIndex:0,yAxisIndex:0, barMaxWidth:18, itemStyle:{color:COLORS.candleUp,color0:COLORS.candleDown,borderColor:COLORS.candleUp,borderColor0:COLORS.candleDown}, data: weekly.map(r=>[r.date,toNum(r.open),toNum(r.close),toNum(r.low),toNum(r.high)]) });
     } else {
       series.push({ id:'price', name:'Close', type:'line', xAxisIndex:0,yAxisIndex:0, showSymbol:false, lineStyle:{color:COLORS.price,width:1.7}, itemStyle:{color:COLORS.price}, data: weekly.map(r=>[r.date,toNum(r.price)]) });
     }
@@ -57,44 +56,12 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, br
         {type:canUseLog?'log':'value',gridIndex:0,min:yMin,max:yMax,scale:true,axisLabel:{color:'#7a766f',formatter:(v)=>formatNumber(v,Math.abs(v)>=1000?0:1)},splitLine:{lineStyle:{color:'#efe9e1'}}},
         {type:'value',gridIndex:1,min:0,max:100,interval:50,axisLabel:{color:'#7a766f'},splitLine:{lineStyle:{color:'#efe9e1'}}},
       ],
-      dataZoom:[{type:'inside',xAxisIndex:[0,1],minSpan:2,filterMode:'none',zoomOnMouseWheel:true,moveOnMouseMove:true,moveOnMouseWheel:false}],
+      dataZoom:[{type:'inside',xAxisIndex:[0,1],minSpan:2,filterMode:'filter',zoomOnMouseWheel:true,moveOnMouseMove:true,moveOnMouseWheel:false}],
       series,
     };
   }, [weekly, dates, breakouts, peaks, asOfWeek, supportsOhlc, priceScaleMode]);
 
-  const zoomRafRef = useRef(null);
-  const lastBarWidthRef = useRef(null);
-  const onEvents = useMemo(() => ({
-    dataZoom: () => {
-      const chart = chartRef.current;
-      if (!chart) return;
-      if (zoomRafRef.current != null) return;
-      zoomRafRef.current = requestAnimationFrame(() => {
-        zoomRafRef.current = null;
-        const live = chartRef.current;
-        if (!live || live.isDisposed?.()) return;
-        const opt = live.getOption();
-        const dz = Array.isArray(opt?.dataZoom) ? opt.dataZoom[0] : null;
-        if (!dz) return;
-        const total = Math.max(0, dates.length - 1);
-        let start = 0; let end = total;
-        if (Number.isFinite(dz.startValue) && Number.isFinite(dz.endValue)) {
-          start = Math.max(0, Math.min(total, Math.round(Number(dz.startValue))));
-          end = Math.max(start, Math.min(total, Math.round(Number(dz.endValue))));
-        } else if (Number.isFinite(dz.start) && Number.isFinite(dz.end)) {
-          start = Math.max(0, Math.min(total, Math.round((dz.start / 100) * total)));
-          end = Math.max(start, Math.min(total, Math.round((dz.end / 100) * total)));
-        }
-        const visible = Math.max(1, end - start + 1);
-        const w = typeof live.getWidth === 'function' ? live.getWidth() : 900;
-        const plotW = Math.max(200, w - 90);
-        const barWidth = Math.max(1, Math.min(18, Math.floor((plotW / visible) * 0.68)));
-        if (lastBarWidthRef.current === barWidth) return;
-        lastBarWidthRef.current = barWidth;
-        live.setOption({ series: [{ id: 'price', barWidth }] }, { lazyUpdate: true });
-      });
-    },
-  }), [dates.length]);
+  const onEvents = useMemo(() => ({}), []);
 
   return <EChart option={option} style={{width:'100%',height:'470px'}} ariaLabel={`${detail?.entity?.name||'Index'} weekly price and momentum chart`} onEvents={onEvents} chartRef={chartRef} />;
 }

@@ -43,9 +43,7 @@ export function buildStockPriceVolumeOption({
   const last = Math.max(0, dates.length - 1);
   const start = Math.max(0, Math.min(Number(rangeStartIndex) || 0, last));
   const end = Math.max(start, Math.min(Number(rangeEndIndex ?? last) || last, last));
-  const visibleCount = Math.max(1, end - start + 1);
-  // filterMode:'none' keeps peak lines visible but breaks auto bar width; compute explicit width.
-  const autoBarWidth = Math.max(1, Math.min(18, Math.floor((860 / visibleCount) * 0.68)));
+
   const visible = list.slice(start, end + 1);
   const scaleRows = visible.length > 0 ? visible : list;
 
@@ -164,7 +162,6 @@ export function buildStockPriceVolumeOption({
       encode: { x: 0, y: [1,2,3,4] },
       data: list.map((r) => [r.date, toNum(r.open), toNum(r.close), toNum(r.low), toNum(r.high)]),
       barMaxWidth: 18,
-      barWidth: autoBarWidth,
       z: 3,
     });
   } else {
@@ -195,9 +192,23 @@ export function buildStockPriceVolumeOption({
   if (showEmaClose) series.push({ id:'ema-close', name:'EMA 50 close', type:'line', xAxisIndex:0,yAxisIndex:0, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.ema50Close,width:1.15,type:'dashed'}, itemStyle:{color:COLORS.ema50Close}, data:list.map(r=>[r.date,toNum(r.ema50)]), z:2 });
   if (showEmaLow) series.push({ id:'ema-low', name:'EMA 50 low', type:'line', xAxisIndex:0,yAxisIndex:0, showSymbol:false, connectNulls:false, lineStyle:{color:COLORS.ema50Low,width:1.15,type:'dashed'}, itemStyle:{color:COLORS.ema50Low}, data:list.map(r=>[r.date,toNum(r.ema50Low)]), z:2 });
 
-  // Peak lines as regular line series (renders even when zoomed past endpoints)
+  // Peak lines (clamped to visible range so they remain visible when zoomed past endpoints)
+  const dateIndex = new Map(dates.map((d, i) => [d, i]));
+  const visStart = start;
+  const visEnd = end;
   markLines.forEach((pair, i) => {
     const a = pair[0]; const b = pair[1];
+    const ia = dateIndex.has(a.xAxis) ? dateIndex.get(a.xAxis) : -1;
+    const ib = dateIndex.has(b.xAxis) ? dateIndex.get(b.xAxis) : -1;
+    if (ia < 0 || ib < 0) return;
+    const lo = Math.min(ia, ib);
+    const hi = Math.max(ia, ib);
+    if (hi < visStart || lo > visEnd) return; // fully outside
+    const cLo = Math.max(lo, visStart);
+    const cHi = Math.min(hi, visEnd);
+    const x1 = dates[cLo];
+    const x2 = dates[cHi];
+    if (!x1 || !x2) return;
     series.push({
       id: 'peak-' + i,
       name: 'Peak',
@@ -209,7 +220,7 @@ export function buildStockPriceVolumeOption({
       animation: false,
       clip: false,
       lineStyle: a.lineStyle || { color: '#999', type: 'dashed', width: 1 },
-      data: [[a.xAxis, a.yAxis], [b.xAxis, b.yAxis]],
+      data: [[x1, a.yAxis], [x2, b.yAxis]],
       tooltip: { show: false },
       z: 1,
     });
@@ -223,7 +234,6 @@ export function buildStockPriceVolumeOption({
     id: 'volume', name: 'Volume', type: 'bar', xAxisIndex:1, yAxisIndex:1,
     data: list.map((r) => ({ value:[r.date, Math.max(0,toNum(r.volume)||0)], itemStyle:{ color: (toNum(r.close) ?? toNum(r.price) ?? 0) >= (toNum(r.open) ?? toNum(r.close) ?? 0) ? 'rgba(63,158,124,0.55)' : 'rgba(214,93,93,0.55)' } })),
     barMaxWidth: 18,
-      barWidth: autoBarWidth,
     z: 2,
   });
   const volumeEmaSource = weeklyRows && weeklyRows.length ? weeklyRows : list;
@@ -282,7 +292,7 @@ export function buildStockPriceVolumeOption({
       { type: 'value', gridIndex: 1, min: 0, max: volumeMaxDomain, axisLabel: { color: axisLabelColorSafe(), formatter: (v) => formatCompactNumber(v) }, splitLine: { lineStyle: { color: '#efe9e1' } } },
     ],
     dataZoom: [
-      { type: 'inside', xAxisIndex: [0,1], start: startPct, end: endPct, minSpan: 2, filterMode: 'none', zoomOnMouseWheel: true, moveOnMouseMove: true, moveOnMouseWheel: false },
+      { type: 'inside', xAxisIndex: [0,1], start: startPct, end: endPct, minSpan: 2, filterMode: 'filter', zoomOnMouseWheel: true, moveOnMouseMove: true, moveOnMouseWheel: false },
     ],
     series,
   };
