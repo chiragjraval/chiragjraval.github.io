@@ -108,6 +108,7 @@ export default function ThisWeekTab({
         <div className="ltb-week-pills" role="group" aria-label="Recent weekly breakout dates">
           {recentWeeksNewestFirst.map((week) => {
             const active = week === activeWeek;
+            const breakoutCount = (groupedByWeek[week] || []).length;
             return (
               <button
                 key={week}
@@ -117,6 +118,7 @@ export default function ThisWeekTab({
                 onClick={() => setSelectedWeek(week)}
               >
                 <span className="ltb-week-pill-date">{formatShortDate(week)}</span>
+                <span className="ltb-week-pill-count">({formatInteger(breakoutCount)})</span>
               </button>
             );
           })}
@@ -138,7 +140,7 @@ export default function ThisWeekTab({
             <option value="">{earlierWeeks.length > 0 ? 'Earlier weeks' : 'No earlier weeks'}</option>
             {earlierWeeks.map((week) => (
               <option key={week} value={week}>
-                {formatDate(week)}
+                {formatDate(week)} ({formatInteger((groupedByWeek[week] || []).length)})
               </option>
             ))}
           </select>
