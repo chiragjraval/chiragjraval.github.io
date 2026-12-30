@@ -34,34 +34,34 @@ export default function StockPriceVolumeMomentumChart({
     rangeEndIndex,
   }), [rows, weekly, breakouts, detail?.peaks, detail?.asOfWeek, duration, chartStyle, indicatorVisibility, priceScaleMode, rangeStartIndex, rangeEndIndex]);
 
+  const zoomRafRef = useRef(null);
   const onEvents = useMemo(() => ({
     dataZoom: () => {
       const chart = chartRef.current;
       if (!chart) return;
-      const opt = chart.getOption();
-      const dz = Array.isArray(opt?.dataZoom) ? opt.dataZoom[0] : null;
-      if (!dz) return;
-      const total = Math.max(0, optionMemo.dates.length - 1);
-      let start = 0;
-      let end = total;
-      if (Number.isFinite(dz.startValue) && Number.isFinite(dz.endValue)) {
-        start = Math.max(0, Math.min(total, Math.round(Number(dz.startValue))));
-        end = Math.max(start, Math.min(total, Math.round(Number(dz.endValue))));
-      } else if (Number.isFinite(dz.start) && Number.isFinite(dz.end)) {
-        start = Math.max(0, Math.min(total, Math.round((dz.start / 100) * total)));
-        end = Math.max(start, Math.min(total, Math.round((dz.end / 100) * total)));
-      }
-      // Recompute bar width for current visible window (filterMode:'none' disables auto sizing).
-      const visible = Math.max(1, end - start + 1);
-      const grid = Array.isArray(opt?.grid) ? opt.grid[0] : null;
-      const w = typeof chart.getWidth === 'function' ? chart.getWidth() : 900;
-      const plotW = Math.max(200, w - 90); // approx grid left/right padding
-      const barWidth = Math.max(1, Math.min(18, Math.floor((plotW / visible) * 0.68)));
-      chart.setOption({ series: [{ id: 'ohlc', barWidth }, { id: 'volume', barWidth: Math.max(1, Math.min(14, barWidth)) }] }, { lazyUpdate: true });
-
-      if (start === lastRangeRef.current.start && end === lastRangeRef.current.end) return;
-      lastRangeRef.current = { start, end };
-      onRangeChange?.({ startIndex: start, endIndex: end });
+      // Defer to avoid setOption/re-render feedback loops during wheel zoom.
+      if (zoomRafRef.current != null) return;
+      zoomRafRef.current = requestAnimationFrame(() => {
+        zoomRafRef.current = null;
+        const live = chartRef.current;
+        if (!live || live.isDisposed?.()) return;
+        const opt = live.getOption();
+        const dz = Array.isArray(opt?.dataZoom) ? opt.dataZoom[0] : null;
+        if (!dz) return;
+        const total = Math.max(0, optionMemo.dates.length - 1);
+        let start = 0;
+        let end = total;
+        if (Number.isFinite(dz.startValue) && Number.isFinite(dz.endValue)) {
+          start = Math.max(0, Math.min(total, Math.round(Number(dz.startValue))));
+          end = Math.max(start, Math.min(total, Math.round(Number(dz.endValue))));
+        } else if (Number.isFinite(dz.start) && Number.isFinite(dz.end)) {
+          start = Math.max(0, Math.min(total, Math.round((dz.start / 100) * total)));
+          end = Math.max(start, Math.min(total, Math.round((dz.end / 100) * total)));
+        }
+        if (start === lastRangeRef.current.start && end === lastRangeRef.current.end) return;
+        lastRangeRef.current = { start, end };
+        onRangeChange?.({ startIndex: start, endIndex: end });
+      });
     },
   }), [onRangeChange, optionMemo.dates.length]);
 

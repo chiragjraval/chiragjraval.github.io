@@ -62,27 +62,37 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, br
     };
   }, [weekly, dates, breakouts, peaks, asOfWeek, supportsOhlc, priceScaleMode]);
 
+  const zoomRafRef = useRef(null);
+  const lastBarWidthRef = useRef(null);
   const onEvents = useMemo(() => ({
     dataZoom: () => {
       const chart = chartRef.current;
       if (!chart) return;
-      const opt = chart.getOption();
-      const dz = Array.isArray(opt?.dataZoom) ? opt.dataZoom[0] : null;
-      if (!dz) return;
-      const total = Math.max(0, dates.length - 1);
-      let start = 0; let end = total;
-      if (Number.isFinite(dz.startValue) && Number.isFinite(dz.endValue)) {
-        start = Math.max(0, Math.min(total, Math.round(Number(dz.startValue))));
-        end = Math.max(start, Math.min(total, Math.round(Number(dz.endValue))));
-      } else if (Number.isFinite(dz.start) && Number.isFinite(dz.end)) {
-        start = Math.max(0, Math.min(total, Math.round((dz.start / 100) * total)));
-        end = Math.max(start, Math.min(total, Math.round((dz.end / 100) * total)));
-      }
-      const visible = Math.max(1, end - start + 1);
-      const w = typeof chart.getWidth === 'function' ? chart.getWidth() : 900;
-      const plotW = Math.max(200, w - 90);
-      const barWidth = Math.max(1, Math.min(18, Math.floor((plotW / visible) * 0.68)));
-      chart.setOption({ series: [{ id: 'price', barWidth }] }, { lazyUpdate: true });
+      if (zoomRafRef.current != null) return;
+      zoomRafRef.current = requestAnimationFrame(() => {
+        zoomRafRef.current = null;
+        const live = chartRef.current;
+        if (!live || live.isDisposed?.()) return;
+        const opt = live.getOption();
+        const dz = Array.isArray(opt?.dataZoom) ? opt.dataZoom[0] : null;
+        if (!dz) return;
+        const total = Math.max(0, dates.length - 1);
+        let start = 0; let end = total;
+        if (Number.isFinite(dz.startValue) && Number.isFinite(dz.endValue)) {
+          start = Math.max(0, Math.min(total, Math.round(Number(dz.startValue))));
+          end = Math.max(start, Math.min(total, Math.round(Number(dz.endValue))));
+        } else if (Number.isFinite(dz.start) && Number.isFinite(dz.end)) {
+          start = Math.max(0, Math.min(total, Math.round((dz.start / 100) * total)));
+          end = Math.max(start, Math.min(total, Math.round((dz.end / 100) * total)));
+        }
+        const visible = Math.max(1, end - start + 1);
+        const w = typeof live.getWidth === 'function' ? live.getWidth() : 900;
+        const plotW = Math.max(200, w - 90);
+        const barWidth = Math.max(1, Math.min(18, Math.floor((plotW / visible) * 0.68)));
+        if (lastBarWidthRef.current === barWidth) return;
+        lastBarWidthRef.current = barWidth;
+        live.setOption({ series: [{ id: 'price', barWidth }] }, { lazyUpdate: true });
+      });
     },
   }), [dates.length]);
 
