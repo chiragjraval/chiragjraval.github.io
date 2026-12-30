@@ -1,4 +1,4 @@
-import React, { useId, useMemo, useRef } from 'react';
+import React, { useMemo, useRef } from 'react';
 import EChart from './EChart.jsx';
 import { formatQuarterLabel } from '../utils/echartsOptions.js';
 
@@ -51,9 +51,9 @@ function buildPaneOption({ paneId, paneLabel, quarters, data, seriesList, benchm
 
   return {
     animation:false,
-    grid: { left: 62, right: 18, top: 30, bottom: 34, containLabel:false },
-    xAxis: { type:'category', data:quarters, boundaryGap:false, axisLabel:{ color:'#7a766f', formatter:(v)=>formatQuarterLabel(v), hideOverlap:true }, axisLine:{lineStyle:{color:'#ddd7cf'}}, axisTick:{show:false} },
-    yAxis: { type:'value', scale:true, axisLabel:{color:'#7a766f', formatter:yFormatter }, splitLine:{lineStyle:{color:'#efe9e1'}}, name:paneLabel, nameLocation:'end', nameTextStyle:{color:'#6b655d',fontSize:11,align:'left',padding:[0,0,0,-40]} },
+    grid: { left: 58, right: 14, top: 24, bottom: 28, containLabel:false },
+    xAxis: { type:'category', data:quarters, boundaryGap:false, axisLabel:{ color:'#7a766f', fontSize:10, formatter:(v)=>formatQuarterLabel(v), hideOverlap:true }, axisLine:{lineStyle:{color:'#ddd7cf'}}, axisTick:{show:false} },
+    yAxis: { type:'value', scale:true, axisLabel:{color:'#7a766f', fontSize:10, formatter:yFormatter }, splitLine:{lineStyle:{color:'#efe9e1'}}, name:paneLabel, nameLocation:'end', nameTextStyle:{color:'#6b655d',fontSize:10,align:'left',padding:[0,0,0,-38]} },
     axisPointer:{ type:'cross' },
     tooltip:{ trigger:'axis', confine:true, axisPointer:{type:'cross'},
       formatter:(params)=>{
@@ -61,7 +61,6 @@ function buildPaneOption({ paneId, paneLabel, quarters, data, seriesList, benchm
         if(!row) return '';
         let html = `<div style="font-weight:700;margin-bottom:4px">${formatDate(date)} (${formatQuarterLabel(date)})</div>`;
         if(row.benchmarkDate && row.benchmarkDate !== row.quarterEnd) html += `<div style="color:#777">Benchmark: ${formatDate(row.benchmarkDate)}</div>`;
-
         if (paneId === 'relative') {
           for(const s of seriesList){
             const rel = toNum(row[`ratio_${s.id}`]);
@@ -91,17 +90,16 @@ function buildPaneOption({ paneId, paneLabel, quarters, data, seriesList, benchm
   };
 }
 
-function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkName, formatRawValue, selection, onSelectIndex, onSelectRange, group, height }) {
+function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkName, formatRawValue, selection, onSelectIndex, onSelectRange }) {
   const chartRef = useRef(null);
   const dragRef = useRef(null);
 
   const option = useMemo(() => buildPaneOption({ paneId, paneLabel, quarters, data, seriesList, benchmarkName, formatRawValue, selection }), [paneId, paneLabel, quarters, data, seriesList, benchmarkName, formatRawValue, selection]);
-
   const onEvents = useMemo(() => ({}), []);
 
   return (
     <div
-      className="ltb-multi-pane-stage"
+      className="nhb-pane-chart-wrap"
       style={{touchAction:'manipulation', userSelect:'none'}}
       onMouseDown={(e)=>{
         const chart=chartRef.current; if(!chart) return;
@@ -146,9 +144,8 @@ function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkNam
     >
       <EChart
         option={option}
-        style={{ width:'100%', height: `${height}px` }}
+        style={{ width:'100%', height:'100%' }}
         ariaLabel={`${paneLabel} chart`}
-        group={group}
         notMerge={false}
         replaceMerge={['series']}
         onChartReady={(chart)=>{ chartRef.current = chart; }}
@@ -161,25 +158,20 @@ function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkNam
 export default function MultiPaneChart({ data, housingSeries, series, benchmarkName, formatRawValue, selection, onSelectIndex, onSelectRange }) {
   const seriesList = housingSeries || series || [];
   const quarters = useMemo(()=> (data||[]).map(r=>r.quarterEnd), [data]);
-  const group = undefined; // disable group sync to avoid ECharts axisTrigger errors across differing series
 
   return (
-    <div className="fdl-chart-shell ltb-multi-pane-chart">
-      <div className="nhb-chart-row nhb-chart-row-full">
-        <div className="nhb-chart-panel">
-          <div className="nhb-chart-panel-head"><h3>Rebased</h3></div>
-          <PaneChart paneId="rebased" paneLabel="Rebased (start = 100)" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} formatRawValue={formatRawValue} selection={selection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} group={group} height={360} />
-        </div>
+    <div className="nhb-multi-pane-chart">
+      <div className="nhb-chart-panel">
+        <div className="nhb-chart-panel-head"><h3>Rebased</h3></div>
+        <PaneChart paneId="rebased" paneLabel="Rebased (start = 100)" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} formatRawValue={formatRawValue} selection={selection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} />
       </div>
-      <div className="nhb-chart-row nhb-chart-row-split">
-        <div className="nhb-chart-panel">
-          <div className="nhb-chart-panel-head"><h3>Relative (housing / index)</h3></div>
-          <PaneChart paneId="relative" paneLabel="Relative ratio" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} formatRawValue={formatRawValue} selection={selection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} group={group} height={320} />
-        </div>
-        <div className="nhb-chart-panel">
-          <div className="nhb-chart-panel-head"><h3>Raw values</h3></div>
-          <PaneChart paneId="raw" paneLabel="Raw value" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} formatRawValue={formatRawValue} selection={selection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} group={group} height={320} />
-        </div>
+      <div className="nhb-chart-panel">
+        <div className="nhb-chart-panel-head"><h3>Relative (housing / index)</h3></div>
+        <PaneChart paneId="relative" paneLabel="Relative ratio" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} formatRawValue={formatRawValue} selection={selection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} />
+      </div>
+      <div className="nhb-chart-panel">
+        <div className="nhb-chart-panel-head"><h3>Raw values</h3></div>
+        <PaneChart paneId="raw" paneLabel="Raw value" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} formatRawValue={formatRawValue} selection={selection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} />
       </div>
     </div>
   );

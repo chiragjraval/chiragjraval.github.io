@@ -258,121 +258,68 @@ export default function App() {
         topbarMetaHost,
       )}
 
-      {loadingManifest && <p className="nhb-notice" role="status">Loading available cities and benchmarks…</p>}
+      {loadingManifest && <p className="nhb-notice" role="status">Loading available cities and benchmarks...</p>}
       {manifestError && <p className="nhb-notice nhb-error" role="alert">Could not load comparison data: {manifestError}</p>}
 
       {manifest && (
-        <>
-          <section className="nhb-controls" aria-label="Comparison options">
-            <div>
-              <label className="form-label" htmlFor="nhb-state">State</label>
-              <select
-                className="form-select"
-                id="nhb-state"
-                value={stateId}
-                onChange={(event) => changeState(event.target.value)}
-              >
-                {states.map((state) => (
-                  <option key={state.id} value={state.id}>{state.name}</option>
-                ))}
-              </select>
-            </div>
-            <div>
-              <label className="form-label" htmlFor="nhb-city">City</label>
-              <select
-                className="form-select"
-                id="nhb-city"
-                value={cityFile}
-                onChange={(event) => setCityFile(event.target.value)}
-                disabled={cities.length === 0}
-              >
-                {cities.map((city) => (
-                  <option key={city.file} value={city.file}>{city.cityName}</option>
-                ))}
-              </select>
-            </div>
-            <HousingSeriesSelect
-              options={HOUSING_SERIES}
-              selectedIds={selectedSeriesIds}
-              onToggle={toggleSeries}
-            />
-            <div>
-              <label className="form-label" htmlFor="nhb-benchmark">Index to Compare</label>
-              <select
-                className="form-select"
-                id="nhb-benchmark"
-                value={benchmarkId}
-                onChange={(event) => setBenchmarkId(event.target.value)}
-              >
-                {manifest.benchmarks.map((benchmark) => (
-                  <option key={benchmark.id} value={benchmark.id}>{benchmark.name}</option>
-                ))}
-              </select>
-            </div>
-          </section>
+        <div className="nhb-layout">
+          <div className="nhb-left-col">
+            <section className="nhb-controls" aria-label="Comparison options">
+              <div>
+                <label className="form-label" htmlFor="nhb-state">State</label>
+                <select className="form-select" id="nhb-state" value={stateId} onChange={(event) => changeState(event.target.value)}>
+                  {states.map((state) => (<option key={state.id} value={state.id}>{state.name}</option>))}
+                </select>
+              </div>
+              <div>
+                <label className="form-label" htmlFor="nhb-city">City</label>
+                <select className="form-select" id="nhb-city" value={cityFile} onChange={(event) => setCityFile(event.target.value)} disabled={cities.length === 0}>
+                  {cities.map((city) => (<option key={city.file} value={city.file}>{city.cityName}</option>))}
+                </select>
+              </div>
+              <HousingSeriesSelect options={HOUSING_SERIES} selectedIds={selectedSeriesIds} onToggle={toggleSeries} />
+              <div>
+                <label className="form-label" htmlFor="nhb-benchmark">Index to Compare</label>
+                <select className="form-select" id="nhb-benchmark" value={benchmarkId} onChange={(event) => setBenchmarkId(event.target.value)}>
+                  {manifest.benchmarks.map((benchmark) => (<option key={benchmark.id} value={benchmark.id}>{benchmark.name}</option>))}
+                </select>
+              </div>
+            </section>
 
-          {loadingSeries && <p className="nhb-notice" role="status">Loading selected series…</p>}
-          {seriesError && <p className="nhb-notice nhb-error" role="alert">Could not load the selected series: {seriesError}</p>}
-          {!loadingSeries && !seriesError && series?.aligned.length === 0 && (
-            <p className="nhb-notice" role="status">
-              No benchmark observation is available on or before the selected city series.
-            </p>
-          )}
-          {!loadingSeries && selectedSeriesIds.length === 0 && (
-            <p className="nhb-notice" role="status">
-              Select at least one housing price series to display the charts.
-            </p>
-          )}
-          {!loadingSeries && selectedSeriesIds.length > 0 && series?.aligned.length > 0
-            && availableSeries.length === 0 && (
-              <p className="nhb-notice" role="status">
-                No observations are available for the selected housing price series.
-              </p>
+            {loadingSeries && <p className="nhb-notice" role="status">Loading selected series...</p>}
+            {seriesError && <p className="nhb-notice nhb-error" role="alert">Could not load the selected series: {seriesError}</p>}
+            {!loadingSeries && !seriesError && series?.aligned.length === 0 && (
+              <p className="nhb-notice" role="status">No benchmark observation is available on or before the selected city series.</p>
+            )}
+            {!loadingSeries && selectedSeriesIds.length === 0 && (
+              <p className="nhb-notice" role="status">Select at least one housing price series to display the charts.</p>
+            )}
+            {!loadingSeries && selectedSeriesIds.length > 0 && series?.aligned.length > 0 && availableSeries.length === 0 && (
+              <p className="nhb-notice" role="status">No observations are available for the selected housing price series.</p>
             )}
 
-          {series?.aligned.length > 0 && availableSeries.length > 0 && (
-            <>
-              <p className="nhb-muted nhb-chart-summary">
-                <strong>{selectedCity.cityName}</strong>, {selectedCity.stateName} ·{' '}
-                <strong>{selectedBenchmark.name}</strong>
-                {' · '}Relative comparison starts {series.aligned[0].quarterEnd}
-              </p>
-
-              <div className="nhb-chart-toolbar">
-                <p className="nhb-chart-instructions">
-                  <strong>Point or range</strong>
-                  Full-period returns are shown by default. Click a quarter for point
-                  returns, or drag across any pane for a range. On touch screens, tap a
-                  quarter, or touch two quarters at the same time to select a range and drag
-                  either finger to adjust that side.
+            {series?.aligned.length > 0 && availableSeries.length > 0 && (
+              <>
+                <p className="nhb-muted nhb-chart-summary">
+                  <strong>{selectedCity.cityName}</strong>, {selectedCity.stateName} &middot; <strong>{selectedBenchmark.name}</strong> &middot; From {series.aligned[0].quarterEnd}
                 </p>
-                <div className="nhb-chart-actions">
-                  <button
-                    type="button"
-                    className="nhb-action-button nhb-action-button-secondary"
-                    onClick={clearSelection}
-                    disabled={!hasSelection}
-                  >
-                    Clear
-                  </button>
+                <div className="nhb-chart-toolbar">
+                  <p className="nhb-chart-instructions"><strong>Point / range</strong> Click a quarter for point returns, or drag across a chart for a range.</p>
+                  <div className="nhb-chart-actions">
+                    <button type="button" className="nhb-action-button nhb-action-button-secondary" onClick={clearSelection} disabled={!hasSelection}>Clear</button>
+                  </div>
                 </div>
-              </div>
+                <ReturnAnalysisPanel analysis={returnAnalysis} onClear={clearSelection} />
+              </>
+            )}
+          </div>
 
-              <ReturnAnalysisPanel
-                analysis={returnAnalysis}
-                onClear={clearSelection}
-              />
-
+          <div className="nhb-right-col">
+            {series?.aligned.length > 0 && availableSeries.length > 0 ? (
               <section className="nhb-chart-card nhb-comparison-card" aria-labelledby="comparison-chart-heading">
                 <div className="nhb-comparison-heading">
-                  <div>
-                    <h2 id="comparison-chart-heading">Housing versus index</h2>
-                    <p className="nhb-muted">
-                      Rebased values are shown on top for direct comparison. Relative and raw
-                      views are shown below. Hover or tap for details, and drag across a chart
-                      to select a range.
-                    </p>
-                  </div>
+                  <h2 id="comparison-chart-heading">Housing versus index</h2>
+                  <p className="nhb-muted">Hover/tap for details. Drag to select a range.</p>
                 </div>
                 <MultiPaneChart
                   data={series.aligned}
@@ -383,9 +330,11 @@ export default function App() {
                   onSelectRange={selectChartRange}
                 />
               </section>
-            </>
-          )}
-        </>
+            ) : (
+              <div className="nhb-chart-card nhb-chart-empty"><p className="nhb-muted">Select a city, series, and benchmark to view charts.</p></div>
+            )}
+          </div>
+        </div>
       )}
     </div>
   );
