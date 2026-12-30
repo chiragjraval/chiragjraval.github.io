@@ -61,18 +61,32 @@ function buildPaneOption({ paneId, paneLabel, quarters, data, seriesList, benchm
         if(!row) return '';
         let html = `<div style="font-weight:700;margin-bottom:4px">${formatDate(date)} (${formatQuarterLabel(date)})</div>`;
         if(row.benchmarkDate && row.benchmarkDate !== row.quarterEnd) html += `<div style="color:#777">Benchmark: ${formatDate(row.benchmarkDate)}</div>`;
-        for(const s of seriesList){
-          const raw = toNum(row[`price_${s.id}`]);
-          const reb = toNum(row[`rebased_${s.id}`]);
-          const rel = toNum(row[`ratio_${s.id}`]);
-          html += `<div><span style="color:${s.color}">●</span> ${s.label}: ${raw==null?'n/a':(formatRawValue?formatRawValue(raw):raw)}${reb==null?'':' | rebased '+reb.toFixed(1)}${rel==null?'':' | rel '+rel.toFixed(3)}</div>`;
+
+        if (paneId === 'relative') {
+          for(const s of seriesList){
+            const rel = toNum(row[`ratio_${s.id}`]);
+            html += `<div><span style="color:${s.color}">●</span> ${s.label}: ${rel==null?'n/a':rel.toFixed(3)}</div>`;
+          }
+          html += `<div style="color:#777">Baseline: 1.000</div>`;
+        } else if (paneId === 'rebased') {
+          for(const s of seriesList){
+            const reb = toNum(row[`rebased_${s.id}`]);
+            html += `<div><span style="color:${s.color}">●</span> ${s.label}: ${reb==null?'n/a':reb.toFixed(2)}</div>`;
+          }
+          const br = toNum(row.benchmarkRebased);
+          html += `<div><span style="color:#78716c">●</span> ${benchmarkName||'Benchmark'}: ${br==null?'n/a':br.toFixed(2)}</div>`;
+        } else {
+          for(const s of seriesList){
+            const raw = toNum(row[`price_${s.id}`]);
+            html += `<div><span style="color:${s.color}">●</span> ${s.label}: ${raw==null?'n/a':(formatRawValue?formatRawValue(raw):raw)}</div>`;
+          }
+          const b = toNum(row.benchmarkValue);
+          html += `<div><span style="color:#78716c">●</span> ${benchmarkName||'Benchmark'}: ${b==null?'n/a':(formatRawValue?formatRawValue(b):b)}</div>`;
         }
-        const b = toNum(row.benchmarkValue); const br = toNum(row.benchmarkRebased);
-        html += `<div><span style="color:#78716c">●</span> ${benchmarkName||'Benchmark'}: ${b==null?'n/a':(formatRawValue?formatRawValue(b):b)}${br==null?'':' | rebased '+br.toFixed(1)}</div>`;
         return html;
       }
     },
-    dataZoom:[{type:'inside', filterMode:'none', zoomOnMouseWheel:true, moveOnMouseMove:true, moveOnMouseWheel:false}],
+    dataZoom:[{type:'inside', filterMode:'none', zoomOnMouseWheel:true, moveOnMouseMove:false, moveOnMouseWheel:false}],
     series: seriesOut,
   };
 }
@@ -86,8 +100,10 @@ function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkNam
   const onEvents = useMemo(() => ({
     click: (params) => {
       if (!onSelectIndex) return;
+      const idxFromData = Number.isFinite(params?.dataIndex) ? params.dataIndex : -1;
       const date = params?.name || params?.value?.[0];
-      const idx = quarters.indexOf(date);
+      const idxFromDate = quarters.indexOf(date);
+      const idx = idxFromData >= 0 ? idxFromData : idxFromDate;
       if (idx >= 0) onSelectIndex(idx);
     }
   }), [onSelectIndex, quarters]);
