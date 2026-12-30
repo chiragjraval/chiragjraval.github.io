@@ -37,7 +37,7 @@ function buildPaneOption({ paneId, paneLabel, quarters, data, seriesList, benchm
     const sDate = quarters[Math.max(0, selection.startIndex)];
     const eDate = quarters[Math.min(quarters.length - 1, selection.endIndex)];
     seriesOut.push({
-      name:'selection', type:'line', data:[], silent:true,
+      name:'selection', type:'line', data:(data||[]).map(r=>[r.quarterEnd, null]), silent:true, showSymbol:false, lineStyle:{opacity:0},
       markArea: { silent:true, itemStyle:{color:'rgba(70,115,170,0.08)'}, data:[[ {xAxis:sDate},{xAxis:eDate} ]] },
       markLine: selection.startIndex === selection.endIndex ? { silent:true, symbol:['none','none'], lineStyle:{color:'#4673aa',width:1.5}, label:{show:false}, data:[{xAxis:sDate}] } : undefined,
     });
@@ -125,18 +125,24 @@ function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkNam
       onMouseUp={(e)=>{
         const drag = dragRef.current; const chart=chartRef.current;
         if(!drag || !chart) { dragRef.current=null; return; }
+        const toIndex = (xPixel) => {
+          let p = chart.convertFromPixel({xAxisIndex:0}, xPixel);
+          if (p == null) p = chart.convertFromPixel({xAxisIndex:0}, [xPixel, 0]);
+          if (Array.isArray(p)) p = p[0];
+          const idx = Number(p);
+          return Number.isFinite(idx) ? Math.round(idx) : -1;
+        };
         const x2 = e.clientX-drag.rectLeft;
         if (drag.active && Math.abs(x2-drag.startX) > 4 && onSelectRange) {
-          const p1 = chart.convertFromPixel({xAxisIndex:0}, [drag.startX, 0]);
-          const p2 = chart.convertFromPixel({xAxisIndex:0}, [x2, 0]);
-          const i1 = typeof p1 === 'number' ? Math.round(p1) : Math.round(p1?.[0] ?? 0);
-          const i2 = typeof p2 === 'number' ? Math.round(p2) : Math.round(p2?.[0] ?? 0);
-          const s = Math.max(0, Math.min(quarters.length-1, Math.min(i1,i2)));
-          const en = Math.max(0, Math.min(quarters.length-1, Math.max(i1,i2)));
-          onSelectRange(s,en);
+          const i1 = toIndex(drag.startX);
+          const i2 = toIndex(x2);
+          if (i1 >= 0 && i2 >= 0) {
+            const s = Math.max(0, Math.min(quarters.length-1, Math.min(i1,i2)));
+            const en = Math.max(0, Math.min(quarters.length-1, Math.max(i1,i2)));
+            onSelectRange(s,en);
+          }
         } else if (!drag.moved && onSelectIndex) {
-          const p = chart.convertFromPixel({xAxisIndex:0}, [drag.startX, 0]);
-          const idx = typeof p === 'number' ? Math.round(p) : Math.round(p?.[0] ?? -1);
+          const idx = toIndex(drag.startX);
           if (idx>=0 && idx<quarters.length) onSelectIndex(idx);
         }
         dragRef.current=null;
@@ -160,7 +166,7 @@ function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkNam
 export default function MultiPaneChart({ data, housingSeries, series, benchmarkName, formatRawValue, selection, onSelectIndex, onSelectRange }) {
   const seriesList = housingSeries || series || [];
   const quarters = useMemo(()=> (data||[]).map(r=>r.quarterEnd), [data]);
-  const group = useId().replace(/[^a-zA-Z0-9_-]/g, '') || 'nhb-charts';
+  const group = undefined; // disable group sync to avoid ECharts axisTrigger errors across differing series
 
   return (
     <div className="fdl-chart-shell ltb-multi-pane-chart">
