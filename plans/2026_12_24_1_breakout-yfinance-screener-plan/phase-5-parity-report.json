@@ -1,0 +1,188 @@
+{
+  "reportSchemaVersion": 1,
+  "generatedAt": "2026-12-25T04:35:14.492566+00:00",
+  "oldDataset": "C:\\Users\\raval\\AppData\\Local\\Temp\\ltb-yfinance-phase5-java-fixture",
+  "newDataset": "C:\\Users\\raval\\AppData\\Local\\Temp\\ltb-yfinance-phase5-python-fixture",
+  "status": "pass",
+  "contractParity": {
+    "passed": true,
+    "unexpectedDifferences": [],
+    "observedAdditiveFields": [
+      "breakouts.json.adjustmentMode",
+      "breakouts.json.generatedBy",
+      "breakouts.json.indexPriceSource",
+      "breakouts.json.priceSource",
+      "details/indices/*.json.generatedBy",
+      "details/indices/*.json.priceSource",
+      "details/stocks/*.json.adjustmentMode",
+      "details/stocks/*.json.appliedOverrides",
+      "details/stocks/*.json.generatedBy",
+      "details/stocks/*.json.priceSource",
+      "details/stocks/*.json.selectedExchange",
+      "details/stocks/*.json.selectedSymbol",
+      "details/stocks/*.json.weekly.column.close",
+      "details/stocks/*.json.weekly.column.high",
+      "details/stocks/*.json.weekly.column.low",
+      "details/stocks/*.json.weekly.column.open",
+      "summary.json.adjustmentMode",
+      "summary.json.dataQuality.mapping",
+      "summary.json.generatedBy",
+      "summary.json.indexPriceSource",
+      "summary.json.priceSource",
+      "summary.json.stocks[*].dailyFile"
+    ],
+    "expectedAdditiveNotes": [
+      "Schema-v3 additive metadata: priceSource/indexPriceSource/adjustmentMode/generatedBy.",
+      "Stock summaries add dailyFile; stock details add OHLC columns and override/selection audit metadata.",
+      "New dataset adds daily OHLCV files and dataQuality.mapping; zero or more active overrides are audited in stock details."
+    ]
+  },
+  "valueDiagnostics": {
+    "asOfWeek": {
+      "old": "2026-12-11",
+      "new": "2026-12-11",
+      "matches": true
+    },
+    "universe": {
+      "oldStockCount": 2,
+      "newStockCount": 2,
+      "commonStockIds": [
+        "100",
+        "2726"
+      ],
+      "missingInNewStockIds": [],
+      "extraInNewStockIds": [],
+      "oldIndexCount": 4,
+      "newIndexCount": 4,
+      "missingInNewIndexIds": [],
+      "extraInNewIndexIds": [],
+      "oldSkippedStocks": [],
+      "newSkippedStocks": []
+    },
+    "stocks": {
+      "compared": 2,
+      "latestPriceDifference": {
+        "count": 2,
+        "meanAbs": 0.0,
+        "medianAbs": 0.0,
+        "maxAbs": 0.0
+      },
+      "latestPricePctDifference": {
+        "count": 2,
+        "meanAbsPct": 0.0,
+        "medianAbsPct": 0.0,
+        "maxAbsPct": 0.0
+      },
+      "latestMomentumDifference": {
+        "count": 2,
+        "meanAbs": 0.002345,
+        "medianAbs": 0.002345,
+        "maxAbs": 0.002832
+      },
+      "latestFundamentalsDifference": {
+        "count": 2,
+        "meanAbs": 0.0,
+        "medianAbs": 0.0,
+        "maxAbs": 0.0
+      },
+      "weeklyPriceRowsCompared": 280,
+      "weeklyPriceDifference": {
+        "count": 280,
+        "meanAbs": 0.0,
+        "medianAbs": 0.0,
+        "maxAbs": 0.0
+      },
+      "weeklyPricePctDifference": {
+        "count": 280,
+        "meanAbsPct": 0.0,
+        "medianAbsPct": 0.0,
+        "maxAbsPct": 0.0
+      },
+      "topPriceDifferenceStocks": [
+        {
+          "screenerCompanyId": "100",
+          "companyCode": "ABC",
+          "overlappingWeeklyRows": 140,
+          "meanAbsPctDiff": 0.0,
+          "maxAbsPctDiff": 0.0
+        },
+        {
+          "screenerCompanyId": "2726",
+          "companyCode": "XYZ",
+          "overlappingWeeklyRows": 140,
+          "meanAbsPctDiff": 0.0,
+          "maxAbsPctDiff": 0.0
+        }
+      ],
+      "quarterly": {
+        "valuesCompared": 432,
+        "maxAbsDifference": 0.005,
+        "roundingTolerance": 0.01,
+        "differencesBeyondTolerance": 0,
+        "stocksWithDifferencesBeyondTolerance": {}
+      },
+      "breakoutEvents": {
+        "oldEventCount": 3,
+        "newEventCount": 3,
+        "commonEventCount": 3,
+        "onlyInOldEventIds": [],
+        "onlyInNewEventIds": [],
+        "onlyInOldCount": 0,
+        "onlyInNewCount": 0,
+        "stocksWithEventDifferences": [],
+        "stockCountWithEventDifferences": 0
+      }
+    },
+    "indices": {
+      "compared": 4,
+      "weeklyPriceRowsCompared": 560,
+      "weeklyPriceDifference": {
+        "count": 560,
+        "meanAbs": 0.0,
+        "medianAbs": 0.0,
+        "maxAbs": 0.0
+      },
+      "weeklyPricePctDifference": {
+        "count": 560,
+        "meanAbsPct": 0.0,
+        "medianAbsPct": 0.0,
+        "maxAbsPct": 0.0
+      }
+    },
+    "overrides": {
+      "overridesFile": "config\\corporate-action-overrides.json",
+      "activeOverrideCount": 0,
+      "activeOverrideIds": [],
+      "appliedOverrideCount": 0,
+      "appliedOverrides": [],
+      "activeOverridesNotApplied": [],
+      "unmatchedAppliedOverrideIds": [],
+      "valid": true
+    },
+    "mapping": {
+      "newSummaryMapping": {
+        "total": 2,
+        "verified": 2,
+        "failed": 0,
+        "failureRate": 0.0,
+        "lastRetryableCount": 0
+      },
+      "mappingFile": "tests\\fixtures\\pipeline\\yfinance-symbol-map.json",
+      "mappingFileSummary": {
+        "total": 2,
+        "verified": 0,
+        "failed": 0,
+        "failureRate": 0.0,
+        "lastRetryableCount": 0
+      },
+      "unresolvedMappingCount": 0,
+      "unresolvedMappingEntriesPreview": []
+    }
+  },
+  "notes": [
+    "Contract parity checks required Java baseline fields/files/columns as a subset of the new schema-v3 contract, plus documented additive OHLC/daily/source/audit metadata.",
+    "Price and momentum differences are expected where yfinance and Screener use different price sources or adjustment conventions.",
+    "Small numeric differences (<= 0.01) in quarterly fundamentals reflect Java output rounding vs Python full-precision serialization; larger differences should be reviewed.",
+    "Mapping failure rate is diagnostic and never a rollout blocker; unresolved entries are reviewed offline and resolved with --retry-failed."
+  ]
+}
