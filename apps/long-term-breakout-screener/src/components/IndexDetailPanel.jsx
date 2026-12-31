@@ -176,6 +176,7 @@ export default function IndexDetailPanel({
 }) {
   const [scaleMode, setScaleMode] = useState(priceScaleMode);
   useEffect(() => { setScaleMode(priceScaleMode); }, [priceScaleMode]);
+  const [detailTab, setDetailTab] = useState('price');
   const chartData = useMemo(() => buildChartData(detail), [detail]);
   const visibleBreakouts = useMemo(
     () => (sharedFilters
@@ -193,43 +194,55 @@ export default function IndexDetailPanel({
 
   return (
     <div className="ltb-detail-panel">
-      <div className="ltb-charts-card">
-        <div className="ltb-chart-controls ltb-chart-controls-row" role="group" aria-label="Index chart controls">
-          <div className="ltb-chart-control-group">
-<div className="ltb-segmented-control" role="group" aria-label="Price scale">
-              <button type="button" className={`ltb-segment-button${scaleMode !== 'linear' ? ' is-active' : ''}`} aria-pressed={scaleMode !== 'linear'} onClick={() => { setScaleMode('log'); onPriceScaleChange?.('log'); }}>Log</button>
-              <button type="button" className={`ltb-segment-button${scaleMode === 'linear' ? ' is-active' : ''}`} aria-pressed={scaleMode === 'linear'} onClick={() => { setScaleMode('linear'); onPriceScaleChange?.('linear'); }}>Linear</button>
+      <div className="ltb-detail-tabs" role="tablist" aria-label="Index detail tabs">
+        <button type="button" role="tab" aria-selected={detailTab === 'price'} className={`ltb-detail-tab${detailTab === 'price' ? ' is-active' : ''}`} onClick={() => setDetailTab('price')}>Price</button>
+        <button type="button" role="tab" aria-selected={detailTab === 'breakouts'} className={`ltb-detail-tab${detailTab === 'breakouts' ? ' is-active' : ''}`} onClick={() => setDetailTab('breakouts')}>Past breakouts</button>
+      </div>
+
+      {detailTab === 'price' && (
+        <div className="ltb-detail-tab-panel is-active">
+          <div className="ltb-charts-card">
+            <div className="ltb-chart-controls ltb-chart-controls-row" role="group" aria-label="Index chart controls">
+              <div className="ltb-chart-control-group">
+                <div className="ltb-segmented-control" role="group" aria-label="Price scale">
+                  <button type="button" className={`ltb-segment-button${scaleMode !== 'linear' ? ' is-active' : ''}`} aria-pressed={scaleMode !== 'linear'} onClick={() => { setScaleMode('log'); onPriceScaleChange?.('log'); }}>Log</button>
+                  <button type="button" className={`ltb-segment-button${scaleMode === 'linear' ? ' is-active' : ''}`} aria-pressed={scaleMode === 'linear'} onClick={() => { setScaleMode('linear'); onPriceScaleChange?.('linear'); }}>Linear</button>
+                </div>
+              </div>
+            </div>
+            <div className="ltb-synced-charts">
+              <div className="ltb-chart-legend" aria-label="Index chart legend">
+                <LegendLine color={COLORS.price} label={supportsOhlc ? 'OHLC candles' : 'Price'} />
+                <LegendLine color={COLORS.ema50} label="EMA 50W trail" dashed />
+                <LegendLine color={COLORS.peak} label="Broken peak to breakout" dashed />
+                <LegendMarker color={COLORS.entry} label="Breakout entry" direction="up" />
+                <LegendMarker color={COLORS.exit} label="Exit" direction="down" />
+              </div>
+              <IndexPriceMomentumChart
+                detail={detail}
+                weekly={chartData.weekly}
+                breakouts={visibleBreakouts}
+                priceScaleMode={scaleMode}
+              />
             </div>
           </div>
         </div>
-        <div className="ltb-synced-charts">
-          <div className="ltb-chart-legend" aria-label="Index chart legend">
-            <LegendLine color={COLORS.price} label={supportsOhlc ? 'OHLC candles' : 'Price'} />
-            <LegendLine color={COLORS.ema50} label="EMA 50W trail" dashed />
-            <LegendLine color={COLORS.peak} label="Broken peak to breakout" dashed />
-            <LegendMarker color={COLORS.entry} label="Breakout entry" direction="up" />
-            <LegendMarker color={COLORS.exit} label="Exit" direction="down" />
-          </div>
-          <IndexPriceMomentumChart
-            detail={detail}
-            weekly={chartData.weekly}
-            breakouts={visibleBreakouts}
-            priceScaleMode={scaleMode}
-          />
-        </div>
-      </div>
+      )}
 
-      <div className="ltb-detail-table">
-        <p className="ltb-subheading">Past breakout summary</p>
-        <ExpandableGrid
-          columns={columns}
-          rows={visibleBreakouts}
-          getRowId={(row, index) => row.eventId || index}
-          defaultSort={{ key: 'breakoutDate', direction: 'desc' }}
-          ariaLabel={`${name} past breakouts`}
-          emptyMessage="No past breakouts in this dataset."
-        />
-      </div>
+      {detailTab === 'breakouts' && (
+        <div className="ltb-detail-tab-panel is-active">
+          <div className="ltb-detail-table">
+            <ExpandableGrid
+              columns={columns}
+              rows={visibleBreakouts}
+              getRowId={(row, index) => row.eventId || index}
+              defaultSort={{ key: 'breakoutDate', direction: 'desc' }}
+              ariaLabel={`${name} past breakouts`}
+              emptyMessage="No past breakouts in this dataset."
+            />
+          </div>
+        </div>
+      )}
     </div>
   );
 }

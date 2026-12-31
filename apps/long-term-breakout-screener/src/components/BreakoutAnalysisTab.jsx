@@ -48,6 +48,7 @@ export default function BreakoutAnalysisTab({
   const years = useMemo(() => getDistinctBreakoutYears(events), [events]);
   const [filters, setFilters] = useState(() => createDefaultFilters());
   const [pickedId, setPickedId] = useState(null);
+  const [analysisTab, setAnalysisTab] = useState('summary');
   const activeFilters = useMemo(
     () => ({ ...sharedFilters, ...filters }),
     [sharedFilters, filters],
@@ -149,100 +150,104 @@ export default function BreakoutAnalysisTab({
 
   return (
     <section className="ltb-tab-panel ltb-analysis" aria-label="Breakout analysis">
-      <p className="ltb-result-line">
-        <strong>{formatInteger(events.length)}</strong> stock breakouts across{' '}
-        {formatInteger(years.length)} breakout years. The default minimum duration is 50 weeks;
-        lower the duration filter to include short-term events. Indices are excluded.
-      </p>
-
       <FilterPanel
         years={years}
         filters={filters}
         onChange={setFilters}
       />
 
-      <p className="ltb-analysis-totals" aria-label="Filtered breakout summary">
-        Showing <strong>{formatInteger(stats.count)}</strong> matching breakouts across{' '}
-        <strong>{formatInteger(analysisYearDomain.length)}</strong>{' '}
-        {analysisYearDomain.length === 1 ? 'year' : 'years'}
-        <span aria-hidden="true"> · </span>
-        <strong>{formatInteger(stats.openCount)}</strong> open
-        <span aria-hidden="true"> · </span>
-        Peak parallel: <strong>{formatInteger(weeklyOpen.peakOpenCount)}</strong>
-      </p>
+      <div className="ltb-detail-tabs" role="tablist" aria-label="Breakout analysis tabs">
+        <button type="button" role="tab" aria-selected={analysisTab === 'summary'} className={`ltb-detail-tab${analysisTab === 'summary' ? ' is-active' : ''}`} onClick={() => setAnalysisTab('summary')}>Summary</button>
+        <button type="button" role="tab" aria-selected={analysisTab === 'matching'} className={`ltb-detail-tab${analysisTab === 'matching' ? ' is-active' : ''}`} onClick={() => setAnalysisTab('matching')}>Matching Breakouts</button>
+      </div>
 
-      <AnalysisAlignedCharts
-        events={filtered}
-        yearDomain={analysisYearDomain}
-        weeklyDates={analysisWeeklyDates}
-        chartDates={alignedTimeAxis.dates}
-        weeklyOpen={weeklyOpen}
-        benchmarkWeekly={benchmarkState.weekly}
-        benchmarkName={benchmarkName}
-        benchmarkStatus={benchmarkState.status}
-        emptyMessage="No stock breakouts match the current filters."
-      />
+      {analysisTab === 'summary' && (
+        <div className="ltb-detail-tab-panel is-active">
+          <p className="ltb-analysis-totals" aria-label="Filtered breakout summary">
+            Showing <strong>{formatInteger(stats.count)}</strong> matching breakouts across{' '}
+            <strong>{formatInteger(analysisYearDomain.length)}</strong>{' '}
+            {analysisYearDomain.length === 1 ? 'year' : 'years'}
+            <span aria-hidden="true"> · </span>
+            <strong>{formatInteger(stats.openCount)}</strong> open
+            <span aria-hidden="true"> · </span>
+            Peak parallel: <strong>{formatInteger(weeklyOpen.peakOpenCount)}</strong>
+          </p>
 
-      <div className="ltb-analysis-table">
-        <p className="ltb-subheading">Matching breakouts</p>
-        <div className="ltb-dashboard-split">
-          <div className="ltb-watchlist-pane" id={`${idPrefix}-watchlist`}>
-            <WatchlistPanel
-              items={filtered}
-              selectedId={selectedId}
-              onSelect={(id) => setPickedId(id)}
-              getItemId={getRowId}
-              getItemLabel={(row) => row.companyName || row.companyCode || 'Stock'}
-              ariaLabel="Matching breakouts watchlist"
-              countLabel={`${formatInteger(filtered.length)}`}
-              emptyMessage="No stock breakouts match the current filters."
-              renderItem={(row) => {
-                const ret = row.returnPct;
-                return (
-                  <div className="ltb-watchlist-compact">
-                    <div className="ltb-watchlist-row-top">
-                      <div className="ltb-watchlist-left">
-                        <span className="ltb-watchlist-name">{row.companyName || row.companyCode}</span>
-                        <span className="ltb-watchlist-meta-item">{formatMarketCap(row.marketCap)}</span>
-                        <span className="ltb-watchlist-meta-item">{formatWeeks(row.weeksToBreak)}</span>
+          <AnalysisAlignedCharts
+            events={filtered}
+            yearDomain={analysisYearDomain}
+            weeklyDates={analysisWeeklyDates}
+            chartDates={alignedTimeAxis.dates}
+            weeklyOpen={weeklyOpen}
+            benchmarkWeekly={benchmarkState.weekly}
+            benchmarkName={benchmarkName}
+            benchmarkStatus={benchmarkState.status}
+            emptyMessage="No stock breakouts match the current filters."
+          />
+        </div>
+      )}
+
+      {analysisTab === 'matching' && (
+        <div className="ltb-detail-tab-panel is-active">
+          <div className="ltb-dashboard-split">
+            <div className="ltb-watchlist-pane" id={`${idPrefix}-watchlist`}>
+              <WatchlistPanel
+                items={filtered}
+                selectedId={selectedId}
+                onSelect={(id) => setPickedId(id)}
+                getItemId={getRowId}
+                getItemLabel={(row) => row.companyName || row.companyCode || 'Stock'}
+                ariaLabel="Matching breakouts watchlist"
+                countLabel={`${formatInteger(filtered.length)}`}
+                emptyMessage="No stock breakouts match the current filters."
+                renderItem={(row) => {
+                  const ret = row.returnPct;
+                  return (
+                    <div className="ltb-watchlist-compact">
+                      <div className="ltb-watchlist-row-top">
+                        <div className="ltb-watchlist-left">
+                          <span className="ltb-watchlist-name">{row.companyName || row.companyCode}</span>
+                          <span className="ltb-watchlist-meta-item">{formatMarketCap(row.marketCap)}</span>
+                          <span className="ltb-watchlist-meta-item">{formatWeeks(row.weeksToBreak)}</span>
+                        </div>
+                        <span className={`ltb-watchlist-return ${Number.isFinite(ret) ? (ret < 0 ? 'ltb-negative' : ret > 0 ? 'ltb-positive' : '') : ''}`}>
+                          {Number.isFinite(ret) ? formatSignedPercent(ret) : '—'}
+                        </span>
                       </div>
-                      <span className={`ltb-watchlist-return ${Number.isFinite(ret) ? (ret < 0 ? 'ltb-negative' : ret > 0 ? 'ltb-positive' : '') : ''}`}>
-                        {Number.isFinite(ret) ? formatSignedPercent(ret) : '—'}
-                      </span>
+                      <div className="ltb-watchlist-row-meta">
+                        <span>{formatDate(row.breakoutDate)}</span>
+                        <span>M {formatScore(row.momentumScore)}</span>
+                        <span>F {formatScore(row.fundamentalsScore)}</span>
+                      </div>
                     </div>
-                    <div className="ltb-watchlist-row-meta">
-                      <span>{formatDate(row.breakoutDate)}</span>
-                      <span>M {formatScore(row.momentumScore)}</span>
-                      <span>F {formatScore(row.fundamentalsScore)}</span>
-                    </div>
-                  </div>
-                );
-              }}
-            />
-          </div>
-
-          <div className="ltb-detail-pane">
-            <a className="ltb-back-to-list" href={`#${idPrefix}-watchlist`}>Back to list</a>
-            {selectedRow ? (
-              <StockDetailLoader
-                detailFile={selectedStock?.detailFile || (selectedRow.screenerCompanyId != null ? `details/stocks/${selectedRow.screenerCompanyId}.json` : undefined)}
-                dataClient={dataClient}
-                summaryStock={selectedStock || {
-                  companyName: selectedRow.companyName,
-                  companyCode: selectedRow.companyCode,
-                  screenerCompanyLink: selectedRow.screenerCompanyLink,
+                  );
                 }}
-                thisWeekEvents={selectedStock?.thisWeekBreakouts}
-                priceScaleMode={priceScaleMode}
-                    onPriceScaleChange={onPriceScaleChange}
-                sharedFilters={activeFilters}
               />
-            ) : (
-              <div className="ltb-empty-detail">No stock breakouts match the current filters.</div>
-            )}
+            </div>
+
+            <div className="ltb-detail-pane">
+              <a className="ltb-back-to-list" href={`#${idPrefix}-watchlist`}>Back to list</a>
+              {selectedRow ? (
+                <StockDetailLoader
+                  detailFile={selectedStock?.detailFile || (selectedRow.screenerCompanyId != null ? `details/stocks/${selectedRow.screenerCompanyId}.json` : undefined)}
+                  dataClient={dataClient}
+                  summaryStock={selectedStock || {
+                    companyName: selectedRow.companyName,
+                    companyCode: selectedRow.companyCode,
+                    screenerCompanyLink: selectedRow.screenerCompanyLink,
+                  }}
+                  thisWeekEvents={selectedStock?.thisWeekBreakouts}
+                  priceScaleMode={priceScaleMode}
+                  onPriceScaleChange={onPriceScaleChange}
+                  sharedFilters={activeFilters}
+                />
+              ) : (
+                <div className="ltb-empty-detail">No stock breakouts match the current filters.</div>
+              )}
+            </div>
           </div>
         </div>
-      </div>
+      )}
     </section>
   );
 }

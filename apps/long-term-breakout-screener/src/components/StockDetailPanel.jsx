@@ -223,6 +223,7 @@ export default function StockDetailPanel({
   const chartId = `ltb-stock-chart-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const [preferences, setPreferences] = useState(() => readChartPreferences());
   const [chartRange, setChartRange] = useState({ startIndex: 0, endIndex: 0 });
+  const [detailTab, setDetailTab] = useState('price');
   const visibleBreakouts = useMemo(
     () => (sharedFilters
       ? filterBreakouts(chartData.breakouts, sharedFilters)
@@ -324,28 +325,33 @@ export default function StockDetailPanel({
 
   return (
     <div className="ltb-detail-panel">
-      <div className="ltb-charts-card">
-        <StockChartControls
-          chartId={chartId}
-          duration={effectiveDuration}
-          hasDailyData={hasDailyData}
-          chartStyle={effectiveChartStyle}
-          supportsOhlc={supportsOhlc}
-          indicatorVisibility={visibility}
-          indicatorAvailability={indicatorAvailability}
-          onDurationChange={selectDuration}
-          onStyleChange={selectChartStyle}
-          onToggleIndicator={toggleIndicator}
-          priceScaleMode={priceScaleMode}
-          onPriceScaleChange={onPriceScaleChange}
-          dates={chartDates}
-          rangeStartIndex={chartRange.startIndex}
-          rangeEndIndex={chartRange.endIndex}
-          onRangeChange={setChartRange}
-        />
+      <div className="ltb-detail-tabs" role="tablist" aria-label="Company detail tabs">
+        <button type="button" role="tab" aria-selected={detailTab === 'price'} className={`ltb-detail-tab${detailTab === 'price' ? ' is-active' : ''}`} onClick={() => setDetailTab('price')}>Price</button>
+        <button type="button" role="tab" aria-selected={detailTab === 'fundamentals'} className={`ltb-detail-tab${detailTab === 'fundamentals' ? ' is-active' : ''}`} onClick={() => setDetailTab('fundamentals')}>Fundamentals</button>
+        <button type="button" role="tab" aria-selected={detailTab === 'breakouts'} className={`ltb-detail-tab${detailTab === 'breakouts' ? ' is-active' : ''}`} onClick={() => setDetailTab('breakouts')}>Past breakouts</button>
+      </div>
 
-        <div className="ltb-synced-charts">
-          <div className="ltb-stock-chart-workspace">
+      {detailTab === 'price' && (
+        <div className="ltb-detail-tab-panel is-active">
+          <div className="ltb-charts-card">
+            <StockChartControls
+              chartId={chartId}
+              duration={effectiveDuration}
+              hasDailyData={hasDailyData}
+              chartStyle={effectiveChartStyle}
+              supportsOhlc={supportsOhlc}
+              indicatorVisibility={visibility}
+              indicatorAvailability={indicatorAvailability}
+              onDurationChange={selectDuration}
+              onStyleChange={selectChartStyle}
+              onToggleIndicator={toggleIndicator}
+              priceScaleMode={priceScaleMode}
+              onPriceScaleChange={onPriceScaleChange}
+              dates={chartDates}
+              rangeStartIndex={chartRange.startIndex}
+              rangeEndIndex={chartRange.endIndex}
+              onRangeChange={setChartRange}
+            />
             <div className="ltb-stock-chart-main">
               <div className="ltb-chart-legend" aria-label="Price chart legend">
                 <LegendLine
@@ -387,18 +393,6 @@ export default function StockDetailPanel({
                 onRangeChange={setChartRange}
                 group={chartId}
               />
-            </div>
-
-            <div className="ltb-stock-chart-side">
-              <div className="ltb-chart-legend ltb-chart-legend-fundamentals" aria-label="Fundamentals chart legend">
-                <LegendBar color={COLORS.revenue} label="Revenue TTM" />
-                <LegendBar color={COLORS.netProfit} label="Net profit TTM" />
-                <LegendBar color={COLORS.netProfitNegative} label="Net loss TTM" />
-                <LegendLine color={COLORS.salesDurability} label="Sales durability" />
-                <LegendLine color={COLORS.netProfitDurability} label="Net profit durability" />
-                <LegendLine color={COLORS.fundamentalsScore} label="Composite score" dashed />
-              </div>
-              <FundamentalsChart detail={detail} quarterly={chartData.quarterly} group={chartId} />
               <div className="ltb-chart-legend" aria-label="Momentum score legend">
                 <LegendLine color={COLORS.momentum} label="Momentum score" />
               </div>
@@ -411,19 +405,38 @@ export default function StockDetailPanel({
             </div>
           </div>
         </div>
-      </div>
+      )}
 
-      <div className="ltb-detail-table">
-        <p className="ltb-subheading">Past breakouts</p>
-        <ExpandableGrid
-          columns={columns}
-          rows={visibleBreakouts}
-          getRowId={(row, index) => row.eventId || index}
-          defaultSort={{ key: 'breakoutDate', direction: 'desc' }}
-          ariaLabel={`${companyName} past breakouts`}
-          emptyMessage="No past breakouts in this dataset."
-        />
-      </div>
+      {detailTab === 'fundamentals' && (
+        <div className="ltb-detail-tab-panel is-active">
+          <div className="ltb-charts-card">
+            <div className="ltb-chart-legend ltb-chart-legend-fundamentals" aria-label="Fundamentals chart legend">
+              <LegendBar color={COLORS.revenue} label="Revenue TTM" />
+              <LegendBar color={COLORS.netProfit} label="Net profit TTM" />
+              <LegendBar color={COLORS.netProfitNegative} label="Net loss TTM" />
+              <LegendLine color={COLORS.salesDurability} label="Sales durability" />
+              <LegendLine color={COLORS.netProfitDurability} label="Net profit durability" />
+              <LegendLine color={COLORS.fundamentalsScore} label="Composite score" dashed />
+            </div>
+            <FundamentalsChart detail={detail} quarterly={chartData.quarterly} group={chartId} />
+          </div>
+        </div>
+      )}
+
+      {detailTab === 'breakouts' && (
+        <div className="ltb-detail-tab-panel is-active">
+          <div className="ltb-detail-table">
+            <ExpandableGrid
+              columns={columns}
+              rows={visibleBreakouts}
+              getRowId={(row, index) => row.eventId || index}
+              defaultSort={{ key: 'breakoutDate', direction: 'desc' }}
+              ariaLabel={`${companyName} past breakouts`}
+              emptyMessage="No past breakouts in this dataset."
+            />
+          </div>
+        </div>
+      )}
 
       {dataQualityWarnings.length > 0 && (
         <div className="ltb-data-note ltb-data-warning-note ltb-data-quality-bottom" role="note">
