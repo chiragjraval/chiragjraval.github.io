@@ -11,65 +11,61 @@
   <body>
     <fdl-site-shell active-path="/" page-title="Home">
       <div class="site-page">
-        <header class="page-header">
-          <div>
-            <p class="page-eyebrow">Personal profile / portfolio</p>
-            <h1 class="page-title">Chirag Raval</h1>
-            <p class="page-subtitle">A compact workspace for my profile and financial-data tools.</p>
+        <section class="home-profile" aria-label="Profile">
+          <div class="home-profile-main">
+            <p class="page-eyebrow">Portfolio / Workspace</p>
+            <h1 class="home-name">Chirag Raval</h1>
+            <p class="page-subtitle">Building financial data tools and analytics. This site brings together my profile and the tools I develop.</p>
           </div>
-          <div class="page-meta">chiragjraval.github.io</div>
-        </header>
-
-        <section class="profile-strip" aria-label="Profile">
-          <div class="profile-block">
-            <p class="profile-name">Chirag Raval</p>
-            <p class="profile-role">Building practical tools, financial analytics, and data workflows.</p>
-            <div class="profile-links">
-              <a href="/financial-data-lab/">Financial Data Lab</a>
-              <a href="https://www.linkedin.com/in/chiragjraval/" target="_blank" rel="noreferrer">LinkedIn</a>
-              <a href="https://github.com/chiragjraval" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </div>
-          <div class="profile-block">
-            <dl class="profile-kv">
-              <dt>Focus</dt><dd>Financial tools & analytics</dd>
-              <dt>Workspace</dt><dd>Financial Data Lab</dd>
-              <dt>Style</dt><dd>Compact, data-first interfaces</dd>
-            </dl>
+          <div class="home-profile-links" aria-label="Profile links">
+            <a class="home-link" href="https://www.linkedin.com/in/chiragjraval/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="home-link" href="https://github.com/chiragjraval" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </section>
 
         <section class="section-row" aria-labelledby="workspaces-heading">
-          <p class="section-label" id="workspaces-heading">Workspaces</p>
-          <ul class="registry-list">
-            <li class="registry-item">
-              <a class="registry-link" href="/financial-data-lab/">
-                <div>
-                  <div class="registry-name">Financial Data Lab</div>
-                  <div class="registry-meta">Workspace / tools</div>
-                </div>
-                <div class="registry-desc">Focused tools for exploring financial data and market signals.</div>
-                <div class="registry-action">Open →</div>
-              </a>
-            </li>
-          </ul>
+          <div class="section-head">
+            <p class="section-label" id="workspaces-heading">Workspaces</p>
+            <span class="section-meta">Primary entry points</span>
+          </div>
+          <div class="registry-table-wrap">
+            <table class="registry-table" aria-label="Primary entry points">
+              <thead>
+                <tr>
+                  <th>Type</th>
+                  <th>Name</th>
+                  <th>Description</th>
+                  <th>Contains</th>
+                  <th>Open</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="muted">Workspace</td>
+                  <td><a class="tool-name" href="/financial-data-lab/">Financial Data Lab</a></td>
+                  <td class="muted">Focused tools for exploring financial data and market signals.</td>
+                  <td class="muted">2 tools</td>
+                  <td><a class="tool-name" href="/financial-data-lab/">Open →</a></td>
+                </tr>
+                <tr>
+                  <td class="muted">Profile</td>
+                  <td><a class="tool-name" href="https://www.linkedin.com/in/chiragjraval/" target="_blank" rel="noreferrer">LinkedIn</a></td>
+                  <td class="muted">Professional background and experience.</td>
+                  <td class="muted">External</td>
+                  <td><a class="tool-name" href="https://www.linkedin.com/in/chiragjraval/" target="_blank" rel="noreferrer">Open →</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section class="section-row" aria-labelledby="focus-heading">
-          <p class="section-label" id="focus-heading">Current focus</p>
-          <div class="focus-grid">
-            <div class="focus-item">
-              <span class="k">Primary area</span>
-              <span class="v">Financial concepts, market data, and decision-support tools.</span>
-            </div>
-            <div class="focus-item">
-              <span class="k">Design direction</span>
-              <span class="v">Trading-terminal / analytics-dashboard aesthetic with compact layouts.</span>
-            </div>
-            <div class="focus-item">
-              <span class="k">Current workspace</span>
-              <span class="v">Financial Data Lab with NHB Residex and Long-Term Breakout Screener.</span>
-            </div>
+          <p class="section-label" id="focus-heading">Focus</p>
+          <div class="home-focus">
+            <span class="focus-chip">Financial markets</span>
+            <span class="focus-chip">Stock screeners</span>
+            <span class="focus-chip">Housing / index comparison</span>
+            <span class="focus-chip">Data-driven analytics</span>
           </div>
         </section>
       </div>

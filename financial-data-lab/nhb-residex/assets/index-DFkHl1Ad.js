@@ -12,7 +12,7 @@ Error generating stack: `+b.message+`
     color: var(--fdl-color-text, #17324d);
     display: block;
     font-family: var(--fdl-font-family, "Segoe UI", Arial, sans-serif);
-    min-height: 100vh;
+    min-height: 100dvh;
   }
 
   * {
@@ -24,7 +24,16 @@ Error generating stack: `+b.message+`
     display: grid;
     grid-template-columns: var(--shell-sidebar-width) minmax(0, 1fr);
     grid-template-rows: auto minmax(0, 1fr);
-    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  @media (min-width: 761px) {
+    :host,
+    .layout {
+      height: 100dvh;
+      min-height: 100dvh;
+      overflow: hidden;
+    }
   }
 
   .topbar {

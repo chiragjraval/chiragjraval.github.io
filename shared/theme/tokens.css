@@ -261,3 +261,19 @@ a:hover { color: var(--fdl-color-brand-strong); }
   .focus-grid { grid-template-columns: 1fr; }
   .focus-item + .focus-item { border-left: 0; border-top: 1px solid #e6edf3; padding-left: 0; padding-top: 0.55rem; }
 }
+
+/* Home composition (phase 7 parity) */
+.home-profile { display:flex; justify-content:space-between; gap:1rem; align-items:flex-start; padding: 0 0 0.65rem; border-bottom: 1px solid var(--fdl-color-border); }
+.home-profile-main { min-width:0; }
+.home-name { margin:0; font-size:1.5rem; font-weight:700; line-height:1.2; color:var(--fdl-color-text); }
+.home-profile-links { display:flex; gap:0.5rem 0.9rem; flex-wrap:wrap; align-items:flex-start; padding-top:0.2rem; }
+.home-link { font-size:0.8rem; font-weight:600; color:var(--fdl-color-brand-strong); text-decoration:none; white-space:nowrap; }
+.home-link:hover { text-decoration:underline; }
+.section-head { display:flex; justify-content:space-between; gap:0.75rem; align-items:baseline; margin-bottom:0.35rem; }
+.section-meta { font-size:0.72rem; color:var(--fdl-color-muted); }
+.home-focus { display:flex; flex-wrap:wrap; gap:0.4rem; padding-top:0.1rem; }
+.focus-chip { display:inline-flex; align-items:center; padding:0.2rem 0.55rem; border:1px solid #d5e2ee; border-radius:999px; background:#f8fbfe; font-size:0.72rem; color:var(--fdl-color-text); }
+
+@media (max-width: 760px) {
+  .home-profile { flex-direction:column; }
+}
