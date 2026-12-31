@@ -100,6 +100,7 @@ function TopbarMeta({ summary, dataSource }) {
 export default function App() {
   const [activeTab, setActiveTab] = useState('this-week');
   const [railCollapsed, setRailCollapsed] = useState(false);
+  const [filtersCollapsed, setFiltersCollapsed] = useState(false);
   const [activeDataSourceId, setActiveDataSourceId] = useState(() => (
     ltbShowSourceToggle ? readDataSource() : LTB_DEFAULT_DATA_SOURCE
   ));
@@ -254,16 +255,29 @@ export default function App() {
 
           {state.status === 'ready' && (
             <div className="ltb-rail-section ltb-rail-filters">
-              <p className="ltb-rail-title">Filters</p>
-              <SharedFilterPanel
-                filters={sharedFilters}
-                onChange={handleSharedFiltersChange}
-                maxWeeks={maxWeeks}
-                dataSource={activeDataSource}
-                dataSources={DATA_SOURCES}
-                showDataSourceToggle={ltbShowSourceToggle}
-                onDataSourceChange={handleDataSourceChange}
-              />
+              <div className="ltb-rail-title-row">
+                <p className="ltb-rail-title">Filters</p>
+                <button
+                  type="button"
+                  className="ltb-filter-toggle"
+                  onClick={() => setFiltersCollapsed((v) => !v)}
+                  aria-expanded={!filtersCollapsed}
+                  aria-controls="ltb-filters-body"
+                >
+                  {filtersCollapsed ? 'Show' : 'Hide'}
+                </button>
+              </div>
+              <div id="ltb-filters-body" className={filtersCollapsed ? 'is-collapsed' : ''}>
+                <SharedFilterPanel
+                  filters={sharedFilters}
+                  onChange={handleSharedFiltersChange}
+                  maxWeeks={maxWeeks}
+                  dataSource={activeDataSource}
+                  dataSources={DATA_SOURCES}
+                  showDataSourceToggle={ltbShowSourceToggle}
+                  onDataSourceChange={handleDataSourceChange}
+                />
+              </div>
             </div>
           )}
 

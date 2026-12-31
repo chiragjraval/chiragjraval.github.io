@@ -122,37 +122,29 @@ export default function ThisWeekTab({
               </button>
             );
           })}
-        </div>
-
-        <div className="ltb-week-select ltb-week-select-compact">
-          <label className="sr-only" htmlFor={`${idPrefix}-earlier-weeks`}>Earlier weeks</label>
-          <select
-            id={`${idPrefix}-earlier-weeks`}
-            className="fdl-input"
-            value={earlierSelectValue}
-            disabled={earlierWeeks.length === 0}
-            onChange={(event) => {
-              if (event.target.value) {
-                setSelectedWeek(event.target.value);
-              }
-            }}
-          >
-            <option value="">{earlierWeeks.length > 0 ? 'Earlier weeks' : 'No earlier weeks'}</option>
-            {earlierWeeks.map((week) => (
-              <option key={week} value={week}>
-                {formatDate(week)} ({formatInteger((groupedByWeek[week] || []).length)})
-              </option>
-            ))}
-          </select>
+          <div className="ltb-week-select ltb-week-select-compact">
+            <label className="sr-only" htmlFor={`${idPrefix}-earlier-weeks`}>Earlier weeks</label>
+            <select
+              id={`${idPrefix}-earlier-weeks`}
+              className="fdl-input"
+              value={earlierSelectValue}
+              disabled={earlierWeeks.length === 0}
+              onChange={(event) => {
+                if (event.target.value) {
+                  setSelectedWeek(event.target.value);
+                }
+              }}
+            >
+              <option value="">{earlierWeeks.length > 0 ? 'Earlier weeks' : 'No earlier weeks'}</option>
+              {earlierWeeks.map((week) => (
+                <option key={week} value={week}>
+                  {formatDate(week)} ({formatInteger((groupedByWeek[week] || []).length)})
+                </option>
+              ))}
+            </select>
+          </div>
         </div>
       </div>
-
-      <p className="ltb-result-line">
-        Showing <strong>{formatInteger(rows.length)}</strong>{' '}
-        {rows.length === 1 ? 'stock' : 'stocks'} of{' '}
-        <strong>{formatInteger(stocksWithBreakoutsInWeek)}</strong> with breakouts in the week of{' '}
-        <strong>{formatDate(activeWeek)}</strong>. {formatInteger(totalStocks)} stocks analyzed.
-      </p>
 
       {rows.length === 0 ? (
         <div className="ltb-empty-detail ltb-empty-detail-block">{emptyMessage}</div>
@@ -176,6 +168,12 @@ export default function ThisWeekTab({
                   <div className="ltb-watchlist-row-top">
                     <div className="ltb-watchlist-left">
                       <span className="ltb-watchlist-name">{stock.companyName || stock.companyCode}</span>
+                      {stock.description && (
+                        <span className="ltb-info-tooltip-wrap">
+                          <button type="button" className="ltb-info-icon ltb-watchlist-info" aria-label={`About ${stock.companyName || stock.companyCode}`}>i</button>
+                          <span className="ltb-info-tooltip" role="tooltip">{stock.description}</span>
+                        </span>
+                      )}
                       <span className="ltb-watchlist-meta-item">{formatMarketCap(stock.marketCap)}</span>
                       <span className="ltb-watchlist-meta-item">{formatWeeks(primaryEvent?.weeksToBreak)}</span>
                     </div>

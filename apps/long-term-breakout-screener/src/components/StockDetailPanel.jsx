@@ -324,58 +324,6 @@ export default function StockDetailPanel({
 
   return (
     <div className="ltb-detail-panel">
-      <div className="ltb-detail-head">
-        <div className="ltb-detail-heading">
-          <p className="ltb-detail-title">
-            {screenerLink ? (
-              <a
-                className="ltb-company-link ltb-company-name-link"
-                href={screenerLink}
-                target="_blank"
-                rel="noreferrer noopener"
-              >
-                {companyName}
-              </a>
-            ) : (
-              <span>{companyName}</span>
-            )}
-            {companyCode && <span className="ltb-muted"> · {companyCode}</span>}
-            {entity.description && (
-              <span className="ltb-info-tooltip-wrap">
-                <button
-                  type="button"
-                  className="ltb-info-icon"
-                  aria-label={`About ${companyName}`}
-                >
-                  i
-                </button>
-                <span className="ltb-info-tooltip" role="tooltip">{entity.description}</span>
-              </span>
-            )}
-          </p>
-        </div>
-        <div className="ltb-detail-stats">
-          <span className="ltb-chip">
-            <span className="ltb-chip-label">As of</span>
-            {formatDate(detail?.asOfWeek)}
-          </span>
-          <span className="ltb-chip">
-            <span className="ltb-chip-label">Latest price</span>
-            {formatPrice(summaryStock?.latestPrice ?? latestRow?.price)}
-          </span>
-          <span className="ltb-chip">
-            <span className="ltb-chip-label">Momentum</span>
-            {formatScore(summaryStock?.latestMomentumScore ?? latestRow?.momentumScore)}
-          </span>
-          <span className="ltb-chip">
-            <span className="ltb-chip-label">Fundamentals</span>
-            {formatScore(summaryStock?.latestFundamentalsScore ?? latestQuarter?.fundamentalsScore)}
-          </span>
-        </div>
-      </div>
-
-
-
       <div className="ltb-charts-card">
         <StockChartControls
           chartId={chartId}

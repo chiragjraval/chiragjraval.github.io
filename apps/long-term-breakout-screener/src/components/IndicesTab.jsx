@@ -27,9 +27,9 @@ export default function IndicesTab({
 
   return (
     <section className="ltb-tab-panel" aria-label="Indices">
-      <p className="ltb-result-line">
-        <strong>{formatInteger(indices.length)}</strong> indices tracked. Indices do not contribute to This Week counts or breakout analysis.
-      </p>
+      <div className="ltb-toolbar">
+        <span className="ltb-result-count">{formatInteger(indices.length)} indices tracked</span>
+      </div>
 
       {indices.length === 0 ? (
         <div className="ltb-empty-detail ltb-empty-detail-block">{"No indices are available in this dataset."}</div>

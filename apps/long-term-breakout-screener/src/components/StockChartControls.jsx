@@ -1,4 +1,4 @@
-import React, { useId, useMemo } from 'react';
+﻿import React, { useId, useMemo } from 'react';
 import { COLORS } from '@common-screener';
 import { LTB_CHART_STYLE_OPTIONS } from '../utils/chartPreferences.js';
 
@@ -171,8 +171,7 @@ export default function StockChartControls({
   return (
     <div className="ltb-chart-controls ltb-chart-controls-row" role="group" aria-label="Stock chart controls">
       <div className="ltb-chart-control-group">
-        <span className="ltb-chart-control-label">Duration</span>
-        <div className="ltb-segmented-control ltb-icon-segments" role="group" aria-label="Duration">
+<div className="ltb-segmented-control ltb-icon-segments" role="group" aria-label="Duration">
           {DURATION_OPTIONS.map((option) => {
             const active = duration === option.id;
             const disabled = option.id === 'daily' && !hasDailyData;
@@ -196,8 +195,7 @@ export default function StockChartControls({
       </div>
 
       <div className="ltb-chart-control-group">
-        <span className="ltb-chart-control-label">Scale</span>
-        <div className="ltb-segmented-control" role="group" aria-label="Price scale">
+<div className="ltb-segmented-control" role="group" aria-label="Price scale">
           <button
             type="button"
             className={`ltb-segment-button${priceScaleMode !== 'linear' ? ' is-active' : ''}`}
@@ -218,8 +216,7 @@ export default function StockChartControls({
       </div>
 
       <div className="ltb-chart-control-group">
-        <span className="ltb-chart-control-label">Style</span>
-        <div className="ltb-segmented-control ltb-icon-segments" role="group" aria-label="Chart style">
+<div className="ltb-segmented-control ltb-icon-segments" role="group" aria-label="Chart style">
           {LTB_CHART_STYLE_OPTIONS.map((option) => {
             const active = chartStyle === option.id;
             const disabled = option.id !== 'closeLine' && !supportsOhlc;
@@ -243,8 +240,7 @@ export default function StockChartControls({
       </div>
 
       <div className="ltb-chart-control-group ltb-chart-control-group-indicators">
-        <span className="ltb-chart-control-label">Indicators</span>
-        <div className="ltb-indicator-controls" role="group" aria-label="Indicators">
+<div className="ltb-indicator-controls" role="group" aria-label="Indicators">
           <label
             className={`ltb-indicator-toggle${availability.supertrend === false ? ' is-unavailable' : ''}${visibility.supertrend ? ' is-checked' : ''}`}
             title={availability.supertrend === false ? 'Supertrend is unavailable for this chart.' : 'Supertrend'}
@@ -277,8 +273,7 @@ export default function StockChartControls({
       </div>
 
       <div className="ltb-chart-control-group ltb-chart-control-group-range">
-        <span className="ltb-chart-control-label">Range</span>
-        <div className="ltb-range-control">
+<div className="ltb-range-control">
           <div className="ltb-segmented-control" role="group" aria-label="Date range">
             {RANGE_PRESETS.map((preset) => {
               const active = activePreset === preset.id;
@@ -341,3 +336,5 @@ export default function StockChartControls({
     </div>
   );
 }
+
+

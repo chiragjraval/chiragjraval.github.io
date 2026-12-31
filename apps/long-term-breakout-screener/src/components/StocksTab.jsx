@@ -37,21 +37,17 @@ export default function StocksTab({
     <section className="ltb-tab-panel" aria-label="Stocks">
       <div className="ltb-toolbar">
         <div className="fdl-field ltb-search-field">
-          <label htmlFor={`${idPrefix}-search`}>Search stock</label>
+          <label className="sr-only" htmlFor={`${idPrefix}-search`}>Search stock</label>
           <input
             id={`${idPrefix}-search`}
             type="search"
             className="fdl-input"
             value={search}
-            placeholder="Company name or code"
+            placeholder="Search company name or code"
             onChange={(event) => setSearch(event.target.value)}
           />
         </div>
-        <p className="ltb-result-line">
-          Showing <strong>{formatInteger(rows.length)}</strong> of{' '}
-          <strong>{formatInteger(stocks.length)}</strong>{' '}
-          {stocks.length === 1 ? 'stock' : 'stocks'}.
-        </p>
+        <span className="ltb-result-count">{formatInteger(rows.length)} stocks</span>
       </div>
 
       {rows.length === 0 ? (
