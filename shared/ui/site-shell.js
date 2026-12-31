@@ -157,7 +157,15 @@ const shellStyles = `
     grid-column: 2;
     grid-row: 2;
     min-width: 0;
+    min-height: 0;
     padding: 0.75rem 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .content ::slotted(*) {
+    flex: 1 1 auto;
+    min-height: 0;
   }
 
   .backdrop {
@@ -234,6 +242,7 @@ const shellStyles = `
 
     .content {
       padding: 0.75rem;
+      min-height: 0;
     }
   }
 
