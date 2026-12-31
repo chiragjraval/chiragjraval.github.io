@@ -2577,3 +2577,7 @@
 .ltb-detail-tab-panel { padding: 0.35rem 0.5rem; flex: 1 1 auto; min-height: 0; overflow: auto; display: flex; flex-direction: column; }
 .ltb-detail-tab-panel .ltb-charts-card { flex: 1 1 auto; min-height: 0; overflow: auto; }
 .ltb-stock-chart-main { min-width: 0; }
+.ltb-top-strip-warning, .ltb-mapping-warning, .ltb-active-filters { flex: 0 0 auto; }
+@media (min-width: 761px) {
+  .ltb-page-workspace { height: 100%; min-height: 0; overflow: hidden; }
+}
