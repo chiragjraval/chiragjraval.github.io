@@ -1,9 +1,9 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Financial Data Lab — focused financial analytics tools." />
+    <meta name="description" content="Financial Data Lab - focused financial analytics tools." />
     <title>Financial Data Lab | Chirag Raval</title>
     <link rel="stylesheet" href="../shared/theme/tokens.css" />
     <script type="module" src="../shared/ui/site-shell.js"></script>
@@ -11,24 +11,45 @@
   <body>
     <fdl-site-shell active-path="/financial-data-lab/" page-title="Financial Data Lab">
       <div class="site-page">
-        <header class="page-heading">
-          <p class="page-eyebrow">Projects</p>
-          <h1>Financial Data Lab</h1>
-          <p class="page-intro">Focused tools for exploring financial data and market signals.</p>
+        <header class="page-header">
+          <div>
+            <p class="page-eyebrow">Workspace</p>
+            <h1 class="page-title">Financial Data Lab</h1>
+            <p class="page-subtitle">Focused tools for exploring financial data and market signals.</p>
+          </div>
+          <div class="page-meta">2 tools</div>
         </header>
-        <section class="page-section" aria-labelledby="tools-heading">
-          <h2 id="tools-heading">Tools</h2>
-          <div class="page-card-grid">
-            <a class="page-card" href="/financial-data-lab/nhb-residex/">
-              <span class="card-eyebrow">Housing and markets</span>
-              <span class="card-title">NHB Residex Comparison</span>
-              <span class="card-description">Compare city housing prices with selected NIFTY indices.</span>
-            </a>
-            <a class="page-card" href="/financial-data-lab/long-term-breakout-screener/">
-              <span class="card-eyebrow">Stock screeners</span>
-              <span class="card-title">Long-Term Breakout Screener</span>
-              <span class="card-description">Weekly peak-breakout candidates with momentum and fundamental durability context.</span>
-            </a>
+
+        <section class="section-row" aria-labelledby="tools-heading">
+          <p class="section-label" id="tools-heading">Tool registry</p>
+          <div class="registry-table-wrap">
+            <table class="registry-table" aria-label="Financial Data Lab tools">
+              <thead>
+                <tr>
+                  <th>Tool</th>
+                  <th>Category</th>
+                  <th>Description</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a class="tool-name" href="/financial-data-lab/nhb-residex/">NHB Residex Comparison</a></td>
+                  <td class="muted">Housing / Markets</td>
+                  <td class="muted">Compare city housing prices with selected NIFTY indices.</td>
+                  <td><span class="status-pill">Active</span></td>
+                  <td><a class="tool-name" href="/financial-data-lab/nhb-residex/">Open →</a></td>
+                </tr>
+                <tr>
+                  <td><a class="tool-name" href="/financial-data-lab/long-term-breakout-screener/">Long-Term Breakout Screener</a></td>
+                  <td class="muted">Stock screeners</td>
+                  <td class="muted">Weekly peak-breakout candidates with momentum and fundamental durability context.</td>
+                  <td><span class="status-pill">Active</span></td>
+                  <td><a class="tool-name" href="/financial-data-lab/long-term-breakout-screener/">Open →</a></td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </section>
       </div>
