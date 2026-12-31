@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -11,24 +11,65 @@
   <body>
     <fdl-site-shell active-path="/" page-title="Home">
       <div class="site-page">
-        <header class="page-heading">
-          <p class="page-eyebrow">Personal site</p>
-          <h1>Chirag Raval</h1>
-          <p class="page-intro">A home for my work and projects. Explore the Financial Data Lab for focused financial analytics.</p>
+        <header class="page-header">
+          <div>
+            <p class="page-eyebrow">Personal profile / portfolio</p>
+            <h1 class="page-title">Chirag Raval</h1>
+            <p class="page-subtitle">A compact workspace for my profile and financial-data tools.</p>
+          </div>
+          <div class="page-meta">chiragjraval.github.io</div>
         </header>
-        <section class="page-section" aria-labelledby="featured-heading">
-          <h2 id="featured-heading">Explore</h2>
-          <div class="page-card-grid">
-            <a class="page-card" href="/financial-data-lab/">
-              <span class="card-eyebrow">Financial Data Lab</span>
-              <span class="card-title">Financial data, made useful</span>
-              <span class="card-description">Explore focused tools for financial data analysis.</span>
-            </a>
-            <a class="page-card page-card-secondary" href="https://www.linkedin.com/in/chiragjraval/" target="_blank" rel="noreferrer">
-              <span class="card-eyebrow">Connect</span>
-              <span class="card-title">LinkedIn profile</span>
-              <span class="card-description">More about my professional background.</span>
-            </a>
+
+        <section class="profile-strip" aria-label="Profile">
+          <div class="profile-block">
+            <p class="profile-name">Chirag Raval</p>
+            <p class="profile-role">Building practical tools, financial analytics, and data workflows.</p>
+            <div class="profile-links">
+              <a href="/financial-data-lab/">Financial Data Lab</a>
+              <a href="https://www.linkedin.com/in/chiragjraval/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="https://github.com/chiragjraval" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </div>
+          <div class="profile-block">
+            <dl class="profile-kv">
+              <dt>Focus</dt><dd>Financial tools & analytics</dd>
+              <dt>Workspace</dt><dd>Financial Data Lab</dd>
+              <dt>Style</dt><dd>Compact, data-first interfaces</dd>
+            </dl>
+          </div>
+        </section>
+
+        <section class="section-row" aria-labelledby="workspaces-heading">
+          <p class="section-label" id="workspaces-heading">Workspaces</p>
+          <ul class="registry-list">
+            <li class="registry-item">
+              <a class="registry-link" href="/financial-data-lab/">
+                <div>
+                  <div class="registry-name">Financial Data Lab</div>
+                  <div class="registry-meta">Workspace / tools</div>
+                </div>
+                <div class="registry-desc">Focused tools for exploring financial data and market signals.</div>
+                <div class="registry-action">Open →</div>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="section-row" aria-labelledby="focus-heading">
+          <p class="section-label" id="focus-heading">Current focus</p>
+          <div class="focus-grid">
+            <div class="focus-item">
+              <span class="k">Primary area</span>
+              <span class="v">Financial concepts, market data, and decision-support tools.</span>
+            </div>
+            <div class="focus-item">
+              <span class="k">Design direction</span>
+              <span class="v">Trading-terminal / analytics-dashboard aesthetic with compact layouts.</span>
+            </div>
+            <div class="focus-item">
+              <span class="k">Current workspace</span>
+              <span class="v">Financial Data Lab with NHB Residex and Long-Term Breakout Screener.</span>
+            </div>
           </div>
         </section>
       </div>
