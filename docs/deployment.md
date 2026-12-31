@@ -27,11 +27,10 @@ Push-triggered deployment requires `PAGES_DEPLOYMENT_ENABLED=true`; a manual
 dispatch deploys without that gate.
 
 - The workflow publishes the home page, Financial Data Lab landing page
-  (including the Long-Term Breakout Screener card), NHB Residex app, shared
-  assets, and legacy redirect pages. It does not rebuild the LTB app or
-  overwrite existing `gh-pages` app/data directories. In particular,
-  `include-nhb-site` replaces only the static site and NHB app paths (plus
-  transition redirect pages) and does not remove
+  (including the Long-Term Breakout Screener card), NHB Residex app, and shared
+  assets. It does not rebuild the LTB app or overwrite existing `gh-pages`
+  app/data directories. In particular, `include-nhb-site` replaces only the
+  static site and NHB app paths and does not remove
   `/financial-data-lab/long-term-breakout-screener/`.
 - [`deploy.yml`](../.github/workflows/deploy.yml) downloads the requested
   artifacts and overlays only the selected `gh-pages` paths. It preserves
@@ -186,8 +185,6 @@ checks are complete and the repository owner approves the cutover.
 
 If GitHub settings or a workflow run cannot be verified locally, verify them
 in GitHub before enabling the variable. Do not run a local production scrape as
-a substitute. Legacy `/stock-screeners/` and
-`/daily_custom_stock_screener/stock-screeners/` URLs redirect to the new LTB
-route; direct links to former stock-screener data paths are not duplicated.
+a substitute.
 
 

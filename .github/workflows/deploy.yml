@@ -127,9 +127,6 @@ jobs:
             cp incoming/nhb-site/financial-data-lab/index.html gh-pages/financial-data-lab/index.html
             rm -rf gh-pages/financial-data-lab/nhb-residex
             cp -a incoming/nhb-site/financial-data-lab/nhb-residex gh-pages/financial-data-lab/
-            rm -rf gh-pages/daily_custom_stock_screener gh-pages/stock-screeners
-            cp -a incoming/nhb-site/daily_custom_stock_screener gh-pages/
-            cp -a incoming/nhb-site/stock-screeners gh-pages/
           fi
           if [[ "${{ inputs.include-ltb-site }}" == "true" ]]; then
             rm -rf gh-pages/financial-data-lab/long-term-breakout-screener
