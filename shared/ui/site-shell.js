@@ -2,8 +2,8 @@
 
 const shellStyles = `
   :host {
-    --shell-sidebar-width: 15rem;
-    --shell-topbar-height: 3.5rem;
+    --shell-sidebar-width: 14rem;
+    --shell-topbar-height: 3rem;
     color: var(--fdl-color-text, #17324d);
     display: block;
     font-family: var(--fdl-font-family, "Segoe UI", Arial, sans-serif);
@@ -27,10 +27,10 @@ const shellStyles = `
     background: var(--fdl-color-surface, #fff);
     border-bottom: 1px solid var(--fdl-color-border, #d7e2ec);
     display: flex;
-    gap: 0.75rem;
+    gap: 0.6rem;
     grid-column: 1 / -1;
     min-height: var(--shell-topbar-height);
-    padding: 0.5rem 0.85rem;
+    padding: 0.35rem 0.75rem;
     position: sticky;
     top: 0;
     z-index: 12;
@@ -40,15 +40,15 @@ const shellStyles = `
     align-items: center;
     background: transparent;
     border: 1px solid var(--fdl-color-border, #d7e2ec);
-    border-radius: 0.4rem;
+    border-radius: 0.35rem;
     color: var(--fdl-color-text, #17324d);
     cursor: pointer;
     display: inline-flex;
+    justify-content: center;
     font: inherit;
-    font-size: 0.85rem;
-    gap: 0.5rem;
-    min-height: 2.5rem;
-    padding: 0.35rem 0.65rem;
+    min-height: 2rem;
+    min-width: 2rem;
+    padding: 0.35rem;
   }
 
   .menu-button:hover {
@@ -70,7 +70,7 @@ const shellStyles = `
 
   .topbar-brand {
     color: var(--fdl-color-text, #17324d);
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     font-weight: 700;
     min-width: 0;
     overflow: hidden;
@@ -103,7 +103,7 @@ const shellStyles = `
     grid-row: 2;
     height: calc(100vh - var(--shell-topbar-height));
     overflow-y: auto;
-    padding: 1rem 0.75rem;
+    padding: 0.75rem 0.6rem;
     position: sticky;
     top: var(--shell-topbar-height);
   }
@@ -124,12 +124,12 @@ const shellStyles = `
   }
 
   .nav-link {
-    border-radius: 0.4rem;
+    border-radius: 0.35rem;
     color: var(--fdl-color-text, #17324d);
     display: block;
-    font-size: 0.875rem;
+    font-size: 0.84rem;
     line-height: 1.35;
-    padding: 0.55rem 0.6rem;
+    padding: 0.45rem 0.55rem;
     text-decoration: none;
   }
 
@@ -157,7 +157,7 @@ const shellStyles = `
     grid-column: 2;
     grid-row: 2;
     min-width: 0;
-    padding: 1.25rem 1.5rem;
+    padding: 0.75rem 1rem;
   }
 
   .backdrop {
@@ -233,7 +233,7 @@ const shellStyles = `
     }
 
     .content {
-      padding: 1rem 0.85rem;
+      padding: 0.75rem;
     }
   }
 
@@ -304,6 +304,8 @@ class FdlSiteShell extends HTMLElement {
     menuButton.type = "button";
     menuButton.setAttribute("aria-expanded", "false");
     menuButton.setAttribute("aria-controls", "site-navigation");
+    menuButton.setAttribute("aria-label", "Toggle navigation");
+    menuButton.title = "Toggle navigation";
 
     const menuIcon = document.createElement("span");
     menuIcon.className = "menu-icon";
@@ -312,9 +314,7 @@ class FdlSiteShell extends HTMLElement {
       menuIcon.append(document.createElement("span"));
     }
 
-    const menuText = document.createElement("span");
-    menuText.textContent = "Menu";
-    menuButton.append(menuIcon, menuText);
+    menuButton.append(menuIcon);
 
     const topbarBrand = document.createElement("a");
     topbarBrand.className = "topbar-brand";
@@ -415,7 +415,7 @@ class FdlSiteShell extends HTMLElement {
 
   getTopbarTitle() {
     const pageTitle = (this.getAttribute("page-title") || "").trim();
-    return pageTitle ? `${siteConfig.name} - ${pageTitle}` : siteConfig.name;
+    return pageTitle || siteConfig.name;
   }
 
   isMobileView() {
@@ -430,6 +430,11 @@ class FdlSiteShell extends HTMLElement {
       ? Boolean(this.sidebar?.classList.contains("is-open"))
       : !this.sidebarCollapsed;
     this.menuButton?.setAttribute("aria-expanded", String(Boolean(expanded)));
+    const label = this.isMobileView()
+      ? (expanded ? "Close navigation menu" : "Open navigation menu")
+      : (expanded ? "Collapse sidebar" : "Expand sidebar");
+    this.menuButton?.setAttribute("aria-label", label);
+    this.menuButton?.setAttribute("title", label);
   }
 
   handleViewportChange() {
