@@ -299,18 +299,7 @@ export default function App() {
             )}
 
             {series?.aligned.length > 0 && availableSeries.length > 0 && (
-              <>
-                <p className="nhb-muted nhb-chart-summary">
-                  <strong>{selectedCity.cityName}</strong>, {selectedCity.stateName} &middot; <strong>{selectedBenchmark.name}</strong> &middot; From {series.aligned[0].quarterEnd}
-                </p>
-                <div className="nhb-chart-toolbar">
-                  <p className="nhb-chart-instructions"><strong>Point / range</strong> Click a quarter for point returns, or drag across a chart for a range.</p>
-                  <div className="nhb-chart-actions">
-                    <button type="button" className="nhb-action-button nhb-action-button-secondary" onClick={clearSelection} disabled={!hasSelection}>Clear</button>
-                  </div>
-                </div>
-                <ReturnAnalysisPanel analysis={returnAnalysis} onClear={clearSelection} />
-              </>
+              <ReturnAnalysisPanel analysis={returnAnalysis} onClear={clearSelection} />
             )}
           </div>
 
@@ -319,7 +308,6 @@ export default function App() {
               <section className="nhb-chart-card nhb-comparison-card" aria-labelledby="comparison-chart-heading">
                 <div className="nhb-comparison-heading">
                   <h2 id="comparison-chart-heading">Housing versus index</h2>
-                  <p className="nhb-muted">Hover/tap for details. Drag to select a range.</p>
                 </div>
                 <MultiPaneChart
                   data={series.aligned}
