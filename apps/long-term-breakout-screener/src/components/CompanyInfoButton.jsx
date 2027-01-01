@@ -46,14 +46,19 @@ export default function CompanyInfoButton({ stock, dataClient }) {
   }, [open]);
 
   useEffect(() => {
-    if (!open || !detailFile || detail || status === 'loading' || !dataClient?.loadDetail) return undefined;
-    let active = true;
+    setDetail(null);
+    setStatus('idle');
+  }, [detailFile, dataClient]);
+
+  useEffect(() => {
+    if (!open || !detailFile || !dataClient?.loadDetail) return undefined;
     const cached = dataClient.peekDetail?.(detailFile);
     if (cached) {
       setDetail(cached);
       setStatus('loaded');
       return undefined;
     }
+    let active = true;
     setStatus('loading');
     const controller = new AbortController();
     dataClient.loadDetail(detailFile, { signal: controller.signal })
@@ -70,7 +75,7 @@ export default function CompanyInfoButton({ stock, dataClient }) {
       active = false;
       controller.abort();
     };
-  }, [open, detailFile, detail, status, dataClient]);
+  }, [open, detailFile, dataClient]);
 
   const openPopover = (event) => {
     event.preventDefault();
