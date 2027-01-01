@@ -763,3 +763,39 @@ def test_overrides_apply_strictly_before_ex_date_and_compound() -> None:
 
 
 
+
+def test_no_entry_when_breakout_signal_is_on_last_bar() -> None:
+    closes = [90.0] * 26
+    highs = [95.0] * 26
+    closes[5] = 100.0
+    highs[5] = 100.0
+    closes[25] = 120.0  # breakout signal on final bar
+    highs[25] = 121.0
+    series = IndicatorSeries(tuple(_make_series(26, closes=closes, highs=highs, supertrends=[80.0] * 26)))
+    analysis = analyze_breakouts(series, date(2025, 7, 4), "stock:1")
+    assert [p for p in analysis.peaks if p.status == "BROKEN"]
+    assert analysis.breakouts == ()
+
+
+def test_exit_signal_on_last_bar_keeps_trade_open_pending_execution() -> None:
+    closes = [90.0] * 26
+    highs = [95.0] * 26
+    opens = [90.0] * 26
+    closes[5] = 100.0
+    highs[5] = 100.0
+    closes[12] = 103.0
+    highs[12] = 104.0
+    opens[13] = 104.0  # entry executes next-week open
+    # Exit signal on final bar: close below supertrend, but no next bar for open execution.
+    closes[25] = 80.0
+    supers = [80.0] * 26
+    supers[25] = 100.0
+    series = IndicatorSeries(tuple(_make_series(26, closes=closes, opens=opens, highs=highs, supertrends=supers)))
+    analysis = analyze_breakouts(series, date(2025, 7, 4), "stock:1")
+    assert len(analysis.breakouts) == 1
+    event = analysis.breakouts[0]
+    assert event.entry_date == series.row(13).date
+    assert event.entry_price == pytest.approx(104.0)
+    assert event.status == "OPEN"
+    assert event.exit_date == date(2025, 7, 4)
+    assert event.exit_price == pytest.approx(80.0)  # mark-to-market fallback; execution pending

@@ -309,8 +309,8 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert xyz_daily["daily"]["rows"][-1][10] in {"UP", "DOWN"}
 
     abc_detail = _read_json(output_dir / "details/stocks/100.json")
-    assert len(abc_detail["breakouts"]) == 1
-    assert abc_detail["breakouts"][0]["fundamentalsQuarter"] == "2026-09-30"
+    # Next-week-open execution: last-bar breakout cannot execute entry (no next candle).
+    assert abc_detail["breakouts"] == []
     assert abc_detail["selectedSymbol"] == "ABC.NS"
     abc_daily = _read_json(output_dir / "daily/stocks/100.json")
     assert abc_daily["entity"] == abc_detail["entity"]
@@ -326,26 +326,25 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert breakouts["adjustmentMode"] == "yfinance_auto_adjust_false"
     assert breakouts["generatedBy"] == "ltb-yfinance"
     flat = breakouts["breakouts"]
-    assert len(flat) == 3
-    assert flat[0]["eventId"] == "stock:2726:2025-09-19:2026-12-11"
-    assert flat[0]["weeksToBreak"] == 64
+    # Next-week-open execution drops last-bar non-executable breakouts.
+    assert len(flat) == 1
+    assert flat[0]["eventId"] == "stock:2726:2024-06-21:2025-08-15"
+    assert flat[0]["screenerCompanyId"] == "2726"
+    assert flat[0]["breakoutYear"] == 2025
+    assert flat[0]["entryDate"] == "2025-08-22"
+    assert flat[0]["entryPrice"] == pytest.approx(109.56)
+    assert flat[0]["status"] == "CLOSED"
+    assert flat[0]["exitDate"] == "2025-10-17"
+    assert flat[0]["exitPrice"] == pytest.approx(132.44)
+    assert flat[0]["holdWeeks"] == 8
     assert flat[0]["salesDurability"] is not None
     assert flat[0]["netProfitDurability"] is not None
-    assert flat[1]["screenerCompanyId"] == "100"
-    assert flat[1]["weeksToBreak"] == 10
-    assert flat[1]["breakoutYear"] == 2026
-    earlier = next(event for event in flat if event["breakoutYear"] == 2025)
-    assert earlier["weeksToBreak"] >= 50
-    assert earlier["isLongTerm"] is True
-    assert earlier["status"] == "CLOSED"
-    assert earlier["exitDate"] == "2025-10-10"
-    assert earlier["holdWeeks"] == 8
-    assert earlier["exitPrice"] == pytest.approx(132.0)
 
     indices = {index["indexId"]: index for index in summary["indices"]}
     assert set(indices) == {"nifty-50", "nifty-500", "nifty-midcap-150", "nifty-smallcap-250"}
-    assert indices["nifty-50"]["isBreakoutThisWeek"] is True
-    assert indices["nifty-50"]["breakoutCount"] == 2
+    # Last-bar breakouts are not executable without a next-week open.
+    assert indices["nifty-50"]["isBreakoutThisWeek"] is False
+    assert indices["nifty-50"]["breakoutCount"] == 0
     assert indices["nifty-500"]["isBreakoutThisWeek"] is False
     assert indices["nifty-500"]["breakoutCount"] == 0
     assert indices["nifty-50"]["screenerCompanyLink"] == "https://www.screener.in/company/NIFTY/"
@@ -357,7 +356,7 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert nifty50_detail["entity"]["id"] == "index:nifty-50"
     assert nifty50_detail["entity"]["screenerCompanyLink"] == "https://www.screener.in/company/NIFTY/"
     assert len(nifty50_detail["peaks"]) == 2
-    assert len(nifty50_detail["breakouts"]) == 2
+    assert len(nifty50_detail["breakouts"]) == 0
     assert "quarterly" not in nifty50_detail
     assert nifty50_detail["priceSource"] == "screener"
     assert nifty50_detail["generatedBy"] == "ltb-yfinance"
@@ -508,8 +507,9 @@ def test_daily_indicators_do_not_enter_or_exit_weekly_trades() -> None:
     assert len(detail["breakouts"]) == 1
     event = detail["breakouts"][0]
     assert event["breakoutDate"] == fridays[15].isoformat()
+    assert event["entryDate"] == fridays[16].isoformat()
     assert event["entryPrice"] == pytest.approx(130.0)
-    assert event["exitDate"] == fridays[60].isoformat()
+    assert event["exitDate"] == fridays[61].isoformat()
     assert event["exitPrice"] == pytest.approx(90.0)
     assert event["holdWeeks"] == 45
 
@@ -743,8 +743,10 @@ def test_missing_quarterly_fundamentals_is_reported_not_fatal(tmp_path: Path) ->
     assert stocks["100"]["latestFundamentalsScore"] is None
     abc_detail = _read_json(output_dir / "details/stocks/100.json")
     assert abc_detail["quarterly"]["rows"] == []
-    assert abc_detail["breakouts"][0]["fundamentalsScore"] is None
-    assert abc_detail["breakouts"][0]["fundamentalsQuarter"] is None
+    # No executable breakout remains for ABC in this fixture under next-week-open timing.
+    for event in abc_detail["breakouts"]:
+        assert event["fundamentalsScore"] is None
+        assert event["fundamentalsQuarter"] is None
 
 
 def test_benchmark_index_failure_is_mandatory(tmp_path: Path) -> None:
@@ -844,7 +846,8 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
     before_xyz_summary = copy.deepcopy(initial_summary["stocks"][0])
     before_breakouts = _read_json(output_dir / "breakouts.json")["breakouts"]
     before_xyz_events = [copy.deepcopy(event) for event in before_breakouts if event["screenerCompanyId"] == "2726"]
-    assert len(before_xyz_events) == 2
+    # Next-week-open execution: last-bar breakout cannot execute entry.
+    assert len(before_xyz_events) == 1
 
     retry_now = datetime(2026, 12, 18, 16, 0, tzinfo=timezone.utc)
     retry_config = _fixture_config(
@@ -877,7 +880,8 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
     assert set(merged_stocks) == {"2726", "100"}
     assert merged_stocks["2726"] == before_xyz_summary
     assert merged_stocks["100"]["companyCode"] == "ABC"
-    assert merged_stocks["100"]["thisWeekBreakouts"][0]["weeksToBreak"] == 10
+    # Next-week-open execution: last-bar breakout cannot execute entry (no next candle).
+    assert merged_stocks["100"]["thisWeekBreakouts"] == []
 
     # Untouched stock/index details and daily files must remain byte-for-byte unchanged.
     assert (output_dir / "details/stocks/2726.json").read_bytes() == before_xyz_detail
@@ -911,15 +915,13 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
 
     merged_breakouts = _read_json(output_dir / "breakouts.json")
     assert merged_breakouts["generatedAt"] == "2026-12-18T21:30:00"
-    assert len(merged_breakouts["breakouts"]) == 3
+    # Next-week-open execution: only XYZ's executable breakout remains.
+    assert len(merged_breakouts["breakouts"]) == 1
     merged_xyz_events = [
         event for event in merged_breakouts["breakouts"] if event["screenerCompanyId"] == "2726"
     ]
     assert merged_xyz_events == before_xyz_events
-    assert any(
-        event["screenerCompanyId"] == "100" and event["weeksToBreak"] == 10
-        for event in merged_breakouts["breakouts"]
-    )
+    assert not any(event["screenerCompanyId"] == "100" for event in merged_breakouts["breakouts"])
 
     saved = load_mapping(mapping_path)
     assert saved.stocks["100"]["status"] == "verified"
@@ -1628,3 +1630,4 @@ def test_collection_fetches_screener_prices_only_for_suspicious_history(
     assert stock.applied_split_adjustments[0]["splitRatio"] == pytest.approx(18.0)
     assert next(bar for bar in stock.daily_bars if bar.date == date(2025, 8, 1)).close == pytest.approx(67.14)
     assert any("market cap" in warning.lower() for warning in stock.data_quality_warnings)
+
