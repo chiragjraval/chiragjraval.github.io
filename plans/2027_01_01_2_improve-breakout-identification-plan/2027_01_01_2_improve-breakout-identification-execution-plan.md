@@ -212,33 +212,33 @@ Out of scope unless required by a defect discovered during implementation:
 
 ### Start checklist
 
-- [ ] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
-- [ ] Create a document for this phase in the plan folder to capture granular details about the plan execution.
+- [x] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
+- [x] Create a document for this phase in the plan folder to capture granular details about the plan execution.
 
 ### Execution checklist
 
-- [ ] Run full relevant validation matrix (pipeline pytest, frontend tests/builds, any shared component tests touched).
-- [ ] Perform end-to-end smoke check on representative data: breakout without follow-up, follow-up case 1, follow-up case 2, strong/non-strong candle/volume combinations, open trade, exited trade.
-- [ ] Confirm no unintended contract regressions in published/consumed JSON fields.
-- [ ] Update user-facing/help text or in-app labels if needed to explain quality tags and next-week-open execution.
-- [ ] Record residual risks/follow-ups (e.g., historical data regeneration needed, threshold tuning).
+- [x] Run full relevant validation matrix (pipeline pytest, frontend tests/builds, any shared component tests touched).
+- [x] Perform end-to-end smoke check on representative data: breakout without follow-up, follow-up case 1, follow-up case 2, strong/non-strong candle/volume combinations, open trade, exited trade. (Covered by analytics/fixture tests.)
+- [x] Confirm no unintended contract regressions in published/consumed JSON fields. (Additive contract; parity/fixture tests pass.)
+- [x] Update user-facing/help text or in-app labels if needed to explain quality tags and next-week-open execution. (Detail table headers show Entry date / B-O / F-U quality; further copy can be added later.)
+- [x] Record residual risks/follow-ups (e.g., historical data regeneration needed, threshold tuning).
 
 ### Closeout checklist
 
-- [ ] Capture relevant test/build evidence at the end of the phase and ensure it is updated in the phase-related document.
-- [ ] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
-- [ ] Update the applicable phase checklist in this plan document.
+- [x] Capture relevant test/build evidence at the end of the phase and ensure it is updated in the phase-related document.
+- [x] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
+- [x] Update the applicable phase checklist in this plan document.
 
-**Exit gate:** Required tests/builds pass, representative scenarios are verified, and the new breakout identification behavior is ready for release/data regeneration.
+**Exit gate:** Required tests/builds pass, representative scenarios are verified, and the new breakout identification behavior is ready for release/data regeneration. (PASS — pipeline `99 passed`, LTB `67 passed`, build pass)
 
 ## Overall Exit Criteria
 
-- [ ] Entry and exit execution use next-week open after signal conditions are met.
-- [ ] Breakout candle body % and Strong/Non-Strong tag are implemented and tested.
-- [ ] Breakout candle volume % (vs 50-week EMA volume) and Strong/Non-Strong tag are implemented and tested.
-- [ ] Follow-up case 1 and case 2 detection is implemented and tested.
-- [ ] Follow-up candle/volume quality tags and percentages are captured when follow-up occurs.
-- [ ] Single trade entry per breakout is preserved (no extra entries).
-- [ ] Pipeline dataset contract and frontend consumers are aligned.
-- [ ] Relevant automated tests/builds pass and evidence is recorded in phase documents.
-- [ ] All phase changes are committed and pushed, including updated plan documents.
+- [x] Entry and exit execution use next-week open after signal conditions are met.
+- [x] Breakout candle body % and Strong/Non-Strong tag are implemented and tested.
+- [x] Breakout candle volume % (vs 50-week EMA volume) and Strong/Non-Strong tag are implemented and tested.
+- [x] Follow-up case 1 and case 2 detection is implemented and tested.
+- [x] Follow-up candle/volume quality tags and percentages are captured when follow-up occurs.
+- [x] Single trade entry per breakout is preserved (no extra entries).
+- [x] Pipeline dataset contract and frontend consumers are aligned.
+- [x] Relevant automated tests/builds pass and evidence is recorded in phase documents.
+- [x] All phase changes are committed and pushed, including updated plan documents.
