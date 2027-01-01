@@ -45,7 +45,10 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, br
 
     return {
       animation:false,
-      grid:[{left:62,right:18,top:18,height:280},{left:62,right:18,top:340,height:100}],
+      grid:[
+        { left: 62, right: 18, top: '2%', height: '72%' },
+        { left: 62, right: 18, top: '80%', height: '14%' },
+      ],
       axisPointer:{link:[{xAxisIndex:[0,1]}]},
       tooltip:{
         trigger:'axis',
@@ -92,5 +95,5 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, br
 
   const onEvents = useMemo(() => ({}), []);
 
-  return <EChart option={option} style={{width:'100%',height:'470px'}} ariaLabel={`${detail?.entity?.name||'Index'} weekly price and momentum chart`} onEvents={onEvents} chartRef={chartRef} />;
+  return <EChart option={option} style={{width:'100%',height:'100%',minHeight:'420px'}} ariaLabel={`${detail?.entity?.name||'Index'} weekly price and momentum chart`} onEvents={onEvents} chartRef={chartRef} />;
 }

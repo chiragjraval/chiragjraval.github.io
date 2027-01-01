@@ -210,7 +210,7 @@ export default function IndexDetailPanel({
                 </div>
               </div>
             </div>
-            <div className="ltb-synced-charts">
+            <div className="ltb-synced-charts ltb-index-chart-stack">
               <div className="ltb-chart-legend" aria-label="Index chart legend">
                 <LegendLine color={COLORS.price} label={supportsOhlc ? 'OHLC candles' : 'Price'} />
                 <LegendLine color={COLORS.ema50} label="EMA 50W trail" dashed />
@@ -218,12 +218,14 @@ export default function IndexDetailPanel({
                 <LegendMarker color={COLORS.entry} label="Breakout entry" direction="up" />
                 <LegendMarker color={COLORS.exit} label="Exit" direction="down" />
               </div>
-              <IndexPriceMomentumChart
-                detail={detail}
-                weekly={chartData.weekly}
-                breakouts={visibleBreakouts}
-                priceScaleMode={scaleMode}
-              />
+              <div className="ltb-chart-block ltb-index-chart-block">
+                <IndexPriceMomentumChart
+                  detail={detail}
+                  weekly={chartData.weekly}
+                  breakouts={visibleBreakouts}
+                  priceScaleMode={scaleMode}
+                />
+              </div>
             </div>
           </div>
         </div>

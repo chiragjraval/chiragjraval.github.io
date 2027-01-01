@@ -1,15 +1,12 @@
 ﻿import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ErrorState, LoadingState } from '@common-screener';
-import { ltbDataSources, ltbShowSourceToggle } from './config/data.js';
+import { ltbDataSources } from './config/data.js';
 import { createLtbDataClient } from './utils/detailClient.js';
 import {
   LTB_DATA_HELP_ITEMS,
   LTB_DEFAULT_DATA_SOURCE,
   getMappingFailureNotice,
-  normalizeDataSourceId,
-  readDataSource,
-  writeDataSource,
 } from './utils/dataSource.js';
 import {
   getMaxWeeksToBreak,
@@ -200,9 +197,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState('this-week');
   const [railCollapsed, setRailCollapsed] = useState(false);
   const [filtersCollapsed, setFiltersCollapsed] = useState(false);
-  const [activeDataSourceId, setActiveDataSourceId] = useState(() => (
-    ltbShowSourceToggle ? readDataSource() : LTB_DEFAULT_DATA_SOURCE
-  ));
+  const [activeDataSourceId] = useState(LTB_DEFAULT_DATA_SOURCE);
   const [requestKey, setRequestKey] = useState(0);
   const [priceScaleMode, setPriceScaleMode] = useState(() => readPriceScaleMode());
   const [sharedFilters, setSharedFilters] = useState(() => readSharedFilters());
@@ -269,16 +264,6 @@ export default function App() {
   const retry = useCallback(() => {
     setRequestKey((key) => key + 1);
   }, []);
-
-  const handleDataSourceChange = useCallback((sourceId) => {
-    const nextId = normalizeDataSourceId(sourceId);
-    if (!ltbShowSourceToggle || nextId === activeDataSourceId) {
-      return;
-    }
-    dataClient.clearDetailCache();
-    writeDataSource(nextId);
-    setActiveDataSourceId(nextId);
-  }, [activeDataSourceId, dataClient]);
 
   const handlePriceScaleChange = useCallback((mode) => {
     const next = mode === 'linear' ? 'linear' : 'log';
@@ -359,8 +344,7 @@ export default function App() {
                   maxWeeks={maxWeeks}
                   dataSource={activeDataSource}
                   dataSources={DATA_SOURCES}
-                  showDataSourceToggle={ltbShowSourceToggle}
-                  onDataSourceChange={handleDataSourceChange}
+                  showDataSourceToggle={false}
                 />
               </div>
             </div>

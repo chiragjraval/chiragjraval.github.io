@@ -21,17 +21,17 @@ const TYPE_OPTIONS = [
 
 const DURATION_OPTIONS = [
   { value: 'all', label: 'All' },
-  { value: 'long-term', label: 'Long-Term' },
-  { value: 'short-term', label: 'Short-Term' },
+  { value: 'long-term', label: 'LT' },
+  { value: 'short-term', label: 'ST' },
 ];
 
 const SCORE_OPTIONS = [
   { value: 'all', label: 'All' },
-  { value: 'medium', label: 'Medium >=70' },
-  { value: 'high', label: 'High >=90' },
+  { value: 'medium', label: '>=70' },
+  { value: 'high', label: '>=90' },
 ];
 
-function NumberThresholdInput({ id, label, value, min, max, step = 1, onChange, width = '4.5rem' }) {
+function NumberThresholdInput({ id, label, value, min, max, step = 1, onChange, width = '3.25rem' }) {
   return (
     <label className="ltb-inline-threshold" htmlFor={id}>
       <span className="ltb-inline-threshold-prefix">&gt;=</span>
@@ -47,9 +47,15 @@ function NumberThresholdInput({ id, label, value, min, max, step = 1, onChange, 
         onChange={(event) => {
           const raw = event.target.value;
           if (raw === '') return;
+          if (raw.length > 3) return;
           const next = Number(raw);
           if (Number.isFinite(next)) {
             onChange(next);
+          }
+        }}
+        onInput={(event) => {
+          if (event.currentTarget.value.length > 3) {
+            event.currentTarget.value = event.currentTarget.value.slice(0, 3);
           }
         }}
         aria-label={label}
@@ -167,8 +173,8 @@ export default function SharedFilterPanel({
             id={`${idPrefix}-duration`}
             label="Minimum breakout duration in weeks"
             value={filters.minWeeks ?? 1}
-            min={1}
-            max={maxDuration}
+            min={0}
+            max={100}
             onChange={(value) => onChange?.(updateSharedMinWeeks(filters, value))}
           />
         </FilterGroup>

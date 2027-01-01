@@ -851,6 +851,18 @@
   gap: var(--fdl-space-2);
   min-width: 0;
 }
+.ltb-index-chart-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fdl-space-2);
+  min-width: 0;
+  min-height: 0;
+  flex: 1 1 auto;
+}
+.ltb-index-chart-block {
+  flex: 1 1 auto;
+  min-height: 0;
+}
 
 .ltb-chart-legend {
   align-items: center;
