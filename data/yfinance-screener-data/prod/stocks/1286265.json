@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286265",
     "type": "stock",
@@ -9,9 +9,9 @@
     "companyCode": "PARASHLTH",
     "companyName": "Paras Healthcare",
     "screenerCompanyLink": "https://www.screener.in/company/PARASHLTH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 9658.0,
+    "peRatio": 135.0,
+    "description": "Incorporated in1987, Paras Healthcare Limited is a leading clinical specialty-led hospital platform providing tertiary and quaternary healthcare services across North India. [1]"
   },
   "selectedSymbol": "PARASHLTH.BO",
   "selectedExchange": "BSE",
@@ -549,12 +549,65 @@
         null,
         819.4536962640177,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        896.6500244140625,
+        898.5499877929688,
+        865.0499877929688,
+        871.5,
+        9676,
+        null,
+        null,
+        null,
+        819.4536962640177,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        886.0499877929688,
+        893.9000244140625,
+        861.7999877929688,
+        870.6500244140625,
+        22571,
+        null,
+        null,
+        null,
+        819.4536962640177,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        862.75,
+        884.0,
+        858.6500244140625,
+        873.7000122070312,
+        11976,
+        null,
+        null,
+        null,
+        819.4536962640177,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        851.75,
+        893.7999877929688,
+        851.75,
+        887.7000122070312,
+        8075,
+        null,
+        null,
+        null,
+        819.4536962640177,
+        "UP"
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -571,6 +624,7 @@
     "rows": [
       [
         "2026-10-30",
+        "2026-10-28",
         720.0,
         794.75,
         705.75,
@@ -586,6 +640,7 @@
       ],
       [
         "2026-11-08",
+        "2026-11-02",
         728.9000244140625,
         784.5,
         715.5499877929688,
@@ -601,6 +656,7 @@
       ],
       [
         "2026-11-13",
+        "2026-11-09",
         773.9500122070312,
         949.5,
         734.1500244140625,
@@ -616,6 +672,7 @@
       ],
       [
         "2026-11-20",
+        "2026-11-16",
         927.8499755859375,
         927.8499755859375,
         812.0,
@@ -631,6 +688,7 @@
       ],
       [
         "2026-11-27",
+        "2026-11-23",
         834.3499755859375,
         890.1500244140625,
         819.0999755859375,
@@ -646,6 +704,7 @@
       ],
       [
         "2026-12-04",
+        "2026-11-30",
         860.0499877929688,
         921.4000244140625,
         852.0999755859375,
@@ -661,6 +720,7 @@
       ],
       [
         "2026-12-11",
+        "2026-12-07",
         894.75,
         969.7999877929688,
         875.9000244140625,
@@ -676,6 +736,7 @@
       ],
       [
         "2026-12-18",
+        "2026-12-14",
         945.0499877929688,
         972.0,
         906.9000244140625,
@@ -691,6 +752,7 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         928.6500244140625,
         960.0,
         872.9500122070312,
@@ -703,6 +765,22 @@
         null,
         null,
         null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        896.6500244140625,
+        898.5499877929688,
+        851.75,
+        887.7000122070312,
+        52298,
+        null,
+        null,
+        null,
+        null,
+        null,
+        595.2950012207032,
+        "UP"
       ]
     ]
   },
@@ -798,8 +876,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1286265: HTTP Error 429: Too Many Requests"
+    "NSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286319",
     "type": "stock",
@@ -9,8 +9,8 @@
     "companyCode": "TRAVELPLUS",
     "companyName": "Travelstack Tech",
     "screenerCompanyLink": "https://www.screener.in/company/TRAVELPLUS/",
-    "marketCap": 2248.0,
-    "peRatio": 188.0,
+    "marketCap": 2242.0,
+    "peRatio": 187.0,
     "description": "Incorporated in 2014, Travelstack Tech Ltd is a B2B corporate travel-tech company [1]"
   },
   "selectedSymbol": "TRAVELPLUS.BO",
@@ -146,12 +146,65 @@
         null,
         null,
         null
+      ],
+      [
+        "2026-12-28",
+        148.0,
+        148.9499969482422,
+        143.6999969482422,
+        146.75,
+        24801,
+        null,
+        null,
+        null,
+        107.48999786376953,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        144.0,
+        145.64999389648438,
+        141.14999389648438,
+        143.35000610351562,
+        9125,
+        null,
+        null,
+        null,
+        107.48999786376953,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        147.3000030517578,
+        151.75,
+        144.3000030517578,
+        149.10000610351562,
+        52514,
+        null,
+        null,
+        null,
+        112.53665245056152,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        151.60000610351562,
+        151.60000610351562,
+        140.5500030517578,
+        141.3000030517578,
+        19763,
+        null,
+        null,
+        null,
+        112.53665245056152,
+        "UP"
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -168,6 +221,7 @@
     "rows": [
       [
         "2026-12-18",
+        "2026-12-14",
         166.10000610351562,
         170.0,
         141.10000610351562,
@@ -183,11 +237,28 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         169.6999969482422,
         175.10000610351562,
         146.60000610351562,
         147.9499969482422,
         246948,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        148.0,
+        151.75,
+        140.5500030517578,
+        141.3000030517578,
+        106203,
         null,
         null,
         null,

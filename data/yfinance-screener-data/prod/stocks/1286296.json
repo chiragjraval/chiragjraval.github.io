@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286296",
     "type": "stock",
@@ -9,9 +9,9 @@
     "companyCode": "MAHACOAL",
     "companyName": "Mahanadi Coalfld",
     "screenerCompanyLink": "https://www.screener.in/company/MAHACOAL/",
-    "marketCap": 86800.0,
-    "peRatio": 8.16,
-    "description": "Incorporated in April 1992, Mahanadi Coalfields Limited is India’s largest coal producer in terms of production, primarily engaged in the mining and production of non-coking coal. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "MAHACOAL.BO",
   "selectedExchange": "BSE",
@@ -276,12 +276,65 @@
         null,
         141.0251067428589,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        131.1999969482422,
+        131.3000030517578,
+        129.39999389648438,
+        129.64999389648438,
+        127197,
+        null,
+        null,
+        null,
+        140.61030146439933,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        130.0,
+        131.6999969482422,
+        129.4499969482422,
+        131.0500030517578,
+        86411,
+        null,
+        null,
+        null,
+        140.4842696394926,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        131.0500030517578,
+        131.10000610351562,
+        125.4000015258789,
+        126.25,
+        436233,
+        null,
+        null,
+        null,
+        138.87835061011364,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        126.0999984741211,
+        128.8000030517578,
+        125.9000015258789,
+        128.35000610351562,
+        126780,
+        null,
+        null,
+        null,
+        137.78551486245678,
+        "DOWN"
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -298,6 +351,7 @@
     "rows": [
       [
         "2026-12-04",
+        "2026-11-30",
         131.60000610351562,
         140.85000610351562,
         129.0500030517578,
@@ -313,6 +367,7 @@
       ],
       [
         "2026-12-11",
+        "2026-12-07",
         134.0500030517578,
         137.8000030517578,
         133.60000610351562,
@@ -328,6 +383,7 @@
       ],
       [
         "2026-12-18",
+        "2026-12-14",
         135.0500030517578,
         136.0,
         129.25,
@@ -343,11 +399,28 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         135.0,
         136.39999389648438,
         131.0500030517578,
         131.25,
         717569,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        131.1999969482422,
+        131.6999969482422,
+        125.4000015258789,
+        128.35000610351562,
+        776621,
         null,
         null,
         null,
@@ -430,7 +503,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE history quality issue: too_short."
+    "NSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1286296: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

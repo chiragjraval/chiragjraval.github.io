@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286337",
     "type": "stock",
@@ -9,8 +9,8 @@
     "companyCode": "LALBABA",
     "companyName": "Lalbaba Engineering",
     "screenerCompanyLink": "https://www.screener.in/company/LALBABA/consolidated/",
-    "marketCap": 6754.0,
-    "peRatio": 114.0,
+    "marketCap": 6654.0,
+    "peRatio": 112.0,
     "description": "Incorporated in 2006, Lalbaba Engineering is an engineering solutions company, specializing in high-performance seamless tubes, precision forgings, and integrated rail systems. [1]"
   },
   "selectedSymbol": "LALBABA.BO",
@@ -94,12 +94,65 @@
         null,
         null,
         null
+      ],
+      [
+        "2026-12-28",
+        563.3499755859375,
+        593.9500122070312,
+        547.0499877929688,
+        587.25,
+        95548,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-29",
+        586.2999877929688,
+        595.1500244140625,
+        555.1500244140625,
+        560.1500244140625,
+        41730,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-30",
+        562.0,
+        562.0,
+        536.2999877929688,
+        541.4000244140625,
+        31978,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-31",
+        525.0499877929688,
+        555.0,
+        525.0499877929688,
+        550.9500122070312,
+        17535,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -116,6 +169,7 @@
     "rows": [
       [
         "2026-12-18",
+        "2026-12-18",
         528.0499877929688,
         532.2999877929688,
         503.6000061035156,
@@ -131,11 +185,28 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         507.45001220703125,
         577.2999877929688,
         474.0,
         565.7999877929688,
         715068,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        563.3499755859375,
+        595.1500244140625,
+        525.0499877929688,
+        550.9500122070312,
+        186791,
         null,
         null,
         null,

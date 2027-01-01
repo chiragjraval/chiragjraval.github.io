@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
+  "entity": {
+    "id": "stock:1286349",
+    "type": "stock",
+    "screenerCompanyId": "1286349",
+    "companyCode": "HOTELPOLO",
+    "companyName": "Hotel Polo Towers",
+    "screenerCompanyLink": "https://www.screener.in/company/HOTELPOLO/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
+  },
+  "selectedSymbol": "HOTELPOLO.BO",
+  "selectedExchange": "BSE",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-28",
+        237.35000610351562,
+        242.14999389648438,
+        217.9499969482422,
+        221.39999389648438,
+        91169,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-29",
+        221.39999389648438,
+        231.5500030517578,
+        220.0,
+        229.10000610351562,
+        36268,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-30",
+        229.14999389648438,
+        241.8000030517578,
+        227.9499969482422,
+        238.3000030517578,
+        28839,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-31",
+        237.3000030517578,
+        239.9499969482422,
+        230.0,
+        235.14999389648438,
+        19529,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "weekly": {
+    "columns": [
+      "date",
+      "weekStartDate",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "volumeEma50",
+      "momentumScore",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2027-01-01",
+        "2026-12-28",
+        237.35000610351562,
+        242.14999389648438,
+        217.9499969482422,
+        235.14999389648438,
+        175805,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2026-06-30",
+        38.89,
+        87.79,
+        50.71,
+        24.61,
+        34.14153100000001,
+        19.721119,
+        9.570829,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "provenance": {
+    "priceSource": "yfinance",
+    "adjustmentMode": "yfinance_auto_adjust_false",
+    "appliedOverrides": [],
+    "appliedSplitAdjustments": []
+  },
+  "dataQualityWarnings": [
+    "Dropped 1 incomplete daily row(s).",
+    "NSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1286349: HTTP Error 429: Too Many Requests"
+  ],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

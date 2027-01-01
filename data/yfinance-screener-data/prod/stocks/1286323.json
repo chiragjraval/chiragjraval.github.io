@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286323",
     "type": "stock",
@@ -9,8 +9,8 @@
     "companyCode": "GUJVICTORY",
     "companyName": "Gujarat Victory Forgings",
     "screenerCompanyLink": "https://www.screener.in/company/GUJVICTORY/consolidated/",
-    "marketCap": 1228.0,
-    "peRatio": 24.7,
+    "marketCap": 1240.0,
+    "peRatio": 24.9,
     "description": "Incorporated in September 1990, Gujarat Victory Forgings Limited manufactures non-ferrous metal products through the processing and recycling of metal scrap. [1] [2]"
   },
   "selectedSymbol": "GUJVICTORY.BO",
@@ -133,12 +133,65 @@
         null,
         null,
         null
+      ],
+      [
+        "2026-12-28",
+        172.1999969482422,
+        176.1999969482422,
+        165.25,
+        167.10000610351562,
+        125564,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-29",
+        167.25,
+        169.89999389648438,
+        164.5500030517578,
+        165.89999389648438,
+        57556,
+        null,
+        null,
+        null,
+        205.5949920654297,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        165.89999389648438,
+        171.35000610351562,
+        152.85000610351562,
+        160.14999389648438,
+        114406,
+        null,
+        null,
+        null,
+        202.18300033569335,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        158.3000030517578,
+        165.75,
+        156.4499969482422,
+        165.10000610351562,
+        35304,
+        null,
+        null,
+        null,
+        199.96469419860838,
+        "DOWN"
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -155,6 +208,7 @@
     "rows": [
       [
         "2026-12-18",
+        "2026-12-15",
         122.0,
         173.25,
         122.0,
@@ -170,11 +224,28 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         162.39999389648438,
         176.5500030517578,
         162.0,
         172.5500030517578,
         813465,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        172.1999969482422,
+        176.1999969482422,
+        152.85000610351562,
+        165.10000610351562,
+        332830,
         null,
         null,
         null,

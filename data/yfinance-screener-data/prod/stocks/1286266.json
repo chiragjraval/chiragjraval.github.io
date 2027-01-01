@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286266",
     "type": "stock",
@@ -9,9 +9,9 @@
     "companyCode": "JPL",
     "companyName": "Jio Platforms",
     "screenerCompanyLink": "https://www.screener.in/company/JPL/consolidated/",
-    "marketCap": 1263847.0,
-    "peRatio": 40.6,
-    "description": "Incorporated in November 2019, JPL is the parent entity of RJIL. RIL holds 66.43% stake in JPL. The company has created an ecosystem, comprising networks, devices, applications and content to provide seamless services. Along with RJIL, JPL has investments in digital technology, including artificial intelligence, online education and digital media and content [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JPL.NS",
   "selectedExchange": "NSE",
@@ -549,12 +549,65 @@
         null,
         1424.7176855256807,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1365.0,
+        1377.0999755859375,
+        1358.0,
+        1375.800048828125,
+        2105653,
+        null,
+        null,
+        null,
+        1424.7176855256807,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1375.0,
+        1376.9000244140625,
+        1365.800048828125,
+        1371.9000244140625,
+        1134910,
+        null,
+        null,
+        null,
+        1424.7176855256807,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1371.9000244140625,
+        1373.4000244140625,
+        1343.0,
+        1358.0999755859375,
+        4839411,
+        null,
+        null,
+        null,
+        1419.6588819572057,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1358.0999755859375,
+        1368.0,
+        1355.5,
+        1359.5,
+        2098661,
+        null,
+        null,
+        null,
+        1419.6588819572057,
+        "DOWN"
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -571,6 +624,7 @@
     "rows": [
       [
         "2026-10-30",
+        "2026-10-28",
         1358.0,
         1489.699951171875,
         1357.0,
@@ -586,6 +640,7 @@
       ],
       [
         "2026-11-08",
+        "2026-11-02",
         1465.0,
         1475.0,
         1388.0999755859375,
@@ -601,6 +656,7 @@
       ],
       [
         "2026-11-13",
+        "2026-11-09",
         1420.0,
         1423.4000244140625,
         1390.300048828125,
@@ -616,6 +672,7 @@
       ],
       [
         "2026-11-20",
+        "2026-11-16",
         1400.0,
         1434.0,
         1366.199951171875,
@@ -631,6 +688,7 @@
       ],
       [
         "2026-11-27",
+        "2026-11-23",
         1387.199951171875,
         1414.0,
         1360.0,
@@ -646,6 +704,7 @@
       ],
       [
         "2026-12-04",
+        "2026-11-30",
         1373.0,
         1429.699951171875,
         1373.0,
@@ -661,6 +720,7 @@
       ],
       [
         "2026-12-11",
+        "2026-12-07",
         1403.0,
         1412.0,
         1387.9000244140625,
@@ -676,6 +736,7 @@
       ],
       [
         "2026-12-18",
+        "2026-12-14",
         1390.0999755859375,
         1395.0,
         1352.0999755859375,
@@ -691,6 +752,7 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         1380.800048828125,
         1385.699951171875,
         1356.5999755859375,
@@ -703,6 +765,22 @@
         null,
         null,
         null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        1365.0,
+        1377.0999755859375,
+        1343.0,
+        1359.5,
+        10178635,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1528.949951171875,
+        "DOWN"
       ]
     ]
   },
@@ -817,7 +895,9 @@
     "appliedSplitAdjustments": []
   },
   "dataQualityWarnings": [
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "Dropped 1 incomplete daily row(s).",
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1286266: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

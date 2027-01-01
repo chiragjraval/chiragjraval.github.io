@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286345",
     "type": "stock",
@@ -9,8 +9,8 @@
     "companyCode": "SVATANTRA",
     "companyName": "Svatantra Micro",
     "screenerCompanyLink": "https://www.screener.in/company/SVATANTRA/consolidated/",
-    "marketCap": 10283.0,
-    "peRatio": 8.65,
+    "marketCap": 10027.0,
+    "peRatio": 8.45,
     "description": "Incorporated in February 2012, Svatantra Microfin Ltd is an NBFC-MFI that provides financial services to the low-income and underserved communities across India. [1]"
   },
   "selectedSymbol": "SVATANTRA.BO",
@@ -42,12 +42,65 @@
         null,
         null,
         null
+      ],
+      [
+        "2026-12-28",
+        112.0,
+        112.5,
+        100.0,
+        111.1500015258789,
+        974624,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-29",
+        110.5,
+        111.19999694824219,
+        107.69999694824219,
+        107.94999694824219,
+        318688,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-30",
+        108.05000305175781,
+        109.8499984741211,
+        105.1500015258789,
+        109.0999984741211,
+        634197,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-31",
+        107.05000305175781,
+        109.3499984741211,
+        106.0,
+        107.1500015258789,
+        229543,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -64,11 +117,28 @@
     "rows": [
       [
         "2026-12-24",
+        "2026-12-24",
         111.19999694824219,
         113.8499984741211,
         111.05000305175781,
         112.05000305175781,
         922688,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        112.0,
+        112.5,
+        100.0,
+        107.1500015258789,
+        2157052,
         null,
         null,
         null,

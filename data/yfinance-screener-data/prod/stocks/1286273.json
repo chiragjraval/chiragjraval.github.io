@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286273",
     "type": "stock",
@@ -9,8 +9,8 @@
     "companyCode": "EDELALTS",
     "companyName": "EAAA India",
     "screenerCompanyLink": "https://www.screener.in/company/EDELALTS/consolidated/",
-    "marketCap": 12429.0,
-    "peRatio": 42.6,
+    "marketCap": 12671.0,
+    "peRatio": 43.5,
     "description": "EAAA India Alternatives Ltd (formerly Edelweiss Alternative Asset Advisors Limited) is an asset management company. It collects money from HNIs, institutions and investors through investment funds, invests that money in businesses, infra structure, real estate and debt opportunities, and earns fees and investment-linked returns."
   },
   "selectedSymbol": "EDELALTS.NS",
@@ -510,12 +510,65 @@
         null,
         1703.9088852382179,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1900.0,
+        1942.300048828125,
+        1870.199951171875,
+        1927.4000244140625,
+        45353,
+        null,
+        null,
+        null,
+        1703.9088852382179,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1925.0999755859375,
+        1965.0,
+        1908.0,
+        1952.4000244140625,
+        36749,
+        null,
+        null,
+        null,
+        1720.4842681479931,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1945.0,
+        1970.9000244140625,
+        1885.0999755859375,
+        1903.0999755859375,
+        53661,
+        null,
+        null,
+        null,
+        1720.4842681479931,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1900.0,
+        1950.0,
+        1882.199951171875,
+        1931.699951171875,
+        18865,
+        null,
+        null,
+        null,
+        1720.4842681479931,
+        "UP"
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -532,6 +585,7 @@
     "rows": [
       [
         "2026-11-08",
+        "2026-11-02",
         1675.5,
         1763.800048828125,
         1601.0,
@@ -547,6 +601,7 @@
       ],
       [
         "2026-11-13",
+        "2026-11-09",
         1675.0,
         2016.0,
         1667.0,
@@ -562,6 +617,7 @@
       ],
       [
         "2026-11-20",
+        "2026-11-16",
         1964.199951171875,
         2049.89990234375,
         1801.0,
@@ -577,6 +633,7 @@
       ],
       [
         "2026-11-27",
+        "2026-11-23",
         1881.199951171875,
         2037.0999755859375,
         1767.699951171875,
@@ -592,6 +649,7 @@
       ],
       [
         "2026-12-04",
+        "2026-11-30",
         1957.0999755859375,
         2049.89990234375,
         1866.5,
@@ -607,6 +665,7 @@
       ],
       [
         "2026-12-11",
+        "2026-12-07",
         1959.9000244140625,
         2140.0,
         1870.0,
@@ -622,6 +681,7 @@
       ],
       [
         "2026-12-18",
+        "2026-12-14",
         1926.0,
         1936.0,
         1803.0,
@@ -637,11 +697,28 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         1868.0999755859375,
         1922.4000244140625,
         1846.0,
         1900.800048828125,
         169411,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        1900.0,
+        1970.9000244140625,
+        1870.199951171875,
+        1931.699951171875,
+        154628,
         null,
         null,
         null,

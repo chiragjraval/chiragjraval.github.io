@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286306",
     "type": "stock",
@@ -9,9 +9,9 @@
     "companyCode": "HEGRAPHITE",
     "companyName": "HEG",
     "screenerCompanyLink": "https://www.screener.in/company/HEGRAPHITE/",
-    "marketCap": 11320.0,
-    "peRatio": 66.8,
-    "description": "* The pros and cons are machine generated. Pros / cons are based on a checklist to highlight important points. Please exercise caution and do your own analysis."
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "HEGRAPHITE.NS",
   "selectedExchange": "NSE",
@@ -289,12 +289,65 @@
         null,
         656.9546651552195,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        577.5,
+        591.2000122070312,
+        567.6500244140625,
+        587.4000244140625,
+        294535,
+        null,
+        null,
+        null,
+        656.9546651552195,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        587.5999755859375,
+        594.5,
+        576.4500122070312,
+        582.25,
+        268612,
+        null,
+        null,
+        null,
+        656.9546651552195,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        587.6500244140625,
+        587.6500244140625,
+        568.0499877929688,
+        576.2000122070312,
+        268050,
+        null,
+        null,
+        null,
+        656.9546651552195,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        580.0,
+        586.4000244140625,
+        562.25,
+        581.6500244140625,
+        195455,
+        null,
+        null,
+        null,
+        653.8595770912984,
+        "DOWN"
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -311,6 +364,7 @@
     "rows": [
       [
         "2026-11-27",
+        "2026-11-27",
         587.0,
         589.9000244140625,
         557.6500244140625,
@@ -326,6 +380,7 @@
       ],
       [
         "2026-12-04",
+        "2026-11-30",
         540.0,
         585.0,
         503.3500061035156,
@@ -341,6 +396,7 @@
       ],
       [
         "2026-12-11",
+        "2026-12-07",
         563.0,
         624.0,
         546.0,
@@ -356,6 +412,7 @@
       ],
       [
         "2026-12-18",
+        "2026-12-14",
         607.0,
         613.5999755859375,
         567.0,
@@ -371,11 +428,28 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         606.0999755859375,
         609.4500122070312,
         556.0999755859375,
         573.6500244140625,
         3272977,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        577.5,
+        594.5,
+        562.25,
+        581.6500244140625,
+        1026652,
         null,
         null,
         null,
@@ -478,7 +552,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1286306: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

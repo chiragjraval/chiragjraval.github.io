@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284482",
     "type": "stock",
@@ -9,9 +9,9 @@
     "companyCode": "IRBIT",
     "companyName": "IRB Infra. Trust",
     "screenerCompanyLink": "https://www.screener.in/company/IRBIT/consolidated/",
-    "marketCap": 39617.0,
-    "peRatio": 15.7,
-    "description": "IRB Infrastructure Trust is engaged in to invest in infrastructure assets primarily being in the road sector in India which in the context of Ind AS 108 - Operating Segments is considered as the only segment."
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "IRBIT-IV.NS",
   "selectedExchange": "NSE",
@@ -48,6 +48,7 @@
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -64,6 +65,7 @@
     "rows": [
       [
         "2026-12-04",
+        "2026-12-03",
         338.0,
         338.0,
         338.0,
@@ -450,7 +452,8 @@
     "appliedSplitAdjustments": []
   },
   "dataQualityWarnings": [
-    "Latest valid daily bar is 21 days old as of 2026-12-24 (stale warning threshold: 7 days)."
+    "Failed to fetch Screener market cap for company 1284482: HTTP Error 429: Too Many Requests",
+    "Latest valid daily bar is 29 days old as of 2027-01-01 (stale warning threshold: 7 days)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

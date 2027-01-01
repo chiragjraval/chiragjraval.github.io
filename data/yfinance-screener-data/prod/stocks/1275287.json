@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1275287",
     "type": "stock",
@@ -9,9 +9,9 @@
     "companyCode": "VERTIS",
     "companyName": "Vertis Infra.",
     "screenerCompanyLink": "https://www.screener.in/company/VERTIS/consolidated/",
-    "marketCap": 16995.0,
-    "peRatio": 18.3,
-    "description": "Vertis Infrastructure Trust (VIT) is an InvIT of road sector assets sponsored by Galaxy, which is invested in by funds, vehicles and/or entities managed and/or advised by KKR, with VFA as its investment manager, VPM, a 100% subsidiary of VFA, acting as project manager and Axis Trustee Services Ltd acting as trustee. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "VERTIS-IV.NS",
   "selectedExchange": "NSE",
@@ -31,12 +31,12 @@
     ],
     "rows": [
       [
-        "2026-12-24",
-        113.0999984741211,
-        114.19999694824219,
-        111.0,
-        114.19999694824219,
-        725000,
+        "2026-12-31",
+        114.5,
+        114.5,
+        114.5,
+        114.5,
+        250000,
         null,
         null,
         null,
@@ -48,6 +48,7 @@
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -63,12 +64,13 @@
     ],
     "rows": [
       [
-        "2026-12-24",
-        113.0999984741211,
-        114.19999694824219,
-        111.0,
-        114.19999694824219,
-        725000,
+        "2027-01-01",
+        "2026-12-31",
+        114.5,
+        114.5,
+        114.5,
+        114.5,
+        250000,
         null,
         null,
         null,
@@ -469,7 +471,9 @@
     "appliedOverrides": [],
     "appliedSplitAdjustments": []
   },
-  "dataQualityWarnings": [],
+  "dataQualityWarnings": [
+    "Failed to fetch Screener market cap for company 1275287: HTTP Error 429: Too Many Requests"
+  ],
   "indicatorMetadata": {
     "emaPeriod": 50,
     "supertrendAtrPeriod": 10,

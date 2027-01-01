@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286328",
     "type": "stock",
@@ -9,9 +9,9 @@
     "companyCode": "INCRDFIN",
     "companyName": "Incred Holdings",
     "screenerCompanyLink": "https://www.screener.in/company/INCRDFIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 10709.0,
+    "peRatio": 19.7,
+    "description": "InCred Holdings Limited is a financial services company engaged in merchant banking, debt syndication, debt advisory, corporate consultancy, fund-raising and investment management. [1]"
   },
   "selectedSymbol": "INCRDFIN.BO",
   "selectedExchange": "BSE",
@@ -107,12 +107,65 @@
         null,
         null,
         null
+      ],
+      [
+        "2026-12-28",
+        147.64999389648438,
+        150.5500030517578,
+        143.85000610351562,
+        146.60000610351562,
+        220569,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-29",
+        146.0,
+        152.89999389648438,
+        140.89999389648438,
+        143.60000610351562,
+        399998,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-30",
+        143.9499969482422,
+        150.0,
+        142.1999969482422,
+        149.3000030517578,
+        318294,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-31",
+        149.1999969482422,
+        152.5500030517578,
+        147.0,
+        148.64999389648438,
+        222968,
+        null,
+        null,
+        null,
+        182.8350051879883,
+        "DOWN"
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -129,6 +182,7 @@
     "rows": [
       [
         "2026-12-18",
+        "2026-12-17",
         150.14999389648438,
         159.0,
         138.3000030517578,
@@ -144,11 +198,28 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         149.0,
         152.0500030517578,
         135.0,
         147.64999389648438,
         9816752,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        147.64999389648438,
+        152.89999389648438,
+        140.89999389648438,
+        148.64999389648438,
+        1161829,
         null,
         null,
         null,
@@ -231,8 +302,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE history quality issue: too_short.",
-    "Failed to fetch Screener market cap for company 1286328: HTTP Error 429: Too Many Requests"
+    "NSE history quality issue: too_short."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

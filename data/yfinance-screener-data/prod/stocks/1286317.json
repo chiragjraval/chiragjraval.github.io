@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286317",
     "type": "stock",
@@ -9,8 +9,8 @@
     "companyCode": "ENCUBE",
     "companyName": "Encube Ethicals",
     "screenerCompanyLink": "https://www.screener.in/company/ENCUBE/consolidated/",
-    "marketCap": 33365.0,
-    "peRatio": 78.0,
+    "marketCap": 33639.0,
+    "peRatio": 78.7,
     "description": "Encube Ethicals Limited is a global pharmaceutical formulations company specialising in technically complex topical and transdermal dosage forms. [1]"
   },
   "selectedSymbol": "ENCUBE.BO",
@@ -146,12 +146,65 @@
         null,
         null,
         null
+      ],
+      [
+        "2026-12-28",
+        1113.1500244140625,
+        1132.949951171875,
+        1061.300048828125,
+        1098.4000244140625,
+        266162,
+        null,
+        null,
+        null,
+        911.6950256347657,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1098.4000244140625,
+        1118.25,
+        1078.0,
+        1084.9000244140625,
+        83825,
+        null,
+        null,
+        null,
+        919.163023071289,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1106.5999755859375,
+        1106.5999755859375,
+        1046.550048828125,
+        1085.3499755859375,
+        125714,
+        null,
+        null,
+        null,
+        919.163023071289,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1094.949951171875,
+        1094.949951171875,
+        1071.050048828125,
+        1083.5999755859375,
+        50813,
+        null,
+        null,
+        null,
+        919.163023071289,
+        "UP"
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -168,6 +221,7 @@
     "rows": [
       [
         "2026-12-18",
+        "2026-12-14",
         1005.0,
         1018.75,
         920.0,
@@ -183,11 +237,28 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         998.5499877929688,
         1114.8499755859375,
         975.6500244140625,
         1103.25,
         1043970,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        1113.1500244140625,
+        1132.949951171875,
+        1046.550048828125,
+        1083.5999755859375,
+        526514,
         null,
         null,
         null,

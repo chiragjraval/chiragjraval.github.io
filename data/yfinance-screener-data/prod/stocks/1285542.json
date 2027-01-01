@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285542",
     "type": "stock",
@@ -9,9 +9,9 @@
     "companyCode": "TVSINVIT",
     "companyName": "TVS Infra. Trust",
     "screenerCompanyLink": "https://www.screener.in/company/TVSINVIT/consolidated/",
-    "marketCap": 2386.0,
-    "peRatio": 40.0,
-    "description": "TVS Infrastructure Trust is engaged in operates as an infrastructure investment trust. The Turst invests in and develops warehousing, logistics parks, and industrial premises. TVS Infrastructure Trust serves customers in India."
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "TVSINVIT-IV.NS",
   "selectedExchange": "NSE",
@@ -31,11 +31,11 @@
     ],
     "rows": [
       [
-        "2026-12-18",
-        121.0,
-        121.0,
-        121.0,
-        121.0,
+        "2026-12-30",
+        128.0,
+        128.0,
+        128.0,
+        128.0,
         25000,
         null,
         null,
@@ -48,6 +48,7 @@
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -63,11 +64,12 @@
     ],
     "rows": [
       [
-        "2026-12-18",
-        121.0,
-        121.0,
-        121.0,
-        121.0,
+        "2027-01-01",
+        "2026-12-30",
+        128.0,
+        128.0,
+        128.0,
+        128.0,
         25000,
         null,
         null,
@@ -209,7 +211,9 @@
     "appliedOverrides": [],
     "appliedSplitAdjustments": []
   },
-  "dataQualityWarnings": [],
+  "dataQualityWarnings": [
+    "Failed to fetch Screener market cap for company 1285542: HTTP Error 429: Too Many Requests"
+  ],
   "indicatorMetadata": {
     "emaPeriod": 50,
     "supertrendAtrPeriod": 10,

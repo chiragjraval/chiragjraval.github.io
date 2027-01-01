@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286259",
     "type": "stock",
@@ -9,9 +9,9 @@
     "companyCode": "ZETWERK",
     "companyName": "Zetwerk Manufacturing",
     "screenerCompanyLink": "https://www.screener.in/company/ZETWERK/consolidated/",
-    "marketCap": 40730.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Zetwerk Manufacturing Businesses Limited is a technology-led B2B manufacturing platform. It combines third-party suppliers with owned manufacturing plants to produce industrial and consumer products, while Terra91 supplies industrial raw materials. The group serves energy, electronics, capital goods, aerospace and defence customers in India and overseas. [1]"
+    "description": null
   },
   "selectedSymbol": "ZETWERK.NS",
   "selectedExchange": "NSE",
@@ -588,12 +588,65 @@
         null,
         212.47828371801228,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        246.11000061035156,
+        247.6300048828125,
+        238.1999969482422,
+        239.07000732421875,
+        1242909,
+        null,
+        null,
+        null,
+        212.47828371801228,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        239.07000732421875,
+        243.0,
+        235.17999267578125,
+        237.13999938964844,
+        797289,
+        null,
+        null,
+        null,
+        212.47828371801228,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        233.0,
+        236.0,
+        224.9499969482422,
+        234.5399932861328,
+        2381321,
+        null,
+        null,
+        null,
+        212.47828371801228,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        234.5500030517578,
+        249.3000030517578,
+        228.89999389648438,
+        245.22000122070312,
+        5414250,
+        null,
+        null,
+        null,
+        212.47828371801228,
+        "UP"
       ]
     ]
   },
   "weekly": {
     "columns": [
       "date",
+      "weekStartDate",
       "open",
       "high",
       "low",
@@ -610,6 +663,7 @@
     "rows": [
       [
         "2026-10-23",
+        "2026-10-23",
         159.25,
         161.0,
         127.4000015258789,
@@ -625,6 +679,7 @@
       ],
       [
         "2026-10-30",
+        "2026-10-26",
         135.0,
         168.8699951171875,
         134.52999877929688,
@@ -640,6 +695,7 @@
       ],
       [
         "2026-11-08",
+        "2026-11-02",
         164.0,
         172.77999877929688,
         153.1999969482422,
@@ -655,6 +711,7 @@
       ],
       [
         "2026-11-13",
+        "2026-11-09",
         168.0,
         188.5,
         163.00999450683594,
@@ -670,6 +727,7 @@
       ],
       [
         "2026-11-20",
+        "2026-11-16",
         179.25,
         184.52999877929688,
         165.10000610351562,
@@ -685,6 +743,7 @@
       ],
       [
         "2026-11-27",
+        "2026-11-23",
         172.25,
         193.0,
         171.0,
@@ -700,6 +759,7 @@
       ],
       [
         "2026-12-04",
+        "2026-11-30",
         198.80999755859375,
         206.75,
         184.5,
@@ -715,6 +775,7 @@
       ],
       [
         "2026-12-11",
+        "2026-12-07",
         200.8699951171875,
         232.6699981689453,
         192.77000427246094,
@@ -730,6 +791,7 @@
       ],
       [
         "2026-12-18",
+        "2026-12-14",
         228.97000122070312,
         242.0,
         219.08999633789062,
@@ -745,6 +807,7 @@
       ],
       [
         "2026-12-24",
+        "2026-12-21",
         241.60000610351562,
         253.0,
         240.41000366210938,
@@ -756,6 +819,22 @@
         null,
         null,
         322.44299697875977,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        "2026-12-28",
+        246.11000061035156,
+        249.3000030517578,
+        224.9499969482422,
+        245.22000122070312,
+        9835769,
+        null,
+        null,
+        null,
+        null,
+        null,
+        312.59419746398925,
         "DOWN"
       ]
     ]
@@ -851,7 +930,9 @@
     "appliedSplitAdjustments": []
   },
   "dataQualityWarnings": [
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "Dropped 1 incomplete daily row(s).",
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1286259: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-29T07:58:01",
-  "asOfWeek": "2026-12-24",
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
   "entities": [
     {
       "screenerCompanyId": "13",
@@ -507,12 +507,11 @@
       "screenerCompanyId": "241",
       "companyCode": "BNAGROCHEM",
       "companyName": "BN Agrochem",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/BNAGROCHEM/consolidated/",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "BNAGROCHEM.BO",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "243",
@@ -751,6 +750,16 @@
       "screenerCompanyLink": "https://www.screener.in/company/AUROPHARMA/consolidated/",
       "selectedExchange": "NSE",
       "selectedSymbol": "AUROPHARMA.NS",
+      "included": true,
+      "mappingStatus": "verified"
+    },
+    {
+      "screenerCompanyId": "333",
+      "companyCode": "ACGL",
+      "companyName": "Auto.Corp.of Goa",
+      "screenerCompanyLink": "https://www.screener.in/company/ACGL/",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "ACGL.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -1368,11 +1377,12 @@
       "screenerCompanyId": "547",
       "companyCode": "FEDDERSHOL",
       "companyName": "Fedders Holding",
-      "screenerCompanyLink": "https://www.screener.in/company/FEDDERSHOL/consolidated/",
-      "selectedExchange": "BSE",
-      "selectedSymbol": "FEDDERSHOL.BO",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "549",
@@ -1539,11 +1549,12 @@
       "screenerCompanyId": "610",
       "companyCode": "CENTENKA",
       "companyName": "Century Enka",
-      "screenerCompanyLink": "https://www.screener.in/company/CENTENKA/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "CENTENKA.NS",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "612",
@@ -2590,12 +2601,11 @@
       "screenerCompanyId": "1119",
       "companyCode": "GENESYS",
       "companyName": "Genesys Intl.",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/GENESYS/consolidated/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "GENESYS.NS",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1122",
@@ -4111,11 +4121,12 @@
       "screenerCompanyId": "1649",
       "companyCode": "508929",
       "companyName": "Avishkar Infra",
-      "screenerCompanyLink": "https://www.screener.in/company/508929/consolidated/",
-      "selectedExchange": "BSE",
-      "selectedSymbol": "AIRLTD.BO",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "1655",
@@ -5142,8 +5153,8 @@
       "companyCode": "MOTHERSON",
       "companyName": "Samvardh. Mothe.",
       "screenerCompanyLink": "https://www.screener.in/company/MOTHERSON/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "MOTHERSON.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "MOTHERSON.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -6001,11 +6012,12 @@
       "screenerCompanyId": "2567",
       "companyCode": "PRIMESECU",
       "companyName": "Prime Securities",
-      "screenerCompanyLink": "https://www.screener.in/company/PRIMESECU/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "PRIMESECU.NS",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "2569",
@@ -6531,11 +6543,12 @@
       "screenerCompanyId": "2894",
       "companyCode": "ZSARACOM",
       "companyName": "Saraswati Commer",
-      "screenerCompanyLink": "https://www.screener.in/company/ZSARACOM/consolidated/",
-      "selectedExchange": "BSE",
-      "selectedSymbol": "ZSARACOM.BO",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "2895",
@@ -6846,6 +6859,17 @@
       "selectedSymbol": "SIYSIL.BO",
       "included": true,
       "mappingStatus": "verified"
+    },
+    {
+      "screenerCompanyId": "3094",
+      "companyCode": "504398",
+      "companyName": "SJ Corp",
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "unresolved",
+      "lastError": "NSE: symbol/history not found; BSE: symbol/history not found"
     },
     {
       "screenerCompanyId": "3095",
@@ -8148,6 +8172,17 @@
       "mappingStatus": "verified"
     },
     {
+      "screenerCompanyId": "3659",
+      "companyCode": "530477",
+      "companyName": "Vikram Thermo",
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "unresolved",
+      "lastError": "NSE: symbol/history not found; BSE: symbol/history not found"
+    },
+    {
       "screenerCompanyId": "3661",
       "companyCode": "VIMTALABS",
       "companyName": "Vimta Labs",
@@ -8841,11 +8876,12 @@
       "screenerCompanyId": "1236192",
       "companyCode": "MCLOUD",
       "companyName": "Magellanic Cloud",
-      "screenerCompanyLink": "https://www.screener.in/company/MCLOUD/consolidated/",
-      "selectedExchange": "BSE",
-      "selectedSymbol": "MCLOUD.BO",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "1268109",
@@ -8901,11 +8937,23 @@
       "screenerCompanyId": "1269345",
       "companyCode": "526331",
       "companyName": "Advance Multi.",
-      "screenerCompanyLink": "https://www.screener.in/company/526331/",
-      "selectedExchange": "BSE",
-      "selectedSymbol": "ADVMULT.BO",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
+    },
+    {
+      "screenerCompanyId": "1269916",
+      "companyCode": "531647",
+      "companyName": "Prabhatam Infra Venture Venture",
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "unresolved",
+      "lastError": "NSE: symbol/history not found; BSE: symbol/history not found"
     },
     {
       "screenerCompanyId": "1270733",
@@ -8961,11 +9009,12 @@
       "screenerCompanyId": "1270788",
       "companyCode": "MANAKSTEEL",
       "companyName": "Manaksia Steels",
-      "screenerCompanyLink": "https://www.screener.in/company/MANAKSTEEL/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "MANAKSTEEL.NS",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "1270791",
@@ -9308,6 +9357,16 @@
       "mappingStatus": "verified"
     },
     {
+      "screenerCompanyId": "1273237",
+      "companyCode": "PRECAM",
+      "companyName": "Precision Camshf",
+      "screenerCompanyLink": "https://www.screener.in/company/PRECAM/consolidated/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "PRECAM.NS",
+      "included": true,
+      "mappingStatus": "verified"
+    },
+    {
       "screenerCompanyId": "1273242",
       "companyCode": "TEAMLEASE",
       "companyName": "Team Lease Serv.",
@@ -9351,11 +9410,12 @@
       "screenerCompanyId": "1273264",
       "companyCode": "KPEL",
       "companyName": "K.P. Energy",
-      "screenerCompanyLink": "https://www.screener.in/company/KPEL/consolidated/",
-      "selectedExchange": "BSE",
-      "selectedSymbol": "KPEL.BO",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "1273279",
@@ -9739,9 +9799,9 @@
     },
     {
       "screenerCompanyId": "1273600",
-      "companyCode": "TCIEXP",
+      "companyCode": "TCIEXG",
       "companyName": "TCI Express",
-      "screenerCompanyLink": "https://www.screener.in/company/TCIEXP/",
+      "screenerCompanyLink": "https://www.screener.in/company/TCIEXG/",
       "selectedExchange": "NSE",
       "selectedSymbol": "TCIEXP.NS",
       "included": true,
@@ -9784,6 +9844,16 @@
       "screenerCompanyLink": "https://www.screener.in/company/KRISHANA/",
       "selectedExchange": "NSE",
       "selectedSymbol": "KRISHANA.NS",
+      "included": true,
+      "mappingStatus": "verified"
+    },
+    {
+      "screenerCompanyId": "1273654",
+      "companyCode": "GLOBAL",
+      "companyName": "Global Education",
+      "screenerCompanyLink": "https://www.screener.in/company/GLOBAL/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "GLOBAL.NS",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -10154,6 +10224,16 @@
       "screenerCompanyLink": "https://www.screener.in/company/GICRE/consolidated/",
       "selectedExchange": "NSE",
       "selectedSymbol": "GICRE.NS",
+      "included": true,
+      "mappingStatus": "verified"
+    },
+    {
+      "screenerCompanyId": "1274186",
+      "companyCode": "SCPL",
+      "companyName": "Sheetal Cool",
+      "screenerCompanyLink": "https://www.screener.in/company/SCPL/",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "SCPL.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -12011,11 +12091,12 @@
       "screenerCompanyId": "1275193",
       "companyCode": "KRISHIVAL",
       "companyName": "Krishival Foods",
-      "screenerCompanyLink": "https://www.screener.in/company/KRISHIVAL/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "KRISHIVAL.NS",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "1275194",
@@ -12931,11 +13012,12 @@
       "screenerCompanyId": "1284526",
       "companyCode": "KARNIKA",
       "companyName": "Karnika Industri",
-      "screenerCompanyLink": "https://www.screener.in/company/KARNIKA/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "KARNIKA.NS",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "1284539",
@@ -13358,17 +13440,6 @@
       "mappingStatus": "verified"
     },
     {
-      "screenerCompanyId": "1284721",
-      "companyCode": "544150",
-      "companyName": "KP Green Engg.",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "unresolved",
-      "lastError": "NSE: symbol/history not found; BSE: symbol/history not found"
-    },
-    {
       "screenerCompanyId": "1284727",
       "companyCode": "SCILAL",
       "companyName": "Shipping Land",
@@ -13472,11 +13543,12 @@
       "screenerCompanyId": "1284806",
       "companyCode": "BOROSCI",
       "companyName": "Borosil Scienti.",
-      "screenerCompanyLink": "https://www.screener.in/company/BOROSCI/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "BOROSCI.NS",
-      "included": true,
-      "mappingStatus": "verified"
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "verified",
+      "lastError": null
     },
     {
       "screenerCompanyId": "1284811",
@@ -13572,12 +13644,11 @@
       "screenerCompanyId": "1284879",
       "companyCode": "UTSSAV",
       "companyName": "Utssav CZ Gold",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/UTSSAV/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "UTSSAV-SM.NS",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1284881",
@@ -13783,23 +13854,21 @@
       "screenerCompanyId": "1285133",
       "companyCode": "DANISH",
       "companyName": "Danish Power",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/DANISH/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "DANISH-SM.NS",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1285136",
       "companyCode": "OBSCP",
       "companyName": "OBSC Perfection",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/OBSCP/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "OBSCP-SM.NS",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1285138",
@@ -14055,12 +14124,11 @@
       "screenerCompanyId": "1285226",
       "companyCode": "CAPINVIT",
       "companyName": "Capital Infra",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/CAPINVIT/consolidated/",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "CAPINVIT.BO",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1285230",
@@ -14176,12 +14244,11 @@
       "screenerCompanyId": "1285426",
       "companyCode": "SHRIAHIMSA",
       "companyName": "Shri Ahimsa",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/SHRIAHIMSA/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "SHRIAHIMSA-SM.NS",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1285444",
@@ -14238,12 +14305,11 @@
       "screenerCompanyId": "1285484",
       "companyCode": "MONOLITH",
       "companyName": "Monolithisch Ind",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/MONOLITH/consolidated/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "MONOLITH-SM.NS",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1285485",
@@ -14349,12 +14415,11 @@
       "screenerCompanyId": "1285539",
       "companyCode": "ETL",
       "companyName": "Emkay Tools",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/ETL/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "ETL-SM.NS",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1285540",
@@ -14561,12 +14626,11 @@
       "screenerCompanyId": "1285614",
       "companyCode": "ANONDITA",
       "companyName": "Anondita Medi.",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/ANONDITA/consolidated/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "ANONDITA-SM.NS",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1285622",
@@ -15029,6 +15093,16 @@
       "mappingStatus": "verified"
     },
     {
+      "screenerCompanyId": "1285833",
+      "companyCode": "GKSL",
+      "companyName": "Gujarat Kidney",
+      "screenerCompanyLink": "https://www.screener.in/company/GKSL/consolidated/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "GKSL.NS",
+      "included": true,
+      "mappingStatus": "verified"
+    },
+    {
       "screenerCompanyId": "1285855",
       "companyCode": "BHARATCOAL",
       "companyName": "Bharat Coking",
@@ -15197,6 +15271,17 @@
       "selectedSymbol": "AEROPLANE.NS",
       "included": true,
       "mappingStatus": "verified"
+    },
+    {
+      "screenerCompanyId": "1285931",
+      "companyCode": "544740",
+      "companyName": "TIPCO Engineering",
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "unresolved",
+      "lastError": "NSE: symbol/history not found; BSE: symbol/history not found"
     },
     {
       "screenerCompanyId": "1285933",
@@ -15821,6 +15906,16 @@
       "mappingStatus": "verified"
     },
     {
+      "screenerCompanyId": "1286205",
+      "companyCode": "ACEVECTOR",
+      "companyName": "AceVector",
+      "screenerCompanyLink": "https://www.screener.in/company/ACEVECTOR/consolidated/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "ACEVECTOR.NS",
+      "included": true,
+      "mappingStatus": "verified"
+    },
+    {
       "screenerCompanyId": "1286207",
       "companyCode": "ORIENTCABL",
       "companyName": "Orient Cables",
@@ -16014,22 +16109,22 @@
       "screenerCompanyId": "1286297",
       "companyCode": "JKSHAH",
       "companyName": "J.K. Shah Commerce Education",
+      "screenerCompanyLink": "https://www.screener.in/company/JKSHAH/consolidated/",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "JKSHAH.NS",
+      "included": true,
+      "mappingStatus": "verified"
+    },
+    {
+      "screenerCompanyId": "1286300",
+      "companyCode": "FOODLINK",
+      "companyName": "Foodlink F&B",
       "screenerCompanyLink": null,
       "selectedExchange": null,
       "selectedSymbol": null,
       "included": false,
       "mappingStatus": "verified",
       "lastError": null
-    },
-    {
-      "screenerCompanyId": "1286300",
-      "companyCode": "FOODLINK",
-      "companyName": "Foodlink F&B",
-      "screenerCompanyLink": "https://www.screener.in/company/FOODLINK/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "FOODLINK.NS",
-      "included": true,
-      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1286306",
@@ -16195,45 +16290,41 @@
       "screenerCompanyId": "1286347",
       "companyCode": "APPLCONTNR",
       "companyName": "APPL Containers",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/APPLCONTNR/consolidated/",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "APPLCONTNR.BO",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1286349",
       "companyCode": "HOTELPOLO",
       "companyName": "Hotel Polo Towers",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/HOTELPOLO/consolidated/",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "HOTELPOLO.BO",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1286350",
       "companyCode": "UJINPHARMA",
       "companyName": "Ujin Pharma",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/UJINPHARMA/consolidated/",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "UJINPHARMA.BO",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1286354",
       "companyCode": "CARLINDIA",
       "companyName": "Carlsberg India",
-      "screenerCompanyLink": null,
-      "selectedExchange": null,
-      "selectedSymbol": null,
-      "included": false,
-      "mappingStatus": "verified",
-      "lastError": null
+      "screenerCompanyLink": "https://www.screener.in/company/CARLINDIA/consolidated/",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "CARLINDIA.BO",
+      "included": true,
+      "mappingStatus": "verified"
     },
     {
       "screenerCompanyId": "1286355",
@@ -16247,6 +16338,16 @@
       "lastError": "NSE: symbol/history not found"
     },
     {
+      "screenerCompanyId": "1286359",
+      "companyCode": "SUPREET",
+      "companyName": "Supreet Chemical",
+      "screenerCompanyLink": "https://www.screener.in/company/SUPREET/",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "SUPREET.BO",
+      "included": true,
+      "mappingStatus": "verified"
+    },
+    {
       "screenerCompanyId": "1286361",
       "companyCode": "id",
       "companyName": "Sagar Defence Engineering",
@@ -16256,6 +16357,17 @@
       "included": false,
       "mappingStatus": "unresolved",
       "lastError": "NSE: symbol/history not found"
+    },
+    {
+      "screenerCompanyId": "1286363",
+      "companyCode": "id",
+      "companyName": "Transline Tech.",
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "unresolved",
+      "lastError": "NSE: symbol/history not found; BSE: symbol/history not found"
     }
   ]
 }

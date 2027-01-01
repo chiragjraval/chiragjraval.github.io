@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-02T01:39:55",
+  "asOfWeek": "2027-01-01",
+  "entity": {
+    "id": "stock:1286350",
+    "type": "stock",
+    "screenerCompanyId": "1286350",
+    "companyCode": "UJINPHARMA",
+    "companyName": "Ujin Pharma",
+    "screenerCompanyLink": "https://www.screener.in/company/UJINPHARMA/consolidated/",
+    "marketCap": 1685.0,
+    "peRatio": 27.8,
+    "description": "* The pros and cons are machine generated. Pros / cons are based on a checklist to highlight important points. Please exercise caution and do your own analysis."
+  },
+  "selectedSymbol": "UJINPHARMA.BO",
+  "selectedExchange": "BSE",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2026-12-28",
+        167.39999389648438,
+        171.8000030517578,
+        163.0500030517578,
+        164.35000610351562,
+        274605,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-29",
+        162.0,
+        172.5,
+        162.0,
+        170.39999389648438,
+        214382,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-30",
+        175.0500030517578,
+        204.4499969482422,
+        175.0500030517578,
+        202.64999389648438,
+        1635869,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-12-31",
+        212.75,
+        212.75,
+        182.4499969482422,
+        190.85000610351562,
+        1288123,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "weekly": {
+    "columns": [
+      "date",
+      "weekStartDate",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "volumeEma50",
+      "momentumScore",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2027-01-01",
+        "2026-12-28",
+        167.39999389648438,
+        212.75,
+        162.0,
+        190.85000610351562,
+        3412979,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2025-09-30",
+        706.84,
+        4.21,
+        2.57,
+        1.65,
+        29.757964,
+        18.165788,
+        11.66286,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-06-30",
+        1181.78,
+        4.25,
+        3.38,
+        2.29,
+        50.225649999999995,
+        39.944163999999994,
+        27.062762,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        1178.01,
+        4.73,
+        3.64,
+        2.57,
+        55.71987300000001,
+        42.879564,
+        30.274856999999997,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "provenance": {
+    "priceSource": "yfinance",
+    "adjustmentMode": "yfinance_auto_adjust_false",
+    "appliedOverrides": [],
+    "appliedSplitAdjustments": []
+  },
+  "dataQualityWarnings": [
+    "Dropped 1 incomplete daily row(s).",
+    "NSE history quality issue: too_short."
+  ],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}
