@@ -28,9 +28,9 @@ export const LTB_INDICATOR_OPTIONS = Object.freeze([
 
 export const DEFAULT_INDICATOR_VISIBILITY = Object.freeze({
   supertrend: true,
-  ema50High: true,
-  ema50Close: true,
-  ema50Low: true,
+  ema50High: false,
+  ema50Close: false,
+  ema50Low: false,
 });
 
 export const DEFAULT_CHART_PREFERENCES = Object.freeze({
