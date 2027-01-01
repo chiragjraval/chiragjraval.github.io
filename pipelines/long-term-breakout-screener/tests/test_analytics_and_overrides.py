@@ -900,3 +900,22 @@ def test_no_follow_up_when_conditions_not_met() -> None:
     assert e.follow_up_candle_strength is None
     assert e.follow_up_volume_pct is None
     assert e.follow_up_volume_strength is None
+
+def test_follow_up_case1_and_case2_both_recorded_option2() -> None:
+    rows = _base_rows_for_breakout()
+    rows[12] = _row(12, o=100.0, h=110.0, l=99.0, c=108.0, v=1000.0, vavg=1000.0, st=80.0)  # breakout
+    rows[13] = _row(13, o=109.0, h=111.0, l=108.0, c=110.0, v=1000.0, vavg=1000.0, st=80.0)  # entry
+    # case 1: close 112 > breakout high 110
+    rows[14] = _row(14, o=110.0, h=113.0, l=109.0, c=112.0, v=3000.0, vavg=1000.0, st=80.0)
+    # case 2: pullback to peak (low 100) and strong positive body, but does not close above breakout high (close 109 <= 110)
+    rows[15] = _row(15, o=100.0, h=110.0, l=99.0, c=109.0, v=2200.0, vavg=1000.0, st=80.0)
+    e = analyze_breakouts(IndicatorSeries(tuple(rows)), date(2025, 7, 4), "stock:1").breakouts[0]
+    assert e.follow_up_case1_date == rows[14].date
+    assert e.follow_up_case1_candle_strength == "Non-Strong"
+    assert e.follow_up_case1_volume_strength == "Strong"
+    assert e.follow_up_case2_date == rows[15].date
+    assert e.follow_up_case2_candle_strength == "Strong"
+    assert e.follow_up_case2_volume_strength == "Strong"
+    # primary follow-up remains case1
+    assert e.follow_up_type == "case1"
+    assert e.follow_up_date == rows[14].date

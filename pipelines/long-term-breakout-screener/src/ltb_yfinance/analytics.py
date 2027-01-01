@@ -166,6 +166,16 @@ class AnalyzedBreakout:
     follow_up_candle_strength: str | None = None
     follow_up_volume_pct: float | None = None
     follow_up_volume_strength: str | None = None
+    follow_up_case1_date: date | None = None
+    follow_up_case1_body_pct: float | None = None
+    follow_up_case1_candle_strength: str | None = None
+    follow_up_case1_volume_pct: float | None = None
+    follow_up_case1_volume_strength: str | None = None
+    follow_up_case2_date: date | None = None
+    follow_up_case2_body_pct: float | None = None
+    follow_up_case2_candle_strength: str | None = None
+    follow_up_case2_volume_pct: float | None = None
+    follow_up_case2_volume_strength: str | None = None
 
 
 @dataclass(frozen=True)
@@ -1036,6 +1046,16 @@ def analyze_breakouts(
         follow_up_candle_strength = None
         follow_up_volume_pct = None
         follow_up_volume_strength = None
+        follow_up_case1_date = None
+        follow_up_case1_body_pct = None
+        follow_up_case1_candle_strength = None
+        follow_up_case1_volume_pct = None
+        follow_up_case1_volume_strength = None
+        follow_up_case2_date = None
+        follow_up_case2_body_pct = None
+        follow_up_case2_candle_strength = None
+        follow_up_case2_volume_pct = None
+        follow_up_case2_volume_strength = None
         follow_up_end = exit_signal_index + 1 if exit_signal_index >= 0 else size
         for candidate_index in range(breakout_index + 1, follow_up_end):
             candidate = series.row(candidate_index)
@@ -1049,12 +1069,32 @@ def analyze_breakouts(
                 and candidate_body_pct is not None
                 and candidate_body_pct >= 80.0
             )
-            if is_case1 or is_case2:
-                follow_up_date = candidate.date
-                follow_up_type = "case1" if is_case1 else "case2"
-                follow_up_body_pct, follow_up_candle_strength = candidate_body_pct, candidate_strength
-                follow_up_volume_pct, follow_up_volume_strength = _volume_strength(candidate)
+            if is_case1 and follow_up_case1_date is None:
+                follow_up_case1_date = candidate.date
+                follow_up_case1_body_pct, follow_up_case1_candle_strength = candidate_body_pct, candidate_strength
+                follow_up_case1_volume_pct, follow_up_case1_volume_strength = _volume_strength(candidate)
+            if is_case2 and follow_up_case2_date is None:
+                follow_up_case2_date = candidate.date
+                follow_up_case2_body_pct, follow_up_case2_candle_strength = candidate_body_pct, candidate_strength
+                follow_up_case2_volume_pct, follow_up_case2_volume_strength = _volume_strength(candidate)
+            if follow_up_case1_date is not None and follow_up_case2_date is not None:
                 break
+
+        # Primary follow-up fields: prefer case1 then case2 (backward-compatible summary).
+        if follow_up_case1_date is not None:
+            follow_up_date = follow_up_case1_date
+            follow_up_type = "case1"
+            follow_up_body_pct = follow_up_case1_body_pct
+            follow_up_candle_strength = follow_up_case1_candle_strength
+            follow_up_volume_pct = follow_up_case1_volume_pct
+            follow_up_volume_strength = follow_up_case1_volume_strength
+        elif follow_up_case2_date is not None:
+            follow_up_date = follow_up_case2_date
+            follow_up_type = "case2"
+            follow_up_body_pct = follow_up_case2_body_pct
+            follow_up_candle_strength = follow_up_case2_candle_strength
+            follow_up_volume_pct = follow_up_case2_volume_pct
+            follow_up_volume_strength = follow_up_case2_volume_strength
 
         event_id = f"{entity_id_prefix}:{peak_date.isoformat()}:{breakout_date.isoformat()}"
         breakouts.append(
@@ -1090,6 +1130,16 @@ def analyze_breakouts(
                 follow_up_candle_strength=follow_up_candle_strength,
                 follow_up_volume_pct=follow_up_volume_pct,
                 follow_up_volume_strength=follow_up_volume_strength,
+                follow_up_case1_date=follow_up_case1_date,
+                follow_up_case1_body_pct=follow_up_case1_body_pct,
+                follow_up_case1_candle_strength=follow_up_case1_candle_strength,
+                follow_up_case1_volume_pct=follow_up_case1_volume_pct,
+                follow_up_case1_volume_strength=follow_up_case1_volume_strength,
+                follow_up_case2_date=follow_up_case2_date,
+                follow_up_case2_body_pct=follow_up_case2_body_pct,
+                follow_up_case2_candle_strength=follow_up_case2_candle_strength,
+                follow_up_case2_volume_pct=follow_up_case2_volume_pct,
+                follow_up_case2_volume_strength=follow_up_case2_volume_strength,
             )
         )
 

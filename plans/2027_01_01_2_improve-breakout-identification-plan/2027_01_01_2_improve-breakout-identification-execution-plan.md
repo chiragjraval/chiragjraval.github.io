@@ -240,14 +240,10 @@ Out of scope unless required by a defect discovered during implementation:
 - Show breakout signals that are detected on the latest week but cannot execute entry yet because next-week open is unavailable (currently skipped). UI should surface these as “pending entry / signal only” so users can see possible upcoming entries.
 - Add filters for breakout candle quality and follow-up candle quality (strength/body %, volume/volume % / Strong-Non-Strong), in relevant LTB views.
 
-### Open decision (needs confirmation before implementation)
+### Decision (confirmed)
 
-- **Follow-up type precedence:** if one follow-up type is identified, do we skip identifying the 2nd follow-up type?
-  - Current behavior: scan forward and record the **first qualifying follow-up only**. If the same candle qualifies as both case 1 and case 2, **case 1 wins**. No later follow-up is searched.
-  - Options to confirm:
-    1. Keep current (first qualifying follow-up only; case 1 precedence on same candle).
-    2. Record both case 1 and case 2 separately (if both occur), with their own dates/tags.
-    3. Keep one follow-up but record an explicit precedence/also-qualified flag.
+- **Follow-up type precedence:** **Option 2 selected** — record both Case 1 and Case 2 separately (with their own dates/tags) if both occur. The same candle may qualify for both types; record both type records as applicable per defined contract.
+- Previous behavior (to replace): first qualifying follow-up only; case 1 precedence on same-candle tie.
 
 ### Start checklist
 

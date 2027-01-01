@@ -615,7 +615,7 @@ def _detail_breakout_dict(event: AnalyzedBreakout) -> dict[str, Any]:
         "peakDate": event.peak_date.isoformat(),
         "peakPrice": _json_ready(event.peak_price),
         "breakoutDate": event.breakout_date.isoformat(),
-        "entryDate": event.entry_date.isoformat(),
+        "entryDate": event.entry_date.isoformat() if event.entry_date is not None else None,
         "entryPrice": _json_ready(event.entry_price),
         "weeksToBreak": int(event.weeks_to_break),
         "isLongTerm": bool(event.is_long_term),
@@ -638,6 +638,16 @@ def _detail_breakout_dict(event: AnalyzedBreakout) -> dict[str, Any]:
         "followUpCandleStrength": event.follow_up_candle_strength,
         "followUpVolumePct": _json_ready(event.follow_up_volume_pct),
         "followUpVolumeStrength": event.follow_up_volume_strength,
+        "followUpCase1Date": event.follow_up_case1_date.isoformat() if event.follow_up_case1_date is not None else None,
+        "followUpCase1BodyPct": _json_ready(event.follow_up_case1_body_pct),
+        "followUpCase1CandleStrength": event.follow_up_case1_candle_strength,
+        "followUpCase1VolumePct": _json_ready(event.follow_up_case1_volume_pct),
+        "followUpCase1VolumeStrength": event.follow_up_case1_volume_strength,
+        "followUpCase2Date": event.follow_up_case2_date.isoformat() if event.follow_up_case2_date is not None else None,
+        "followUpCase2BodyPct": _json_ready(event.follow_up_case2_body_pct),
+        "followUpCase2CandleStrength": event.follow_up_case2_candle_strength,
+        "followUpCase2VolumePct": _json_ready(event.follow_up_case2_volume_pct),
+        "followUpCase2VolumeStrength": event.follow_up_case2_volume_strength,
     }
 
 
@@ -647,7 +657,7 @@ def _summary_breakout_dict(event: AnalyzedBreakout) -> dict[str, Any]:
         "peakDate": event.peak_date.isoformat(),
         "peakPrice": _json_ready(event.peak_price),
         "breakoutDate": event.breakout_date.isoformat(),
-        "entryDate": event.entry_date.isoformat(),
+        "entryDate": event.entry_date.isoformat() if event.entry_date is not None else None,
         "entryPrice": _json_ready(event.entry_price),
         "weeksToBreak": int(event.weeks_to_break),
         "isLongTerm": bool(event.is_long_term),
@@ -669,6 +679,16 @@ def _summary_breakout_dict(event: AnalyzedBreakout) -> dict[str, Any]:
         "followUpCandleStrength": event.follow_up_candle_strength,
         "followUpVolumePct": _json_ready(event.follow_up_volume_pct),
         "followUpVolumeStrength": event.follow_up_volume_strength,
+        "followUpCase1Date": event.follow_up_case1_date.isoformat() if event.follow_up_case1_date is not None else None,
+        "followUpCase1BodyPct": _json_ready(event.follow_up_case1_body_pct),
+        "followUpCase1CandleStrength": event.follow_up_case1_candle_strength,
+        "followUpCase1VolumePct": _json_ready(event.follow_up_case1_volume_pct),
+        "followUpCase1VolumeStrength": event.follow_up_case1_volume_strength,
+        "followUpCase2Date": event.follow_up_case2_date.isoformat() if event.follow_up_case2_date is not None else None,
+        "followUpCase2BodyPct": _json_ready(event.follow_up_case2_body_pct),
+        "followUpCase2CandleStrength": event.follow_up_case2_candle_strength,
+        "followUpCase2VolumePct": _json_ready(event.follow_up_case2_volume_pct),
+        "followUpCase2VolumeStrength": event.follow_up_case2_volume_strength,
     }
 
 
@@ -687,7 +707,7 @@ def _flat_breakout_dict(
         "peakPrice": _json_ready(event.peak_price),
         "breakoutDate": event.breakout_date.isoformat(),
         "breakoutYear": event.breakout_date.year,
-        "entryDate": event.entry_date.isoformat(),
+        "entryDate": event.entry_date.isoformat() if event.entry_date is not None else None,
         "entryPrice": _json_ready(event.entry_price),
         "weeksToBreak": int(event.weeks_to_break),
         "isLongTerm": bool(event.is_long_term),
@@ -712,6 +732,16 @@ def _flat_breakout_dict(
         "followUpCandleStrength": event.follow_up_candle_strength,
         "followUpVolumePct": _json_ready(event.follow_up_volume_pct),
         "followUpVolumeStrength": event.follow_up_volume_strength,
+        "followUpCase1Date": event.follow_up_case1_date.isoformat() if event.follow_up_case1_date is not None else None,
+        "followUpCase1BodyPct": _json_ready(event.follow_up_case1_body_pct),
+        "followUpCase1CandleStrength": event.follow_up_case1_candle_strength,
+        "followUpCase1VolumePct": _json_ready(event.follow_up_case1_volume_pct),
+        "followUpCase1VolumeStrength": event.follow_up_case1_volume_strength,
+        "followUpCase2Date": event.follow_up_case2_date.isoformat() if event.follow_up_case2_date is not None else None,
+        "followUpCase2BodyPct": _json_ready(event.follow_up_case2_body_pct),
+        "followUpCase2CandleStrength": event.follow_up_case2_candle_strength,
+        "followUpCase2VolumePct": _json_ready(event.follow_up_case2_volume_pct),
+        "followUpCase2VolumeStrength": event.follow_up_case2_volume_strength,
     }
 
 

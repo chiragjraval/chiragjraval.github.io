@@ -112,6 +112,16 @@ REQUIRED_SUMMARY_BREAKOUT_KEYS = (
     "followUpCandleStrength",
     "followUpVolumePct",
     "followUpVolumeStrength",
+    "followUpCase1Date",
+    "followUpCase1BodyPct",
+    "followUpCase1CandleStrength",
+    "followUpCase1VolumePct",
+    "followUpCase1VolumeStrength",
+    "followUpCase2Date",
+    "followUpCase2BodyPct",
+    "followUpCase2CandleStrength",
+    "followUpCase2VolumePct",
+    "followUpCase2VolumeStrength",
 )
 
 REQUIRED_BREAKOUTS_KEYS = ("schemaVersion", "generatedAt", "asOfWeek", "breakouts")
@@ -153,6 +163,16 @@ REQUIRED_FLAT_BREAKOUT_KEYS = (
     "followUpCandleStrength",
     "followUpVolumePct",
     "followUpVolumeStrength",
+    "followUpCase1Date",
+    "followUpCase1BodyPct",
+    "followUpCase1CandleStrength",
+    "followUpCase1VolumePct",
+    "followUpCase1VolumeStrength",
+    "followUpCase2Date",
+    "followUpCase2BodyPct",
+    "followUpCase2CandleStrength",
+    "followUpCase2VolumePct",
+    "followUpCase2VolumeStrength",
 )
 
 REQUIRED_STOCK_DETAIL_KEYS = (
@@ -238,6 +258,16 @@ REQUIRED_DETAIL_BREAKOUT_KEYS = (
     "followUpCandleStrength",
     "followUpVolumePct",
     "followUpVolumeStrength",
+    "followUpCase1Date",
+    "followUpCase1BodyPct",
+    "followUpCase1CandleStrength",
+    "followUpCase1VolumePct",
+    "followUpCase1VolumeStrength",
+    "followUpCase2Date",
+    "followUpCase2BodyPct",
+    "followUpCase2CandleStrength",
+    "followUpCase2VolumePct",
+    "followUpCase2VolumeStrength",
 )
 
 REQUIRED_STOCK_WEEKLY_COLUMNS = ("date", "price", "ema50", "volume", "volumeEma50", "momentumScore")
