@@ -134,27 +134,27 @@ Out of scope unless required by a defect discovered during implementation:
 
 ### Start checklist
 
-- [ ] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
-- [ ] Create a document for this phase in the plan folder to capture granular details about the plan execution.
+- [x] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
+- [x] Create a document for this phase in the plan folder to capture granular details about the plan execution.
 
 ### Execution checklist
 
-- [ ] Implement helpers for candle body % (positive body / range), strong-candle tag (`Strong`/`Non-Strong`), volume % vs 50-week EMA volume, and strong-volume tag.
-- [ ] Compute and attach breakout-candle quality metrics/tags: body %, strength tag, volume %, volume-strength tag.
-- [ ] Implement follow-up detection:
+- [x] Implement helpers for candle body % (positive body / range), strong-candle tag (`Strong`/`Non-Strong`), volume % vs 50-week EMA volume, and strong-volume tag.
+- [x] Compute and attach breakout-candle quality metrics/tags: body %, strength tag, volume %, volume-strength tag.
+- [x] Implement follow-up detection:
   - Case 1: candle closes above breakout-candle high while trade is open.
-  - Case 2: price pulls back to broken peak value then shows a strong positive-body candle after touching peak value (per Phase 1 rule).
-- [ ] Compute and attach follow-up quality metrics/tags when follow-up occurs (body %, strength tag, volume %, volume-strength tag) and keep fields null/absent-safe when no follow-up.
-- [ ] Keep single trade entry model (next-week open after breakout candle) and single exit model; ensure tags do not create extra trades.
-- [ ] Add focused unit tests covering strong/non-strong candle, strong/non-strong volume, percentage calculations, follow-up case 1, follow-up case 2, and no-follow-up.
+  - Case 2: price pulls back to broken peak value then shows a strong positive-body candle after touching peak value (per Phase 1 rule; deterministic same-candle interpretation).
+- [x] Compute and attach follow-up quality metrics/tags when follow-up occurs (body %, strength tag, volume %, volume-strength tag) and keep fields null/absent-safe when no follow-up.
+- [x] Keep single trade entry model (next-week open after breakout candle) and single exit model; ensure tags do not create extra trades.
+- [x] Add focused unit tests covering strong/non-strong candle, strong/non-strong volume, percentage calculations, follow-up case 1, follow-up case 2, and no-follow-up.
 
 ### Closeout checklist
 
-- [ ] Capture relevant test/build evidence at the end of the phase and ensure it is updated in the phase-related document.
-- [ ] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
-- [ ] Update the applicable phase checklist in this plan document.
+- [x] Capture relevant test/build evidence at the end of the phase and ensure it is updated in the phase-related document.
+- [x] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
+- [x] Update the applicable phase checklist in this plan document.
 
-**Exit gate:** Pipeline computes correct breakout/follow-up quality tags and percentages for required scenarios, with deterministic tests and no extra trade entries.
+**Exit gate:** Pipeline computes correct breakout/follow-up quality tags and percentages for required scenarios, with deterministic tests and no extra trade entries. (PASS — pipeline pytest `99 passed`; commits recorded below)
 
 ## Phase 4 — Dataset Schema, Serialization, and Contract Propagation
 

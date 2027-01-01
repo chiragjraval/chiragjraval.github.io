@@ -156,6 +156,16 @@ class AnalyzedBreakout:
     fundamentals_quarter: date | None
     sales_durability: float | None
     net_profit_durability: float | None
+    breakout_body_pct: float | None = None
+    breakout_candle_strength: str | None = None
+    breakout_volume_pct: float | None = None
+    breakout_volume_strength: str | None = None
+    follow_up_date: date | None = None
+    follow_up_type: str | None = None
+    follow_up_body_pct: float | None = None
+    follow_up_candle_strength: str | None = None
+    follow_up_volume_pct: float | None = None
+    follow_up_volume_strength: str | None = None
 
 
 @dataclass(frozen=True)
@@ -854,6 +864,47 @@ def _prefer_oldest_peak(existing: AnalyzedBreakout, candidate: AnalyzedBreakout)
     return candidate if candidate.event_id < existing.event_id else existing
 
 
+def _body_pct(row: IndicatorRow) -> float | None:
+    open_price = row.open
+    high = row.high
+    low = row.low
+    close = row.price
+    if open_price is None or high is None or low is None:
+        return None
+    candle_range = high - low
+    if candle_range <= 0 or not math.isfinite(candle_range):
+        return None
+    body = close - open_price
+    pct = (body / candle_range) * 100.0
+    return pct if math.isfinite(pct) else None
+
+
+def _candle_strength(row: IndicatorRow) -> tuple[float | None, str]:
+    pct = _body_pct(row)
+    if pct is None:
+        return None, "Non-Strong"
+    is_strong = row.open is not None and row.price > row.open and pct >= 80.0
+    return pct, ("Strong" if is_strong else "Non-Strong")
+
+
+def _volume_pct(row: IndicatorRow) -> float | None:
+    volume = row.volume
+    avg = row.volume_ema50
+    if volume is None or avg is None:
+        return None
+    if not math.isfinite(volume) or not math.isfinite(avg) or avg <= 0:
+        return None
+    pct = (volume / avg) * 100.0
+    return pct if math.isfinite(pct) else None
+
+
+def _volume_strength(row: IndicatorRow) -> tuple[float | None, str]:
+    pct = _volume_pct(row)
+    if pct is None:
+        return None, "Non-Strong"
+    return pct, ("Strong" if pct >= 200.0 else "Non-Strong")
+
+
 def analyze_breakouts(
     series: IndicatorSeries,
     as_of_week: date,
@@ -975,6 +1026,36 @@ def analyze_breakouts(
             sales_durability = joined.sales_durability
             net_profit_durability = joined.net_profit_durability
 
+        breakout_row = series.row(breakout_index)
+        breakout_body_pct, breakout_candle_strength = _candle_strength(breakout_row)
+        breakout_volume_pct, breakout_volume_strength = _volume_strength(breakout_row)
+
+        follow_up_date = None
+        follow_up_type = None
+        follow_up_body_pct = None
+        follow_up_candle_strength = None
+        follow_up_volume_pct = None
+        follow_up_volume_strength = None
+        follow_up_end = exit_signal_index + 1 if exit_signal_index >= 0 else size
+        for candidate_index in range(breakout_index + 1, follow_up_end):
+            candidate = series.row(candidate_index)
+            is_case1 = candidate.price > _peak_high(breakout_row)
+            candidate_body_pct, candidate_strength = _candle_strength(candidate)
+            is_case2 = (
+                candidate.low is not None
+                and candidate.low <= peak_price + THRESHOLD_EPSILON
+                and candidate.open is not None
+                and candidate.price > candidate.open
+                and candidate_body_pct is not None
+                and candidate_body_pct >= 80.0
+            )
+            if is_case1 or is_case2:
+                follow_up_date = candidate.date
+                follow_up_type = "case1" if is_case1 else "case2"
+                follow_up_body_pct, follow_up_candle_strength = candidate_body_pct, candidate_strength
+                follow_up_volume_pct, follow_up_volume_strength = _volume_strength(candidate)
+                break
+
         event_id = f"{entity_id_prefix}:{peak_date.isoformat()}:{breakout_date.isoformat()}"
         breakouts.append(
             AnalyzedBreakout(
@@ -999,6 +1080,16 @@ def analyze_breakouts(
                 fundamentals_quarter=fundamentals_quarter,
                 sales_durability=sales_durability,
                 net_profit_durability=net_profit_durability,
+                breakout_body_pct=breakout_body_pct,
+                breakout_candle_strength=breakout_candle_strength,
+                breakout_volume_pct=breakout_volume_pct,
+                breakout_volume_strength=breakout_volume_strength,
+                follow_up_date=follow_up_date,
+                follow_up_type=follow_up_type,
+                follow_up_body_pct=follow_up_body_pct,
+                follow_up_candle_strength=follow_up_candle_strength,
+                follow_up_volume_pct=follow_up_volume_pct,
+                follow_up_volume_strength=follow_up_volume_strength,
             )
         )
 

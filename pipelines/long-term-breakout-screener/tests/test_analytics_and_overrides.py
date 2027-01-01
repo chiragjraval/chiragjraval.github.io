@@ -799,3 +799,104 @@ def test_exit_signal_on_last_bar_keeps_trade_open_pending_execution() -> None:
     assert event.status == "OPEN"
     assert event.exit_date == date(2025, 7, 4)
     assert event.exit_price == pytest.approx(80.0)  # mark-to-market fallback; execution pending
+
+def _row(i, *, o, h, l, c, v=1000.0, vavg=1000.0, st=80.0, ema=80.0):
+    return IndicatorRow(
+        date=date(2025, 1, 3) + timedelta(days=7 * i),
+        price=c,
+        open=o,
+        high=h,
+        low=l,
+        ema50=ema,
+        volume=v,
+        volume_ema50=vavg,
+        roc13=None, roc26=None, roc52=None,
+        benchmark_roc26=None, relative_return=None, absolute_score=None, relative_score=None,
+        momentum_score=50.0,
+        ema50_high=ema, ema50_low=ema, supertrend=st, supertrend_direction="UP",
+    )
+
+
+def _base_rows_for_breakout():
+    # 26 rows. Peak at index 5 (high 100). Breakout signal at index 12 close > 102.
+    rows = []
+    for i in range(26):
+        o=h=l=c=90.0
+        if i == 5:
+            o,h,l,c = 95.0, 100.0, 90.0, 99.0  # peak candle
+        elif i == 12:
+            o,h,l,c = 100.0, 110.0, 99.0, 108.0  # breakout signal candle (strong body, high vol)
+        rows.append(_row(i, o=o, h=h, l=l, c=c, st=80.0))
+    return rows
+
+
+def test_breakout_candle_strength_and_volume_tags() -> None:
+    rows = _base_rows_for_breakout()
+    # breakout candle index 12: body=(108-100)=8, range=(110-99)=11 => 72.73% Non-Strong
+    rows[12] = _row(12, o=100.0, h=110.0, l=99.0, c=108.0, v=2500.0, vavg=1000.0, st=80.0)
+    # entry at 13 open
+    rows[13] = _row(13, o=109.0, h=112.0, l=108.0, c=111.0, v=1000.0, vavg=1000.0, st=80.0)
+    analysis = analyze_breakouts(IndicatorSeries(tuple(rows)), date(2025, 7, 4), "stock:1")
+    assert len(analysis.breakouts) == 1
+    e = analysis.breakouts[0]
+    assert e.entry_date == rows[13].date
+    assert e.breakout_body_pct == pytest.approx((8.0 / 11.0) * 100.0)
+    assert e.breakout_candle_strength == "Non-Strong"
+    assert e.breakout_volume_pct == pytest.approx(250.0)
+    assert e.breakout_volume_strength == "Strong"
+
+
+def test_breakout_candle_strong_body_and_non_strong_volume() -> None:
+    rows = _base_rows_for_breakout()
+    # strong body: (109-100)/(110-100)=90%
+    rows[12] = _row(12, o=100.0, h=110.0, l=100.0, c=109.0, v=1500.0, vavg=1000.0, st=80.0)
+    rows[13] = _row(13, o=110.0, h=111.0, l=108.0, c=110.0, v=1000.0, vavg=1000.0, st=80.0)
+    e = analyze_breakouts(IndicatorSeries(tuple(rows)), date(2025, 7, 4), "stock:1").breakouts[0]
+    assert e.breakout_body_pct == pytest.approx(90.0)
+    assert e.breakout_candle_strength == "Strong"
+    assert e.breakout_volume_pct == pytest.approx(150.0)
+    assert e.breakout_volume_strength == "Non-Strong"
+
+
+def test_follow_up_case1_close_above_breakout_high() -> None:
+    rows = _base_rows_for_breakout()
+    rows[12] = _row(12, o=100.0, h=110.0, l=99.0, c=108.0, v=1000.0, vavg=1000.0, st=80.0)  # breakout
+    rows[13] = _row(13, o=109.0, h=111.0, l=108.0, c=110.0, v=1000.0, vavg=1000.0, st=80.0)  # entry exec
+    # case 1: close 112 > breakout high 110
+    rows[14] = _row(14, o=110.0, h=113.0, l=109.0, c=112.0, v=3000.0, vavg=1000.0, st=80.0)
+    e = analyze_breakouts(IndicatorSeries(tuple(rows)), date(2025, 7, 4), "stock:1").breakouts[0]
+    assert e.follow_up_date == rows[14].date
+    assert e.follow_up_type == "case1"
+    assert e.follow_up_body_pct == pytest.approx((2.0 / 4.0) * 100.0)
+    assert e.follow_up_candle_strength == "Non-Strong"
+    assert e.follow_up_volume_pct == pytest.approx(300.0)
+    assert e.follow_up_volume_strength == "Strong"
+
+
+def test_follow_up_case2_pullback_to_peak_then_strong_positive_candle() -> None:
+    rows = _base_rows_for_breakout()
+    rows[12] = _row(12, o=100.0, h=110.0, l=99.0, c=108.0, v=1000.0, vavg=1000.0, st=80.0)  # breakout
+    rows[13] = _row(13, o=109.0, h=111.0, l=108.0, c=110.0, v=1000.0, vavg=1000.0, st=80.0)  # entry
+    # pullback touches peak price 100 (low <= 100) and strong positive body: (109-100)/(110-99)=81.8%
+    rows[14] = _row(14, o=100.0, h=110.0, l=99.0, c=109.0, v=2200.0, vavg=1000.0, st=80.0)
+    e = analyze_breakouts(IndicatorSeries(tuple(rows)), date(2025, 7, 4), "stock:1").breakouts[0]
+    assert e.follow_up_date == rows[14].date
+    assert e.follow_up_type == "case2"
+    assert e.follow_up_body_pct == pytest.approx((9.0 / 11.0) * 100.0)
+    assert e.follow_up_candle_strength == "Strong"
+    assert e.follow_up_volume_pct == pytest.approx(220.0)
+    assert e.follow_up_volume_strength == "Strong"
+
+
+def test_no_follow_up_when_conditions_not_met() -> None:
+    rows = _base_rows_for_breakout()
+    rows[12] = _row(12, o=100.0, h=110.0, l=99.0, c=108.0, v=1000.0, vavg=1000.0, st=80.0)
+    rows[13] = _row(13, o=109.0, h=109.5, l=107.0, c=108.0, v=1000.0, vavg=1000.0, st=80.0)
+    rows[14] = _row(14, o=108.0, h=109.0, l=106.0, c=107.0, v=1000.0, vavg=1000.0, st=80.0)
+    e = analyze_breakouts(IndicatorSeries(tuple(rows)), date(2025, 7, 4), "stock:1").breakouts[0]
+    assert e.follow_up_date is None
+    assert e.follow_up_type is None
+    assert e.follow_up_body_pct is None
+    assert e.follow_up_candle_strength is None
+    assert e.follow_up_volume_pct is None
+    assert e.follow_up_volume_strength is None

@@ -628,6 +628,16 @@ def _detail_breakout_dict(event: AnalyzedBreakout) -> dict[str, Any]:
         "momentumScore": _json_ready(event.momentum_score),
         "fundamentalsScore": _json_ready(event.fundamentals_score),
         "fundamentalsQuarter": event.fundamentals_quarter.isoformat() if event.fundamentals_quarter is not None else None,
+        "breakoutBodyPct": _json_ready(event.breakout_body_pct),
+        "breakoutCandleStrength": event.breakout_candle_strength,
+        "breakoutVolumePct": _json_ready(event.breakout_volume_pct),
+        "breakoutVolumeStrength": event.breakout_volume_strength,
+        "followUpDate": event.follow_up_date.isoformat() if event.follow_up_date is not None else None,
+        "followUpType": event.follow_up_type,
+        "followUpBodyPct": _json_ready(event.follow_up_body_pct),
+        "followUpCandleStrength": event.follow_up_candle_strength,
+        "followUpVolumePct": _json_ready(event.follow_up_volume_pct),
+        "followUpVolumeStrength": event.follow_up_volume_strength,
     }
 
 
@@ -649,6 +659,16 @@ def _summary_breakout_dict(event: AnalyzedBreakout) -> dict[str, Any]:
         "returnPct": _json_ready(event.return_pct),
         "momentumScore": _json_ready(event.momentum_score),
         "fundamentalsScore": _json_ready(event.fundamentals_score),
+        "breakoutBodyPct": _json_ready(event.breakout_body_pct),
+        "breakoutCandleStrength": event.breakout_candle_strength,
+        "breakoutVolumePct": _json_ready(event.breakout_volume_pct),
+        "breakoutVolumeStrength": event.breakout_volume_strength,
+        "followUpDate": event.follow_up_date.isoformat() if event.follow_up_date is not None else None,
+        "followUpType": event.follow_up_type,
+        "followUpBodyPct": _json_ready(event.follow_up_body_pct),
+        "followUpCandleStrength": event.follow_up_candle_strength,
+        "followUpVolumePct": _json_ready(event.follow_up_volume_pct),
+        "followUpVolumeStrength": event.follow_up_volume_strength,
     }
 
 
@@ -682,6 +702,16 @@ def _flat_breakout_dict(
         "fundamentalsQuarter": event.fundamentals_quarter.isoformat() if event.fundamentals_quarter is not None else None,
         "salesDurability": _json_ready(event.sales_durability),
         "netProfitDurability": _json_ready(event.net_profit_durability),
+        "breakoutBodyPct": _json_ready(event.breakout_body_pct),
+        "breakoutCandleStrength": event.breakout_candle_strength,
+        "breakoutVolumePct": _json_ready(event.breakout_volume_pct),
+        "breakoutVolumeStrength": event.breakout_volume_strength,
+        "followUpDate": event.follow_up_date.isoformat() if event.follow_up_date is not None else None,
+        "followUpType": event.follow_up_type,
+        "followUpBodyPct": _json_ready(event.follow_up_body_pct),
+        "followUpCandleStrength": event.follow_up_candle_strength,
+        "followUpVolumePct": _json_ready(event.follow_up_volume_pct),
+        "followUpVolumeStrength": event.follow_up_volume_strength,
     }
 
 

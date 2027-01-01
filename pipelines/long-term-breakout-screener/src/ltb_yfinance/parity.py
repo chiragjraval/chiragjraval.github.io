@@ -102,6 +102,16 @@ REQUIRED_SUMMARY_BREAKOUT_KEYS = (
     "returnPct",
     "momentumScore",
     "fundamentalsScore",
+    "breakoutBodyPct",
+    "breakoutCandleStrength",
+    "breakoutVolumePct",
+    "breakoutVolumeStrength",
+    "followUpDate",
+    "followUpType",
+    "followUpBodyPct",
+    "followUpCandleStrength",
+    "followUpVolumePct",
+    "followUpVolumeStrength",
 )
 
 REQUIRED_BREAKOUTS_KEYS = ("schemaVersion", "generatedAt", "asOfWeek", "breakouts")
@@ -133,6 +143,16 @@ REQUIRED_FLAT_BREAKOUT_KEYS = (
     "fundamentalsQuarter",
     "salesDurability",
     "netProfitDurability",
+    "breakoutBodyPct",
+    "breakoutCandleStrength",
+    "breakoutVolumePct",
+    "breakoutVolumeStrength",
+    "followUpDate",
+    "followUpType",
+    "followUpBodyPct",
+    "followUpCandleStrength",
+    "followUpVolumePct",
+    "followUpVolumeStrength",
 )
 
 REQUIRED_STOCK_DETAIL_KEYS = (
@@ -208,6 +228,16 @@ REQUIRED_DETAIL_BREAKOUT_KEYS = (
     "momentumScore",
     "fundamentalsScore",
     "fundamentalsQuarter",
+    "breakoutBodyPct",
+    "breakoutCandleStrength",
+    "breakoutVolumePct",
+    "breakoutVolumeStrength",
+    "followUpDate",
+    "followUpType",
+    "followUpBodyPct",
+    "followUpCandleStrength",
+    "followUpVolumePct",
+    "followUpVolumeStrength",
 )
 
 REQUIRED_STOCK_WEEKLY_COLUMNS = ("date", "price", "ema50", "volume", "volumeEma50", "momentumScore")
