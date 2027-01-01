@@ -141,8 +141,8 @@ class AnalyzedBreakout:
     peak_price: float
     breakout_index: int
     breakout_date: date
-    entry_date: date
-    entry_price: float
+    entry_date: date | None
+    entry_price: float | None
     weeks_to_break: int
     is_long_term: bool
     is_ath: bool
@@ -984,29 +984,37 @@ def analyze_breakouts(
 
         # Entry executes at next week's open after breakout signal candle.
         entry_index = breakout_index + 1
+        entry_date = None
+        entry_price = None
+        pending_entry = False
         if entry_index >= size:
-            continue
-        entry_row = series.row(entry_index)
-        if entry_row.open is None or not math.isfinite(entry_row.open) or entry_row.open <= 0:
-            continue
-        entry_date = entry_row.date
-        entry_price = float(entry_row.open)
+            pending_entry = True
+        else:
+            entry_row = series.row(entry_index)
+            if entry_row.open is None or not math.isfinite(entry_row.open) or entry_row.open <= 0:
+                # Missing/invalid next open: cannot execute this signal.
+                continue
+            entry_date = entry_row.date
+            entry_price = float(entry_row.open)
         weeks_to_break = breakout_index - index
         is_long_term = weeks_to_break >= LONG_TERM_MIN_WEEKS
 
         # Exit executes at next week's open after close-below-supertrend signal.
         exit_signal_index = -1
-        for candidate_index in range(entry_index, size):
-            candidate = series.row(candidate_index)
-            if candidate.supertrend is not None and candidate.price < candidate.supertrend:
-                exit_signal_index = candidate_index
-                break
+        if not pending_entry:
+            for candidate_index in range(entry_index, size):
+                candidate = series.row(candidate_index)
+                if candidate.supertrend is not None and candidate.price < candidate.supertrend:
+                    exit_signal_index = candidate_index
+                    break
 
         exit_date: date | None = None
         exit_price: float | None = None
         hold_weeks: int | None = None
         status = "OPEN"
-        if exit_signal_index >= 0:
+        if pending_entry:
+            status = "PENDING_ENTRY"
+        elif exit_signal_index >= 0:
             exit_execution_index = exit_signal_index + 1
             if exit_execution_index < size:
                 exit_row = series.row(exit_execution_index)
@@ -1017,13 +1025,17 @@ def analyze_breakouts(
                     hold_weeks = exit_execution_index - entry_index
             # If exit signal exists but next open is unavailable, keep OPEN/pending.
 
-        if status != "CLOSED":
+        if status == "OPEN":
             latest_index = size - 1
             exit_date = as_of_week
             exit_price = float(series.row(latest_index).price)
             hold_weeks = latest_index - entry_index
 
-        return_pct = (exit_price / entry_price - 1.0) * 100.0 if exit_price is not None else None
+        return_pct = (
+            (exit_price / entry_price - 1.0) * 100.0
+            if (exit_price is not None and entry_price is not None and entry_price > 0)
+            else None
+        )
 
         fundamentals_score: float | None = None
         fundamentals_quarter: date | None = None

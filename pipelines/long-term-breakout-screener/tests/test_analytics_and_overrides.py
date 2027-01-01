@@ -764,7 +764,7 @@ def test_overrides_apply_strictly_before_ex_date_and_compound() -> None:
 
 
 
-def test_no_entry_when_breakout_signal_is_on_last_bar() -> None:
+def test_breakout_signal_on_last_bar_emits_pending_entry() -> None:
     closes = [90.0] * 26
     highs = [95.0] * 26
     closes[5] = 100.0
@@ -774,7 +774,16 @@ def test_no_entry_when_breakout_signal_is_on_last_bar() -> None:
     series = IndicatorSeries(tuple(_make_series(26, closes=closes, highs=highs, supertrends=[80.0] * 26)))
     analysis = analyze_breakouts(series, date(2025, 7, 4), "stock:1")
     assert [p for p in analysis.peaks if p.status == "BROKEN"]
-    assert analysis.breakouts == ()
+    assert len(analysis.breakouts) == 1
+    e = analysis.breakouts[0]
+    assert e.status == "PENDING_ENTRY"
+    assert e.breakout_date == date(2025, 6, 27)
+    assert e.entry_date is None
+    assert e.entry_price is None
+    assert e.exit_date is None
+    assert e.exit_price is None
+    assert e.hold_weeks is None
+    assert e.return_pct is None
 
 
 def test_exit_signal_on_last_bar_keeps_trade_open_pending_execution() -> None:

@@ -1,6 +1,7 @@
 const STATUS_TONES = {
   OPEN: 'positive',
   CLOSED: 'neutral',
+  PENDING_ENTRY: 'warning',
   BROKEN: 'warning',
   UNBROKEN: 'neutral',
   'LONG-TERM': 'brand',

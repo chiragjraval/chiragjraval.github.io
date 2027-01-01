@@ -119,6 +119,10 @@ test('shared filters preserve ATH, term, and duration invariants across transiti
     minWeeks: 50,
     minMomentum: 0,
     minFundamentals: 0,
+    breakoutCandleQuality: 'all',
+    breakoutVolumeQuality: 'all',
+    followUpCandleQuality: 'all',
+    followUpVolumeQuality: 'all',
   });
   assert.deepEqual(normalizeSharedFilters({ minWeeks: 50 }), defaults);
   assert.equal(updateSharedMinMomentum(defaults, 0).minMomentum, 0);
@@ -158,6 +162,10 @@ test('shared filters preserve ATH, term, and duration invariants across transiti
     minWeeks: 1,
     minMomentum: 100,
     minFundamentals: 0,
+    breakoutCandleQuality: 'all',
+    breakoutVolumeQuality: 'all',
+    followUpCandleQuality: 'all',
+    followUpVolumeQuality: 'all',
   });
 });
 
@@ -187,6 +195,10 @@ test('shared filter presets apply and match exact canonical state', () => {
     minWeeks: 1,
     minMomentum: 0,
     minFundamentals: 0,
+    breakoutCandleQuality: 'all',
+    breakoutVolumeQuality: 'all',
+    followUpCandleQuality: 'all',
+    followUpVolumeQuality: 'all',
   });
   assert.equal(matchSharedFilterPreset({ ...createDefaultSharedFilters(), minMomentum: 90 }), null);
   assert.equal(matchSharedFilterPreset({ ...createDefaultSharedFilters(), minFundamentals: 60 }), null);

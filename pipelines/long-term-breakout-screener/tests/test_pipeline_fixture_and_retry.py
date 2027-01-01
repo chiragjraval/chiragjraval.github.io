@@ -168,18 +168,27 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert xyz["dailyFile"] == "daily/stocks/2726.json"
     assert xyz["latestDate"] == "2026-12-11"
     assert xyz["latestPrice"] == pytest.approx(160.0)
-    # Next-week-open execution: last-bar breakout cannot execute entry (no next candle).
-    assert xyz["isLongTermBreakoutThisWeek"] is False
-    assert xyz["thisWeekBreakouts"] == []
-    assert xyz["longTermBreakoutCount"] == 1
+    # Last-bar breakout emits PENDING_ENTRY (visible) but entry cannot execute without next open.
+    assert xyz["isLongTermBreakoutThisWeek"] is True
+    assert len(xyz["thisWeekBreakouts"]) == 1
+    tw = xyz["thisWeekBreakouts"][0]
+    assert tw["status"] == "PENDING_ENTRY"
+    assert tw["entryDate"] is None
+    assert tw["entryPrice"] is None
+    assert tw["isLongTerm"] is True
+    assert xyz["longTermBreakoutCount"] == 2
     assert xyz["openTradeCount"] == 0
 
     abc = stocks["100"]
     assert abc["detailFile"] == "details/stocks/100.json"
     assert abc["dailyFile"] == "daily/stocks/100.json"
-    # Next-week-open execution: last-bar breakout cannot execute entry (no next candle).
+    # Last-bar breakout emits PENDING_ENTRY (visible) but entry cannot execute without next open.
     assert abc["isLongTermBreakoutThisWeek"] is False
-    assert abc["thisWeekBreakouts"] == []
+    assert len(abc["thisWeekBreakouts"]) == 1
+    abc_tw = abc["thisWeekBreakouts"][0]
+    assert abc_tw["status"] == "PENDING_ENTRY"
+    assert abc_tw["entryDate"] is None
+    assert abc_tw["isLongTerm"] is False
     assert abc["longTermBreakoutCount"] == 0
     assert abc["openTradeCount"] == 0
 
@@ -244,7 +253,13 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     ]
     assert len(xyz_detail["quarterly"]["rows"]) == 12
     assert len(xyz_detail["peaks"]) == 2
-    assert len(xyz_detail["breakouts"]) == 1
+    assert len(xyz_detail["breakouts"]) == 2
+    xyz_pending = next(e for e in xyz_detail["breakouts"] if e["status"] == "PENDING_ENTRY")
+    assert xyz_pending["breakoutDate"] == "2026-12-11"
+    assert xyz_pending["entryDate"] is None
+    assert xyz_pending["entryPrice"] is None
+    assert xyz_pending["exitDate"] is None
+    assert xyz_pending["returnPct"] is None
     assert xyz_detail["priceSource"] == "yfinance"
     assert xyz_detail["adjustmentMode"] == "yfinance_auto_adjust_false"
     assert xyz_detail["generatedBy"] == "ltb-yfinance"
@@ -309,8 +324,10 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert xyz_daily["daily"]["rows"][-1][10] in {"UP", "DOWN"}
 
     abc_detail = _read_json(output_dir / "details/stocks/100.json")
-    # Next-week-open execution: last-bar breakout cannot execute entry (no next candle).
-    assert abc_detail["breakouts"] == []
+    # Last-bar breakout emits PENDING_ENTRY (visible) but entry cannot execute without next open.
+    assert len(abc_detail["breakouts"]) == 1
+    assert abc_detail["breakouts"][0]["status"] == "PENDING_ENTRY"
+    assert abc_detail["breakouts"][0]["entryDate"] is None
     assert abc_detail["selectedSymbol"] == "ABC.NS"
     abc_daily = _read_json(output_dir / "daily/stocks/100.json")
     assert abc_daily["entity"] == abc_detail["entity"]
@@ -326,25 +343,31 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert breakouts["adjustmentMode"] == "yfinance_auto_adjust_false"
     assert breakouts["generatedBy"] == "ltb-yfinance"
     flat = breakouts["breakouts"]
-    # Next-week-open execution drops last-bar non-executable breakouts.
-    assert len(flat) == 1
-    assert flat[0]["eventId"] == "stock:2726:2024-06-21:2025-08-15"
-    assert flat[0]["screenerCompanyId"] == "2726"
-    assert flat[0]["breakoutYear"] == 2025
-    assert flat[0]["entryDate"] == "2025-08-22"
-    assert flat[0]["entryPrice"] == pytest.approx(109.56)
-    assert flat[0]["status"] == "CLOSED"
-    assert flat[0]["exitDate"] == "2025-10-17"
-    assert flat[0]["exitPrice"] == pytest.approx(132.44)
-    assert flat[0]["holdWeeks"] == 8
-    assert flat[0]["salesDurability"] is not None
-    assert flat[0]["netProfitDurability"] is not None
+    # Includes executed breakout + pending-entry signals (no next-week open yet).
+    assert len(flat) == 3
+    closed = next(e for e in flat if e["eventId"] == "stock:2726:2024-06-21:2025-08-15")
+    assert closed["screenerCompanyId"] == "2726"
+    assert closed["breakoutYear"] == 2025
+    assert closed["entryDate"] == "2025-08-22"
+    assert closed["entryPrice"] == pytest.approx(109.56)
+    assert closed["status"] == "CLOSED"
+    assert closed["exitDate"] == "2025-10-17"
+    assert closed["exitPrice"] == pytest.approx(132.44)
+    assert closed["holdWeeks"] == 8
+    assert closed["salesDurability"] is not None
+    assert closed["netProfitDurability"] is not None
+    pending_xyz = next(e for e in flat if e["eventId"] == "stock:2726:2025-09-19:2026-12-11")
+    assert pending_xyz["status"] == "PENDING_ENTRY"
+    assert pending_xyz["entryDate"] is None
+    assert pending_xyz["entryPrice"] is None
+    pending_abc = next(e for e in flat if e["eventId"] == "stock:100:2026-10-02:2026-12-11")
+    assert pending_abc["status"] == "PENDING_ENTRY"
 
     indices = {index["indexId"]: index for index in summary["indices"]}
     assert set(indices) == {"nifty-50", "nifty-500", "nifty-midcap-150", "nifty-smallcap-250"}
-    # Last-bar breakouts are not executable without a next-week open.
-    assert indices["nifty-50"]["isBreakoutThisWeek"] is False
-    assert indices["nifty-50"]["breakoutCount"] == 0
+    # Last-bar breakout emits PENDING_ENTRY (visible) but cannot execute entry.
+    assert indices["nifty-50"]["isBreakoutThisWeek"] is True
+    assert indices["nifty-50"]["breakoutCount"] == 1
     assert indices["nifty-500"]["isBreakoutThisWeek"] is False
     assert indices["nifty-500"]["breakoutCount"] == 0
     assert indices["nifty-50"]["screenerCompanyLink"] == "https://www.screener.in/company/NIFTY/"
@@ -356,7 +379,8 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert nifty50_detail["entity"]["id"] == "index:nifty-50"
     assert nifty50_detail["entity"]["screenerCompanyLink"] == "https://www.screener.in/company/NIFTY/"
     assert len(nifty50_detail["peaks"]) == 2
-    assert len(nifty50_detail["breakouts"]) == 0
+    assert len(nifty50_detail["breakouts"]) == 1
+    assert nifty50_detail["breakouts"][0]["status"] == "PENDING_ENTRY"
     assert "quarterly" not in nifty50_detail
     assert nifty50_detail["priceSource"] == "screener"
     assert nifty50_detail["generatedBy"] == "ltb-yfinance"
@@ -846,8 +870,8 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
     before_xyz_summary = copy.deepcopy(initial_summary["stocks"][0])
     before_breakouts = _read_json(output_dir / "breakouts.json")["breakouts"]
     before_xyz_events = [copy.deepcopy(event) for event in before_breakouts if event["screenerCompanyId"] == "2726"]
-    # Next-week-open execution: last-bar breakout cannot execute entry.
-    assert len(before_xyz_events) == 1
+    # XYZ has 1 executed closed breakout + 1 pending-entry signal (last bar, no next open).
+    assert len(before_xyz_events) == 2
 
     retry_now = datetime(2026, 12, 18, 16, 0, tzinfo=timezone.utc)
     retry_config = _fixture_config(
@@ -880,8 +904,9 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
     assert set(merged_stocks) == {"2726", "100"}
     assert merged_stocks["2726"] == before_xyz_summary
     assert merged_stocks["100"]["companyCode"] == "ABC"
-    # Next-week-open execution: last-bar breakout cannot execute entry (no next candle).
-    assert merged_stocks["100"]["thisWeekBreakouts"] == []
+    # Last-bar breakout emits PENDING_ENTRY (visible) but entry cannot execute (no next candle).
+    assert len(merged_stocks["100"]["thisWeekBreakouts"]) == 1
+    assert merged_stocks["100"]["thisWeekBreakouts"][0]["status"] == "PENDING_ENTRY"
 
     # Untouched stock/index details and daily files must remain byte-for-byte unchanged.
     assert (output_dir / "details/stocks/2726.json").read_bytes() == before_xyz_detail
@@ -915,13 +940,15 @@ def test_retry_failed_merges_only_targeted_stock_and_preserves_untouched_files(t
 
     merged_breakouts = _read_json(output_dir / "breakouts.json")
     assert merged_breakouts["generatedAt"] == "2026-12-18T21:30:00"
-    # Next-week-open execution: only XYZ's executable breakout remains.
-    assert len(merged_breakouts["breakouts"]) == 1
+    # XYZ keeps its existing events (including pending-entry signal); ABC adds its pending-entry signal.
+    assert len(merged_breakouts["breakouts"]) == 3
     merged_xyz_events = [
         event for event in merged_breakouts["breakouts"] if event["screenerCompanyId"] == "2726"
     ]
     assert merged_xyz_events == before_xyz_events
-    assert not any(event["screenerCompanyId"] == "100" for event in merged_breakouts["breakouts"])
+    abc_events = [event for event in merged_breakouts["breakouts"] if event["screenerCompanyId"] == "100"]
+    assert len(abc_events) == 1
+    assert abc_events[0]["status"] == "PENDING_ENTRY"
 
     saved = load_mapping(mapping_path)
     assert saved.stocks["100"]["status"] == "verified"

@@ -11,6 +11,10 @@ import {
   updateSharedMinFundamentals,
   updateSharedMinMomentum,
   updateSharedMinWeeks,
+  setSharedBreakoutCandleQuality,
+  setSharedBreakoutVolumeQuality,
+  setSharedFollowUpCandleQuality,
+  setSharedFollowUpVolumeQuality,
 } from '../utils/breakoutFilters.js';
 
 const TYPE_OPTIONS = [
@@ -29,6 +33,12 @@ const SCORE_OPTIONS = [
   { value: 'all', label: 'All' },
   { value: 'medium', label: '>=70' },
   { value: 'high', label: '>=90' },
+];
+
+const QUALITY_OPTIONS = [
+  { value: 'all', label: 'All' },
+  { value: 'strong', label: 'Strong' },
+  { value: 'non-strong', label: 'Non-strong' },
 ];
 
 function NumberThresholdInput({ id, label, value, min, max, step = 1, onChange, width = '3.25rem' }) {
@@ -231,6 +241,62 @@ export default function SharedFilterPanel({
             max={100}
             onChange={(value) => onChange?.(updateSharedMinFundamentals(filters, value))}
           />
+        </FilterGroup>
+
+        <FilterGroup label="B/O candle">
+          <div className="ltb-segmented-control" role="group" aria-label="Breakout candle quality">
+            {QUALITY_OPTIONS.map((option) => {
+              const active = (filters.breakoutCandleQuality || 'all') === option.value;
+              return (
+                <button key={option.value} type="button" className={`ltb-segment-button${active ? ' is-active' : ''}`} aria-pressed={active}
+                  onClick={() => onChange?.(setSharedBreakoutCandleQuality(filters, option.value))}>
+                  {option.label}
+                </button>
+              );
+            })}
+          </div>
+        </FilterGroup>
+
+        <FilterGroup label="B/O volume">
+          <div className="ltb-segmented-control" role="group" aria-label="Breakout volume quality">
+            {QUALITY_OPTIONS.map((option) => {
+              const active = (filters.breakoutVolumeQuality || 'all') === option.value;
+              return (
+                <button key={option.value} type="button" className={`ltb-segment-button${active ? ' is-active' : ''}`} aria-pressed={active}
+                  onClick={() => onChange?.(setSharedBreakoutVolumeQuality(filters, option.value))}>
+                  {option.label}
+                </button>
+              );
+            })}
+          </div>
+        </FilterGroup>
+
+        <FilterGroup label="F/U candle">
+          <div className="ltb-segmented-control" role="group" aria-label="Follow-up candle quality">
+            {QUALITY_OPTIONS.map((option) => {
+              const active = (filters.followUpCandleQuality || 'all') === option.value;
+              return (
+                <button key={option.value} type="button" className={`ltb-segment-button${active ? ' is-active' : ''}`} aria-pressed={active}
+                  onClick={() => onChange?.(setSharedFollowUpCandleQuality(filters, option.value))}>
+                  {option.label}
+                </button>
+              );
+            })}
+          </div>
+        </FilterGroup>
+
+        <FilterGroup label="F/U volume">
+          <div className="ltb-segmented-control" role="group" aria-label="Follow-up volume quality">
+            {QUALITY_OPTIONS.map((option) => {
+              const active = (filters.followUpVolumeQuality || 'all') === option.value;
+              return (
+                <button key={option.value} type="button" className={`ltb-segment-button${active ? ' is-active' : ''}`} aria-pressed={active}
+                  onClick={() => onChange?.(setSharedFollowUpVolumeQuality(filters, option.value))}>
+                  {option.label}
+                </button>
+              );
+            })}
+          </div>
         </FilterGroup>
       </div>
     </div>

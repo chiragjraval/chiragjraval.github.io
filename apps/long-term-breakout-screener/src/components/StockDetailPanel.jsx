@@ -103,7 +103,7 @@ function HoldWeeksCell({ event }) {
   if (!event || !Number.isFinite(event.holdWeeks)) {
     return '—';
   }
-  const status = event.status === 'OPEN' ? 'Open' : 'Closed';
+  const status = event.status === 'OPEN' ? 'Open' : event.status === 'PENDING_ENTRY' ? 'Pending' : 'Closed';
   const label = `${status} trade held for ${event.holdWeeks} ${event.holdWeeks === 1 ? 'week' : 'weeks'}`;
   return (
     <span className="ltb-hold-value" title={label} aria-label={label}>
@@ -126,6 +126,14 @@ function followUpLabel(row) {
   const type = row.followUpType === 'case1' ? 'C1' : row.followUpType === 'case2' ? 'C2' : '';
   const date = formatDate(row.followUpDate);
   return type ? `${type} ${date}` : date;
+}
+
+function caseFollowUpLabel(row, n) {
+  const date = row?.[`followUpCase${n}Date`];
+  if (!date) return '—';
+  const candle = qualityLabel(row[`followUpCase${n}CandleStrength`], row[`followUpCase${n}BodyPct`]);
+  const vol = qualityLabel(row[`followUpCase${n}VolumeStrength`], row[`followUpCase${n}VolumePct`]);
+  return `${formatDate(date)} · candle ${candle} · vol ${vol}`;
 }
 
 function breakoutColumns() {
@@ -162,19 +170,14 @@ function breakoutColumns() {
       render: (row) => qualityLabel(row.breakoutVolumeStrength, row.breakoutVolumePct),
     },
     {
-      key: 'followUpDate',
-      header: 'Follow-up',
-      render: (row) => followUpLabel(row),
+      key: 'followUpCase1Date',
+      header: 'Case 1 (close>BO high)',
+      render: (row) => caseFollowUpLabel(row, 1),
     },
     {
-      key: 'followUpCandleStrength',
-      header: 'F/U candle',
-      render: (row) => row?.followUpDate ? qualityLabel(row.followUpCandleStrength, row.followUpBodyPct) : '—',
-    },
-    {
-      key: 'followUpVolumeStrength',
-      header: 'F/U volume',
-      render: (row) => row?.followUpDate ? qualityLabel(row.followUpVolumeStrength, row.followUpVolumePct) : '—',
+      key: 'followUpCase2Date',
+      header: 'Case 2 (pullback to peak)',
+      render: (row) => caseFollowUpLabel(row, 2),
     },
     {
       key: 'weeksToBreak',

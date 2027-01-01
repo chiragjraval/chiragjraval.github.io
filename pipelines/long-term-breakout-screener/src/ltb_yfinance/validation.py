@@ -763,7 +763,6 @@ def _validate_flat_breakouts(dataset: AssembledDataset, summary: dict[str, Any])
         _require(weeks > 0, f"{event_ctx}.weeksToBreak must be positive")
         _require(event.get("isLongTerm") == (weeks >= LONG_TERM_MIN_WEEKS), f"{event_ctx}.isLongTerm inconsistent with weeksToBreak")
         _require(isinstance(event.get("isAth"), bool), f"{event_ctx}.isAth must be boolean")
-        _number(event.get("returnPct"), f"{event_ctx}.returnPct")
         _score_or_none(event.get("momentumScore"), f"{event_ctx}.momentumScore")
         _score_or_none(event.get("fundamentalsScore"), f"{event_ctx}.fundamentalsScore")
         if event.get("fundamentalsQuarter") is not None:

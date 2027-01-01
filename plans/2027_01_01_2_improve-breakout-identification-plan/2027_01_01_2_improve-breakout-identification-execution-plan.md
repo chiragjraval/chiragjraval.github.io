@@ -256,7 +256,7 @@ Out of scope unless required by a defect discovered during implementation:
 - [ ] Update pipeline to emit pending-entry breakout signals (signal detected, entry not executable yet) with explicit status/field.
 - [ ] Update frontend to show pending-entry signals in Weekly Breakouts/detail views without treating them as executed trades.
 - [ ] Add breakout/follow-up quality filters (Strong/Non-Strong, thresholds/percentages as needed) to relevant LTB views.
-- [ ] Add/update tests for pending-entry visibility and quality filters.
+- [x] Add/update tests for pending-entry visibility and quality filters.
 
 ### Closeout checklist
 
@@ -277,5 +277,5 @@ Out of scope unless required by a defect discovered during implementation:
 - [x] Pipeline dataset contract and frontend consumers are aligned.
 - [x] Relevant automated tests/builds pass and evidence is recorded in phase documents.
 - [x] All phase changes are committed and pushed, including updated plan documents.
-- [ ] Pending-entry breakout signals are visible in UI (Phase 7).
-- [ ] Breakout/follow-up quality filters are available in UI (Phase 7).
+- [x] Pending-entry breakout signals are visible in UI (Phase 7).
+- [x] Breakout/follow-up quality filters are available in UI (Phase 7).

@@ -32,6 +32,10 @@ export const SHARED_FILTER_DEFAULTS = Object.freeze({
   minWeeks: 50,
   minMomentum: 0,
   minFundamentals: 0,
+  breakoutCandleQuality: 'all',
+  breakoutVolumeQuality: 'all',
+  followUpCandleQuality: 'all',
+  followUpVolumeQuality: 'all',
 });
 
 export const SHARED_FILTER_PRESETS = Object.freeze([
@@ -73,11 +77,17 @@ export const SHARED_FILTER_PRESETS = Object.freeze([
 const ATH_FILTER_VALUES = new Set(['all', 'ath', 'non-ath']);
 const TERM_FILTER_VALUES = new Set(['all', 'long-term', 'short-term']);
 
+const QUALITY_FILTER_VALUES = new Set(['all', 'strong', 'non-strong']);
+
 function clampThreshold(value, fallback = 0) {
   if (!isFiniteNumber(value)) {
     return fallback;
   }
   return Math.min(100, Math.max(0, Math.round(value)));
+}
+
+function normalizeQualityFilter(value, fallback = 'all') {
+  return QUALITY_FILTER_VALUES.has(value) ? value : fallback;
 }
 
 export function normalizeSharedFilters(filters = {}) {
@@ -112,6 +122,10 @@ export function normalizeSharedFilters(filters = {}) {
     minWeeks,
     minMomentum: clampThreshold(source.minMomentum, SHARED_FILTER_DEFAULTS.minMomentum),
     minFundamentals: clampThreshold(source.minFundamentals, SHARED_FILTER_DEFAULTS.minFundamentals),
+    breakoutCandleQuality: normalizeQualityFilter(source.breakoutCandleQuality, SHARED_FILTER_DEFAULTS.breakoutCandleQuality),
+    breakoutVolumeQuality: normalizeQualityFilter(source.breakoutVolumeQuality, SHARED_FILTER_DEFAULTS.breakoutVolumeQuality),
+    followUpCandleQuality: normalizeQualityFilter(source.followUpCandleQuality, SHARED_FILTER_DEFAULTS.followUpCandleQuality),
+    followUpVolumeQuality: normalizeQualityFilter(source.followUpVolumeQuality, SHARED_FILTER_DEFAULTS.followUpVolumeQuality),
   };
 }
 
@@ -355,6 +369,24 @@ export function updateSharedMinFundamentals(filters = {}, value) {
   });
 }
 
+function normalizeQualitySelection(value) {
+  return QUALITY_FILTER_VALUES.has(value) ? value : 'all';
+}
+
+export function setSharedBreakoutCandleQuality(filters = {}, value) {
+  return normalizeSharedFilters({ ...normalizeSharedFilters(filters), breakoutCandleQuality: normalizeQualitySelection(value) });
+}
+export function setSharedBreakoutVolumeQuality(filters = {}, value) {
+  return normalizeSharedFilters({ ...normalizeSharedFilters(filters), breakoutVolumeQuality: normalizeQualitySelection(value) });
+}
+export function setSharedFollowUpCandleQuality(filters = {}, value) {
+  return normalizeSharedFilters({ ...normalizeSharedFilters(filters), followUpCandleQuality: normalizeQualitySelection(value) });
+}
+export function setSharedFollowUpVolumeQuality(filters = {}, value) {
+  return normalizeSharedFilters({ ...normalizeSharedFilters(filters), followUpVolumeQuality: normalizeQualitySelection(value) });
+}
+
+
 export function applySharedTypeSelection(filters = {}, nextSelected = []) {
   const normalized = normalizeSharedFilters(filters);
   const currentSelected = sharedFiltersToTypeSelection(normalized);
@@ -429,6 +461,33 @@ function passesThreshold(value, minimum) {
   return isFiniteNumber(value) && value >= minimum;
 }
 
+function matchesQualityFilter(value, filter) {
+  const wanted = normalizeQualitySelection(filter);
+  if (wanted === 'all') return true;
+  if (wanted === 'strong') return value === 'Strong';
+  if (wanted === 'non-strong') return value !== 'Strong';
+  return true;
+}
+
+function matchesFollowUpQuality(event, fieldBase, filter) {
+  const wanted = normalizeQualitySelection(filter);
+  if (wanted === 'all') return true;
+  // Match against either case1 or case2 when present (Option 2); fall back to primary.
+  const c1 = event?.[`followUpCase1${fieldBase}`];
+  const c2 = event?.[`followUpCase2${fieldBase}`];
+  const hasCaseFields = c1 != null || c2 != null || event?.followUpCase1Date != null || event?.followUpCase2Date != null;
+  if (hasCaseFields) {
+    if (wanted === 'strong') return c1 === 'Strong' || c2 === 'Strong';
+    // non-strong: at least one recorded follow-up exists and none of the recorded ones is Strong? 
+    // Simpler: match primary semantics unless both missing; treat as "any recorded non-strong".
+    const vals = [c1, c2].filter((v) => v != null);
+    if (vals.length === 0) return event?.[`followUp${fieldBase}`] !== 'Strong';
+    return vals.some((v) => v !== 'Strong');
+  }
+  return matchesQualityFilter(event?.[`followUp${fieldBase}`], wanted);
+}
+
+
 export function filterBreakouts(breakouts, filters = {}) {
   const events = Array.isArray(breakouts) ? breakouts : [];
   const minWeeks = isFiniteNumber(filters.minWeeks) ? filters.minWeeks : 1;
@@ -436,6 +495,10 @@ export function filterBreakouts(breakouts, filters = {}) {
   const minMomentum = isFiniteNumber(filters.minMomentum) ? filters.minMomentum : 0;
   const athFilter = filters.athFilter || 'all';
   const termFilter = filters.termFilter || 'all';
+  const breakoutCandleQuality = filters.breakoutCandleQuality || 'all';
+  const breakoutVolumeQuality = filters.breakoutVolumeQuality || 'all';
+  const followUpCandleQuality = filters.followUpCandleQuality || 'all';
+  const followUpVolumeQuality = filters.followUpVolumeQuality || 'all';
   const range = filters.dateRange || { start: '', end: '' };
   const customRange = isCustomRangeActive(range);
   if (customRange && !isValidCustomRange(range)) {
@@ -464,6 +527,18 @@ export function filterBreakouts(breakouts, filters = {}) {
       return false;
     }
     if (!matchesTermFilter(event, termFilter)) {
+      return false;
+    }
+    if (!matchesQualityFilter(event.breakoutCandleStrength, breakoutCandleQuality)) {
+      return false;
+    }
+    if (!matchesQualityFilter(event.breakoutVolumeStrength, breakoutVolumeQuality)) {
+      return false;
+    }
+    if (!matchesFollowUpQuality(event, 'CandleStrength', followUpCandleQuality)) {
+      return false;
+    }
+    if (!matchesFollowUpQuality(event, 'VolumeStrength', followUpVolumeQuality)) {
       return false;
     }
 
