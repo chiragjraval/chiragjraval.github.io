@@ -1,7 +1,7 @@
 ﻿import { COLORS } from '../../../common-screener-components/src/charts/colors.js';
 import { formatCompactNumber, formatExitLabel, formatMonthYear, formatNumber, formatShortDate, formatTooltipDate } from './formatting.js';
 import { normalizeIndicatorVisibility } from './chartPreferences.js';
-import { collectPriceDomainValues, getRowClose, getRowOhlc, hasMeaningfulOhlc, hasIndicatorValues } from './stockChartData.js';
+import { collectPriceDomainValues, getRowClose, getRowDisplayDate, getRowOhlc, hasMeaningfulOhlc, hasIndicatorValues } from './stockChartData.js';
 
 function toNum(v) { if (v == null || v === '') return null; const n = Number(v); return Number.isFinite(n) ? n : null; }
 
@@ -41,6 +41,8 @@ export function buildStockPriceVolumeOption({
 }) {
   const list = Array.isArray(rows) ? rows.filter((r) => r && r.date) : [];
   const dates = list.map((r) => r.date);
+  const displayByDate = new Map(list.map((r) => [r.date, getRowDisplayDate(r, duration) || r.date]));
+  const displayDate = (date) => displayByDate.get(date) || date;
   const last = Math.max(0, dates.length - 1);
   const start = Math.max(0, Math.min(Number(rangeStartIndex) || 0, last));
   const end = Math.max(start, Math.min(Number(rangeEndIndex ?? last) || last, last));
@@ -249,7 +251,10 @@ export function buildStockPriceVolumeOption({
     z:3,
   });
 
-  const labelFormatter = (value) => (duration === 'daily' ? formatShortDate(value) : formatMonthYear(value));
+  const labelFormatter = (value) => {
+    const shown = displayDate(value);
+    return duration === 'daily' ? formatShortDate(shown) : formatMonthYear(shown);
+  };
 
   const total = Math.max(1, last);
   const startPct = (start / total) * 100;
@@ -262,7 +267,7 @@ export function buildStockPriceVolumeOption({
     const row = list.find((r) => r.date === date) || {};
     const close = toNum(getRowClose(row));
     const ohlc = getRowOhlc(row);
-    const lines = [`<span style="font-weight:700">${formatTooltipDate(date)}</span>`];
+    const lines = [`<span style="font-weight:700">${formatTooltipDate(displayDate(date))}</span>`];
 
     const includePrice = tooltipPane !== 'volume';
     const includeVolume = tooltipPane !== 'price';
@@ -300,7 +305,7 @@ export function buildStockPriceVolumeOption({
     },
     xAxis: [
       { type: 'category', data: dates, gridIndex: 0, boundaryGap: true, axisLine: { lineStyle: { color: '#ddd7cf' } }, axisTick: { show: false }, axisLabel: { show: false }, axisPointer: { label: { show: false } } },
-      { type: 'category', data: dates, gridIndex: 1, boundaryGap: true, axisLine: { lineStyle: { color: '#ddd7cf' } }, axisTick: { show: false }, axisLabel: { color: axisLabelColorSafe(), formatter: labelFormatter, hideOverlap: true }, axisPointer: { label: { formatter: ({ value }) => formatShortDate(value) } } },
+      { type: 'category', data: dates, gridIndex: 1, boundaryGap: true, axisLine: { lineStyle: { color: '#ddd7cf' } }, axisTick: { show: false }, axisLabel: { color: axisLabelColorSafe(), formatter: labelFormatter, hideOverlap: true }, axisPointer: { label: { formatter: ({ value }) => formatShortDate(displayDate(value)) } } },
     ],
     yAxis: [
       { type: canUseLog ? 'log' : 'value', gridIndex: 0, min: yMin, max: yMax, scale: true, axisLabel: { color: axisLabelColorSafe(), formatter: (v) => formatNumber(v, Math.abs(v) >= 1000 ? 0 : 1) }, splitLine: { lineStyle: { color: '#efe9e1' } } },

@@ -13,8 +13,8 @@ function parseColumnar(columnar) {
     const parsed = {};
     columns.forEach((column, index) => {
       const value = row?.[index];
-      if (column === 'date') {
-        parsed.date = value == null ? null : String(value);
+      if (column === 'date' || column === 'weekStartDate') {
+        parsed[column] = value == null ? null : String(value);
       } else if (column === 'supertrendDirection') {
         const direction = value == null ? '' : String(value).trim();
         parsed[column] = direction ? direction.toUpperCase() : null;

@@ -10,6 +10,12 @@ function positiveFiniteOrNull(value) {
   return isPositiveFiniteNumber(value) ? value : null;
 }
 
+export function getRowDisplayDate(row, duration = 'weekly') {
+  if (!row) return null;
+  if (duration === 'daily') return row.date ?? null;
+  return row.weekStartDate || row.date || null;
+}
+
 export function getRowClose(row) {
   if (!row) {
     return null;

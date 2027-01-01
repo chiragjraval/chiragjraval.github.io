@@ -2,6 +2,7 @@ import React, { useMemo, useRef } from 'react';
 import EChart from './EChart.jsx';
 import { COLORS } from '@common-screener';
 import { formatMonthYear, formatNumber, formatTooltipDate } from '../../utils/formatting.js';
+import { getRowDisplayDate } from '../../utils/stockChartData.js';
 import { getRowClose, getRowOhlc, hasCompleteOhlc } from '../../utils/stockChartData.js';
 
 function toNum(v){ if (v == null || v === '') return null; const n=Number(v); return Number.isFinite(n)?n:null; }
@@ -11,6 +12,8 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, br
   const chartRef = useRef(null);
   const weekly = useMemo(()=> weeklyProp || [], [weeklyProp]);
   const dates = useMemo(()=> weekly.map(r=>r?.date).filter(Boolean), [weekly]);
+  const displayByDate = useMemo(() => new Map(weekly.map((r) => [r?.date, getRowDisplayDate(r, 'weekly') || r?.date]).filter(([k]) => Boolean(k))), [weekly]);
+  const displayDate = (date) => displayByDate.get(date) || date;
   const breakouts = Array.isArray(breakoutsProp) ? breakoutsProp : (Array.isArray(detail?.breakouts)?detail.breakouts:[]);
   const peaks = Array.isArray(detail?.peaks)?detail.peaks:[];
   const asOfWeek = detail?.asOfWeek || dates[dates.length-1] || null;
@@ -60,7 +63,7 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, br
           const axisIndex = items[0]?.axisIndex ?? 0;
           const sameAxis = items.filter((it) => (it.axisIndex ?? 0) === axisIndex);
           const date = sameAxis[0]?.axisValue ?? items[0]?.axisValue ?? '';
-          const lines = [`<span style="font-weight:700">${formatTooltipDate(date)}</span>`];
+          const lines = [`<span style="font-weight:700">${formatTooltipDate(displayDate(date))}</span>`];
           if (axisIndex === 0) {
             const row = weekly.find((r) => r?.date === date) || {};
             const ohlc = getRowOhlc(row);
@@ -82,7 +85,7 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, br
       },
       xAxis:[
         {type:'category',data:dates,gridIndex:0,boundaryGap:true,axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false},axisLabel:{show:false}},
-        {type:'category',data:dates,gridIndex:1,boundaryGap:true,axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false},axisLabel:{color:'#7a766f',formatter:(v)=>formatMonthYear(v),hideOverlap:true}},
+        {type:'category',data:dates,gridIndex:1,boundaryGap:true,axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false},axisLabel:{color:'#7a766f',formatter:(v)=>formatMonthYear(displayDate(v)),hideOverlap:true},axisPointer:{label:{formatter:({value})=>formatTooltipDate(displayDate(value))}}},
       ],
       yAxis:[
         {type:canUseLog?'log':'value',gridIndex:0,min:yMin,max:yMax,scale:true,axisLabel:{color:'#7a766f',formatter:(v)=>formatNumber(v,Math.abs(v)>=1000?0:1)},splitLine:{lineStyle:{color:'#efe9e1'}}},
@@ -91,7 +94,7 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, br
       dataZoom:[{type:'inside',xAxisIndex:[0,1],minSpan:2,filterMode:'filter',zoomOnMouseWheel:true,moveOnMouseMove:true,moveOnMouseWheel:false}],
       series,
     };
-  }, [weekly, dates, breakouts, peaks, asOfWeek, supportsOhlc, priceScaleMode]);
+  }, [weekly, dates, breakouts, peaks, asOfWeek, supportsOhlc, priceScaleMode, displayByDate]);
 
   const onEvents = useMemo(() => ({}), []);
 
