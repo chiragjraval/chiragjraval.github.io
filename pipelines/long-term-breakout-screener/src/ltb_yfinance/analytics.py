@@ -52,6 +52,7 @@ class IndicatorRow:
     supertrend_direction: str | None = None
     high: float | None = None
     low: float | None = None
+    open: float | None = None
 
 
 def indicator_metadata() -> dict[str, object]:
@@ -140,15 +141,16 @@ class AnalyzedBreakout:
     peak_price: float
     breakout_index: int
     breakout_date: date
+    entry_date: date
     entry_price: float
     weeks_to_break: int
     is_long_term: bool
     is_ath: bool
     status: str
-    exit_date: date
-    exit_price: float
-    hold_weeks: int
-    return_pct: float
+    exit_date: date | None
+    exit_price: float | None
+    hold_weeks: int | None
+    return_pct: float | None
     momentum_score: float | None
     fundamentals_score: float | None
     fundamentals_quarter: date | None
@@ -587,6 +589,7 @@ def compute_indicator_series(
     benchmark_dates: Sequence[date],
     benchmark_closes: Sequence[float | None],
     *,
+    opens: Sequence[float | None] | None = None,
     highs: Sequence[float | None] | None = None,
     lows: Sequence[float | None] | None = None,
     is_benchmark: bool = False,
@@ -599,6 +602,8 @@ def compute_indicator_series(
         raise ValueError("dates must not be empty")
     if len(closes) != len(dates):
         raise ValueError("closes size must match dates size")
+    if opens is not None and len(opens) != len(dates):
+        raise ValueError("opens size must match dates size")
     if volumes is not None and len(volumes) != len(dates):
         raise ValueError("volumes size must match dates size")
     if highs is not None and len(highs) != len(dates):
@@ -686,6 +691,7 @@ def compute_indicator_series(
         volume_ema = volume_ema50[index] if volume_ema50 is not None else None
         high = highs[index] if highs is not None else None
         low = lows[index] if lows is not None else None
+        open_price = opens[index] if opens is not None else None
         hlc = hlc_rows[index]
         rows.append(
             IndicatorRow(
@@ -708,6 +714,7 @@ def compute_indicator_series(
                 supertrend_direction=hlc.supertrend_direction,
                 high=high,
                 low=low,
+                open=open_price,
             )
         )
 
@@ -914,22 +921,48 @@ def analyze_breakouts(
             )
         )
 
+        # Entry executes at next week's open after breakout signal candle.
+        entry_index = breakout_index + 1
+        if entry_index >= size:
+            continue
+        entry_row = series.row(entry_index)
+        if entry_row.open is None or not math.isfinite(entry_row.open) or entry_row.open <= 0:
+            continue
+        entry_date = entry_row.date
+        entry_price = float(entry_row.open)
         weeks_to_break = breakout_index - index
         is_long_term = weeks_to_break >= LONG_TERM_MIN_WEEKS
-        entry_price = series.row(breakout_index).price
 
-        exit_index = -1
-        for candidate_index in range(breakout_index + 1, size):
+        # Exit executes at next week's open after close-below-supertrend signal.
+        exit_signal_index = -1
+        for candidate_index in range(entry_index, size):
             candidate = series.row(candidate_index)
             if candidate.supertrend is not None and candidate.price < candidate.supertrend:
-                exit_index = candidate_index
+                exit_signal_index = candidate_index
                 break
-        status = "CLOSED" if exit_index >= 0 else "OPEN"
-        latest_index = size - 1
-        exit_date = series.row(exit_index).date if exit_index >= 0 else as_of_week
-        exit_price = series.row(exit_index).price if exit_index >= 0 else series.row(latest_index).price
-        hold_weeks = exit_index - breakout_index if exit_index >= 0 else latest_index - breakout_index
-        return_pct = (exit_price / entry_price - 1.0) * 100.0
+
+        exit_date: date | None = None
+        exit_price: float | None = None
+        hold_weeks: int | None = None
+        status = "OPEN"
+        if exit_signal_index >= 0:
+            exit_execution_index = exit_signal_index + 1
+            if exit_execution_index < size:
+                exit_row = series.row(exit_execution_index)
+                if exit_row.open is not None and math.isfinite(exit_row.open) and exit_row.open > 0:
+                    status = "CLOSED"
+                    exit_date = exit_row.date
+                    exit_price = float(exit_row.open)
+                    hold_weeks = exit_execution_index - entry_index
+            # If exit signal exists but next open is unavailable, keep OPEN/pending.
+
+        if status != "CLOSED":
+            latest_index = size - 1
+            exit_date = as_of_week
+            exit_price = float(series.row(latest_index).price)
+            hold_weeks = latest_index - entry_index
+
+        return_pct = (exit_price / entry_price - 1.0) * 100.0 if exit_price is not None else None
 
         fundamentals_score: float | None = None
         fundamentals_quarter: date | None = None
@@ -951,6 +984,7 @@ def analyze_breakouts(
                 peak_price=peak_price,
                 breakout_index=breakout_index,
                 breakout_date=breakout_date,
+                entry_date=entry_date,
                 entry_price=entry_price,
                 weeks_to_break=weeks_to_break,
                 is_long_term=is_long_term,
@@ -977,3 +1011,4 @@ def analyze_breakouts(
         else:
             unique_breakouts[key] = _prefer_oldest_peak(existing, breakout)
     return AnalysisResult(tuple(peaks), tuple(unique_breakouts.values()))
+

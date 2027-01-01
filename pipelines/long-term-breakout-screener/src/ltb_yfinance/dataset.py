@@ -447,6 +447,7 @@ def _fallback_weekly_series(bars: Sequence[Any]) -> IndicatorSeries:
             supertrend_direction=None,
             high=bar.high,
             low=bar.low,
+            open=bar.open,
         )
         for bar in bars
     ]
@@ -614,14 +615,15 @@ def _detail_breakout_dict(event: AnalyzedBreakout) -> dict[str, Any]:
         "peakDate": event.peak_date.isoformat(),
         "peakPrice": _json_ready(event.peak_price),
         "breakoutDate": event.breakout_date.isoformat(),
+        "entryDate": event.entry_date.isoformat(),
         "entryPrice": _json_ready(event.entry_price),
         "weeksToBreak": int(event.weeks_to_break),
         "isLongTerm": bool(event.is_long_term),
         "isAth": bool(event.is_ath),
         "status": event.status,
-        "exitDate": event.exit_date.isoformat(),
+        "exitDate": event.exit_date.isoformat() if event.exit_date is not None else None,
         "exitPrice": _json_ready(event.exit_price),
-        "holdWeeks": int(event.hold_weeks),
+        "holdWeeks": int(event.hold_weeks) if event.hold_weeks is not None else None,
         "returnPct": _json_ready(event.return_pct),
         "momentumScore": _json_ready(event.momentum_score),
         "fundamentalsScore": _json_ready(event.fundamentals_score),
@@ -635,14 +637,15 @@ def _summary_breakout_dict(event: AnalyzedBreakout) -> dict[str, Any]:
         "peakDate": event.peak_date.isoformat(),
         "peakPrice": _json_ready(event.peak_price),
         "breakoutDate": event.breakout_date.isoformat(),
+        "entryDate": event.entry_date.isoformat(),
         "entryPrice": _json_ready(event.entry_price),
         "weeksToBreak": int(event.weeks_to_break),
         "isLongTerm": bool(event.is_long_term),
         "isAth": bool(event.is_ath),
         "status": event.status,
-        "exitDate": event.exit_date.isoformat(),
+        "exitDate": event.exit_date.isoformat() if event.exit_date is not None else None,
         "exitPrice": _json_ready(event.exit_price),
-        "holdWeeks": int(event.hold_weeks),
+        "holdWeeks": int(event.hold_weeks) if event.hold_weeks is not None else None,
         "returnPct": _json_ready(event.return_pct),
         "momentumScore": _json_ready(event.momentum_score),
         "fundamentalsScore": _json_ready(event.fundamentals_score),
@@ -664,14 +667,15 @@ def _flat_breakout_dict(
         "peakPrice": _json_ready(event.peak_price),
         "breakoutDate": event.breakout_date.isoformat(),
         "breakoutYear": event.breakout_date.year,
+        "entryDate": event.entry_date.isoformat(),
         "entryPrice": _json_ready(event.entry_price),
         "weeksToBreak": int(event.weeks_to_break),
         "isLongTerm": bool(event.is_long_term),
         "isAth": bool(event.is_ath),
         "status": event.status,
-        "exitDate": event.exit_date.isoformat(),
+        "exitDate": event.exit_date.isoformat() if event.exit_date is not None else None,
         "exitPrice": _json_ready(event.exit_price),
-        "holdWeeks": int(event.hold_weeks),
+        "holdWeeks": int(event.hold_weeks) if event.hold_weeks is not None else None,
         "returnPct": _json_ready(event.return_pct),
         "momentumScore": _json_ready(event.momentum_score),
         "fundamentalsScore": _json_ready(event.fundamentals_score),
@@ -705,6 +709,7 @@ def _prepare_weekly_stock_analysis(
     if not bars:
         raise NoWeeklyDataError(f"no weekly prices on or before asOfWeek {as_of_week.isoformat()}")
     dates = [bar.date for bar in bars]
+    opens = [bar.open for bar in bars]
     highs = [bar.high for bar in bars]
     lows = [bar.low for bar in bars]
     closes = [bar.close for bar in bars]
@@ -717,6 +722,7 @@ def _prepare_weekly_stock_analysis(
             volumes,
             benchmark_dates,
             benchmark_closes,
+            opens=opens,
             highs=highs,
             lows=lows,
             is_benchmark=False,

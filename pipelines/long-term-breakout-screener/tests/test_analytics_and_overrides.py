@@ -240,6 +240,7 @@ def test_peak_breakout_buffer_exit_and_fundamental_join() -> None:
             IndicatorRow(
                 date=start + timedelta(days=7 * index),
                 price=price,
+                open=price + 0.5,
                 ema50=ema,
                 volume=1000.0,
                 volume_ema50=1000.0,
@@ -278,15 +279,17 @@ def test_peak_breakout_buffer_exit_and_fundamental_join() -> None:
     event = analysis.breakouts[0]
     assert event.event_id == f"stock:1:{rows[5].date.isoformat()}:{rows[12].date.isoformat()}"
     assert event.peak_price == pytest.approx(100.0)
-    assert event.entry_price == pytest.approx(102.5)
+    assert event.breakout_date == rows[12].date
+    assert event.entry_date == rows[13].date
+    assert event.entry_price == pytest.approx(100.5)  # next-week open after breakout signal
     assert event.weeks_to_break == 7
     assert event.is_long_term is False
     assert event.is_ath is True
     assert event.status == "CLOSED"
-    assert event.exit_date == rows[13].date
-    assert event.exit_price == pytest.approx(100.0)
+    assert event.exit_date == rows[14].date
+    assert event.exit_price == pytest.approx(90.5)  # next-week open after exit signal
     assert event.hold_weeks == 1
-    assert event.return_pct == pytest.approx((100.0 / 102.5 - 1.0) * 100.0)
+    assert event.return_pct == pytest.approx((90.5 / 100.5 - 1.0) * 100.0)
     assert event.momentum_score == pytest.approx(88.0)
     assert event.fundamentals_score == pytest.approx(100.0)
     assert event.fundamentals_quarter == date(2025, 1, 31)
@@ -298,6 +301,7 @@ def _make_series(
     count: int,
     *,
     closes: list[float],
+    opens: list[float] | None = None,
     highs: list[float] | None = None,
     emas: list[float] | None = None,
     supertrends: list[float | None] | None = None,
@@ -306,6 +310,7 @@ def _make_series(
     rows: list[IndicatorRow] = []
     for index in range(count):
         close = closes[index]
+        open_price = opens[index] if opens is not None else close
         high = highs[index] if highs is not None else close
         ema = emas[index] if emas is not None else 80.0
         supertrend = supertrends[index] if supertrends is not None else 1.0
@@ -313,6 +318,7 @@ def _make_series(
             IndicatorRow(
                 date=start + timedelta(days=7 * index),
                 price=close,
+                open=open_price,
                 ema50=ema,
                 volume=1000.0,
                 volume_ema50=1000.0,
@@ -335,12 +341,14 @@ def _make_series(
 def test_high_based_peak_and_close_above_peak_high_breakout() -> None:
     closes = [90.0] * 26
     highs = [95.0] * 26
+    opens = [90.0] * 26
     emas = [80.0] * 26
     # Earlier high (outside the peak's 5-week neighbor window) makes it non-ATH.
     highs[2] = 120.0
     # Peak candle: high 110, close 100. Neighbors must stay below 110.
     highs[10] = 110.0
     closes[10] = 100.0
+    opens[10] = 100.0
     # Sub-threshold close still above peak close but below 110 * 1.02.
     closes[16] = 112.0
     highs[16] = 113.0
@@ -349,16 +357,26 @@ def test_high_based_peak_and_close_above_peak_high_breakout() -> None:
     closes[17] = 112.5
     highs[17] = 114.0
     emas[17] = 95.0
+    # Entry executes at next-week open after breakout signal (index 18).
+    opens[18] = 113.0
+    closes[18] = 114.0
+    highs[18] = 115.0
+    emas[18] = 95.0
+    # Exit signal: close below supertrend on index 19; executes at index 20 open.
     supers = [80.0] * 26
-    supers[18] = 115.0
-    closes[18] = 111.0
-    emas[18] = 70.0  # still above EMA, proving exit uses Supertrend only
+    supers[19] = 115.0
+    closes[19] = 111.0
+    highs[19] = 116.0
+    emas[19] = 70.0  # still above EMA, proving exit uses Supertrend only
+    opens[20] = 110.0
+    closes[20] = 109.0
 
     series = IndicatorSeries(
         tuple(
             _make_series(
                 26,
                 closes=closes,
+                opens=opens,
                 highs=highs,
                 emas=emas,
                 supertrends=supers,
@@ -376,18 +394,20 @@ def test_high_based_peak_and_close_above_peak_high_breakout() -> None:
     event = analysis.breakouts[0]
     assert event.peak_price == pytest.approx(110.0)
     assert event.breakout_date == series.row(17).date
-    assert event.entry_price == pytest.approx(112.5)
+    assert event.entry_date == series.row(18).date
+    assert event.entry_price == pytest.approx(113.0)  # next-week open
     assert event.weeks_to_break == 7
     assert event.is_ath is False
     assert event.status == "CLOSED"
-    assert event.exit_date == series.row(18).date
-    assert event.exit_price == pytest.approx(111.0)
-    assert event.hold_weeks == 1
-    assert event.return_pct == pytest.approx((111.0 / 112.5 - 1.0) * 100.0)
+    assert event.exit_date == series.row(20).date
+    assert event.exit_price == pytest.approx(110.0)  # next-week open after exit signal
+    assert event.hold_weeks == 2
+    assert event.return_pct == pytest.approx((110.0 / 113.0 - 1.0) * 100.0)
 
 
 def test_breakout_requires_close_above_supertrend_instead_of_ema50() -> None:
     closes = [90.0] * 26
+    opens = [90.0] * 26
     highs = [95.0] * 26
     closes[5] = 100.0
     highs[5] = 100.0
@@ -395,6 +415,7 @@ def test_breakout_requires_close_above_supertrend_instead_of_ema50() -> None:
     closes[12] = 103.0
     # Close beats Supertrend and sits below EMA50, proving EMA50 is not the gate.
     closes[13] = 105.0
+    opens[14] = 106.0  # next-week open entry
     emas = [80.0] * 26
     emas[12] = 200.0
     emas[13] = 200.0
@@ -406,6 +427,7 @@ def test_breakout_requires_close_above_supertrend_instead_of_ema50() -> None:
             _make_series(
                 26,
                 closes=closes,
+                opens=opens,
                 highs=highs,
                 emas=emas,
                 supertrends=supers,
@@ -416,17 +438,20 @@ def test_breakout_requires_close_above_supertrend_instead_of_ema50() -> None:
     assert len(analysis.breakouts) == 1
     event = analysis.breakouts[0]
     assert event.breakout_date == series.row(13).date
-    assert event.entry_price == pytest.approx(105.0)
+    assert event.entry_date == series.row(14).date
+    assert event.entry_price == pytest.approx(106.0)
     assert event.status == "OPEN"
 
 
 def test_supertrend_exit_ignores_ema50_and_open_trade_uses_latest_close() -> None:
     closes = [90.0] * 26
+    opens = [90.0] * 26
     highs = [95.0] * 26
     closes[5] = 100.0
     highs[5] = 100.0
     closes[12] = 103.0
     highs[12] = 104.0
+    opens[13] = 104.0  # next-week open entry
     # Close falls below EMA50 after breakout but stays above Supertrend.
     closes[13] = 99.0
     highs[13] = 100.0
@@ -444,6 +469,7 @@ def test_supertrend_exit_ignores_ema50_and_open_trade_uses_latest_close() -> Non
             _make_series(
                 26,
                 closes=closes,
+                opens=opens,
                 highs=highs,
                 emas=emas,
                 supertrends=supers,
@@ -455,14 +481,17 @@ def test_supertrend_exit_ignores_ema50_and_open_trade_uses_latest_close() -> Non
     event = analysis.breakouts[0]
     assert event.status == "OPEN"
     assert event.breakout_date == series.row(12).date
+    assert event.entry_date == series.row(13).date
+    assert event.entry_price == pytest.approx(104.0)
     assert event.exit_date == date(2025, 7, 4)
     assert event.exit_price == pytest.approx(50.0)
-    assert event.hold_weeks == 13
-    assert event.return_pct == pytest.approx((50.0 / 103.0 - 1.0) * 100.0)
+    assert event.hold_weeks == 12
+    assert event.return_pct == pytest.approx((50.0 / 104.0 - 1.0) * 100.0)
 
 
 def test_close_only_index_entry_uses_ema50_fallback_and_never_uses_ema_exit() -> None:
     closes = [90.0] * 26
+    opens = [90.0] * 26
     closes[5] = 100.0
     # Clears the 2% peak buffer but remains below EMA50.
     closes[12] = 103.0
@@ -471,6 +500,7 @@ def test_close_only_index_entry_uses_ema50_fallback_and_never_uses_ema_exit() ->
     # First close above both the peak buffer and EMA50 enters without Supertrend.
     closes[13] = 105.0
     emas[13] = 104.0
+    opens[14] = 106.0  # next-week open entry
     # A later close below EMA50 must not exit because close-only indices have no Supertrend.
     closes[14] = 70.0
     emas[14] = 104.0
@@ -480,6 +510,7 @@ def test_close_only_index_entry_uses_ema50_fallback_and_never_uses_ema_exit() ->
             _make_series(
                 26,
                 closes=closes,
+                opens=opens,
                 highs=list(closes),
                 emas=emas,
                 supertrends=[None] * 26,
@@ -491,12 +522,13 @@ def test_close_only_index_entry_uses_ema50_fallback_and_never_uses_ema_exit() ->
     assert len(analysis.breakouts) == 1
     event = analysis.breakouts[0]
     assert event.breakout_date == series.row(13).date
-    assert event.entry_price == pytest.approx(105.0)
+    assert event.entry_date == series.row(14).date
+    assert event.entry_price == pytest.approx(106.0)
     assert event.status == "OPEN"
     assert event.exit_date == date(2025, 7, 4)
     assert event.exit_price == pytest.approx(90.0)
-    assert event.hold_weeks == 12
-    assert event.return_pct == pytest.approx((90.0 / 105.0 - 1.0) * 100.0)
+    assert event.hold_weeks == 11
+    assert event.return_pct == pytest.approx((90.0 / 106.0 - 1.0) * 100.0)
 
 def test_nonpositive_supertrend_is_nullified_and_reported() -> None:
     issues: list[IndicatorIssue] = []
@@ -726,3 +758,8 @@ def test_overrides_apply_strictly_before_ex_date_and_compound() -> None:
     assert zero_audit[0]["affectedBars"] == 0
     assert zero_audit[0]["firstAffectedDate"] is None
     assert zero_audit[0]["lastAffectedDate"] is None
+
+
+
+
+

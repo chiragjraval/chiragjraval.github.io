@@ -109,16 +109,16 @@ Out of scope unless required by a defect discovered during implementation:
 
 ### Start checklist
 
-- [ ] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
-- [ ] Create a document for this phase in the plan folder to capture granular details about the plan execution.
+- [x] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
+- [x] Create a document for this phase in the plan folder to capture granular details about the plan execution.
 
 ### Execution checklist
 
-- [ ] Add/adjust analytics data access so breakout evaluation can use next-week open (and required OHLCV/indicator fields) safely.
-- [ ] Change entry execution to next weekly candle open after breakout signal candle closes above peak (per confirmed rule).
-- [ ] Change exit execution to next weekly candle open after close-below-Supertrend signal candle.
-- [ ] Handle boundary cases: no next candle available, signal on last available candle, missing open value.
-- [ ] Update/extend pipeline unit tests to prove timing behavior and prevent regressions (old close-based assertions replaced).
+- [x] Add/adjust analytics data access so breakout evaluation can use next-week open (and required OHLCV/indicator fields) safely.
+- [x] Change entry execution to next weekly candle open after breakout signal candle closes above peak (per confirmed rule).
+- [x] Change exit execution to next weekly candle open after close-below-Supertrend signal candle.
+- [x] Handle boundary cases: no next candle available, signal on last available candle, missing open value. (Implemented; pending-exit representation still to finalize in Phase 4.)
+- [ ] Update/extend pipeline unit tests to prove timing behavior and prevent regressions (old close-based assertions replaced). (Analytics tests updated; fixture/parity/retry tests still pending.)
 
 ### Closeout checklist
 
@@ -126,7 +126,7 @@ Out of scope unless required by a defect discovered during implementation:
 - [ ] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
 - [ ] Update the applicable phase checklist in this plan document.
 
-**Exit gate:** Entry/exit prices and dates follow next-week-open execution rules in pipeline tests, including boundary cases.
+**Exit gate:** Entry/exit prices and dates follow next-week-open execution rules in pipeline tests, including boundary cases. (IN PROGRESS — core refactor done; fixture/parity tests pending)
 
 ## Phase 3 — Breakout Quality Tags and Follow-up Detection
 

@@ -168,29 +168,20 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     assert xyz["dailyFile"] == "daily/stocks/2726.json"
     assert xyz["latestDate"] == "2026-12-11"
     assert xyz["latestPrice"] == pytest.approx(160.0)
-    assert xyz["isLongTermBreakoutThisWeek"] is True
-    assert len(xyz["thisWeekBreakouts"]) == 1
-    assert xyz["longTermBreakoutCount"] == 2
-    assert xyz["openTradeCount"] == 1
-    xyz_week = xyz["thisWeekBreakouts"][0]
-    assert xyz_week["eventId"] == "stock:2726:2025-09-19:2026-12-11"
-    assert xyz_week["weeksToBreak"] == 64
-    assert xyz_week["isLongTerm"] is True
-    assert xyz_week["status"] == "OPEN"
-    assert xyz_week["entryPrice"] == pytest.approx(160.0)
-    assert xyz_week["holdWeeks"] == 0
-    assert xyz_week["returnPct"] == pytest.approx(0.0)
+    # Next-week-open execution: last-bar breakout cannot execute entry (no next candle).
+    assert xyz["isLongTermBreakoutThisWeek"] is False
+    assert xyz["thisWeekBreakouts"] == []
+    assert xyz["longTermBreakoutCount"] == 1
+    assert xyz["openTradeCount"] == 0
 
     abc = stocks["100"]
     assert abc["detailFile"] == "details/stocks/100.json"
     assert abc["dailyFile"] == "daily/stocks/100.json"
+    # Next-week-open execution: last-bar breakout cannot execute entry (no next candle).
     assert abc["isLongTermBreakoutThisWeek"] is False
-    assert len(abc["thisWeekBreakouts"]) == 1
+    assert abc["thisWeekBreakouts"] == []
     assert abc["longTermBreakoutCount"] == 0
     assert abc["openTradeCount"] == 0
-    assert abc["thisWeekBreakouts"][0]["weeksToBreak"] == 10
-    assert abc["thisWeekBreakouts"][0]["isAth"] is True
-    assert abc["thisWeekBreakouts"][0]["exitPrice"] == pytest.approx(103.0)
 
     xyz_detail = _read_json(output_dir / "details/stocks/2726.json")
     assert xyz_detail["schemaVersion"] == 4
@@ -253,7 +244,7 @@ def test_fixture_pipeline_matches_java_fixture_contract_and_adds_ohlc_metadata(
     ]
     assert len(xyz_detail["quarterly"]["rows"]) == 12
     assert len(xyz_detail["peaks"]) == 2
-    assert len(xyz_detail["breakouts"]) == 2
+    assert len(xyz_detail["breakouts"]) == 1
     assert xyz_detail["priceSource"] == "yfinance"
     assert xyz_detail["adjustmentMode"] == "yfinance_auto_adjust_false"
     assert xyz_detail["generatedBy"] == "ltb-yfinance"
