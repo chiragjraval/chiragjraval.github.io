@@ -162,24 +162,24 @@ Out of scope unless required by a defect discovered during implementation:
 
 ### Start checklist
 
-- [ ] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
-- [ ] Create a document for this phase in the plan folder to capture granular details about the plan execution.
+- [x] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
+- [x] Create a document for this phase in the plan folder to capture granular details about the plan execution.
 
 ### Execution checklist
 
-- [ ] Update breakout/event serialization (`detail`, `summary`, `flat`/analysis outputs as needed) to carry next-week-open timing fields and new quality/tag/percentage fields.
-- [ ] Keep field naming/versioning explicit and backward-safe where practical; document any breaking contract change.
-- [ ] Update pipeline fixtures/parity tests and dataset validation impacted by the new schema.
-- [ ] Ensure index/stock paths both behave consistently for timing/exit/tag rules (with documented index fallback exceptions if any).
-- [ ] Regenerate/validate representative local fixture output shape if the repo workflow uses committed fixtures.
+- [x] Update breakout/event serialization (`detail`, `summary`, `flat`/analysis outputs as needed) to carry next-week-open timing fields and new quality/tag/percentage fields.
+- [x] Keep field naming/versioning explicit and backward-safe where practical; document any breaking contract change. (Additive fields; schema v4 retained.)
+- [x] Update pipeline fixtures/parity tests and dataset validation impacted by the new schema.
+- [x] Ensure index/stock paths both behave consistently for timing/exit/tag rules (with documented index fallback exceptions if any).
+- [x] Regenerate/validate representative local fixture output shape if the repo workflow uses committed fixtures.
 
 ### Closeout checklist
 
-- [ ] Capture relevant test/build evidence at the end of the phase and ensure it is updated in the phase-related document.
-- [ ] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
-- [ ] Update the applicable phase checklist in this plan document.
+- [x] Capture relevant test/build evidence at the end of the phase and ensure it is updated in the phase-related document.
+- [x] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
+- [x] Update the applicable phase checklist in this plan document.
 
-**Exit gate:** Serialized dataset contract is stable, documented, and covered by pipeline tests/fixtures.
+**Exit gate:** Serialized dataset contract is stable, documented, and covered by pipeline tests/fixtures. (PASS — pipeline pytest `99 passed`; contract propagated in Phases 2-3 commits)
 
 ## Phase 5 — Frontend LTB Adaptation
 
