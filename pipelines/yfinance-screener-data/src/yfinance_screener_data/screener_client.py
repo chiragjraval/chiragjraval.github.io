@@ -303,7 +303,7 @@ def parse_index_chart_response(json_text: str) -> list[IndexWeeklyPoint]:
     if not has_weekly_metadata and len(by_date) < 2:
         raise ScreenerParseError("Screener returned too few dated values to verify weekly cadence")
     normalized = normalize_weekly_cadence(by_date, "index")
-    return [IndexWeeklyPoint(current_date, price) for current_date, price in normalized.items()]
+    return [IndexWeeklyPoint(date=current_date, price=price, week_start_date=current_date) for current_date, price in normalized.items()]
 
 
 def parse_total_results(html: str) -> TotalResults:

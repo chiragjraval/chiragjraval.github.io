@@ -298,6 +298,7 @@ def aggregate_weekly_bars(
                 low=min(item.low for item in bars),
                 close=bars[-1].close,
                 volume=sum(item.volume for item in bars),
+                week_start_date=bars[0].date,
             )
         )
     return result

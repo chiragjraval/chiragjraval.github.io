@@ -8,7 +8,7 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
-SUPPORTED_SHARED_SCHEMA_VERSIONS = {1}
+SUPPORTED_SHARED_SCHEMA_VERSIONS = {1, 2}
 
 
 class SharedInputError(ValueError):

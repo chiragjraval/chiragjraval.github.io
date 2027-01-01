@@ -107,9 +107,9 @@ jobs:
             test -f "$SD_ROOT/manifest.json"
             test -f "$SD_ROOT/universe.json"
             test -f "$SD_ROOT/quality.json"
-            jq -e 'if .schemaVersion == 1 and .dataset == "yfinance-screener-data" and (.asOfWeek | type == "string" and length > 0) then true else error("Invalid shared screener manifest") end' "$SD_ROOT/manifest.json" > /dev/null
-            jq -e 'if .schemaVersion == 1 and (.entities | type == "array") then true else error("Invalid shared screener universe") end' "$SD_ROOT/universe.json" > /dev/null
-            jq -e 'if .schemaVersion == 1 and (.mapping | type == "object") then true else error("Invalid shared screener quality") end' "$SD_ROOT/quality.json" > /dev/null
+            jq -e 'if .schemaVersion == 2 and .dataset == "yfinance-screener-data" and (.asOfWeek | type == "string" and length > 0) then true else error("Invalid shared screener manifest") end' "$SD_ROOT/manifest.json" > /dev/null
+            jq -e 'if .schemaVersion == 2 and (.entities | type == "array") then true else error("Invalid shared screener universe") end' "$SD_ROOT/universe.json" > /dev/null
+            jq -e 'if .schemaVersion == 2 and (.mapping | type == "object") then true else error("Invalid shared screener quality") end' "$SD_ROOT/quality.json" > /dev/null
             test -d "$SD_ROOT/stocks" && find "$SD_ROOT/stocks" -type f -name '*.json' | grep -q .
             test -d "$SD_ROOT/indices" && find "$SD_ROOT/indices" -type f -name '*.json' | grep -q .
           fi

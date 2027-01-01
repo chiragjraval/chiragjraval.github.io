@@ -151,6 +151,7 @@ class WeeklyPricePoint:
 class IndexWeeklyPoint:
     date: date
     price: float
+    week_start_date: date | None = None
 
 
 @dataclass(frozen=True)
@@ -204,6 +205,7 @@ class WeeklyBar:
     low: float
     close: float
     volume: float
+    week_start_date: date | None = None
 
     @property
     def price(self) -> float:

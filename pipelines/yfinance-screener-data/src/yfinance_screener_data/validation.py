@@ -72,6 +72,8 @@ def _validate_stock_record(record: Mapping[str, Any], cid: str) -> None:
     prev = None
     for i, row in enumerate(weekly_rows):
         d = _validate_iso_date(row[0], f"stock {cid}.weekly.rows[{i}][date]")
+        week_start = _validate_iso_date(row[1], f"stock {cid}.weekly.rows[{i}][weekStartDate]")
+        _require(week_start <= d, f"stock {cid}.weekly.rows[{i}]: weekStartDate must not be after date")
         _require(prev is None or d > prev, f"stock {cid}: weekly dates must be strictly ascending")
         prev = d
     prov = record.get("provenance")
@@ -91,9 +93,11 @@ def _validate_index_record(record: Mapping[str, Any], index_id: str) -> None:
     prev = None
     for i, row in enumerate(rows):
         d = _validate_iso_date(row[0], f"index {index_id}.weekly.rows[{i}][date]")
+        week_start = _validate_iso_date(row[1], f"index {index_id}.weekly.rows[{i}][weekStartDate]")
+        _require(week_start <= d, f"index {index_id}.weekly.rows[{i}]: weekStartDate must not be after date")
         _require(prev is None or d > prev, f"index {index_id}: weekly dates must be strictly ascending")
         prev = d
-        _require(_is_number(row[1]) and row[1] > 0, f"index {index_id}.weekly.rows[{i}].price must be positive number")
+        _require(_is_number(row[2]) and row[2] > 0, f"index {index_id}.weekly.rows[{i}].price must be positive number")
 
 
 def validate_dataset(dataset: Any) -> None:

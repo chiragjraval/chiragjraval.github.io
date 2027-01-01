@@ -29,7 +29,7 @@ from .models import CollectedStock, DataQuality, IndexData, IndicesConfig
 from .timeutils import completed_week_cutoff, format_generated_at, week_stamp_friday
 from .yfinance_client import ADJUSTMENT_MODE
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 DATASET_NAME = "yfinance-screener-data"
 GENERATED_BY = "yfinance-screener-data"
 PRICE_SOURCE = "yfinance"
@@ -42,11 +42,11 @@ STOCK_DAILY_COLUMNS = [
     "ema50High", "ema50Low", "ema50", "supertrend", "supertrendDirection",
 ]
 STOCK_WEEKLY_COLUMNS = [
-    "date", "open", "high", "low", "close", "volume",
+    "date", "weekStartDate", "open", "high", "low", "close", "volume",
     "ema50High", "ema50Low", "ema50", "volumeEma50", "momentumScore",
     "supertrend", "supertrendDirection",
 ]
-INDEX_WEEKLY_COLUMNS = ["date", "price", "ema50", "momentumScore"]
+INDEX_WEEKLY_COLUMNS = ["date", "weekStartDate", "price", "ema50", "momentumScore"]
 QUARTERLY_COLUMNS = [
     "date", "sales", "gpm", "opm", "npm",
     "grossProfit", "operatingProfit", "netProfit",
@@ -208,16 +208,30 @@ def _weekly_rows(series: IndicatorSeries, bars: Sequence[Any]) -> list[list[Any]
         raise ValueError("weekly OHLC bars and indicator series are misaligned")
     rows: list[list[Any]] = []
     for indicator, bar in zip(series.rows, bars):
+        week_start = getattr(bar, "week_start_date", None)
         rows.append([
-            indicator.date.isoformat(), _json_ready(bar.open), _json_ready(bar.high), _json_ready(bar.low), _json_ready(bar.close), _volume_cell(indicator.volume),
+            indicator.date.isoformat(),
+            week_start.isoformat() if week_start is not None else indicator.date.isoformat(),
+            _json_ready(bar.open), _json_ready(bar.high), _json_ready(bar.low), _json_ready(bar.close), _volume_cell(indicator.volume),
             _json_ready(indicator.ema50_high), _json_ready(indicator.ema50_low), _json_ready(indicator.ema50), _json_ready(indicator.volume_ema50), _json_ready(indicator.momentum_score),
             _json_ready(indicator.supertrend), indicator.supertrend_direction,
         ])
     return rows
 
 
-def _index_weekly_rows(series: IndicatorSeries) -> list[list[Any]]:
-    return [[indicator.date.isoformat(), _json_ready(indicator.price), _json_ready(indicator.ema50), _json_ready(indicator.momentum_score)] for indicator in series.rows]
+def _index_weekly_rows(series: IndicatorSeries, points: Sequence[Any] | None = None) -> list[list[Any]]:
+    rows: list[list[Any]] = []
+    for i, indicator in enumerate(series.rows):
+        point = points[i] if points is not None and i < len(points) else None
+        week_start = getattr(point, "week_start_date", None) if point is not None else None
+        rows.append([
+            indicator.date.isoformat(),
+            week_start.isoformat() if week_start is not None else indicator.date.isoformat(),
+            _json_ready(indicator.price),
+            _json_ready(indicator.ema50),
+            _json_ready(indicator.momentum_score),
+        ])
+    return rows
 
 
 def _quarterly_rows(rows: Sequence[QuarterlyDurabilityRow]) -> list[list[Any]]:
@@ -349,7 +363,7 @@ def build_index_record(definition: Any, index_data: IndexData, benchmark_dates: 
             "screenerCompanyId": definition.screener_company_id,
             "screenerCompanyLink": definition.referer_url,
         },
-        "weekly": {"columns": list(INDEX_WEEKLY_COLUMNS), "rows": _index_weekly_rows(series)},
+        "weekly": {"columns": list(INDEX_WEEKLY_COLUMNS), "rows": _index_weekly_rows(series, points)},
         "provenance": {"priceSource": INDEX_PRICE_SOURCE},
         "dataQualityWarnings": [],
         "indicatorMetadata": indicator_metadata(),

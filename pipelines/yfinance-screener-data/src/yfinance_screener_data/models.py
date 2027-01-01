@@ -151,6 +151,15 @@ class WeeklyPricePoint:
 class IndexWeeklyPoint:
     date: date
     price: float
+    week_start_date: date | None = None
+
+    def __post_init__(self) -> None:
+        if not isinstance(self.date, date):
+            raise ValueError("index weekly point date must be a date")
+        if self.week_start_date is not None and not isinstance(self.week_start_date, date):
+            raise ValueError("index weekly point week_start_date must be a date")
+        if self.week_start_date is not None and self.week_start_date > self.date:
+            raise ValueError("index weekly point week_start_date must not be after date")
 
 
 @dataclass(frozen=True)
@@ -204,6 +213,7 @@ class WeeklyBar:
     low: float
     close: float
     volume: float
+    week_start_date: date | None = None
 
     @property
     def price(self) -> float:
@@ -228,6 +238,10 @@ class WeeklyBar:
             raise ValueError("weekly high is below open/close/low")
         if self.low > min(self.open, self.high, self.close) + 1e-9:
             raise ValueError("weekly low is above open/close/high")
+        if self.week_start_date is not None and not isinstance(self.week_start_date, date):
+            raise ValueError("weekly bar week_start_date must be a date")
+        if self.week_start_date is not None and self.week_start_date > self.date:
+            raise ValueError("weekly bar week_start_date must not be after date")
 
 
 @dataclass(frozen=True)

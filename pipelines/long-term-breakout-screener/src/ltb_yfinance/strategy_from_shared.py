@@ -48,10 +48,22 @@ def _build_index_data(index_records: dict[str, dict[str, Any]], indices_config):
         if definition is None:
             # skip unknown index
             continue
-        rows = record.get("weekly", {}).get("rows", [])
-        points = tuple(IndexWeeklyPoint(date=_parse_date(row[0]), price=float(row[1])) for row in rows)
+        weekly = record.get("weekly", {})
+        rows = weekly.get("rows", [])
+        cols = {name: idx for idx, name in enumerate(weekly.get("columns", []))}
+        date_idx = cols.get("date", 0)
+        price_idx = cols.get("price", 1)
+        week_start_idx = cols.get("weekStartDate")
+        points = []
+        for row in rows:
+            week_start = _parse_date(row[week_start_idx]) if week_start_idx is not None and row[week_start_idx] is not None else None
+            points.append(IndexWeeklyPoint(
+                date=_parse_date(row[date_idx]),
+                price=float(row[price_idx]),
+                week_start_date=week_start,
+            ))
         if points:
-            by_id[index_id] = IndexData(definition=definition, weekly_points=points)
+            by_id[index_id] = IndexData(definition=definition, weekly_points=tuple(points))
     return list(by_id.values())
 
 
@@ -89,7 +101,9 @@ def _build_collected_stock(record: dict[str, Any]) -> CollectedStock:
     weekly_cols = record["weekly"]["columns"]
     w_idx = {name: i for i, name in enumerate(weekly_cols)}
     weekly_bars = []
+    week_start_idx = w_idx.get("weekStartDate")
     for row in record["weekly"]["rows"]:
+        week_start = _parse_date(row[week_start_idx]) if week_start_idx is not None and row[week_start_idx] is not None else None
         weekly_bars.append(WeeklyBar(
             date=_parse_date(row[w_idx["date"]]),
             open=float(row[w_idx["open"]]),
@@ -97,6 +111,7 @@ def _build_collected_stock(record: dict[str, Any]) -> CollectedStock:
             low=float(row[w_idx["low"]]),
             close=float(row[w_idx["close"]]),
             volume=float(row[w_idx["volume"]]) if row[w_idx.get("volume", 5)] is not None else 0.0,
+            week_start_date=week_start,
         ))
 
     quarterly_rows = []

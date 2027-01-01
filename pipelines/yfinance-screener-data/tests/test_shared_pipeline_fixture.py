@@ -34,7 +34,7 @@ def test_fixture_pipeline_writes_shared_dataset_contract(tmp_path: Path):
     assert (out / "indices").is_dir()
 
     manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
-    assert manifest["schemaVersion"] == 1
+    assert manifest["schemaVersion"] == 2
     assert manifest["dataset"] == "yfinance-screener-data"
     assert manifest["source"]["prices"] == "yfinance"
     assert manifest["counts"]["stocksIncluded"] >= 1
@@ -51,6 +51,15 @@ def test_fixture_pipeline_writes_shared_dataset_contract(tmp_path: Path):
     assert "quarterly" in sample
     assert "provenance" in sample
     assert "dataQualityWarnings" in sample
+    assert sample["weekly"]["columns"][0] == "date"
+    assert sample["weekly"]["columns"][1] == "weekStartDate"
+    first_weekly = sample["weekly"]["rows"][0]
+    assert first_weekly[1] <= first_weekly[0]  # weekStartDate <= canonical Friday date
+
+    index_files = list((out / "indices").glob("*.json"))
+    assert index_files
+    index_sample = json.loads(index_files[0].read_text(encoding="utf-8"))
+    assert index_sample["weekly"]["columns"][:2] == ["date", "weekStartDate"]
 
     universe = json.loads((out / "universe.json").read_text(encoding="utf-8"))
     assert isinstance(universe["entities"], list)
