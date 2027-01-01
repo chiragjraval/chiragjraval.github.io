@@ -1,0 +1,1244 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chirag Raval</title>
+  <style>
+    :root {
+      --fdl-color-brand: #145da0;
+      --fdl-color-brand-strong: #0b3c70;
+      --fdl-color-accent: #38a3a5;
+      --fdl-color-canvas: #f3f7fb;
+      --fdl-color-surface: #ffffff;
+      --fdl-color-text: #17324d;
+      --fdl-color-muted: #587086;
+      --fdl-color-border: #d7e2ec;
+      --fdl-font-family: Inter, "Segoe UI", Arial, sans-serif;
+      --fdl-font-size-base: 0.9375rem;
+      --fdl-space-1: 0.25rem;
+      --fdl-space-2: 0.5rem;
+      --fdl-space-3: 0.75rem;
+      --fdl-space-4: 1rem;
+      --fdl-space-6: 1.5rem;
+      --shell-sidebar-width: 15rem;
+      --shell-topbar-height: 3.5rem;
+    }
+
+    * { box-sizing: border-box; }
+    html { min-width: 320px; }
+    body { margin: 0; background: var(--fdl-color-canvas); color: var(--fdl-color-text); font-family: var(--fdl-font-family); font-size: var(--fdl-font-size-base); }
+    a { color: inherit; }
+
+    /* Shell */
+    .layout { background: var(--fdl-color-canvas); display: grid; grid-template-columns: var(--shell-sidebar-width) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); min-height: 100dvh; }
+    @media (min-width: 761px) {
+      html, body, .layout { height: 100dvh; min-height: 100dvh; overflow: hidden; }
+    }
+    .layout.is-sidebar-collapsed { grid-template-columns: 0 minmax(0, 1fr); }
+    .layout.is-sidebar-collapsed .sidebar { visibility: hidden; overflow: hidden; padding: 0; border-right: 0; }
+    .topbar { align-items: center; background: var(--fdl-color-surface); border-bottom: 1px solid var(--fdl-color-border); display: flex; gap: 0.75rem; grid-column: 1 / -1; min-height: var(--shell-topbar-height); padding: 0.5rem 0.85rem; position: sticky; top: 0; z-index: 12; }
+    .menu-button { align-items: center; background: transparent; border: 1px solid var(--fdl-color-border); border-radius: 0.4rem; color: var(--fdl-color-text); display: inline-flex; font: inherit; font-size: 0.85rem; gap: 0.5rem; min-height: 2.5rem; padding: 0.35rem 0.65rem; cursor: pointer; }
+    .menu-button:hover { background: var(--fdl-color-canvas); border-color: var(--fdl-color-brand); }
+    .menu-icon { display: grid; gap: 3px; width: 0.95rem; }
+    .menu-icon span { background: currentColor; height: 2px; width: 100%; }
+    .topbar-brand { color: var(--fdl-color-text); font-size: 0.9rem; font-weight: 700; text-decoration: none; min-width: 0; }
+    .topbar-right { margin-left: auto; display: flex; align-items: center; gap: 0.75rem; font-size: 0.72rem; color: var(--fdl-color-muted); min-width: 0; flex-wrap: wrap; justify-content: flex-end; }
+    .meta-item { display: inline-flex; gap: 0.35rem; align-items: baseline; white-space: nowrap; }
+    .meta-label { color: var(--fdl-color-muted); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+    .meta-value { color: var(--fdl-color-text); font-weight: 600; }
+    .sidebar { background: var(--fdl-color-surface); border-right: 1px solid var(--fdl-color-border); grid-column: 1; grid-row: 2; padding: 1rem 0.75rem; overflow-y: auto; }
+    .nav-label { color: var(--fdl-color-muted); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.07em; margin: 0 0 0.35rem; padding: 0 0.6rem; text-transform: uppercase; }
+    nav { display: grid; gap: 0.15rem; }
+    .nav-link { border-radius: 0.4rem; color: var(--fdl-color-text); display: block; font-size: 0.875rem; line-height: 1.35; padding: 0.55rem 0.6rem; text-decoration: none; cursor: pointer; }
+    .nav-link[data-level="1"] { margin-left: 0.75rem; }
+    .nav-link:hover { background: var(--fdl-color-canvas); }
+    .nav-link[aria-current="page"] { background: #e8f1f8; color: var(--fdl-color-brand-strong); font-weight: 700; }
+    .content { grid-column: 2; grid-row: 2; min-width: 0; padding: 0; min-height: 0; overflow: auto; }
+
+    /* Shared */
+    .site-page { margin: 0 auto; max-width: 88rem; }
+    /* Compact line-separated page style (exploratory) */
+    .compact-page { max-width: none; height: 100%; min-height: 0; display: flex; flex-direction: column; }
+    .compact-page-head { padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--fdl-color-border); }
+    .compact-page-intro { margin: 0; font-size: 0.8rem; color: var(--fdl-color-muted); line-height: 1.4; }
+
+    /* Home: profile strip + workspace launcher */
+    .home-profile {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 1rem;
+      align-items: start;
+      padding: 0.6rem 0.5rem;
+      border-bottom: 1px solid var(--fdl-color-border);
+    }
+    .home-eyebrow { margin: 0 0 0.2rem; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--fdl-color-muted); }
+    .home-name { margin: 0; font-size: 1.4rem; line-height: 1.2; font-weight: 700; color: var(--fdl-color-brand-strong); }
+    .home-intro { margin: 0.35rem 0 0; font-size: 0.82rem; color: var(--fdl-color-muted); line-height: 1.45; max-width: 52rem; }
+    .home-profile-links { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: flex-start; justify-content: flex-end; }
+    .home-link {
+      display: inline-flex;
+      gap: 0.35rem;
+      align-items: center;
+      padding: 0.35rem 0.6rem;
+      border: 1px solid var(--fdl-color-border);
+      border-radius: 0.3rem;
+      background: #fff;
+      color: var(--fdl-color-brand-strong);
+      text-decoration: none;
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+    .home-link:hover { border-color: var(--fdl-color-brand); background: #f7fafc; }
+    .home-focus { padding: 0.55rem 0.5rem; display: flex; gap: 0.45rem; flex-wrap: wrap; }
+    .focus-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.22rem 0.55rem;
+      border: 1px solid #dbe7f2;
+      background: #f8fbfe;
+      color: var(--fdl-color-text);
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+    @media (max-width: 700px) {
+      .home-profile { grid-template-columns: 1fr; }
+      .home-profile-links { justify-content: flex-start; }
+    }
+    .compact-section { min-height: 0; }
+    .compact-section-head { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--fdl-color-border); display: flex; justify-content: space-between; gap: 0.75rem; align-items: baseline; }
+    .compact-section-head h2 { margin: 0; font-size: 0.86rem; font-weight: 700; color: var(--fdl-color-brand-strong); }
+    .compact-section-count { font-size: 0.72rem; color: var(--fdl-color-muted); }
+    .compact-list { display: grid; grid-template-columns: 1fr; }
+    .compact-list-row {
+      display: grid;
+      grid-template-columns: 14rem minmax(14rem, 22rem) minmax(0, 1fr);
+      gap: 0.75rem;
+      align-items: baseline;
+      padding: 0.55rem 0.5rem;
+      border-bottom: 1px solid #e6edf3;
+      text-decoration: none;
+      color: inherit;
+    }
+    .compact-list-row:hover { background: #f7fafc; }
+    .compact-list-meta { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--fdl-color-muted); }
+    .compact-list-title { font-size: 0.88rem; font-weight: 700; color: var(--fdl-color-brand-strong); }
+    .compact-list-desc { font-size: 0.8rem; color: var(--fdl-color-muted); line-height: 1.4; }
+
+    /* Option 1: tool registry / watchlist-style table */
+    .tool-registry { width: 100%; }
+    .tool-registry-row {
+      display: grid;
+      grid-template-columns: 13% 24% 43% 16% 4%;
+      gap: 0.75rem;
+      align-items: center;
+      padding: 0.55rem 0.5rem;
+      border-bottom: 1px solid #e6edf3;
+      min-width: 0;
+    }
+    .tool-registry-header {
+      padding: 0.4rem 0.5rem;
+      background: #fbfdff;
+      color: var(--fdl-color-muted);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .tool-registry-link {
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+    }
+    .tool-registry-link:hover { background: #f5f9fc; }
+    .tool-registry-link:hover .tool-name { text-decoration: underline; text-underline-offset: 2px; }
+    .tool-registry-link:focus-visible { outline: 2px solid var(--fdl-color-accent); outline-offset: -2px; }
+    .tool-cat { font-size: 0.74rem; color: var(--fdl-color-muted); font-weight: 600; }
+    .tool-name { font-size: 0.86rem; font-weight: 700; color: var(--fdl-color-brand-strong); }
+    .tool-col-desc { font-size: 0.78rem; color: var(--fdl-color-muted); line-height: 1.4; min-width: 0; }
+    .tool-status { font-size: 0.72rem; color: var(--fdl-color-text); white-space: nowrap; }
+    .tool-col-open { color: var(--fdl-color-muted); font-size: 0.85rem; text-align: right; }
+    .tool-registry-link:hover .tool-col-open { color: var(--fdl-color-brand); }
+
+    @media (max-width: 900px) {
+      .compact-list-row { grid-template-columns: 1fr; gap: 0.15rem; }
+      .tool-registry-header { display: none; }
+      .tool-registry-row { grid-template-columns: 1fr; gap: 0.15rem; padding: 0.6rem 0.5rem; }
+      .tool-col-open { display: none; }
+      .tool-status { white-space: normal; }
+    }
+    .page-heading { border-bottom: 1px solid var(--fdl-color-border); margin-bottom: var(--fdl-space-6); padding-bottom: var(--fdl-space-4); }
+    .page-eyebrow, .card-eyebrow { color: var(--fdl-color-brand); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.07em; margin: 0 0 var(--fdl-space-2); text-transform: uppercase; }
+    .page-heading h1 { color: var(--fdl-color-text); font-size: clamp(1.6rem, 3vw, 2rem); font-weight: 650; line-height: 1.2; margin: 0 0 var(--fdl-space-2); }
+    .page-intro { color: var(--fdl-color-muted); line-height: 1.55; margin: 0; max-width: 48rem; }
+    .page-section h2 { color: var(--fdl-color-text); font-size: 1rem; font-weight: 650; margin: 0 0 var(--fdl-space-3); }
+    .page-card-grid { display: grid; gap: var(--fdl-space-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+    .page-card { background: var(--fdl-color-surface); border: 1px solid var(--fdl-color-border); border-radius: 0.55rem; color: var(--fdl-color-text); display: grid; gap: 0.35rem; min-height: 7rem; padding: var(--fdl-space-4); text-decoration: none; }
+    .page-card:hover { border-color: var(--fdl-color-brand); background: #fafdff; color: var(--fdl-color-text); }
+    .page-card-secondary { background: #f9fbfd; }
+    .card-eyebrow { font-size: 0.65rem; margin: 0; }
+    .card-title { color: var(--fdl-color-brand-strong); font-size: 0.95rem; font-weight: 650; }
+    .card-description { color: var(--fdl-color-muted); font-size: 0.85rem; line-height: 1.45; }
+    .view { display: none; }
+    .view.is-active { display: block; }
+    .muted { color: var(--fdl-color-muted); }
+
+    /* Common controls */
+    .badge { display: inline-flex; align-items: center; padding: 0.15rem 0.45rem; border-radius: 999px; font-size: 0.68rem; font-weight: 700; border: 1px solid #cfe0ef; background: #eef6ff; color: #145da0; white-space: nowrap; }
+    .badge.warning { background: #fff8e6; border-color: #f2dd9b; color: #8a5a00; }
+    .badge.neutral { background: #f3f6f9; border-color: #d7e2ec; color: #587086; }
+    .btn { background: #fff; border: 1px solid var(--fdl-color-border); border-radius: 0.4rem; color: var(--fdl-color-text); padding: 0.4rem 0.7rem; font: inherit; font-size: 0.78rem; cursor: pointer; }
+    .btn:hover { border-color: var(--fdl-color-brand); }
+    .btn:disabled { opacity: 0.55; cursor: default; }
+    .btn.pill { border-radius: 999px; color: var(--fdl-color-brand-strong); font-weight: 650; padding: 0.34rem 0.7rem; }
+    .form-label { display: block; font-size: 0.86rem; font-weight: 700; margin-bottom: 0.2rem; color: var(--fdl-color-brand-strong); }
+    .form-select, .form-input { width: 100%; min-height: 2.2rem; padding: 0.4rem 0.6rem; border: 1px solid #cfdbe7; border-radius: 0.4rem; background: #fff; color: var(--fdl-color-text); font: inherit; font-size: 0.82rem; }
+    .chart-placeholder { margin-top: 0.5rem; border: 1px dashed #c7d7e6; border-radius: 0.5rem; background: linear-gradient(180deg, #fbfdff 0%, #f3f8fc 100%); min-height: 220px; display: flex; align-items: center; justify-content: center; color: var(--fdl-color-muted); font-size: 0.8rem; text-align: center; padding: 1rem; }
+    .chart-placeholder small { display: block; margin-top: 0.35rem; color: #6b8296; }
+
+    /* NHB */
+    #view-nhb.is-active {
+      height: 100%;
+      overflow: hidden;
+    }
+    .nhb-page {
+      max-width: none;
+      height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+    /* Column allocation: left 38% (controls + return analysis), right 62% (charts) */
+    .nhb-layout {
+      display: grid;
+      grid-template-columns: 38% 62%;
+      gap: 0;
+      align-items: stretch;
+      height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .nhb-left-col, .nhb-right-col { min-width: 0; min-height: 0; overflow: hidden; }
+    /* Row allocation (left): controls auto-sized, return analysis takes remaining height */
+    .nhb-left-col {
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr);
+      gap: 0;
+      border-right: 1px solid var(--fdl-color-border);
+    }
+    .nhb-controls {
+      display: grid;
+      gap: 0.4rem;
+      grid-template-columns: 100%;
+      align-content: start;
+      padding: 0.65rem 0.5rem 0.75rem;
+      border-bottom: 1px solid var(--fdl-color-border);
+      background: transparent;
+      min-height: 0;
+      overflow: visible;
+    }
+    .nhb-field { min-width: 0; width: 100%; }
+    .nhb-series-field { grid-column: 1 / -1; }
+    .nhb-multiselect { position: relative; }
+    .nhb-multiselect-trigger { align-items: center; background: #fff; border: 1px solid var(--fdl-color-border); border-radius: 0.3rem; color: var(--fdl-color-text); display: flex; font: inherit; font-size: 0.82rem; gap: 0.5rem; justify-content: space-between; min-height: 1.9rem; padding: 0.2rem 1.6rem 0.2rem 0.5rem; width: 100%; text-align: left; }
+    .nhb-multiselect-value { align-items: center; display: flex; flex-wrap: wrap; gap: 0.3rem; min-width: 0; }
+    .nhb-multiselect-chip { align-items: center; background: #eef6fb; border: 1px solid #d3e5f3; border-radius: 999px; display: inline-flex; font-size: 0.7rem; gap: 0.3rem; line-height: 1.3; padding: 0.08rem 0.4rem 0.08rem 0.3rem; }
+    .nhb-series-color { background: var(--series-color); border-radius: 50%; width: 0.55rem; height: 0.55rem; flex: 0 0 auto; }
+    .nhb-multiselect-caret { color: var(--fdl-color-muted); font-size: 0.72rem; position: absolute; right: 0.55rem; top: 50%; transform: translateY(-50%); }
+    .nhb-chart-summary, .nhb-chart-toolbar, .nhb-chart-instructions, .nhb-chart-actions { display: none !important; }
+
+    .nhb-return-card {
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      padding: 0.65rem 0.5rem 0.35rem;
+      min-height: 0;
+      overflow: auto;
+    }
+    .nhb-return-header { display: flex; justify-content: space-between; gap: 0.75rem; align-items: flex-start; margin-bottom: 0.4rem; }
+    .nhb-return-header h2 { margin: 0 0 0.1rem; font-size: 0.86rem; color: var(--fdl-color-brand-strong); }
+    .nhb-return-header p { margin: 0; font-size: 0.74rem; color: var(--fdl-color-muted); line-height: 1.35; }
+    .nhb-return-header p strong { color: var(--fdl-color-text); }
+    .nhb-return-table-wrap { overflow: auto; min-height: 0; }
+    .nhb-return-table { border-collapse: collapse; width: 100%; font-size: 0.76rem; }
+    .nhb-return-table th, .nhb-return-table td { border-bottom: 1px solid #e6edf3; padding: 0.32rem 0.3rem; text-align: center; vertical-align: middle; }
+    .nhb-return-table th:first-child, .nhb-return-table td:first-child { text-align: left; padding-left: 0; }
+    .nhb-return-table thead th { color: var(--fdl-color-muted); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+    .nhb-return-metric-label { color: var(--fdl-color-muted); font-size: 0.7rem; font-weight: 700; white-space: nowrap; }
+    .nhb-return-series-head { display: inline-flex; align-items: center; gap: 0.3rem; justify-content: center; }
+    .nhb-return-series-name { font-size: 0.7rem; color: var(--fdl-color-text); font-weight: 600; }
+    .nhb-series-swatch { width: 0.58rem; height: 0.58rem; border-radius: 50%; background: var(--swatch-color); display: inline-block; flex: 0 0 auto; }
+    .nhb-series-swatch.is-benchmark { width: 0.85rem; height: 0.15rem; border-radius: 1px; }
+    .nhb-return-pill { align-items: center; border-radius: 999px; display: inline-flex; font-size: 0.7rem; font-weight: 700; gap: 0.2rem; padding: 0.12rem 0.42rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .nhb-return-pill.is-positive { background: #e8f6ef; color: #0f7a52; }
+    .nhb-return-pill.is-negative { background: #fdecea; color: #b42318; }
+    .nhb-return-pill.is-neutral { background: #eef3f7; color: #587086; font-weight: 600; }
+    .nhb-return-note { color: var(--fdl-color-muted); font-size: 0.68rem; line-height: 1.35; margin: 0.4rem 0 0; }
+
+    /* Row allocation (right): heading auto-sized, chart area takes remaining height (3 panes x 33.33%) */
+    .nhb-right-col { padding-left: 0; min-height: 0; overflow: hidden; }
+    .nhb-comparison-card {
+      height: 100%;
+      min-height: 0;
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr);
+      padding: 0;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      overflow: hidden;
+    }
+    .nhb-comparison-heading {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      align-items: center;
+      padding: 0.65rem 0.5rem 0.4rem;
+      border-bottom: 1px solid var(--fdl-color-border);
+      min-height: 0;
+      overflow: hidden;
+    }
+    .nhb-comparison-heading h2 { margin: 0; font-size: 0.86rem; color: var(--fdl-color-brand-strong); white-space: nowrap; }
+    .nhb-comparison-heading p { margin: 0; font-size: 0.72rem; color: var(--fdl-color-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .nhb-multi-pane-chart {
+      min-height: 0;
+      display: grid;
+      grid-template-rows: 33.33% 33.33% 33.34%;
+      gap: 0;
+      overflow: hidden;
+    }
+    .nhb-chart-panel {
+      min-width: 0;
+      min-height: 0;
+      border: 0;
+      border-bottom: 1px solid #e7edf3;
+      border-radius: 0;
+      padding: 0.25rem 0.5rem 0.25rem;
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .nhb-chart-panel:last-child { border-bottom: 0; }
+    .nhb-chart-panel-head h3 { margin: 0 0 2px; font-size: 0.74rem; font-weight: 700; color: #666055; flex: 0 0 auto; }
+    .nhb-pane-chart-wrap {
+      flex: 1 1 auto;
+      min-height: 0;
+      border: 1px dashed #dce7f1;
+      border-radius: 0.15rem;
+      background: linear-gradient(180deg, #fcfeff 0%, #f7fafc 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #7b8ea1;
+      font-size: 0.7rem;
+      text-align: center;
+      padding: 0.35rem;
+      overflow: hidden;
+    }
+
+    /* LTB */
+    #view-ltb.is-active { height: 100%; overflow: hidden; }
+    .ltb-page { max-width: none; height: 100%; min-height: 0; overflow: hidden; }
+    .ltb-workspace { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 0; align-items: stretch; height: 100%; min-height: 0; overflow: hidden; border-top: 1px solid var(--fdl-color-border); }
+    .ltb-workspace.is-rail-collapsed { grid-template-columns: minmax(0, 1fr); }
+    .ltb-rail { background: transparent; border: 0; border-right: 1px solid var(--fdl-color-border); border-radius: 0; padding: 0; min-height: 0; min-width: 0; overflow: auto; }
+    .ltb-workspace.is-rail-collapsed .ltb-rail { display: none; }
+    .ltb-rail-section { padding: 0.55rem 0.5rem; border-bottom: 1px solid #e7eef5; }
+    .ltb-rail-section:last-child { border-bottom: 0; }
+    .ltb-rail-title { margin: 0 0 0.45rem; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--fdl-color-muted); }
+    .ltb-rail-title-row { display: flex; justify-content: space-between; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem; padding-bottom: 0.4rem; border-bottom: 1px solid #edf2f7; }
+    .ltb-rail-title-row .ltb-rail-title { margin: 0; }
+    .ltb-rail-collapse-btn, .ltb-rail-expand-btn, .ltb-filter-toggle { background: #fff; border: 1px solid #d8e4ef; border-radius: 0.3rem; padding: 0.28rem 0.55rem; font: inherit; font-size: 0.72rem; color: var(--fdl-color-muted); cursor: pointer; }
+    .ltb-rail-collapse-btn { width: 100%; text-align: left; }
+    .ltb-rail-expand-btn:hover, .ltb-rail-collapse-btn:hover, .ltb-filter-toggle:hover { border-color: #9bbad5; color: var(--fdl-color-brand-strong); background: #f7fafc; }
+    #ltb-filters-body.is-collapsed { display: none; }
+    .ltb-rail-tabs { display: grid; gap: 0.25rem; }
+    .ltb-rail-tab { text-align: left; background: transparent; border: 1px solid transparent; border-radius: 0.4rem; padding: 0.55rem 0.6rem; font: inherit; font-size: 0.84rem; color: var(--fdl-color-text); cursor: pointer; }
+    .ltb-rail-tab:hover { background: #f6f9fc; }
+    .ltb-rail-tab.is-active { background: #e8f1f8; color: var(--fdl-color-brand-strong); font-weight: 700; border-color: #d5e6f5; }
+    .ltb-filter-group { margin-bottom: 0.65rem; padding-bottom: 0.65rem; border-bottom: 1px dashed #e8eef4; }
+    .ltb-filter-group:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+    .ltb-filter-group-label { display: block; font-size: 0.7rem; color: var(--fdl-color-text); margin-bottom: 0.35rem; font-weight: 700; }
+    .ltb-filter-group-control { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+    .ltb-segmented-control { display: inline-flex; flex-wrap: wrap; gap: 0.3rem; }
+    .ltb-segment-button { background: #fff; border: 1px solid #d5e1ec; border-radius: 0.3rem; padding: 0.3rem 0.55rem; font: inherit; font-size: 0.7rem; color: var(--fdl-color-muted); cursor: pointer; line-height: 1.2; }
+    .ltb-segment-button:hover { border-color: #9bbad5; color: var(--fdl-color-text); }
+    .ltb-segment-button.is-active { background: #e8f1f8; border-color: #7faed3; color: var(--fdl-color-brand-strong); font-weight: 700; }
+    .ltb-inline-threshold { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.7rem; color: var(--fdl-color-muted); margin-left: 0.1rem; }
+    .ltb-inline-threshold-input { width: 4.4rem; min-height: 1.8rem; padding: 0.2rem 0.35rem; border: 1px solid #cfdbe7; border-radius: 0.3rem; font: inherit; font-size: 0.72rem; color: var(--fdl-color-text); background: #fff; }
+    .ltb-main { min-width: 0; min-height: 0; overflow: hidden; padding: 0; display: flex; flex-direction: column; }
+    .ltb-main-topbar { display: flex; gap: 0.5rem; align-items: center; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--fdl-color-border); flex-wrap: wrap; flex: 0 0 auto; }
+    .ltb-filter-chips { display: flex; gap: 0.35rem; flex-wrap: wrap; }
+    .ltb-tab-content { flex: 1 1 auto; min-height: 0; overflow: hidden; }
+    .ltb-tab-panel { background: transparent; border: 0; border-radius: 0; padding: 0; height: 100%; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+    .ltb-panel-header { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; margin-bottom: 0.75rem; flex-wrap: wrap; }
+    .ltb-panel-header h2 { margin: 0; font-size: 1rem; }
+    .ltb-panel-header p { margin: 0.2rem 0 0; font-size: 0.8rem; color: var(--fdl-color-muted); }
+    .ltb-result-line { margin: 0 0 0.75rem; font-size: 0.8rem; color: var(--fdl-color-muted); }
+    .ltb-result-line strong { color: var(--fdl-color-text); }
+    .ltb-week-nav { display: flex; gap: 0.5rem; align-items: flex-start; justify-content: space-between; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--fdl-color-border); flex-wrap: wrap; flex: 0 0 auto; }
+    .ltb-week-pills { display: flex; gap: 0.4rem; flex-wrap: wrap; align-items: center; }
+    .ltb-week-pill { background: #fff; border: 1px solid #d3dfe9; border-radius: 999px; padding: 0.3rem 0.6rem; font: inherit; font-size: 0.72rem; color: var(--fdl-color-text); cursor: pointer; display: inline-flex; gap: 0.3rem; align-items: center; }
+    .ltb-week-pill.is-active { background: #e8f1f8; border-color: #8fb6d9; color: var(--fdl-color-brand-strong); font-weight: 700; }
+    .ltb-week-pill-count { color: var(--fdl-color-muted); font-weight: 600; }
+    .ltb-week-pill.is-active .ltb-week-pill-count { color: var(--fdl-color-brand); }
+    .ltb-week-select { min-width: 10rem; }
+    .ltb-week-pills .ltb-week-select { margin-left: 0.25rem; }
+    .ltb-week-pills .ltb-week-select .form-select { width: auto; min-width: 10rem; }
+    .ltb-dashboard-split { display: grid; grid-template-columns: 20% 80%; gap: 0; align-items: stretch; flex: 1 1 auto; min-height: 0; overflow: hidden; }
+    .ltb-dashboard-split > :first-child { min-width: 0; min-height: 0; overflow: auto; border-right: 1px solid #e6edf3; }
+    .ltb-dashboard-split > :last-child { min-width: 0; min-height: 0; overflow: auto; }
+    .ltb-watchlist-pane { min-height: 0; overflow: auto; border-right: 1px solid #e6edf3; }
+    .ltb-watchlist { border: 0; border-radius: 0; overflow: visible; background: transparent; min-height: 0; }
+    .ltb-watchlist-head { display: flex; justify-content: space-between; gap: 0.5rem; align-items: center; padding: 0 0.5rem; min-height: 2.25rem; border-bottom: 1px solid #e6edf3; background: #fbfdff; font-size: 0.72rem; color: var(--fdl-color-muted); font-weight: 700; box-sizing: border-box; }
+    .ltb-watchlist-list { list-style: none; margin: 0; padding: 0; }
+    .ltb-watchlist-item + .ltb-watchlist-item { border-top: 1px solid #edf2f7; }
+    .ltb-watchlist-row { width: 100%; text-align: left; background: transparent; border: 0; padding: 0.7rem 0.75rem; font: inherit; cursor: pointer; display: block; }
+    .ltb-watchlist-row:hover { background: #f8fbfe; }
+    .ltb-watchlist-row.is-selected { background: #f3f8fd; }
+    .ltb-watchlist-row-top { display: flex; justify-content: space-between; gap: 0.5rem; align-items: flex-start; }
+    .ltb-watchlist-left { min-width: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; align-items: baseline; }
+    .ltb-watchlist-name { font-weight: 700; color: var(--fdl-color-brand-strong); font-size: 0.8rem; }
+    .ltb-watchlist-meta-item { font-size: 0.72rem; color: var(--fdl-color-muted); }
+    .ltb-watchlist-return { font-size: 0.78rem; font-weight: 700; color: #0f766e; white-space: nowrap; }
+    .ltb-watchlist-return.neg { color: #b91c1c; }
+    .ltb-watchlist-row-meta { display: flex; gap: 0.75rem; margin-top: 0.25rem; font-size: 0.72rem; color: var(--fdl-color-muted); }
+    .ltb-watchlist-info { width: 1rem; height: 1rem; font-size: 0.62rem; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+    .ltb-detail-pane { min-width: 0; min-height: 0; overflow: hidden; }
+    .ltb-back-to-list { display: none; font-size: 0.78rem; color: var(--fdl-color-brand); margin-bottom: 0.5rem; }
+    .ltb-detail-panel { border: 0; border-radius: 0; background: transparent; padding: 0; min-height: 0; height: 100%; display: flex; flex-direction: column; }
+    .ltb-detail-head { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; margin-bottom: 0.75rem; flex-wrap: wrap; }
+    .ltb-detail-title { margin: 0; font-size: 1rem; font-weight: 700; color: var(--fdl-color-text); display: flex; gap: 0.35rem; align-items: center; flex-wrap: wrap; }
+    .ltb-company-name-link { color: var(--fdl-color-brand-strong); text-decoration: none; }
+    .ltb-info-icon { width: 1.2rem; height: 1.2rem; border-radius: 999px; border: 1px solid #bfd3e4; background: #f6fbff; color: var(--fdl-color-brand); font: inherit; font-size: 0.7rem; font-weight: 700; cursor: default; line-height: 1; padding: 0; }
+    .ltb-detail-stats { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .ltb-chip { display: inline-flex; gap: 0.35rem; align-items: baseline; padding: 0.25rem 0.5rem; border: 1px solid #e3ebf2; border-radius: 999px; background: #fbfdff; font-size: 0.74rem; color: var(--fdl-color-text); font-weight: 600; }
+    .ltb-detail-tabs { display: flex; gap: 0; border-bottom: 1px solid #e6edf3; margin: 0; padding: 0 0.25rem; background: #fbfdff; flex: 0 0 auto; min-height: 2.25rem; align-items: stretch; box-sizing: border-box; }
+    .ltb-detail-tab { background: transparent; border: 0; border-bottom: 2px solid transparent; padding: 0 0.75rem; font: inherit; font-size: 0.78rem; color: var(--fdl-color-muted); cursor: pointer; font-weight: 600; display: inline-flex; align-items: center; }
+    .ltb-detail-tab:hover { color: var(--fdl-color-text); }
+    .ltb-detail-tab.is-active { color: var(--fdl-color-brand-strong); border-bottom-color: var(--fdl-color-brand); }
+    .ltb-detail-tab-panel { padding: 0.35rem 0.5rem; display: none; }
+    .ltb-detail-tab-panel.is-active { display: flex; flex-direction: column; }
+    .ltb-detail-panel > .ltb-detail-tab-panel.is-active { flex: 1 1 auto; min-height: 0; overflow: hidden; }
+    .ltb-detail-panel > .ltb-detail-tab-panel[data-detail-panel="breakouts"].is-active { overflow: auto; }
+    .ltb-tab-panel > .ltb-detail-tab-panel.is-active { flex: 1 1 auto; min-height: 0; overflow: auto; }
+    .ltb-tab-panel > .ltb-detail-tab-panel[data-detail-panel="matching"].is-active { overflow: hidden; padding: 0; }
+    .ltb-chip-label { color: var(--fdl-color-muted); font-weight: 600; }
+    .ltb-charts-card { border: 0; border-top: 1px solid #e6edf3; border-radius: 0; padding: 0.5rem 0; background: transparent; flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+    .ltb-chart-controls { display: flex; gap: 0.5rem 0.75rem; flex-wrap: wrap; align-items: flex-end; margin-bottom: 0.5rem; padding-bottom: 0.5rem; border-bottom: 1px solid #edf2f7; flex: 0 0 auto; }
+    .ltb-control { display: grid; gap: 0.25rem; }
+    .ltb-control-label { font-size: 0.67rem; color: var(--fdl-color-muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+    .ltb-toggle-group { display: inline-flex; gap: 0.25rem; flex-wrap: wrap; }
+    .ltb-toggle { background: #fff; border: 1px solid #d3dfe9; border-radius: 0.35rem; padding: 0.28rem 0.5rem; font: inherit; font-size: 0.72rem; color: var(--fdl-color-text); }
+    .ltb-toggle.is-active { background: #e8f1f8; border-color: #8fb6d9; color: var(--fdl-color-brand-strong); font-weight: 700; }
+    .ltb-control-checks { display: flex; gap: 0.5rem 0.75rem; flex-wrap: wrap; font-size: 0.74rem; color: var(--fdl-color-text); }
+    .ltb-control-checks label { display: inline-flex; gap: 0.3rem; align-items: center; }
+    .ltb-chart-block { display: flex; flex-direction: column; min-height: 0; }
+    .ltb-chart-block.grow-price { flex: 6 1 0; }
+    .ltb-chart-block.grow-volume { flex: 2 1 0; }
+    .ltb-chart-block.grow-momentum { flex: 2 1 0; }
+    .ltb-chart-block.grow-fundamentals { flex: 8 1 0; }
+    .ltb-chart-block.grow-score { flex: 2 1 0; }
+    .ltb-chart-block .chart-placeholder { flex: 1 1 auto; min-height: 0 !important; height: auto; }
+    .ltb-stock-chart-workspace { display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 0.75rem; }
+    .ltb-chart-legend { display: flex; gap: 0.5rem 0.9rem; flex-wrap: wrap; font-size: 0.7rem; color: var(--fdl-color-muted); margin-bottom: 0.4rem; align-items: center; flex: 0 0 auto; }
+    .legend-item { display: inline-flex; gap: 0.35rem; align-items: center; }
+    .swatch-line { width: 14px; height: 0; border-top: 2px solid var(--c); display: inline-block; }
+    .swatch-line.dash { border-top-style: dashed; }
+    .swatch-bar { width: 10px; height: 10px; background: var(--c); border-radius: 2px; display: inline-block; }
+    .swatch-dot { width: 8px; height: 8px; background: var(--c); border-radius: 999px; display: inline-block; }
+    .ltb-detail-table { margin-top: 0.85rem; }
+    .ltb-subheading { margin: 0 0 0.5rem; font-size: 0.86rem; font-weight: 700; color: var(--fdl-color-text); }
+    .table-wrap { overflow-x: auto; border: 1px solid #e6edf3; border-radius: 0.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.76rem; }
+    th, td { padding: 0.5rem 0.55rem; border-bottom: 1px solid #edf2f7; text-align: left; white-space: nowrap; }
+    th { background: #fbfdff; color: var(--fdl-color-muted); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    td.num, th.num { text-align: right; }
+    .pos { color: #0f766e; font-weight: 600; }
+    .neg { color: #b91c1c; font-weight: 600; }
+    .ltb-data-note { margin-top: 0.75rem; font-size: 0.74rem; color: #7a5b00; background: #fffaf0; border: 1px solid #f2dd9b; border-radius: 0.45rem; padding: 0.6rem 0.75rem; }
+    .ltb-data-note ul { margin: 0.35rem 0 0; padding-left: 1.1rem; }
+
+    /* Analysis tab */
+    .ltb-analysis-totals { margin: 0; padding: 0.45rem 0.5rem; font-size: 0.78rem; color: var(--fdl-color-muted); border-bottom: 1px solid #e6edf3; }
+    .ltb-analysis-totals strong { color: var(--fdl-color-text); }
+    .ltb-year-filters { display: flex; gap: 0.6rem 0.75rem; flex-wrap: wrap; align-items: flex-end; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--fdl-color-border); background: transparent; flex: 0 0 auto; }
+    .ltb-year-filters .field { min-width: 8.5rem; }
+    .ltb-year-filters .form-label { font-size: 0.68rem; margin-bottom: 0.15rem; }
+    .ltb-year-filters .form-select { min-height: 1.9rem; padding: 0.2rem 0.45rem; font-size: 0.76rem; }
+    .analysis-charts { display: grid; gap: 0; grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; margin-top: 0; border-top: 1px solid #e6edf3; flex: 1 1 auto; min-height: 0; }
+    .analysis-chart-card { border: 0; border-bottom: 1px solid #e6edf3; border-radius: 0; padding: 0.5rem 0.6rem; background: transparent; min-height: 0; display: flex; flex-direction: column; }
+    .analysis-chart-card:last-child { border-bottom: 0; }
+    .analysis-chart-card h3 { margin: 0 0 0.35rem; font-size: 0.8rem; color: var(--fdl-color-text); flex: 0 0 auto; }
+    .analysis-chart-card .chart-placeholder { flex: 1 1 auto; min-height: 0 !important; }
+
+    /* Stocks/Indices toolbar */
+    .ltb-toolbar { display: flex; gap: 0.75rem; align-items: center; justify-content: space-between; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--fdl-color-border); flex-wrap: wrap; flex: 0 0 auto; }
+    .ltb-search-field { min-width: min(100%, 16rem); }
+    .ltb-search-field .form-input { min-height: 1.9rem; padding: 0.25rem 0.5rem; font-size: 0.78rem; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,1px,1px); white-space: nowrap; border: 0; }
+
+    @media (max-width: 1100px) {
+      .ltb-workspace, .ltb-dashboard-split, .ltb-stock-chart-workspace { grid-template-columns: 1fr; }
+      .ltb-rail { position: static; }
+      #view-ltb.is-active { height: auto; overflow: visible; }
+      .ltb-page { height: auto; overflow: visible; }
+      .ltb-workspace { grid-template-columns: 1fr; height: auto; overflow: visible; }
+      .ltb-workspace.is-rail-collapsed { grid-template-columns: 1fr; }
+      .ltb-workspace.is-rail-collapsed .ltb-rail { display: none; }
+      .ltb-rail { border-right: 0; border-bottom: 1px solid var(--fdl-color-border); overflow: visible; }
+      .ltb-main { overflow: visible; }
+      #view-nhb.is-active { height: auto; overflow: visible; }
+      .nhb-page { height: auto; overflow: visible; }
+      .nhb-layout { grid-template-columns: 1fr; grid-template-rows: auto auto; height: auto; overflow: visible; }
+      .nhb-left-col { border-right: 0; border-bottom: 1px solid var(--fdl-color-border); grid-template-rows: auto auto; overflow: visible; }
+      .nhb-right-col { padding-left: 0; overflow: visible; }
+      .nhb-controls, .nhb-return-card { padding: 0.5rem; overflow: visible; }
+      .nhb-comparison-card { grid-template-rows: auto minmax(420px, 1fr); overflow: visible; }
+      .nhb-multi-pane-chart { grid-template-rows: repeat(3, minmax(160px, 1fr)); }
+      .nhb-pane-chart-wrap { min-height: 120px; }
+    }
+    @media (max-width: 760px) {
+      .layout { display: block; }
+      .sidebar { border-right: 0; border-bottom: 1px solid var(--fdl-color-border); }
+      .content { padding: 1rem 0.85rem; }
+      .topbar { flex-wrap: wrap; }
+      .topbar-right { margin-left: 0; width: 100%; justify-content: flex-start; }
+      .nhb-controls { grid-template-columns: 1fr; }
+      .nhb-series-field { grid-column: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <header class="topbar">
+      <button class="menu-button" type="button" aria-label="Toggle navigation menu">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <a class="topbar-brand" href="#home" id="topbar-brand">Home</a>
+      <div class="topbar-right" id="topbar-right"></div>
+    </header>
+
+    <aside class="sidebar">
+      <p class="nav-label">Workspace</p>
+      <nav aria-label="Site navigation">
+        <a class="nav-link" data-view="home" data-level="0" aria-current="page" href="#home">Home</a>
+        <a class="nav-link" data-view="lab" data-level="0" href="#lab">Financial Data Lab</a>
+        <a class="nav-link" data-view="nhb" data-level="1" href="#nhb">NHB Residex</a>
+        <a class="nav-link" data-view="ltb" data-level="1" href="#ltb">Long-Term Breakout Screener</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <!-- HOME -->
+      <div class="view is-active" id="view-home" data-view-panel="home">
+        <div class="compact-page">
+          <section class="home-profile" aria-label="Profile">
+            <div class="home-profile-main">
+              <p class="home-eyebrow">Portfolio / Workspace</p>
+              <h1 class="home-name">Chirag Raval</h1>
+              <p class="home-intro">Building financial data tools and analytics. This site brings together my profile and the tools I develop.</p>
+            </div>
+            <div class="home-profile-links" aria-label="Profile links">
+              <a class="home-link" href="https://www.linkedin.com/in/chiragjraval/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">â†—</span></a>
+              <a class="home-link" href="https://github.com/chiragjraval" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">â†—</span></a>
+            </div>
+          </section>
+
+          <section class="compact-section" aria-labelledby="home-entry-heading">
+            <div class="compact-section-head">
+              <h2 id="home-entry-heading">Workspaces</h2>
+              <span class="compact-section-count">Primary entry points</span>
+            </div>
+            <div class="tool-registry" role="table" aria-label="Primary entry points">
+              <div class="tool-registry-row tool-registry-header home-registry-header" role="row">
+                <span class="tool-col-cat" role="columnheader">Type</span>
+                <span class="tool-col-name" role="columnheader">Name</span>
+                <span class="tool-col-desc" role="columnheader">Description</span>
+                <span class="tool-col-status" role="columnheader">Contains</span>
+                <span class="tool-col-open" role="columnheader" aria-label="Open"></span>
+              </div>
+
+              <a class="tool-registry-row tool-registry-link home-registry-row" role="row" href="#lab" data-view-link="lab">
+                <span class="tool-col-cat" role="cell"><span class="tool-cat">Workspace</span></span>
+                <span class="tool-col-name" role="cell"><span class="tool-name">Financial Data Lab</span></span>
+                <span class="tool-col-desc" role="cell">Focused tools for exploring financial data and market signals.</span>
+                <span class="tool-col-status" role="cell"><span class="tool-status">2 tools</span></span>
+                <span class="tool-col-open" role="cell" aria-hidden="true">â†—</span>
+              </a>
+
+              <a class="tool-registry-row tool-registry-link home-registry-row" role="row" href="https://www.linkedin.com/in/chiragjraval/" target="_blank" rel="noreferrer">
+                <span class="tool-col-cat" role="cell"><span class="tool-cat">Profile</span></span>
+                <span class="tool-col-name" role="cell"><span class="tool-name">LinkedIn</span></span>
+                <span class="tool-col-desc" role="cell">Professional background and experience.</span>
+                <span class="tool-col-status" role="cell"><span class="tool-status">External</span></span>
+                <span class="tool-col-open" role="cell" aria-hidden="true">â†—</span>
+              </a>
+            </div>
+          </section>
+
+          <section class="compact-section" aria-labelledby="home-focus-heading">
+            <div class="compact-section-head">
+              <h2 id="home-focus-heading">Focus</h2>
+            </div>
+            <div class="home-focus">
+              <span class="focus-chip">Financial markets</span>
+              <span class="focus-chip">Stock screeners</span>
+              <span class="focus-chip">Housing / index comparison</span>
+              <span class="focus-chip">Data-driven analytics</span>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- FINANCIAL DATA LAB -->
+      <div class="view" id="view-lab" data-view-panel="lab">
+        <div class="compact-page">
+          <div class="compact-page-head">
+            <p class="compact-page-intro">Focused tools for exploring financial data and market signals.</p>
+          </div>
+          <section class="compact-section" aria-labelledby="tools-heading">
+            <div class="compact-section-head">
+              <h2 id="tools-heading">Tools</h2>
+              <span class="compact-section-count">2 tools</span>
+            </div>
+
+            <div class="tool-registry" role="table" aria-label="Financial Data Lab tools">
+              <div class="tool-registry-row tool-registry-header" role="row">
+                <span class="tool-col-cat" role="columnheader">Category</span>
+                <span class="tool-col-name" role="columnheader">Tool</span>
+                <span class="tool-col-desc" role="columnheader">Description</span>
+                <span class="tool-col-status" role="columnheader">Status</span>
+                <span class="tool-col-open" role="columnheader" aria-label="Open"></span>
+              </div>
+
+              <a class="tool-registry-row tool-registry-link" role="row" href="#nhb" data-view-link="nhb">
+                <span class="tool-col-cat" role="cell"><span class="tool-cat">Housing &amp; markets</span></span>
+                <span class="tool-col-name" role="cell"><span class="tool-name">NHB Residex Comparison</span></span>
+                <span class="tool-col-desc" role="cell">Compare city housing prices with selected NIFTY indices.</span>
+                <span class="tool-col-status" role="cell"><span class="tool-status">Data refreshed 12 Dec 2026</span></span>
+                <span class="tool-col-open" role="cell" aria-hidden="true">â†—</span>
+              </a>
+
+              <a class="tool-registry-row tool-registry-link" role="row" href="#ltb" data-view-link="ltb">
+                <span class="tool-col-cat" role="cell"><span class="tool-cat">Stock screeners</span></span>
+                <span class="tool-col-name" role="cell"><span class="tool-name">Long-Term Breakout Screener</span></span>
+                <span class="tool-col-desc" role="cell">Weekly peak-breakout candidates with momentum and fundamental durability context.</span>
+                <span class="tool-col-status" role="cell"><span class="tool-status">As of 27 Mar 2026</span></span>
+                <span class="tool-col-open" role="cell" aria-hidden="true">â†—</span>
+              </a>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- NHB RESIDEX -->
+      <div class="view" id="view-nhb" data-view-panel="nhb">
+        <div class="site-page nhb-page">
+          <div class="nhb-layout">
+            <div class="nhb-left-col">
+              <section class="nhb-controls" aria-label="Comparison options">
+                <div class="nhb-field">
+                  <label class="form-label" for="nhb-state">State</label>
+                  <select class="form-select" id="nhb-state"><option selected>Karnataka</option></select>
+                </div>
+                <div class="nhb-field">
+                  <label class="form-label" for="nhb-city">City</label>
+                  <select class="form-select" id="nhb-city"><option selected>Bengaluru</option></select>
+                </div>
+
+                <div class="nhb-field nhb-series-field">
+                  <span class="form-label" id="nhb-series-label">Housing price series</span>
+                  <div class="nhb-multiselect">
+                    <button type="button" class="nhb-multiselect-trigger" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="nhb-series-label nhb-series-value">
+                      <span class="nhb-multiselect-value" id="nhb-series-value">
+                        <span class="nhb-multiselect-chip"><span class="nhb-series-color" style="--series-color:#1d6f63" aria-hidden="true"></span>Composite</span>
+                      </span>
+                      <span class="nhb-multiselect-caret" aria-hidden="true">â–¾</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="nhb-field">
+                  <label class="form-label" for="nhb-benchmark">Index to Compare</label>
+                  <select class="form-select" id="nhb-benchmark"><option selected>NIFTY 50</option></select>
+                </div>
+              </section>
+
+              <section class="nhb-return-card" aria-live="polite" aria-labelledby="nhb-return-heading">
+                <div class="nhb-return-header">
+                  <div>
+                    <h2 id="nhb-return-heading">Return analysis</h2>
+                    <p><strong>Full period</strong> &mdash; first to last available observation</p>
+                  </div>
+                  <button type="button" class="btn pill" disabled>Clear selection</button>
+                </div>
+
+                <div class="nhb-return-table-wrap">
+                  <table class="nhb-return-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">Period</th>
+                        <th scope="col">
+                          <span class="nhb-return-series-head">
+                            <span class="nhb-series-swatch" style="--swatch-color:#1d6f63" aria-hidden="true"></span>
+                            <span class="nhb-return-series-name">Composite</span>
+                          </span>
+                        </th>
+                        <th scope="col">
+                          <span class="nhb-return-series-head">
+                            <span class="nhb-series-swatch is-benchmark" style="--swatch-color:#78716c" aria-hidden="true"></span>
+                            <span class="nhb-return-series-name">NIFTY 50</span>
+                          </span>
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row" class="nhb-return-metric-label">2013 Q2 &rarr; 2025 Q4</th>
+                        <td><span class="nhb-return-pill is-positive"><span aria-hidden="true">â–²</span> +62.40%</span></td>
+                        <td><span class="nhb-return-pill is-positive"><span aria-hidden="true">â–²</span> +214.80%</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="nhb-return-note">Full period compares each series' first and last available observation.</p>
+              </section>
+            </div>
+
+            <div class="nhb-right-col">
+              <section class="nhb-chart-card nhb-comparison-card" aria-labelledby="comparison-chart-heading">
+                <div class="nhb-comparison-heading">
+                  <div>
+                    <h2 id="comparison-chart-heading">Housing versus index</h2>
+                    <p>Hover/tap for details. Drag to select a range.</p>
+                  </div>
+                </div>
+                <div class="nhb-multi-pane-chart">
+                  <div class="nhb-chart-panel">
+                    <div class="nhb-chart-panel-head"><h3>Rebased</h3></div>
+                    <div class="nhb-pane-chart-wrap">Rebased chart pane (start = 100). Housing series + benchmark, synchronized hover/selection.</div>
+                  </div>
+                  <div class="nhb-chart-panel">
+                    <div class="nhb-chart-panel-head"><h3>Relative (housing / index)</h3></div>
+                    <div class="nhb-pane-chart-wrap">Relative ratio chart pane (housing / index) with baseline (1.0) reference.</div>
+                  </div>
+                  <div class="nhb-chart-panel">
+                    <div class="nhb-chart-panel-head"><h3>Raw values</h3></div>
+                    <div class="nhb-pane-chart-wrap">Raw values chart pane (housing price per sq.ft and benchmark value).</div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LTB SCREENER -->
+      <div class="view" id="view-ltb" data-view-panel="ltb">
+        <div class="site-page ltb-page">
+          <div class="ltb-workspace">
+            <aside class="ltb-rail" id="ltb-rail" aria-label="Screener controls">
+              <div class="ltb-rail-section">
+                <button type="button" class="ltb-rail-collapse-btn" id="ltb-rail-hide" aria-label="Collapse screener panel">Â« Hide panel</button>
+              </div>
+
+              <div class="ltb-rail-section">
+                <p class="ltb-rail-title">Views</p>
+                <div class="ltb-rail-tabs" role="tablist" aria-label="Screener views">
+                  <button type="button" class="ltb-rail-tab is-active" data-ltb-tab="this-week" role="tab" aria-selected="true">Weekly Breakouts</button>
+                  <button type="button" class="ltb-rail-tab" data-ltb-tab="analysis" role="tab" aria-selected="false">Breakout Analysis</button>
+                  <button type="button" class="ltb-rail-tab" data-ltb-tab="stocks" role="tab" aria-selected="false">Stocks</button>
+                  <button type="button" class="ltb-rail-tab" data-ltb-tab="indices" role="tab" aria-selected="false">Indices</button>
+                </div>
+              </div>
+
+              <div class="ltb-rail-section" id="ltb-filters-section">
+                <div class="ltb-rail-title-row">
+                  <p class="ltb-rail-title">Filters</p>
+                  <button type="button" class="ltb-filter-toggle" id="ltb-filter-toggle" aria-expanded="true" aria-controls="ltb-filters-body">Hide</button>
+                </div>
+                <div id="ltb-filters-body">
+
+                <div class="ltb-filter-group">
+                  <span class="ltb-filter-group-label">Preset</span>
+                  <div class="ltb-filter-group-control">
+                    <div class="ltb-segmented-control" role="group" aria-label="Preset">
+                      <button type="button" class="ltb-segment-button is-active">Default</button>
+                      <button type="button" class="ltb-segment-button">Strict</button>
+                      <button type="button" class="ltb-segment-button">Custom</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="ltb-filter-group">
+                  <span class="ltb-filter-group-label">Breakout type</span>
+                  <div class="ltb-filter-group-control">
+                    <div class="ltb-segmented-control" role="group" aria-label="Breakout type">
+                      <button type="button" class="ltb-segment-button is-active">All</button>
+                      <button type="button" class="ltb-segment-button">ATH</button>
+                      <button type="button" class="ltb-segment-button">Non-ATH</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="ltb-filter-group">
+                  <span class="ltb-filter-group-label">Breakout duration</span>
+                  <div class="ltb-filter-group-control">
+                    <div class="ltb-segmented-control" role="group" aria-label="Breakout duration">
+                      <button type="button" class="ltb-segment-button is-active">All</button>
+                      <button type="button" class="ltb-segment-button">Long-Term</button>
+                      <button type="button" class="ltb-segment-button">Short-Term</button>
+                    </div>
+                    <label class="ltb-inline-threshold"><span>&gt;=</span><input class="ltb-inline-threshold-input" type="number" value="1" aria-label="Minimum breakout duration in weeks" /></label>
+                  </div>
+                </div>
+
+                <div class="ltb-filter-group">
+                  <span class="ltb-filter-group-label">Momentum Score</span>
+                  <div class="ltb-filter-group-control">
+                    <div class="ltb-segmented-control" role="group" aria-label="Momentum score">
+                      <button type="button" class="ltb-segment-button is-active">All</button>
+                      <button type="button" class="ltb-segment-button">Medium &gt;=70</button>
+                      <button type="button" class="ltb-segment-button">High &gt;=90</button>
+                    </div>
+                    <label class="ltb-inline-threshold"><span>&gt;=</span><input class="ltb-inline-threshold-input" type="number" value="0" aria-label="Minimum momentum score" /></label>
+                  </div>
+                </div>
+
+                <div class="ltb-filter-group">
+                  <span class="ltb-filter-group-label">Fundamentals Score</span>
+                  <div class="ltb-filter-group-control">
+                    <div class="ltb-segmented-control" role="group" aria-label="Fundamentals score">
+                      <button type="button" class="ltb-segment-button is-active">All</button>
+                      <button type="button" class="ltb-segment-button">Medium &gt;=70</button>
+                      <button type="button" class="ltb-segment-button">High &gt;=90</button>
+                    </div>
+                    <label class="ltb-inline-threshold"><span>&gt;=</span><input class="ltb-inline-threshold-input" type="number" value="0" aria-label="Minimum fundamentals score" /></label>
+                  </div>
+                </div>
+                </div>
+              </div>
+
+              <div class="ltb-rail-section">
+                <details class="data-help">
+                  <summary>About data</summary>
+                  <p style="margin:0.5rem 0 0; font-size:0.76rem; color:var(--fdl-color-muted); line-height:1.45;">Weekly breakout candidates derived from price history, momentum, and fundamental durability signals. Includes data source, mapping, and scoring context.</p>
+                </details>
+              </div>
+            </aside>
+
+            <main class="ltb-main">
+              <div class="ltb-main-topbar">
+                <button type="button" class="ltb-rail-expand-btn" id="ltb-rail-show" style="display:none;" aria-label="Show screener panel">Â» Show panel</button>
+                <div class="ltb-filter-chips" aria-label="Active filters">
+                  <span class="badge">Default</span>
+                  <span class="badge">All types</span>
+                  <span class="badge">All durations</span>
+                  <span class="badge">Dur &gt;=1w</span>
+                  <span class="badge">Mom &gt;=0</span>
+                  <span class="badge">Fund &gt;=0</span>
+                </div>
+              </div>
+
+              <!-- LTB: THIS WEEK -->
+              <div class="ltb-tab-content is-active" data-ltb-panel="this-week">
+                <section class="ltb-tab-panel" aria-label="Weekly breakouts">
+                  <div class="ltb-week-nav">
+                    <div class="ltb-week-pills" role="group" aria-label="Recent weekly breakout dates">
+                      <button type="button" class="ltb-week-pill"><span>13 Mar</span><span class="ltb-week-pill-count">(3)</span></button>
+                      <button type="button" class="ltb-week-pill"><span>20 Mar</span><span class="ltb-week-pill-count">(5)</span></button>
+                      <button type="button" class="ltb-week-pill is-active"><span>27 Mar</span><span class="ltb-week-pill-count">(4)</span></button>
+                      <div class="ltb-week-select">
+                        <label class="sr-only" for="ltb-earlier-weeks">Earlier weeks</label>
+                        <select id="ltb-earlier-weeks" class="form-select"><option value="">Earlier weeks</option></select>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="ltb-dashboard-split">
+                    <div class="ltb-watchlist-pane">
+                      <div class="ltb-watchlist" aria-label="Weekly breakout watchlist">
+                        <div class="ltb-watchlist-head"><span>Weekly breakout watchlist</span><span>4 stocks</span></div>
+                        <ul class="ltb-watchlist-list">
+                          <li class="ltb-watchlist-item"><button type="button" class="ltb-watchlist-row is-selected">
+                            <div class="ltb-watchlist-row-top"><div class="ltb-watchlist-left"><span class="ltb-watchlist-name">Tata Consultancy Services</span><span class="ltb-info-icon ltb-watchlist-info" title="Company info" aria-label="About Tata Consultancy Services">i</span><span class="ltb-watchlist-meta-item">â‚¹14.9L Cr</span><span class="ltb-watchlist-meta-item">62w</span></div><span class="ltb-watchlist-return">+4.2%</span></div>
+                            <div class="ltb-watchlist-row-meta"><span>M 72</span><span>F 68</span></div>
+                          </button></li>
+                          <li class="ltb-watchlist-item"><button type="button" class="ltb-watchlist-row">
+                            <div class="ltb-watchlist-row-top"><div class="ltb-watchlist-left"><span class="ltb-watchlist-name">Larsen &amp; Toubro</span><span class="ltb-watchlist-meta-item">â‚¹5.1L Cr</span><span class="ltb-watchlist-meta-item">54w</span></div><span class="ltb-watchlist-return">+3.1%</span></div>
+                            <div class="ltb-watchlist-row-meta"><span>M 65</span><span>F 74</span></div>
+                          </button></li>
+                          <li class="ltb-watchlist-item"><button type="button" class="ltb-watchlist-row">
+                            <div class="ltb-watchlist-row-top"><div class="ltb-watchlist-left"><span class="ltb-watchlist-name">State Bank of India</span><span class="ltb-watchlist-meta-item">â‚¹7.0L Cr</span><span class="ltb-watchlist-meta-item">51w</span></div><span class="ltb-watchlist-return">+2.8%</span></div>
+                            <div class="ltb-watchlist-row-meta"><span>M 61</span><span>F 59</span></div>
+                          </button></li>
+                          <li class="ltb-watchlist-item"><button type="button" class="ltb-watchlist-row">
+                            <div class="ltb-watchlist-row-top"><div class="ltb-watchlist-left"><span class="ltb-watchlist-name">Bharat Electronics</span><span class="ltb-watchlist-meta-item">â‚¹2.2L Cr</span><span class="ltb-watchlist-meta-item">58w</span></div><span class="ltb-watchlist-return">+1.9%</span></div>
+                            <div class="ltb-watchlist-row-meta"><span>M 70</span><span>F 63</span></div>
+                          </button></li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="ltb-detail-pane">
+                      <div class="ltb-detail-panel">
+                        <div class="ltb-detail-tabs" role="tablist" aria-label="Company detail tabs">
+                          <button type="button" class="ltb-detail-tab is-active" data-detail-tab="price" role="tab" aria-selected="true">Price</button>
+                          <button type="button" class="ltb-detail-tab" data-detail-tab="fundamentals" role="tab" aria-selected="false">Fundamentals</button>
+                          <button type="button" class="ltb-detail-tab" data-detail-tab="breakouts" role="tab" aria-selected="false">Past breakouts</button>
+                        </div>
+
+                        <div class="ltb-detail-tab-panel is-active" data-detail-panel="price">
+                          <div class="ltb-charts-card">
+                            <div class="ltb-chart-controls" aria-label="Chart controls">
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle">Daily</button><button type="button" class="ltb-toggle is-active">Weekly</button></div></div>
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle is-active">Close line</button><button type="button" class="ltb-toggle">Candles</button></div></div>
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle is-active">Log</button><button type="button" class="ltb-toggle">Linear</button></div></div>
+                              <div class="ltb-control"><div class="ltb-control-checks"><label><input type="checkbox" checked /> Supertrend</label><label><input type="checkbox" checked /> EMA 50 H/L/C</label><label><input type="checkbox" checked /> Volume</label></div></div>
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle">1Y</button><button type="button" class="ltb-toggle">3Y</button><button type="button" class="ltb-toggle is-active">All</button></div></div>
+                            </div>
+
+                            <div class="ltb-chart-block grow-price">
+                              <div class="ltb-chart-legend" aria-label="Price chart legend">
+                                <span class="legend-item"><span class="swatch-line" style="--c:#2563eb"></span>Close</span>
+                                <span class="legend-item"><span class="swatch-line" style="--c:#16a34a"></span>Supertrend up</span>
+                                <span class="legend-item"><span class="swatch-line" style="--c:#dc2626"></span>Supertrend down</span>
+                                <span class="legend-item"><span class="swatch-line dash" style="--c:#7c3aed"></span>EMA 50 close</span>
+                                <span class="legend-item"><span class="swatch-line dash" style="--c:#64748b"></span>Broken peak to breakout</span>
+                                <span class="legend-item"><span class="swatch-dot" style="--c:#16a34a"></span>Entry</span>
+                                <span class="legend-item"><span class="swatch-dot" style="--c:#dc2626"></span>Exit / latest</span>
+                              </div>
+                              <div class="chart-placeholder"><div><strong>Price chart</strong><small>Weekly close line or candles, Supertrend/EMA overlays, peak/breakout markers, zoom and tooltip.</small></div></div>
+                            </div>
+
+                            <div class="ltb-chart-block grow-volume">
+                              <div class="ltb-chart-legend" style="margin-top:0.35rem;" aria-label="Volume legend">
+                                <span class="legend-item"><span class="swatch-bar" style="--c:#94a3b8"></span>Volume</span>
+                              </div>
+                              <div class="chart-placeholder"><div><strong>Volume chart</strong><small>Volume bars aligned with price timeline.</small></div></div>
+                            </div>
+
+                            <div class="ltb-chart-block grow-momentum">
+                              <div class="ltb-chart-legend" style="margin-top:0.35rem;" aria-label="Momentum chart legend">
+                                <span class="legend-item"><span class="swatch-line" style="--c:#8b5cf6"></span>Momentum score</span>
+                              </div>
+                              <div class="chart-placeholder"><div><strong>Momentum chart</strong><small>Momentum score over time (aligned with price/volume).</small></div></div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="ltb-detail-tab-panel" data-detail-panel="fundamentals" style="display:none;">
+                          <div class="ltb-charts-card">
+                            <div class="ltb-chart-block grow-fundamentals">
+                              <div class="ltb-chart-legend" aria-label="Fundamentals chart legend">
+                                <span class="legend-item"><span class="swatch-bar" style="--c:#60a5fa"></span>Revenue TTM</span>
+                                <span class="legend-item"><span class="swatch-bar" style="--c:#34d399"></span>Net profit TTM</span>
+                                <span class="legend-item"><span class="swatch-bar" style="--c:#f87171"></span>Net loss TTM</span>
+                              </div>
+                              <div class="chart-placeholder"><div><strong>Fundamentals chart</strong><small>Sales/Net Profit TTM bars (entire available data).</small></div></div>
+                            </div>
+
+                            <div class="ltb-chart-block grow-score">
+                              <div class="ltb-chart-legend" style="margin-top:0.35rem;" aria-label="Durability score legend">
+                                <span class="legend-item"><span class="swatch-line" style="--c:#0ea5e9"></span>Sales durability</span>
+                                <span class="legend-item"><span class="swatch-line" style="--c:#22c55e"></span>Net profit durability</span>
+                                <span class="legend-item"><span class="swatch-line dash" style="--c:#f59e0b"></span>Composite fundamentals score</span>
+                              </div>
+                              <div class="chart-placeholder"><div><strong>Durability score chart</strong><small>Separate durability/composite score chart with entire available data.</small></div></div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="ltb-detail-tab-panel" data-detail-panel="breakouts" style="display:none;">
+                          <div class="ltb-detail-table" style="margin-top:0;">
+                            <div class="table-wrap">
+                              <table aria-label="Tata Consultancy Services past breakouts">
+                                <thead><tr><th>Peak date</th><th class="num">Peak price</th><th>Breakout date</th><th class="num">Weeks</th><th>Term</th><th>ATH</th><th class="num">Momentum</th><th class="num">Fundamentals</th><th class="num">Entry</th><th>Exit date</th><th class="num">Exit</th><th>Status</th><th class="num">Hold</th><th class="num">Return %</th></tr></thead>
+                                <tbody>
+                                  <tr><td>10 Jan 2025</td><td class="num">â‚¹4,050</td><td>27 Mar 2026</td><td class="num">62</td><td><span class="badge">Long-term</span></td><td><span class="badge neutral">ATH</span></td><td class="num">72</td><td class="num">68</td><td class="num">â‚¹4,120</td><td>â€”</td><td class="num">â€”</td><td><span class="badge">Open</span></td><td class="num">1w</td><td class="num pos">+1.7%</td></tr>
+                                  <tr><td>12 Aug 2022</td><td class="num">â‚¹3,580</td><td>15 Sep 2023</td><td class="num">56</td><td><span class="badge">Long-term</span></td><td><span class="muted">â€”</span></td><td class="num">64</td><td class="num">71</td><td class="num">â‚¹3,620</td><td>20 Oct 2024</td><td class="num">â‚¹4,240</td><td><span class="badge neutral">Closed</span></td><td class="num">58w</td><td class="num pos">+17.1%</td></tr>
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+
+              <!-- LTB: ANALYSIS -->
+              <div class="ltb-tab-content" data-ltb-panel="analysis" style="display:none;">
+                <section class="ltb-tab-panel" aria-label="Breakout analysis">
+                  <div class="ltb-year-filters" aria-label="Analysis filters">
+                    <div class="field"><label class="form-label" for="an-year">Year</label><select id="an-year" class="form-select"><option>All years</option><option>2026</option><option>2025</option></select></div>
+                    <div class="field"><label class="form-label" for="an-from">From</label><select id="an-from" class="form-select"><option>â€”</option></select></div>
+                    <div class="field"><label class="form-label" for="an-to">To</label><select id="an-to" class="form-select"><option>â€”</option></select></div>
+                    <div class="field"><label class="form-label" for="an-status">Status</label><select id="an-status" class="form-select"><option>All</option><option>Open</option><option>Closed</option></select></div>
+                  </div>
+
+                  <div class="ltb-detail-tabs" role="tablist" aria-label="Breakout analysis tabs">
+                    <button type="button" class="ltb-detail-tab is-active" data-detail-tab="summary" role="tab" aria-selected="true">Summary</button>
+                    <button type="button" class="ltb-detail-tab" data-detail-tab="matching" role="tab" aria-selected="false">Matching Breakouts</button>
+                  </div>
+
+                  <div class="ltb-detail-tab-panel is-active" data-detail-panel="summary">
+                    <p class="ltb-analysis-totals">Showing <strong>312</strong> matching breakouts across <strong>8</strong> years Â· <strong>84</strong> open Â· Peak parallel: <strong>27</strong></p>
+
+                    <div class="analysis-charts">
+                      <div class="analysis-chart-card"><h3>Breakout counts / ATH stacking</h3><div class="chart-placeholder" style="min-height:170px;"><div><strong>Analysis aligned chart</strong><small>Breakout counts, ATH stacking, aligned by year/domain.</small></div></div></div>
+                      <div class="analysis-chart-card"><h3>Average returns / benchmark comparison / win rate / open trades</h3><div class="chart-placeholder" style="min-height:170px;"><div><strong>Analysis aligned chart</strong><small>Average returns, benchmark comparison, win rate, open-trades history with synchronized hover.</small></div></div></div>
+                    </div>
+                  </div>
+
+                  <div class="ltb-detail-tab-panel" data-detail-panel="matching" style="display:none; height:100%; min-height:0;">
+                    <div class="ltb-dashboard-split" style="height:100%;">
+                      <div class="ltb-watchlist-pane">
+                        <div class="ltb-watchlist"><div class="ltb-watchlist-head"><span>Matching breakouts watchlist</span><span>312</span></div>
+                          <ul class="ltb-watchlist-list"><li class="ltb-watchlist-item"><button type="button" class="ltb-watchlist-row is-selected"><div class="ltb-watchlist-row-top"><div class="ltb-watchlist-left"><span class="ltb-watchlist-name">Tata Consultancy Services</span><span class="ltb-info-icon ltb-watchlist-info" title="Company info" aria-label="About Tata Consultancy Services">i</span><span class="ltb-watchlist-meta-item">â‚¹14.9L Cr</span><span class="ltb-watchlist-meta-item">62w</span></div><span class="ltb-watchlist-return">+4.2%</span></div><div class="ltb-watchlist-row-meta"><span>27 Mar 2026</span><span>M 72</span><span>F 68</span></div></button></li></ul>
+                        </div>
+                      </div>
+                      <div class="ltb-detail-pane">
+                        <div class="ltb-detail-panel">
+                          <div class="ltb-detail-tabs" role="tablist" aria-label="Breakout detail tabs">
+                            <button type="button" class="ltb-detail-tab is-active" data-detail-tab="price" role="tab" aria-selected="true">Price</button>
+                            <button type="button" class="ltb-detail-tab" data-detail-tab="fundamentals" role="tab" aria-selected="false">Fundamentals</button>
+                            <button type="button" class="ltb-detail-tab" data-detail-tab="breakouts" role="tab" aria-selected="false">Past breakouts</button>
+                          </div>
+                          <div class="ltb-detail-tab-panel is-active" data-detail-panel="price">
+                            <div class="ltb-charts-card">
+                              <div class="ltb-chart-controls" aria-label="Chart controls">
+                                <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle">Daily</button><button type="button" class="ltb-toggle is-active">Weekly</button></div></div>
+                                <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle is-active">Close line</button><button type="button" class="ltb-toggle">Candles</button></div></div>
+                                <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle is-active">Log</button><button type="button" class="ltb-toggle">Linear</button></div></div>
+                                <div class="ltb-control"><div class="ltb-control-checks"><label><input type="checkbox" checked /> Supertrend</label><label><input type="checkbox" checked /> EMA 50 H/L/C</label><label><input type="checkbox" checked /> Volume</label></div></div>
+                                <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle">1Y</button><button type="button" class="ltb-toggle">3Y</button><button type="button" class="ltb-toggle is-active">All</button></div></div>
+                              </div>
+                              <div class="ltb-chart-block grow-price"><div class="ltb-chart-legend"><span class="legend-item"><span class="swatch-line" style="--c:#2563eb"></span>Close</span><span class="legend-item"><span class="swatch-line" style="--c:#16a34a"></span>Supertrend</span></div><div class="chart-placeholder"><div><strong>Price chart</strong><small>Same Price chart (60% height).</small></div></div></div>
+                              <div class="ltb-chart-block grow-volume"><div class="ltb-chart-legend" style="margin-top:0.35rem;"><span class="legend-item"><span class="swatch-bar" style="--c:#94a3b8"></span>Volume</span></div><div class="chart-placeholder"><div><strong>Volume chart</strong><small>20% height.</small></div></div></div>
+                              <div class="ltb-chart-block grow-momentum"><div class="ltb-chart-legend" style="margin-top:0.35rem;"><span class="legend-item"><span class="swatch-line" style="--c:#8b5cf6"></span>Momentum score</span></div><div class="chart-placeholder"><div><strong>Momentum chart</strong><small>20% height.</small></div></div></div>
+                            </div>
+                          </div>
+                          <div class="ltb-detail-tab-panel" data-detail-panel="fundamentals" style="display:none;">
+                            <div class="ltb-charts-card">
+                              <div class="ltb-chart-block grow-fundamentals"><div class="ltb-chart-legend"><span class="legend-item"><span class="swatch-bar" style="--c:#60a5fa"></span>Revenue TTM</span><span class="legend-item"><span class="swatch-bar" style="--c:#34d399"></span>Net profit TTM</span></div><div class="chart-placeholder"><div><strong>Fundamentals chart</strong><small>Sales/Net Profit (80% height).</small></div></div></div>
+                              <div class="ltb-chart-block grow-score"><div class="ltb-chart-legend" style="margin-top:0.35rem;"><span class="legend-item"><span class="swatch-line" style="--c:#0ea5e9"></span>Durability</span><span class="legend-item"><span class="swatch-line dash" style="--c:#f59e0b"></span>Composite</span></div><div class="chart-placeholder"><div><strong>Durability score chart</strong><small>20% height.</small></div></div></div>
+                            </div>
+                          </div>
+                          <div class="ltb-detail-tab-panel" data-detail-panel="breakouts" style="display:none;"><div class="chart-placeholder" style="min-height:180px;"><div><strong>Past breakouts</strong><small>Same Past breakouts tab structure as Weekly Breakouts.</small></div></div></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+
+              <!-- LTB: STOCKS -->
+              <div class="ltb-tab-content" data-ltb-panel="stocks" style="display:none;">
+                <section class="ltb-tab-panel" aria-label="Stocks">
+                  <div class="ltb-toolbar">
+                    <div class="ltb-search-field">
+                      <label class="sr-only" for="ltb-stock-search">Search stock</label>
+                      <input id="ltb-stock-search" type="search" class="form-input" placeholder="Search company name or code" />
+                    </div>
+                    <span class="muted" style="font-size:0.74rem;">512 stocks</span>
+                  </div>
+                  <div class="ltb-dashboard-split">
+                    <div class="ltb-watchlist-pane">
+                      <div class="ltb-watchlist">
+                        <div class="ltb-watchlist-head"><span>Stocks watchlist</span><span>512</span></div>
+                        <ul class="ltb-watchlist-list">
+                          <li class="ltb-watchlist-item"><button type="button" class="ltb-watchlist-row is-selected"><div class="ltb-watchlist-row-top"><div class="ltb-watchlist-left"><span class="ltb-watchlist-name">Tata Consultancy Services</span><span class="ltb-info-icon ltb-watchlist-info" title="Company info" aria-label="About Tata Consultancy Services">i</span><span class="ltb-watchlist-meta-item">â‚¹14.9L Cr</span></div><span class="ltb-watchlist-return">3</span></div><div class="ltb-watchlist-row-meta"><span>M 72</span><span>F 68</span></div></button></li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="ltb-detail-pane">
+                      <div class="ltb-detail-panel">
+                        <div class="ltb-detail-tabs" role="tablist" aria-label="Stock detail tabs">
+                          <button type="button" class="ltb-detail-tab is-active" data-detail-tab="price" role="tab" aria-selected="true">Price</button>
+                          <button type="button" class="ltb-detail-tab" data-detail-tab="fundamentals" role="tab" aria-selected="false">Fundamentals</button>
+                          <button type="button" class="ltb-detail-tab" data-detail-tab="breakouts" role="tab" aria-selected="false">Past breakouts</button>
+                        </div>
+                        <div class="ltb-detail-tab-panel is-active" data-detail-panel="price">
+                          <div class="ltb-charts-card">
+                            <div class="ltb-chart-controls" aria-label="Chart controls">
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle">Daily</button><button type="button" class="ltb-toggle is-active">Weekly</button></div></div>
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle is-active">Close line</button><button type="button" class="ltb-toggle">Candles</button></div></div>
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle is-active">Log</button><button type="button" class="ltb-toggle">Linear</button></div></div>
+                              <div class="ltb-control"><div class="ltb-control-checks"><label><input type="checkbox" checked /> Supertrend</label><label><input type="checkbox" checked /> EMA 50 H/L/C</label><label><input type="checkbox" checked /> Volume</label></div></div>
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle">1Y</button><button type="button" class="ltb-toggle">3Y</button><button type="button" class="ltb-toggle is-active">All</button></div></div>
+                            </div>
+                            <div class="ltb-chart-block grow-price"><div class="ltb-chart-legend"><span class="legend-item"><span class="swatch-line" style="--c:#2563eb"></span>Close</span><span class="legend-item"><span class="swatch-line" style="--c:#16a34a"></span>Supertrend</span></div><div class="chart-placeholder"><div><strong>Price chart</strong><small>Same Price chart (60% height).</small></div></div></div>
+                            <div class="ltb-chart-block grow-volume"><div class="ltb-chart-legend" style="margin-top:0.35rem;"><span class="legend-item"><span class="swatch-bar" style="--c:#94a3b8"></span>Volume</span></div><div class="chart-placeholder"><div><strong>Volume chart</strong><small>20% height.</small></div></div></div>
+                            <div class="ltb-chart-block grow-momentum"><div class="ltb-chart-legend" style="margin-top:0.35rem;"><span class="legend-item"><span class="swatch-line" style="--c:#8b5cf6"></span>Momentum score</span></div><div class="chart-placeholder"><div><strong>Momentum chart</strong><small>20% height.</small></div></div></div>
+                          </div>
+                        </div>
+                        <div class="ltb-detail-tab-panel" data-detail-panel="fundamentals" style="display:none;">
+                          <div class="ltb-charts-card">
+                            <div class="ltb-chart-block grow-fundamentals"><div class="ltb-chart-legend"><span class="legend-item"><span class="swatch-bar" style="--c:#60a5fa"></span>Revenue TTM</span><span class="legend-item"><span class="swatch-bar" style="--c:#34d399"></span>Net profit TTM</span></div><div class="chart-placeholder"><div><strong>Fundamentals chart</strong><small>Sales/Net Profit (80% height).</small></div></div></div>
+                            <div class="ltb-chart-block grow-score"><div class="ltb-chart-legend" style="margin-top:0.35rem;"><span class="legend-item"><span class="swatch-line" style="--c:#0ea5e9"></span>Durability</span><span class="legend-item"><span class="swatch-line dash" style="--c:#f59e0b"></span>Composite</span></div><div class="chart-placeholder"><div><strong>Durability score chart</strong><small>20% height.</small></div></div></div>
+                          </div>
+                        </div>
+                        <div class="ltb-detail-tab-panel" data-detail-panel="breakouts" style="display:none;"><div class="chart-placeholder" style="min-height:180px;"><div><strong>Past breakouts</strong><small>Same Past breakouts tab structure as Weekly Breakouts.</small></div></div></div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+
+              <!-- LTB: INDICES -->
+              <div class="ltb-tab-content" data-ltb-panel="indices" style="display:none;">
+                <section class="ltb-tab-panel" aria-label="Indices">
+                  <div class="ltb-toolbar">
+                    <span class="muted" style="font-size:0.74rem;">12 indices tracked</span>
+                  </div>
+                  <div class="ltb-dashboard-split">
+                    <div class="ltb-watchlist-pane">
+                      <div class="ltb-watchlist">
+                        <div class="ltb-watchlist-head"><span>Indices watchlist</span><span>12</span></div>
+                        <ul class="ltb-watchlist-list">
+                          <li class="ltb-watchlist-item"><button type="button" class="ltb-watchlist-row is-selected"><div class="ltb-watchlist-row-top"><div class="ltb-watchlist-left"><span class="ltb-watchlist-name">NIFTY 500</span></div><span class="ltb-watchlist-return">5</span></div><div class="ltb-watchlist-row-meta"><span>M 58</span></div></button></li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="ltb-detail-pane">
+                      <div class="ltb-detail-panel">
+                        <div class="ltb-detail-tabs" role="tablist" aria-label="Index detail tabs">
+                          <button type="button" class="ltb-detail-tab is-active" data-detail-tab="price" role="tab" aria-selected="true">Price</button>
+                          <button type="button" class="ltb-detail-tab" data-detail-tab="breakouts" role="tab" aria-selected="false">Past breakouts</button>
+                        </div>
+                        <div class="ltb-detail-tab-panel is-active" data-detail-panel="price">
+                          <div class="ltb-charts-card">
+                            <div class="ltb-chart-controls" aria-label="Chart controls">
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle">Daily</button><button type="button" class="ltb-toggle is-active">Weekly</button></div></div>
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle is-active">Close line</button><button type="button" class="ltb-toggle">Candles</button></div></div>
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle is-active">Log</button><button type="button" class="ltb-toggle">Linear</button></div></div>
+                              <div class="ltb-control"><div class="ltb-toggle-group"><button type="button" class="ltb-toggle">1Y</button><button type="button" class="ltb-toggle">3Y</button><button type="button" class="ltb-toggle is-active">All</button></div></div>
+                            </div>
+                            <div class="ltb-chart-block grow-price"><div class="ltb-chart-legend"><span class="legend-item"><span class="swatch-line" style="--c:#2563eb"></span>Close</span><span class="legend-item"><span class="swatch-line" style="--c:#16a34a"></span>Supertrend</span></div><div class="chart-placeholder"><div><strong>Price chart</strong><small>60% height.</small></div></div></div>
+                            <div class="ltb-chart-block grow-volume"><div class="ltb-chart-legend" style="margin-top:0.35rem;"><span class="legend-item"><span class="swatch-bar" style="--c:#94a3b8"></span>Volume</span></div><div class="chart-placeholder"><div><strong>Volume chart</strong><small>20% height.</small></div></div></div>
+                            <div class="ltb-chart-block grow-momentum"><div class="ltb-chart-legend" style="margin-top:0.35rem;"><span class="legend-item"><span class="swatch-line" style="--c:#8b5cf6"></span>Momentum score</span></div><div class="chart-placeholder"><div><strong>Momentum chart</strong><small>20% height.</small></div></div></div>
+                          </div>
+                        </div>
+                        <div class="ltb-detail-tab-panel" data-detail-panel="breakouts" style="display:none;"><div class="chart-placeholder" style="min-height:180px;"><div><strong>Past breakouts</strong><small>Index past breakouts table.</small></div></div></div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+
+            </main>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const panels = Array.from(document.querySelectorAll('[data-view-panel]'));
+      const navLinks = Array.from(document.querySelectorAll('[data-view]'));
+      const viewLinks = Array.from(document.querySelectorAll('[data-view-link]'));
+      const brand = document.getElementById('topbar-brand');
+      const topbarRight = document.getElementById('topbar-right');
+
+      const views = {
+        home: { title: 'Home', meta: '' },
+        lab: { title: 'Financial Data Lab', meta: '' },
+        nhb: {
+          title: 'NHB Residex Comparison',
+          meta: '<span class="meta-item"><span class="meta-label">Data refreshed</span><span class="meta-value">12 Dec 2026, 10:30 AM IST</span></span>'
+        },
+        ltb: {
+          title: 'Long-Term Breakout Screener',
+          meta: '<span class="meta-item"><span class="meta-label">As of</span><span class="meta-value">27 Mar 2026</span></span><span class="meta-item"><span class="meta-label">Refreshed</span><span class="meta-value">28 Mar 2026, 09:00 AM IST</span></span><span class="meta-item"><span class="meta-label">Benchmark</span><span class="meta-value">NIFTY 500</span></span><span class="meta-item"><span class="meta-label">Source</span><span class="badge">Screener.in</span></span>'
+        }
+      };
+
+      function showView(name) {
+        const view = views[name] ? name : 'home';
+        panels.forEach((panel) => panel.classList.toggle('is-active', panel.dataset.viewPanel === view));
+        navLinks.forEach((link) => {
+          const isCurrent = link.dataset.view === view;
+          if (isCurrent) link.setAttribute('aria-current', 'page');
+          else link.removeAttribute('aria-current');
+        });
+        brand.textContent = views[view].title;
+        topbarRight.innerHTML = views[view].meta;
+        if (location.hash !== '#' + view) location.hash = view;
+      }
+
+      navLinks.forEach((link) => link.addEventListener('click', (e) => { e.preventDefault(); showView(link.dataset.view); }));
+      viewLinks.forEach((link) => link.addEventListener('click', (e) => { e.preventDefault(); showView(link.dataset.viewLink); }));
+
+      // Main left-nav collapse (working interaction)
+      const menuBtn = document.querySelector('.menu-button');
+      const layout = document.querySelector('.layout');
+      if (menuBtn && layout) {
+        menuBtn.setAttribute('aria-expanded', 'true');
+        menuBtn.addEventListener('click', () => {
+          const collapsed = layout.classList.toggle('is-sidebar-collapsed');
+          menuBtn.setAttribute('aria-expanded', String(!collapsed));
+        });
+      }
+
+      // LTB tab switching (visual)
+      const ltbTabs = Array.from(document.querySelectorAll('[data-ltb-tab]'));
+      const ltbPanels = Array.from(document.querySelectorAll('[data-ltb-panel]'));
+      ltbTabs.forEach((tab) => tab.addEventListener('click', () => {
+        const name = tab.dataset.ltbTab;
+        ltbTabs.forEach((t) => { const on = t.dataset.ltbTab === name; t.classList.toggle('is-active', on); t.setAttribute('aria-selected', String(on)); });
+        ltbPanels.forEach((p) => { const on = p.dataset.ltbPanel === name; p.style.display = on ? '' : 'none'; p.classList.toggle('is-active', on); });
+      }));
+
+      // LTB rail collapse (working interaction)
+      const ltbWorkspace = document.querySelector('.ltb-workspace');
+      const ltbRailHide = document.getElementById('ltb-rail-hide');
+      const ltbRailShow = document.getElementById('ltb-rail-show');
+      function setLtbRailCollapsed(collapsed) {
+        if (!ltbWorkspace) return;
+        ltbWorkspace.classList.toggle('is-rail-collapsed', collapsed);
+        if (ltbRailShow) ltbRailShow.style.display = collapsed ? '' : 'none';
+        if (ltbRailHide) ltbRailHide.setAttribute('aria-expanded', String(!collapsed));
+      }
+      if (ltbRailHide) ltbRailHide.addEventListener('click', () => setLtbRailCollapsed(true));
+      if (ltbRailShow) ltbRailShow.addEventListener('click', () => setLtbRailCollapsed(false));
+
+      // LTB filters section collapse (working interaction)
+      const ltbFilterToggle = document.getElementById('ltb-filter-toggle');
+      const ltbFiltersBody = document.getElementById('ltb-filters-body');
+      if (ltbFilterToggle && ltbFiltersBody) {
+        ltbFilterToggle.addEventListener('click', () => {
+          const collapsed = ltbFiltersBody.classList.toggle('is-collapsed');
+          ltbFilterToggle.textContent = collapsed ? 'Show' : 'Hide';
+          ltbFilterToggle.setAttribute('aria-expanded', String(!collapsed));
+        });
+      }
+
+      // LTB detail/inner tabs (working interaction, scoped per tab group)
+      const detailTabGroups = Array.from(document.querySelectorAll('.ltb-detail-tabs'));
+      detailTabGroups.forEach((group) => {
+        const tabs = Array.from(group.querySelectorAll('[data-detail-tab]'));
+        const panelRoot = group.closest('.ltb-detail-panel') || group.parentElement;
+        const panels = Array.from(panelRoot.querySelectorAll(':scope > [data-detail-panel]'));
+        tabs.forEach((tab) => tab.addEventListener('click', () => {
+          const name = tab.dataset.detailTab;
+          tabs.forEach((t) => { const on = t.dataset.detailTab === name; t.classList.toggle('is-active', on); t.setAttribute('aria-selected', String(on)); });
+          panels.forEach((p) => { const on = p.dataset.detailPanel === name; p.style.display = on ? 'flex' : 'none'; p.classList.toggle('is-active', on); });
+        }));
+      });
+
+      const initial = (location.hash || '#home').replace('#', '');
+      showView(views[initial] ? initial : 'home');
+      window.addEventListener('hashchange', () => {
+        const name = (location.hash || '#home').replace('#', '');
+        if (views[name]) showView(name);
+      });
+    })();
+  </script>
+</body>
+</html>
+
