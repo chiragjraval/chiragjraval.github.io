@@ -154,7 +154,7 @@ Out of scope unless required by a defect discovered during implementation:
 - [x] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
 - [x] Update the applicable phase checklist in this plan document.
 
-**Exit gate:** Pipeline computes correct breakout/follow-up quality tags and percentages for required scenarios, with deterministic tests and no extra trade entries. (PASS — pipeline pytest `99 passed`; commits recorded below)
+**Exit gate:** Pipeline computes correct breakout/follow-up quality tags and percentages for required scenarios, with deterministic tests and no extra trade entries. (PASS — pipeline pytest `99 passed`; commit `c1c58fb41`, pushed to `origin/main`)
 
 ## Phase 4 — Dataset Schema, Serialization, and Contract Propagation
 
