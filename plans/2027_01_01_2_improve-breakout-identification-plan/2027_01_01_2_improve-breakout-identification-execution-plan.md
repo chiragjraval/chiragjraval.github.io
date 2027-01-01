@@ -98,10 +98,10 @@ Out of scope unless required by a defect discovered during implementation:
 ### Closeout checklist
 
 - [x] Capture relevant test/build evidence at the end of the phase and ensure it is updated in the phase-related document.
-- [ ] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
-- [ ] Update the applicable phase checklist in this plan document.
+- [x] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
+- [x] Update the applicable phase checklist in this plan document.
 
-**Exit gate:** Current behavior and target contract are mapped to concrete code/test touchpoints, and design decisions/edge cases are explicitly recorded. (PASS — mapping/decisions recorded; no application code changes)
+**Exit gate:** Current behavior and target contract are mapped to concrete code/test touchpoints, and design decisions/edge cases are explicitly recorded. (PASS — mapping/decisions recorded; no application code changes; commit `29bfb5dd7`, pushed to `origin/main`)
 
 ## Phase 2 — Execution Timing Refactor (Next-Week Open)
 
