@@ -231,6 +231,45 @@ Out of scope unless required by a defect discovered during implementation:
 
 **Exit gate:** Required tests/builds pass, representative scenarios are verified, and the new breakout identification behavior is ready for release/data regeneration. (PASS — pipeline `99 passed`, LTB `67 passed`, build pass)
 
+## Phase 7 — Pending-Entry Visibility and Quality Filters (Planned)
+
+**Phase record:** `2027_01_01_2_improve-breakout-identification-phase-7-pending-entry-and-filters.md` (create at phase start)
+
+### Scope (requested)
+
+- Show breakout signals that are detected on the latest week but cannot execute entry yet because next-week open is unavailable (currently skipped). UI should surface these as “pending entry / signal only” so users can see possible upcoming entries.
+- Add filters for breakout candle quality and follow-up candle quality (strength/body %, volume/volume % / Strong-Non-Strong), in relevant LTB views.
+
+### Open decision (needs confirmation before implementation)
+
+- **Follow-up type precedence:** if one follow-up type is identified, do we skip identifying the 2nd follow-up type?
+  - Current behavior: scan forward and record the **first qualifying follow-up only**. If the same candle qualifies as both case 1 and case 2, **case 1 wins**. No later follow-up is searched.
+  - Options to confirm:
+    1. Keep current (first qualifying follow-up only; case 1 precedence on same candle).
+    2. Record both case 1 and case 2 separately (if both occur), with their own dates/tags.
+    3. Keep one follow-up but record an explicit precedence/also-qualified flag.
+
+### Start checklist
+
+- [ ] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
+- [ ] Create a document for this phase in the plan folder to capture granular details about the plan execution.
+
+### Execution checklist
+
+- [ ] Decide and document follow-up precedence rule (question above).
+- [ ] Update pipeline to emit pending-entry breakout signals (signal detected, entry not executable yet) with explicit status/field.
+- [ ] Update frontend to show pending-entry signals in Weekly Breakouts/detail views without treating them as executed trades.
+- [ ] Add breakout/follow-up quality filters (Strong/Non-Strong, thresholds/percentages as needed) to relevant LTB views.
+- [ ] Add/update tests for pending-entry visibility and quality filters.
+
+### Closeout checklist
+
+- [ ] Capture relevant test/build evidence at the end of the phase and ensure it is updated in the phase-related document.
+- [ ] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
+- [ ] Update the applicable phase checklist in this plan document.
+
+**Exit gate:** Pending-entry signals are visible, quality filters work, and tests/builds pass.
+
 ## Overall Exit Criteria
 
 - [x] Entry and exit execution use next-week open after signal conditions are met.
@@ -242,3 +281,5 @@ Out of scope unless required by a defect discovered during implementation:
 - [x] Pipeline dataset contract and frontend consumers are aligned.
 - [x] Relevant automated tests/builds pass and evidence is recorded in phase documents.
 - [x] All phase changes are committed and pushed, including updated plan documents.
+- [ ] Pending-entry breakout signals are visible in UI (Phase 7).
+- [ ] Breakout/follow-up quality filters are available in UI (Phase 7).
