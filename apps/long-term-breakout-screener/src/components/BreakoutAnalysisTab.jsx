@@ -27,11 +27,13 @@ import AnalysisAlignedCharts from './AnalysisAlignedCharts.jsx';
 import FilterPanel from './FilterPanel.jsx';
 import { StockDetailLoader } from './StockDetailPanel.jsx';
 import WatchlistPanel from './WatchlistPanel.jsx';
+import CompanyInfoButton from './CompanyInfoButton.jsx';
 
 export default function BreakoutAnalysisTab({
   breakouts,
   summary,
   dataClient,
+  dataSourceId,
   priceScaleMode = 'log',
   onPriceScaleChange,
   sharedFilters,
@@ -202,11 +204,13 @@ export default function BreakoutAnalysisTab({
                 emptyMessage="No stock breakouts match the current filters."
                 renderItem={(row) => {
                   const ret = row.returnPct;
+                  const stock = findStockForBreakout(stockLookup, row) || row;
                   return (
                     <div className="ltb-watchlist-compact">
                       <div className="ltb-watchlist-row-top">
                         <div className="ltb-watchlist-left">
                           <span className="ltb-watchlist-name">{row.companyName || row.companyCode}</span>
+                          <CompanyInfoButton stock={stock} dataClient={dataClient} />
                           <span className="ltb-watchlist-meta-item">{formatMarketCap(row.marketCap)}</span>
                           <span className="ltb-watchlist-meta-item">{formatWeeks(row.weeksToBreak)}</span>
                         </div>

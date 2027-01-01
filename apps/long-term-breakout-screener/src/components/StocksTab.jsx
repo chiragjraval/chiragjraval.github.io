@@ -7,10 +7,12 @@ import {
 } from '../utils/formatting.js';
 import { StockDetailLoader } from './StockDetailPanel.jsx';
 import WatchlistPanel from './WatchlistPanel.jsx';
+import CompanyInfoButton from './CompanyInfoButton.jsx';
 
 export default function StocksTab({
   summary,
   dataClient,
+  dataSourceId,
   priceScaleMode = 'log',
   onPriceScaleChange,
   sharedFilters,
@@ -71,6 +73,7 @@ export default function StocksTab({
                   <div className="ltb-watchlist-row-top">
                     <div className="ltb-watchlist-left">
                       <span className="ltb-watchlist-name">{row.companyName || row.companyCode}</span>
+                      <CompanyInfoButton stock={row} dataClient={dataClient} />
                       <span className="ltb-watchlist-meta-item">{formatMarketCap(row.marketCap)}</span>
                     </div>
                     <span className="ltb-watchlist-return">{formatInteger(totalBreakouts)}</span>

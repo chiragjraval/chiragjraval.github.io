@@ -1,4 +1,4 @@
-﻿import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ErrorState, LoadingState } from '@common-screener';
 import { ltbDataSources } from './config/data.js';
@@ -407,6 +407,7 @@ export default function App() {
                   summary={state.summary}
                   breakouts={state.breakouts.breakouts}
                   dataClient={dataClient}
+                  dataSourceId={activeDataSourceId}
                   priceScaleMode={priceScaleMode}
                   onPriceScaleChange={handlePriceScaleChange}
                   sharedFilters={sharedFilters}
@@ -417,6 +418,7 @@ export default function App() {
                   breakouts={state.breakouts.breakouts}
                   summary={state.summary}
                   dataClient={dataClient}
+                  dataSourceId={activeDataSourceId}
                   priceScaleMode={priceScaleMode}
                   onPriceScaleChange={handlePriceScaleChange}
                   sharedFilters={sharedFilters}
@@ -426,6 +428,7 @@ export default function App() {
                 <StocksTab
                   summary={state.summary}
                   dataClient={dataClient}
+                  dataSourceId={activeDataSourceId}
                   priceScaleMode={priceScaleMode}
                   onPriceScaleChange={handlePriceScaleChange}
                   sharedFilters={sharedFilters}

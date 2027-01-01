@@ -17,11 +17,13 @@ import {
 } from '../utils/formatting.js';
 import WatchlistPanel from './WatchlistPanel.jsx';
 import { StockDetailLoader } from './StockDetailPanel.jsx';
+import CompanyInfoButton from './CompanyInfoButton.jsx';
 
 export default function ThisWeekTab({
   summary,
   breakouts = [],
   dataClient,
+  dataSourceId,
   priceScaleMode = 'log',
   onPriceScaleChange,
   sharedFilters,
@@ -168,12 +170,7 @@ export default function ThisWeekTab({
                   <div className="ltb-watchlist-row-top">
                     <div className="ltb-watchlist-left">
                       <span className="ltb-watchlist-name">{stock.companyName || stock.companyCode}</span>
-                      {stock.description && (
-                        <span className="ltb-info-tooltip-wrap">
-                          <button type="button" className="ltb-info-icon ltb-watchlist-info" aria-label={`About ${stock.companyName || stock.companyCode}`}>i</button>
-                          <span className="ltb-info-tooltip" role="tooltip">{stock.description}</span>
-                        </span>
-                      )}
+                      <CompanyInfoButton stock={stock} dataClient={dataClient} />
                       <span className="ltb-watchlist-meta-item">{formatMarketCap(stock.marketCap)}</span>
                       <span className="ltb-watchlist-meta-item">{formatWeeks(primaryEvent?.weeksToBreak)}</span>
                     </div>
