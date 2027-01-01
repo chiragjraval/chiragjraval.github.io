@@ -313,6 +313,7 @@ export default function App() {
                   data={series.aligned}
                   housingSeries={availableSeries}
                   benchmarkName={selectedBenchmark.name}
+                  benchmarkColor={BENCHMARK_COLOR}
                   selection={selection}
                   onSelectIndex={selectChartIndex}
                   onSelectRange={selectChartRange}

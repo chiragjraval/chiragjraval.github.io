@@ -52,7 +52,7 @@ export const HOUSING_SERIES = Object.freeze([
     field: 'weightedAverageGreaterThan110',
     label: '>110 sq. m. (>1,184 sq. ft.)',
     shortLabel: '>1,184 sq. ft.',
-    color: '#0b6659',
+    color: '#2E9B57',
   },
 ]);
 
