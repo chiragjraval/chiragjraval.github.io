@@ -1,4 +1,4 @@
-import test from 'node:test';
+﻿import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   DEFAULT_CHART_PREFERENCES,
@@ -24,16 +24,16 @@ function createStorage(initial = {}) {
   };
 }
 
-test('chart preferences default to weekly, simple candles, and all indicators visible', () => {
+test('chart preferences default to weekly, simple candles, and supertrend only', () => {
   const read = readChartPreferences(createStorage());
   assert.deepEqual(read, {
     duration: 'weekly',
     chartStyle: 'simpleCandles',
     indicatorVisibility: {
       supertrend: true,
-      ema50High: true,
-      ema50Close: true,
-      ema50Low: true,
+      ema50High: false,
+      ema50Close: false,
+      ema50Low: false,
     },
   });
   assert.equal(DEFAULT_CHART_PREFERENCES.duration, 'weekly');
@@ -111,8 +111,8 @@ test('indicator visibility reads, writes, and normalizes persisted values', () =
     normalizeIndicatorVisibility({ supertrend: 'no', ema50Low: false }),
     {
       supertrend: true,
-      ema50High: true,
-      ema50Close: true,
+      ema50High: false,
+      ema50Close: false,
       ema50Low: false,
     },
   );
