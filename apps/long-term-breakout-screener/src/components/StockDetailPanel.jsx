@@ -439,9 +439,9 @@ export default function StockDetailPanel({
           <div className="ltb-charts-card">
             <div className="ltb-chart-block grow-fundamentals">
               <div className="ltb-chart-legend ltb-chart-legend-fundamentals" aria-label="Fundamentals chart legend">
-                <LegendBar color={COLORS.revenue} label="Revenue TTM" />
-                <LegendBar color={COLORS.netProfit} label="Net profit TTM" />
-                <LegendBar color={COLORS.netProfitNegative} label="Net loss TTM" />
+                <LegendBar color="#272AF5" label="Revenue TTM" />
+                <LegendBar color="#52CB56" label="Net profit TTM" />
+                <LegendBar color="#F4312A" label="Net loss TTM" />
               </div>
               <FundamentalsChart detail={detail} quarterly={chartData.quarterly} group={chartId} pane="fundamentals" />
             </div>

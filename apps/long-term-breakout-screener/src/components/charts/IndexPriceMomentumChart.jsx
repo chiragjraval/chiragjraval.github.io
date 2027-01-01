@@ -1,7 +1,7 @@
 import React, { useMemo, useRef } from 'react';
 import EChart from './EChart.jsx';
 import { COLORS } from '@common-screener';
-import { formatMonthYear, formatNumber } from '../../utils/formatting.js';
+import { formatMonthYear, formatNumber, formatTooltipDate } from '../../utils/formatting.js';
 import { getRowClose, getRowOhlc, hasCompleteOhlc } from '../../utils/stockChartData.js';
 
 function toNum(v){ if (v == null || v === '') return null; const n=Number(v); return Number.isFinite(n)?n:null; }
@@ -47,7 +47,36 @@ export default function IndexPriceMomentumChart({ detail, weekly: weeklyProp, br
       animation:false,
       grid:[{left:62,right:18,top:18,height:280},{left:62,right:18,top:340,height:100}],
       axisPointer:{link:[{xAxisIndex:[0,1]}]},
-      tooltip:{trigger:'axis',confine:true,axisPointer:{type:'cross'}},
+      tooltip:{
+        trigger:'axis',
+        confine:true,
+        axisPointer:{type:'cross'},
+        formatter:(params) => {
+          const items = (Array.isArray(params) ? params : [params]).filter(Boolean);
+          if (!items.length) return '';
+          const axisIndex = items[0]?.axisIndex ?? 0;
+          const sameAxis = items.filter((it) => (it.axisIndex ?? 0) === axisIndex);
+          const date = sameAxis[0]?.axisValue ?? items[0]?.axisValue ?? '';
+          const lines = [`<span style="font-weight:700">${formatTooltipDate(date)}</span>`];
+          if (axisIndex === 0) {
+            const row = weekly.find((r) => r?.date === date) || {};
+            const ohlc = getRowOhlc(row);
+            if (ohlc) {
+              lines.push(`O: ${formatNumber(ohlc.open, 2)} H: ${formatNumber(ohlc.high, 2)} L: ${formatNumber(ohlc.low, 2)} C: ${formatNumber(ohlc.close, 2)}`);
+            } else {
+              const close = getRowClose(row);
+              if (close != null) lines.push(`Close: ${formatNumber(close, 2)}`);
+            }
+            const ema = toNum(row.ema50);
+            if (ema != null) lines.push(`EMA 50: ${formatNumber(ema, 2)}`);
+          } else {
+            const row = weekly.find((r) => r?.date === date) || {};
+            const mom = toNum(row.momentumScore);
+            lines.push(`Momentum score: ${mom == null ? '-' : formatNumber(mom, 0)}`);
+          }
+          return lines.join('<br/>');
+        }
+      },
       xAxis:[
         {type:'category',data:dates,gridIndex:0,boundaryGap:true,axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false},axisLabel:{show:false}},
         {type:'category',data:dates,gridIndex:1,boundaryGap:true,axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false},axisLabel:{color:'#7a766f',formatter:(v)=>formatMonthYear(v),hideOverlap:true}},

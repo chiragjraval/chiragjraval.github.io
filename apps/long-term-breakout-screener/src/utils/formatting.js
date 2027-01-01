@@ -86,3 +86,22 @@ export function formatExitLabel(event) {
   const statusPrefix = event.status === 'OPEN' ? 'OPEN · Total ' : 'Total ';
   return `${statusPrefix}${formatSignedPercent(event.returnPct)}`;
 }
+
+
+export function formatTooltipDate(value) {
+  const text = String(value || '').trim();
+  const m = text.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) return formatDate(value);
+  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const mon = months[Number(m[2]) - 1];
+  if (!mon) return formatDate(value);
+  return `${m[3]}-${mon}-${m[1]}`;
+}
+
+export function formatAxisQuarter(value) {
+  const text = String(value || '').trim();
+  const m = text.match(/^(\d{4})-(\d{2})/);
+  if (!m) return String(value || '');
+  const quarter = Math.ceil(Number(m[2]) / 3);
+  return `${m[1]}-Q${quarter}`;
+}

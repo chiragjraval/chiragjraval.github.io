@@ -1,7 +1,7 @@
 ﻿import React, { useMemo } from 'react';
 import EChart from './EChart.jsx';
 import { COLORS } from '@common-screener';
-import { formatMonthYear, formatShortDate } from '../../utils/formatting.js';
+import { formatMonthYear, formatShortDate, formatTooltipDate } from '../../utils/formatting.js';
 
 function toNum(v){ if (v == null || v === '') return null; const n=Number(v); return Number.isFinite(n)?n:null; }
 
@@ -13,7 +13,20 @@ export default function StockMomentumChart({ detail, weekly: weeklyProp, duratio
   const option = useMemo(()=>({
     animation:false,
     grid:{left:52,right:18,top:14,bottom:28},
-    tooltip:{trigger:'axis',confine:true,axisPointer:{type:'cross'}},
+    tooltip:{
+      trigger:'axis',
+      confine:true,
+      axisPointer:{type:'cross'},
+      formatter:(params) => {
+        const items = (Array.isArray(params) ? params : [params]).filter(Boolean);
+        if (!items.length) return '';
+        const date = items[0]?.axisValue ?? '';
+        const value = items[0]?.value;
+        const score = Array.isArray(value) ? value[1] : value;
+        const display = (score == null || score === '' || !Number.isFinite(Number(score))) ? '-' : Number(score).toFixed(0);
+        return `<span style="font-weight:700">${formatTooltipDate(date)}</span><br/>Momentum score: ${display}`;
+      }
+    },
     xAxis:{type:'category',data:dates,axisLabel:{color:'#7a766f',formatter:labelFormatter,hideOverlap:true},axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false}},
     yAxis:{type:'value',min:0,max:100,interval:50,axisLabel:{color:'#7a766f'},splitLine:{lineStyle:{color:'#efe9e1'}}},
     series:[{id:'momentum',name:'Momentum score',type:'line',showSymbol:false,connectNulls:false,lineStyle:{color:COLORS.momentum,width:1.5},itemStyle:{color:COLORS.momentum},areaStyle:{color:COLORS.momentumFill},data:weekly.map(r=>[r.date,toNum(r.momentumScore)])}],

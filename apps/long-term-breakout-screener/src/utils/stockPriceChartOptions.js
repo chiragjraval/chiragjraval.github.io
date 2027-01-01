@@ -1,5 +1,5 @@
 ﻿import { COLORS } from '../../../common-screener-components/src/charts/colors.js';
-import { formatCompactNumber, formatExitLabel, formatMonthYear, formatNumber, formatShortDate } from './formatting.js';
+import { formatCompactNumber, formatExitLabel, formatMonthYear, formatNumber, formatShortDate, formatTooltipDate } from './formatting.js';
 import { normalizeIndicatorVisibility } from './chartPreferences.js';
 import { collectPriceDomainValues, getRowClose, getRowOhlc, hasMeaningfulOhlc, hasIndicatorValues } from './stockChartData.js';
 
@@ -255,6 +255,36 @@ export function buildStockPriceVolumeOption({
   const startPct = (start / total) * 100;
   const endPct = (end / total) * 100;
 
+  const makeTooltipFormatter = (tooltipPane) => (params) => {
+    const p = Array.isArray(params) ? params : [];
+    const date = p[0]?.axisValue || p[0]?.value?.[0];
+    if (!date) return '';
+    const row = list.find((r) => r.date === date) || {};
+    const close = toNum(getRowClose(row));
+    const ohlc = getRowOhlc(row);
+    const lines = [`<span style="font-weight:700">${formatTooltipDate(date)}</span>`];
+
+    const includePrice = tooltipPane !== 'volume';
+    const includeVolume = tooltipPane !== 'price';
+    if (includePrice) {
+      if (ohlc) {
+        lines.push(`O: ${formatPriceValue(ohlc.open)} H: ${formatPriceValue(ohlc.high)} L: ${formatPriceValue(ohlc.low)} C: ${formatPriceValue(ohlc.close)}`);
+      } else {
+        lines.push(`Price: ${formatPriceValue(close)}`);
+      }
+      if (showSupertrend && toNum(row.supertrend) != null) lines.push(`Supertrend: ${formatPriceValue(row.supertrend)} (${row.supertrendDirection || ''})`);
+      if (showEmaHigh && toNum(row.ema50High) != null) lines.push(`EMA 50H: ${formatPriceValue(row.ema50High)}`);
+      if (showEmaClose && toNum(row.ema50) != null) lines.push(`EMA 50C: ${formatPriceValue(row.ema50)}`);
+      if (showEmaLow && toNum(row.ema50Low) != null) lines.push(`EMA 50L: ${formatPriceValue(row.ema50Low)}`);
+    }
+    if (includeVolume) {
+      if (toNum(row.volume) != null) lines.push(`Volume: ${formatNumber(row.volume, 0)}`);
+      const volEmaRow = (weeklyRows && weeklyRows.length ? weeklyRows : list).find((r) => r?.date === date) || {};
+      if (toNum(volEmaRow.volumeEma50) != null) lines.push(`Volume EMA 50W: ${formatNumber(volEmaRow.volumeEma50, 0)}`);
+    }
+    return lines.join('<br/>');
+  };
+
   const option = {
     animation: false,
     grid: [
@@ -266,26 +296,7 @@ export function buildStockPriceVolumeOption({
       trigger: 'axis',
       confine: true,
       axisPointer: { type: 'cross' },
-      formatter: (params) => {
-        const p = Array.isArray(params) ? params : [];
-        const date = p[0]?.axisValue || p[0]?.value?.[0];
-        if (!date) return '';
-        const row = list.find((r)=>r.date===date) || {};
-        const close = toNum(getRowClose(row));
-        const ohlc = getRowOhlc(row);
-        const lines = [`<div style="font-weight:700;margin-bottom:4px">${formatShortDate(date)}</div>`];
-        if (ohlc) {
-          lines.push(`O: ${formatPriceValue(ohlc.open)} H: ${formatPriceValue(ohlc.high)} L: ${formatPriceValue(ohlc.low)} C: ${formatPriceValue(ohlc.close)}`);
-        } else {
-          lines.push(`Price: ${formatPriceValue(close)}`);
-        }
-        if (toNum(row.volume) != null) lines.push(`Volume: ${formatNumber(row.volume,0)}`);
-        if (showSupertrend && toNum(row.supertrend)!=null) lines.push(`Supertrend: ${formatPriceValue(row.supertrend)} (${row.supertrendDirection||''})`);
-        if (showEmaHigh && toNum(row.ema50High)!=null) lines.push(`EMA 50H: ${formatPriceValue(row.ema50High)}`);
-        if (showEmaClose && toNum(row.ema50)!=null) lines.push(`EMA 50C: ${formatPriceValue(row.ema50)}`);
-        if (showEmaLow && toNum(row.ema50Low)!=null) lines.push(`EMA 50L: ${formatPriceValue(row.ema50Low)}`);
-        return lines.join('<br/>');
-      }
+      formatter: makeTooltipFormatter('combined'),
     },
     xAxis: [
       { type: 'category', data: dates, gridIndex: 0, boundaryGap: true, axisLine: { lineStyle: { color: '#ddd7cf' } }, axisTick: { show: false }, axisLabel: { show: false }, axisPointer: { label: { show: false } } },
@@ -303,7 +314,7 @@ export function buildStockPriceVolumeOption({
 
   const paneOption = pane === 'combined'
     ? option
-    : selectPriceVolumePane(option, pane);
+    : selectPriceVolumePane(option, pane, makeTooltipFormatter);
 
   return {
     option: paneOption,
@@ -314,7 +325,7 @@ export function buildStockPriceVolumeOption({
   };
 }
 
-function selectPriceVolumePane(option, pane) {
+function selectPriceVolumePane(option, pane, makeTooltipFormatter) {
   const axisIndex = pane === 'volume' ? 1 : 0;
   const sourceGrid = option.grid[axisIndex];
   const grid = { ...sourceGrid };
@@ -331,6 +342,10 @@ function selectPriceVolumePane(option, pane) {
     xAxis: [{ ...option.xAxis[axisIndex], gridIndex: 0 }],
     yAxis: [{ ...option.yAxis[axisIndex], gridIndex: 0 }],
     dataZoom: option.dataZoom.map((zoom) => ({ ...zoom, xAxisIndex: [0] })),
+    tooltip: {
+      ...option.tooltip,
+      formatter: typeof makeTooltipFormatter === 'function' ? makeTooltipFormatter(pane) : option.tooltip?.formatter,
+    },
     series: option.series
       .filter((series) => (series.xAxisIndex ?? 0) === axisIndex)
       .map((series) => ({ ...series, xAxisIndex: 0, yAxisIndex: 0 })),

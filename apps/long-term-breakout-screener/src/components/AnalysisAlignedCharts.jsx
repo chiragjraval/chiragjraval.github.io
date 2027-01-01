@@ -77,7 +77,37 @@ export default function AnalysisAlignedCharts({
         {left:'56%',right:24,top:340,height:200},
       ],
       axisPointer:{link:[{xAxisIndex:[0,1,2,3]}]},
-      tooltip:{trigger:'axis',confine:true,axisPointer:{type:'shadow'}},
+      tooltip:{
+        trigger:'axis',
+        confine:true,
+        axisPointer:{type:'shadow'},
+        formatter:(params) => {
+          const items = (Array.isArray(params) ? params : [params]).filter(Boolean);
+          if (!items.length) return '';
+          const axisIndex = items[0]?.axisIndex ?? 0;
+          const sameAxis = items.filter((it) => (it.axisIndex ?? 0) === axisIndex);
+          const year = sameAxis[0]?.axisValue ?? items[0]?.axisValue ?? '';
+          const lines = [`<span style="font-weight:700">${year}</span>`];
+          for (const item of sameAxis) {
+            const marker = item?.marker || '';
+            const raw = item?.value;
+            let value = '-';
+            if (Array.isArray(raw)) value = raw[1] ?? raw[0] ?? '-';
+            else if (raw != null && typeof raw === 'object') value = raw.value ?? raw.y ?? '-';
+            else if (raw != null) value = raw;
+
+            if (item.seriesName === 'Avg return' || String(item.seriesName || '').includes('return')) {
+              value = Number.isFinite(Number(value)) ? formatSignedPercent(Number(value)) : '-';
+            } else if (item.seriesName === 'Win rate') {
+              value = Number.isFinite(Number(value)) ? formatPercent(Number(value), { digits: 0 }) : '-';
+            } else if (Number.isFinite(Number(value))) {
+              value = String(Number(value));
+            }
+            lines.push(`${marker}${item.seriesName}: ${value}`);
+          }
+          return lines.join('<br/>');
+        }
+      },
       legend:{top:4, left:'center', itemGap:14, textStyle:{color:'#666055',fontSize:11}},
       xAxis:[
         {type:'category',gridIndex:0,data:xYears,axisLabel:{show:false},axisLine:{lineStyle:{color:'#ddd7cf'}},axisTick:{show:false}},
