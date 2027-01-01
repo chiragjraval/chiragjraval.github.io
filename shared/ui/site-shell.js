@@ -167,7 +167,7 @@ const shellStyles = `
     grid-row: 2;
     min-width: 0;
     min-height: 0;
-    padding: 0.75rem 1rem;
+    padding: 0;
     display: flex;
     flex-direction: column;
   }
@@ -250,7 +250,7 @@ const shellStyles = `
     }
 
     .content {
-      padding: 0.75rem;
+      padding: 0;
       min-height: 0;
     }
   }

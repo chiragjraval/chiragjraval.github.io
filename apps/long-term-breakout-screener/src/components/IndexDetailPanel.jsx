@@ -200,7 +200,7 @@ export default function IndexDetailPanel({
       </div>
 
       {detailTab === 'price' && (
-        <div className="ltb-detail-tab-panel is-active">
+        <div className="ltb-detail-tab-panel ltb-detail-tab-panel-inner is-active">
           <div className="ltb-charts-card">
             <div className="ltb-chart-controls ltb-chart-controls-row" role="group" aria-label="Index chart controls">
               <div className="ltb-chart-control-group">
@@ -230,7 +230,7 @@ export default function IndexDetailPanel({
       )}
 
       {detailTab === 'breakouts' && (
-        <div className="ltb-detail-tab-panel is-active">
+        <div className="ltb-detail-tab-panel ltb-detail-tab-panel-inner is-active">
           <div className="ltb-detail-table">
             <ExpandableGrid
               columns={columns}

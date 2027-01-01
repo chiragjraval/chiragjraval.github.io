@@ -332,7 +332,7 @@ export default function StockDetailPanel({
       </div>
 
       {detailTab === 'price' && (
-        <div className="ltb-detail-tab-panel is-active">
+        <div className="ltb-detail-tab-panel ltb-detail-tab-panel-inner is-active">
           <div className="ltb-charts-card">
             <StockChartControls
               chartId={chartId}
@@ -435,7 +435,7 @@ export default function StockDetailPanel({
       )}
 
       {detailTab === 'fundamentals' && (
-        <div className="ltb-detail-tab-panel is-active">
+        <div className="ltb-detail-tab-panel ltb-detail-tab-panel-inner is-active">
           <div className="ltb-charts-card">
             <div className="ltb-chart-block grow-fundamentals">
               <div className="ltb-chart-legend ltb-chart-legend-fundamentals" aria-label="Fundamentals chart legend">
@@ -458,7 +458,7 @@ export default function StockDetailPanel({
       )}
 
       {detailTab === 'breakouts' && (
-        <div className="ltb-detail-tab-panel ltb-detail-tab-panel-table is-active">
+        <div className="ltb-detail-tab-panel ltb-detail-tab-panel-inner ltb-detail-tab-panel-table is-active">
           <div className="ltb-detail-table">
             <ExpandableGrid
               columns={columns}
@@ -472,7 +472,7 @@ export default function StockDetailPanel({
         </div>
       )}
 
-      {dataQualityWarnings.length > 0 && (
+      {false && dataQualityWarnings.length > 0 && (
         <div className="ltb-data-note ltb-data-warning-note ltb-data-quality-bottom" role="note">
           <strong>Price data quality notes:</strong>
           <ul>

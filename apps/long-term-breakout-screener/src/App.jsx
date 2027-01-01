@@ -1,4 +1,4 @@
-﻿import React, { useCallback, useEffect, useMemo, useState } from 'react';
+﻿import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ErrorState, LoadingState } from '@common-screener';
 import { ltbDataSources, ltbShowSourceToggle } from './config/data.js';
@@ -54,8 +54,63 @@ function writePriceScaleMode(mode) {
 
 const DATA_SOURCES = Object.values(ltbDataSources);
 
-function TopbarMeta({ summary, dataSource }) {
+function mappingGapCompanies(summary) {
+  const dq = summary?.dataQuality;
+  if (!dq || typeof dq !== 'object') return [];
+  const candidates = [
+    dq.mappingGaps,
+    dq.mappingFailures,
+    dq.unmappedCompanies,
+    dq.mapping?.failures,
+    dq.mapping?.unmapped,
+    dq.mapping?.entries,
+  ];
+  for (const list of candidates) {
+    if (Array.isArray(list) && list.length > 0) return list;
+  }
+  // Fallback: skipped stocks often correspond to unresolved mapping/data gaps.
+  if (Array.isArray(dq.skippedStocks) && dq.skippedStocks.length > 0) return dq.skippedStocks;
+  return [];
+}
+
+function companyLabel(item) {
+  if (!item || typeof item !== 'object') return String(item ?? '');
+  return item.companyName || item.name || item.companyCode || item.screenerCompanyId || item.id || 'Unknown company';
+}
+
+function companyDetail(item) {
+  if (!item || typeof item !== 'object') return '';
+  const parts = [];
+  if (item.companyCode && item.companyCode !== companyLabel(item)) parts.push(item.companyCode);
+  if (item.status && item.status !== 'unresolved') parts.push(item.status);
+  if (item.lastError) parts.push(item.lastError);
+  else if (item.reason) parts.push(item.reason);
+  return parts.join(' · ');
+}
+
+function TopbarMeta({ summary, dataSource, mappingFailureNotice }) {
   const host = typeof document !== 'undefined' ? document.getElementById('ltb-topbar-meta') : null;
+  const [mappingOpen, setMappingOpen] = useState(false);
+  const popoverRef = useRef(null);
+
+  useEffect(() => {
+    if (!mappingOpen) return undefined;
+    const onDocMouseDown = (event) => {
+      if (popoverRef.current && !popoverRef.current.contains(event.target)) {
+        setMappingOpen(false);
+      }
+    };
+    const onDocKeyDown = (event) => {
+      if (event.key === 'Escape') setMappingOpen(false);
+    };
+    document.addEventListener('mousedown', onDocMouseDown);
+    document.addEventListener('keydown', onDocKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', onDocMouseDown);
+      document.removeEventListener('keydown', onDocKeyDown);
+    };
+  }, [mappingOpen]);
+
   if (!host || !summary) {
     return null;
   }
@@ -63,6 +118,9 @@ function TopbarMeta({ summary, dataSource }) {
   const asOfWeek = summary?.asOfWeek ? formatDate(summary.asOfWeek) : null;
   const refreshed = summary?.generatedAt ? formatDateTime(summary.generatedAt) : null;
   const benchmark = summary?.benchmark?.name || null;
+  const gaps = mappingGapCompanies(summary);
+  const gapCount = mappingFailureNotice?.failed ?? gaps.length;
+  const gapSummary = gapCount > 0 ? `${gapCount} mapping gap${gapCount === 1 ? '' : 's'}` : 'Mapping gaps';
 
   return createPortal(
     <div className="ltb-topbar-meta" aria-label="Dataset metadata">
@@ -90,6 +148,47 @@ function TopbarMeta({ summary, dataSource }) {
           <span className={`fdl-badge ltb-source-badge${dataSource.id === 'yfinance' ? ' is-info' : ''}`}>
             {dataSource.label}
           </span>
+        </span>
+      )}
+      {mappingFailureNotice && (
+        <span className="ltb-meta-item ltb-mapping-meta" ref={popoverRef}>
+          <button
+            type="button"
+            className="ltb-mapping-indicator"
+            aria-label={`Mapping warning: ${gapSummary}. Open details.`}
+            aria-haspopup="dialog"
+            aria-expanded={mappingOpen}
+            aria-controls="ltb-mapping-popover"
+            title={mappingFailureNotice.message}
+            onClick={() => setMappingOpen((open) => !open)}
+          >
+            <span className="ltb-mapping-indicator-icon" aria-hidden="true">⚠</span>
+            <span className="ltb-mapping-indicator-text">{gapSummary}</span>
+          </button>
+          {mappingOpen && (
+            <div className="ltb-mapping-popover" id="ltb-mapping-popover" role="dialog" aria-label="Mapping gaps">
+              <div className="ltb-mapping-popover-head">
+                <span className="ltb-mapping-popover-title">Mapping gaps</span>
+                <button type="button" className="ltb-mapping-popover-close" aria-label="Close mapping gaps" onClick={() => setMappingOpen(false)}>×</button>
+              </div>
+              <p className="ltb-mapping-popover-summary">{mappingFailureNotice.message}</p>
+              {mappingFailureNotice.detail && (
+                <p className="ltb-mapping-popover-detail">{mappingFailureNotice.detail}</p>
+              )}
+              {gaps.length > 0 ? (
+                <ul className="ltb-mapping-gap-list">
+                  {gaps.map((item, index) => (
+                    <li key={item?.screenerCompanyId || item?.companyCode || item?.id || index} className="ltb-mapping-gap-item">
+                      <span className="ltb-mapping-gap-name">{companyLabel(item)}</span>
+                      {companyDetail(item) && <span className="ltb-mapping-gap-detail">{companyDetail(item)}</span>}
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="ltb-mapping-popover-empty">Company-level gap details are not available in this dataset summary.</p>
+              )}
+            </div>
+          )}
         </span>
       )}
     </div>,
@@ -208,21 +307,7 @@ export default function App() {
 
   return (
     <div className="site-page ltb-page ltb-page-workspace">
-      <TopbarMeta summary={state.summary} dataSource={activeDataSource} />
-
-      {mappingFailureNotice && (
-        <div className="ltb-top-strip">
-          <div className="ltb-top-strip-warning">
-            <div className="ltb-mapping-warning" role="status" aria-live="polite">
-              <span className="fdl-badge is-warning">Mapping warning</span>
-              <span className="ltb-mapping-warning-message">{mappingFailureNotice.message}</span>
-              {mappingFailureNotice.detail && (
-                <span className="ltb-mapping-warning-detail">{mappingFailureNotice.detail}</span>
-              )}
-            </div>
-          </div>
-        </div>
-      )}
+      <TopbarMeta summary={state.summary} dataSource={activeDataSource} mappingFailureNotice={mappingFailureNotice} />
 
       <div className={`ltb-workspace${railCollapsed ? ' is-rail-collapsed' : ''}`}>
         {!railCollapsed && (
