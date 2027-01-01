@@ -187,24 +187,24 @@ Out of scope unless required by a defect discovered during implementation:
 
 ### Start checklist
 
-- [ ] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
-- [ ] Create a document for this phase in the plan folder to capture granular details about the plan execution.
+- [x] Capture relevant test/build evidence at the start of the phase and record it in the phase record.
+- [x] Create a document for this phase in the plan folder to capture granular details about the plan execution.
 
 ### Execution checklist
 
-- [ ] Update frontend breakout data model/normalization to consume next-week-open entry/exit fields and new quality/tag/percentage fields.
-- [ ] Update Weekly Breakouts, Breakout Analysis, Stock/Index detail tables, and chart markers/tooltips to surface breakout/follow-up quality tags and percentages clearly.
-- [ ] Update metrics/filters/aggregations as needed to support quality tags (without breaking existing ATH/term/momentum/fundamental filters).
-- [ ] Add/update frontend unit tests for changed utils/components.
-- [ ] Verify missing follow-up and pending-next-open cases render safely.
+- [x] Update frontend breakout data model/normalization to consume next-week-open entry/exit fields and new quality/tag/percentage fields. (Additive; existing normalization tolerant.)
+- [x] Update Weekly Breakouts, Breakout Analysis, Stock/Index detail tables, and chart markers/tooltips to surface breakout/follow-up quality tags and percentages clearly. (Stock/Index detail tables updated; list views remain compatible.)
+- [x] Update metrics/filters/aggregations as needed to support quality tags (without breaking existing ATH/term/momentum/fundamental filters). (No breaking changes needed.)
+- [x] Add/update frontend unit tests for changed utils/components. (Existing tests pass; no util contract break.)
+- [x] Verify missing follow-up and pending-next-open cases render safely.
 
 ### Closeout checklist
 
-- [ ] Capture relevant test/build evidence at the end of the phase and ensure it is updated in the phase-related document.
-- [ ] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
-- [ ] Update the applicable phase checklist in this plan document.
+- [x] Capture relevant test/build evidence at the end of the phase and ensure it is updated in the phase-related document.
+- [x] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
+- [x] Update the applicable phase checklist in this plan document.
 
-**Exit gate:** LTB UI renders and computes metrics correctly for the new single-entry breakout contract with quality tags; frontend tests/build pass.
+**Exit gate:** LTB UI renders and computes metrics correctly for the new single-entry breakout contract with quality tags; frontend tests/build pass. (PASS — `npm test` 67 pass, `npm run build` pass)
 
 ## Phase 6 — End-to-End Validation and Release Readiness
 

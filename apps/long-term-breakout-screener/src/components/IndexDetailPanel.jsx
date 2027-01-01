@@ -75,6 +75,20 @@ function HoldWeeksCell({ event }) {
   );
 }
 
+function formatPct(value) {
+  return Number.isFinite(value) ? `${Number(value).toFixed(0)}%` : '—';
+}
+function qualityLabel(strength, pct) {
+  if (!strength && !Number.isFinite(pct)) return '—';
+  return `${strength || '—'} (${formatPct(pct)})`;
+}
+function followUpLabel(row) {
+  if (!row?.followUpDate && !row?.followUpType) return '—';
+  const type = row.followUpType === 'case1' ? 'C1' : row.followUpType === 'case2' ? 'C2' : '';
+  const date = formatDate(row.followUpDate);
+  return type ? `${type} ${date}` : date;
+}
+
 function indexBreakoutColumns() {
   return [
     {
@@ -92,6 +106,36 @@ function indexBreakoutColumns() {
       key: 'breakoutDate',
       header: 'Breakout date',
       render: (row) => formatDate(row.breakoutDate),
+    },
+    {
+      key: 'entryDate',
+      header: 'Entry date',
+      render: (row) => formatDate(row.entryDate),
+    },
+    {
+      key: 'breakoutCandleStrength',
+      header: 'B/O candle',
+      render: (row) => qualityLabel(row.breakoutCandleStrength, row.breakoutBodyPct),
+    },
+    {
+      key: 'breakoutVolumeStrength',
+      header: 'B/O volume',
+      render: (row) => qualityLabel(row.breakoutVolumeStrength, row.breakoutVolumePct),
+    },
+    {
+      key: 'followUpDate',
+      header: 'Follow-up',
+      render: (row) => followUpLabel(row),
+    },
+    {
+      key: 'followUpCandleStrength',
+      header: 'F/U candle',
+      render: (row) => row?.followUpDate ? qualityLabel(row.followUpCandleStrength, row.followUpBodyPct) : '—',
+    },
+    {
+      key: 'followUpVolumeStrength',
+      header: 'F/U volume',
+      render: (row) => row?.followUpDate ? qualityLabel(row.followUpVolumeStrength, row.followUpVolumePct) : '—',
     },
     {
       key: 'weeksToBreak',
