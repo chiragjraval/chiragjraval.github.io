@@ -20,5 +20,5 @@ export default function StockMomentumChart({ detail, weekly: weeklyProp, duratio
     dataZoom:[{type:'inside',xAxisIndex:0,filterMode:'none',zoomOnMouseWheel:true,moveOnMouseMove:true,moveOnMouseWheel:false}],
   }), [weekly, dates, labelFormatter]);
 
-  return <EChart option={option} style={{width:'100%',height:'140px'}} group={group} ariaLabel={`${entity.companyName||entity.companyCode||'Stock'} momentum score chart`} />;
+  return <EChart className="ltb-echart-panel" option={option} style={{width:'100%',height:'100%'}} group={group} ariaLabel={`${entity.companyName||entity.companyCode||'Stock'} momentum score chart`} />;
 }

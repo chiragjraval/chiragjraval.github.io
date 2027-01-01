@@ -12,6 +12,7 @@ export default function StockPriceVolumeMomentumChart({
   duration = 'weekly',
   chartStyle = 'closeLine',
   indicatorVisibility,
+  pane = 'combined',
   rangeStartIndex = 0,
   rangeEndIndex,
   onRangeChange,
@@ -30,9 +31,10 @@ export default function StockPriceVolumeMomentumChart({
     chartStyle,
     indicatorVisibility,
     priceScaleMode,
+    pane,
     rangeStartIndex,
     rangeEndIndex,
-  }), [rows, weekly, breakouts, detail?.peaks, detail?.asOfWeek, duration, chartStyle, indicatorVisibility, priceScaleMode, rangeStartIndex, rangeEndIndex]);
+  }), [rows, weekly, breakouts, detail?.peaks, detail?.asOfWeek, duration, chartStyle, indicatorVisibility, priceScaleMode, pane, rangeStartIndex, rangeEndIndex]);
 
   const zoomRafRef = useRef(null);
   const onEvents = useMemo(() => ({
@@ -66,11 +68,11 @@ export default function StockPriceVolumeMomentumChart({
   }), [onRangeChange, optionMemo.dates.length]);
 
   return (
-    <div id={id} className="ltb-echart-panel">
+    <div id={pane === 'price' ? id : `${id}-${pane}`} className="ltb-echart-panel">
       <EChart
         option={optionMemo.option}
-        style={{ width: '100%', height: `${optionMemo.height}px` }}
-        ariaLabel={`${detail?.entity?.companyName || detail?.entity?.companyCode || 'Stock'} price and volume chart`}
+        style={{ width: '100%', height: '100%' }}
+        ariaLabel={`${detail?.entity?.companyName || detail?.entity?.companyCode || 'Stock'} ${pane === 'volume' ? 'volume' : 'price'} chart`}
         group={group}
         notMerge={false}
         lazyUpdate={true}

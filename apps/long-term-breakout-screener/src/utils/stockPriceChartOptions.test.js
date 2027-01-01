@@ -43,3 +43,28 @@ test('buildStockPriceVolumeOption handles empty and invalid volume safely', () =
   const { option } = buildStockPriceVolumeOption({ rows: bad, weeklyRows: bad, chartStyle: 'closeLine', priceScaleMode: 'linear' });
   assert.ok(option.series.some((s) => s.id === 'price-close'));
 });
+
+test('buildStockPriceVolumeOption returns independently renderable price and volume panes', () => {
+  const price = buildStockPriceVolumeOption({
+    rows,
+    weeklyRows: rows,
+    pane: 'price',
+  });
+  const volume = buildStockPriceVolumeOption({
+    rows,
+    weeklyRows: rows,
+    pane: 'volume',
+  });
+
+  assert.equal(price.height, null);
+  assert.equal(price.option.grid.length, 1);
+  assert.ok(price.option.series.some((series) => series.id === 'price-close'));
+  assert.ok(price.option.series.every((series) => series.xAxisIndex === 0 && series.yAxisIndex === 0));
+  assert.ok(!price.option.series.some((series) => series.id === 'volume'));
+
+  assert.equal(volume.height, null);
+  assert.equal(volume.option.grid.length, 1);
+  assert.ok(volume.option.series.some((series) => series.id === 'volume'));
+  assert.ok(volume.option.series.every((series) => series.xAxisIndex === 0 && series.yAxisIndex === 0));
+  assert.ok(!volume.option.series.some((series) => series.id === 'price-close'));
+});

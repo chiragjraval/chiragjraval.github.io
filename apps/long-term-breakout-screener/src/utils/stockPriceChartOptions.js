@@ -37,6 +37,7 @@ export function buildStockPriceVolumeOption({
   rangeStartIndex = 0,
   rangeEndIndex,
   width = 800,
+  pane = 'combined',
 }) {
   const list = Array.isArray(rows) ? rows.filter((r) => r && r.date) : [];
   const dates = list.map((r) => r.date);
@@ -300,7 +301,40 @@ export function buildStockPriceVolumeOption({
     series,
   };
 
-  return { option, height: totalHeight, dates, start, end };
+  const paneOption = pane === 'combined'
+    ? option
+    : selectPriceVolumePane(option, pane);
+
+  return {
+    option: paneOption,
+    height: pane === 'combined' ? totalHeight : null,
+    dates,
+    start,
+    end,
+  };
+}
+
+function selectPriceVolumePane(option, pane) {
+  const axisIndex = pane === 'volume' ? 1 : 0;
+  const sourceGrid = option.grid[axisIndex];
+  const grid = { ...sourceGrid };
+  delete grid.height;
+  const isVolume = pane === 'volume';
+  return {
+    ...option,
+    grid: [{
+      ...grid,
+      top: isVolume ? 6 : 18,
+      bottom: isVolume ? 28 : 8,
+    }],
+    axisPointer: { link: [{ xAxisIndex: [0] }] },
+    xAxis: [{ ...option.xAxis[axisIndex], gridIndex: 0 }],
+    yAxis: [{ ...option.yAxis[axisIndex], gridIndex: 0 }],
+    dataZoom: option.dataZoom.map((zoom) => ({ ...zoom, xAxisIndex: [0] })),
+    series: option.series
+      .filter((series) => (series.xAxisIndex ?? 0) === axisIndex)
+      .map((series) => ({ ...series, xAxisIndex: 0, yAxisIndex: 0 })),
+  };
 }
 
 function axisLabelColorSafe() { return '#7a766f'; }

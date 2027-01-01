@@ -5,7 +5,7 @@ import { formatCompactNumber, formatDate, formatNumber, formatPercent, formatQua
 
 function toNum(v){ if (v == null || v === '') return null; const n=Number(v); return Number.isFinite(n)?n:null; }
 
-export default function FundamentalsChart({ detail, quarterly: quarterlyProp, group }) {
+export default function FundamentalsChart({ detail, quarterly: quarterlyProp, group, pane = 'combined' }) {
   const quarterly = useMemo(() => Array.isArray(quarterlyProp) ? quarterlyProp : [], [quarterlyProp]);
   const dates = useMemo(() => quarterly.map((r)=>r?.date).filter(Boolean), [quarterly]);
   const entity = detail?.entity || {};
@@ -55,5 +55,37 @@ export default function FundamentalsChart({ detail, quarterly: quarterlyProp, gr
     };
   }, [quarterly, dates]);
 
-  return <EChart option={option} style={{width:'100%',height:'320px'}} group={group} ariaLabel={`${entity.companyName||entity.companyCode||'Stock'} quarterly fundamentals chart`} />;
+  const paneOption = useMemo(() => {
+    if (pane === 'combined') {
+      return option;
+    }
+
+    const isDurability = pane === 'durability';
+    const seriesIds = isDurability
+      ? new Set(['sales-dur', 'profit-dur', 'score'])
+      : new Set(['profit', 'sales-remainder']);
+    const axisIndex = isDurability ? 1 : 0;
+    return {
+      ...option,
+      grid: {
+        ...option.grid,
+        left: isDurability ? 48 : 62,
+        right: isDurability ? 48 : 18,
+      },
+      yAxis: [{ ...option.yAxis[axisIndex], gridIndex: 0 }],
+      series: option.series
+        .filter((series) => seriesIds.has(series.id))
+        .map((series) => ({ ...series, yAxisIndex: 0 })),
+    };
+  }, [option, pane]);
+
+  return (
+    <EChart
+      className="ltb-echart-panel"
+      option={paneOption}
+      style={{ width: '100%', height: '100%' }}
+      group={group}
+      ariaLabel={`${entity.companyName || entity.companyCode || 'Stock'} quarterly ${pane === 'durability' ? 'durability and score' : 'fundamentals'} chart`}
+    />
+  );
 }
