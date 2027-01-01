@@ -126,7 +126,7 @@ Out of scope unless required by a defect discovered during implementation:
 - [x] git commit and push all the changes related to that phase. Also, include the updated plan documents in the commit.
 - [x] Update the applicable phase checklist in this plan document.
 
-**Exit gate:** Entry/exit prices and dates follow next-week-open execution rules in pipeline tests, including boundary cases. (PASS — pipeline pytest `94 passed`; commit pending in this closeout commit)
+**Exit gate:** Entry/exit prices and dates follow next-week-open execution rules in pipeline tests, including boundary cases. (PASS — pipeline pytest `94 passed`; commits `2f8174f69`, `7a612e819`, pushed to `origin/main`)
 
 ## Phase 3 — Breakout Quality Tags and Follow-up Detection
 
