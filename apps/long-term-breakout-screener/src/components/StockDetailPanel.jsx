@@ -218,12 +218,14 @@ export default function StockDetailPanel({
   priceScaleMode = 'log',
   onPriceScaleChange,
   sharedFilters,
+  detailTab = 'price',
+  onDetailTabChange,
 }) {
   const chartData = useMemo(() => buildChartData(detail, daily), [detail, daily]);
   const chartId = `ltb-stock-chart-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const [preferences, setPreferences] = useState(() => readChartPreferences());
   const [chartRange, setChartRange] = useState({ startIndex: 0, endIndex: 0 });
-  const [detailTab, setDetailTab] = useState('price');
+  const setDetailTab = onDetailTabChange || (() => {});
   const visibleBreakouts = useMemo(
     () => (sharedFilters
       ? filterBreakouts(chartData.breakouts, sharedFilters)
@@ -505,6 +507,7 @@ export function StockDetailLoader({
       : { status: 'loading', detail: null, daily: null, error: null }
   ));
   const [retryKey, setRetryKey] = useState(0);
+  const [detailTab, setDetailTab] = useState('price');
 
   useEffect(() => {
     if (!detailFile) {
@@ -623,6 +626,8 @@ export function StockDetailLoader({
       priceScaleMode={priceScaleMode}
       onPriceScaleChange={onPriceScaleChange}
       sharedFilters={sharedFilters}
+      detailTab={detailTab}
+      onDetailTabChange={setDetailTab}
     />
   );
 }
