@@ -290,6 +290,7 @@ def aggregate_weekly_bars(
     result: list[WeeklyBar] = []
     for week_date in sorted(buckets):
         bars = sorted(buckets[week_date], key=lambda item: item.date)
+        week_start = min(bars[0].date, week_date)
         result.append(
             WeeklyBar(
                 date=week_date,
@@ -298,7 +299,7 @@ def aggregate_weekly_bars(
                 low=min(item.low for item in bars),
                 close=bars[-1].close,
                 volume=sum(item.volume for item in bars),
-                week_start_date=bars[0].date,
+                week_start_date=week_start,
             )
         )
     return result
