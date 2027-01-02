@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284424",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "YATHARTH",
     "companyName": "Yatharth Hospit.",
     "screenerCompanyLink": "https://www.screener.in/company/YATHARTH/consolidated/",
-    "marketCap": 10475.0,
-    "peRatio": 55.0,
-    "description": "Incorporated in 2008, Yatharth Hospital and Trauma Care Services Limited is a multi-care hospitals at Noida, Greater Noida, and Noida Extension, Uttar Pradesh. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284424: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2867,6 +2868,22 @@
         865.668197955369,
         888.8740852133681,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1062.5,
+        1078.0,
+        1096.300048828125,
+        1015.5,
+        1062.5,
+        909.8641890854508,
+        894787,
+        1968620.751905423,
+        56.29139072847683,
+        946.5855200704686,
+        871.5439548982957,
+        888.8740852133681,
+        "UP"
       ]
     ]
   },
@@ -3459,10 +3476,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1077.0999755859375,
-      "holdWeeks": 32,
-      "returnPct": 24.182856505910834,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1062.5,
+      "holdWeeks": 33,
+      "returnPct": 22.49957109668783,
       "momentumScore": 52.56410256410256,
       "fundamentalsScore": 92.3076923076923,
       "fundamentalsQuarter": "2026-03-31",
@@ -3498,10 +3515,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1077.0999755859375,
-      "holdWeeks": 36,
-      "returnPct": 46.345105378524124,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1062.5,
+      "holdWeeks": 37,
+      "returnPct": 44.36141304347827,
       "momentumScore": 31.41592920353982,
       "fundamentalsScore": 92.3076923076923,
       "fundamentalsQuarter": "2026-03-31",
@@ -3537,10 +3554,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1077.0999755859375,
-      "holdWeeks": 16,
-      "returnPct": 11.155828233842868,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1062.5,
+      "holdWeeks": 17,
+      "returnPct": 9.649122807017552,
       "momentumScore": 76.69172932330827,
       "fundamentalsScore": 92.85714285714286,
       "fundamentalsQuarter": "2026-06-30",

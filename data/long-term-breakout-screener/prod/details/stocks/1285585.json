@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285585",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "KRT",
     "companyName": "Knowledge Realty",
     "screenerCompanyLink": "https://www.screener.in/company/KRT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 49541.0,
+    "peRatio": 46.2,
+    "description": "Knowledge Realty Trust is an office Real Estate Investment Trust (REIT) in India, backed by Blackstone and Sattva Group, with a portfolio of 46.3 msf of operational and under-construction  office  assets  spread  across six locations  in  India, including Hyderabad, Mumbai, and Bengaluru. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Failed to fetch Screener market cap for company 1285585: HTTP Error 429: Too Many Requests"
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1170,6 +1169,22 @@
         116.50460577805741,
         112.97527422661715,
         118.9248295316478,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        111.12999725341797,
+        111.88999938964844,
+        111.88999938964844,
+        110.12000274658203,
+        111.12999725341797,
+        114.5076115228411,
+        73907,
+        928072.3762841533,
+        51.111111111111114,
+        116.32364082164922,
+        112.86330279602753,
+        118.0698492487711,
         "DOWN"
       ]
     ]

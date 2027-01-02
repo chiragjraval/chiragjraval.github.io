@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273134",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "LUXIND",
     "companyName": "Lux Industries",
     "screenerCompanyLink": "https://www.screener.in/company/LUXIND/",
-    "marketCap": 3313.0,
-    "peRatio": 32.0,
+    "marketCap": 3633.0,
+    "peRatio": 35.0,
     "description": "Lux Industries Limited was incorporated in 1995 having a market share of 15% of the organised industry. It is the largest mid-segment hosiery enterprise in India.Company is engaged in the manufacturing and marketing of innerwear, thermals, and casuals under various brands, with ‘LUX’ being its flagship brand. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for LUXIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -35571,6 +35572,58 @@
         1175.399530318306,
         1140.459705093402,
         1155.428347893834,
+        1091.735105429659,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1120.0,
+        1120.800048828125,
+        1097.0,
+        1105.699951171875,
+        11726,
+        1173.258374181436,
+        1138.7554029328764,
+        1153.4782146890514,
+        1091.735105429659,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1111.199951171875,
+        1169.800048828125,
+        1096.5,
+        1156.800048828125,
+        64517,
+        1173.1227535793455,
+        1137.0983283080577,
+        1153.6084826945053,
+        1091.735105429659,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1146.199951171875,
+        1192.0,
+        1126.0,
+        1181.4000244140625,
+        22715,
+        1173.8630377527045,
+        1136.6630997469576,
+        1154.6983470756645,
+        1091.735105429659,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1173.0,
+        1200.0,
+        1160.5,
+        1190.0,
+        23983,
+        1174.888016664363,
+        1137.5978801490378,
+        1156.082725621717,
         1091.735105429659,
         "UP"
       ]

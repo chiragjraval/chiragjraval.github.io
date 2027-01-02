@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3486",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TRITURBINE",
     "companyName": "Triveni Turbine",
     "screenerCompanyLink": "https://www.screener.in/company/TRITURBINE/consolidated/",
-    "marketCap": 15590.0,
-    "peRatio": 50.4,
-    "description": "Triveni Turbine Ltd is primarily engaged in business of manufacture and supply of power generating equipment and solutions. [1] It was a division of Triveni Engineering & Industries Ltd [2] since 1970s and was demerged w.e.f from Oct 2010 into a separate entity. [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3486: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12704,6 +12705,22 @@
         2.679738562091503,
         562.9977488700547,
         519.1010697269118,
+        590.1776835844779,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        472.0,
+        492.6499938964844,
+        498.0,
+        461.54998779296875,
+        472.0,
+        536.4701237644227,
+        2135339,
+        5113884.708488179,
+        2.088772845953003,
+        560.4488175418172,
+        516.8441645530316,
         590.1776835844779,
         "DOWN"
       ]

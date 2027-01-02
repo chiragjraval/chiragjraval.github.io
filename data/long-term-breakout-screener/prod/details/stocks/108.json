@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:108",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "AJMERA",
     "companyName": "Ajmera Realty",
     "screenerCompanyLink": "https://www.screener.in/company/AJMERA/consolidated/",
-    "marketCap": 2662.0,
-    "peRatio": 15.7,
-    "description": "Incorporated in 1985, Ajmera Realty and Infra Limited (ARIIL) is in the business of providing residential and rented commercial properties. The company has a presence in the cities like Mumbai, Bengaluru, Ahmedabad in India as well as in foreign countries such as Bahrain and UK [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for AJMERA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for AJMERA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 108: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20484,22 @@
         131.30182226117043,
         117.14248744622749,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        129.3000030517578,
+        136.35000610351562,
+        138.14999389648438,
+        124.30000305175781,
+        129.3000030517578,
+        137.3498490651354,
+        82395,
+        347375.54276463366,
+        42.26813321121489,
+        144.6171109548958,
+        131.02724111570328,
+        117.14248744622749,
+        "UP"
       ]
     ]
   },
@@ -22686,6 +22703,12 @@
       "peakPrice": 144.85000610351562,
       "status": "BROKEN",
       "breakoutDate": "2026-11-20"
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 169.5,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -24494,10 +24517,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 136.1999969482422,
-      "holdWeeks": 4,
-      "returnPct": -7.910748770166309,
+      "exitDate": "2027-01-01",
+      "exitPrice": 129.3000030517578,
+      "holdWeeks": 5,
+      "returnPct": -12.576059237530968,
       "momentumScore": 71.5512010661697,
       "fundamentalsScore": 62.804878048780495,
       "fundamentalsQuarter": "2026-09-30",

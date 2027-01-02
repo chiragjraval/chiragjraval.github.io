@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1366",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "HONAUT",
     "companyName": "Honeywell Auto",
     "screenerCompanyLink": "https://www.screener.in/company/HONAUT/",
-    "marketCap": 24649.0,
-    "peRatio": 43.0,
-    "description": "Honeywell Automation India Limited (HAIL)was started in the year 1987 as a JV between Tata and Honeywell. It was known as Tata Honeywell Limited each holding 39.54% stake. Later in 2004 Honeywell Asia Pacific Inc. bought Tata's stake and the name was changed to Honeywell Automation India Limited. [1] HAIL is engaged primarily in the business of Automation & Control systems on turnkey basis and others. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1366: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85818,6 +85819,58 @@
         29821.099846889287,
         30057.171490426044,
         29598.55128352771,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        27871.05078125,
+        28100.0,
+        27626.30078125,
+        27916.099609375,
+        175,
+        30354.902980667503,
+        29735.02929529559,
+        29973.207887247572,
+        29589.801135643687,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        27883.900390625,
+        28537.349609375,
+        27615.0,
+        27734.5,
+        404,
+        30283.62637787172,
+        29651.89089155851,
+        29885.415421081,
+        29589.801135643687,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        27819.150390625,
+        27819.150390625,
+        27155.0,
+        27324.349609375,
+        397,
+        30186.98026072479,
+        29553.97360169347,
+        29784.981467680765,
+        29333.941810496388,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        27172.349609375,
+        28114.25,
+        27172.349609375,
+        28074.75,
+        121,
+        30105.696721088523,
+        29460.576582386864,
+        29717.9135669874,
+        29333.941810496388,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:854",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "DREDGECORP",
     "companyName": "Dredging Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/DREDGECORP/",
-    "marketCap": 1906.0,
-    "peRatio": 23.6,
-    "description": "Dredging Corporation of India Limited (DCI) is engaged in providing integrated dredging services to ports, Indian Navy and other maritime organizations in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 854: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86923,6 +86924,58 @@
         813.0836690689737,
         824.374255517199,
         804.7935166486532,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        700.5,
+        700.5,
+        669.25,
+        681.25,
+        4544,
+        840.1795206601279,
+        807.4431330270531,
+        818.7615396145638,
+        779.1366869564441,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        678.0499877929688,
+        701.2999877929688,
+        675.1500244140625,
+        685.5499877929688,
+        3977,
+        834.733264469259,
+        802.2551679834064,
+        813.5375571901876,
+        779.1366869564441,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        693.7000122070312,
+        705.25,
+        680.2999877929688,
+        688.8499755859375,
+        7109,
+        829.6554893920331,
+        797.4726118975069,
+        808.6478481076681,
+        779.1366869564441,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        689.0,
+        693.9000244140625,
+        679.5,
+        684.9500122070312,
+        1902,
+        824.3317456674068,
+        792.8462349603498,
+        803.7969525821529,
+        772.8277337194704,
         "DOWN"
       ]
     ]

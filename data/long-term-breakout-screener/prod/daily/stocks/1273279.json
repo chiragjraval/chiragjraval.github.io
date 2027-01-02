@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273279",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "GOKULAGRO",
     "companyName": "Gokul Agro",
     "screenerCompanyLink": "https://www.screener.in/company/GOKULAGRO/consolidated/",
-    "marketCap": 5374.0,
-    "peRatio": 11.5,
-    "description": "Incorporated in 2014, Gokul Agro Resources Ltd. is in the business of manufacturing and trading edible & non-edible oils, meals, and other agro products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GOKULAGRO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GOKULAGRO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273279: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -34650,6 +34651,58 @@
         202.26477518093205,
         204.45543515387712,
         199.13910339629646,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        184.0,
+        184.83999633789062,
+        180.10000610351562,
+        180.94000244140625,
+        79569,
+        207.4288108806675,
+        201.39556855044515,
+        203.53326132201553,
+        198.69220347215256,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        180.89999389648438,
+        183.41000366210938,
+        179.30999755859375,
+        181.72000122070312,
+        66471,
+        206.4868968720966,
+        200.5294677272353,
+        202.6778393572582,
+        197.18998446771076,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        182.91000366210938,
+        182.91000366210938,
+        172.3000030517578,
+        173.55999755859375,
+        178619,
+        205.5623128246461,
+        199.4224298968244,
+        201.53596320829098,
+        195.03498901166233,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        175.10000610351562,
+        176.4499969482422,
+        172.75999450683594,
+        175.33999633789062,
+        104762,
+        204.42065337851264,
+        198.37684419525624,
+        200.5086703898439,
+        191.3989835492168,
         "DOWN"
       ]
     ]

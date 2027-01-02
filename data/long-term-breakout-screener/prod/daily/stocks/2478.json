@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2478",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "PIDILITIND",
     "companyName": "Pidilite Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/PIDILITIND/consolidated/",
-    "marketCap": 162613.0,
-    "peRatio": 60.6,
+    "marketCap": 161503.0,
+    "peRatio": 60.2,
     "description": "Pidilite Industries Limited is a leading manufacturer of adhesives and sealants, construction chemicals, craftsmen products, DIY  products and polymer emulsions in India. Most of the products have been developed through strong in-house R&D. Our brand name Fevicol has become synonymous with adhesives to millions in India and is ranked amongst the most trusted brands in the country. Some of our other major brands are M-Seal, Fevikwik, Fevistik, Roff, Dr. Fixit, Fevicryl, Motomax, Hobby Ideas, Araldite. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79031,6 +79032,58 @@
         1572.6161809710318,
         1532.120208897895,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1579.5,
+        1596.9000244140625,
+        1570.5,
+        1595.199951171875,
+        474728,
+        1590.208658459212,
+        1555.6615134418053,
+        1573.5018190181238,
+        1532.120208897895,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1597.0,
+        1599.699951171875,
+        1576.300048828125,
+        1595.699951171875,
+        559056,
+        1590.5808660165715,
+        1556.4708677706806,
+        1574.3723340045456,
+        1532.120208897895,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1595.699951171875,
+        1614.0,
+        1577.0,
+        1577.0,
+        337371,
+        1591.4992634276864,
+        1557.2759317796736,
+        1574.4753797298574,
+        1532.120208897895,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1577.0,
+        1589.0999755859375,
+        1569.0,
+        1589.0999755859375,
+        190696,
+        1591.4051737084021,
+        1557.7356991608629,
+        1575.048893292841,
+        1532.120208897895,
+        "UP"
       ]
     ]
   },
@@ -79046,7 +79099,7 @@
       "boundaryDate": "2005-09-20",
       "splitRatio": 0.4999643791747647,
       "observedCloseRatio": 0.4682880342660537,
-      "observedAdjCloseRatio": 0.4682878183212523,
+      "observedAdjCloseRatio": 0.468288173731144,
       "symbol": "PIDILITIND.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 832,

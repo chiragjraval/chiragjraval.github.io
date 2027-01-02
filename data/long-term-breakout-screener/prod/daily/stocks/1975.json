@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1975",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CIEINDIA",
     "companyName": "CIE Automotive",
     "screenerCompanyLink": "https://www.screener.in/company/CIEINDIA/consolidated/",
-    "marketCap": 14615.0,
-    "peRatio": 15.8,
-    "description": "CIE Automotive Limited is a subsidiary of CIE Automotive S.A, Spain. Mahindra Vehicle Manufacturing Ltd. was a significant shareholder in the company. The company is engaged in the business of production and sale of automotive components to original equipment manufacturers and other customers in India and overseas. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CIEINDIA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CIEINDIA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1975: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85583,6 +85584,58 @@
         387.41060156883543,
         378.15140613066404,
         382.64912389441616,
+        371.08564466597477,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        383.95001220703125,
+        384.8999938964844,
+        379.20001220703125,
+        383.3500061035156,
+        5699,
+        387.31214636599816,
+        378.1925279375804,
+        382.67660947124364,
+        371.08564466597477,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        387.79998779296875,
+        390.54998779296875,
+        381.29998779296875,
+        383.20001220703125,
+        7973,
+        387.4391205396049,
+        378.31438910837994,
+        382.6971350687255,
+        371.08564466597477,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        383.95001220703125,
+        387.54998779296875,
+        374.0,
+        374.95001220703125,
+        4790,
+        387.44346827503097,
+        378.1451973786396,
+        382.39332632905126,
+        371.08564466597477,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        376.1000061035156,
+        379.0,
+        370.04998779296875,
+        377.5,
+        4964,
+        387.1123518720886,
+        377.82773817920156,
+        382.2014311788924,
         371.08564466597477,
         "UP"
       ]

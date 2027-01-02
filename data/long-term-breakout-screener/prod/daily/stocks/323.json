@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:323",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "AURIONPRO",
     "companyName": "Aurionpro Sol.",
     "screenerCompanyLink": "https://www.screener.in/company/AURIONPRO/consolidated/",
-    "marketCap": 2788.0,
-    "peRatio": 13.6,
-    "description": "Established in 1997, Aurionpro Solutions Limited works in providing business solutions in the fields of Transaction Banking Platform, Customer Experience (ACE Platform), Smart city and Smart Transportation experience and Cybersecurity solution. The company primarily offers software products and consulting services to banking industry in India and abroad.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for AURIONPRO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for AURIONPRO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 323: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -67892,6 +67893,58 @@
         585.898089330288,
         597.184786973519,
         609.351581989281,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        517.9500122070312,
+        521.75,
+        500.6000061035156,
+        504.54998779296875,
+        212352,
+        610.8761495523,
+        582.5530664586499,
+        593.5520497507523,
+        599.8039222644741,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        511.0,
+        513.9000244140625,
+        500.25,
+        500.79998779296875,
+        167113,
+        607.0731642527613,
+        579.3254952249774,
+        589.914713987702,
+        590.9360468226946,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        501.1000061035156,
+        508.0,
+        476.95001220703125,
+        479.8999938964844,
+        225395,
+        603.1879421252021,
+        575.3107704007443,
+        585.6004112390268,
+        577.2649335955033,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        479.8999938964844,
+        490.95001220703125,
+        476.8999938964844,
+        481.95001220703125,
+        166096,
+        598.7864546774307,
+        571.4515242633224,
+        581.5356897083603,
+        564.4509432877107,
         "DOWN"
       ]
     ]

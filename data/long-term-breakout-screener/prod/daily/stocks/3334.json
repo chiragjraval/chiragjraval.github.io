@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3334",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SYSTMTXC",
     "companyName": "Systematix Corp.",
     "screenerCompanyLink": "https://www.screener.in/company/SYSTMTXC/consolidated/",
-    "marketCap": 1338.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Systematix Corporate Services Ltd was established in 1985, it provides investment management and advisory services in the financial markets and investment solutions for a broad array of investors including FIIs, DFI, Insurance companies among other Financial institutions. [1] [2]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SYSTMTXC.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SYSTMTXC.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3334: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86793,6 +86794,58 @@
         78.11050585580051,
         79.94654543486016,
         77.36513427157104,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        89.69000244140625,
+        99.0,
+        89.69000244140625,
+        98.04000091552734,
+        23279,
+        82.7774390848372,
+        78.56460376111839,
+        80.65609270861181,
+        78.78112252288072,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        105.0,
+        105.0,
+        94.98999786376953,
+        95.12000274658203,
+        24100,
+        83.6489120619024,
+        79.20873686318313,
+        81.22330486696359,
+        82.98450746297547,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        99.29000091552734,
+        99.98999786376953,
+        97.0,
+        98.26000213623047,
+        17706,
+        84.28973895609327,
+        79.90643345678379,
+        81.89141064222896,
+        82.98450746297547,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        98.2699966430664,
+        98.77999877929688,
+        97.0,
+        97.5999984741211,
+        18585,
+        84.85798443935616,
+        80.576769399655,
+        82.50743369446003,
+        82.98450746297547,
         "UP"
       ]
     ]

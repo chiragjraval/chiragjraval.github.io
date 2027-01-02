@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273113",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "IDFCFIRSTB",
     "companyName": "IDFC First Bank",
     "screenerCompanyLink": "https://www.screener.in/company/IDFCFIRSTB/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 70926.0,
+    "peRatio": 24.1,
+    "description": "IDFC First Bank is engaged in the business of Banking Services. IDFC FIRST Bank was founded by the merger of Erstwhile IDFC Bank and Erstwhile Capital First on December 18, 2018.",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1273113: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9346,6 +9346,22 @@
         76.57137657763172,
         72.64988215050752,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        80.80000305175781,
+        79.58000183105469,
+        81.7300033569336,
+        78.93000030517578,
+        80.80000305175781,
+        78.92000599472104,
+        150388322,
+        119984143.47944072,
+        55.84532374100719,
+        80.94252819888119,
+        76.66387162577071,
+        72.64988215050752,
+        "UP"
       ]
     ]
   },
@@ -10485,6 +10501,12 @@
     {
       "peakDate": "2026-09-25",
       "peakPrice": 89.61000061035156,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 88.98999786376953,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

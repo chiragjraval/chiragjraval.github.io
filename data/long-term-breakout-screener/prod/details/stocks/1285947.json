@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285947",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "CITIUSINVT",
     "companyName": "Citius Transnet",
     "screenerCompanyLink": "https://www.screener.in/company/CITIUSINVT/consolidated/",
-    "marketCap": 6952.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Citius TransNet InvIT is a transport sector-focused infrastructure investment trust established with an objective to acquire, manage and invest in portfolio of transport infrastructure assets including roads in India. It is registered with SEBI as an InvIT on 1st Aug 2025. The units of the Trust are listed on NSE and BSE since 29th Apr 2026. [1] [2]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1285947: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -594,6 +595,22 @@
         null,
         108.6650228153278,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        115.98999786376953,
+        113.11000061035156,
+        116.0,
+        112.0199966430664,
+        115.98999786376953,
+        null,
+        209424,
+        null,
+        83.33333333333333,
+        null,
+        null,
+        108.6650228153278,
+        "UP"
       ]
     ]
   },
@@ -733,10 +750,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 113.01000213623047,
-      "holdWeeks": 12,
-      "returnPct": -3.1121375792292127,
+      "exitDate": "2027-01-01",
+      "exitPrice": 115.98999786376953,
+      "holdWeeks": 13,
+      "returnPct": -0.5572715443074583,
       "momentumScore": null,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2026-06-30",

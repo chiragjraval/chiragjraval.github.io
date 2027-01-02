@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3751",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "WHEELS",
     "companyName": "Wheels India",
     "screenerCompanyLink": "https://www.screener.in/company/WHEELS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5164.0,
+    "peRatio": 26.9,
+    "description": "Wheels India is engaged in the Business of Manufacture of Road Wheels , Parts & Accessories for Machinery / Equipments used by construction and mining industries and Wind Turbine Parts. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 3751: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79032,58 @@
         2187.039465388668,
         2452.262285438053,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        2169.39990234375,
+        2177.800048828125,
+        2129.39990234375,
+        2135.10009765625,
+        10992,
+        2245.3382927178977,
+        2140.8279437111405,
+        2185.002627438377,
+        2423.55112037081,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        2145.800048828125,
+        2145.800048828125,
+        2051.5,
+        2075.39990234375,
+        28035,
+        2241.434832173201,
+        2137.3248870950174,
+        2180.7044813562347,
+        2369.8960693688855,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        2075.39990234375,
+        2085.39990234375,
+        2015.0,
+        2032.300048828125,
+        27627,
+        2235.315815317144,
+        2132.5278326991343,
+        2174.884699688466,
+        2315.4413623343407,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2010.0,
+        2029.699951171875,
+        1973.5999755859375,
+        1995.9000244140625,
+        63099,
+        2227.252448095761,
+        2126.295367714303,
+        2167.86569281496,
+        2257.9772553977814,
+        "DOWN"
       ]
     ]
   },
@@ -79047,7 +79099,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.053440821338842,
-      "observedAdjCloseRatio": 2.0534400203455285,
+      "observedAdjCloseRatio": 2.0534404752489634,
       "symbol": "WHEELS.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284570",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "FEDFINA",
     "companyName": "Fedbank Financi.",
     "screenerCompanyLink": "https://www.screener.in/company/FEDFINA/",
-    "marketCap": 4836.0,
-    "peRatio": 11.1,
-    "description": "Fedbank Financial Services Limited a subsidiary of The Fedral Bank Limited, provides Gold Loans, Home Loans, Loan Against Property (LAP), and Business Loan Services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284570: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9883,6 +9884,58 @@
         141.7339993159856,
         136.43822282891534,
         139.19297582983816,
+        137.70313164055062,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        129.58999633789062,
+        131.27999877929688,
+        128.11000061035156,
+        129.83999633789062,
+        314089,
+        141.3240385106253,
+        136.11162587916775,
+        138.82619232035003,
+        137.70313164055062,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        129.77000427246094,
+        129.97000122070312,
+        127.29000091552734,
+        128.19000244140625,
+        203870,
+        140.87878214631462,
+        135.76567980216223,
+        138.40908683490127,
+        137.70313164055062,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        128.8800048828125,
+        130.7899932861328,
+        125.9000015258789,
+        127.45999908447266,
+        433045,
+        140.48314336748396,
+        135.37879045799426,
+        137.97971084468838,
+        137.70313164055062,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        128.32000732421875,
+        128.42999267578125,
+        125.0,
+        125.86000061035156,
+        329217,
+        140.01047079133878,
+        134.97177906748468,
+        137.50442809040067,
         137.70313164055062,
         "DOWN"
       ]

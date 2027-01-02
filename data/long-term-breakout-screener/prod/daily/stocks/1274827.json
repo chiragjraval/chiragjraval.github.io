@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274827",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HOMEFIRST",
     "companyName": "Home First Finan",
     "screenerCompanyLink": "https://www.screener.in/company/HOMEFIRST/",
-    "marketCap": 9898.0,
-    "peRatio": 16.0,
-    "description": "Home First Finance Company India (HFFC) is a Housing Finance Company which offers home loan with 48 hours sanctions and hassle-free process. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274827: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18957,6 +18958,58 @@
         1018.556459037895,
         988.2818896267078,
         1002.5078814824963,
+        968.5795410511184,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        959.0,
+        963.0,
+        945.0499877929688,
+        959.5,
+        136788,
+        1016.3777743697423,
+        986.5865209273454,
+        1000.8212978949474,
+        968.5795410511184,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        960.0,
+        960.2999877929688,
+        938.6500244140625,
+        941.4500122070312,
+        104090,
+        1014.1786454843786,
+        984.7066583189815,
+        998.4930121816959,
+        968.5795410511184,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        935.0499877929688,
+        940.7000122070312,
+        894.1500244140625,
+        899.0999755859375,
+        505075,
+        1011.2971304538944,
+        981.1554177736905,
+        994.5952460406859,
+        968.5795410511184,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        903.5499877929688,
+        926.5,
+        895.6500244140625,
+        924.7000122070312,
+        130952,
+        1007.9717527890358,
+        977.8022650929208,
+        991.8542564785818,
         968.5795410511184,
         "DOWN"
       ]

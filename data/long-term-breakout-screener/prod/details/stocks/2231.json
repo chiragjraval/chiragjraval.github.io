@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2231",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "NELCO",
     "companyName": "NELCO",
     "screenerCompanyLink": "https://www.screener.in/company/NELCO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1539.0,
+    "peRatio": 253.0,
+    "description": "Incorporated in 1940, Nelco Ltd provides domestic satellite communication services to close user group networks [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for NELCO.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2231: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 1 date(s) (2000-05-05): calculated value must be positive (received -1.8900001525878878); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 1 date(s) (2000-05-05): calculated value must be positive (received -1.8900001525878878); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22437,6 +22436,22 @@
         846.893976870688,
         769.0434784090412,
         894.5131247129223,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        667.9500122070312,
+        676.0,
+        707.0,
+        655.25,
+        667.9500122070312,
+        792.6648228578607,
+        18856,
+        69701.88206766623,
+        11.009174632016869,
+        841.4079385620336,
+        764.5809890596671,
+        886.5618122416302,
         "DOWN"
       ]
     ]

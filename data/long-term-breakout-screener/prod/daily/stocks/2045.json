@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2045",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "MBECL",
     "companyName": "McNally Bharat",
     "screenerCompanyLink": "https://www.screener.in/company/MBECL/consolidated/",
-    "marketCap": 1108.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 1961, McNally Bharat Engineering Company Ltd is engaged in diversified construction activities, primarily execution of Turnkey Projects [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MBECL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for MBECL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2045: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -77289,6 +77290,58 @@
         320.8593856808101,
         317.45650656519217,
         319.4263641575537,
+        318.6404905686163,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        337.45001220703125,
+        337.45001220703125,
+        325.29998779296875,
+        336.79998779296875,
+        322,
+        321.5099984857599,
+        317.7640940643207,
+        320.10768273149154,
+        318.6404905686163,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        336.79998779296875,
+        339.0,
+        336.79998779296875,
+        339.0,
+        354,
+        322.1958808980831,
+        318.5105997007383,
+        320.8485579184919,
+        318.6404905686163,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        333.04998779296875,
+        342.95001220703125,
+        332.25,
+        332.25,
+        230,
+        323.0097684003948,
+        319.04939971247404,
+        321.2956732942373,
+        318.6404905686163,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        328.95001220703125,
+        338.8500061035156,
+        328.95001220703125,
+        335.6000061035156,
+        789,
+        323.6309541926741,
+        319.4376590259861,
+        321.8566275220522,
         318.6404905686163,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3367",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "TATACONSUM",
     "companyName": "Tata Consumer",
     "screenerCompanyLink": "https://www.screener.in/company/TATACONSUM/consolidated/",
-    "marketCap": 105949.0,
-    "peRatio": 61.6,
+    "marketCap": 107691.0,
+    "peRatio": 62.6,
     "description": "Tata Consumer Products Ltd. is part of Tata Group and is engaged in the food & beverages segment globally. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 43 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for TATACONSUM.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -117994,6 +117995,58 @@
         1104.1780602039705,
         1091.3148544241621,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1135.9000244140625,
+        1138.3499755859375,
+        1113.8499755859375,
+        1122.550048828125,
+        18702,
+        1116.1287636446466,
+        1091.049897409405,
+        1104.8985303460943,
+        1091.3148544241621,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1113.800048828125,
+        1113.800048828125,
+        1063.5999755859375,
+        1091.0,
+        115259,
+        1116.037441494979,
+        1089.9734298869162,
+        1104.353489940365,
+        1180.6408573223187,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1089.550048828125,
+        1117.5,
+        1072.800048828125,
+        1078.5999755859375,
+        28618,
+        1116.09479673047,
+        1089.299963963042,
+        1103.3435482009759,
+        1180.6408573223187,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1067.050048828125,
+        1089.300048828125,
+        1065.800048828125,
+        1089.300048828125,
+        22169,
+        1115.044022302927,
+        1088.3783986636336,
+        1102.7928227353739,
+        1171.141120187914,
+        "DOWN"
       ]
     ]
   },
@@ -118009,7 +118062,7 @@
       "boundaryDate": "1992-10-09",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.4158416155704925,
-      "observedAdjCloseRatio": 1.4158420870968234,
+      "observedAdjCloseRatio": 1.415841398081858,
       "symbol": "TATACONSUM.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 461,

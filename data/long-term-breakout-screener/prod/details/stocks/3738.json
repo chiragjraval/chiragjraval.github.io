@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3738",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "WELCORP",
     "companyName": "Welspun Corp",
     "screenerCompanyLink": "https://www.screener.in/company/WELCORP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 61210.0,
+    "peRatio": 25.8,
+    "description": "WCL is one of the largest manufacturers of large diameter pipes globally. The company also manufactures BIS-certified Steel Billets, TMT (Thermo-Mechanically Treated) Rebars, Ductile Iron (DI) Pipes, Stainless Steel Pipes, and Tubes & Bars.  The company acquired Sintex-BAPL, a market leader in water tanks and other plastic products, to expand its building materials portfolio. It has also made strategic acquisition of specified assets of ABG Shipyard. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 0.7:1 on 2005-04-20 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for WELCORP.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3738: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for WELCORP.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22181,6 +22180,22 @@
         1726.9974684143765,
         2118.1755587905964,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2345.0,
+        2266.0,
+        2400.0,
+        2254.0,
+        2345.0,
+        1841.6167512696368,
+        1874814,
+        5409714.239559709,
+        83.91436281147759,
+        1925.756772158477,
+        1747.6642343589108,
+        2118.1755587905964,
+        "UP"
       ]
     ]
   },
@@ -26266,10 +26281,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2286.800048828125,
-      "holdWeeks": 35,
-      "returnPct": 112.33055235172932,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2345.0,
+      "holdWeeks": 36,
+      "returnPct": 117.73444753946146,
       "momentumScore": 74.1526616229948,
       "fundamentalsScore": 64.19753086419753,
       "fundamentalsQuarter": "2026-03-31",

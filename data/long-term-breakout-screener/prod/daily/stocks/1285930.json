@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285930",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "AEROPLANE",
     "companyName": "A C J K Exports",
     "screenerCompanyLink": "https://www.screener.in/company/AEROPLANE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1890.0,
+    "peRatio": 14.3,
+    "description": "Incorporated in 2003, Amir Chand Jagdish Kumar (Exports) Limited is a processor and exporter of basmati rice and other FMCG products in India. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285930: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2384,6 +2384,58 @@
         245.4457630246741,
         259.401947080188,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        260.30999755859375,
+        262.5,
+        236.5399932861328,
+        236.5399932861328,
+        1221474,
+        251.44285257279714,
+        239.71058383122028,
+        245.09651715257445,
+        290.3728523855326,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        212.88999938964844,
+        221.8699951171875,
+        212.88999938964844,
+        212.91000366210938,
+        1679580,
+        250.28313267257715,
+        238.6587962060606,
+        243.8343009372621,
+        261.2425655905829,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        202.27000427246094,
+        202.27000427246094,
+        202.27000427246094,
+        202.27000427246094,
+        332571,
+        248.40026489218045,
+        237.23178475768415,
+        242.20432851903462,
+        244.9383155928039,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        192.16000366210938,
+        194.64999389648438,
+        192.16000366210938,
+        192.16000366210938,
+        2075439,
+        246.29241112764336,
+        235.46426393040673,
+        240.2418059756258,
+        234.83947915071099,
+        "DOWN"
       ]
     ]
   },

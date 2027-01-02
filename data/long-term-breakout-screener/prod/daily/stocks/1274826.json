@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274826",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "INDIGOPNTS",
     "companyName": "Indigo Paints",
     "screenerCompanyLink": "https://www.screener.in/company/INDIGOPNTS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5108.0,
+    "peRatio": 33.2,
+    "description": "Incorporated in 2000, Indigo Paints Ltd manufactures and sells decorative paints [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1274826: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18972,6 +18972,58 @@
         1034.520853456863,
         1047.8206068267432,
         1014.6878955721781,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1074.4000244140625,
+        1085.800048828125,
+        1070.050048828125,
+        1083.5,
+        27702,
+        1063.0960117902393,
+        1035.9141552361282,
+        1049.2197987158904,
+        1014.6878955721781,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1085.0,
+        1108.699951171875,
+        1080.050048828125,
+        1096.25,
+        62815,
+        1064.8844015699112,
+        1037.644974592677,
+        1051.064120334875,
+        1025.9218151060736,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1093.949951171875,
+        1096.800048828125,
+        1069.050048828125,
+        1074.0,
+        80643,
+        1066.1359955800374,
+        1038.8765461313221,
+        1051.9635665962526,
+        1025.9218151060736,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1069.0,
+        1074.300048828125,
+        1062.0,
+        1070.1500244140625,
+        33369,
+        1066.4561545309427,
+        1039.7833482438193,
+        1052.6767610204804,
+        1025.9218151060736,
         "UP"
       ]
     ]

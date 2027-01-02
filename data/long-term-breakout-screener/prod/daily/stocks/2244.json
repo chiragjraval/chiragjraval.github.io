@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2244",
     "type": "stock",
@@ -8,18 +8,18 @@
     "companyCode": "NEULANDLAB",
     "companyName": "Neuland Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/NEULANDLAB/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 29900.0,
+    "peRatio": 66.1,
+    "description": "Neuland Laboratories is engaged in manufacturing and selling of bulk drugs and caters to both domestic and international markets. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NEULANDLAB.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2244: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NEULANDLAB.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87457,6 +87457,58 @@
         21999.39175702464,
         21308.954798769893,
         21686.078309568416,
+        21709.0901995123,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        23885.5,
+        23885.5,
+        23311.05078125,
+        23379.30078125,
+        871,
+        22073.35678616093,
+        21387.46836671029,
+        21752.47919081083,
+        21709.0901995123,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        23615.849609375,
+        23615.900390625,
+        23217.650390625,
+        23288.55078125,
+        1943,
+        22133.848692218347,
+        21459.240210785378,
+        21812.71729239668,
+        21709.0901995123,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        23245.0,
+        23521.25,
+        22985.0,
+        23362.650390625,
+        11536,
+        22188.25658664116,
+        21519.073928009482,
+        21873.49898252328,
+        21709.0901995123,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        23811.19921875,
+        23811.19921875,
+        22770.099609375,
+        22994.55078125,
+        1302,
+        22251.90139574347,
+        21568.133758651267,
+        21917.46179815962,
         21709.0901995123,
         "UP"
       ]

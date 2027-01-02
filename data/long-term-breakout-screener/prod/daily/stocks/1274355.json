@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274355",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SIRCA",
     "companyName": "Sirca Paints",
     "screenerCompanyLink": "https://www.screener.in/company/SIRCA/",
-    "marketCap": 2278.0,
-    "peRatio": 32.9,
+    "marketCap": 2258.0,
+    "peRatio": 32.6,
     "description": "Sirca Paints India Ltd is engaged in the business of manufacturing, selling and export of wood coatings and other decorative paints under the brand ‘Sirca’. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SIRCA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -27421,6 +27422,58 @@
         408.8283521556306,
         401.2455801010499,
         404.2519806859264,
+        409.8146581194535,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        392.54998779296875,
+        398.0,
+        390.0,
+        397.6499938964844,
+        130742,
+        408.40371089462553,
+        400.8045769598323,
+        403.99307924320317,
+        409.8146581194535,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        397.0,
+        402.79998779296875,
+        395.45001220703125,
+        400.54998779296875,
+        215032,
+        408.18395704750174,
+        400.5945940283499,
+        403.85805604907637,
+        409.8146581194535,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        401.0,
+        402.04998779296875,
+        395.54998779296875,
+        396.8999938964844,
+        76511,
+        407.9434092335985,
+        400.3967663328448,
+        403.5851908666218,
+        409.8146581194535,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        396.5,
+        399.5,
+        393.75,
+        397.3500061035156,
+        117308,
+        407.61229514600643,
+        400.13610882959597,
+        403.34067381708826,
         409.8146581194535,
         "DOWN"
       ]

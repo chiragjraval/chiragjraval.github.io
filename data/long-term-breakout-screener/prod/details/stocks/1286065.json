@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286065",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MANIPALHOS",
     "companyName": "Manipal Health",
     "screenerCompanyLink": "https://www.screener.in/company/MANIPALHOS/consolidated/",
-    "marketCap": 104882.0,
-    "peRatio": 112.0,
-    "description": "Incorporated in 2010, Manipal Health Enterprises Limited is a healthcare service providers, operating a large network of multi-specialty hospitals, clinics, and diagnostic centres across the country. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286065: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -369,6 +370,22 @@
         null,
         null,
         613.2821164035304,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        807.9000244140625,
+        798.7999877929688,
+        815.0,
+        775.0999755859375,
+        807.9000244140625,
+        null,
+        1179256,
+        null,
+        null,
+        null,
+        null,
+        625.7264380046581,
         "UP"
       ]
     ]

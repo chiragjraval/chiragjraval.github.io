@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285669",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "ATLANTAELE",
     "companyName": "Atlanta Electric",
     "screenerCompanyLink": "https://www.screener.in/company/ATLANTAELE/consolidated/",
-    "marketCap": 10559.0,
+    "marketCap": 10547.0,
     "peRatio": 46.8,
     "description": "Incorporated in 1983, Atlanta Electricals Ltd is in the business of supplying a wide range of power transformers. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1071,6 +1072,22 @@
         10.526315789473685,
         1480.2962309921832,
         1324.2500202628373,
+        1818.7377367282459,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1385.699951171875,
+        1337.0,
+        1408.0,
+        1321.199951171875,
+        1385.699951171875,
+        1396.663522121941,
+        216356,
+        907053.4577462459,
+        12.820512820512821,
+        1477.4610846787643,
+        1324.1304097102507,
         1818.7377367282459,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273330",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "RPEL",
     "companyName": "Raghav Product.",
     "screenerCompanyLink": "https://www.screener.in/company/RPEL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9320.0,
+    "peRatio": 132.0,
+    "description": "Incorporated in 2009, Raghav Productivity Enhancers Ltd manufactures ramming mass for induction furnaces and quartz powder. It sells its products under the brand name of “Raghav” . [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for RPEL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1273330: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for RPEL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -34350,6 +34350,58 @@
         1945.775761096469,
         1848.3460651939802,
         1897.956705183672,
+        2096.3590576090396,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1991.75,
+        2018.0,
+        1949.550048828125,
+        1984.5999755859375,
+        10632,
+        1948.6080841907253,
+        1852.3148488659074,
+        1901.3544804935648,
+        2096.3590576090396,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1991.3499755859375,
+        1991.3499755859375,
+        1963.449951171875,
+        1971.25,
+        2129,
+        1950.284236794459,
+        1856.6730881720237,
+        1904.095481258523,
+        2096.3590576090396,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1981.050048828125,
+        2001.5999755859375,
+        1922.5,
+        1968.6500244140625,
+        7802,
+        1952.2966187078505,
+        1859.2545356946896,
+        1906.627031970505,
+        2096.3590576090396,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1972.1500244140625,
+        2027.0,
+        1943.550048828125,
+        2023.1500244140625,
+        9590,
+        1955.2261630722485,
+        1862.560242092079,
+        1911.1965610859388,
         2096.3590576090396,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274195",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "5PAISA",
     "companyName": "5paisa Capital",
     "screenerCompanyLink": "https://www.screener.in/company/5PAISA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1516.0,
+    "peRatio": 36.4,
+    "description": "Incorporated in 2007, 5paisa Capital Ltd provides broking services in the Indian capital markets [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274195: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -29268,6 +29267,58 @@
         325.3744249464151,
         330.07368020750084,
         336.6664339006123,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        296.5,
+        300.6000061035156,
+        291.3500061035156,
+        294.6499938964844,
+        8244,
+        336.6671489945369,
+        324.04013401139946,
+        328.6845160384414,
+        331.5615700349354,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        296.04998779296875,
+        303.8999938964844,
+        293.1499938964844,
+        294.3999938964844,
+        10085,
+        335.38216252010346,
+        322.82875596767735,
+        327.34002497405095,
+        331.5615700349354,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        295.79998779296875,
+        296.95001220703125,
+        285.25,
+        287.79998779296875,
+        16590,
+        333.87501937057124,
+        321.3550792630626,
+        325.7894352806752,
+        326.337626550075,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        287.79998779296875,
+        335.0,
+        281.54998779296875,
+        322.95001220703125,
+        104240,
+        333.9191362579998,
+        319.7940952838432,
+        325.67808535621856,
+        326.337626550075,
         "DOWN"
       ]
     ]

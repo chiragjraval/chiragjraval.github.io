@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275359",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "INOXGREEN",
     "companyName": "Inox Green",
     "screenerCompanyLink": "https://www.screener.in/company/INOXGREEN/consolidated/",
-    "marketCap": 5117.0,
-    "peRatio": 37.1,
-    "description": "Incorporated in 2012, Inox Green Energy Services Limited is one of the major wind power operation and maintenance (\"O&M\") service providers within India. The company is a subsidiary of Inox Wind Limited (\"IWL\"), and part of the Inox GFL group of companies. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275359: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3456,6 +3457,22 @@
         2.406417112299465,
         162.743719793999,
         146.4679059813014,
+        156.05649432780444,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        117.4800033569336,
+        121.81999969482422,
+        129.0,
+        114.58999633789062,
+        117.4800033569336,
+        152.80004204139647,
+        3657548,
+        12241253.712558974,
+        1.8617021276595744,
+        161.42043666482257,
+        145.21779187763823,
         156.05649432780444,
         "DOWN"
       ]

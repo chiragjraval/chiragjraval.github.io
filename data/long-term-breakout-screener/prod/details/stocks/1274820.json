@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274820",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TARC",
     "companyName": "TARC Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/TARC/consolidated/",
-    "marketCap": 3258.0,
-    "peRatio": 426.0,
+    "marketCap": 3351.0,
+    "peRatio": 439.0,
     "description": "TARC Ltd. (The Anant Raj Corporation) started out as a construction and contracting company and evolved to become one of the largest real estate development companies and land bank holders in the New Delhi Metropolitan Area. The company‘s key developments are across verticals like Residential, Hospitality, Commercial and Retail projects. The name of the company has been changed from Anant Raj Global Ltd. to TARC Ltd. in April 2021. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5072,6 +5073,22 @@
         29.861111111111114,
         137.96496372592415,
         125.78138570544306,
+        143.59280251164708,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        112.0,
+        114.4000015258789,
+        114.81999969482422,
+        107.66000366210938,
+        112.0,
+        130.2053545834499,
+        2382871,
+        5027256.58289198,
+        25.08650519031142,
+        137.05731807764573,
+        125.07074327237116,
         143.59280251164708,
         "DOWN"
       ]

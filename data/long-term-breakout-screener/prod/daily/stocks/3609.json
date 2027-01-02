@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3609",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "VHL",
     "companyName": "Vardhman Hold.",
     "screenerCompanyLink": "https://www.screener.in/company/VHL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1079.0,
+    "peRatio": 3.41,
+    "description": "Incorporated in 1962, Vardhman Holdings Ltd is in the business of lending and investing activities [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 21 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3609: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78759,6 +78758,58 @@
         3575.5144804739675,
         3474.3813351433105,
         3511.9608830334746,
+        3736.6679687310866,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        3525.0,
+        3540.0,
+        3430.0,
+        3501.800048828125,
+        1074,
+        3574.1217557494983,
+        3472.6408906278866,
+        3511.5624189469904,
+        3736.6679687310866,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        3536.800048828125,
+        3650.0,
+        3491.0,
+        3569.5,
+        1660,
+        3577.0973731710865,
+        3473.360855701303,
+        3513.8344809490695,
+        3736.6679687310866,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        3533.89990234375,
+        3551.0,
+        3425.5,
+        3432.39990234375,
+        1091,
+        3576.0739467722206,
+        3471.4839593992915,
+        3510.6409680625866,
+        3736.6679687310866,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3437.0,
+        3551.300048828125,
+        3370.0,
+        3404.5,
+        2228,
+        3575.1024213626483,
+        3467.504196285594,
+        3506.4785771581714,
         3736.6679687310866,
         "DOWN"
       ]

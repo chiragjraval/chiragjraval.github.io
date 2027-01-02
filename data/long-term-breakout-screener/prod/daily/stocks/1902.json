@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1902",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "LLOYDSME",
     "companyName": "Lloyds Metals",
     "screenerCompanyLink": "https://www.screener.in/company/LLOYDSME/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 81957.0,
+    "peRatio": 15.6,
+    "description": "Lloyds Metals & Energy is into the business of manufacturing of Sponge Iron, Power generation and mining activities. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for LLOYDSME.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1902: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 15 date(s) (2002-09-06, 2002-09-13, 2002-09-20, and 12 more): calculated value must be positive (received -0.2284999877214431); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 15 date(s) (2002-09-06, 2002-09-13, 2002-09-20, and 12 more): calculated value must be positive (received -0.2284999877214431); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79035,6 +79034,58 @@
         1638.0894879690159,
         1659.3957331506751,
         1654.8052744960141,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1567.6500244140625,
+        1567.6500244140625,
+        1531.550048828125,
+        1545.6500244140625,
+        9489,
+        1682.5972708422369,
+        1633.9114707478045,
+        1654.9351171217884,
+        1654.8052744960141,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1551.8499755859375,
+        1570.0999755859375,
+        1533.9000244140625,
+        1545.0999755859375,
+        10818,
+        1678.185612204735,
+        1629.9894532445205,
+        1650.627856669402,
+        1654.8052744960141,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1549.800048828125,
+        1607.9000244140625,
+        1443.0,
+        1455.0,
+        44347,
+        1675.4293146443165,
+        1622.6565335094413,
+        1642.9561760157,
+        1654.8052744960141,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1451.550048828125,
+        1489.800048828125,
+        1443.0,
+        1484.699951171875,
+        24008,
+        1668.149735592701,
+        1615.611179254169,
+        1636.7500495512363,
+        1644.4165703626413,
         "DOWN"
       ]
     ]

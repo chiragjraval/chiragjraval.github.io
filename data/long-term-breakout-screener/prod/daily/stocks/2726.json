@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2726",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RELIANCE",
     "companyName": "Reliance Industries",
     "screenerCompanyLink": "https://www.screener.in/company/RELIANCE/consolidated/",
-    "marketCap": 1657736.0,
-    "peRatio": 20.2,
+    "marketCap": 1665449.0,
+    "peRatio": 20.3,
     "description": "Reliance was founded by Dhirubhai Ambani and is now promoted and managed by his elder son, Mukesh Dhirubhai Ambani. Ambani's family has about 50% shareholding in the conglomerate.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for RELIANCE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -101067,6 +101068,58 @@
         1285.512122762201,
         1297.5942418591746,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1228.0,
+        1237.699951171875,
+        1220.0999755859375,
+        1230.4000244140625,
+        7298496,
+        1295.5319722084737,
+        1270.9580915255642,
+        1283.3508640034504,
+        1295.6447847142729,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1231.0,
+        1231.0,
+        1212.800048828125,
+        1221.0,
+        9867865,
+        1293.0013066316708,
+        1268.677383968802,
+        1280.9057320817467,
+        1287.4303489674548,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1223.0,
+        1231.9000244140625,
+        1201.0,
+        1220.699951171875,
+        20770317,
+        1290.6051779172549,
+        1266.0233689112017,
+        1278.5447210656732,
+        1284.6973116293032,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1220.699951171875,
+        1231.0,
+        1213.199951171875,
+        1231.0,
+        7247516,
+        1288.2677199597156,
+        1263.951862333189,
+        1276.6802222003528,
+        1284.6973116293032,
+        "DOWN"
       ]
     ]
   },
@@ -101082,7 +101135,7 @@
       "boundaryDate": "1997-11-05",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9389543594533611,
-      "observedAdjCloseRatio": 1.9389545825466656,
+      "observedAdjCloseRatio": 1.9389539307312893,
       "symbol": "RELIANCE.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 482,

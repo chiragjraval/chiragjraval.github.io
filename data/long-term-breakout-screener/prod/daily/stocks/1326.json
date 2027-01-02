@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1326",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "HIRECT",
     "companyName": "Hirect",
     "screenerCompanyLink": "https://www.screener.in/company/HIRECT/consolidated/",
-    "marketCap": 2247.0,
-    "peRatio": 73.4,
-    "description": "HRL  manufactures power electronic equipment such as converters, inverters, propulsion system, rectifiers and railway transformation equipment like traction transformer for locomotive, motors, various types of panels for locomotive  switch board cabinet, regulated battery charger,  inverters and modular pantry. The manufacturing facilities are in Mumbai and Nasik, Maharashtra, and Dehradun, Uttarakhand, and its registered office is in Mumbai.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HIRECT.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HIRECT.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1326: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -64134,6 +64135,58 @@
         854.9416621509033,
         867.7468150504147,
         743.3218691247272,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        649.5999755859375,
+        649.5999755859375,
+        624.0999755859375,
+        628.9000244140625,
+        21090,
+        884.5938593683652,
+        845.8890469914929,
+        858.380274241146,
+        737.5121523050279,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        630.0,
+        635.3499755859375,
+        582.9000244140625,
+        588.5499877929688,
+        184753,
+        874.8195894161132,
+        835.5757519884564,
+        847.7986943804332,
+        715.4559443987439,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        588.0,
+        603.0999755859375,
+        552.7000122070312,
+        557.9500122070312,
+        188429,
+        864.1639182855181,
+        824.4825857225183,
+        836.4320793932409,
+        688.7178328690258,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        561.7000122070312,
+        567.4500122070312,
+        544.75,
+        550.1500244140625,
+        153380,
+        852.5280788314598,
+        813.5126804000666,
+        825.2053321391554,
+        662.6460648409122,
         "DOWN"
       ]
     ]

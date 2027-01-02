@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274765",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "BOROLTD",
     "companyName": "Borosil",
     "screenerCompanyLink": "https://www.screener.in/company/BOROLTD/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3791.0,
+    "peRatio": 46.1,
+    "description": "Borosil Limited  is a supplier of laboratory glassware, microwaveable kitchenware and opal ware in India. It sells and markets microwavable and flameproof kitchenware and glass tumblers through more than 15,000 retail outlets, and has three manufacturing facilities. The company conducts its operations in two business segments—namely, scientific & industrial products  and consumer products",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274765: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5411,6 +5410,22 @@
         267.8469239252932,
         240.35026927593935,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        309.20001220703125,
+        316.8999938964844,
+        326.70001220703125,
+        301.0,
+        309.20001220703125,
+        280.5189246775009,
+        446731,
+        2169327.9162536305,
+        82.58064516129032,
+        295.3055994293402,
+        269.14704455567386,
+        240.35026927593935,
+        "UP"
       ]
     ]
   },
@@ -6420,10 +6435,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 317.1499938964844,
-      "holdWeeks": 6,
-      "returnPct": 1.0031827695810014,
+      "exitDate": "2027-01-01",
+      "exitPrice": 309.20001220703125,
+      "holdWeeks": 7,
+      "returnPct": -1.5286585327925928,
       "momentumScore": 81.78807947019868,
       "fundamentalsScore": 64.81481481481481,
       "fundamentalsQuarter": "2026-09-30",

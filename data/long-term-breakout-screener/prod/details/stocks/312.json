@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:312",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "511144",
     "companyName": "Axis Solution",
     "screenerCompanyLink": "https://www.screener.in/company/511144/",
-    "marketCap": 2240.0,
-    "peRatio": 73.5,
+    "marketCap": 2343.0,
+    "peRatio": 76.9,
     "description": "Incorporated in 1985, Axis Solutions Ltd manufactures various engineering products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for AXISOL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17971,6 +17971,22 @@
         376.3522760262152,
         580.7623322846229,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        486.1000061035156,
+        465.45001220703125,
+        489.75,
+        457.04998779296875,
+        486.1000061035156,
+        397.4341608959017,
+        3177,
+        18911.457509983233,
+        85.01464426903428,
+        409.9043754443919,
+        379.516892173931,
+        580.7623322846229,
+        "DOWN"
       ]
     ]
   },
@@ -20176,7 +20192,7 @@
       "boundaryDate": "2024-09-04",
       "splitRatio": 0.05,
       "observedCloseRatio": 0.0500000006604393,
-      "observedAdjCloseRatio": 0.049999999326969295,
+      "observedAdjCloseRatio": 0.05000000471121542,
       "symbol": "AXISOL.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 4720,

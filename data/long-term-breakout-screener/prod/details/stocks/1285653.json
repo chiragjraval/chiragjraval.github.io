@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285653",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "EUROPRATIK",
     "companyName": "Euro Pratik Sale",
     "screenerCompanyLink": "https://www.screener.in/company/EUROPRATIK/consolidated/",
-    "marketCap": 2032.0,
-    "peRatio": 23.2,
-    "description": "Incorporated in 2010, Euro Pratik Sales Limited is engaged in the business of decorative wall panels and decorative laminates industry as a seller and marketer of Decorative Wall Panels and Decorative Laminates. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285653: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1088,6 +1089,22 @@
         17.94871794871795,
         251.96112360416632,
         225.53008066032936,
+        246.9405591471263,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        194.64999389648438,
+        198.2899932861328,
+        207.8000030517578,
+        191.36000061035156,
+        194.64999389648438,
+        235.38520558294564,
+        335085,
+        2249913.965775095,
+        1.25,
+        250.22931495505227,
+        224.19007752111457,
         246.9405591471263,
         "DOWN"
       ]

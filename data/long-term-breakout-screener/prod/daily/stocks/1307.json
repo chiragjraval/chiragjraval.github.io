@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1307",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "HERITGFOOD",
     "companyName": "Heritage Foods",
     "screenerCompanyLink": "https://www.screener.in/company/HERITGFOOD/consolidated/",
-    "marketCap": 3198.0,
-    "peRatio": 28.1,
-    "description": "Incorporated in 1992, Heritage Foods Ltd is in the business of Dairy, Renewable  energy, and Animal feed [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HERITGFOOD.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HERITGFOOD.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1307: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79020,6 +79021,58 @@
         362.2001403575437,
         367.0127286006612,
         374.04640764554483,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        345.0,
+        350.29998779296875,
+        344.04998779296875,
+        344.6499938964844,
+        66528,
+        372.45848539708703,
+        361.4883696687368,
+        366.1357586122621,
+        374.04640764554483,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        344.04998779296875,
+        346.6000061035156,
+        342.5,
+        343.8999938964844,
+        42668,
+        371.44442738557444,
+        360.74372772094324,
+        365.2637678390944,
+        371.16980224020193,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        342.25,
+        348.95001220703125,
+        335.1000061035156,
+        337.29998779296875,
+        98845,
+        370.5622934570041,
+        359.7380915790833,
+        364.1671490137561,
+        370.13783025592784,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        336.6499938964844,
+        341.0,
+        331.25,
+        338.6000061035156,
+        79477,
+        369.4029878312393,
+        358.62091151715845,
+        363.16451595845257,
+        364.35153899058895,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275204",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MSUMI",
     "companyName": "Motherson Wiring",
     "screenerCompanyLink": "https://www.screener.in/company/MSUMI/",
-    "marketCap": 28039.0,
-    "peRatio": 40.9,
+    "marketCap": 25605.0,
+    "peRatio": 37.4,
     "description": "Motherson Sumi Wiring India, a JV between Sumitomo Wiring System and Motherson Group, is a market leader in the Indian wiring harness industry with a market share of over 40%. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for MSUMI.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -15280,6 +15281,58 @@
         39.98476077034474,
         38.95923218908824,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        42.0,
+        42.45000076293945,
+        41.849998474121094,
+        42.0,
+        7742840,
+        40.54809237008588,
+        39.483111257119084,
+        40.06378975974299,
+        38.95923218908824,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        41.869998931884766,
+        42.619998931884766,
+        41.61000061035156,
+        41.900001525878906,
+        3560427,
+        40.62934360780349,
+        39.566518682736046,
+        40.13579806429734,
+        38.95923218908824,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        41.70000076293945,
+        42.20000076293945,
+        40.36000061035156,
+        40.869998931884766,
+        11323930,
+        40.69093800604412,
+        39.597635621073906,
+        40.16459025518312,
+        38.95923218908824,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        40.65999984741211,
+        40.70000076293945,
+        36.75,
+        38.029998779296875,
+        72493698,
+        40.691293408275314,
+        39.48596363593375,
+        40.08088078554052,
+        43.05870204582347,
+        "DOWN"
       ]
     ]
   },

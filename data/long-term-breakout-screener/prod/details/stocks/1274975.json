@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274975",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ABSLAMC",
     "companyName": "Aditya AMC",
     "screenerCompanyLink": "https://www.screener.in/company/ABSLAMC/consolidated/",
-    "marketCap": 25835.0,
-    "peRatio": 26.1,
-    "description": "Incorporated in 1994, Aditya Birla Sun Life AMC is set up as a joint venture between Aditya Birla Capital Ltd and Sun Life AMC. The Co. offers Mutual Fund services, Portfolio Management services, offshore and real estate offerings. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274975: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4386,6 +4387,22 @@
         909.4616245689841,
         1093.0188600982492,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        918.4500122070312,
+        872.0,
+        958.8499755859375,
+        856.0,
+        918.4500122070312,
+        946.4409705363622,
+        4924615,
+        1522019.0639504124,
+        5.691056910569106,
+        981.4944486556209,
+        907.3650902721613,
+        1093.0188600982492,
+        "DOWN"
       ]
     ]
   },
@@ -4997,6 +5014,12 @@
     {
       "peakDate": "2026-09-11",
       "peakPrice": 1116.9000244140625,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 998.2999877929688,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

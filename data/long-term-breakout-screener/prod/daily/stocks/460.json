@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:460",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "BHEL",
     "companyName": "B H E L",
     "screenerCompanyLink": "https://www.screener.in/company/BHEL/consolidated/",
-    "marketCap": 157877.0,
-    "peRatio": 54.8,
-    "description": "Bharat Heavy Electricals Ltd is an integrated power plant equipment manufacturer engaged in design, engineering, manufacture, erection, testing, commissioning and servicing of a wide range of products and services for the core sectors of the economy, viz. Power, transmission, Industry, transportation, renewable energy, Oil & Gas and defence. [1] It is the flagship engineering and manufacturing company of India owned and controlled by the Govt. of India. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 40 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BHEL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BHEL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 460: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -103290,6 +103291,58 @@
         437.6482204578901,
         425.62216037946075,
         431.9891955526704,
+        420.8228832729088,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        451.0,
+        456.8999938964844,
+        445.3500061035156,
+        449.0,
+        410653,
+        438.40319196528594,
+        426.39580138824726,
+        432.656285923154,
+        420.8228832729088,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        452.5,
+        457.0,
+        447.8999938964844,
+        454.0,
+        254995,
+        439.1324785548826,
+        427.23910305523697,
+        433.49329431832444,
+        420.8228832729088,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        455.54998779296875,
+        456.0,
+        424.79998779296875,
+        424.79998779296875,
+        310764,
+        439.7939499841029,
+        427.1434514763245,
+        433.15238033693794,
+        420.8228832729088,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        433.54998779296875,
+        444.75,
+        433.0,
+        440.54998779296875,
+        435595,
+        439.9883048866871,
+        427.37312004588046,
+        433.4424825901156,
         420.8228832729088,
         "UP"
       ]

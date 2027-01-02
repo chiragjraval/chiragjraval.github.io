@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2600",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "PNB",
     "companyName": "Punjab Natl.Bank",
     "screenerCompanyLink": "https://www.screener.in/company/PNB/consolidated/",
-    "marketCap": 163947.0,
-    "peRatio": 7.17,
-    "description": "Punjab National Bank is India's first Swadeshi Bank. PNB is a Banking and Financial service bank owned by the Government of India with its headquarters is in New Delhi, India. It is the Second largest PSU after SBI. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for PNB.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PNB.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2600: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79057,6 +79058,58 @@
         140.6037309937214,
         136.62046926204357,
         138.69893156883407,
+        139.78602995964184,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        140.25,
+        144.39999389648438,
+        139.75,
+        144.39999389648438,
+        15779570,
+        140.7526040487317,
+        136.7431959576497,
+        138.92250264050665,
+        139.78602995964184,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        143.0,
+        143.6699981689453,
+        139.9600067138672,
+        142.14999389648438,
+        17102557,
+        140.86701166128913,
+        136.86934539907,
+        139.0490709250548,
+        139.78602995964184,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        141.89999389648438,
+        144.3000030517578,
+        141.05999755859375,
+        144.3000030517578,
+        33216296,
+        141.00163877464084,
+        137.03368469944348,
+        139.25498983198432,
+        139.78602995964184,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        143.13999938964844,
+        143.75,
+        141.02999877929688,
+        143.5500030517578,
+        12621092,
+        141.10941764622353,
+        137.19040289865342,
+        139.42342172295582,
         139.78602995964184,
         "UP"
       ]

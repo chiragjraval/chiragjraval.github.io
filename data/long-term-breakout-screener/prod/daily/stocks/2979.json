@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2979",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "SHILCTECH",
     "companyName": "Shilchar Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/SHILCTECH/",
-    "marketCap": 3588.0,
-    "peRatio": 28.8,
-    "description": "Shilchar Technologies is engaged in the business of manufacturing Electronics & Telecom and Power & Distribution transformers. The company has recently ventured into the manufacturing of Ferrite transformers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SHILCTECH.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for SHILCTECH.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2979: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79161,6 +79163,58 @@
         3383.5884110590164,
         3425.821273637689,
         3418.78783341284,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        3124.85009765625,
+        3175.050048828125,
+        3124.85009765625,
+        3150.050048828125,
+        828,
+        3483.3713671245077,
+        3373.441810533418,
+        3415.0067158020197,
+        3418.78783341284,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        3146.449951171875,
+        3161.050048828125,
+        3135.050048828125,
+        3147.449951171875,
+        507,
+        3470.7313154266103,
+        3364.0931139959557,
+        3404.5142936596612,
+        3399.00887138276,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        3177.89990234375,
+        3177.89990234375,
+        3075.10009765625,
+        3092.10009765625,
+        1119,
+        3459.247730599832,
+        3352.7600545316536,
+        3392.2627565614885,
+        3383.2028817054215,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3110.550048828125,
+        3110.550048828125,
+        3070.39990234375,
+        3098.85009765625,
+        680,
+        3445.573311706824,
+        3341.6871073870298,
+        3380.7563777808914,
+        3333.552613066129,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2663",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "RAMKY",
     "companyName": "Ramky Infra",
     "screenerCompanyLink": "https://www.screener.in/company/RAMKY/consolidated/",
-    "marketCap": 2313.0,
-    "peRatio": 11.4,
+    "marketCap": 2048.0,
+    "peRatio": 10.1,
     "description": "Ramky Infrastructure Limited is a flagship company of the Ramky Group. The Co is engaged in the business of construction, infrastructure development and management. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -52003,6 +52004,58 @@
         348.10202295277776,
         354.37130523613456,
         370.47422502965094,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        354.0,
+        378.0,
+        334.20001220703125,
+        344.1499938964844,
+        14318985,
+        362.7099157166117,
+        347.5568460607877,
+        353.97046949732476,
+        370.47422502965094,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        334.0,
+        337.0,
+        308.6000061035156,
+        313.45001220703125,
+        488018,
+        361.70168372772497,
+        346.02912684677705,
+        352.38143195652896,
+        370.47422502965094,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        313.0,
+        316.79998779296875,
+        300.0,
+        303.0,
+        219377,
+        359.9408329067541,
+        344.2240630488642,
+        350.44490521313566,
+        364.26895440086355,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        303.0,
+        304.5,
+        293.6499938964844,
+        299.8500061035156,
+        82621,
+        357.7666825966853,
+        342.2407662193591,
+        348.4607915225623,
+        352.61206323323813,
         "DOWN"
       ]
     ]

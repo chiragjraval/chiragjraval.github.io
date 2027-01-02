@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3220",
     "type": "stock",
@@ -14,11 +14,12 @@
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 2 malformed or conflicting daily row(s).",
       "Failed to fetch Screener market cap for company 3220: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22179,6 +22180,22 @@
         2146.496246231531,
         2009.8451069735747,
         2110.625090043931,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1736.75,
+        1728.1500244140625,
+        1751.800048828125,
+        1696.9000244140625,
+        1736.75,
+        2055.3672772103387,
+        4812,
+        13394.440567353486,
+        11.400500143321704,
+        2131.0179639804173,
+        1997.5727507947704,
+        2067.3160656513096,
         "DOWN"
       ]
     ]

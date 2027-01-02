@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:549",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "BRIGADE",
     "companyName": "Brigade Enterpr.",
     "screenerCompanyLink": "https://www.screener.in/company/BRIGADE/consolidated/",
-    "marketCap": 17446.0,
-    "peRatio": 24.5,
+    "marketCap": 17793.0,
+    "peRatio": 25.0,
     "description": "Brigade Enterprises Ltd was established in 1986. It is a real estate developer in South India, based in Bengaluru, and expanding its area of operations in other parts of India. It has completed over 250 buildings aggregating to over 70 mn. sqft of developed space in residential, offices, retail, and hospitality sectors across Bengaluru and Mysuru, Chennai, Ahmedabad, Hyderabad, Kochi [1] [2] [3]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -18,7 +18,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for BRIGADE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -15892,6 +15892,22 @@
         571.2433094483615,
         518.7398947151285,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        546.9000244140625,
+        544.4000244140625,
+        554.8499755859375,
+        525.2000122070312,
+        546.9000244140625,
+        591.2013027043639,
+        825772,
+        2763206.8376002894,
+        55.129533678756474,
+        619.0896818955424,
+        569.4376899487015,
+        518.7398947151285,
+        "UP"
       ]
     ]
   },
@@ -17289,6 +17305,12 @@
       "peakPrice": 735.0,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 644.5,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -18551,10 +18573,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 543.4500122070312,
-      "holdWeeks": 17,
-      "returnPct": -14.953049732858958,
+      "exitDate": "2027-01-01",
+      "exitPrice": 546.9000244140625,
+      "holdWeeks": 18,
+      "returnPct": -14.413141719239043,
       "momentumScore": 65.48625792811839,
       "fundamentalsScore": 62.765957446808514,
       "fundamentalsQuarter": "2026-06-30",

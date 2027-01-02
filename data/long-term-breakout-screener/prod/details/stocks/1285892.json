@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285892",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "PNGSREVA",
     "companyName": "PNGS Reva Diamo.",
     "screenerCompanyLink": "https://www.screener.in/company/PNGSREVA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1746.0,
+    "peRatio": 18.4,
+    "description": "Incorporated in 2004, PNGS Reva Diamond Jewellery is engaged in the jewellery business offering different types of jewellery made using diamonds and precious and semi-precious stones. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285892: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -722,6 +722,22 @@
         null,
         444.7046734725764,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        535.5999755859375,
+        519.7000122070312,
+        621.5,
+        511.75,
+        535.5999755859375,
+        null,
+        6268215,
+        null,
+        8.823529411764707,
+        null,
+        null,
+        444.7046734725764,
+        "UP"
       ]
     ]
   },
@@ -941,10 +957,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 519.7000122070312,
-      "holdWeeks": 19,
-      "returnPct": 2.303152009258125,
+      "exitDate": "2027-01-01",
+      "exitPrice": 535.5999755859375,
+      "holdWeeks": 20,
+      "returnPct": 5.433066060223912,
       "momentumScore": null,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30",
@@ -980,10 +996,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 519.7000122070312,
-      "holdWeeks": 10,
-      "returnPct": -25.223019826326443,
+      "exitDate": "2027-01-01",
+      "exitPrice": 535.5999755859375,
+      "holdWeeks": 11,
+      "returnPct": -22.9352553113759,
       "momentumScore": 100.0,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-09-30",

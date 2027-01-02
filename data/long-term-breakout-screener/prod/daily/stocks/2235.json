@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2235",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "NESCO",
     "companyName": "NESCO",
     "screenerCompanyLink": "https://www.screener.in/company/NESCO/consolidated/",
-    "marketCap": 7408.0,
-    "peRatio": 18.4,
-    "description": "NESCO is engaged in the businesses of Licencing premises in IT park buildings and providing related services, licencing premises for exhibitions and providing services to the organisers, manufacturing of machines and capital equipment, and providing hospitality and catering services.(Source : 202003 Annual Report Page No:74)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 5:1 on 2017-09-15 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for NESCO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NESCO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2235: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87185,6 +87186,58 @@
         1062.1608930506568,
         1073.3516313796442,
         1147.5429127537384,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1051.75,
+        1059.199951171875,
+        1051.75,
+        1057.949951171875,
+        924,
+        1088.472250201056,
+        1061.7526227349447,
+        1072.7476439205159,
+        1137.3310714295365,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1055.1500244140625,
+        1058.699951171875,
+        1036.9000244140625,
+        1044.4000244140625,
+        744,
+        1087.304709062657,
+        1060.7780110360866,
+        1071.6359725673217,
+        1128.0104520795514,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1049.5999755859375,
+        1053.550048828125,
+        1038.0999755859375,
+        1039.699951171875,
+        1091,
+        1085.980996896597,
+        1059.8886763125513,
+        1070.383579571422,
+        1122.649452037612,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1043.0,
+        1043.0,
+        1027.25,
+        1038.25,
+        1500,
+        1084.2954676065344,
+        1058.608728221863,
+        1069.123439196072,
+        1108.9919958475227,
         "DOWN"
       ]
     ]

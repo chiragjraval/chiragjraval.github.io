@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3423",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TIMETECHNO",
     "companyName": "Time Technoplast",
     "screenerCompanyLink": "https://www.screener.in/company/TIMETECHNO/consolidated/",
-    "marketCap": 10487.0,
+    "marketCap": 10520.0,
     "peRatio": 20.2,
     "description": "Time Technoplast is a multinational conglomerate involved in the manufacturing of technology and innovation driven polymer & composite products.(Source : 202003-01 Annual Report Page No:74)",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for TIMETECHNO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -62676,6 +62677,58 @@
         196.8244264119083,
         189.78413588025074,
         193.02237772089816,
+        191.314619452088,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        205.00999450683594,
+        209.1999969482422,
+        201.77999877929688,
+        206.02999877929688,
+        4373390,
+        197.3097429035292,
+        190.25456187629177,
+        193.53248050750204,
+        191.314619452088,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        206.0,
+        214.19000244140625,
+        205.8000030517578,
+        208.19000244140625,
+        6479805,
+        197.9717138657989,
+        190.86418702042772,
+        194.10728528922377,
+        191.314619452088,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        209.0,
+        211.25,
+        198.60000610351562,
+        199.5,
+        2712619,
+        198.49243096910092,
+        191.16755247466648,
+        194.3187642974895,
+        191.314619452088,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        199.9499969482422,
+        205.0,
+        196.9499969482422,
+        202.47000122070312,
+        2058383,
+        198.7476297546264,
+        191.394315003042,
+        194.63842064741945,
         191.314619452088,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286047",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "SBIFUNDS",
     "companyName": "SBI Funds Management",
     "screenerCompanyLink": "https://www.screener.in/company/SBIFUNDS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 102869.0,
+    "peRatio": 34.0,
+    "description": "SBI Funds Management Ltd was incorporated in 1992 and received SEBI’s approval in 1993 to act as the asset management to SBI Mutual Fund. In 2004, the company became a joint venture when Société Générale Asset Management S.A. acquired a 37% stake in SBIMFL. The company serves both individuals as well as institutional investors offering diversified portfolio of mutual fund schemes across equity, debt, international and liquid schemes offering both actively managed and passive investment strategies. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286047: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1434,6 +1434,58 @@
         511.9172995267682,
         518.6359869658576,
         549.4171106330336,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        501.04998779296875,
+        502.20001220703125,
+        494.0,
+        496.95001220703125,
+        632852,
+        524.3051917225536,
+        511.2146603296401,
+        517.7855565831585,
+        538.5329175751014,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        497.5,
+        500.45001220703125,
+        495.0,
+        498.1000061035156,
+        435608,
+        523.3696944866507,
+        510.5787912971052,
+        517.0135742114078,
+        535.7496300900522,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        498.70001220703125,
+        504.8500061035156,
+        492.1000061035156,
+        493.70001220703125,
+        736549,
+        522.643432197116,
+        509.85413305421935,
+        516.0993168779029,
+        535.7496300900522,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        490.0,
+        499.75,
+        490.0,
+        498.70001220703125,
+        369353,
+        521.7456505423271,
+        509.07553960111267,
+        515.4169912045354,
+        532.0424454290946,
         "DOWN"
       ]
     ]

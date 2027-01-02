@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285186",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "MOBIKWIK",
     "companyName": "One Mobikwik",
     "screenerCompanyLink": "https://www.screener.in/company/MOBIKWIK/consolidated/",
-    "marketCap": 1618.0,
-    "peRatio": 51.3,
-    "description": "Incorporated in 2009, One Mobikwik Systems Ltd is a digital banking platform which offers a wide range of financial products for both consumers and merchants [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1285186: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1730,6 +1732,22 @@
         210.58353275620144,
         169.6709433198526,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        196.16000366210938,
+        209.3000030517578,
+        210.6300048828125,
+        188.3000030517578,
+        196.16000366210938,
+        218.60254469328132,
+        2048807,
+        16187473.552951647,
+        67.5,
+        232.1694041133253,
+        209.70966884622328,
+        169.6709433198526,
+        "UP"
       ]
     ]
   },
@@ -2067,10 +2085,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 208.57000732421875,
-      "holdWeeks": 10,
-      "returnPct": -14.495956386372344,
+      "exitDate": "2027-01-01",
+      "exitPrice": 196.16000366210938,
+      "holdWeeks": 11,
+      "returnPct": -19.583483150087734,
       "momentumScore": 100.0,
       "fundamentalsScore": 61.11111111111111,
       "fundamentalsQuarter": "2026-09-30",

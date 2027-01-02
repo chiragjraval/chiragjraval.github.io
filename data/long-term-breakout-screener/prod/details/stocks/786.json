@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:786",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "DEEPAKNTR",
     "companyName": "Deepak Nitrite",
     "screenerCompanyLink": "https://www.screener.in/company/DEEPAKNTR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 22142.0,
+    "peRatio": 20.7,
+    "description": "Incorporated in 1970, Deepak Nitrite Ltd manufactures Basic Intermediates, Fine & Speciality Chemicals, Performance Products, and Phenolics [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 4 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for DEEPAKNTR.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 786: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for DEEPAKNTR.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22242,6 +22242,22 @@
         32.810003370559926,
         1706.2663161935163,
         1600.4696584089559,
+        1851.0584071469048,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1596.0999755859375,
+        1595.0,
+        1600.0,
+        1539.699951171875,
+        1596.0999755859375,
+        1644.8516040773038,
+        33506,
+        137651.06035153565,
+        43.60828711935947,
+        1702.0990096761236,
+        1598.0865326349528,
         1851.0584071469048,
         "DOWN"
       ]

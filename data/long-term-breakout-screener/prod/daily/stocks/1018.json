@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1018",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "63MOONS",
     "companyName": "63 Moons Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/63MOONS/consolidated/",
-    "marketCap": 3816.0,
+    "marketCap": 3869.0,
     "peRatio": null,
     "description": "63 Moons Techs is engaged in Computer Programming, Consultancy and related services.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for 63MOONS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -103367,6 +103368,58 @@
         878.398366107881,
         893.7613457205039,
         961.7297300923613,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        847.7000122070312,
+        847.7000122070312,
+        825.0,
+        826.5,
+        9669,
+        915.5983393948563,
+        876.304312535023,
+        891.1236458883272,
+        939.7792668487501,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        830.4000244140625,
+        863.4000244140625,
+        830.4000244140625,
+        836.3499755859375,
+        11458,
+        913.5513466505115,
+        874.5041443734167,
+        888.9756588176454,
+        939.7792668487501,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        837.0,
+        853.4000244140625,
+        812.4500122070312,
+        823.9500122070312,
+        8185,
+        911.1924712686899,
+        872.0706489943427,
+        886.4256334603664,
+        938.9507297680931,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        823.9500122070312,
+        836.4000244140625,
+        811.5499877929688,
+        822.4500122070312,
+        10789,
+        908.2594341371359,
+        869.6972897315437,
+        883.9167855680787,
+        926.8531574016354,
         "DOWN"
       ]
     ]

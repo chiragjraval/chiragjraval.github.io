@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274197",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HDFCLIFE",
     "companyName": "HDFC Life Insur.",
     "screenerCompanyLink": "https://www.screener.in/company/HDFCLIFE/consolidated/",
-    "marketCap": 128287.0,
-    "peRatio": 62.6,
-    "description": "HDFC Life Insurance Company is engaged in carrying on the business of life insurance. The Company offers a range of individual and group insurance solutions. The portfolio comprises of various insurance and investment products such as Protection, Pension, Savings,(Source : 202003 Annual Report Page No: 175)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274197: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -29253,6 +29254,58 @@
         582.9091434966148,
         569.1015515736299,
         575.9735864904625,
+        563.671080249796,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        583.1500244140625,
+        589.9000244140625,
+        578.7000122070312,
+        589.9000244140625,
+        1418720,
+        583.1832956894559,
+        569.4779617945476,
+        576.5197213109959,
+        563.671080249796,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        590.0,
+        592.75,
+        581.3499755859375,
+        587.2999877929688,
+        1159558,
+        583.5584605643793,
+        569.9435309628374,
+        576.9424768593086,
+        563.671080249796,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        586.9000244140625,
+        596.0,
+        578.0499877929688,
+        578.0499877929688,
+        1778991,
+        584.0463640716586,
+        570.2614312306856,
+        576.9859086606286,
+        563.671080249796,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        581.1500244140625,
+        582.5499877929688,
+        569.2000122070312,
+        581.8499755859375,
+        1804738,
+        583.9876826489649,
+        570.2198069552483,
+        577.1766563831898,
         563.671080249796,
         "UP"
       ]

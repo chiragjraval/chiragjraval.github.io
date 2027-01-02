@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:524",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "BODALCHEM",
     "companyName": "Bodal Chemicals",
     "screenerCompanyLink": "https://www.screener.in/company/BODALCHEM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1736.0,
+    "peRatio": 12.0,
+    "description": "Bodal Chemicals Limited is one of India’s leading integrated Dyestuff companies and is the largest domestic manufacturer of Dye Intermediates. It offers a wide range of Dyestuffs, Dye Intermediates, Basic Chemicals, and its variants to diverse customers across India and the world. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BODALCHEM.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 524: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BODALCHEM.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22564,6 +22563,22 @@
         88.20380374731933,
         116.88056164653318,
         102.65482700859093,
+        181.82420424623513,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        133.60000610351562,
+        128.0,
+        141.14999389648438,
+        126.0,
+        133.60000610351562,
+        110.54489340737337,
+        109104,
+        306332.4118455814,
+        91.45977663785723,
+        117.83230408770774,
+        103.57032398864618,
         181.82420424623513,
         "DOWN"
       ]

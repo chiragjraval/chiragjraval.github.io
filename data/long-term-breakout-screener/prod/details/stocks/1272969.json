@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1272969",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ADANIENSOL",
     "companyName": "Adani Energy Sol",
     "screenerCompanyLink": "https://www.screener.in/company/ADANIENSOL/consolidated/",
-    "marketCap": 154459.0,
-    "peRatio": 41.7,
+    "marketCap": 151157.0,
+    "peRatio": 40.8,
     "description": "AESL, part of the Adani portfolio, is a multidimensional organization with presence in various facets of the energy domain, namely power transmission, distribution, smart metering, and cooling solutions. AESL is India's largest private transmission company. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9570,6 +9571,22 @@
         1257.0855952667832,
         1611.959555701088,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1231.300048828125,
+        1261.9000244140625,
+        1267.5,
+        1202.0,
+        1231.300048828125,
+        1308.4820668761406,
+        10630195,
+        11447807.545271711,
+        13.070175438596491,
+        1364.1158349746063,
+        1254.9253758445566,
+        1562.703578158323,
+        "DOWN"
       ]
     ]
   },
@@ -10757,6 +10774,12 @@
     {
       "peakDate": "2026-07-24",
       "peakPrice": 1789.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1524.5,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

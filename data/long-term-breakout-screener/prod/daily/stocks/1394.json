@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1394",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "IFCI",
     "companyName": "IFCI",
     "screenerCompanyLink": "https://www.screener.in/company/IFCI/consolidated/",
-    "marketCap": 13299.0,
-    "peRatio": 72.8,
-    "description": "IFCI, previously known as Industrial Finance Corporation of India, is an Indian Government owned non banking finance company established to cater to the long-term finance needs of the industrial sector. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1394: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79030,6 +79032,58 @@
         57.95068318052016,
         58.7980939834521,
         55.48391270276127,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        50.2400016784668,
+        50.41999816894531,
+        48.970001220703125,
+        49.06999969482422,
+        6084263,
+        59.78256692447978,
+        57.59849957425282,
+        58.41660008978042,
+        54.88102028044657,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        49.25,
+        49.5,
+        48.209999084472656,
+        48.369998931884766,
+        6487852,
+        59.37932900587273,
+        57.23032308445752,
+        58.02261573064726,
+        53.90941834395464,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        48.5,
+        49.310001373291016,
+        46.099998474121094,
+        46.290000915527344,
+        9820293,
+        58.98445341243816,
+        56.793839766405114,
+        57.56251318887785,
+        53.216977715003516,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        46.290000915527344,
+        47.29999923706055,
+        45.849998474121094,
+        47.09000015258789,
+        6887715,
+        58.526239523207664,
+        56.364669519648885,
+        57.151826403140994,
+        51.97077909664037,
         "DOWN"
       ]
     ]

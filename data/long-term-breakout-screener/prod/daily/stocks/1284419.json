@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284419",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NETWEB",
     "companyName": "Netweb Technol.",
     "screenerCompanyLink": "https://www.screener.in/company/NETWEB/",
-    "marketCap": 24866.0,
-    "peRatio": 68.0,
+    "marketCap": 23944.0,
+    "peRatio": 65.4,
     "description": "Incorporated in 1999, Netweb Technologies India (NTI) is one of India‘s leading high-end computing solutions (HCS) providers, with fully integrated design and manufacturing capabilities. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10977,6 +10978,58 @@
         4372.498640339383,
         4088.075459201617,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        4256.10009765625,
+        4279.0,
+        4171.0,
+        4184.2001953125,
+        239199,
+        4454.310384934353,
+        4307.7467692647215,
+        4365.114387593231,
+        4088.075459201617,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        4190.10009765625,
+        4225.0,
+        4072.5,
+        4129.60009765625,
+        355744,
+        4445.317820819281,
+        4298.521405764144,
+        4355.878533085898,
+        4088.075459201617,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        4149.0,
+        4191.39990234375,
+        3925.199951171875,
+        3940.39990234375,
+        546868,
+        4435.360255388869,
+        4283.88134872131,
+        4339.585253448951,
+        4504.615287198571,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3944.0,
+        4032.0,
+        3925.0,
+        3983.89990234375,
+        337252,
+        4419.542206157933,
+        4269.807570340083,
+        4325.636808307571,
+        4412.2838243966835,
+        "DOWN"
       ]
     ]
   },

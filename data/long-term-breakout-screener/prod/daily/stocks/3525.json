@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3525",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ULTRACEMCO",
     "companyName": "UltraTech Cem.",
     "screenerCompanyLink": "https://www.screener.in/company/ULTRACEMCO/consolidated/",
-    "marketCap": 347525.0,
-    "peRatio": 39.1,
-    "description": "UltraTech Cement is engaged in the manufacturing and sale of Cement and Cement related product primarily across globe. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ULTRACEMCO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ULTRACEMCO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3525: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87482,6 +87483,58 @@
         11806.040931688785,
         11934.636622154034,
         12606.584669104563,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        11790.7998046875,
+        11819.150390625,
+        11710.0,
+        11810.0,
+        2201,
+        12052.327723786604,
+        11802.274620642167,
+        11929.748911481327,
+        12520.262633933477,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        11768.25,
+        11793.349609375,
+        11646.0,
+        11740.0,
+        2067,
+        12042.171719299877,
+        11796.146204146395,
+        11922.307777697746,
+        12448.993499446378,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        11681.2998046875,
+        11872.400390625,
+        11610.0,
+        11653.0498046875,
+        5576,
+        12035.514020136156,
+        11788.8463530034,
+        11911.748641501265,
+        12448.993499446378,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        11787.7998046875,
+        11787.7998046875,
+        11415.0498046875,
+        11558.75,
+        17015,
+        12025.799737177385,
+        11774.18766483415,
+        11897.905557520822,
+        12374.846052910942,
         "DOWN"
       ]
     ]

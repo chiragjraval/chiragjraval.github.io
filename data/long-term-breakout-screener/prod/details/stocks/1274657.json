@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274657",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NEOGEN",
     "companyName": "Neogen Chemicals",
     "screenerCompanyLink": "https://www.screener.in/company/NEOGEN/consolidated/",
-    "marketCap": 7790.0,
-    "peRatio": 193.0,
-    "description": "Neogen Chemicals Ltd, incorporated in 1991, manufactures bromine and lithium-based organic and organo-metallic compounds, used in the pharmaceutical, agricultural chemicals, and engineering industries. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274657: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -6418,6 +6419,22 @@
         2021.9957741424373,
         2130.4290640266,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2456.199951171875,
+        2596.60009765625,
+        2632.39990234375,
+        2425.199951171875,
+        2456.199951171875,
+        2150.5602612092853,
+        351804,
+        730460.662648888,
+        62.198391420911534,
+        2265.405217789512,
+        2037.8077026533958,
+        2130.4290640266,
+        "UP"
       ]
     ]
   },
@@ -7630,10 +7647,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2596.60009765625,
-      "holdWeeks": 13,
-      "returnPct": 3.8764711116207273,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2456.199951171875,
+      "holdWeeks": 14,
+      "returnPct": -1.7402088590515397,
       "momentumScore": 96.08938547486034,
       "fundamentalsScore": 78.33333333333333,
       "fundamentalsQuarter": "2026-06-30",
@@ -7669,10 +7686,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2596.60009765625,
-      "holdWeeks": 29,
-      "returnPct": 38.11702647107713,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2456.199951171875,
+      "holdWeeks": 30,
+      "returnPct": 30.64893357297207,
       "momentumScore": 96.19883040935673,
       "fundamentalsScore": 77.58620689655172,
       "fundamentalsQuarter": "2026-03-31",
@@ -7708,10 +7725,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2596.60009765625,
-      "holdWeeks": 32,
-      "returnPct": 47.24128708002551,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2456.199951171875,
+      "holdWeeks": 33,
+      "returnPct": 39.279838456017856,
       "momentumScore": 66.66666666666666,
       "fundamentalsScore": 77.58620689655172,
       "fundamentalsQuarter": "2026-03-31",

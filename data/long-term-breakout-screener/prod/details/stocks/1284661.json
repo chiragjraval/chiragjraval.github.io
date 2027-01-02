@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284661",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RPTECH",
     "companyName": "Rashi Peripheral",
     "screenerCompanyLink": "https://www.screener.in/company/RPTECH/consolidated/",
-    "marketCap": 4096.0,
-    "peRatio": 10.6,
-    "description": "Incorporated in 1989, Rashi Peripherals Ltd operates in ICT product distribution business and after-sale services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284661: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2433,6 +2434,22 @@
         677.8675188504482,
         608.105639730814,
         845.0049405954694,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        618.9000244140625,
+        624.0,
+        628.4500122070312,
+        572.0999755859375,
+        618.9000244140625,
+        641.7013013879343,
+        726968,
+        2299401.459966353,
+        14.919354838709678,
+        675.9295774134514,
+        606.6936529016032,
+        822.0469514187349,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285971",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "KISSHT",
     "companyName": "Onemi Technology",
     "screenerCompanyLink": "https://www.screener.in/company/KISSHT/consolidated/",
-    "marketCap": 6464.0,
-    "peRatio": 17.0,
+    "marketCap": 6642.0,
+    "peRatio": 17.5,
     "description": "Incorporated in 2016, OnEMI Technology Solutions Limited is a technology-enabled lender in India, primarily offering digital loans through its mobile application for various consumption and business needs. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2082,6 +2083,58 @@
         335.47942533828854,
         322.1373680900494,
         327.86103369955043,
+        304.7282803184419,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        313.0,
+        314.95001220703125,
+        307.45001220703125,
+        312.3500061035156,
+        308196,
+        334.67435031353335,
+        321.5613933495389,
+        327.2527581075491,
+        304.7282803184419,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        312.3500061035156,
+        317.79998779296875,
+        311.0,
+        316.70001220703125,
+        179351,
+        334.01261060684453,
+        321.14722106132166,
+        326.83892493497973,
+        304.7282803184419,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        317.6499938964844,
+        322.75,
+        310.1499938964844,
+        311.8999938964844,
+        500486,
+        333.57093960265456,
+        320.71595725093584,
+        326.2530845020975,
+        304.7282803184419,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        313.0,
+        316.29998779296875,
+        306.5,
+        314.6499938964844,
+        242481,
+        332.89364737482373,
+        320.1584687312913,
+        325.7980613410931,
         304.7282803184419,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3775",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "XPROINDIA",
     "companyName": "XPRO India",
     "screenerCompanyLink": "https://www.screener.in/company/XPROINDIA/consolidated/",
-    "marketCap": 3109.0,
-    "peRatio": 88.2,
-    "description": "XPRO India Ltd incorporated in 1997, is a diversified multi-divisional company in the polymer processing industry. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3775: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 3 date(s) (2003-03-14, 2003-03-21, 2003-03-28): calculated value must be positive (received -1.5102664947509794); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 3 date(s) (2003-03-14, 2003-03-21, 2003-03-28): calculated value must be positive (received -1.5102664947509794); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20053,6 +20054,22 @@
         1099.6845057396467,
         1374.8484955399608,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1252.949951171875,
+        1370.9000244140625,
+        1396.0,
+        1243.25,
+        1252.949951171875,
+        1166.3706715503677,
+        13969,
+        54428.6773722624,
+        22.971373784413096,
+        1233.985911792574,
+        1105.3145251224057,
+        1374.8484955399608,
+        "DOWN"
       ]
     ]
   },
@@ -23408,7 +23425,7 @@
       "boundaryDate": "2003-06-20",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.3366550785255644,
-      "observedAdjCloseRatio": 1.3366554611291372,
+      "observedAdjCloseRatio": 1.33665519748583,
       "symbol": "XPROINDIA.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 117,

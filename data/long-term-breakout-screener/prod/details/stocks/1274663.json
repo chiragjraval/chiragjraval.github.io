@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274663",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "542669",
     "companyName": "BMW Industries",
     "screenerCompanyLink": "https://www.screener.in/company/542669/consolidated/",
-    "marketCap": 1058.0,
-    "peRatio": 11.6,
-    "description": "BMW Industries Ltd is primarily engaged in manufacturing, processing and selling of steel products consisting of engineering and other products and services  related to the same. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274663: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -6402,6 +6403,22 @@
         46.958172836499784,
         44.70381512472664,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        45.2599983215332,
+        47.04999923706055,
+        47.79999923706055,
+        44.61000061035156,
+        45.2599983215332,
+        48.94678563795133,
+        230624,
+        986646.582488089,
+        24.327956989247312,
+        51.63519436130217,
+        46.86608765116064,
+        44.70381512472664,
+        "UP"
       ]
     ]
   },
@@ -8046,10 +8063,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 47.220001220703125,
-      "holdWeeks": 28,
-      "returnPct": -21.168614327493085,
+      "exitDate": "2027-01-01",
+      "exitPrice": 45.2599983215332,
+      "holdWeeks": 29,
+      "returnPct": -24.440739284490178,
       "momentumScore": 92.54385964912281,
       "fundamentalsScore": 61.0,
       "fundamentalsQuarter": "2026-03-31",
@@ -8085,10 +8102,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 47.220001220703125,
-      "holdWeeks": 26,
-      "returnPct": -24.628890549670768,
+      "exitDate": "2027-01-01",
+      "exitPrice": 45.2599983215332,
+      "holdWeeks": 27,
+      "returnPct": -27.75738672115179,
       "momentumScore": 94.0406976744186,
       "fundamentalsScore": 61.0,
       "fundamentalsQuarter": "2026-03-31",
@@ -8124,10 +8141,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 47.220001220703125,
-      "holdWeeks": 32,
-      "returnPct": -14.918916719453835,
+      "exitDate": "2027-01-01",
+      "exitPrice": 45.2599983215332,
+      "holdWeeks": 33,
+      "returnPct": -18.450453474714944,
       "momentumScore": 82.6923076923077,
       "fundamentalsScore": 61.0,
       "fundamentalsQuarter": "2026-03-31",

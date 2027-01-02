@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1209",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "GREENPLY",
     "companyName": "Greenply Industr",
     "screenerCompanyLink": "https://www.screener.in/company/GREENPLY/consolidated/",
-    "marketCap": 3123.0,
-    "peRatio": 22.6,
-    "description": "Greenply Industries Ltd is an interior-infrastructure company with products spanning plywood and blockboards, MDF and pre-laminated MDF, decorative veneers, flush and PVC/WPC doors, specialty plywood, HDF flooring and furniture fittings. The group sells predominantly in India through a pan-India trade network. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GREENPLY.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for GREENPLY.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1209: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21314,6 +21316,22 @@
         265.211036928912,
         246.12682275726252,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        247.89999389648438,
+        256.8999938964844,
+        278.1499938964844,
+        241.1999969482422,
+        247.89999389648438,
+        274.55125412500024,
+        180596,
+        82873.82725822639,
+        16.767200559970355,
+        287.7982786251348,
+        264.26942751790534,
+        246.12682275726252,
+        "UP"
       ]
     ]
   },
@@ -25486,10 +25504,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 252.85000610351562,
-      "holdWeeks": 25,
-      "returnPct": -16.97586069995132,
+      "exitDate": "2027-01-01",
+      "exitPrice": 247.89999389648438,
+      "holdWeeks": 26,
+      "returnPct": -18.601213648708036,
       "momentumScore": 64.84008410460046,
       "fundamentalsScore": 68.51851851851852,
       "fundamentalsQuarter": "2026-03-31",

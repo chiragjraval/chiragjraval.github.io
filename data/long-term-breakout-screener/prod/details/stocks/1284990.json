@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284990",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "NORTHARC",
     "companyName": "Northern Arc",
     "screenerCompanyLink": "https://www.screener.in/company/NORTHARC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3674.0,
+    "peRatio": 7.7,
+    "description": "Founded in 2009, Northern Arc Capital Limited offers retail loans to underserved households and businesses in India. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284990: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1921,6 +1921,22 @@
         281.6020846763797,
         259.0316176838313,
         300.04338433033007,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        226.89999389648438,
+        236.85000610351562,
+        238.0,
+        220.60000610351562,
+        226.89999389648438,
+        267.3188108677542,
+        2151060,
+        4198052.638803984,
+        2.717391304347826,
+        279.8921990027962,
+        257.52449566107384,
+        294.1240480335275,
         "DOWN"
       ]
     ]

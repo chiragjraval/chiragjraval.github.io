@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:423",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BEML",
     "companyName": "BEML Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/BEML/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 21060.0,
+    "peRatio": 129.0,
+    "description": "BEML Ltd manufactures a wide range of heavy earthmoving equipment catering to the mining and construction industry, vehicles for defense forces and coaches for the metro and Indian Railways. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for BEML.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 423: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BEML.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79031,58 @@
         2258.8965224527824,
         2170.9327914016785,
         2212.108147105246,
+        2211.5762110286946,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2399.0,
+        2439.39990234375,
+        2332.0,
+        2411.699951171875,
+        410292,
+        2265.9750863700756,
+        2177.2491525231812,
+        2219.935276676487,
+        2211.5762110286946,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2409.10009765625,
+        2439.0,
+        2382.10009765625,
+        2422.199951171875,
+        319895,
+        2272.7603771006607,
+        2185.2825229205564,
+        2227.867224695914,
+        2211.5762110286946,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2428.0,
+        2453.699951171875,
+        2381.10009765625,
+        2395.60009765625,
+        472613,
+        2279.856046672081,
+        2192.961643498427,
+        2234.444984419849,
+        2211.5762110286946,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2386.0,
+        2399.0,
+        2304.39990234375,
+        2382.0,
+        358064,
+        2284.5283585672937,
+        2197.3317712962826,
+        2240.231455619071,
         2211.5762110286946,
         "UP"
       ]

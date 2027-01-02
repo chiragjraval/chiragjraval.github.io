@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1376",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "HUBTOWN",
     "companyName": "Hubtown",
     "screenerCompanyLink": "https://www.screener.in/company/HUBTOWN/consolidated/",
-    "marketCap": 2185.0,
-    "peRatio": 24.1,
+    "marketCap": 2086.0,
+    "peRatio": 23.0,
     "description": "Incorporated in 1985, Hubtown Ltd is in the business of real estate development",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for HUBTOWN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16644,6 +16645,22 @@
         192.64423998270672,
         305.4699276550373,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        121.33000183105469,
+        143.52999877929688,
+        149.39999389648438,
+        121.33000183105469,
+        121.33000183105469,
+        201.68861421466747,
+        58045588,
+        13720782.266919285,
+        9.535573122529645,
+        218.44515469497725,
+        189.8476031924459,
+        249.34956172502172,
+        "DOWN"
       ]
     ]
   },
@@ -19757,11 +19774,11 @@
       "weeksToBreak": 30,
       "isLongTerm": false,
       "isAth": false,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 159.47000122070312,
-      "holdWeeks": 1,
-      "returnPct": -33.96687320053701,
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
+      "exitPrice": 143.52999877929688,
+      "holdWeeks": 2,
+      "returnPct": -40.56728829014622,
       "momentumScore": 76.01585728444005,
       "fundamentalsScore": 51.49642160052049,
       "fundamentalsQuarter": "2026-09-30",
@@ -19796,11 +19813,11 @@
       "weeksToBreak": 21,
       "isLongTerm": false,
       "isAth": false,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 159.47000122070312,
-      "holdWeeks": 2,
-      "returnPct": -31.557939390256173,
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
+      "exitPrice": 143.52999877929688,
+      "holdWeeks": 3,
+      "returnPct": -38.39914215480821,
       "momentumScore": 68.45238095238095,
       "fundamentalsScore": 51.49642160052049,
       "fundamentalsQuarter": "2026-09-30",

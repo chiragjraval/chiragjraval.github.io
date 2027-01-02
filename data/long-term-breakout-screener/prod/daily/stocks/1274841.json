@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274841",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "MTARTECH",
     "companyName": "MTAR Technologie",
     "screenerCompanyLink": "https://www.screener.in/company/MTARTECH/",
-    "marketCap": 22309.0,
-    "peRatio": 116.0,
-    "description": "MTAR develop and manufactures components and equipment for the defense, aerospace, nuclear and clean energy sectors. The co. was incorporated in 1970 by the promoters, Mr PR Reddy, Mr KSN Reddy and Mr PJ Reddy, to cater to the technical and engineering needs of the Indian govt in the post embargo regime. MTAR has manufacturing footprints in Hyderabad with seven units spread across a 4 km radius and a dedicated export facility as well. [1] In addition, the company also supplies specialised products such as Ball Screws, Water Lubricated Bearings, Roller Screws, Electro-Mechanical Actuation Systems, ASP assemblies etc. that find applications across diverse sectors. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s)."
+      "BSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274841: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18607,6 +18608,58 @@
         6906.977795766315,
         6649.146717910329,
         6791.873470327335,
+        6618.6574389751695,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        7390.0,
+        7391.0,
+        7205.0,
+        7264.0,
+        99582,
+        6925.95905867744,
+        6670.944885835415,
+        6810.388236196852,
+        6618.6574389751695,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        7288.0,
+        7293.5,
+        6910.5,
+        7097.5,
+        99413,
+        6940.372428925384,
+        6680.339204037949,
+        6821.647521051877,
+        6618.6574389751695,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        7079.0,
+        7130.0,
+        6862.5,
+        7048.5,
+        391793,
+        6947.808804261645,
+        6687.482764663911,
+        6830.543696696902,
+        6618.6574389751695,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        6999.5,
+        7215.0,
+        6902.5,
+        7188.0,
+        91877,
+        6958.286890369031,
+        6695.914813108465,
+        6844.561590944082,
         6618.6574389751695,
         "UP"
       ]

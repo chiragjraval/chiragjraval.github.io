@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274653",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "POLYCAB",
     "companyName": "Polycab India",
     "screenerCompanyLink": "https://www.screener.in/company/POLYCAB/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 108436.0,
+    "peRatio": 34.4,
+    "description": "Polycab is India’s leading manufacturers of cables and wires and allied products such as uPVC conduits and lugs and glands. We have a range of cables and wires for practically every application. More recently Polycab has also launched a wide range of consumer electrical products like Fans, Switches, Switchgear, LED lights and Luminaries, Solar Inverters, and Pumps.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274653: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -24744,6 +24743,58 @@
         7575.645323918783,
         7660.185716987173,
         7623.38512329588,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        7085.0,
+        7105.5,
+        7018.0,
+        7100.0,
+        191195,
+        7740.890390881035,
+        7553.776879843536,
+        7638.2176496543425,
+        7538.346610966291,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        7121.0,
+        7168.0,
+        7057.5,
+        7112.5,
+        473862,
+        7718.424101042563,
+        7534.3150414183,
+        7617.6012712365255,
+        7538.346610966291,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        7102.5,
+        7140.0,
+        6749.5,
+        6749.5,
+        1172316,
+        7695.740802962463,
+        7503.537980970524,
+        7583.558084129211,
+        7477.778254882696,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        7144.0,
+        7487.0,
+        7140.5,
+        7300.0,
+        3194285,
+        7687.554889120798,
+        7489.301197403052,
+        7572.438159261399,
+        7477.778254882696,
         "DOWN"
       ]
     ]

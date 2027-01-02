@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:274",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ASHIKAG",
     "companyName": "Ashika Global Securities.",
     "screenerCompanyLink": "https://www.screener.in/company/ASHIKAG/consolidated/",
-    "marketCap": 2828.0,
-    "peRatio": 35.4,
-    "description": "Ashika Global Securities Ltd (AGSL; formerly Ashika Credit Capital Ltd) is the listed holding company of the Ashika financial services group and an RBI-registered, non-deposit- taking Middle Layer NBFC-ICC. Subsidiaries span broking/MTF, distribution, investment /merchant banking, AIFs and emerging wealth/insurance services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 274: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -48470,6 +48471,58 @@
         393.4623738917835,
         375.21930270046266,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        387.79998779296875,
+        389.8500061035156,
+        379.8999938964844,
+        385.1499938964844,
+        253,
+        400.40743429782543,
+        387.516769729767,
+        393.13639820569335,
+        375.21930270046266,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        385.1499938964844,
+        390.0,
+        384.54998779296875,
+        384.75,
+        675,
+        399.99929961947936,
+        387.4004253400887,
+        392.80751984468577,
+        375.21930270046266,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        384.0,
+        385.6499938964844,
+        372.5,
+        372.95001220703125,
+        1938,
+        399.4365817479894,
+        386.81609493459507,
+        392.0287940549738,
+        417.169548186064,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        376.95001220703125,
+        384.0,
+        371.0,
+        371.70001220703125,
+        1097,
+        398.83122560100946,
+        386.19585591755214,
+        391.23158692368196,
+        415.68509611403965,
+        "DOWN"
       ]
     ]
   },

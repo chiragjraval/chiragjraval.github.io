@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274812",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "GLAND",
     "companyName": "Gland Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/GLAND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 55747.0,
+    "peRatio": 44.5,
+    "description": "Established in Hyderabad, India in 1978, Gland Pharma has grown over the years from a contract manufacturer of small volume liquid parenteral products, to become one of the largest and fastest growing injectable-focused companies, with a global footprint across 60 countries, including the United States, Europe, Canada, Australia, India and other markets. We operate primarily under a business to business (B2B) model and have an excellent track record in the development, manufacturing and marketing of complex injectables. This presence across the value chain has helped us witness exponential growth. We are promoted by Shanghai Fosun Pharma, a global pharmaceutical major.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274812: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -19595,6 +19594,58 @@
         3296.7295670679678,
         3205.5528852987864,
         3248.2319442111434,
+        3221.663521387232,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        3363.0,
+        3385.60009765625,
+        3322.199951171875,
+        3338.60009765625,
+        210085,
+        3300.2146859145673,
+        3210.1272800389074,
+        3251.7757933658536,
+        3221.663521387232,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3325.0,
+        3358.699951171875,
+        3302.60009765625,
+        3325.10009765625,
+        152757,
+        3302.5082257285794,
+        3213.7536650435095,
+        3254.6512562792022,
+        3221.663521387232,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3341.89990234375,
+        3433.39990234375,
+        3302.0,
+        3370.89990234375,
+        1630709,
+        3307.6412326546647,
+        3217.214305630039,
+        3259.2100267131063,
+        3221.663521387232,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3374.300048828125,
+        3399.800048828125,
+        3312.10009765625,
+        3377.0,
+        294632,
+        3311.2553038771534,
+        3220.935317082047,
+        3263.8292413518084,
         3221.663521387232,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:187",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "ANDHRAPAP",
     "companyName": "Andhra Paper",
     "screenerCompanyLink": "https://www.screener.in/company/ANDHRAPAP/",
-    "marketCap": 1226.0,
-    "peRatio": 23.5,
-    "description": "Andhra Paper is engaged in the Business of Manufacture and sale of paper, pulp and paper & paper board. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 8 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ANDHRAPAP.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ANDHRAPAP.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 187: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -30084,6 +30085,22 @@
         63.51143410007653,
         55.70902514122305,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        60.70000076293945,
+        63.95000076293945,
+        63.95000076293945,
+        58.97999954223633,
+        60.70000076293945,
+        65.62158275762302,
+        41664,
+        174975.39437124997,
+        49.1193734223218,
+        68.76924125947326,
+        63.333730784082796,
+        55.70902514122305,
+        "UP"
       ]
     ]
   },
@@ -34946,10 +34963,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 61.380001068115234,
-      "holdWeeks": 13,
-      "returnPct": -18.87391211050864,
+      "exitDate": "2027-01-01",
+      "exitPrice": 60.70000076293945,
+      "holdWeeks": 14,
+      "returnPct": -19.77267007014687,
       "momentumScore": 75.38478931772113,
       "fundamentalsScore": 60.97560975609756,
       "fundamentalsQuarter": "2026-06-30",

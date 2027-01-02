@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284558",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "MAXESTATES",
     "companyName": "Max Estates",
     "screenerCompanyLink": "https://www.screener.in/company/MAXESTATES/consolidated/",
-    "marketCap": 9487.0,
-    "peRatio": 1389.0,
-    "description": "This is the real estate development arm of Max Group. Company is a leading Real Estate player in Delhi - NCR. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s)."
+      "BSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284558: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2675,6 +2676,22 @@
         475.61527843321295,
         469.932323160927,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        563.0499877929688,
+        583.5,
+        584.2000122070312,
+        555.0,
+        563.0499877929688,
+        500.64075960582966,
+        117360,
+        592133.7396314935,
+        70.50359712230215,
+        521.8393671746342,
+        478.72840476916537,
+        469.932323160927,
+        "UP"
       ]
     ]
   },
@@ -3202,10 +3219,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 587.0999755859375,
-      "holdWeeks": 13,
-      "returnPct": -0.6599026081324011,
+      "exitDate": "2027-01-01",
+      "exitPrice": 563.0499877929688,
+      "holdWeeks": 14,
+      "returnPct": -4.729274485115276,
       "momentumScore": 87.5,
       "fundamentalsScore": 57.69230769230769,
       "fundamentalsQuarter": "2026-06-30",
@@ -3241,10 +3258,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 587.0999755859375,
-      "holdWeeks": 16,
-      "returnPct": 6.784283124977875,
+      "exitDate": "2027-01-01",
+      "exitPrice": 563.0499877929688,
+      "holdWeeks": 17,
+      "returnPct": 2.4099673143298306,
       "momentumScore": 79.75206611570248,
       "fundamentalsScore": 57.69230769230769,
       "fundamentalsQuarter": "2026-06-30",
@@ -3280,10 +3297,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 587.0999755859375,
-      "holdWeeks": 17,
-      "returnPct": 18.510291243284538,
+      "exitDate": "2027-01-01",
+      "exitPrice": 563.0499877929688,
+      "holdWeeks": 18,
+      "returnPct": 13.655630748881297,
       "momentumScore": 70.0,
       "fundamentalsScore": 57.69230769230769,
       "fundamentalsQuarter": "2026-06-30",

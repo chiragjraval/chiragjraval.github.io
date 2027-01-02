@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274807",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "EQUITASBNK",
     "companyName": "Equitas Sma. Fin",
     "screenerCompanyLink": "https://www.screener.in/company/EQUITASBNK/",
-    "marketCap": 5536.0,
-    "peRatio": 7.87,
-    "description": "Equitas Small Finance Bank Ltd before acquiring small bank license, operated as a wholly-owned subsidiary of Equitas Holding Ltd. The holding entity started its operations in 2007 in the microfinance segment & diversified into vehicle & housing finance in 2011. Also entered into SME & LAP in 2013. It merged with the other two subsidiaries named Equitas Microfinance Ltd & Equitas Housing Finance Ltd & formed a bank. After receiving a license in Sept 2016 the company commenced operations under Equitas small finance Bank. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274807: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5168,6 +5170,22 @@
         66.9553762074447,
         61.6415274271943,
         64.63954120288605,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        47.40999984741211,
+        49.599998474121094,
+        49.65999984741211,
+        46.439998626708984,
+        47.40999984741211,
+        63.407398837555675,
+        13196880,
+        31269301.734635476,
+        0.847457627118644,
+        66.27712615411008,
+        61.045389042861544,
+        63.742586136552525,
         "DOWN"
       ]
     ]

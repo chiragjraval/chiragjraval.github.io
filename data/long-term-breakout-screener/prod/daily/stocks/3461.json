@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3461",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TCI",
     "companyName": "Transport Corp.",
     "screenerCompanyLink": "https://www.screener.in/company/TCI/consolidated/",
-    "marketCap": 5525.0,
-    "peRatio": 12.0,
-    "description": "Transport Corporation of India is engaged in the Business of Freight Transport,Supply Chain Solutions and Transport through Seaways.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3461: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79057,6 +79058,58 @@
         787.0096829842917,
         799.4745808777005,
         802.8685543091196,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        750.0,
+        755.0999755859375,
+        732.0,
+        733.8499755859375,
+        15904,
+        811.2095172638849,
+        784.8524405143195,
+        796.9010669446902,
+        802.8685543091196,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        733.0,
+        741.5499877929688,
+        722.5,
+        728.9000244140625,
+        26236,
+        808.4777710101234,
+        782.40724676866,
+        794.2343593944695,
+        802.8685543091196,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        726.0,
+        733.5999755859375,
+        712.2000122070312,
+        716.7999877929688,
+        37135,
+        805.5413868758417,
+        779.6540218838903,
+        791.1977173708813,
+        795.1170358291824,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        716.7999877929688,
+        728.0,
+        708.8499755859375,
+        720.5999755859375,
+        19524,
+        802.5005481748283,
+        776.8773926173039,
+        788.4291784773542,
+        789.1653328566158,
         "DOWN"
       ]
     ]

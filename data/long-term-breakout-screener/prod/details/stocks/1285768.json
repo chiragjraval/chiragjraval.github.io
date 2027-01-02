@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285768",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "TMCV",
     "companyName": "Tata Motors",
     "screenerCompanyLink": "https://www.screener.in/company/TMCV/consolidated/",
-    "marketCap": 144055.0,
-    "peRatio": 20.1,
+    "marketCap": 147572.0,
+    "peRatio": 20.6,
     "description": "Founded in 1945, Tata Motors Ltd is one of India's largest automobile manufacturers and a part of the Tata Group. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -976,6 +977,22 @@
         438.86689611224455,
         405.4057505954007,
         482.7305517578253,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        388.5,
+        399.1000061035156,
+        399.29998779296875,
+        378.25,
+        388.5,
+        421.30603024706926,
+        18973095,
+        44791652.781211756,
+        0.0,
+        437.3152526487435,
+        404.3408191995026,
+        480.05232437432704,
         "DOWN"
       ]
     ]

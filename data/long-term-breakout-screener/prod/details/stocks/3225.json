@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3225",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SUBROS",
     "companyName": "Subros",
     "screenerCompanyLink": "https://www.screener.in/company/SUBROS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3991.0,
+    "peRatio": 22.7,
+    "description": "Subros Limited was incorporated in 1985 as a joint venture public limited company with Suri family of India (36.79% ownership), Denso Corporation, Japan (20% ownership) & Suzuki Motor Corporation, Japan (11.96% ownership). It is engaged in the business of manufacturing and supplying Auto Air Conditioning products for all major Automakers in Passenger and Commercial Vehicle Space. It has a technical collaboration with Denso Corporation [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SUBROS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3225: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SUBROS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20482,22 @@
         752.3665612815308,
         695.9181788683463,
         770.0957076486612,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        603.3499755859375,
+        636.5999755859375,
+        636.5999755859375,
+        598.2000122070312,
+        603.3499755859375,
+        713.9412674600176,
+        11555,
+        45878.52548081253,
+        3.913967757053719,
+        747.8266951758213,
+        692.0860939012359,
+        763.8917621372882,
         "DOWN"
       ]
     ]

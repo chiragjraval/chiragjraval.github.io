@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274790",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ANGELONE",
     "companyName": "Angel One",
     "screenerCompanyLink": "https://www.screener.in/company/ANGELONE/consolidated/",
-    "marketCap": 35296.0,
-    "peRatio": 30.6,
+    "marketCap": 36124.0,
+    "peRatio": 31.3,
     "description": "Angel One Ltd is a diversified financial services company and is primarily engaged in the business  of stock, commodity and currency broking, institutional broking, providing margin trading facility, depository services and distribution of mutual funds, lending as a NBFC and corporate agents of insurance companies. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for ANGELONE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -20050,6 +20051,58 @@
         363.6226162369048,
         350.1446982508089,
         356.46601127719384,
+        359.96967780078364,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        375.70001220703125,
+        384.3500061035156,
+        370.79998779296875,
+        380.0,
+        4532263,
+        364.43545505520325,
+        350.9547096054034,
+        357.3889127957352,
+        359.96967780078364,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        380.0,
+        388.8999938964844,
+        376.3500061035156,
+        388.0,
+        5483013,
+        365.3948487352535,
+        351.9506035857215,
+        358.5893475880593,
+        359.96967780078364,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        388.0,
+        390.1000061035156,
+        374.25,
+        374.25,
+        5896023,
+        366.3636784359697,
+        352.8250897196148,
+        359.20349081990014,
+        359.96967780078364,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        376.0,
+        390.29998779296875,
+        372.54998779296875,
+        388.79998779296875,
+        4993939,
+        367.30235723428336,
+        353.59861513425614,
+        360.36413776002047,
         359.96967780078364,
         "UP"
       ]

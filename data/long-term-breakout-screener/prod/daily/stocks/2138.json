@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2138",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "MPHASIS",
     "companyName": "Mphasis",
     "screenerCompanyLink": "https://www.screener.in/company/MPHASIS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 43522.0,
+    "peRatio": 21.5,
+    "description": "Mphasis a global Information Technology (IT) solutions provider specializing in providing cloud and cognitive services, applies next-generation technology to help enterprises transform businesses globally.(Source : 202003 Annual Report Page No:36)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MPHASIS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2138: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for MPHASIS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80592,6 +80592,58 @@
         2387.7328405583694,
         2427.8240917706858,
         2574.70620916845,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        2270.0,
+        2286.0,
+        2246.35009765625,
+        2277.75,
+        7645,
+        2460.895106721554,
+        2382.1884192680905,
+        2421.938833269875,
+        2516.710563837543,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        2260.300048828125,
+        2284.0,
+        2248.0,
+        2284.0,
+        2961,
+        2453.9580437128657,
+        2376.9261283164005,
+        2416.529467259292,
+        2502.281963508476,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        2283.699951171875,
+        2300.0,
+        2225.0,
+        2225.0,
+        5373,
+        2447.9204733711845,
+        2370.9682409314437,
+        2409.0185077589276,
+        2497.6537671576284,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2244.949951171875,
+        2284.0,
+        2226.85009765625,
+        2284.0,
+        23292,
+        2441.492219513491,
+        2365.316549038299,
+        2404.115821180146,
+        2484.7634392699906,
         "DOWN"
       ]
     ]

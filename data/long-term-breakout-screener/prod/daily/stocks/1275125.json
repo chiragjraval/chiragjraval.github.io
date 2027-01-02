@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275125",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "NRL",
     "companyName": "Nupur Recyclers",
     "screenerCompanyLink": "https://www.screener.in/company/NRL/consolidated/",
-    "marketCap": 1413.0,
-    "peRatio": 66.2,
-    "description": "Incorporated in 2019, Nupur Recyclers Ltd is in the business of import and processing /trading of ferrous and nonferrous metals [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
       "Yahoo split 1.1:1 on 2022-02-22 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for NRL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NRL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1275125: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -15982,6 +15983,58 @@
         186.29474386742973,
         177.32237007380004,
         182.1731096754802,
+        181.80860732481645,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        209.0,
+        210.99000549316406,
+        201.0,
+        207.1199951171875,
+        230175,
+        187.26318549981147,
+        178.25090458070986,
+        183.15141890848832,
+        181.80860732481645,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        205.0500030517578,
+        207.86000061035156,
+        202.13999938964844,
+        203.39999389648438,
+        78258,
+        188.0709037394405,
+        179.1877318281192,
+        183.94548067272348,
+        181.80860732481645,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        205.89999389648438,
+        206.3800048828125,
+        200.49000549316406,
+        204.1999969482422,
+        199544,
+        188.78890770584727,
+        180.02311510910138,
+        184.7397754286262,
+        181.80860732481645,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        206.0,
+        213.0,
+        198.4499969482422,
+        211.1300048828125,
+        418781,
+        189.73836230561795,
+        180.7457379263226,
+        185.7746863876139,
         181.80860732481645,
         "UP"
       ]

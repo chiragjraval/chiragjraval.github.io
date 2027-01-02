@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2523",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "POWERGRID",
     "companyName": "Power Grid Corpn",
     "screenerCompanyLink": "https://www.screener.in/company/POWERGRID/consolidated/",
-    "marketCap": 247954.0,
-    "peRatio": 15.3,
-    "description": "Power Grid Corporation of India Limited is a Maharatna CPSU and India’s largest electric power transmission company. GoI holds a 51.34% stake in the company as on March 31, 2021. PGCIL was incorporated in 1989 to set up extra-high voltage alternating current and high-voltage direct current (HVDC) transmission lines. The company moves large blocks of power from the central generating agencies and areas that have surplus power to load centres within and across regions. It is under the administrative control of the Ministry of Power, GoI. PGCIL also executes several strategically important projects, assigned to the company by GoI on nomination basis. Power Grid Corporation of India is principally engaged in planning, implementation, operation and maintenance of Inter-State Transmission System (ISTS), Telecom and consultancy services.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for POWERGRID.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for POWERGRID.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2523: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16098,6 +16100,22 @@
         268.59788942323775,
         282.6273043275287,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        272.8999938964844,
+        267.20001220703125,
+        275.25,
+        263.54998779296875,
+        272.8999938964844,
+        274.5657434242479,
+        32186822,
+        51346089.30866586,
+        29.08997955010225,
+        281.0776358032902,
+        268.39993249656055,
+        282.6273043275287,
+        "DOWN"
       ]
     ]
   },
@@ -19606,7 +19624,7 @@
       "boundaryDate": "2008-01-21",
       "splitRatio": 1.3333333333333333,
       "observedCloseRatio": 1.204977423441864,
-      "observedAdjCloseRatio": 1.2049777038705232,
+      "observedAdjCloseRatio": 1.2049777507048476,
       "symbol": "POWERGRID.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 73,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284342",
     "type": "stock",
@@ -8,14 +8,14 @@
     "companyCode": "543897",
     "companyName": "Sancode Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/543897/consolidated/",
-    "marketCap": 1271.0,
-    "peRatio": 2542.0,
-    "description": "Incorporated in 2016, Sancode Technologies Ltd provides technology development and technical/management consultancy services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Failed to fetch Screener market cap for company 1284342: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11846,6 +11846,58 @@
         1295.7206120671485,
         1309.066868599271,
         1601.4646310345306,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1707.0,
+        1707.0,
+        1707.0,
+        1707.0,
+        250,
+        1327.0543789216833,
+        1311.8492155154956,
+        1324.6720894385153,
+        1612.0181679310776,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1705.0,
+        1707.0,
+        1673.0,
+        1707.0,
+        4000,
+        1341.9542071992644,
+        1326.011991377633,
+        1339.6653408330833,
+        1612.0181679310776,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1707.0,
+        1707.0,
+        1707.0,
+        1707.0,
+        0,
+        1356.2697284855678,
+        1340.952697598118,
+        1354.0706215847272,
+        1620.8847160241728,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1707.0,
+        1707.0,
+        1707.0,
+        1707.0,
+        0,
+        1370.0238567802514,
+        1355.3074937707408,
+        1367.9109893657183,
+        1629.4962444217556,
         "UP"
       ]
     ]

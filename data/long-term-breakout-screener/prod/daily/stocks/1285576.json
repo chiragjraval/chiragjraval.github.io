@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285576",
     "type": "stock",
@@ -8,15 +8,14 @@
     "companyCode": "544467",
     "companyName": "N S D L",
     "screenerCompanyLink": "https://www.screener.in/company/544467/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 14993.0,
+    "peRatio": 37.5,
+    "description": "Incorporated in 2012, National Securities Depository Ltd provides electronic infrastructure for dematerialization of securities and facilitates electronic settlement of trades in Indian Securities Market [1]",
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285576: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4463,6 +4462,58 @@
         766.5811603832859,
         772.2025442065005,
         799.0346497154861,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        745.0,
+        745.0,
+        732.1500244140625,
+        736.4500122070312,
+        288380,
+        780.1409119785648,
+        765.2309197570419,
+        770.8004841280899,
+        784.2061969509688,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        735.0,
+        746.0,
+        725.3499755859375,
+        728.0,
+        360883,
+        778.8020526852878,
+        763.6669611620966,
+        769.1220337701255,
+        782.9380613867313,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        725.0,
+        734.0,
+        718.7000122070312,
+        719.5499877929688,
+        286477,
+        777.0451094427275,
+        761.903551399153,
+        767.1780319670997,
+        773.4767686757925,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        720.0,
+        743.0,
+        719.0499877929688,
+        740.7000122070312,
+        342764,
+        775.7100071116402,
+        760.2230194930281,
+        766.1396782510187,
+        773.4767686757925,
         "DOWN"
       ]
     ]

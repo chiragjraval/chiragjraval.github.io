@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286116",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TEMPSENS",
     "companyName": "Tempsens Instruments",
     "screenerCompanyLink": "https://www.screener.in/company/TEMPSENS/consolidated/",
-    "marketCap": 5094.0,
-    "peRatio": 72.5,
-    "description": "Incorporated in 1990, Tempsens Instruments (India) Limited is a thermal engineering and specialised cable manufacturer, engaged in the design and manufacture of customized temperature sensing solutions, electrical heating solutions, and specialised cables. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286116: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -316,6 +317,22 @@
         603.9000244140625,
         null,
         5613868,
+        null,
+        null,
+        null,
+        null,
+        688.2933032028199,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        578.5999755859375,
+        607.9000244140625,
+        618.0,
+        571.0,
+        578.5999755859375,
+        null,
+        2141165,
         null,
         null,
         null,

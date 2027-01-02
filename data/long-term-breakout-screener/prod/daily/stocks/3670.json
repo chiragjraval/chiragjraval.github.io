@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3670",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "VIPIND",
     "companyName": "V I P Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/VIPIND/consolidated/",
-    "marketCap": 3102.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "VIP Industries is engaged interalia, in the business of manufacturing and marketing of luggage, bags and accessories.",
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for VIPIND.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VIPIND.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3670: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79018,6 +79020,58 @@
         242.07930108342526,
         245.68252955816246,
         244.561667051069,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        218.6999969482422,
+        219.8699951171875,
+        216.77999877929688,
+        217.8300018310547,
+        153296,
+        249.84217829745745,
+        241.08717158130258,
+        244.59027356886412,
+        242.22599976612813,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        217.5,
+        218.9499969482422,
+        215.0,
+        215.69000244140625,
+        121483,
+        248.6307202053314,
+        240.06414524478092,
+        243.45692960308145,
+        239.6709000946911,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        215.89999389648438,
+        217.69000244140625,
+        210.10000610351562,
+        211.88999938964844,
+        227920,
+        247.41735872439315,
+        238.8890809647313,
+        242.2190107711821,
+        236.59831463234113,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        211.4499969482422,
+        216.27000427246094,
+        210.4600067138672,
+        215.32000732421875,
+        140119,
+        246.19589384392523,
+        237.77421530783468,
+        241.16414789090905,
+        235.54098408463437,
         "DOWN"
       ]
     ]

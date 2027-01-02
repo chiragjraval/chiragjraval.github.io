@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284390",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GHCLTEXTIL",
     "companyName": "GHCL Textiles",
     "screenerCompanyLink": "https://www.screener.in/company/GHCLTEXTIL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1286.0,
+    "peRatio": 9.45,
+    "description": "Incorporated in 2020, GHCL Textiles Ltd manufactures and trades Yarn and fabric [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284390: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11381,6 +11380,58 @@
         136.70505634065603,
         139.57688386014706,
         155.5065054593927,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        134.22000122070312,
+        136.8000030517578,
+        129.5399932861328,
+        131.49000549316406,
+        360933,
+        143.11159781268125,
+        136.4240734757728,
+        139.25975137516733,
+        153.44385463879522,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        131.25,
+        134.27000427246094,
+        130.60000610351562,
+        131.32000732421875,
+        340737,
+        142.76486865424127,
+        136.19567867686072,
+        138.9483888633654,
+        151.7824754615368,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        130.77999877929688,
+        132.44000244140625,
+        124.3499984741211,
+        126.1500015258789,
+        591816,
+        142.35997194001246,
+        135.73114219832192,
+        138.44649132071888,
+        148.2347248941429,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        126.1500015258789,
+        132.0,
+        124.31999969482422,
+        130.07000732421875,
+        184246,
+        141.9536985306002,
+        135.28364641387103,
+        138.11800175222868,
+        148.2347248941429,
         "DOWN"
       ]
     ]

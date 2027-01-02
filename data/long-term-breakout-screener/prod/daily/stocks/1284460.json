@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284460",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "BONDADA",
     "companyName": "Bondada Engineer",
     "screenerCompanyLink": "https://www.screener.in/company/BONDADA/consolidated/",
-    "marketCap": 2747.0,
-    "peRatio": 12.4,
-    "description": "Incorporated in 2012, Bondada Engineering Limited provides engineering, procurement, and construction (EPC) services and operations and maintenance (O&M) services to companies operating in the telecom and solar energy industry. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284460: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10637,6 +10638,58 @@
         268.8649941805768,
         256.50856535262164,
         261.20976328465065,
+        266.9815508785393,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        260.0,
+        271.0,
+        252.10000610351562,
+        256.1000061035156,
+        82182,
+        268.94871989898553,
+        256.3356806761861,
+        261.0093806500963,
+        266.9815508785393,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        261.0,
+        278.8999938964844,
+        244.14999389648438,
+        264.29998779296875,
+        309719,
+        269.3389659381032,
+        255.85781060639388,
+        261.13842406746386,
+        266.9815508785393,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        264.95001220703125,
+        265.5,
+        247.0500030517578,
+        250.5500030517578,
+        89063,
+        269.188418254256,
+        255.512406388565,
+        260.7231918707695,
+        266.9815508785393,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        251.75,
+        262.20001220703125,
+        246.25,
+        252.60000610351562,
+        38849,
+        268.9143631151492,
+        255.14917476548405,
+        260.4046355661713,
         266.9815508785393,
         "DOWN"
       ]

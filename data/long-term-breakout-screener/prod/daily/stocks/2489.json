@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2489",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "PITTIENG",
     "companyName": "Pitti Engg.",
     "screenerCompanyLink": "https://www.screener.in/company/PITTIENG/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3414.0,
+    "peRatio": 31.7,
+    "description": "Pitti Engg. is engaged in the manufacturing of Electrical Steel Laminations, Motor Cores, Sub-Assemblies, Die-Cast Rotors, Press Tools and machining of metal components.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PITTIENG.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2489: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for PITTIENG.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80048,6 +80047,58 @@
         947.2454811163292,
         915.0349143188771,
         929.2352702544389,
+        956.2463186107439,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        930.5499877929688,
+        930.5499877929688,
+        908.8499755859375,
+        917.5499877929688,
+        887,
+        946.5907558879621,
+        914.7923677018991,
+        928.777023883401,
+        956.2463186107439,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        917.5999755859375,
+        923.25,
+        910.0,
+        913.0999755859375,
+        696,
+        945.67543212765,
+        914.6044317135893,
+        928.1622376756574,
+        956.2463186107439,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        914.8499755859375,
+        920.1500244140625,
+        903.0499877929688,
+        917.9000244140625,
+        1307,
+        944.674435746725,
+        914.1513162657218,
+        927.7597979399085,
+        956.2463186107439,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        918.25,
+        918.25,
+        907.5,
+        912.5,
+        716,
+        943.6381833645005,
+        913.8904803337327,
+        927.1613744912846,
         956.2463186107439,
         "DOWN"
       ]

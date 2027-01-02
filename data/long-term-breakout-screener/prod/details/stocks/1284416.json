@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284416",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "UTKARSHBNK",
     "companyName": "Utkarsh Small F.",
     "screenerCompanyLink": "https://www.screener.in/company/UTKARSHBNK/",
-    "marketCap": 1731.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2016, Utkarsh Small Finance Bank is engaged in providing banking and financial services. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284416: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2913,6 +2914,22 @@
         14.928977458363953,
         13.757222771885681,
         12.901283699807044,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        9.270000457763672,
+        10.25,
+        10.25,
+        9.020000457763672,
+        9.270000457763672,
+        14.025975766744422,
+        29351027,
+        35721607.28459864,
+        12.337662337662337,
+        14.74548814627125,
+        13.571449347802467,
+        12.502655421379075,
         "DOWN"
       ]
     ]

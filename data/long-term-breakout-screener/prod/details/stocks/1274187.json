@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274187",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "TIINDIA",
     "companyName": "Tube Investments",
     "screenerCompanyLink": "https://www.screener.in/company/TIINDIA/consolidated/",
-    "marketCap": 38881.0,
-    "peRatio": 56.4,
-    "description": "Tube Investments of India Limited (TII) is one of India’s leading manufacturers of a wide range of products for major industries such as Automotive, Railway, Construction, Mining, Agriculture, etc. The Company’s 3 main verticals are Engineering, Metal Formed Products and Bicycles. In line with its growth strategies, the Company has forayed into TMT bars and Truck Body Building business and is additionally exploring opportunities in optic lens and other vision systems for the Auto industry. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274187: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7680,6 +7682,22 @@
         2677.802517130439,
         2492.8416949332536,
         2537.7596129186545,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1961.300048828125,
+        1990.0,
+        2032.300048828125,
+        1945.0,
+        1961.300048828125,
+        2543.0750544526313,
+        1014478,
+        1786786.5087600336,
+        1.5486725663716814,
+        2652.488694844074,
+        2471.3577068966556,
+        2448.693679702961,
         "DOWN"
       ]
     ]

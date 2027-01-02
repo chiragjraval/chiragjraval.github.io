@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3046",
     "type": "stock",
@@ -8,18 +8,18 @@
     "companyCode": "SHRIRAMFIN",
     "companyName": "Shriram Finance",
     "screenerCompanyLink": "https://www.screener.in/company/SHRIRAMFIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 198842.0,
+    "peRatio": 15.7,
+    "description": "Business Overview Shriram Transport Finance Company Ltd is a part of the SHRIRAM Group conglomerate which has a significant presence in the financing business. STFC is engaged in the business of commercial vehicle financing mainly focusing on trucks from preowned to new ones. It's a Deposit-taking NBFC comprising 1,758 branches, 831 rural centers, and partnerships with ~500 private financiers. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SHRIRAMFIN.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3046: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 2 date(s) (2000-05-12, 2000-05-19): calculated value must be positive (received -0.09548363983631125); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 2 date(s) (2000-05-12, 2000-05-19): calculated value must be positive (received -0.09548363983631125); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22421,6 +22421,22 @@
         906.7060170749916,
         1025.8072520242488,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        836.7999877929688,
+        873.9000244140625,
+        874.0,
+        815.9500122070312,
+        836.7999877929688,
+        932.4948435187302,
+        1057037,
+        1429257.4872494605,
+        8.571100368076568,
+        966.5840908437397,
+        903.1469580605617,
+        1025.8072520242488,
+        "DOWN"
       ]
     ]
   },
@@ -24342,6 +24358,12 @@
     {
       "peakDate": "2026-08-07",
       "peakPrice": 1153.6500244140625,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1024.449951171875,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286043",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "KUSUMGAR",
     "companyName": "Kusumgar",
     "screenerCompanyLink": "https://www.screener.in/company/KUSUMGAR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5469.0,
+    "peRatio": 42.7,
+    "description": "Incorporated in 1990, Kusumgar Ltd is a manufacturer of woven, coated, and laminated synthetic fabrics known as engineered fabrics. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286043: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1487,6 +1486,58 @@
         541.5875027516493,
         549.4625564418063,
         579.024991580452,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        540.25,
+        540.25,
+        525.9000244140625,
+        529.4000244140625,
+        53730,
+        559.1915213206737,
+        540.9723075227243,
+        548.6757904799341,
+        577.0295130821202,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        530.0499877929688,
+        538.0499877929688,
+        518.25,
+        521.25,
+        36332,
+        558.3624415744893,
+        540.0812366394803,
+        547.6002692846426,
+        573.6490410219551,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        522.9500122070312,
+        526.5,
+        519.9000244140625,
+        525.3499755859375,
+        60126,
+        557.1129340617642,
+        539.289816552209,
+        546.7277087474386,
+        566.1291472957362,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        524.1500244140625,
+        525.6500244140625,
+        515.0499877929688,
+        521.6500244140625,
+        33376,
+        555.8790944677366,
+        538.3392350322388,
+        545.7442701461297,
+        562.1662386696781,
         "DOWN"
       ]
     ]

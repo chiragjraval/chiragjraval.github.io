@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3664",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "VINDHYATEL",
     "companyName": "Vindhya Telelink",
     "screenerCompanyLink": "https://www.screener.in/company/VINDHYATEL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2567.0,
+    "peRatio": 10.0,
+    "description": "Vindhya Telelinks Ltd, an MP Birla Group company, manufactures telecom, railway, solar and specialty cables and FRP products at Rewa. It also executes EPC projects across telecom, power, water, irrigation, sewerage, solar and system integration, operates an IP-1 fibre network and holds material investments in group associates. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 5 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3664: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78967,6 +78967,58 @@
         2380.6700332403684,
         2424.745256620326,
         2431.1091536265662,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        2166.39990234375,
+        2166.39990234375,
+        2112.800048828125,
+        2154.10009765625,
+        8079,
+        2472.2749288916625,
+        2370.1653279693,
+        2414.1317209746758,
+        2403.233125959222,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        2146.39990234375,
+        2280.0,
+        2130.199951171875,
+        2256.300048828125,
+        106609,
+        2464.7347356017935,
+        2360.754921036068,
+        2407.9422436355953,
+        2403.233125959222,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        2241.0,
+        2251.89990234375,
+        2128.0,
+        2151.0,
+        20621,
+        2456.3882715524587,
+        2351.627277073869,
+        2397.8660772185135,
+        2403.233125959222,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2174.0,
+        2174.0,
+        2082.0,
+        2100.60009765625,
+        47118,
+        2445.3142216876568,
+        2341.05365836509,
+        2386.208587823915,
+        2403.233125959222,
         "DOWN"
       ]
     ]

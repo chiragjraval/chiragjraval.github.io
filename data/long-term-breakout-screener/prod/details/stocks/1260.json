@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1260",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "GOCLCORP",
     "companyName": "GOCL Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/GOCLCORP/consolidated/",
-    "marketCap": 1447.0,
-    "peRatio": 5.21,
-    "description": "GOCL Corporation Ltd is engaged in the business of Energetics, Mining & Infrastructure Services and Realty. [1] It is a part of Hinduja Group which has presence across various industries such as Automotive, information technology, media, entertainment & communications, infrastructure project, development, oil & specialty chemicals, power, real estate and healthcare. The group employees 200,000 people around the world. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 11 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GOCLCORP.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GOCLCORP.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1260: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20485,22 @@
         367.6219830629529,
         334.0593511687318,
         403.1832415405723,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        294.5,
+        302.0,
+        302.25,
+        283.6499938964844,
+        294.5,
+        345.1251945264402,
+        14430,
+        55936.96255710473,
+        15.122228212424837,
+        365.05837588401357,
+        332.08251362864365,
+        387.30593266690653,
         "DOWN"
       ]
     ]

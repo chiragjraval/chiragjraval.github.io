@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285761",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "EMMVEE",
     "companyName": "Emmvee Photovol.",
     "screenerCompanyLink": "https://www.screener.in/company/EMMVEE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 15494.0,
+    "peRatio": 10.9,
+    "description": "Incorporated in March 2007, Emmvee Photovoltaic Power Limited is an integrated solar PV module and cell manufacturer. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285761: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3579,6 +3579,58 @@
         257.4620988096092,
         261.8727613514207,
         253.41762562782338,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        237.14999389648438,
+        237.89999389648438,
+        229.4499969482422,
+        230.25,
+        846665,
+        266.82792657305515,
+        256.3635850111242,
+        260.6326530631297,
+        253.41762562782338,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        229.5500030517578,
+        232.14999389648438,
+        228.3000030517578,
+        231.10000610351562,
+        739891,
+        265.4680076445622,
+        255.26305238526672,
+        259.4745100451056,
+        253.41762562782338,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        231.10000610351562,
+        232.1999969482422,
+        223.0,
+        225.64999389648438,
+        1318255,
+        264.1633797741183,
+        253.99783464466805,
+        258.1480584314342,
+        253.41762562782338,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        224.8000030517578,
+        226.4499969482422,
+        218.85000610351562,
+        224.8000030517578,
+        925578,
+        262.6844235848683,
+        252.61948842736794,
+        256.84029155379983,
+        250.7136600538377,
         "DOWN"
       ]
     ]

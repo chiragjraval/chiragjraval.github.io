@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3425",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "TIMEX",
     "companyName": "Timex Group",
     "screenerCompanyLink": "https://www.screener.in/company/TIMEX/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7340.0,
+    "peRatio": 69.2,
+    "description": "Timex Group India Limited is a group company of Tanager Group B.V. (formerly known as Timex Group B.V.). The Co is engaged in manufacturing and trading of watches and rendering of related after sales service. The Company also provides information and technology support services to the Group Companies. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TIMEX.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3425: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for TIMEX.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79031,6 +79031,58 @@
         733.448258181676,
         701.1621825630525,
         716.2560631669129,
+        806.7431122202223,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        708.5,
+        723.5999755859375,
+        692.7000122070312,
+        721.6500244140625,
+        35564,
+        733.0620510210588,
+        700.8303327451694,
+        716.467591058958,
+        806.7431122202223,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        724.2000122070312,
+        759.6500244140625,
+        724.2000122070312,
+        758.1500244140625,
+        34435,
+        734.1047166443138,
+        701.7467907632815,
+        718.1021962885699,
+        806.7431122202223,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        760.4000244140625,
+        773.7000122070312,
+        704.9500122070312,
+        710.3499755859375,
+        54253,
+        735.6574733330478,
+        701.8724072904873,
+        717.7981876335647,
+        806.7431122202223,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        712.0,
+        724.4000244140625,
+        702.0,
+        719.4000244140625,
+        22925,
+        735.2160047479897,
+        701.8774109261545,
+        717.8610047622117,
         806.7431122202223,
         "DOWN"
       ]

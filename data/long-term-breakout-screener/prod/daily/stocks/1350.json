@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1350",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "HINDUNILVR",
     "companyName": "Hind. Unilever",
     "screenerCompanyLink": "https://www.screener.in/company/HINDUNILVR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 501591.0,
+    "peRatio": 44.8,
+    "description": "Hindustan Unilever is in the FMCG business comprising primarily of Home Care, Beauty & Personal Care and Foods & Refreshment segments. The Company has manufacturing facilities across the country and sells primarily in India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 28 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HINDUNILVR.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1350: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for HINDUNILVR.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100742,6 +100742,58 @@
         2104.575471803356,
         2060.569379771256,
         2085.86763472471,
+        2095.4117916555524,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2125.0,
+        2149.0,
+        2110.10009765625,
+        2149.0,
+        1026549,
+        2106.317610164009,
+        2062.511760864785,
+        2088.343413755114,
+        2095.4117916555524,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2141.10009765625,
+        2152.89990234375,
+        2125.10009765625,
+        2149.800048828125,
+        1475036,
+        2108.144366720077,
+        2064.9662054448427,
+        2090.7534778756244,
+        2095.4117916555524,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2144.89990234375,
+        2166.60009765625,
+        2103.60009765625,
+        2103.60009765625,
+        1194969,
+        2110.436748325417,
+        2066.481260041369,
+        2091.2572668866296,
+        2095.4117916555524,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2114.89990234375,
+        2127.89990234375,
+        2103.60009765625,
+        2122.0,
+        589569,
+        2111.121577894763,
+        2067.9369007321484,
+        2092.4628642636244,
         2095.4117916555524,
         "UP"
       ]

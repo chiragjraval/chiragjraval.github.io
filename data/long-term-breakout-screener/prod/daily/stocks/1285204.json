@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285204",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SENORES",
     "companyName": "Senores Pharma.",
     "screenerCompanyLink": "https://www.screener.in/company/SENORES/consolidated/",
-    "marketCap": 5280.0,
-    "peRatio": 39.6,
-    "description": "Incorporated in 2015, Senores Pharmaceuticals Ltd manufactures and develops affordable and high-quality complex generics certified by global food and drugs authorities [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285204: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6438,6 +6439,58 @@
         1223.4214745239758,
         1177.0670531946423,
         1196.4824190534223,
+        1230.2154847655756,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1130.0,
+        1157.5999755859375,
+        1120.0999755859375,
+        1150.4000244140625,
+        69326,
+        1220.8402392715036,
+        1174.8330501511637,
+        1194.675266322467,
+        1230.2154847655756,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1150.0,
+        1158.5,
+        1126.0,
+        1132.0,
+        64814,
+        1218.3955240059545,
+        1172.9180285766083,
+        1192.2174127411938,
+        1230.2154847655756,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1128.0,
+        1154.199951171875,
+        1105.0,
+        1138.0,
+        189376,
+        1215.878050561481,
+        1170.2545764755648,
+        1190.0912396925196,
+        1230.2154847655756,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1140.0,
+        1184.0,
+        1130.199951171875,
+        1170.5999755859375,
+        188697,
+        1214.627930931619,
+        1168.6838068558125,
+        1189.3268763942222,
         1230.2154847655756,
         "DOWN"
       ]

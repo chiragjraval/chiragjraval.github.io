@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3560",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "UNIVCABLES",
     "companyName": "Universal Cables",
     "screenerCompanyLink": "https://www.screener.in/company/UNIVCABLES/consolidated/",
-    "marketCap": 3466.0,
-    "peRatio": 16.0,
-    "description": "Universal Cables Ltd is predominantly engaged in the business of manufacturing a large range of power cables from 1.1kV to 400kV & capacitors, Turnkey Projects relating thereto and other types of wires and cables, conductors, etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 5 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for UNIVCABLES.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for UNIVCABLES.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3560: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22563,6 +22564,22 @@
         23.540933230113648,
         1206.1037965308765,
         1074.8869789276239,
+        1424.8684605073868,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1034.9000244140625,
+        1010.3499755859375,
+        1102.5999755859375,
+        928.2999877929688,
+        1034.9000244140625,
+        1124.9325485588859,
+        123295,
+        45713.21759537945,
+        32.441519717279974,
+        1202.0448231604869,
+        1069.138469471363,
         1424.8684605073868,
         "DOWN"
       ]

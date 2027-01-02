@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274685",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SPANDANA",
     "companyName": "Spandana Sphoort",
     "screenerCompanyLink": "https://www.screener.in/company/SPANDANA/consolidated/",
-    "marketCap": 1319.0,
+    "marketCap": 1268.0,
     "peRatio": null,
     "description": "Spandana Sphoorty Financial is primarily engaged in the business of micro finance providing small value unsecured loans to low-income customers in semi-urban and rural areas.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -23677,6 +23678,58 @@
         178.64449786387596,
         180.75226153953705,
         168.45907891946754,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        153.10000610351562,
+        154.0500030517578,
+        149.0,
+        149.91000366210938,
+        289450,
+        183.33870329961303,
+        177.48196853588084,
+        179.5427612306183,
+        166.08917429290165,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        149.91000366210938,
+        151.77999877929688,
+        146.41000366210938,
+        146.75999450683594,
+        168341,
+        182.10110704391437,
+        176.2634601094584,
+        178.25716253556803,
+        163.81375524617982,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        147.75,
+        148.99000549316406,
+        140.5,
+        141.72000122070312,
+        227665,
+        180.8026324732967,
+        174.86097147771494,
+        176.82433268008313,
+        160.53888301746028,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        141.75,
+        146.08999633789062,
+        139.44000244140625,
+        142.5399932861328,
+        583347,
+        179.44135262484943,
+        173.47191386844796,
+        175.47984878228115,
+        158.97448980238417,
         "DOWN"
       ]
     ]

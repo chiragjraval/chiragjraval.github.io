@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285218",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "QUADFUTURE",
     "companyName": "Quadrant Future",
     "screenerCompanyLink": "https://www.screener.in/company/QUADFUTURE/",
-    "marketCap": 1897.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2015, Quadrant Future- Tek Ltd manufactures specialty cables and develops train control & signalling systems [1]",
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285218: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6295,6 +6297,58 @@
         423.17927339691823,
         432.9774149217222,
         392.48817467944514,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        454.79998779296875,
+        497.8999938964844,
+        447.79998779296875,
+        475.95001220703125,
+        1910196,
+        448.4278839029562,
+        424.14479160852807,
+        434.66261481526374,
+        392.48817467944514,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        473.04998779296875,
+        482.29998779296875,
+        464.5,
+        466.79998779296875,
+        262089,
+        449.7562017025645,
+        425.72734880035046,
+        435.92290395164434,
+        394.27859580249714,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        466.79998779296875,
+        469.8999938964844,
+        443.6000061035156,
+        449.3999938964844,
+        253106,
+        450.54615433762024,
+        426.42823732204323,
+        436.4514172828146,
+        394.27859580249714,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        446.29998779296875,
+        467.70001220703125,
+        442.0,
+        462.54998779296875,
+        222092,
+        451.2188546462246,
+        427.0388946819631,
+        437.474890636154,
+        394.27859580249714,
         "UP"
       ]
     ]

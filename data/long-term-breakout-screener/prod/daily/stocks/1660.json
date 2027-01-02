@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1660",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "JUBLPHARMA",
     "companyName": "Jubilant Pharmo",
     "screenerCompanyLink": "https://www.screener.in/company/JUBLPHARMA/consolidated/",
-    "marketCap": 18441.0,
-    "peRatio": 62.4,
+    "marketCap": 18500.0,
+    "peRatio": 62.6,
     "description": "Jubilant Pharmova Ltd is an integrated global pharmaceuticals company having three business segments i.e. pharmaceuticals, contract research and development services and proprietary novel drugs. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -18,7 +18,7 @@
       "Yahoo split 1.05:1 on 2010-11-25 matched multiple price boundaries; left unchanged."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79073,6 +79073,58 @@
         1026.404162060905,
         1066.516783264466,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1173.25,
+        1182.199951171875,
+        1160.050048828125,
+        1170.3499755859375,
+        80080,
+        1048.7748564487151,
+        1012.6761256932527,
+        1032.0490959246317,
+        1066.516783264466,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1167.300048828125,
+        1171.0999755859375,
+        1152.75,
+        1164.25,
+        154887,
+        1053.5719199442924,
+        1018.1692188033213,
+        1037.233445104058,
+        1066.516783264466,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1155.0999755859375,
+        1161.3499755859375,
+        1127.800048828125,
+        1137.75,
+        201159,
+        1057.7985103616118,
+        1022.4684670395882,
+        1041.1752707862518,
+        1066.516783264466,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1132.0999755859375,
+        1156.0,
+        1124.199951171875,
+        1151.699951171875,
+        58991,
+        1061.6495491709604,
+        1026.4579370055603,
+        1045.5095719778449,
+        1066.516783264466,
+        "UP"
       ]
     ]
   },
@@ -79088,7 +79140,7 @@
       "boundaryDate": "2006-03-17",
       "splitRatio": 0.19999825153628786,
       "observedCloseRatio": 0.19240241470856762,
-      "observedAdjCloseRatio": 0.19240240133322276,
+      "observedAdjCloseRatio": 0.19240239357951217,
       "symbol": "JUBLPHARMA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 955,

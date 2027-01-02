@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274141",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "DCAL",
     "companyName": "Dishman Carbogen",
     "screenerCompanyLink": "https://www.screener.in/company/DCAL/consolidated/",
-    "marketCap": 1627.0,
+    "marketCap": 1583.0,
     "peRatio": null,
     "description": "Dishman Carbogen Amcis Ltd is engaged in Contract Research and Manufacturing Services (CRAMS) and manufacture and supply of marketable molecules such as specialty chemicals, vitamins & chemicals and disinfectants with presence in Switzerland, UK, Europe, China and other countries. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for DCAL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -72922,6 +72923,58 @@
         128.12363461541872,
         120.0933833633097,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        104.87000274658203,
+        104.87000274658203,
+        102.76000213623047,
+        103.68000030517578,
+        100669,
+        131.09009958515924,
+        125.14647355378858,
+        127.1650607208994,
+        118.92754669018674,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        103.48999786376953,
+        104.1500015258789,
+        101.01000213623047,
+        101.3499984741211,
+        142362,
+        130.03362515146196,
+        124.19994526290395,
+        126.1527053386728,
+        117.12329147185166,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        102.01000213623047,
+        102.19999694824219,
+        93.83999633789062,
+        95.68000030517578,
+        642537,
+        128.94211031996315,
+        123.00935903055048,
+        124.95769729814351,
+        113.61695750288915,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        96.0,
+        99.4000015258789,
+        95.22000122070312,
+        97.86000061035156,
+        302555,
+        127.78359624960692,
+        121.91958029290942,
+        123.89504252607324,
+        112.60126623868422,
+        "DOWN"
       ]
     ]
   },
@@ -72937,7 +72990,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.011558916491863,
-      "observedAdjCloseRatio": 2.011558978419152,
+      "observedAdjCloseRatio": 2.0115588440434498,
       "symbol": "DCAL.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 326,

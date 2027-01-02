@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2254",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NHPC",
     "companyName": "NHPC Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/NHPC/consolidated/",
-    "marketCap": 77206.0,
-    "peRatio": 17.9,
-    "description": "NHPC, a Navratna Ratna  public sector utility, is Government of India’s flagship hydroelectric generation company. The company is primarily involved in the generation and sale of bulk power to various Power Utilities. Its other business includes providing project management / construction contracts/ consultancy assignment services and trading of power. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2254: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14496,6 +14497,22 @@
         41.1060433295325,
         79.50185103083356,
         75.58339603106167,
+        68.53258894379792,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        77.5,
+        76.16999816894531,
+        78.52999877929688,
+        75.75,
+        77.5,
+        77.43640967947829,
+        24789566,
+        67994180.0404421,
+        42.59681093394077,
+        79.46373917783212,
+        75.58992952003965,
         68.53258894379792,
         "UP"
       ]

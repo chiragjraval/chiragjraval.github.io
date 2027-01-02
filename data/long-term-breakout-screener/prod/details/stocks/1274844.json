@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274844",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JUBLINGREA",
     "companyName": "Jubilant Ingrev.",
     "screenerCompanyLink": "https://www.screener.in/company/JUBLINGREA/consolidated/",
-    "marketCap": 10231.0,
-    "peRatio": 28.4,
-    "description": "Jubilant Ingrevia, a global integrated Life Science products and Innovative Solutions provider serving, Pharmaceutical, Nutrition, Agrochemical, Consumer and Industrial customers with our customised products and solutions that are innovative, cost-effective and conforming to excellent quality standards. Jubilant Ingrevia’s portfolio also extends to custom research and manufacturing for pharmaceutical and agrochemical customers on an exclusive basis. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274844: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4865,6 +4866,22 @@
         67.45454545454545,
         673.7443414696486,
         620.7471176634187,
+        697.327255032278,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        625.0499877929688,
+        649.2000122070312,
+        672.5,
+        606.0999755859375,
+        625.0499877929688,
+        644.2315782966045,
+        4555711,
+        3107061.7884700047,
+        33.51449275362319,
+        673.6955437649565,
+        620.1727199348901,
         697.327255032278,
         "DOWN"
       ]

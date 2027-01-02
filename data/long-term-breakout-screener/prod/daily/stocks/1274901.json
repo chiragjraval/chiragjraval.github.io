@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274901",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "WINDLAS",
     "companyName": "Windlas Biotech",
     "screenerCompanyLink": "https://www.screener.in/company/WINDLAS/",
-    "marketCap": 1899.0,
-    "peRatio": 28.5,
-    "description": "Windlas Biotech Ltd is a leading domestic pharmaceutical formulations contract development and manufacturing organization (CDMO). The company manufactures both solid and liquid pharmaceutical dosage forms and provides a comprehensive range of CDMO services ranging from product discovery, product development, and commercial manufacturing of generic products, including complex generics. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274901: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -17254,6 +17255,58 @@
         964.3337732542119,
         928.9643066677949,
         945.3200654884224,
+        872.2523606566787,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        924.3499755859375,
+        928.9500122070312,
+        907.2000122070312,
+        915.7999877929688,
+        15939,
+        962.9461747817735,
+        928.1108049242356,
+        944.1624153827183,
+        872.2523606566787,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        908.5499877929688,
+        922.2000122070312,
+        900.0,
+        904.8499755859375,
+        16395,
+        961.3482860533524,
+        927.0084204174028,
+        942.6207510769622,
+        872.2523606566787,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        909.9500122070312,
+        910.5499877929688,
+        875.5999755859375,
+        886.3499755859375,
+        28112,
+        959.3561959254941,
+        924.9924029730316,
+        940.4140539988829,
+        872.2523606566787,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        884.75,
+        900.0,
+        879.7000122070312,
+        898.0,
+        11516,
+        957.0285019676317,
+        923.2162307861297,
+        938.7507577636326,
         872.2523606566787,
         "UP"
       ]

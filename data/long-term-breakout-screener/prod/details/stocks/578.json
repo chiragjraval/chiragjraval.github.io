@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:578",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "CANFINHOME",
     "companyName": "Can Fin Homes",
     "screenerCompanyLink": "https://www.screener.in/company/CANFINHOME/",
-    "marketCap": 10340.0,
-    "peRatio": 8.97,
+    "marketCap": 9847.0,
+    "peRatio": 8.54,
     "description": "Can Fin Homes Ltd. is a deposit-taking housing finance company (HFC) registered with National Housing Bank (NHB).Canara Bank holds 29.99% stake in the company. It primarily provides relatively smaller ticket-sized housing loans to salaried & professional and self-employed non-professional (SENP) borrowers. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for CANFINHOME.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20483,22 @@
         778.2976592152576,
         847.1522740396924,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        735.75,
+        759.7999877929688,
+        783.0,
+        711.25,
+        735.75,
+        797.1360884622676,
+        797877,
+        1086595.7724684463,
+        10.784126031140204,
+        823.0500711446452,
+        775.6683392460318,
+        847.1522740396924,
+        "DOWN"
       ]
     ]
   },
@@ -22722,6 +22738,12 @@
     {
       "peakDate": "2026-07-17",
       "peakPrice": 940.8499755859375,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 808.8499755859375,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

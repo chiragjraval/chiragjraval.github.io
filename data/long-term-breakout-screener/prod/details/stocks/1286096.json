@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286096",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SHIPROCKET",
     "companyName": "Shiprocket",
     "screenerCompanyLink": "https://www.screener.in/company/SHIPROCKET/consolidated/",
-    "marketCap": 8203.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Shiprocket Ltd is an API-led, merchant- first e-commerce enablement platform for Indian MSMEs and large retailers, spanning domestic/cross-border shipping, fulfilment, checkout, marketing, omnichannel commerce, hyperlocal delivery and finance facilitation. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286096: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -332,6 +333,22 @@
         117.0199966430664,
         null,
         4142408,
+        null,
+        null,
+        null,
+        null,
+        151.93667227658844,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        117.94999694824219,
+        116.9000015258789,
+        118.38999938964844,
+        110.94999694824219,
+        117.94999694824219,
+        null,
+        4738965,
         null,
         null,
         null,

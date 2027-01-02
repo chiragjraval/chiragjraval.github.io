@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:890",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "EIHAHOTELS",
     "companyName": "EIH Assoc.Hotels",
     "screenerCompanyLink": "https://www.screener.in/company/EIHAHOTELS/",
-    "marketCap": 1739.0,
-    "peRatio": 19.0,
-    "description": "EIH Associated Hotels Ltd is primarily engaged in owning premium luxury hotels under the luxury 'Oberoi' and five-star 'Trident' brands. [1] It is a Joint-Venture between the Oberoi Family and the Rajan Raheja Group. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for EIHAHOTELS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for EIHAHOTELS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 890: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -84596,6 +84597,58 @@
         296.4136901283257,
         288.23518421514405,
         291.42326890271966,
+        306.26474604813416,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        266.6000061035156,
+        305.0,
+        251.25,
+        290.3500061035156,
+        797,
+        296.750408162509,
+        286.784784834158,
+        291.38118016549595,
+        306.26474604813416,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        286.6000061035156,
+        289.1499938964844,
+        282.0,
+        282.95001220703125,
+        555,
+        296.4523527010963,
+        286.59714621321064,
+        291.0505461279091,
+        306.26474604813416,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        287.1499938964844,
+        287.1499938964844,
+        280.3999938964844,
+        281.04998779296875,
+        2353,
+        296.0875543166017,
+        286.35412063216256,
+        290.65836736967617,
+        306.26474604813416,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        280.0,
+        286.8999938964844,
+        278.54998779296875,
+        286.70001220703125,
+        1064,
+        295.7272578295383,
+        286.04807620709613,
+        290.50313775545476,
         306.26474604813416,
         "DOWN"
       ]

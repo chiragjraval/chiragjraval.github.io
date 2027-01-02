@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:826",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "DIACABS",
     "companyName": "Diamond Power",
     "screenerCompanyLink": "https://www.screener.in/company/DIACABS/",
-    "marketCap": 24010.0,
-    "peRatio": 90.3,
+    "marketCap": 22398.0,
+    "peRatio": 84.3,
     "description": "Diamond Power Infrastructure Limited is engaged in the business of manufacturing of Transmission & distribution of power products & services in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.33333:1 on 2009-12-16 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.33333:1 on 2013-08-26 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for DIACABS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -81008,6 +81009,58 @@
         386.2208450252309,
         367.7313288537195,
         376.7181306211992,
+        368.1508730895773,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        394.0,
+        403.0,
+        386.8999938964844,
+        401.1499938964844,
+        104732,
+        386.87885110267285,
+        368.4830412083378,
+        377.67624290650446,
+        368.1508730895773,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        404.8500061035156,
+        407.79998779296875,
+        395.0,
+        398.0,
+        66717,
+        387.6992878356256,
+        369.52292194526575,
+        378.4732529886023,
+        368.1508730895773,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        398.0,
+        406.79998779296875,
+        376.95001220703125,
+        386.6499938964844,
+        114306,
+        388.44833489277636,
+        369.8141803869036,
+        378.79390949479375,
+        368.1508730895773,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        349.1000061035156,
+        389.8500061035156,
+        349.1000061035156,
+        387.0,
+        92640,
+        388.50330239123673,
+        369.0018598267707,
+        379.11571696558616,
         368.1508730895773,
         "UP"
       ]

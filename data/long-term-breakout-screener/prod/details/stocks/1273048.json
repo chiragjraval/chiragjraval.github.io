@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273048",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "GUJENERGY",
     "companyName": "Gujarat Energy",
     "screenerCompanyLink": "https://www.screener.in/company/GUJENERGY/consolidated/",
-    "marketCap": 21833.0,
-    "peRatio": 10.1,
+    "marketCap": 20730.0,
+    "peRatio": 9.54,
     "description": "Gujarat Gas Limited (GGL) is a government company u/s 2(45) of Companies Act 2013. Formerly Known as GSPC Distribution Networks Limited(GDNL), GGL is engaged in the business of Natural gas in India. The business of natural gas involves distribution of gas from sources of supply to centres of demand and to end customers. [1] GGL caters to its customers by providing CNG and PNG connections in domestic, Industrial,  Commercial and Non commercial segments in the areas of South & Central Gujarat and Saurashtra. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for GUJENERGY.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9456,6 +9457,22 @@
         3.469750889679715,
         311.4337569688607,
         289.0470636107767,
+        273.0245877615262,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        224.57000732421875,
+        229.0,
+        235.7899932861328,
+        220.0,
+        224.57000732421875,
+        294.6203148096985,
+        3482921,
+        5689533.67484649,
+        8.96980461811723,
+        308.46733486365565,
+        286.3393356260404,
         273.0245877615262,
         "DOWN"
       ]

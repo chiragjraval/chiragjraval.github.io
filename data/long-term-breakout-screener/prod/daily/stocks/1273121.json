@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273121",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "INDIGO",
     "companyName": "Interglobe Aviat",
     "screenerCompanyLink": "https://www.screener.in/company/INDIGO/",
-    "marketCap": 206921.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Interglobe Aviation Ltd (Indigo) is India’s largest passenger airline operating as a low-cost carrier. Serving 86 destinations including 24 international destinations, it provides passengers with a simple, unbundled product, fulfilling its singular brand promise of providing “low fares, on-time flights, and a courteous and hassle-free service” to its customers. IndiGo commenced operations in August 2006 with a single aircraft and has grown its fleet to 262 aircrafts. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1273121: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -35728,6 +35729,58 @@
         5343.612782026639,
         5411.78587069639,
         5792.771524814176,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        5300.0,
+        5336.5,
+        5257.0,
+        5293.0,
+        378158,
+        5459.019559124048,
+        5340.21620233932,
+        5407.127601257316,
+        5718.732435099482,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        5352.5,
+        5380.0,
+        5285.0,
+        5300.0,
+        1135573,
+        5455.92075288389,
+        5338.050861071111,
+        5402.926518855069,
+        5718.732435099482,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        5380.5,
+        5444.5,
+        5323.5,
+        5363.0,
+        983624,
+        5455.472880221776,
+        5337.480239068323,
+        5401.360773017615,
+        5718.732435099482,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        5345.0,
+        5399.0,
+        5323.5,
+        5385.0,
+        433899,
+        5453.258257467981,
+        5336.931994398977,
+        5400.719174075748,
+        5718.732435099482,
         "DOWN"
       ]
     ]

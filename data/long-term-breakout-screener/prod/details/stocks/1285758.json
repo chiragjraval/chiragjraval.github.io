@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285758",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "PINELABS",
     "companyName": "Pine Labs",
     "screenerCompanyLink": "https://www.screener.in/company/PINELABS/consolidated/",
-    "marketCap": 18298.0,
-    "peRatio": 113.0,
-    "description": "Incorporated in 1998, Pine Labs is a leading Indian merchant commerce platform that provides point-of-sale (POS) solutions, payment processing, and merchant financing services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285758: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -977,6 +979,22 @@
         171.26154477042195,
         137.15720063041775,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        155.55999755859375,
+        157.83999633789062,
+        159.14999389648438,
+        151.80999755859375,
+        155.55999755859375,
+        177.97304209041806,
+        13607839,
+        61080257.143418215,
+        69.6969696969697,
+        188.2626378931648,
+        170.4987389974091,
+        137.15720063041775,
+        "UP"
       ]
     ]
   },
@@ -1216,10 +1234,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 157.83999633789062,
-      "holdWeeks": 14,
-      "returnPct": -21.62859924463688,
+      "exitDate": "2027-01-01",
+      "exitPrice": 155.55999755859375,
+      "holdWeeks": 15,
+      "returnPct": -22.76067414453422,
       "momentumScore": 100.0,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30",

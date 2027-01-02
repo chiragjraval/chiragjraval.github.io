@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2329",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "OMAXE",
     "companyName": "Omaxe",
     "screenerCompanyLink": "https://www.screener.in/company/OMAXE/consolidated/",
-    "marketCap": null,
+    "marketCap": 1488.0,
     "peRatio": null,
-    "description": null,
+    "description": "Omaxe Limited is a real-estate developer operating across 31 cities in 8 states, mainly in North and Central India. It develops integrated townships, group housing, plotted projects, villas, commercial high streets, malls, offices and mixed-use/PPP projects; it has delivered 145.5 million sq. ft. since inception. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.25641:1 on 2013-11-11 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for OMAXE.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2329: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for OMAXE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16229,6 +16228,22 @@
         88.07581552811062,
         84.15590748797123,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        78.77999877929688,
+        84.4800033569336,
+        84.4800033569336,
+        76.5,
+        78.77999877929688,
+        92.55006538557083,
+        616427,
+        6279818.403732193,
+        46.45030425963489,
+        99.08332256312232,
+        87.62186197798864,
+        114.68482556494149,
+        "DOWN"
       ]
     ]
   },
@@ -19568,10 +19583,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 84.4800033569336,
-      "holdWeeks": 16,
-      "returnPct": -35.75665143959422,
+      "exitDate": "2027-01-01",
+      "exitPrice": 78.77999877929688,
+      "holdWeeks": 17,
+      "returnPct": -40.09125568114305,
       "momentumScore": 97.72727272727272,
       "fundamentalsScore": 50.66666666666667,
       "fundamentalsQuarter": "2026-06-30",
@@ -19607,10 +19622,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 84.4800033569336,
-      "holdWeeks": 22,
-      "returnPct": -9.39510371893716,
+      "exitDate": "2027-01-01",
+      "exitPrice": 78.77999877929688,
+      "holdWeeks": 23,
+      "returnPct": -15.508364881775073,
       "momentumScore": 88.77338877338877,
       "fundamentalsScore": 50.66666666666667,
       "fundamentalsQuarter": "2026-06-30",
@@ -19646,10 +19661,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 84.4800033569336,
-      "holdWeeks": 18,
-      "returnPct": -13.918887423750759,
+      "exitDate": "2027-01-01",
+      "exitPrice": 78.77999877929688,
+      "holdWeeks": 19,
+      "returnPct": -19.72692147009898,
       "momentumScore": 89.54451345755693,
       "fundamentalsScore": 50.66666666666667,
       "fundamentalsQuarter": "2026-06-30",

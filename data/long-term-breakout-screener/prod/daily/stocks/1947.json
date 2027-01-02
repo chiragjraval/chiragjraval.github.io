@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1947",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RAMCOCEM",
     "companyName": "The Ramco Cement",
     "screenerCompanyLink": "https://www.screener.in/company/RAMCOCEM/consolidated/",
-    "marketCap": 16562.0,
-    "peRatio": 110.0,
+    "marketCap": 16406.0,
+    "peRatio": 109.0,
     "description": "Ramco Cements Ltd is engaged in manufacture of cement, Ready Mix Concrete (RMC) and Dry mortar products. It primarily caters to the domestic market of India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for RAMCOCEM.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79031,6 +79032,58 @@
         780.7312216663462,
         792.6979521847361,
         781.0355767213695,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        709.25,
+        711.0,
+        691.2999877929688,
+        705.7999877929688,
+        234289,
+        801.1726059987675,
+        777.2241144556256,
+        789.290188875255,
+        768.5395111146622,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        702.5499877929688,
+        707.0499877929688,
+        693.1500244140625,
+        695.75,
+        95816,
+        797.4815229318735,
+        773.9270913167408,
+        785.6219461742646,
+        764.9205606135475,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        696.0999755859375,
+        710.0,
+        677.5,
+        681.8499755859375,
+        161037,
+        794.0508749737609,
+        770.1456367553,
+        781.5524571315851,
+        761.8384990590287,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        680.2999877929688,
+        692.9000244140625,
+        672.0999755859375,
+        681.8499755859375,
+        570545,
+        790.084174951812,
+        766.3007088663053,
+        777.6425558945009,
+        750.0196638015633,
         "DOWN"
       ]
     ]

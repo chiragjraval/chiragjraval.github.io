@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274366",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "ADANIGREEN",
     "companyName": "Adani Green",
     "screenerCompanyLink": "https://www.screener.in/company/ADANIGREEN/consolidated/",
-    "marketCap": 175325.0,
-    "peRatio": 89.7,
-    "description": "Adani Green Energy Limited, incorporated in 2015, is a holding company of several subsidiaries carrying business of renewable power generation within the group and is primarily involved in renewable power generation and other ancillary activities. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274366: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7152,6 +7154,22 @@
         1297.7809359522396,
         1198.9026813894911,
         1381.2301636821521,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1061.4000244140625,
+        1074.5999755859375,
+        1081.0,
+        1035.800048828125,
+        1061.4000244140625,
+        1236.8786931917084,
+        8036018,
+        13767168.212176602,
+        13.603818615751791,
+        1289.279722777642,
+        1192.506499720418,
+        1340.8171570795619,
         "DOWN"
       ]
     ]

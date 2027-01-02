@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273435",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "LLOYDSENGG",
     "companyName": "Lloyds Engineeri",
     "screenerCompanyLink": "https://www.screener.in/company/LLOYDSENGG/consolidated/",
-    "marketCap": 11118.0,
-    "peRatio": 49.9,
-    "description": "Established in 1974, Lloyds Steels Industries is primarily engaged in the design, Manufacturing, and Commissioning of heavy equipment, machinery & systems for the HydroCarbon Sector, Oil & Gas, Steel Plants, Power Plants, Nuclear Plant Boilers, and Turnkey Projects. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1273435: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -33518,6 +33519,58 @@
         81.14337015238804,
         82.3180565995543,
         82.82498628821125,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        74.0,
+        74.11000061035156,
+        71.06999969482422,
+        71.3499984741211,
+        438856,
+        84.04845876189717,
+        80.74833601679731,
+        81.88793667306672,
+        81.72348993867817,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        72.48999786376953,
+        72.48999786376953,
+        70.52999877929688,
+        70.73999786376953,
+        289826,
+        83.59518578550001,
+        80.34761690944435,
+        81.45076260211388,
+        80.31813885435625,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        70.9000015258789,
+        71.70999908447266,
+        68.5,
+        68.73999786376953,
+        577170,
+        83.12910003251855,
+        79.883004481623,
+        80.95230123982587,
+        78.99532574711887,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        68.88999938964844,
+        71.37999725341797,
+        68.75,
+        70.69000244140625,
+        298937,
+        82.66835090392637,
+        79.44641607057898,
+        80.54985814969177,
+        78.85829202799779,
         "DOWN"
       ]
     ]

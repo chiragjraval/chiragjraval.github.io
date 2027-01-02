@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3635",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "VENUSREM",
     "companyName": "Venus Remedies",
     "screenerCompanyLink": "https://www.screener.in/company/VENUSREM/consolidated/",
-    "marketCap": 1818.0,
-    "peRatio": 14.9,
-    "description": "Incorporated in 1989, Venus Remedies Ltd is a research-based pharmaceutical company focused on complex injectable formulations across critical care, oncology, anti-infectives and specialty therapies. It operates across 100+ countries, with a product basket of 195+, 1,100+ marketing authorisations and 700+ dossiers filed.{# {# https://www.bseindia.com/xml-data/corpfiling/AttachHis/29971821-bfab-4659-a9d8-7cf5dc170d02.pdf#page=36 #} #}",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3635: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21490,6 +21491,22 @@
         1395.266703600362,
         1230.4236793577693,
         1919.3459942348472,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1289.699951171875,
+        1359.9000244140625,
+        1370.9000244140625,
+        1242.199951171875,
+        1289.699951171875,
+        1311.6352786772602,
+        12240,
+        24268.07879869125,
+        20.581169411138532,
+        1394.3111475538403,
+        1230.8854939387145,
+        1814.0320381671402,
         "DOWN"
       ]
     ]

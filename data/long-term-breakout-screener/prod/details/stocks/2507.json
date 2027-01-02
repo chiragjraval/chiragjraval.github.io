@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2507",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "POLYMED",
     "companyName": "Poly Medicure",
     "screenerCompanyLink": "https://www.screener.in/company/POLYMED/consolidated/",
-    "marketCap": 20212.0,
-    "peRatio": 64.0,
-    "description": "Poly Medicure Limited is an India-based manufacturer and exporter of medical devices. The Company exports plastic medical disposables/surgical devices. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for POLYMED.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for POLYMED.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2507: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20130,6 +20132,22 @@
         1602.1260831386173,
         1517.0634294127028,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1935.699951171875,
+        1971.199951171875,
+        2006.949951171875,
+        1840.0,
+        1935.699951171875,
+        1680.163891774545,
+        161924,
+        74429.0739825362,
+        54.23528127898729,
+        1753.4176793196434,
+        1611.4544720351423,
+        1517.0634294127028,
+        "UP"
       ]
     ]
   },
@@ -24359,10 +24377,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1972.300048828125,
-      "holdWeeks": 18,
-      "returnPct": 10.95609094823471,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1935.699951171875,
+      "holdWeeks": 19,
+      "returnPct": 8.897071699782089,
       "momentumScore": 75.18350662045677,
       "fundamentalsScore": 82.92682926829269,
       "fundamentalsQuarter": "2026-06-30",
@@ -24392,16 +24410,16 @@
       "peakDate": "2026-08-14",
       "peakPrice": 1911.949951171875,
       "breakoutDate": "2026-12-24",
-      "entryDate": null,
-      "entryPrice": null,
+      "entryDate": "2027-01-01",
+      "entryPrice": 1971.199951171875,
       "weeksToBreak": 19,
       "isLongTerm": false,
       "isAth": false,
-      "status": "PENDING_ENTRY",
-      "exitDate": null,
-      "exitPrice": null,
-      "holdWeeks": null,
-      "returnPct": null,
+      "status": "OPEN",
+      "exitDate": "2027-01-01",
+      "exitPrice": 1935.699951171875,
+      "holdWeeks": 0,
+      "returnPct": -1.800933486168932,
       "momentumScore": 57.62385816847803,
       "fundamentalsScore": 82.53012048192771,
       "fundamentalsQuarter": "2026-09-30",

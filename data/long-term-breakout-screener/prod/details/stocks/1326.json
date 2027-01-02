@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1326",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "HIRECT",
     "companyName": "Hirect",
     "screenerCompanyLink": "https://www.screener.in/company/HIRECT/consolidated/",
-    "marketCap": 2247.0,
-    "peRatio": 73.4,
-    "description": "HRL  manufactures power electronic equipment such as converters, inverters, propulsion system, rectifiers and railway transformation equipment like traction transformer for locomotive, motors, various types of panels for locomotive  switch board cabinet, regulated battery charger,  inverters and modular pantry. The manufacturing facilities are in Mumbai and Nasik, Maharashtra, and Dehradun, Uttarakhand, and its registered office is in Mumbai.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HIRECT.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HIRECT.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1326: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16738,6 +16739,22 @@
         1008.2842028274318,
         905.5620672300951,
         966.0543644277848,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        550.1500244140625,
+        649.5999755859375,
+        649.5999755859375,
+        544.75,
+        550.1500244140625,
+        931.3159292558889,
+        547652,
+        563203.5997500772,
+        0.7367387033398821,
+        994.2181547003144,
+        891.4125743975424,
+        897.3738974674282,
         "DOWN"
       ]
     ]

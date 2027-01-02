@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273196",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "NH",
     "companyName": "Narayana Hrudaya",
     "screenerCompanyLink": "https://www.screener.in/company/NH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 40204.0,
+    "peRatio": 44.4,
+    "description": "Narayana Hrudayalaya Ltd is engaged in providing economical healthcare services. It has a network of multispecialty and super specialty hospitals spread across multiple locations. [1]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1273196: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9200,6 +9200,22 @@
         37.91208791208791,
         1917.7637290203356,
         1805.1198188961362,
+        1745.9240974200904,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        2003.5999755859375,
+        1957.5999755859375,
+        2016.4000244140625,
+        1891.5,
+        2003.5999755859375,
+        1869.795606193157,
+        864894,
+        1473986.6988166824,
+        37.842778793418645,
+        1921.631819035776,
+        1808.5072769786407,
         1745.9240974200904,
         "UP"
       ]

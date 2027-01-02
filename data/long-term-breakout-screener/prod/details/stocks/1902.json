@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1902",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "LLOYDSME",
     "companyName": "Lloyds Metals",
     "screenerCompanyLink": "https://www.screener.in/company/LLOYDSME/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 81957.0,
+    "peRatio": 15.6,
+    "description": "Lloyds Metals & Energy is into the business of manufacturing of Sponge Iron, Power generation and mining activities. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for LLOYDSME.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1902: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 15 date(s) (2002-09-06, 2002-09-13, 2002-09-20, and 12 more): calculated value must be positive (received -0.2284999877214431); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 15 date(s) (2002-09-06, 2002-09-13, 2002-09-20, and 12 more): calculated value must be positive (received -0.2284999877214431); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20483,22 @@
         36.747952885292534,
         1700.5068682220247,
         1588.0981802823178,
+        1860.989007803341,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1484.699951171875,
+        1567.6500244140625,
+        1607.9000244140625,
+        1443.0,
+        1484.699951171875,
+        1634.4094236826577,
+        88662,
+        209135.56198180644,
+        27.744333897978,
+        1696.875227288379,
+        1582.408055565364,
         1860.989007803341,
         "DOWN"
       ]

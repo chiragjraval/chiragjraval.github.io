@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3469",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TBZ",
     "companyName": "T B Z",
     "screenerCompanyLink": "https://www.screener.in/company/TBZ/consolidated/",
-    "marketCap": 3621.0,
-    "peRatio": 18.4,
-    "description": "Incorporated in 2007, Tribhovandas Bhimji Zaveri Ltd is in the business of retail sales of ornaments made of gold, diamond, silver, platinum and precious stones [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3469: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -46946,6 +46947,58 @@
         573.4213647117385,
         545.7908421557313,
         560.9925424632968,
+        607.1177240587792,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        527.0,
+        542.0,
+        525.5,
+        534.5499877929688,
+        128141,
+        572.189154330886,
+        544.9951228555066,
+        559.9555795350486,
+        607.1177240587792,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        534.5499877929688,
+        561.25,
+        529.9000244140625,
+        561.25,
+        51726,
+        571.7601678865376,
+        544.4031582107441,
+        560.0063411219095,
+        607.1177240587792,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        569.7999877929688,
+        577.9500122070312,
+        547.25,
+        553.0,
+        49999,
+        572.0029068794983,
+        544.5147990652248,
+        559.7315826465406,
+        607.1177240587792,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        537.0999755859375,
+        553.0,
+        537.0,
+        539.7999877929688,
+        24570,
+        571.2576948450082,
+        544.2201010626669,
+        558.9499514758123,
         607.1177240587792,
         "DOWN"
       ]

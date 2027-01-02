@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2943",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "VEDL",
     "companyName": "Vedanta",
     "screenerCompanyLink": "https://www.screener.in/company/VEDL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 88007.0,
+    "peRatio": 6.67,
+    "description": "Vedanta Ltd is a diversified natural resource group engaged in exploring, extracting and processing minerals and oil & gas. The group engages in the exploration, production and sale of zinc, lead, silver, copper, aluminium, iron ore and oil & gas. It has presence across India, South Africa, Namibia, Ireland, Liberia & UAE. Its other businesses includes commercial power generation, steel manufacturing & port operations in India and manufacturing of glass substrate in South Korea and Taiwan. [1] Presently, India accounts for ~65% of total revenues, followed by Malaysia (9%), China (3%), UAE (1%) and others (22%). [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 23 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 2943: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 23 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -117955,6 +117955,58 @@
         239.01053470356976,
         241.67227073173854,
         239.93751329059316,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        222.0,
+        222.75,
+        218.5,
+        222.0,
+        426578,
+        243.8660600334385,
+        238.2062000093121,
+        240.90080913441548,
+        237.14376196153384,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        222.60000610351562,
+        225.35000610351562,
+        221.60000610351562,
+        223.0,
+        400262,
+        243.13994027148073,
+        237.55497671888875,
+        240.19881661934036,
+        237.14376196153384,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        222.1999969482422,
+        226.10000610351562,
+        216.35000610351562,
+        218.5,
+        567483,
+        242.4717075590115,
+        236.72340924377608,
+        239.3478826342682,
+        237.14376196153384,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        220.6999969482422,
+        231.25,
+        220.6999969482422,
+        229.0,
+        1519516,
+        242.031640595913,
+        236.0950401341473,
+        238.94208331527727,
+        237.14376196153384,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1685",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "KAJARIACER",
     "companyName": "Kajaria Ceramics",
     "screenerCompanyLink": "https://www.screener.in/company/KAJARIACER/consolidated/",
-    "marketCap": 17485.0,
-    "peRatio": 27.6,
+    "marketCap": 16888.0,
+    "peRatio": 26.6,
     "description": "Kajaria Ceramics Ltd is primarily engaged in manufacturing and trading of ceramic and vitrified tiles in India. [1] It is the largest manufacturer of ceramic/ vitrified tiles in India and 8th largest in the world. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20482,22 @@
         1116.7026759262644,
         1030.7695465086113,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1091.9000244140625,
+        1118.0,
+        1130.800048828125,
+        1062.0999755859375,
+        1091.9000244140625,
+        1146.7924928500586,
+        727462,
+        1515453.4640935995,
+        24.413249443268526,
+        1184.887064715013,
+        1114.561393559977,
+        1030.7695465086113,
+        "UP"
       ]
     ]
   },
@@ -24303,10 +24319,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1119.199951171875,
-      "holdWeeks": 36,
-      "returnPct": 3.629625108506951,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1091.9000244140625,
+      "holdWeeks": 37,
+      "returnPct": 1.101854112413192,
       "momentumScore": 27.896637078200435,
       "fundamentalsScore": 80.24691358024691,
       "fundamentalsQuarter": "2026-03-31",
@@ -24344,7 +24360,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.0381384865896286,
-      "observedAdjCloseRatio": 2.038137873918821,
+      "observedAdjCloseRatio": 2.0381385307826063,
       "symbol": "KAJARIACER.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,

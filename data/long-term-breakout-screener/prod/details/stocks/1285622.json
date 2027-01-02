@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285622",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "AHCL",
     "companyName": "Anlon Healthcare",
     "screenerCompanyLink": "https://www.screener.in/company/AHCL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1440.0,
+    "peRatio": 40.4,
+    "description": "Incorporated in 2013, Anlon Healthcare Limited is a chemical manufacturing company engaged in the manufacturing of Pharma Intermediates and active pharmaceutical ingredients (APIs). [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for AHCL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1285622: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for AHCL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1138,6 +1137,22 @@
         69.04761904761905,
         21.05879582080278,
         18.434132997500743,
+        34.427113818598336,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        26.389999389648438,
+        26.299999237060547,
+        27.100000381469727,
+        25.399999618530273,
+        26.389999389648438,
+        20.0649956000432,
+        7264513,
+        42480468.272942744,
+        70.93023255813952,
+        21.29570580357403,
+        18.70730423754112,
         34.427113818598336,
         "DOWN"
       ]

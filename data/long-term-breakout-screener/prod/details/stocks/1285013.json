@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285013",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "DIFFNKG",
     "companyName": "Diffusion Eng",
     "screenerCompanyLink": "https://www.screener.in/company/DIFFNKG/consolidated/",
-    "marketCap": 1848.0,
-    "peRatio": 31.9,
-    "description": "Incorporated in 1982, Diffusion Engineers Ltd manufactures welding consumables, wear plates and wear parts, and heavy engineering machinery [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285013: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1906,6 +1907,22 @@
         369.3904577434562,
         359.0413155883745,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        429.79998779296875,
+        499.0,
+        508.0,
+        399.79998779296875,
+        429.79998779296875,
+        391.00656734673953,
+        1671890,
+        946854.2592758446,
+        39.01098901098901,
+        413.04403762741896,
+        370.5829883336331,
+        359.0413155883745,
+        "UP"
       ]
     ]
   },
@@ -2217,10 +2234,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 494.1499938964844,
-      "holdWeeks": 24,
-      "returnPct": 18.231841001049553,
+      "exitDate": "2027-01-01",
+      "exitPrice": 429.79998779296875,
+      "holdWeeks": 25,
+      "returnPct": 2.835261452287652,
       "momentumScore": 83.84615384615384,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30",
@@ -2295,10 +2312,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 494.1499938964844,
-      "holdWeeks": 19,
-      "returnPct": 12.052152810994187,
+      "exitDate": "2027-01-01",
+      "exitPrice": 429.79998779296875,
+      "holdWeeks": 20,
+      "returnPct": -2.5396853077168324,
       "momentumScore": 100.0,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30",
@@ -2334,10 +2351,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 494.1499938964844,
-      "holdWeeks": 27,
-      "returnPct": 35.81145681110647,
+      "exitDate": "2027-01-01",
+      "exitPrice": 429.79998779296875,
+      "holdWeeks": 28,
+      "returnPct": 18.125595872792232,
       "momentumScore": 78.2258064516129,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-03-31",

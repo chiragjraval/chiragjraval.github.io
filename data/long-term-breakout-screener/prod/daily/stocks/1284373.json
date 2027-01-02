@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284373",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SAHANA",
     "companyName": "Sahana Systems",
     "screenerCompanyLink": "https://www.screener.in/company/SAHANA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1154.0,
+    "peRatio": 14.0,
+    "description": "Incorporated in 2012, Sahana System Ltd is in the business of IT services, Digital Marketing, Software Development, and trading of Computer Hardware [1]",
     "dataQualityWarnings": [
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
       "Yahoo split 1.2:1 on 2026-07-31 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for SAHANA.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1284373: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SAHANA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11368,6 +11367,58 @@
         973.4853261220933,
         992.0532062336201,
         975.5080234547233,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1065.0,
+        1065.0,
+        1050.0,
+        1057.0,
+        19200,
+        1012.0194651509553,
+        976.4859015682857,
+        994.6001393224979,
+        975.5080234547233,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1060.5,
+        1100.0,
+        1052.0,
+        1071.449951171875,
+        33000,
+        1015.4696822038591,
+        979.4472387616863,
+        997.6138574342382,
+        979.9312467537634,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1076.050048828125,
+        1080.0,
+        1060.0,
+        1075.4000244140625,
+        18450,
+        1018.000282901747,
+        982.6061705749536,
+        1000.6642953550156,
+        979.9312467537634,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1070.0,
+        1090.0,
+        1070.0,
+        1085.550048828125,
+        13350,
+        1020.8238012193256,
+        986.0333795720143,
+        1003.9931484323926,
+        990.7843098705483,
         "UP"
       ]
     ]

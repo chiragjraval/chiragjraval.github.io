@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285002",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "KRN",
     "companyName": "KRN Heat Exchan",
     "screenerCompanyLink": "https://www.screener.in/company/KRN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6753.0,
+    "peRatio": 58.7,
+    "description": "KRN Heat Exchanger and Refrigeration (KHERL), manufactures fin and tube-type heat exchangers for the Heat Ventilation Air Conditioning, and Refrigeration Industry. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1285002: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7206,6 +7206,58 @@
         1117.1760095373454,
         1069.6226934770034,
         1091.3473146662582,
+        969.4823860705263,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1029.199951171875,
+        1065.0999755859375,
+        1020.0,
+        1051.5999755859375,
+        145656,
+        1115.1338121274864,
+        1067.676705497513,
+        1089.7885954866379,
+        969.4823860705263,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1065.050048828125,
+        1075.0,
+        1051.0,
+        1064.75,
+        133755,
+        1113.559937142095,
+        1067.0227170466303,
+        1088.8066897812796,
+        969.4823860705263,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1064.75,
+        1090.0,
+        1016.0,
+        1020.5499877929688,
+        350252,
+        1112.6360180384834,
+        1065.0218261820564,
+        1086.1299563699733,
+        969.4823860705263,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1031.0,
+        1034.050048828125,
+        999.0,
+        1022.7999877929688,
+        227910,
+        1109.5542153243518,
+        1062.4327349592306,
+        1083.646428190483,
         969.4823860705263,
         "UP"
       ]

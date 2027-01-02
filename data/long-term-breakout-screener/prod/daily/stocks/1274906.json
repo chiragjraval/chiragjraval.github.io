@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274906",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KRSNAA",
     "companyName": "Krsnaa Diagnost.",
     "screenerCompanyLink": "https://www.screener.in/company/KRSNAA/",
-    "marketCap": 1833.0,
-    "peRatio": 18.2,
-    "description": "Krsnaa Diagnostics Ltd provides a range of technology-enabled diagnostic services such as imaging, clinical laboratory, and teleradiology services to hospitals, medical colleges, and community health centers across India with an extensive network across non-metro and lower-tier cities and towns. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s)."
+      "BSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274906: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -17255,6 +17256,58 @@
         537.3589049513432,
         513.907355715055,
         526.486301422942,
+        496.30520025882447,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        556.2000122070312,
+        575.0,
+        554.5999755859375,
+        568.2000122070312,
+        84287,
+        538.8350263258003,
+        515.5031447295994,
+        528.1221332183966,
+        496.30520025882447,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        571.0499877929688,
+        571.4000244140625,
+        555.2000122070312,
+        559.25,
+        41302,
+        540.1120850743597,
+        517.0598846306751,
+        529.3428338764986,
+        496.30520025882447,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        558.0999755859375,
+        569.5999755859375,
+        542.0,
+        548.25,
+        49304,
+        541.2684729375588,
+        518.0379283706487,
+        530.0842913715379,
+        496.30520025882447,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        546.0,
+        554.0,
+        541.5999755859375,
+        549.0999755859375,
+        28774,
+        541.767748508635,
+        518.9619302222287,
+        530.830004477985,
         496.30520025882447,
         "UP"
       ]

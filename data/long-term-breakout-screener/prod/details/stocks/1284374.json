@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284374",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "IKIO",
     "companyName": "IKIO Tech",
     "screenerCompanyLink": "https://www.screener.in/company/IKIO/consolidated/",
-    "marketCap": 1263.0,
-    "peRatio": 26.1,
-    "description": "Incorporated in 2016, IKIO Lighting Ltd manufactures and sells LED Lighting [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284374: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2995,6 +2996,22 @@
         176.64470515110813,
         150.00161620532253,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        173.1300048828125,
+        166.7100067138672,
+        182.5,
+        153.55999755859375,
+        173.1300048828125,
+        184.69141532907565,
+        26221870,
+        4202304.450968336,
+        51.57232704402516,
+        195.40439835715068,
+        175.73942250042128,
+        150.00161620532253,
+        "UP"
       ]
     ]
   },
@@ -3468,10 +3485,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 166.63999938964844,
-      "holdWeeks": 24,
-      "returnPct": -16.68000030517578,
+      "exitDate": "2027-01-01",
+      "exitPrice": 173.1300048828125,
+      "holdWeeks": 25,
+      "returnPct": -13.434997558593754,
       "momentumScore": 99.62406015037594,
       "fundamentalsScore": 65.38461538461539,
       "fundamentalsQuarter": "2026-06-30",

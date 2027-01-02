@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274871",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PGINVIT",
     "companyName": "Powergrid Infra.",
     "screenerCompanyLink": "https://www.screener.in/company/PGINVIT/consolidated/",
-    "marketCap": 8443.0,
-    "peRatio": 10.1,
-    "description": "Powergrid InvIT (Infrastructure Investment Trust) owns, constructs, operates, maintains, and invests in power transmission assets in India. Powergrid InvIT registered with SEBI as an InvIT on January 7, 2021. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274871: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4737,6 +4738,22 @@
         98.50275880692739,
         95.7504777409249,
         103.06629397475136,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        93.13999938964844,
+        92.19999694824219,
+        94.0,
+        91.0999984741211,
+        93.13999938964844,
+        96.9031008311102,
+        4769243,
+        7806438.192435542,
+        55.78358208955224,
+        98.32618003018514,
+        95.5681060049718,
+        102.88466495874594,
         "DOWN"
       ]
     ]

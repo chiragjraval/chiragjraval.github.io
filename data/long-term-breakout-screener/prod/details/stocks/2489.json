@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2489",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "PITTIENG",
     "companyName": "Pitti Engg.",
     "screenerCompanyLink": "https://www.screener.in/company/PITTIENG/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3414.0,
+    "peRatio": 31.7,
+    "description": "Pitti Engg. is engaged in the manufacturing of Electrical Steel Laminations, Motor Cores, Sub-Assemblies, Die-Cast Rotors, Press Tools and machining of metal components.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PITTIENG.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2489: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for PITTIENG.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20741,6 +20740,22 @@
         994.8656342565718,
         913.7896254253878,
         1148.3759992203209,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        912.5,
+        930.5499877929688,
+        930.5499877929688,
+        903.0499877929688,
+        912.5,
+        949.9536615704443,
+        3606,
+        37602.876129497745,
+        38.014811073371824,
+        992.3434520423128,
+        913.368463165293,
+        1131.9720554011749,
         "DOWN"
       ]
     ]

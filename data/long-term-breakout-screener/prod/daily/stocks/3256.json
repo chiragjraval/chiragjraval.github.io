@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3256",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "SUNDRMFAST",
     "companyName": "Sundram Fasten.",
     "screenerCompanyLink": "https://www.screener.in/company/SUNDRMFAST/consolidated/",
-    "marketCap": 21634.0,
-    "peRatio": 33.7,
-    "description": "Sundaram fasteners ltd, a part of the TVS Group of Companies, is engaged in manufacturing critical, high precision components such as fasteners, power train components etc for the automotive, infrastructure, windmill, and aviation sectors. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3256: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79044,6 +79046,58 @@
         1051.5047221135178,
         1099.7690314664032,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1008.2000122070312,
+        1014.0,
+        999.5999755859375,
+        1009.9000244140625,
+        73155,
+        1068.2177878198504,
+        1034.7949039338916,
+        1049.8731653409902,
+        1099.7690314664032,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1014.0,
+        1031.0,
+        1009.5999755859375,
+        1012.5,
+        43053,
+        1066.758266728876,
+        1033.8068675280895,
+        1048.4075510138925,
+        1099.7690314664032,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1015.0,
+        1027.0999755859375,
+        991.7999877929688,
+        995.5,
+        76447,
+        1065.2030396252314,
+        1032.159538911026,
+        1046.332745091779,
+        1099.7690314664032,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1002.2000122070312,
+        1006.9000244140625,
+        983.4000244140625,
+        992.5999755859375,
+        47560,
+        1062.9166468718522,
+        1030.2474010876158,
+        1044.2255776601774,
+        1085.4744668941398,
+        "DOWN"
       ]
     ]
   },
@@ -79072,7 +79126,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 0.5000000145152493,
       "observedCloseRatio": 0.4982662192779715,
-      "observedAdjCloseRatio": 0.498266241446014,
+      "observedAdjCloseRatio": 0.49826612383161084,
       "symbol": "SUNDRMFAST.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 799,

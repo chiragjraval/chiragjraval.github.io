@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:614",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "CERA",
     "companyName": "Cera Sanitary.",
     "screenerCompanyLink": "https://www.screener.in/company/CERA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5885.0,
+    "peRatio": 28.6,
+    "description": "Cera Sanitaryware Ltd is engaged in the business of manufacturing, selling and trading of various kinds of building products. It also has non-conventional wind & solar power for captive use in the state of Gujarat. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Yahoo split 2:1 on 2010-09-02 matched multiple price boundaries; left unchanged.",
-      "Failed to fetch Screener market cap for company 614: HTTP Error 429: Too Many Requests"
+      "Yahoo split 2:1 on 2010-09-02 matched multiple price boundaries; left unchanged."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20485,6 +20484,22 @@
         5272.054967382282,
         5526.58647107172,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        4520.5498046875,
+        4637.5498046875,
+        4676.25,
+        4433.0,
+        4520.5498046875,
+        5368.930492640014,
+        1402,
+        6382.599231878981,
+        3.586552982150898,
+        5573.692675335624,
+        5239.150851014349,
+        5484.867018496031,
+        "DOWN"
       ]
     ]
   },
@@ -22620,6 +22635,12 @@
       "peakPrice": 6729.9501953125,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 5280.75,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -24703,7 +24724,7 @@
       "boundaryDate": "2010-09-02",
       "splitRatio": 0.4991451690927433,
       "observedCloseRatio": 0.48081768135974223,
-      "observedAdjCloseRatio": 0.48081762098396247,
+      "observedAdjCloseRatio": 0.48081775566728774,
       "symbol": "CERA.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 2056,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3423",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TIMETECHNO",
     "companyName": "Time Technoplast",
     "screenerCompanyLink": "https://www.screener.in/company/TIMETECHNO/consolidated/",
-    "marketCap": 10487.0,
+    "marketCap": 10520.0,
     "peRatio": 20.2,
     "description": "Time Technoplast is a multinational conglomerate involved in the manufacturing of technology and innovation driven polymer & composite products.(Source : 202003-01 Annual Report Page No:74)",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for TIMETECHNO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16352,6 +16353,22 @@
         59.71802618328298,
         196.12683292892294,
         181.168944406956,
+        163.74563869863906,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        202.47000122070312,
+        205.00999450683594,
+        214.19000244140625,
+        196.9499969482422,
+        202.47000122070312,
+        188.86894382135472,
+        15624197,
+        14027626.859425575,
+        60.01006036217304,
+        196.83519251764778,
+        181.78780921249665,
         163.74563869863906,
         "UP"
       ]

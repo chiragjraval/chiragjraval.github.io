@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:818",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "GRANDOAK",
     "companyName": "Grand Oak Canyon",
     "screenerCompanyLink": "https://www.screener.in/company/GRANDOAK/consolidated/",
-    "marketCap": 3546.0,
-    "peRatio": 16886.0,
+    "marketCap": 2889.0,
+    "peRatio": 13758.0,
     "description": "Incorporated in 1985, Pacheli Industrial Finance Ltd is engaged in financing business and investment activities [1]",
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -13025,6 +13026,22 @@
         32.336273020873996,
         34.50463751562199,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        60.13999938964844,
+        74.69999694824219,
+        74.69999694824219,
+        60.13999938964844,
+        60.13999938964844,
+        37.66195449919465,
+        2015,
+        62578.242812897064,
+        78.30788804071247,
+        40.884311796000006,
+        33.426615231414175,
+        38.34217348940159,
+        "UP"
       ]
     ]
   },
@@ -15235,16 +15252,16 @@
       "peakDate": "2025-11-07",
       "peakPrice": 66.29000091552734,
       "breakoutDate": "2026-12-24",
-      "entryDate": null,
-      "entryPrice": null,
+      "entryDate": "2027-01-01",
+      "entryPrice": 74.69999694824219,
       "weeksToBreak": 59,
       "isLongTerm": true,
       "isAth": false,
-      "status": "PENDING_ENTRY",
-      "exitDate": null,
-      "exitPrice": null,
-      "holdWeeks": null,
-      "returnPct": null,
+      "status": "OPEN",
+      "exitDate": "2027-01-01",
+      "exitPrice": 60.13999938964844,
+      "holdWeeks": 0,
+      "returnPct": -19.49129605544967,
       "momentumScore": 85.92356687898089,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2026-09-30",
@@ -15319,10 +15336,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 73.81999969482422,
-      "holdWeeks": 0,
-      "returnPct": 36.678396572719365,
+      "exitDate": "2027-01-01",
+      "exitPrice": 60.13999938964844,
+      "holdWeeks": 1,
+      "returnPct": 11.349752376628519,
       "momentumScore": 69.89795918367346,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2026-09-30",

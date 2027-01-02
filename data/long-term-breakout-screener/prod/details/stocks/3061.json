@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3061",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SIEMENS",
     "companyName": "Siemens",
     "screenerCompanyLink": "https://www.screener.in/company/SIEMENS/consolidated/",
-    "marketCap": 134968.0,
-    "peRatio": 88.4,
+    "marketCap": 133178.0,
+    "peRatio": 87.2,
     "description": "Siemens Limited offers products, integrated solutions for industrial applications for manufacturing industries, drives for process industries, intelligent infrastructure and buildings, efficient and clean power generation from fossil fuels and oil & gas applications, transmission and distribution of electrical energy for passenger and freight transportation, including rail vehicles, rail automation and rail electrification systems. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SIEMENS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -23392,6 +23393,22 @@
         44.827335643382675,
         3696.821550574409,
         3470.128786084921,
+        4034.523057977145,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3781.300048828125,
+        3712.5,
+        3803.89990234375,
+        3687.0,
+        3781.300048828125,
+        3590.2029081006444,
+        431599,
+        1730608.3996121616,
+        52.695227932514165,
+        3701.020701624187,
+        3478.633539571787,
         4034.523057977145,
         "DOWN"
       ]

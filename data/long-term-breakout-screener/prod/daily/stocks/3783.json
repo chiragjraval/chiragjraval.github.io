@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3783",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "YESBANK",
     "companyName": "Yes Bank",
     "screenerCompanyLink": "https://www.screener.in/company/YESBANK/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 66240.0,
+    "peRatio": 15.8,
+    "description": "Incorporated in 2003, Yes Bank Ltd is engaged in providing a wide range of banking and financial services [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for YESBANK.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3783: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for YESBANK.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -68840,6 +68840,58 @@
         18.046476434954283,
         18.356933142412817,
         17.288010366377886,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        20.600000381469727,
+        21.309999465942383,
+        19.75,
+        21.200000762939453,
+        895505242,
+        18.7336100596639,
+        18.11328128064235,
+        18.468425990276607,
+        18.21970976080089,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        21.200000762939453,
+        21.3799991607666,
+        20.81999969482422,
+        21.209999084472656,
+        302793478,
+        18.837390024413025,
+        18.219427100806346,
+        18.575938660637238,
+        18.852738613059422,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        21.209999084472656,
+        22.020000457763672,
+        20.649999618530273,
+        22.020000457763672,
+        342169370,
+        18.962198276701287,
+        18.314743670128852,
+        18.710999907583375,
+        18.901465053114563,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        22.020000457763672,
+        22.049999237060547,
+        20.209999084472656,
+        21.020000457763672,
+        528143649,
+        19.083288510440866,
+        18.389067411867828,
+        18.801548948766918,
+        18.901465053114563,
         "UP"
       ]
     ]

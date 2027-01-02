@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2035",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "MFSL",
     "companyName": "Max Financial",
     "screenerCompanyLink": "https://www.screener.in/company/MFSL/consolidated/",
-    "marketCap": 49163.0,
-    "peRatio": 267.0,
+    "marketCap": 48085.0,
+    "peRatio": 261.0,
     "description": "Max Financial Services Limited incorporated on 24 February, 1988 is part of India’s leading business conglomerate – the Max Group. Company is primarily engaged in growing and nurturing business investments and providing management advisory services to Indian group companies. [1] It owns and actively manages an 81.83% majority stake in Max Life Insurance, India’s largest non-bank life insurer and 4th largest private life insurance company. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 32 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for MFSL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -114066,6 +114067,58 @@
         1415.7317410217074,
         1374.8088203117666,
         1394.5250153911502,
+        1341.0731261251578,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1411.0,
+        1423.300048828125,
+        1398.0,
+        1401.6500244140625,
+        10315,
+        1416.028537406273,
+        1375.7182783387561,
+        1394.8044275096959,
+        1341.0731261251578,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1404.9000244140625,
+        1436.8499755859375,
+        1404.0,
+        1408.6500244140625,
+        49604,
+        1416.8450643937108,
+        1376.8273654627264,
+        1395.3473920941808,
+        1341.0731261251578,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1409.449951171875,
+        1453.5999755859375,
+        1409.449951171875,
+        1426.8499755859375,
+        46492,
+        1418.2864334600727,
+        1378.10668254936,
+        1396.5827875252303,
+        1341.0731261251578,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1411.949951171875,
+        1416.6500244140625,
+        1385.0,
+        1399.6500244140625,
+        111571,
+        1418.2222605563074,
+        1378.3770087238947,
+        1396.7030713247925,
         1341.0731261251578,
         "UP"
       ]

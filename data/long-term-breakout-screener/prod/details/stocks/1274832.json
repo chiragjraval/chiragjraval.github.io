@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274832",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SMCGLOBAL",
     "companyName": "SMC Global Sec.",
     "screenerCompanyLink": "https://www.screener.in/company/SMCGLOBAL/consolidated/",
-    "marketCap": 1610.0,
-    "peRatio": 13.9,
-    "description": "Incorporated in 1994, SMC Global Securities Ltd offers financial services, with operations spanning across Broking, Distribution & Trading, Financing, and also Insurance Broking, supported by their subsidiary companies",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SMCGLOBAL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SMCGLOBAL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274832: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4914,6 +4915,22 @@
         85.82708627851952,
         76.7573786421747,
         110.81067022465126,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        76.22000122070312,
+        78.43000030517578,
+        78.70999908447266,
+        73.93000030517578,
+        76.22000122070312,
+        80.69787045782451,
+        3679468,
+        14649648.329113869,
+        59.85663082437276,
+        85.54798481992944,
+        76.6465010603316,
+        105.4896038125377,
         "DOWN"
       ]
     ]

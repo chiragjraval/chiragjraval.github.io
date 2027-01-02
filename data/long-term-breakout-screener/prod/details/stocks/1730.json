@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1730",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "KSCL",
     "companyName": "Kaveri Seed Co.",
     "screenerCompanyLink": "https://www.screener.in/company/KSCL/consolidated/",
-    "marketCap": 4069.0,
-    "peRatio": 15.9,
+    "marketCap": 3977.0,
+    "peRatio": 15.5,
     "description": "Incorporated in 1976, Kaveri Seed Company Ltd is in the business of research, production, processing and marketing of various high quality hybrid seeds [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for KSCL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16096,6 +16097,22 @@
         17.246673490276358,
         849.0310006126826,
         784.7128104570386,
+        870.2507605563057,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        777.0499877929688,
+        781.2999877929688,
+        805.2999877929688,
+        762.0499877929688,
+        777.0499877929688,
+        812.8575831048626,
+        431638,
+        1309664.730679453,
+        18.047034764826176,
+        847.3160589334782,
+        783.8240723133496,
         870.2507605563057,
         "DOWN"
       ]

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2027-01-02T07:09:55",
+  "entity": {
+    "id": "stock:1285484",
+    "type": "stock",
+    "screenerCompanyId": "1285484",
+    "companyCode": "MONOLITH",
+    "companyName": "Monolithisch Ind",
+    "screenerCompanyLink": "https://www.screener.in/company/MONOLITH/consolidated/",
+    "marketCap": 3526.0,
+    "peRatio": 99.5,
+    "description": "Incorporated in 2018, MonolithischIndia Ltd is a manufacturer of pre mixed high-quality ramming mass [1]",
+    "dataQualityWarnings": []
+  },
+  "asOfWeek": "2027-01-01",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2027-01-01",
+        1557.0,
+        1635.050048828125,
+        1557.0,
+        1622.3499755859375,
+        18625,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "MONOLITH-SM.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

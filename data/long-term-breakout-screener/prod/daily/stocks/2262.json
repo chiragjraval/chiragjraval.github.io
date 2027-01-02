@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2262",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "COFORGE",
     "companyName": "Coforge",
     "screenerCompanyLink": "https://www.screener.in/company/COFORGE/consolidated/",
-    "marketCap": 98179.0,
-    "peRatio": 45.2,
+    "marketCap": 100677.0,
+    "peRatio": 46.4,
     "description": "Coforge is an IT services company providing end-to-end software solutions and services. . It is among the top-20 Indian software exporters. Prominent global customers include British Airways, the ING group, SEI Investments, Sabre, and SITA. Over the years, Coforge has set up subsidiaries in the US, Singapore, Australia, UK, Germany and Thailand, mainly to market and mobilise projects for the software division. The company has business partnerships with large IT companies across the world.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for COFORGE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -71725,6 +71726,58 @@
         2136.7175843308582,
         2067.6828216097706,
         2106.1308547160647,
+        2110.540047627807,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2180.0,
+        2225.5,
+        2168.39990234375,
+        2222.0,
+        1215941,
+        2140.199247690433,
+        2071.632511050319,
+        2110.674742766415,
+        2110.540047627807,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2222.0,
+        2248.0,
+        2201.300048828125,
+        2248.0,
+        1069787,
+        2144.426728173161,
+        2076.7175125318017,
+        2116.0600469716537,
+        2110.540047627807,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2245.0,
+        2310.0,
+        2230.39990234375,
+        2291.0,
+        3183201,
+        2150.9197976565665,
+        2082.744272916584,
+        2122.920437286491,
+        2110.540047627807,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2280.0,
+        2290.0,
+        2232.5,
+        2290.0,
+        1287735,
+        2156.373923238662,
+        2088.6170465276987,
+        2129.4725770007462,
         2110.540047627807,
         "UP"
       ]

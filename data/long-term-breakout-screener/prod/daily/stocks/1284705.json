@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284705",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "JGCHEM",
     "companyName": "J.G.Chemicals",
     "screenerCompanyLink": "https://www.screener.in/company/JGCHEM/consolidated/",
-    "marketCap": 1928.0,
-    "peRatio": 22.0,
-    "description": "Incorporated in 2001, J.G Chemicals is a leading Zinc Oxide Manufacturer having the capability to produce up to 80 grades of Zinc oxide [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284705: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8974,6 +8975,58 @@
         524.2437084636387,
         534.2738142687876,
         554.1179299239659,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        486.1499938964844,
+        494.04998779296875,
+        485.54998779296875,
+        491.04998779296875,
+        56751,
+        546.7373541914858,
+        522.7263076530242,
+        532.5787622501281,
+        550.9773855048421,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        491.6000061035156,
+        497.20001220703125,
+        482.20001220703125,
+        485.5,
+        34581,
+        544.7947133293503,
+        521.137041164946,
+        530.7325362795349,
+        549.2596701477173,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        483.1499938964844,
+        488.04998779296875,
+        470.45001220703125,
+        472.04998779296875,
+        65391,
+        542.5694299749824,
+        519.1493145391455,
+        528.431259868297,
+        538.1336848223987,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        470.1499938964844,
+        477.1000061035156,
+        463.1000061035156,
+        475.3999938964844,
+        67231,
+        540.0020015878662,
+        516.9513024436307,
+        526.3516023792064,
+        527.2953224436744,
         "DOWN"
       ]
     ]

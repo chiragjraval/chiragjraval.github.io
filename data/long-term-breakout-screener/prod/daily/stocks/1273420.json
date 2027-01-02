@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273420",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "QUESS",
     "companyName": "Quess Corp",
     "screenerCompanyLink": "https://www.screener.in/company/QUESS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4419.0,
+    "peRatio": 15.7,
+    "description": "Quess Corp Limited (Quess) is India’s leading business services provider, leveraging its extensive domain knowledge and future-ready digital platforms to drive client productivity through outsourced solutions. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1273420: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -33610,6 +33610,58 @@
         328.9048164265718,
         302.73325057746354,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        317.20001220703125,
+        322.0,
+        308.8500061035156,
+        316.04998779296875,
+        151728,
+        335.43677173139963,
+        321.61364624682363,
+        328.4007054997639,
+        302.73325057746354,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        317.0,
+        319.20001220703125,
+        312.04998779296875,
+        313.20001220703125,
+        79018,
+        334.8000360637774,
+        321.2386008172607,
+        327.80459988044106,
+        302.73325057746354,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        313.0,
+        314.1499938964844,
+        299.1499938964844,
+        300.3500061035156,
+        95633,
+        333.9902304885894,
+        320.37238093801454,
+        326.72794914409104,
+        343.6668817181864,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        300.0,
+        308.75,
+        295.0,
+        298.79998779296875,
+        82149,
+        333.0004175282526,
+        319.377385607112,
+        325.6327349734588,
+        339.3151990395318,
+        "DOWN"
       ]
     ]
   },

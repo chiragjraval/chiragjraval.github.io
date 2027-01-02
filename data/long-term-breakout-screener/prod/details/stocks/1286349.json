@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2027-01-02T07:09:55",
+  "entity": {
+    "id": "stock:1286349",
+    "type": "stock",
+    "screenerCompanyId": "1286349",
+    "companyCode": "HOTELPOLO",
+    "companyName": "Hotel Polo Towers",
+    "screenerCompanyLink": "https://www.screener.in/company/HOTELPOLO/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
+      "NSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286349: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  "asOfWeek": "2027-01-01",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2027-01-01",
+        235.14999389648438,
+        237.35000610351562,
+        242.14999389648438,
+        217.9499969482422,
+        235.14999389648438,
+        null,
+        175805,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2026-06-30",
+        38.89,
+        87.79,
+        50.71,
+        24.61,
+        34.14153100000001,
+        19.721119,
+        9.570829,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "HOTELPOLO.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

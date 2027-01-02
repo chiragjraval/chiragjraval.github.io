@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3502",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "TVSMOTOR",
     "companyName": "TVS Motor Co.",
     "screenerCompanyLink": "https://www.screener.in/company/TVSMOTOR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 208991.0,
+    "peRatio": 54.2,
+    "description": "TVS Motor Company Ltd (TVSM) is engaged in manufacturing two-wheelers and its accessories; it currently manufactures a wide range of two-wheelers and three-wheelers. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TVSMOTOR.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3502: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TVSMOTOR.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22132,6 +22131,22 @@
         3805.0976101171013,
         3818.8087127347617,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        4346.0,
+        4240.0,
+        4361.7998046875,
+        4210.39990234375,
+        4346.0,
+        3952.99786775279,
+        80677,
+        232486.60585794662,
+        62.24345752565867,
+        4050.6583794435487,
+        3820.9918176554015,
+        3818.8087127347617,
+        "UP"
       ]
     ]
   },
@@ -26310,10 +26325,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 4257.0,
-      "holdWeeks": 20,
-      "returnPct": -3.166375258818377,
+      "exitDate": "2027-01-01",
+      "exitPrice": 4346.0,
+      "holdWeeks": 21,
+      "returnPct": -1.1418996652160285,
       "momentumScore": 57.35870794339134,
       "fundamentalsScore": 78.65853658536585,
       "fundamentalsQuarter": "2026-06-30",
@@ -26349,10 +26364,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 4257.0,
-      "holdWeeks": 4,
-      "returnPct": -7.109186928790933,
+      "exitDate": "2027-01-01",
+      "exitPrice": 4346.0,
+      "holdWeeks": 5,
+      "returnPct": -5.167142680884518,
       "momentumScore": 74.79957652834736,
       "fundamentalsScore": 78.9156626506024,
       "fundamentalsQuarter": "2026-09-30",

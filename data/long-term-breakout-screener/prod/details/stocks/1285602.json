@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285602",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SHREEJISPG",
     "companyName": "Shreeji Ship. Gl",
     "screenerCompanyLink": "https://www.screener.in/company/SHREEJISPG/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 11462.0,
+    "peRatio": 74.5,
+    "description": "Incorporated in 1995, Shreeji Shipping Global Limited is a shipping and logistics company focusing on dry-bulk cargo. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1285602: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1156,6 +1155,22 @@
         598.9122819746583,
         790.8852980548434,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        685.9500122070312,
+        943.7999877929688,
+        962.4500122070312,
+        685.9500122070312,
+        685.9500122070312,
+        631.4332527198612,
+        5845538,
+        5199000.72631338,
+        0.0,
+        655.505030397131,
+        602.3255262974964,
+        1052.535482891359,
+        "DOWN"
       ]
     ]
   },
@@ -1403,10 +1418,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 938.2999877929688,
-      "holdWeeks": 31,
-      "returnPct": 115.87484204967753,
+      "exitDate": "2027-01-01",
+      "exitPrice": 685.9500122070312,
+      "holdWeeks": 32,
+      "returnPct": 57.81663909798562,
       "momentumScore": 45.45454545454545,
       "fundamentalsScore": 87.5,
       "fundamentalsQuarter": "2026-03-31",

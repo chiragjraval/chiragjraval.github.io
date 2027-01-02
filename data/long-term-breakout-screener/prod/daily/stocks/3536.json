@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3536",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "UNIONBANK",
     "companyName": "Union Bank (I)",
     "screenerCompanyLink": "https://www.screener.in/company/UNIONBANK/consolidated/",
-    "marketCap": 149810.0,
-    "peRatio": 6.81,
-    "description": "Union Bank of India is engaged in the Business of Banking Services, Government Business ,Merchant Banking, Agency Business  Insurance, Mutual Funds, Wealth Management etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 3536: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78264,6 +78266,58 @@
         195.23928331922482,
         198.2613324185008,
         214.81257943813355,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        195.0,
+        196.89999389648438,
+        191.52000427246094,
+        196.89999389648438,
+        7426535,
+        200.94388502083606,
+        195.09342923895957,
+        198.20794659410802,
+        213.8783463244008,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        197.58999633789062,
+        198.11000061035156,
+        192.97999572753906,
+        196.02999877929688,
+        10819809,
+        200.8327522988563,
+        195.01054949341366,
+        198.12253687588014,
+        213.8783463244008,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        195.5,
+        200.27000427246094,
+        195.5,
+        198.4600067138672,
+        18000388,
+        200.81068374880155,
+        195.02974363092684,
+        198.13577098717377,
+        213.8783463244008,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        198.3000030517578,
+        198.3000030517578,
+        193.8300018310547,
+        197.14999389648438,
+        8471128,
+        200.71222568225082,
+        194.98269493289266,
+        198.0971130620487,
+        213.8783463244008,
         "DOWN"
       ]
     ]

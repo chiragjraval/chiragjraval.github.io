@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286187",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "VARMORA",
     "companyName": "Varmora Granito",
     "screenerCompanyLink": "https://www.screener.in/company/VARMORA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2908.0,
+    "peRatio": 32.2,
+    "description": "Varmora Granito Limited, incorporated in 2003, manufactures and markets ceramic and vitrified tiles, including Glazed Vitrified Tiles (GVT), Polished Vitrified Tiles (PVT), and ceramic tiles. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286187: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -797,6 +796,58 @@
         137.04812746340139,
         130.40971704190386,
         133.6581002274607,
+        123.11937186403038,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        139.72999572753906,
+        139.72999572753906,
+        133.14999389648438,
+        134.3699951171875,
+        379500,
+        137.15329876787737,
+        130.5171788793384,
+        133.68601767411664,
+        123.11937186403038,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        135.0,
+        135.0,
+        126.72000122070312,
+        128.75,
+        324969,
+        137.068855678941,
+        130.36826995154877,
+        133.49244835356308,
+        123.11937186403038,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        129.22999572753906,
+        134.0,
+        126.87999725341797,
+        132.9499969482422,
+        1352138,
+        136.9485083974139,
+        130.23147494377895,
+        133.47117574943286,
+        123.11937186403038,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        132.0,
+        134.8000030517578,
+        129.9499969482422,
+        131.7899932861328,
+        896498,
+        136.86425328581953,
+        130.2204365910128,
+        133.40524702538187,
         123.11937186403038,
         "UP"
       ]

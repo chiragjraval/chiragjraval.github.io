@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273461",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SPAL",
     "companyName": "S P Apparels",
     "screenerCompanyLink": "https://www.screener.in/company/SPAL/consolidated/",
-    "marketCap": 2863.0,
-    "peRatio": 26.7,
-    "description": "The company was established in 1989, it is a leading manufacturer and exporter of knitted garments for infants and children in India. These are manufactured at the integrated facilities that allow providing end-to-end garment manufacturing services from greige fabric to finished products. [1] , Mr. P. Sundararajan is the Chairman and Managing Director of our Company. [2] . The company provides end-to-end garment manufacturing from greige fabric to finished products including bodysuits, sleepsuits, tops, and bottoms. [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SPAL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SPAL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273461: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -33310,6 +33311,58 @@
         206.70716516398582,
         194.46699054703956,
         200.5511242681853,
+        194.12048442726376,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        230.0,
+        230.14999389648438,
+        213.3000030517578,
+        226.39999389648438,
+        887044,
+        207.62649178094654,
+        195.20554005702851,
+        201.5648054300794,
+        194.12048442726376,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        225.14999389648438,
+        232.3000030517578,
+        220.64999389648438,
+        221.25,
+        290164,
+        208.59408045823326,
+        196.20336177622286,
+        202.3367738445861,
+        194.12048442726376,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        220.10000610351562,
+        221.85000610351562,
+        213.0500030517578,
+        214.89999389648438,
+        281008,
+        209.11392067961688,
+        196.86401437526348,
+        202.82944914073897,
+        194.12048442726376,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        215.0,
+        226.89999389648438,
+        209.0,
+        225.4499969482422,
+        584783,
+        209.81141374694502,
+        197.3399353801551,
+        203.7165294469156,
         194.12048442726376,
         "UP"
       ]

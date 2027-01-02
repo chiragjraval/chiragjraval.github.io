@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2660",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "RAMCOSYS",
     "companyName": "Ramco Systems",
     "screenerCompanyLink": "https://www.screener.in/company/RAMCOSYS/consolidated/",
-    "marketCap": 2094.0,
-    "peRatio": 41.3,
-    "description": "Incorporated in 1997, Ramco Systems Ltd develops ERP Software solutions, and provides that with related solutions and services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for RAMCOSYS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for RAMCOSYS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2660: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21922,6 +21923,22 @@
         31.658951909438194,
         586.2403053438779,
         518.7472341171102,
+        727.3343497239653,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        531.5,
+        570.0499877929688,
+        570.0499877929688,
+        522.5499877929688,
+        531.5,
+        547.1308686321669,
+        5876,
+        176297.0010802496,
+        12.165197548628068,
+        585.6053909301169,
+        518.896361712242,
         727.3343497239653,
         "DOWN"
       ]

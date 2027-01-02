@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275359",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "INOXGREEN",
     "companyName": "Inox Green",
     "screenerCompanyLink": "https://www.screener.in/company/INOXGREEN/consolidated/",
-    "marketCap": 5117.0,
-    "peRatio": 37.1,
-    "description": "Incorporated in 2012, Inox Green Energy Services Limited is one of the major wind power operation and maintenance (\"O&M\") service providers within India. The company is a subsidiary of Inox Wind Limited (\"IWL\"), and part of the Inox GFL group of companies. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275359: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -13161,6 +13162,58 @@
         121.09770263713371,
         123.83363214138699,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        121.81999969482422,
+        129.0,
+        121.0,
+        124.12999725341797,
+        2072134,
+        124.32016225878489,
+        118.07403510706723,
+        121.21661615149779,
+        106.36421727297991,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        124.12999725341797,
+        124.1500015258789,
+        119.12000274658203,
+        120.22000122070312,
+        636630,
+        124.31348928886702,
+        118.11505344587174,
+        121.17753321303525,
+        106.36421727297991,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        120.22000122070312,
+        122.1500015258789,
+        114.80999755859375,
+        115.58000183105469,
+        591518,
+        124.22864663149494,
+        117.98544341107653,
+        120.95802217844778,
+        106.36421727297991,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        115.58000183105469,
+        118.5,
+        114.58999633789062,
+        117.4800033569336,
+        357266,
+        124.0039938224167,
+        117.85228862389278,
+        120.82162928348644,
+        106.36421727297991,
+        "UP"
       ]
     ]
   },

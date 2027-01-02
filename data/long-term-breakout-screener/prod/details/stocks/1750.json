@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1750",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "KENNAMET",
     "companyName": "Kennametal India",
     "screenerCompanyLink": "https://www.screener.in/company/KENNAMET/",
-    "marketCap": 6973.0,
-    "peRatio": 25.7,
-    "description": "Kennametal India Ltd was incorporated in 1938, it is a 75% subsidiary of Kennametal Inc. It manufactures carbide tools and special-purpose machines for automotive, defense, railways, infrastructure and General engineering segments. The manufacturing unit is in Bengaluru. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KENNAMET.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for KENNAMET.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1750: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -30065,6 +30067,22 @@
         3436.6586332642314,
         3113.8097372469006,
         4301.828419683297,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3190.800048828125,
+        3304.75,
+        3304.75,
+        3022.0,
+        3190.800048828125,
+        3252.9631737757354,
+        4819,
+        19330.185742348724,
+        56.46083871639439,
+        3431.485745685242,
+        3110.209355394081,
+        4176.148165605593,
         "DOWN"
       ]
     ]

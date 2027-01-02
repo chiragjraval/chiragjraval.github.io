@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1542",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "IRB",
     "companyName": "IRB Infra.Devl.",
     "screenerCompanyLink": "https://www.screener.in/company/IRB/consolidated/",
-    "marketCap": 18685.0,
-    "peRatio": 16.9,
+    "marketCap": 17924.0,
+    "peRatio": 16.2,
     "description": "IRB Infrastructure Developers Ltd is an infrastructure development and construction company in India with extensive experience in the roads and highways sector. It is also in other business segments in the infrastructure sector, including maintenance of roads, construction, airport development and real estate. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for IRB.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -60364,6 +60365,58 @@
         16.76977874673667,
         16.956941689074576,
         16.915461151357572,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        15.600000381469727,
+        15.699999809265137,
+        15.430000305175781,
+        15.5600004196167,
+        5339666,
+        17.154002771468008,
+        16.717238415695068,
+        16.9021596785076,
+        16.721915133496594,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        15.600000381469727,
+        15.670000076293945,
+        15.34000015258789,
+        15.369999885559082,
+        6922184,
+        17.095806587343535,
+        16.663229072043805,
+        16.842074980744915,
+        16.645223660201257,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        15.369999885559082,
+        15.489999771118164,
+        14.149999618530273,
+        14.359999656677246,
+        28059991,
+        17.03283377102097,
+        16.564671054258962,
+        16.744738693526575,
+        16.248200931784893,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        14.5,
+        14.680000305175781,
+        14.199999809265137,
+        14.630000114440918,
+        15773118,
+        16.94056579196822,
+        16.47193884857293,
+        16.66180776885655,
+        15.869381319258258,
         "DOWN"
       ]
     ]

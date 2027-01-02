@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273172",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "LALPATHLAB",
     "companyName": "Dr Lal Pathlabs",
     "screenerCompanyLink": "https://www.screener.in/company/LALPATHLAB/consolidated/",
-    "marketCap": 32497.0,
-    "peRatio": 53.6,
-    "description": "Dr. Lal PathLabs Limited is one of India’s leading consumer healthcare brand in diagnostic services. It has an integrated nationwide network, where patients and healthcare providers are offered a broad range of diagnostic and related healthcare tests and services for use in: core testing, patient diagnosis and the prevention, monitoring and treatment of disease and other health conditions. The services of DLPL are aimed at individual patients, hospitals and other healthcare providers and corporates. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for LALPATHLAB.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for LALPATHLAB.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273172: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9235,6 +9236,22 @@
         1722.0223926826382,
         1689.6925061392008,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1980.199951171875,
+        1941.199951171875,
+        1985.5,
+        1906.5,
+        1980.199951171875,
+        1776.1261102254457,
+        672583,
+        1701012.0051106366,
+        74.59016393442623,
+        1834.8904339715095,
+        1729.256808655868,
+        1689.6925061392008,
+        "UP"
       ]
     ]
   },
@@ -11091,10 +11108,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1941.199951171875,
-      "holdWeeks": 20,
-      "returnPct": 1.1041641235351562,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1980.199951171875,
+      "holdWeeks": 21,
+      "returnPct": 3.135414123535152,
       "momentumScore": 89.6584440227704,
       "fundamentalsScore": 82.55813953488371,
       "fundamentalsQuarter": "2026-06-30",
@@ -11247,10 +11264,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1941.199951171875,
-      "holdWeeks": 25,
-      "returnPct": 14.28907572398439,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1980.199951171875,
+      "holdWeeks": 26,
+      "returnPct": 16.585219380151607,
       "momentumScore": 79.88505747126436,
       "fundamentalsScore": 82.14285714285714,
       "fundamentalsQuarter": "2026-03-31",

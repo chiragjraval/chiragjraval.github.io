@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3429",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "TIPSMUSIC",
     "companyName": "Tips Music",
     "screenerCompanyLink": "https://www.screener.in/company/TIPSMUSIC/",
-    "marketCap": 9720.0,
-    "peRatio": 42.8,
-    "description": "Tips Industries Limited, incorporated in 1996, is engaged in the business of Production and Distribution of motion Pictures and acquisition and exploitation of Music of Rights. The co is also a leading producer of Punjabi films in the country. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TIPSMUSIC.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TIPSMUSIC.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3429: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -84455,6 +84456,58 @@
         758.8777446215172,
         732.853676422807,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        778.2999877929688,
+        778.2999877929688,
+        763.0499877929688,
+        772.4000244140625,
+        8251,
+        774.3875368207853,
+        747.1082672848562,
+        759.4080301035779,
+        732.853676422807,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        764.3499755859375,
+        767.4500122070312,
+        754.3499755859375,
+        757.0499877929688,
+        14183,
+        774.1154770320106,
+        747.3922558456829,
+        759.3155578561029,
+        732.853676422807,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        758.9000244140625,
+        771.0499877929688,
+        754.0499877929688,
+        759.0,
+        9643,
+        773.9952617677345,
+        747.6533433730275,
+        759.3031830382166,
+        732.853676422807,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        762.0,
+        763.0999755859375,
+        750.6500244140625,
+        754.75,
+        3309,
+        773.5679956429582,
+        747.7708602765975,
+        759.1246268406395,
+        732.853676422807,
+        "UP"
       ]
     ]
   },
@@ -84470,7 +84523,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 10.0,
       "observedCloseRatio": 10.692546702259989,
-      "observedAdjCloseRatio": 10.692548330621015,
+      "observedAdjCloseRatio": 10.692547654688953,
       "symbol": "TIPSMUSIC.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 419,

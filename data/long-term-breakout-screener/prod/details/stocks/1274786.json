@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274786",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "CAMS",
     "companyName": "Cams Services",
     "screenerCompanyLink": "https://www.screener.in/company/CAMS/",
-    "marketCap": 17444.0,
-    "peRatio": 37.5,
-    "description": "The company is a mutual funds transfer agency. It provides investor services, distributor services and asset management companies (AMC) services.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CAMS.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for CAMS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274786: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5250,6 +5252,22 @@
         714.1473531325331,
         650.7413155594586,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        700.5499877929688,
+        715.0,
+        721.6500244140625,
+        682.0,
+        700.5499877929688,
+        733.982724888684,
+        1192749,
+        759340.9505168161,
+        19.0,
+        760.117322755249,
+        712.8866726175319,
+        650.7413155594586,
+        "UP"
       ]
     ]
   },
@@ -6419,10 +6437,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 721.0,
-      "holdWeeks": 32,
-      "returnPct": -12.3191036479102,
+      "exitDate": "2027-01-01",
+      "exitPrice": 700.5499877929688,
+      "holdWeeks": 33,
+      "returnPct": -14.806032081646237,
       "momentumScore": 66.54135338345864,
       "fundamentalsScore": 87.5,
       "fundamentalsQuarter": "2026-03-31",

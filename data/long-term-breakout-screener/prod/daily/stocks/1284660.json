@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284660",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "PARKHOTELS",
     "companyName": "Apeejay Surrend.",
     "screenerCompanyLink": "https://www.screener.in/company/PARKHOTELS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2109.0,
+    "peRatio": 33.6,
+    "description": "Incorporated in 1987, Apeejay Surrendra Park Hotels Ltd is in the business of providing Hospitality and Yacht on hire [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284660: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9248,6 +9247,58 @@
         104.4229748732639,
         101.50885520543991,
         102.6986131364928,
+        106.03358287305987,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        100.05000305175781,
+        101.61000061035156,
+        99.0,
+        101.0,
+        127165,
+        104.31266215707126,
+        101.4104687267952,
+        102.63200085663033,
+        106.03358287305987,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        101.0,
+        101.69999694824219,
+        100.16999816894531,
+        100.9000015258789,
+        79585,
+        104.2102046979015,
+        101.3618228225658,
+        102.56407931424792,
+        106.03358287305987,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        101.19999694824219,
+        102.13999938964844,
+        97.0999984741211,
+        97.56999969482422,
+        199583,
+        104.12902017600922,
+        101.19469245596012,
+        102.36823305466267,
+        106.03358287305987,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        97.55000305175781,
+        99.37000274658203,
+        97.11000061035156,
+        98.83000183105469,
+        104163,
+        103.94239204152187,
+        101.0345084620147,
+        102.22947888903099,
         106.03358287305987,
         "DOWN"
       ]

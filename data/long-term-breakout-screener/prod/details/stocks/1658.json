@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1658",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for JUBLFOOD.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1658: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14130,6 +14131,22 @@
         486.4286394065575,
         456.1109494723467,
         491.6185313668042,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        404.54998779296875,
+        412.45001220703125,
+        417.95001220703125,
+        398.79998779296875,
+        404.54998779296875,
+        467.1372545916145,
+        11834867,
+        10945023.520277197,
+        32.865497076023395,
+        483.7432030457918,
+        453.8634607790378,
+        490.14121817377327,
         "DOWN"
       ]
     ]

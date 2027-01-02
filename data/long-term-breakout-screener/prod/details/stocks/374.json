@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:374",
     "type": "stock",
@@ -18,7 +18,7 @@
       "Failed to fetch Screener market cap for company 374: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20484,22 @@
         18.213421762207158,
         21.779627937325497,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        15.6899995803833,
+        16.229999542236328,
+        16.25,
+        15.300000190734863,
+        15.6899995803833,
+        18.855419293819168,
+        12174368,
+        68923554.94974321,
+        44.24116045200163,
+        19.93795866095442,
+        18.09916993587491,
+        20.94216516457378,
+        "DOWN"
       ]
     ]
   },
@@ -23938,10 +23954,10 @@
       "weeksToBreak": 15,
       "isLongTerm": false,
       "isAth": false,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
       "exitPrice": 16.229999542236328,
-      "holdWeeks": 17,
+      "holdWeeks": 18,
       "returnPct": -32.205517208961034,
       "momentumScore": 85.08607689578264,
       "fundamentalsScore": 55.48780487804878,

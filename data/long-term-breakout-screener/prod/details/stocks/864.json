@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:864",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "DSSL",
     "companyName": "Dynacons Sys.",
     "screenerCompanyLink": "https://www.screener.in/company/DSSL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1381.0,
+    "peRatio": 15.0,
+    "description": "Dynacons Systems & Solutions Ltd is a Mumbai-based digital-infrastructure/system-integration company delivering data-centre & cloud, network/cybersecurity, digital-workplace and managed-services solutions, mainly to BFSI, government/PSUs and large enterprises. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 3 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 8 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for DSSL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 864: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for DSSL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20483,22 @@
         16.413817122885185,
         1173.795306660075,
         1048.6136586946661,
+        1336.578299258714,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1047.8499755859375,
+        1066.449951171875,
+        1105.699951171875,
+        1019.0,
+        1047.8499755859375,
+        1096.8628463515608,
+        11841,
+        32313.43704476568,
+        18.484939915885302,
+        1171.1249005624986,
+        1047.4523387458557,
         1336.578299258714,
         "DOWN"
       ]

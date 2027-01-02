@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2236",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "NESTLEIND",
     "companyName": "Nestle India",
     "screenerCompanyLink": "https://www.screener.in/company/NESTLEIND/",
-    "marketCap": 248637.0,
-    "peRatio": 61.7,
+    "marketCap": 252609.0,
+    "peRatio": 62.7,
     "description": "Nestle India Limited is a subsidiary of Nestle which is a Swiss MNC. The company operates in the Food segment.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78681,6 +78681,58 @@
         1302.4703298712006,
         1239.023740979468,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1286.0,
+        1293.4000244140625,
+        1274.0,
+        1293.4000244140625,
+        642378,
+        1315.3339877760945,
+        1287.6777570586298,
+        1302.1146316179795,
+        1239.023740979468,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1293.4000244140625,
+        1293.9000244140625,
+        1277.0999755859375,
+        1288.9000244140625,
+        858675,
+        1314.4934401932696,
+        1287.2629420989165,
+        1301.5964117276299,
+        1239.023740979468,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1288.9000244140625,
+        1300.5999755859375,
+        1282.0999755859375,
+        1290.0999755859375,
+        1273694,
+        1313.9485984439625,
+        1287.0604728238977,
+        1301.1455710946223,
+        1239.023740979468,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1290.0999755859375,
+        1295.300048828125,
+        1277.4000244140625,
+        1283.800048828125,
+        625031,
+        1313.2172827727534,
+        1286.6816317097866,
+        1300.4653545351518,
+        1239.023740979468,
+        "UP"
       ]
     ]
   },
@@ -78696,7 +78748,7 @@
       "boundaryDate": "2010-01-08",
       "splitRatio": 4.17366170821072,
       "observedCloseRatio": 4.225442410999418,
-      "observedAdjCloseRatio": 4.2254430310633895,
+      "observedAdjCloseRatio": 4.225442155202701,
       "symbol": "NESTLEIND.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1863,

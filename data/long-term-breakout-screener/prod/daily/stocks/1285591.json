@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285591",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ALLTIME",
     "companyName": "All Time Plastic",
     "screenerCompanyLink": "https://www.screener.in/company/ALLTIME/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1210.0,
+    "peRatio": 31.8,
+    "description": "Incorporated in 1971, All Time Plastics Ltd manufactures and exports plastic houseware products [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285591: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4400,6 +4399,58 @@
         197.4895496588244,
         181.2345536288743,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        187.6999969482422,
+        195.0,
+        184.1999969482422,
+        185.27000427246094,
+        34575,
+        201.53643724887635,
+        193.9943178075619,
+        197.01035180053563,
+        181.2345536288743,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        183.10000610351562,
+        185.39999389648438,
+        181.8300018310547,
+        182.75,
+        20430,
+        200.90363554878255,
+        193.51728580848322,
+        196.45112231816168,
+        181.2345536288743,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        183.0,
+        187.0,
+        176.0,
+        177.55999755859375,
+        36035,
+        200.3583949390264,
+        192.83033342383683,
+        195.71029389621785,
+        202.61070403310782,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        176.07000732421875,
+        179.89999389648438,
+        175.5399932861328,
+        179.14999389648438,
+        9498,
+        199.55610470206398,
+        192.15228086941707,
+        195.06087036681654,
+        198.0276274042111,
+        "DOWN"
       ]
     ]
   },

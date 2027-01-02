@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274767",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "NDRAUTO",
     "companyName": "NDR Auto Compon.",
     "screenerCompanyLink": "https://www.screener.in/company/NDRAUTO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1887.0,
+    "peRatio": 26.8,
+    "description": "Incorporated in 2019, NDR Auto Components manufacturing seat frames and seat trims for passenger cars and utility vehicles [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NDRAUTO.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274767: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NDRAUTO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -20626,6 +20625,58 @@
         714.1327010009435,
         727.7101196326673,
         669.9328555954628,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        758.1500244140625,
+        775.0,
+        752.0,
+        769.0,
+        26329,
+        743.3587193160679,
+        715.6176931185536,
+        729.3293306274646,
+        685.6601155958015,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        770.0,
+        796.7000122070312,
+        765.0,
+        792.4500122070312,
+        38653,
+        745.4505347235566,
+        717.554254172728,
+        731.8046514737222,
+        701.2841064776276,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        796.0499877929688,
+        799.25,
+        777.0499877929688,
+        788.25,
+        29383,
+        747.5603176755741,
+        719.8874201970511,
+        734.018194553184,
+        709.8806805710757,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        792.2000122070312,
+        793.4000244140625,
+        766.1500244140625,
+        781.9500122070312,
+        11866,
+        749.3579532339462,
+        721.7016399702674,
+        735.8978736768644,
+        709.8806805710757,
         "UP"
       ]
     ]

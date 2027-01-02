@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:604",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Failed to fetch Screener market cap for company 604: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16195,6 +16196,22 @@
         32.545153345997534,
         28.47408059371683,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        31.690000534057617,
+        31.969999313354492,
+        32.25,
+        31.0,
+        31.690000534057617,
+        33.41486775078533,
+        24151213,
+        46660134.483150996,
+        56.046747967479675,
+        34.549862638287216,
+        32.484559097134884,
+        28.47408059371683,
+        "UP"
       ]
     ]
   },
@@ -19300,10 +19317,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 31.8700008392334,
-      "holdWeeks": 4,
-      "returnPct": -8.550926155995619,
+      "exitDate": "2027-01-01",
+      "exitPrice": 31.690000534057617,
+      "holdWeeks": 5,
+      "returnPct": -9.067426336933782,
       "momentumScore": 69.1717791411043,
       "fundamentalsScore": 71.71052631578948,
       "fundamentalsQuarter": "2026-09-30",

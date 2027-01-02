@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:580",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "CANTABIL",
     "companyName": "Cantabil Retail",
     "screenerCompanyLink": "https://www.screener.in/company/CANTABIL/",
-    "marketCap": 2179.0,
-    "peRatio": 22.3,
+    "marketCap": 1957.0,
+    "peRatio": 20.0,
     "description": "Incorporated in 1989, Cantabil Retail India Ltd manufactures and retails readymade garments [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for CANTABIL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -51980,6 +51980,58 @@
         261.9241740757079,
         252.4084661424139,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        262.0,
+        265.7900085449219,
+        258.4700012207031,
+        260.5400085449219,
+        50863,
+        265.9977832194664,
+        257.0863648481766,
+        261.8698930745006,
+        252.4084661424139,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        261.1099853515625,
+        262.9200134277344,
+        255.3000030517578,
+        256.5799865722656,
+        33396,
+        265.87708636488867,
+        257.01631144439546,
+        261.6624457606875,
+        252.4084661424139,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        256.0,
+        256.3699951171875,
+        243.97000122070312,
+        245.8800048828125,
+        87815,
+        265.5042592571357,
+        256.5046914356232,
+        261.04352651057474,
+        278.3175433339979,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        243.4199981689453,
+        244.0,
+        233.5399932861328,
+        235.60000610351562,
+        122027,
+        264.66095497254213,
+        255.60411503760398,
+        260.04574139657245,
+        267.80479077061767,
+        "DOWN"
       ]
     ]
   },

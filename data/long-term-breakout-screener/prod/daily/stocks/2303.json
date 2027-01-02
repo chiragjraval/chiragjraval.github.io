@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2303",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "NTPC",
     "companyName": "NTPC",
     "screenerCompanyLink": "https://www.screener.in/company/NTPC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 306318.0,
+    "peRatio": 10.3,
+    "description": "NTPC (National Thermal Power Corporation) Ltd along with its subsidiaries/ associates & JVs is primarily involved in generation and sale of bulk power to State power utilities. Other business of the group includes providing consultancy, project management & supervision, energy trading, oil & gas exploration and coal mining. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.2:1 on 2019-03-19 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for NTPC.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2303: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NTPC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -71089,6 +71089,58 @@
         323.9812584080636,
         317.5238375945169,
         320.94946763268524,
+        305.13497416831984,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        316.0,
+        319.0,
+        312.6000061035156,
+        319.0,
+        5447857,
+        323.7859149410807,
+        317.3307461634972,
+        320.87301792159957,
+        305.13497416831984,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        317.0,
+        317.95001220703125,
+        314.04998779296875,
+        317.0,
+        5773760,
+        323.55705601033367,
+        317.20208897249614,
+        320.72113486585056,
+        305.13497416831984,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        316.04998779296875,
+        320.6000061035156,
+        310.0,
+        312.29998779296875,
+        15901200,
+        323.4410932688898,
+        316.9196541108296,
+        320.3908938041689,
+        305.13497416831984,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        313.20001220703125,
+        316.0,
+        311.3999938964844,
+        316.0,
+        5333960,
+        323.14928568971766,
+        316.70319684752195,
+        320.21870189027993,
         305.13497416831984,
         "UP"
       ]

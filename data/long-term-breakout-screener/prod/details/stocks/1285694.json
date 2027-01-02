@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285694",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PACEDIGITK",
     "companyName": "Pace Digitek",
     "screenerCompanyLink": "https://www.screener.in/company/PACEDIGITK/consolidated/",
-    "marketCap": 3605.0,
-    "peRatio": 10.9,
-    "description": "Incorporated in 2007, Pace Digitek provides solutions for telecom infra and solar industries. It is involved in the manufacturing, installation and commissioning of DC Power systems, lithium batteries, monitoring systems and inverter. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285694: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1056,6 +1057,22 @@
         17.56756756756757,
         185.69663359683094,
         169.6321174284914,
+        186.3353799181246,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        155.57000732421875,
+        169.89999389648438,
+        172.0,
+        152.5,
+        155.57000732421875,
+        175.63287491533117,
+        2401931,
+        8908656.917045679,
+        1.3157894736842106,
+        185.1595107106807,
+        168.96026968619762,
         186.3353799181246,
         "DOWN"
       ]

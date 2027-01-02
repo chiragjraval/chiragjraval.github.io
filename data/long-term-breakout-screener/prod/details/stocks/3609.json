@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3609",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "VHL",
     "companyName": "Vardhman Hold.",
     "screenerCompanyLink": "https://www.screener.in/company/VHL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1079.0,
+    "peRatio": 3.41,
+    "description": "Incorporated in 1962, Vardhman Holdings Ltd is in the business of lending and investing activities [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 21 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3609: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20481,22 @@
         40.01823493220779,
         3638.7729082183887,
         3409.1508407204883,
+        3819.058200744933,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3404.5,
+        3525.0,
+        3650.0,
+        3370.0,
+        3404.5,
+        3510.5812350529045,
+        6053,
+        3736.0339766682887,
+        36.29203820387859,
+        3639.2131863274712,
+        3407.6155136334105,
         3819.058200744933,
         "DOWN"
       ]

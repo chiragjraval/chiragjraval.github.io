@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2283",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "NITTAGELA",
     "companyName": "Nitta Gelatin",
     "screenerCompanyLink": "https://www.screener.in/company/NITTAGELA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1528.0,
+    "peRatio": 12.6,
+    "description": "Incorporated in 1975, Nitta Gelatin India Ltd manufactures and sells ossein, gelatin, and collagen peptide [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.33333:1 on 2013-06-19 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for NITTAGELA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2283: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NITTAGELA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85821,6 +85820,58 @@
         1632.9835628656792,
         1653.3027518576043,
         1751.743665186876,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1631.699951171875,
+        1631.699951171875,
+        1587.0,
+        1589.050048828125,
+        116,
+        1682.2731410355614,
+        1631.1802858905546,
+        1650.7830380133112,
+        1751.743665186876,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1637.699951171875,
+        1637.699951171875,
+        1580.0,
+        1584.0,
+        129,
+        1680.5251728056128,
+        1629.173215855631,
+        1648.1640953461224,
+        1751.743665186876,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1630.800048828125,
+        1630.800048828125,
+        1566.0,
+        1566.5999755859375,
+        48,
+        1678.5751679437506,
+        1626.695834841685,
+        1644.9655024143503,
+        1749.817488732756,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1560.0,
+        1580.0,
+        1517.0,
+        1576.5,
+        305,
+        1674.7094750832114,
+        1622.394037396913,
+        1642.2805807510424,
+        1703.6757178868243,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1599",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JAYKAY",
     "companyName": "Jaykay Enter.",
     "screenerCompanyLink": "https://www.screener.in/company/JAYKAY/consolidated/",
-    "marketCap": 3130.0,
-    "peRatio": 80.3,
+    "marketCap": 3004.0,
+    "peRatio": 77.1,
     "description": "Incorporated in 1961, Jaykay Enterprises Ltd is in the business of additive manufacturing, prototyping, 3D printing etc. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "weekly supertrend set to null on 2 date(s) (2002-09-06, 2002-09-13): calculated value must be positive (received -0.2576634497826096); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 2 date(s) (2002-09-06, 2002-09-13): calculated value must be positive (received -0.2576634497826096); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79031,6 +79032,58 @@
         206.7965808216057,
         195.36883265186586,
         200.17835510713246,
+        186.6403675727554,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        210.0,
+        210.0,
+        201.25,
+        207.5,
+        30853,
+        206.92220510311137,
+        195.5994666655182,
+        200.4654784362645,
+        186.6403675727554,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        206.0,
+        211.35000610351562,
+        203.0,
+        206.10000610351562,
+        17415,
+        207.09584435802918,
+        195.8896836590273,
+        200.68644030556848,
+        186.6403675727554,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        207.25,
+        209.14999389648438,
+        198.3000030517578,
+        199.60000610351562,
+        25416,
+        207.17639924189018,
+        195.98420598815397,
+        200.6438350427429,
+        186.6403675727554,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        199.10000610351562,
+        200.0,
+        194.14999389648438,
+        196.39999389648438,
+        20267,
+        206.8949718206396,
+        195.91227610220614,
+        200.47740989975236,
         186.6403675727554,
         "UP"
       ]

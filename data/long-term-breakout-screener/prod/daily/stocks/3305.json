@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3305",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SUZLON",
     "companyName": "Suzlon Energy",
     "screenerCompanyLink": "https://www.screener.in/company/SUZLON/consolidated/",
-    "marketCap": 43338.0,
-    "peRatio": 19.2,
+    "marketCap": 42370.0,
+    "peRatio": 18.8,
     "description": "Suzlon Energy Limited is a wind-first group spanning turbine technology/manufacturing, project development/execution, and renewable-asset O&M. It has installed 22+ GW across 17 countries; key subsidiaries include Suzlon Global Services, SE Forge, and Renom. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SUZLON.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -67956,6 +67957,58 @@
         35.89927534554929,
         36.32267881948553,
         34.23766836804504,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        31.100000381469727,
+        33.189998626708984,
+        30.719999313354492,
+        32.20000076293945,
+        153170471,
+        36.80498959699025,
+        35.69616648154165,
+        36.161005170209215,
+        34.23766836804504,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        32.0,
+        32.08000183105469,
+        31.440000534057617,
+        32.0,
+        43997022,
+        36.619695959110416,
+        35.529258013012864,
+        35.99782849686768,
+        34.23766836804504,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        31.90999984741211,
+        32.2400016784668,
+        30.139999389648438,
+        30.479999542236328,
+        58868935,
+        36.447943242222436,
+        35.317914537586816,
+        35.78144304766646,
+        34.23766836804504,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        30.479999542236328,
+        30.93000030517578,
+        29.950000762939453,
+        30.799999237060547,
+        45108820,
+        36.23155332312257,
+        35.107408115051626,
+        35.586092309995635,
+        33.97295683609399,
         "DOWN"
       ]
     ]

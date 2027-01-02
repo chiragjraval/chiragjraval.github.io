@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274649",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "RVNL",
     "companyName": "Rail Vikas",
     "screenerCompanyLink": "https://www.screener.in/company/RVNL/consolidated/",
-    "marketCap": 37885.0,
-    "peRatio": 41.2,
-    "description": "Rail Vikas Nigam Ltd was Incorporated in 2003 by the Govt. of India, it is engaged in the business of implementing various types of Rail infrastructure projects assigned by MoR including doubling, gauge conversion, new lines, railway electrification, major bridges, workshops, Production Units and sharing of freight revenue with Railways as per the concession agreement entered into with Ministry of Railway. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274649: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -24781,6 +24783,58 @@
         188.5354727339662,
         190.94560200025668,
         195.80652245147994,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        183.5,
+        184.3699951171875,
+        181.02999877929688,
+        182.75,
+        5146404,
+        193.89662145034706,
+        188.2411404220184,
+        190.62420584338386,
+        195.80652245147994,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        183.5,
+        184.22999572753906,
+        179.10000610351562,
+        179.8000030517578,
+        7143506,
+        193.51753808866832,
+        187.88266456639082,
+        190.1997273025358,
+        195.80652245147994,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        180.0,
+        183.6999969482422,
+        171.86000061035156,
+        172.75,
+        8576661,
+        193.13253647531826,
+        187.25432480340888,
+        189.5154242710638,
+        195.27095742552868,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        172.75,
+        173.89999389648438,
+        170.3000030517578,
+        173.89999389648438,
+        4556758,
+        192.37831911928558,
+        186.58944944059903,
+        188.90305445245286,
+        188.92185850914768,
         "DOWN"
       ]
     ]

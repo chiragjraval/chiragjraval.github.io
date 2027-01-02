@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:319",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ATUL",
     "companyName": "Atul",
     "screenerCompanyLink": "https://www.screener.in/company/ATUL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 14180.0,
+    "peRatio": 18.4,
+    "description": "Atul Ltd. is a diversified and integrated Indian chemical company (a part of Lalbhai Group, Gujarat). The products of the company are used in various Industries and come mainly under two segments, Life Science Chemicals and Performance and Other Chemicals under 9 Businesses. [1] Since its incorporation, the company has manufactured many products for the first time in India Dyes including Vat Dyes, crop care chemicals, Phosgene, Carbamite, 2,4-D Acid, para Cresol, tissue culture raised date palms. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 319: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79031,58 @@
         5198.5384883924835,
         5249.242005493005,
         5183.633631576134,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        4864.0,
+        4869.5,
+        4801.0,
+        4811.5,
+        12819,
+        5299.935619705696,
+        5182.948743749641,
+        5232.075652336417,
+        5140.32026841852,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        4802.5,
+        4837.0,
+        4725.0,
+        4754.5,
+        22064,
+        5281.781281678022,
+        5164.989969484949,
+        5213.347195382047,
+        5089.163241576668,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        4782.0,
+        4818.5,
+        4721.5,
+        4739.0,
+        17381,
+        5263.6133882788845,
+        5147.598205975735,
+        5194.745344582751,
+        5076.446917419002,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        4739.0,
+        4779.0,
+        4714.0,
+        4744.5,
+        10452,
+        5244.608941679712,
+        5130.594354761,
+        5177.088664403036,
+        5041.802225677101,
         "DOWN"
       ]
     ]

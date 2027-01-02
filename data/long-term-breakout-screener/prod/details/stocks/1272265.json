@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1272265",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "IRCON",
     "companyName": "Ircon Intl.",
     "screenerCompanyLink": "https://www.screener.in/company/IRCON/consolidated/",
-    "marketCap": 10007.0,
-    "peRatio": 20.5,
+    "marketCap": 9585.0,
+    "peRatio": 19.6,
     "description": "Ircon International Limited (IRCON) commenced its business in 1976 as a railway construction company, it diversified progressively since 1985 as an integrated engineering and construction PSU specializing in large and technologically complex infrastructure projects in various sectors such as railways, highways, etc. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for IRCON.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -6928,6 +6929,22 @@
         12.995049504950494,
         133.23265105944967,
         123.37953767938012,
+        125.69348463717738,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        101.45999908447266,
+        106.5999984741211,
+        107.79000091552734,
+        99.06999969482422,
+        101.45999908447266,
+        126.4699523696712,
+        9755316,
+        17362338.25949388,
+        9.135802469135802,
+        132.2349000734135,
+        122.4262224642995,
         125.69348463717738,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2138",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "MPHASIS",
     "companyName": "Mphasis",
     "screenerCompanyLink": "https://www.screener.in/company/MPHASIS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 43522.0,
+    "peRatio": 21.5,
+    "description": "Mphasis a global Information Technology (IT) solutions provider specializing in providing cloud and cognitive services, applies next-generation technology to help enterprises transform businesses globally.(Source : 202003 Annual Report Page No:36)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MPHASIS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2138: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for MPHASIS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20865,6 +20865,22 @@
         47.95871438786647,
         2519.275177654234,
         2348.570756493784,
+        2623.912834244873,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        2284.0,
+        2270.0,
+        2300.0,
+        2225.0,
+        2284.0,
+        2420.7107692510126,
+        39271,
+        225224.4100643748,
+        44.82905141606831,
+        2510.676151079558,
+        2343.72484447442,
         2623.912834244873,
         "DOWN"
       ]

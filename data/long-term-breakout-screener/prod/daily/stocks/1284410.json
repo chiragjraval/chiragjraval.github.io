@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284410",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SENCO",
     "companyName": "Senco Gold",
     "screenerCompanyLink": "https://www.screener.in/company/SENCO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4416.0,
+    "peRatio": 7.26,
+    "description": "Incorporated in 1994, Senco Gold Limited is a Pan-India jewelry retailer and is the largest organized jewelry retail player in the Eastern region of India based on the number of stores [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SENCO.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1284410: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SENCO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11095,6 +11094,58 @@
         300.9888007278334,
         304.8802259665662,
         291.6937576835556,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        276.0,
+        276.04998779296875,
+        271.1499938964844,
+        272.6499938964844,
+        274935,
+        308.5735194551529,
+        299.8186514403295,
+        303.6162952971512,
+        291.6937576835556,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        273.29998779296875,
+        275.3999938964844,
+        272.1499938964844,
+        272.79998779296875,
+        114511,
+        307.27259688422475,
+        298.73360604645325,
+        302.4078126499284,
+        291.6937576835556,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        273.20001220703125,
+        276.95001220703125,
+        265.04998779296875,
+        265.8999938964844,
+        357430,
+        306.0834759164917,
+        297.4126798404343,
+        300.9761334831267,
+        291.6937576835556,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        266.95001220703125,
+        269.75,
+        261.25,
+        266.6000061035156,
+        394636,
+        304.65863372368807,
+        295.99453553296627,
+        299.62805005647533,
+        287.99354611131974,
         "DOWN"
       ]
     ]

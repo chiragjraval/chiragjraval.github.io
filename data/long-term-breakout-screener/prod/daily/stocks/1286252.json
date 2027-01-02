@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286252",
     "type": "stock",
@@ -12,11 +12,12 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Failed to fetch Screener market cap for company 1286252: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -611,6 +612,58 @@
         296.1000061035156,
         309.95001220703125,
         385032,
+        null,
+        null,
+        null,
+        282.77252368534084,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        309.95001220703125,
+        321.0,
+        304.79998779296875,
+        319.1499938964844,
+        672442,
+        null,
+        null,
+        null,
+        282.77252368534084,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        322.0,
+        332.95001220703125,
+        318.20001220703125,
+        319.6000061035156,
+        374290,
+        null,
+        null,
+        null,
+        282.77252368534084,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        322.79998779296875,
+        330.45001220703125,
+        311.6499938964844,
+        315.8999938964844,
+        564889,
+        null,
+        null,
+        null,
+        282.77252368534084,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        319.0,
+        325.0,
+        312.0,
+        323.70001220703125,
+        185532,
         null,
         null,
         null,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1826",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "BSOFT",
     "companyName": "Birlasoft Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/BSOFT/consolidated/",
-    "marketCap": 7322.0,
-    "peRatio": 11.4,
-    "description": "Birlasoft is engaged in Computer programming, consultancy, and related activities. It provides software development and IT consulting to its customers predominantly in Banking, Financial Services, and Insurance, Life Sciences and Services, Energy Resources and Utilities, and Manufacturing. The Company’s registered office is in Pune. It is part of The CK Birla Group, Birlasoft, comprising over 10,000 plus professionals. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BSOFT.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BSOFT.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1826: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20484,22 @@
         342.8585601474364,
         315.8177693084279,
         338.85562733550273,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        261.3999938964844,
+        265.25,
+        266.20001220703125,
+        256.04998779296875,
+        261.3999938964844,
+        323.6661018608845,
+        4941101,
+        11007953.10034496,
+        38.52930230136097,
+        339.852342581146,
+        313.4739347391942,
+        331.71199601829494,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273407",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "MGL",
     "companyName": "Mahanagar Gas",
     "screenerCompanyLink": "https://www.screener.in/company/MGL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10743.0,
+    "peRatio": 15.9,
+    "description": "Mahanagar Gas Ltd is engaged in the business of City gas distribution (CGD), presently supplying natural gas in the city of Mumbai including adjoining areas and the Raigad District in the state of Maharashtra. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1273407: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -33687,6 +33686,58 @@
         1103.3857346083914,
         1078.838385636606,
         1091.4946443115773,
+        1128.2699020356054,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1112.0,
+        1124.0,
+        1110.4000244140625,
+        1118.800048828125,
+        60839,
+        1104.1941371727683,
+        1080.0760969612122,
+        1092.5654444886968,
+        1128.2699020356054,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1116.0999755859375,
+        1125.800048828125,
+        1110.300048828125,
+        1118.0,
+        87281,
+        1105.0414278259195,
+        1081.261349975601,
+        1093.5628780381596,
+        1128.2699020356054,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1115.0,
+        1124.199951171875,
+        1066.5,
+        1077.199951171875,
+        164867,
+        1105.7927424669374,
+        1080.6824735059695,
+        1092.9211946316386,
+        1128.2699020356054,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1073.0999755859375,
+        1116.5,
+        1071.0,
+        1109.5999755859375,
+        90373,
+        1106.2126349192145,
+        1080.302768662598,
+        1093.5752644729837,
         1128.2699020356054,
         "DOWN"
       ]

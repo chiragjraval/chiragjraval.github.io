@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274807",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "EQUITASBNK",
     "companyName": "Equitas Sma. Fin",
     "screenerCompanyLink": "https://www.screener.in/company/EQUITASBNK/",
-    "marketCap": 5536.0,
-    "peRatio": 7.87,
-    "description": "Equitas Small Finance Bank Ltd before acquiring small bank license, operated as a wholly-owned subsidiary of Equitas Holding Ltd. The holding entity started its operations in 2007 in the microfinance segment & diversified into vehicle & housing finance in 2011. Also entered into SME & LAP in 2013. It merged with the other two subsidiaries named Equitas Microfinance Ltd & Equitas Housing Finance Ltd & formed a bank. After receiving a license in Sept 2016 the company commenced operations under Equitas small finance Bank. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274807: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -19789,6 +19791,58 @@
         54.19890669034295,
         55.16258338245182,
         52.78609355182167,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        49.599998474121094,
+        49.65999984741211,
+        48.5,
+        48.619998931884766,
+        2252995,
+        56.1560818201103,
+        53.97542015346676,
+        54.9060114432139,
+        52.78609355182167,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        48.79999923706055,
+        48.869998931884766,
+        47.560001373291016,
+        47.91999816894531,
+        3249469,
+        55.87035307939558,
+        53.72383510326379,
+        54.632050138340624,
+        52.78609355182167,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        48.0,
+        48.599998474121094,
+        46.439998626708984,
+        47.06999969482422,
+        5701000,
+        55.585241134090694,
+        53.43819445712438,
+        54.33549914055567,
+        52.78609355182167,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        47.06999969482422,
+        47.59000015258789,
+        46.52000045776367,
+        47.40999984741211,
+        1993416,
+        55.271702272070975,
+        53.16689273165926,
+        54.063910932981415,
+        52.58842633689544,
         "DOWN"
       ]
     ]

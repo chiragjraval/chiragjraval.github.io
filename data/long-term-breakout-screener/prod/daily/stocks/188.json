@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:188",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "ANDHRSUGAR",
     "companyName": "Andhra Sugars",
     "screenerCompanyLink": "https://www.screener.in/company/ANDHRSUGAR/consolidated/",
-    "marketCap": 1055.0,
-    "peRatio": 9.51,
+    "marketCap": 1048.0,
+    "peRatio": 9.46,
     "description": "Incorporated in 1947, Andhra Sugars Limited is a manufacturer of Sugar, Industrial Alcohol, Chlor Alkali Products, Aspirin, Sulphuric Acid, Liquid & Solid Propellants. It also generates power for captive use [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79045,6 +79045,58 @@
         82.15907496851034,
         85.85839325829913,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        77.77999877929688,
+        78.19000244140625,
+        76.19999694824219,
+        77.81999969482422,
+        67128,
+        83.87186551066478,
+        80.56216885562785,
+        81.98891515385598,
+        85.85839325829913,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        76.83000183105469,
+        77.52999877929688,
+        76.48999786376953,
+        76.69999694824219,
+        85269,
+        83.6231648545327,
+        80.40247587555497,
+        81.7815065967731,
+        85.66365442548893,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        76.5999984741211,
+        78.69999694824219,
+        75.7300033569336,
+        77.12000274658203,
+        215001,
+        83.43009944644288,
+        80.21924165913845,
+        81.59870252421659,
+        85.66365442548893,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        76.51000213623047,
+        77.44999694824219,
+        76.0999984741211,
+        76.77999877929688,
+        74345,
+        83.19558562298404,
+        80.0577027107064,
+        81.40973374990602,
+        84.99135696727544,
+        "DOWN"
       ]
     ]
   },
@@ -79060,7 +79112,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.044459683809343,
-      "observedAdjCloseRatio": 5.0444608036107885,
+      "observedAdjCloseRatio": 5.044461018076724,
       "symbol": "ANDHRSUGAR.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 798,
@@ -79073,7 +79125,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.1999999896616022,
       "observedCloseRatio": 0.2,
-      "observedAdjCloseRatio": 0.19999996835321768,
+      "observedAdjCloseRatio": 0.19999995972228168,
       "symbol": "ANDHRSUGAR.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 797,

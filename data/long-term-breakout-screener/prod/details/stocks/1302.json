@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1302",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HEIDELBERG",
     "companyName": "Heidelberg Cem.",
     "screenerCompanyLink": "https://www.screener.in/company/HEIDELBERG/",
-    "marketCap": 2544.0,
-    "peRatio": 22.4,
+    "marketCap": 2532.0,
+    "peRatio": 22.3,
     "description": "Heidelberg Cement India is the Indian subsidiary of HeidelbergCement Group, Germany. The Company has its operations in Central India at Damoh (Madhya Pradesh), Jhansi (Uttar Pradesh), and in Southern India at Ammasandra (Karnataka). [1] The company sells under the MyCem and MyCem Power brand. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 31 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25905,6 +25906,22 @@
         150.5930114846121,
         143.4709308538727,
         129.6518186591703,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        111.7699966430664,
+        112.44999694824219,
+        113.55000305175781,
+        108.56999969482422,
+        111.7699966430664,
+        144.88543813882166,
+        321764,
+        639774.3424841565,
+        7.428952286139737,
+        149.14034448724527,
+        142.10226688685117,
+        127.20764013492807,
         "DOWN"
       ]
     ]

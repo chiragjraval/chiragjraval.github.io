@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:667",
     "type": "stock",
@@ -8,18 +8,20 @@
     "companyCode": "CUB",
     "companyName": "City Union Bank",
     "screenerCompanyLink": "https://www.screener.in/company/CUB/",
-    "marketCap": 19631.0,
-    "peRatio": 13.2,
-    "description": "City Union Bank Limited is a banking company. The Bank's segments include Treasury, Corporate and Wholesale Banking, Retail Banking and Other Banking Operations.(Source : Company Web-site )",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.1:1 on 2017-07-13 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.1:1 on 2018-07-10 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.33333:1 on 2026-06-12 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for CUB.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CUB.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 667: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79073,6 +79075,58 @@
         212.92058240478286,
         216.81870391856162,
         222.90097939940847,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        197.0,
+        199.57000732421875,
+        192.80999755859375,
+        197.99000549316406,
+        5951198,
+        221.3786695983273,
+        212.1319320186578,
+        216.08032358815387,
+        222.90097939940847,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        197.99000549316406,
+        199.24000549316406,
+        192.8300018310547,
+        193.3000030517578,
+        7054645,
+        220.51048669224247,
+        211.37499357992826,
+        215.1869776847658,
+        222.90097939940847,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        194.0,
+        195.57000732421875,
+        188.0,
+        190.5800018310547,
+        8354595,
+        219.53242867781017,
+        210.45832716502912,
+        214.22199823952224,
+        219.48166381286873,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        190.42999267578125,
+        192.11000061035156,
+        187.0,
+        192.11000061035156,
+        6580405,
+        218.45703934183143,
+        209.53839276640053,
+        213.354861077594,
+        216.01499462396467,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:837",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "DIVISLAB",
     "companyName": "Divi's Lab.",
     "screenerCompanyLink": "https://www.screener.in/company/DIVISLAB/consolidated/",
-    "marketCap": 343888.0,
-    "peRatio": 101.0,
-    "description": "Incorporated in 1990, Divis Laboratories Ltd manufactures and exports API's, Intermediates and Nutraceutical ingredients [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for DIVISLAB.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for DIVISLAB.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 837: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -19907,6 +19909,22 @@
         8491.312991579609,
         10818.353443058088,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        13080.0,
+        12929.0,
+        13298.0,
+        12736.0,
+        13080.0,
+        8960.806265085026,
+        3969316,
+        2486964.5822291113,
+        97.54673228793459,
+        9155.074052756203,
+        8657.771305635311,
+        11069.41809875228,
+        "UP"
       ]
     ]
   },
@@ -23761,10 +23779,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 12929.0,
-      "holdWeeks": 22,
-      "returnPct": 78.0853994490358,
+      "exitDate": "2027-01-01",
+      "exitPrice": 13080.0,
+      "holdWeeks": 23,
+      "returnPct": 80.16528925619835,
       "momentumScore": 62.066005953988316,
       "fundamentalsScore": 79.50819672131148,
       "fundamentalsQuarter": "2026-06-30",

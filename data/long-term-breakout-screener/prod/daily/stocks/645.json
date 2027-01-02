@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:645",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "UGROCAP",
     "companyName": "Ugro Capital",
     "screenerCompanyLink": "https://www.screener.in/company/UGROCAP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1133.0,
+    "peRatio": 5.25,
+    "description": "U GRO Capital limited is a technology-focused (data-centric & technology-enabled approach), small business lending platform. The company is focused on addressing the capital needs of small businesses operating in select eight sectors by providing customized loan solutions. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 4 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 645: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80633,6 +80632,58 @@
         78.41217820121273,
         72.45216331068549,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        75.83999633789062,
+        76.27999877929688,
+        74.81999969482422,
+        75.80000305175781,
+        17686,
+        80.09789920419477,
+        76.91886391556471,
+        78.30973996005764,
+        72.45216331068549,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        76.16999816894531,
+        76.16999816894531,
+        70.86000061035156,
+        71.79000091552734,
+        66052,
+        79.9438638694791,
+        76.68126143300734,
+        78.05406391909568,
+        82.69918666274602,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        71.5,
+        72.94000244140625,
+        69.76000213623047,
+        70.18000030517578,
+        27077,
+        79.66920263700567,
+        76.4098394998004,
+        77.74527711070668,
+        80.56977092615892,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        69.98999786376953,
+        75.0,
+        69.63999938964844,
+        71.44000244140625,
+        87173,
+        79.48609665124074,
+        76.1443555739121,
+        77.49801143740079,
+        80.56977092615892,
+        "DOWN"
       ]
     ]
   },

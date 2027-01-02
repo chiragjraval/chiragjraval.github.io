@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284639",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "EPACK",
     "companyName": "Epack Durable",
     "screenerCompanyLink": "https://www.screener.in/company/EPACK/consolidated/",
-    "marketCap": 1283.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2019, EPACK Durable Limited is an Original Design Manufacturer (ODM) of room air conditioners (RAC). [1]",
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284639: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9363,6 +9365,58 @@
         152.52512987586573,
         154.79263957384717,
         151.4735270153881,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        136.60000610351562,
+        138.2899932861328,
+        133.25999450683594,
+        134.1300048828125,
+        149913,
+        157.6691773542196,
+        151.7696343711979,
+        153.98234017419875,
+        150.25616317493328,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        133.8000030517578,
+        134.88999938964844,
+        128.38999938964844,
+        129.52000427246094,
+        349121,
+        156.77587625756976,
+        150.8527859405489,
+        153.02303288393455,
+        146.62305174025246,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        130.0,
+        131.08999633789062,
+        121.0999984741211,
+        122.44999694824219,
+        480187,
+        155.7685868489549,
+        149.6860099614733,
+        151.8240902982211,
+        142.57674388068034,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        121.94999694824219,
+        128.6999969482422,
+        121.19999694824219,
+        124.19999694824219,
+        223065,
+        154.70707351951518,
+        148.56891141193483,
+        150.74079251979057,
+        142.03356877544923,
         "DOWN"
       ]
     ]

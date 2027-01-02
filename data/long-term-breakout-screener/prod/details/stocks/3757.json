@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3757",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "WINDMACHIN",
     "companyName": "Windsor Machines",
     "screenerCompanyLink": "https://www.screener.in/company/WINDMACHIN/consolidated/",
-    "marketCap": null,
+    "marketCap": 2689.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1963, Windsor Machines Ltd is in the business of manufacturing plastic processing machinery [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 23 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for WINDMACHIN.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3757: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for WINDMACHIN.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22565,6 +22564,22 @@
         276.6971067851582,
         243.29074412544563,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        260.45001220703125,
+        274.8500061035156,
+        279.6000061035156,
+        254.9499969482422,
+        260.45001220703125,
+        288.8140931633518,
+        11425,
+        54565.748138445,
+        29.872744074270898,
+        303.559269180988,
+        275.84427894841645,
+        243.29074412544563,
+        "UP"
       ]
     ]
   },
@@ -24834,6 +24849,12 @@
     {
       "peakDate": "2026-08-21",
       "peakPrice": 324.95001220703125,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 374.6499938964844,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

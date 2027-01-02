@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3720",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "ZFCVINDIA",
     "companyName": "ZF Commercial",
     "screenerCompanyLink": "https://www.screener.in/company/ZFCVINDIA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 21963.0,
+    "peRatio": 43.2,
+    "description": "Operating under the ZF WABCO brand and part of ZF Group Commercial Vehicle Control Systems Division, WABCO INDIA Limited is India’s market leader for advanced braking systems, conventional braking products and related air assisted technologies and systems in India. It also provides software development and other services. Its headquarter is in Chennai, India",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ZFCVINDIA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3720: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ZFCVINDIA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80631,6 +80631,58 @@
         2117.4611898979174,
         2144.839238573921,
         2101.1594480881504,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1949.699951171875,
+        1953.25,
+        1923.8499755859375,
+        1935.0,
+        1758,
+        2170.1356907484515,
+        2109.868593258232,
+        2136.6102488259244,
+        2098.449351926011,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1941.699951171875,
+        2001.550048828125,
+        1937.0,
+        1990.25,
+        3362,
+        2163.524489104517,
+        2103.089432738301,
+        2130.870631224908,
+        2098.449351926011,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1993.75,
+        1993.75,
+        1913.0,
+        1925.8499755859375,
+        4537,
+        2156.866666002379,
+        2095.6349451799365,
+        2122.830605513576,
+        2098.449351926011,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1929.8499755859375,
+        1968.050048828125,
+        1895.75,
+        1956.8499755859375,
+        4173,
+        2149.4620927798596,
+        2087.7963198787625,
+        2116.321561202688,
+        2098.449351926011,
         "DOWN"
       ]
     ]

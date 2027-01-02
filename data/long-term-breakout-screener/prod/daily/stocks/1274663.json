@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274663",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "542669",
     "companyName": "BMW Industries",
     "screenerCompanyLink": "https://www.screener.in/company/542669/consolidated/",
-    "marketCap": 1058.0,
-    "peRatio": 11.6,
-    "description": "BMW Industries Ltd is primarily engaged in manufacturing, processing and selling of steel products consisting of engineering and other products and services  related to the same. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274663: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -24457,6 +24458,58 @@
         48.78053593532768,
         49.605484199800976,
         52.24835766158988,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        47.04999923706055,
+        47.79999923706055,
+        46.150001525878906,
+        46.439998626708984,
+        44846,
+        50.714200747757076,
+        48.67737772319243,
+        49.481347510660115,
+        52.24835766158988,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        46.5,
+        47.349998474121094,
+        46.150001525878906,
+        46.689998626708984,
+        26830,
+        50.582271246830175,
+        48.57826493114092,
+        49.37188284854438,
+        52.24835766158988,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        46.689998626708984,
+        47.5,
+        45.0,
+        45.41999816894531,
+        90744,
+        50.46139786460154,
+        48.43794081619422,
+        49.216906978756185,
+        52.24538310593138,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        45.119998931884766,
+        46.68000030517578,
+        44.61000061035156,
+        45.2599983215332,
+        68204,
+        50.3131077642319,
+        48.28782551400432,
+        49.061734090237636,
+        51.66184516154918,
         "DOWN"
       ]
     ]

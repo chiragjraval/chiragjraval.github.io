@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3374",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "TTML",
     "companyName": "Tata Tele. Mah.",
     "screenerCompanyLink": "https://www.screener.in/company/TTML/",
-    "marketCap": null,
+    "marketCap": 5486.0,
     "peRatio": null,
-    "description": null,
+    "description": "Tata Teleservices Ltd is engaged in the business of Wired and wireless telecommunication activities and holds a Unified License with Access Service Authorisation in  Maharashtra and Goa and also as in Internet Service Provider Category  The co. is focused on providing various wireline voice, data, and managed telecom services. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.13333:1 on 2013-08-07 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for TTML.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3374: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TTML.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -84753,6 +84753,58 @@
         33.08935250230438,
         33.63460750289655,
         32.51511184047915,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        29.389999389648438,
+        29.450000762939453,
+        28.079999923706055,
+        28.219999313354492,
+        5172644,
+        34.264354833065504,
+        32.89290730314366,
+        33.42226992683608,
+        31.943132117990125,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        28.280000686645508,
+        29.6299991607666,
+        28.110000610351562,
+        28.540000915527344,
+        7128866,
+        34.082615394936134,
+        32.70534233479887,
+        33.230808396980834,
+        31.943132117990125,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        28.540000915527344,
+        28.65999984741211,
+        27.0,
+        27.06999969482422,
+        3931603,
+        33.86996380483715,
+        32.48160341970872,
+        32.989208055719786,
+        31.31268622402232,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        27.100000381469727,
+        27.440000534057617,
+        26.799999237060547,
+        27.309999465942383,
+        2440255,
+        33.61780838245364,
+        32.25879541254605,
+        32.766493993375576,
+        30.44641794494284,
         "DOWN"
       ]
     ]

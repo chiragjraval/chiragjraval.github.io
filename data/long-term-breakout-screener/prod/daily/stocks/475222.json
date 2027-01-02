@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:475222",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ORIENTCEM",
     "companyName": "Orient Cement",
     "screenerCompanyLink": "https://www.screener.in/company/ORIENTCEM/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2166.0,
+    "peRatio": 11.1,
+    "description": "Orient Cement Ltd is primarily engaged in the manufacture and sale of Cement and its manufacturing facilities at present are located at Devapur in Telangana, Chittapur in Karnataka and Jalgaon in Maharashtra. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 475222: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -43152,6 +43151,58 @@
         120.40997275281862,
         116.66667832494966,
         118.15777957926817,
+        114.10945231261248,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        105.69999694824219,
+        107.29000091552734,
+        103.26000213623047,
+        106.37999725341797,
+        1399746,
+        119.89546405331701,
+        116.1409263175489,
+        117.69590576256816,
+        114.10945231261248,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        105.69000244140625,
+        107.61000061035156,
+        104.55999755859375,
+        105.77999877929688,
+        305493,
+        119.41368117320073,
+        115.68677224857028,
+        117.22861529263596,
+        114.10945231261248,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        105.16000366210938,
+        110.0,
+        103.05000305175781,
+        104.05999755859375,
+        632345,
+        119.04451720562423,
+        115.1912126722247,
+        116.71219891090882,
+        114.10945231261248,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        104.0,
+        105.3499984741211,
+        102.94000244140625,
+        104.16999816894531,
+        132472,
+        118.50747725536921,
+        114.71077305532985,
+        116.22034790142007,
         114.10945231261248,
         "DOWN"
       ]

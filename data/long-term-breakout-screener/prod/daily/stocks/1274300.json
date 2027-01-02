@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274300",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "BDL",
     "companyName": "Bharat Dynamics",
     "screenerCompanyLink": "https://www.screener.in/company/BDL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 39112.0,
+    "peRatio": 80.1,
+    "description": "Bharat Dynamics (BDL), is a Government of India Enterprise. It is engaged in the manufacturing of guided missiles and allied defence equipments [1] [2] .",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BDL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274300: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BDL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28136,6 +28136,58 @@
         1128.9113903143086,
         1096.8432211960408,
         1111.9255856175982,
+        1049.592158907721,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1115.0999755859375,
+        1117.5999755859375,
+        1091.0,
+        1104.0,
+        597533,
+        1128.467805423,
+        1096.6140752667843,
+        1111.6147783384768,
+        1049.592158907721,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1100.0,
+        1103.0999755859375,
+        1070.0,
+        1073.800048828125,
+        977385,
+        1127.4729885666447,
+        1095.5703860406359,
+        1110.1318477694433,
+        1049.592158907721,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1074.0999755859375,
+        1088.800048828125,
+        1037.199951171875,
+        1076.699951171875,
+        697867,
+        1125.956402694546,
+        1093.281349379116,
+        1108.8207930009112,
+        1049.592158907721,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1057.300048828125,
+        1070.699951171875,
+        1041.0999755859375,
+        1070.699951171875,
+        623999,
+        1123.7894830269902,
+        1091.2350209950698,
+        1107.3258580272234,
         1049.592158907721,
         "UP"
       ]

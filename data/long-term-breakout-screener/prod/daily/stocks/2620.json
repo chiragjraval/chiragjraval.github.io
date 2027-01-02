@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2620",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "RADICO",
     "companyName": "Radico Khaitan",
     "screenerCompanyLink": "https://www.screener.in/company/RADICO/consolidated/",
-    "marketCap": 56506.0,
-    "peRatio": 70.3,
+    "marketCap": 57749.0,
+    "peRatio": 71.9,
     "description": "Incorporated in the year 1943, Radico Khaitan is one of the most recognised IMFL (Indian Made Foreign Liquor) brands in India. [1] The company was initially known as Rampur Distillery Company and was focussed on distillation and bottling for branded players  and canteen stores of armed forces. Later on in  the year 1997, Radico Khaitan  ventured into its own branded IMFL products and launched its first brand  8PM whisky which became its millionarie brand within a year of its launch. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -75781,6 +75782,58 @@
         4472.557715401606,
         4641.120807144548,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        4235.0,
+        4249.0,
+        4187.7001953125,
+        4229.39990234375,
+        202147,
+        4523.485642434838,
+        4400.149619659,
+        4463.022114889534,
+        4580.088840115209,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        4240.0,
+        4240.0,
+        4185.2001953125,
+        4185.2001953125,
+        202850,
+        4512.368558417786,
+        4391.720230468942,
+        4452.1271376512195,
+        4554.604907275563,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        4199.89990234375,
+        4357.0,
+        4190.10009765625,
+        4350.0,
+        1512831,
+        4506.275673773951,
+        4383.813558593934,
+        4448.122151860976,
+        4554.604907275563,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        4325.0,
+        4359.0,
+        4284.0,
+        4350.0,
+        175696,
+        4500.500157155365,
+        4379.899301394173,
+        4444.274224337017,
+        4554.604907275563,
+        "DOWN"
       ]
     ]
   },
@@ -75796,7 +75849,7 @@
       "boundaryDate": "2006-01-06",
       "splitRatio": 4.999999822777758,
       "observedCloseRatio": 4.857740552074459,
-      "observedAdjCloseRatio": 4.857739181409725,
+      "observedAdjCloseRatio": 4.857742583405067,
       "symbol": "RADICO.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 657,

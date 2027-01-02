@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1415",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "INDSWFTLAB",
     "companyName": "Ind-Swift Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/INDSWFTLAB/consolidated/",
-    "marketCap": 2573.0,
-    "peRatio": 28.0,
-    "description": "Incorporated in 1995, Ind-Swift Laboratories Ltd is a pharmaceutical company focused on finished dosage formulations (FDF). Co. manufactures tablets, capsules, ointments, injectables, liquids and dry syrups across therapies including gynaecology, paediatrics, cardiology, diabetology and dermatology. Operations span domestic formulations and international markets through own brands, contract manufacturing and out-licensing. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for INDSWFTLAB.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for INDSWFTLAB.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1415: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85025,6 +85027,58 @@
         323.5453837271764,
         331.5405362602078,
         357.23249622123643,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        298.5,
+        304.04998779296875,
+        287.6499938964844,
+        289.6000061035156,
+        23716,
+        340.5898794094991,
+        322.1377213808747,
+        329.89580958739634,
+        349.61331653965476,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        289.5,
+        297.3999938964844,
+        283.29998779296875,
+        284.75,
+        13274,
+        338.8961584089887,
+        320.6146730048784,
+        328.1253856820083,
+        342.96698580121665,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        284.5,
+        291.3999938964844,
+        273.20001220703125,
+        278.20001220703125,
+        26480,
+        337.03356372222385,
+        318.75527454221776,
+        326.16752789867587,
+        335.11529301943483,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        275.0,
+        296.75,
+        275.0,
+        294.54998779296875,
+        34342,
+        335.4538161252739,
+        317.03938142291514,
+        324.92762436511873,
+        335.11529301943483,
         "DOWN"
       ]
     ]

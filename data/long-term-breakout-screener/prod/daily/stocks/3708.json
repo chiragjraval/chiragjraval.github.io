@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3708",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "VOLTAS",
     "companyName": "Voltas",
     "screenerCompanyLink": "https://www.screener.in/company/VOLTAS/consolidated/",
-    "marketCap": 37688.0,
-    "peRatio": 77.6,
-    "description": "Voltas is engaged in the business of air conditioning, refrigeration, electro - mechanical projects as an EPC contractor both in domestic and international geographies (Middle East and Singapore) and engineering product services for mining, water management and treatment, construction equipments and textile industry. Voltas was created 6 decades ago when Tata Sons joined hands with a swiss company Volkart Brothers. Voltas is also one of the most reputed engineering solution providers specializing in project management. [1] The company has 5,000+ Customer sites actively managed across India [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3708: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79071,6 +79072,58 @@
         1167.411418321904,
         1125.05809224933,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1128.9000244140625,
+        1154.0,
+        1117.300048828125,
+        1138.199951171875,
+        703018,
+        1183.6843596569865,
+        1147.489397459189,
+        1166.2658705905303,
+        1125.05809224933,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1138.199951171875,
+        1147.5999755859375,
+        1133.300048828125,
+        1146.699951171875,
+        329440,
+        1182.2692857718475,
+        1146.9329524148334,
+        1165.4985796329358,
+        1125.05809224933,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1136.0999755859375,
+        1151.300048828125,
+        1109.800048828125,
+        1109.800048828125,
+        387571,
+        1181.0548058917016,
+        1145.4767601173155,
+        1163.3143235229434,
+        1237.2608226287075,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1097.699951171875,
+        1097.699951171875,
+        1043.0999755859375,
+        1074.4000244140625,
+        1141251,
+        1177.7859880595515,
+        1141.4619842533398,
+        1159.8274882637716,
+        1186.4496817720867,
+        "DOWN"
       ]
     ]
   },

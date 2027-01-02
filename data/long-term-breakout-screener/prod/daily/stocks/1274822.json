@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274822",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BECTORFOOD",
     "companyName": "Mrs Bectors",
     "screenerCompanyLink": "https://www.screener.in/company/BECTORFOOD/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6707.0,
+    "peRatio": 48.1,
+    "description": "Incorporated in 1995, Mrs. Bectors Food Specialities Ltd  manufactures biscuits and bakery products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BECTORFOOD.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274822: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BECTORFOOD.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -19310,6 +19309,58 @@
         223.15713320830258,
         214.19553726645745,
         218.70280618004043,
+        212.5003476645261,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        226.8699951171875,
+        228.25999450683594,
+        224.55999755859375,
+        225.52000427246094,
+        185256,
+        223.3572454160882,
+        214.60198668967848,
+        218.970147281704,
+        212.5003476645261,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        225.52000427246094,
+        226.99000549316406,
+        219.9199981689453,
+        221.60000610351562,
+        1232683,
+        223.4997065955814,
+        214.81053615945368,
+        219.0732790002064,
+        212.5003476645261,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        222.42999267578125,
+        224.82000732421875,
+        217.2100067138672,
+        218.6999969482422,
+        369685,
+        223.55148309474362,
+        214.90463304394046,
+        219.0586404883647,
+        212.5003476645261,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        219.3800048828125,
+        222.4499969482422,
+        216.00999450683594,
+        221.7899932861328,
+        742039,
+        223.5082875595867,
+        214.94798055228932,
+        219.16575236278698,
         212.5003476645261,
         "UP"
       ]

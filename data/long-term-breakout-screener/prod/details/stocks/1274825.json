@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274825",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "IRFC",
     "companyName": "I R F C",
     "screenerCompanyLink": "https://www.screener.in/company/IRFC/",
-    "marketCap": 99830.0,
-    "peRatio": 13.6,
-    "description": "Incorporated in 1986, Indian Railway Finance Corporation borrows funds from the financial markets to finance the acquisition / creation of assets which are then leased out to the Indian Railways as finance lease [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1274825: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4975,6 +4977,22 @@
         18.617021276595743,
         95.01728969792934,
         89.68112050983171,
+        87.49690568238793,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        74.69999694824219,
+        77.04000091552734,
+        77.80000305175781,
+        73.86000061035156,
+        74.69999694824219,
+        91.330911687563,
+        49656019,
+        59214078.04354634,
+        16.607773851590107,
+        94.34210198631477,
+        89.0606844353423,
         87.49690568238793,
         "DOWN"
       ]

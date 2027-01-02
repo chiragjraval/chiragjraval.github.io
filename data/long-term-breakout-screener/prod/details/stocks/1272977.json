@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1272977",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SYNGENE.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1272977: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9538,6 +9539,22 @@
         54.4973544973545,
         472.20044165037694,
         440.44918484087754,
+        370.18533341859154,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        442.1499938964844,
+        447.6000061035156,
+        452.8500061035156,
+        430.1000061035156,
+        442.1499938964844,
+        454.3163160398751,
+        1812002,
+        6066278.971929592,
+        50.44014084507042,
+        471.4416010406961,
+        440.04333469431435,
         370.18533341859154,
         "UP"
       ]

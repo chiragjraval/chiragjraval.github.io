@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273592",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SFL",
     "companyName": "Sheela Foam",
     "screenerCompanyLink": "https://www.screener.in/company/SFL/consolidated/",
-    "marketCap": 6454.0,
-    "peRatio": 27.4,
-    "description": "Sheela Foam Limited is a leading player in India’s mattress and foam products industry and a  leader in Polyurethane (PU) Foam. It has a nationwide presence in manufacturing PU Foam with a track record, since 1971. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SFL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SFL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273592: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8433,6 +8434,22 @@
         8.734939759036145,
         650.5904822588132,
         600.5645978878142,
+        681.9660362004707,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        571.9000244140625,
+        557.1500244140625,
+        596.9000244140625,
+        553.2000122070312,
+        571.9000244140625,
+        619.7298642760792,
+        23456,
+        96335.15163137081,
+        6.513026052104209,
+        648.4849741080386,
+        598.7071631552345,
         681.9660362004707,
         "DOWN"
       ]

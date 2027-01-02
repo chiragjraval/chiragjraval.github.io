@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:429",
     "type": "stock",
@@ -17,7 +17,7 @@
       "Failed to fetch Screener market cap for company 429: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79059,6 +79059,58 @@
         459.838555682583,
         469.087853401629,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        426.5,
+        427.5,
+        420.3999938964844,
+        424.3999938964844,
+        192937,
+        465.050651396157,
+        453.1777241823751,
+        458.4488081615595,
+        460.201564094181,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        425.0,
+        427.8500061035156,
+        418.95001220703125,
+        420.8999938964844,
+        135630,
+        463.59180256115144,
+        451.8354609676557,
+        456.9763056413605,
+        458.69641775556363,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        421.5,
+        427.0,
+        412.54998779296875,
+        414.5,
+        134239,
+        462.15682991169456,
+        450.2948541764915,
+        455.31056816522874,
+        455.87676529885493,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        414.5,
+        421.0,
+        414.45001220703125,
+        419.3500061035156,
+        195299,
+        460.5428365818242,
+        448.88917409925784,
+        453.90035004516153,
+        452.18159670353975,
+        "DOWN"
       ]
     ]
   },
@@ -79074,7 +79126,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 1.6,
       "observedCloseRatio": 1.6982000207299808,
-      "observedAdjCloseRatio": 1.6982001734629266,
+      "observedAdjCloseRatio": 1.698199057294926,
       "symbol": "BERGEPAINT.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 799,
@@ -79087,7 +79139,7 @@
       "boundaryDate": "2023-09-25",
       "splitRatio": 1.2,
       "observedCloseRatio": 1.094700623269348,
-      "observedAdjCloseRatio": 1.094700539090068,
+      "observedAdjCloseRatio": 1.09470065064604,
       "symbol": "BERGEPAINT.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 5277,
@@ -79100,7 +79152,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.622948522253723,
       "observedCloseRatio": 0.5986731168364849,
-      "observedAdjCloseRatio": 0.5986729239024096,
+      "observedAdjCloseRatio": 0.5986733163656528,
       "symbol": "BERGEPAINT.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 798,

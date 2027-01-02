@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1197",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "GRAPHITE",
     "companyName": "Graphite India",
     "screenerCompanyLink": "https://www.screener.in/company/GRAPHITE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 15021.0,
+    "peRatio": 59.4,
+    "description": "Graphite India Ltd is mainly engaged in the business of manufacturing and selling of graphite & carbon and other products. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for GRAPHITE.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1197: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GRAPHITE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79044,6 +79044,58 @@
         804.9437681709776,
         777.0950306275266,
         789.999320261146,
+        765.2586604379762,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        783.5499877929688,
+        788.0,
+        774.0,
+        777.8499755859375,
+        270565,
+        804.2793066740765,
+        776.9736568774276,
+        789.5228753719222,
+        765.2586604379762,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        778.9500122070312,
+        787.9500122070312,
+        766.0499877929688,
+        769.75,
+        240392,
+        803.6389421851727,
+        776.5452776976449,
+        788.7474684945919,
+        765.2586604379762,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        771.0,
+        778.9000244140625,
+        750.5499877929688,
+        765.7000122070312,
+        388659,
+        802.66878854709,
+        775.5258545641282,
+        787.8436466793934,
+        765.2586604379762,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        767.0,
+        779.0,
+        761.7000122070312,
+        770.4000244140625,
+        239101,
+        801.7406007609296,
+        774.9836646677714,
+        787.1595830611451,
         765.2586604379762,
         "UP"
       ]

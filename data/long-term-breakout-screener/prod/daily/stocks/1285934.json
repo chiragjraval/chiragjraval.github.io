@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285934",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "POWERICA",
     "companyName": "Powerica Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/POWERICA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5345.0,
+    "peRatio": 19.7,
+    "description": "Incorporated in 1984, Powerica Ltd is a power solutions company specializing in diesel generator sets (DG sets) for main and backup use. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285934: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2384,6 +2383,58 @@
         478.2940141108482,
         488.6001527300256,
         501.5538323017664,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        479.0,
+        484.0,
+        456.79998779296875,
+        461.5,
+        81849,
+        498.59533285635604,
+        477.4511111179902,
+        487.5374016425737,
+        501.5538323017664,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        461.20001220703125,
+        461.20001220703125,
+        442.95001220703125,
+        444.1000061035156,
+        63561,
+        497.12884969363745,
+        476.0981268469722,
+        485.83397436653223,
+        501.5538323017664,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        444.54998779296875,
+        452.6499938964844,
+        414.79998779296875,
+        419.8500061035156,
+        116306,
+        495.38458083884717,
+        473.69427825661916,
+        483.2463677679826,
+        500.38601560389463,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        419.1000061035156,
+        425.45001220703125,
+        409.5,
+        416.54998779296875,
+        226357,
+        492.6420487356387,
+        471.17685557988904,
+        480.63082345523696,
+        482.25493204887624,
         "DOWN"
       ]
     ]

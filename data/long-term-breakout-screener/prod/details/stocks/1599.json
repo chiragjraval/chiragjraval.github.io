@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1599",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JAYKAY",
     "companyName": "Jaykay Enter.",
     "screenerCompanyLink": "https://www.screener.in/company/JAYKAY/consolidated/",
-    "marketCap": 3130.0,
-    "peRatio": 80.3,
+    "marketCap": 3004.0,
+    "peRatio": 77.1,
     "description": "Incorporated in 1961, Jaykay Enterprises Ltd is in the business of additive manufacturing, prototyping, 3D printing etc. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "weekly supertrend set to null on 2 date(s) (2002-09-06, 2002-09-13): calculated value must be positive (received -0.2576634497826096); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 2 date(s) (2002-09-06, 2002-09-13): calculated value must be positive (received -0.2576634497826096); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20484,22 @@
         170.43710680470514,
         153.51982452445114,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        196.39999389648438,
+        210.0,
+        211.35000610351562,
+        194.14999389648438,
+        196.39999389648438,
+        181.63662130456052,
+        93951,
+        329714.57383063744,
+        58.63577049491667,
+        194.19397086209872,
+        171.36702394555923,
+        153.51982452445114,
+        "UP"
       ]
     ]
   },
@@ -24298,10 +24315,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 210.14999389648438,
-      "holdWeeks": 10,
-      "returnPct": -10.173115350381135,
+      "exitDate": "2027-01-01",
+      "exitPrice": 196.39999389648438,
+      "holdWeeks": 11,
+      "returnPct": -16.050439641623583,
       "momentumScore": 83.0737070179281,
       "fundamentalsScore": 47.738646895273405,
       "fundamentalsQuarter": "2026-09-30",

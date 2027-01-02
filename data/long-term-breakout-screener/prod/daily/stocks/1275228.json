@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275228",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PARADEEP",
     "companyName": "Paradeep Phosph.",
     "screenerCompanyLink": "https://www.screener.in/company/PARADEEP/consolidated/",
-    "marketCap": 15256.0,
-    "peRatio": 17.6,
+    "marketCap": 14745.0,
+    "peRatio": 17.0,
     "description": "Incorporated in 1981, Paradeep Phosphates Limited is a manufacturer of non-urea fertilizers  and India’s second largest private sector phosphatic company. The company is engaged in manufacturing, trading, distribution, and sales of a variety of complex fertilizers such as DAP, three grades of Nitrogen-Phosphorus-Potassium (namely NPK-10, NPK-12, and NP-20), Zypmite, Phospho-gypsum, and Hydroflorosilicic Acid. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -14745,6 +14746,58 @@
         146.7435880076803,
         141.1058295497218,
         143.87226607766877,
+        138.64035810749522,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        144.8000030517578,
+        148.5,
+        142.00999450683594,
+        147.14999389648438,
+        2089129,
+        146.8124669093399,
+        141.1412869990204,
+        144.00080442350466,
+        138.64035810749522,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        146.0,
+        147.9199981689453,
+        144.5,
+        145.1300048828125,
+        1036392,
+        146.8558995077558,
+        141.27300123435293,
+        144.04508679445792,
+        138.64035810749522,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        145.6999969482422,
+        146.4199981689453,
+        140.14999389648438,
+        141.00999450683594,
+        1596853,
+        146.83880533760635,
+        141.2289617309071,
+        143.92606356749235,
+        138.64035810749522,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        141.0,
+        142.6300048828125,
+        139.36000061035156,
+        140.8300018310547,
+        985444,
+        146.67375433937914,
+        141.15566913794413,
+        143.8046493817497,
         138.64035810749522,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:244384",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "INDUSTOWER",
     "companyName": "Indus Towers",
     "screenerCompanyLink": "https://www.screener.in/company/INDUSTOWER/consolidated/",
-    "marketCap": 94789.0,
-    "peRatio": 13.4,
+    "marketCap": 93734.0,
+    "peRatio": 13.2,
     "description": "Indus Towers Limited is engaged in the business of object of, inter-alia, setting up, operating and maintaining wireless communication towers. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -44905,6 +44906,58 @@
         375.07824202250464,
         378.99366359920344,
         389.41330983628785,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        363.0,
+        364.29998779296875,
+        358.3999938964844,
+        361.3500061035156,
+        1103914,
+        382.71940613198717,
+        374.42419307638625,
+        378.3017554621177,
+        384.7668159779536,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        361.04998779296875,
+        362.04998779296875,
+        354.75,
+        359.20001220703125,
+        5724965,
+        381.90884070692766,
+        373.6526560929986,
+        377.55266749133,
+        381.66513285427936,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        358.3500061035156,
+        364.45001220703125,
+        351.6000061035156,
+        357.25,
+        8276005,
+        381.22418076575525,
+        372.7878462894895,
+        376.7564844524543,
+        381.66513285427936,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        355.0,
+        361.54998779296875,
+        354.54998779296875,
+        358.1000061035156,
+        3426280,
+        380.45264378643026,
+        372.07263615237105,
+        376.0248578505351,
+        381.66513285427936,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1268109",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "KOTIC",
     "companyName": "Kothari Indl",
     "screenerCompanyLink": "https://www.screener.in/company/KOTIC/consolidated/",
-    "marketCap": null,
+    "marketCap": 1025.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1970, Kothari Industrial Corporation Ltd manufactures fertilizers, FMCG and Health Care products [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KOTIC.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1268109: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for KOTIC.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -29815,6 +29814,58 @@
         115.59628316538796,
         117.9890453790856,
         116.77760255126185,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        97.0999984741211,
+        101.9000015258789,
+        97.0999984741211,
+        97.0999984741211,
+        26001,
+        121.19385781654212,
+        114.87093866769122,
+        117.16986706908699,
+        114.689843211663,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        97.69999694824219,
+        97.69999694824219,
+        92.30000305175781,
+        95.5,
+        4923,
+        120.2725299393539,
+        113.98580393765462,
+        116.32006836049536,
+        110.29085705944202,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        96.75,
+        97.80000305175781,
+        90.80000305175781,
+        91.0999984741211,
+        3250,
+        119.39125437513445,
+        113.07655684409004,
+        115.33104601201009,
+        110.16177440525563,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        89.30000305175781,
+        93.80000305175781,
+        88.19999694824219,
+        91.9000015258789,
+        3184,
+        118.38767589186479,
+        112.10100547562541,
+        114.4121815223579,
+        106.95559604920273,
         "DOWN"
       ]
     ]

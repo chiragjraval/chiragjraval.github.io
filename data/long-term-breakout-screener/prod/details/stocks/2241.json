@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2241",
     "type": "stock",
@@ -13,13 +13,14 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for NETWORK18.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 2241: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 9 date(s) (2000-04-28, 2000-05-05, 2000-05-12, and 6 more): calculated value must be positive (received -317.21456298828116); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 9 date(s) (2000-04-28, 2000-05-05, 2000-05-12, and 6 more): calculated value must be positive (received -317.21456298828116); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22451,6 +22452,22 @@
         23.574639521466665,
         33.03636159363735,
         30.447213640334322,
+        29.655072949965266,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        22.139999389648438,
+        24.719999313354492,
+        24.81999969482422,
+        21.860000610351562,
+        22.139999389648438,
+        31.154866871767428,
+        605145,
+        1404451.9289696692,
+        16.51812080536913,
+        32.71415132309566,
+        30.110460188178138,
         29.655072949965266,
         "DOWN"
       ]

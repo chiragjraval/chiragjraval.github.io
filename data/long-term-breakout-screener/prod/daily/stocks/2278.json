@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2278",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "NITCO",
     "companyName": "Nitco",
     "screenerCompanyLink": "https://www.screener.in/company/NITCO/consolidated/",
-    "marketCap": null,
+    "marketCap": 1882.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1966, NITCO Ltd is in the tiles and marble business [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 2278: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -66616,6 +66615,58 @@
         79.97578234402809,
         76.37315903191188,
         77.97721030708645,
+        78.05519218558211,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        71.22000122070312,
+        71.22000122070312,
+        68.75,
+        69.7699966430664,
+        2441487,
+        79.63241837840751,
+        76.07421161889575,
+        77.65535879085037,
+        78.05519218558211,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        69.05000305175781,
+        70.01000213623047,
+        68.30999755859375,
+        69.43000030517578,
+        1370251,
+        79.25506872185154,
+        75.76973263613881,
+        77.33279571298078,
+        78.05519218558211,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        69.25,
+        72.98999786376953,
+        67.41000366210938,
+        70.94999694824219,
+        2507833,
+        79.00937966859343,
+        75.44190012735335,
+        77.08248987906947,
+        78.05519218558211,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        70.30999755859375,
+        77.98999786376953,
+        68.88999938964844,
+        77.12999725341797,
+        12872755,
+        78.96940391154152,
+        75.18496284352179,
+        77.08435291335766,
         78.05519218558211,
         "DOWN"
       ]

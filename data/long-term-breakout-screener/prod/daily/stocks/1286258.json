@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286258",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "SMT",
     "companyName": "Sahajanand Medi",
     "screenerCompanyLink": "https://www.screener.in/company/SMT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6890.0,
+    "peRatio": 95.9,
+    "description": "Sahajanand Medical Technologies Ltd (SMT) develops and manufactures Class III /Class C- D cardiovascular devices used in vascular and structural-heart interventions. Its main products include coronary stents and balloons, TAVI heart valves and congenital-heart occluders. It sold products across 77 countries in FY26. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286258: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -589,6 +589,58 @@
         null,
         null,
         546.1708515641255,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        653.0,
+        666.3499755859375,
+        643.5,
+        660.25,
+        258554,
+        null,
+        null,
+        null,
+        549.0437505385723,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        660.25,
+        714.0,
+        653.25,
+        666.6500244140625,
+        1335860,
+        null,
+        null,
+        null,
+        570.1068864710433,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        664.9500122070312,
+        690.4000244140625,
+        627.2000122070312,
+        638.8499755859375,
+        576402,
+        null,
+        null,
+        null,
+        570.1068864710433,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        632.4500122070312,
+        650.0,
+        627.3499755859375,
+        645.2000122070312,
+        192176,
+        null,
+        null,
+        null,
+        570.1068864710433,
         "UP"
       ]
     ]

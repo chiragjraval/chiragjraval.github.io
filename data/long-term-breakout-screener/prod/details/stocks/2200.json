@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2200",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 10 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for NATCOPHARM.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 2200: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25906,6 +25907,22 @@
         34.01103345042794,
         917.0917013964697,
         859.5042203845545,
+        932.6474419034976,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        872.0999755859375,
+        863.25,
+        874.7999877929688,
+        845.0499877929688,
+        872.0999755859375,
+        883.9871651927151,
+        1893051,
+        3820866.5299288356,
+        32.16221639820829,
+        915.4332028237834,
+        858.9373877339042,
         932.6474419034976,
         "DOWN"
       ]

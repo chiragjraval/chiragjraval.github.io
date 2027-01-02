@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2785",
     "type": "stock",
@@ -14,11 +14,12 @@
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for ROTO.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 2785: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20866,6 +20867,22 @@
         43.729742952843324,
         70.6450452368757,
         64.26964608053838,
+        59.01651039032153,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        74.30999755859375,
+        78.27999877929688,
+        78.41999816894531,
+        70.25,
+        74.30999755859375,
+        67.32800098839505,
+        269120,
+        613754.1917494568,
+        42.8639804999444,
+        70.94994535185883,
+        64.50416976365452,
         59.01651039032153,
         "UP"
       ]

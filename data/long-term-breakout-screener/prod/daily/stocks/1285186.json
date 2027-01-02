@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285186",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "MOBIKWIK",
     "companyName": "One Mobikwik",
     "screenerCompanyLink": "https://www.screener.in/company/MOBIKWIK/consolidated/",
-    "marketCap": 1618.0,
-    "peRatio": 51.3,
-    "description": "Incorporated in 2009, One Mobikwik Systems Ltd is a digital banking platform which offers a wide range of financial products for both consumers and merchants [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1285186: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6530,6 +6532,58 @@
         213.1694106422789,
         216.93086393933814,
         237.19643062459872,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        209.3000030517578,
+        210.6300048828125,
+        205.11000061035156,
+        206.32000732421875,
+        390890,
+        221.7340127318495,
+        212.8533553469092,
+        216.5147519152158,
+        232.63409396348413,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        207.3000030517578,
+        207.3000030517578,
+        196.35000610351562,
+        197.22999572753906,
+        614965,
+        221.16797313655178,
+        212.20616518050164,
+        215.75848696667947,
+        227.39768575732126,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        198.22000122070312,
+        199.77999877929688,
+        188.3000030517578,
+        189.8000030517578,
+        618621,
+        220.32922904411043,
+        211.26866862643328,
+        214.74050720531,
+        220.49941269550513,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        190.99000549316406,
+        196.9199981689453,
+        188.55999755859375,
+        196.16000366210938,
+        424331,
+        219.41121999018242,
+        210.37813250612587,
+        214.01186000753742,
+        219.061468648855,
         "DOWN"
       ]
     ]

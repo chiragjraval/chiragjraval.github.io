@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274320",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "KAPSTON",
     "companyName": "Kapston Services",
     "screenerCompanyLink": "https://www.screener.in/company/KAPSTON/",
-    "marketCap": 1811.0,
-    "peRatio": 56.0,
-    "description": "Incorporated in 2009, Kapston Services Ltd provides Facility Management & staffing services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
       "Yahoo split 1.16667:1 on 2020-01-27 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for KAPSTON.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KAPSTON.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274320: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -27917,6 +27918,58 @@
         114.76062231850393,
         117.97040587875934,
         144.88185155307144,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        122.6500015258789,
+        122.6500015258789,
+        115.55000305175781,
+        117.25,
+        195311,
+        120.967082964696,
+        114.79157842569037,
+        117.9421546678276,
+        143.53901967690342,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        117.19999694824219,
+        120.0,
+        117.0,
+        119.5999984741211,
+        119117,
+        120.92915814255106,
+        114.87818319331036,
+        118.00716815042735,
+        141.39511564927656,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        119.19999694824219,
+        119.55000305175781,
+        113.69999694824219,
+        115.55000305175781,
+        232901,
+        120.87507362918663,
+        114.83197981115083,
+        117.91080873479325,
+        139.00060454211257,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        115.5,
+        119.5,
+        112.30000305175781,
+        117.75,
+        147874,
+        120.8211491731401,
+        114.73268660490012,
+        117.9045025098994,
+        138.1980446982529,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2709",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "REFEX",
     "companyName": "Refex Industries",
     "screenerCompanyLink": "https://www.screener.in/company/REFEX/consolidated/",
-    "marketCap": 2604.0,
-    "peRatio": 8.78,
+    "marketCap": 2509.0,
+    "peRatio": 8.45,
     "description": "Refex Industries Limited specializes in trading eco-friendly refrigerant gases and providing comprehensive solutions for responsible coal procurement and ash disposal. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for REFEX.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -62040,6 +62041,58 @@
         217.24285188986184,
         219.58639792866552,
         216.82991705000885,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        195.5,
+        195.5,
+        190.0,
+        191.0500030517578,
+        12121,
+        223.82626584170302,
+        216.17450475692607,
+        218.46732361976717,
+        212.6894248872443,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        190.89999389648438,
+        191.0500030517578,
+        185.39999389648438,
+        186.0500030517578,
+        17908,
+        222.54092220288163,
+        214.9676611937715,
+        217.19605614651192,
+        207.86548361922297,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        185.0,
+        188.0,
+        173.35000610351562,
+        174.39999389648438,
+        49616,
+        221.1863762341412,
+        213.3355962882713,
+        215.51777919553044,
+        202.74643785129481,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        171.10000610351562,
+        180.25,
+        171.10000610351562,
+        178.6999969482422,
+        34228,
+        219.5810281465278,
+        211.67929863396714,
+        214.07394459759757,
+        198.28429254028643,
         "DOWN"
       ]
     ]

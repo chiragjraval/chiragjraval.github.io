@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3670",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "VIPIND",
     "companyName": "V I P Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/VIPIND/consolidated/",
-    "marketCap": 3102.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "VIP Industries is engaged interalia, in the business of manufacturing and marketing of luggage, bags and accessories.",
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for VIPIND.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VIPIND.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3670: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20483,22 @@
         311.67150664255996,
         289.5697607968123,
         279.0271001606249,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        215.32000732421875,
+        218.6999969482422,
+        219.8699951171875,
+        210.10000610351562,
+        215.32000732421875,
+        295.63242480221174,
+        642818,
+        2258751.977208508,
+        9.51402013729136,
+        308.07144736705516,
+        286.45329982844777,
+        268.89389240286323,
         "DOWN"
       ]
     ]

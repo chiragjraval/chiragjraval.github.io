@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1860",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "LMW",
     "companyName": "LMW",
     "screenerCompanyLink": "https://www.screener.in/company/LMW/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 19790.0,
+    "peRatio": 92.9,
+    "description": "Lakshmi Machine Works Ltd is a leading Textile Machinery Manufacturer in India engaged in the manufacturing and selling of textile spinning machinery, CNC Machine Tools, Heavy castings, and parts and components catering to diverse sectors. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1860: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79058,6 +79058,58 @@
         17757.727711021056,
         17585.221613099606,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        18500.0,
+        18709.0,
+        18345.0,
+        18428.0,
+        3217,
+        18096.03115954069,
+        17534.41727996855,
+        17784.012898824152,
+        17585.221613099606,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        18569.0,
+        18598.0,
+        18174.0,
+        18246.0,
+        2978,
+        18115.71621210772,
+        17559.4989552639,
+        17802.130040046737,
+        17585.221613099606,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        18428.0,
+        18460.0,
+        17751.0,
+        17831.0,
+        2980,
+        18129.217537123102,
+        17567.008800155516,
+        17803.262195339023,
+        17585.221613099606,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        17931.0,
+        18359.0,
+        17720.0,
+        18230.0,
+        2440,
+        18138.22861409867,
+        17573.00845505138,
+        17819.99701120808,
+        17585.221613099606,
+        "UP"
       ]
     ]
   },
@@ -79073,7 +79125,7 @@
       "boundaryDate": "2006-12-13",
       "splitRatio": 0.09999999992078275,
       "observedCloseRatio": 0.09565054250146772,
-      "observedAdjCloseRatio": 0.09151923589321272,
+      "observedAdjCloseRatio": 0.09151920052171993,
       "symbol": "LMW.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1140,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1236",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "GIPCL",
     "companyName": "Guj Inds. Power",
     "screenerCompanyLink": "https://www.screener.in/company/GIPCL/",
-    "marketCap": 2198.0,
-    "peRatio": 4.22,
-    "description": "Incorporated in 1985, Gujarat Industries is a Public Limited company of the Government of Gujarat. The company is engaged in the business of Electrical Power Generation with a present installed generation capacity of 1184.40MW. The Company has a diversified portfolio of Thermal (Gas and Lignite), Wind, and Solar Power Plant Assets in the State of Gujarat. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1236: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22562,6 +22563,22 @@
         170.45483754574028,
         158.58924979513762,
         176.792847475549,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        139.75,
+        141.14999389648438,
+        142.35000610351562,
+        136.5,
+        139.75,
+        162.6000865094528,
+        22480,
+        116748.44448931073,
+        20.205477076173178,
+        169.35268729310403,
+        157.7230047051322,
+        170.52856669527927,
         "DOWN"
       ]
     ]

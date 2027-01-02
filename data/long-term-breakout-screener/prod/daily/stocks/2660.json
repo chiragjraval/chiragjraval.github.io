@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2660",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "RAMCOSYS",
     "companyName": "Ramco Systems",
     "screenerCompanyLink": "https://www.screener.in/company/RAMCOSYS/consolidated/",
-    "marketCap": 2094.0,
-    "peRatio": 41.3,
-    "description": "Incorporated in 1997, Ramco Systems Ltd develops ERP Software solutions, and provides that with related solutions and services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for RAMCOSYS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for RAMCOSYS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2660: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -84843,6 +84844,58 @@
         585.0699262281507,
         558.0809781647371,
         570.2467145359215,
+        514.6998821416319,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        570.0499877929688,
+        570.0499877929688,
+        549.0999755859375,
+        550.1500244140625,
+        2400,
+        584.4809090346142,
+        557.7287819851764,
+        569.4586090409466,
+        514.6998821416319,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        554.9500122070312,
+        556.2999877929688,
+        540.0999755859375,
+        545.6500244140625,
+        713,
+        583.3757748682751,
+        557.0374562440298,
+        568.5249390555787,
+        514.6998821416319,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        545.25,
+        550.75,
+        525.5499877929688,
+        527.5,
+        509,
+        582.0963327165781,
+        555.8026535596746,
+        566.9161179161442,
+        514.6998821416319,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        526.0999755859375,
+        553.75,
+        522.5499877929688,
+        531.5,
+        2254,
+        580.984711825732,
+        554.4986274511764,
+        565.5272505468837,
         514.6998821416319,
         "UP"
       ]

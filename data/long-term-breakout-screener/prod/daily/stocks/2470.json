@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2470",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "PHOENIXLTD",
     "companyName": "Phoenix Mills",
     "screenerCompanyLink": "https://www.screener.in/company/PHOENIXLTD/consolidated/",
-    "marketCap": 84341.0,
-    "peRatio": 64.0,
-    "description": "Phoenix Mills Ltd is engaged in the operation & management of malls, construction of commercial & residential property and hotel business in India. Its core businesses include Retail, Office, Hotel and Asset Management. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PHOENIXLTD.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PHOENIXLTD.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2470: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79045,6 +79046,58 @@
         2137.754786920287,
         2171.363453053618,
         2117.309457160449,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2303.949951171875,
+        2382.0,
+        2282.39990234375,
+        2382.0,
+        23168,
+        2210.963641883974,
+        2143.4271443878743,
+        2179.623709796613,
+        2117.309457160449,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2350.0,
+        2362.25,
+        2332.85009765625,
+        2355.0,
+        16141,
+        2216.8964402414654,
+        2150.855495496438,
+        2186.501211373217,
+        2134.6952075106447,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2365.0,
+        2468.0,
+        2360.0,
+        2406.0,
+        65868,
+        2226.743638663369,
+        2159.0572407710874,
+        2195.10900700564,
+        2188.5306428142676,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2406.0,
+        2441.699951171875,
+        2367.85009765625,
+        2415.550048828125,
+        10652,
+        2235.173297977428,
+        2167.2451959430546,
+        2203.7537537437765,
+        2188.5306428142676,
         "UP"
       ]
     ]

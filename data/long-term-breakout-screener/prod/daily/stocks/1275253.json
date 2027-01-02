@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275253",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "KALAMANDIR",
     "companyName": "Sai Silks",
     "screenerCompanyLink": "https://www.screener.in/company/KALAMANDIR/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1534.0,
+    "peRatio": 12.0,
+    "description": "Incorporated in 2005, Sai Silks (Kalamandir) Limited provides ethnic apparel and value-fashion products through its four store formats - ‘Kalamandir‘, ‘VaraMahalakshmi Silks‘, ‘Mandir‘ and ‘KLM Fashion Mall''. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1275253: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10432,6 +10431,58 @@
         88.93983592272623,
         86.95925072409484,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        89.30000305175781,
+        91.27999877929688,
+        88.16999816894531,
+        89.16999816894531,
+        638434,
+        91.64203412106497,
+        86.68945571091868,
+        88.9488618931662,
+        86.95925072409484,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        89.48999786376953,
+        89.79000091552734,
+        87.30000305175781,
+        87.9000015258789,
+        921434,
+        91.56940536790664,
+        86.71339874389277,
+        88.90773011405689,
+        86.95925072409484,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        87.9000015258789,
+        88.9800033569336,
+        83.45999908447266,
+        83.93000030517578,
+        838510,
+        91.46786019100574,
+        86.58581444352335,
+        88.71252502351253,
+        100.90062722704337,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        84.5,
+        87.83000183105469,
+        82.69999694824219,
+        86.77999877929688,
+        1254120,
+        91.3251990788508,
+        86.4334294437084,
+        88.6367396806021,
+        100.90062722704337,
+        "DOWN"
       ]
     ]
   },

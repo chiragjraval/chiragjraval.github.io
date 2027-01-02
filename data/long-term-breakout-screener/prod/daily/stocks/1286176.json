@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286176",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "SSRETAIL",
     "companyName": "SS Retail",
     "screenerCompanyLink": "https://www.screener.in/company/SSRETAIL/",
-    "marketCap": 4509.0,
-    "peRatio": 58.3,
+    "marketCap": 4414.0,
+    "peRatio": 57.1,
     "description": "Incorporated in June 2016, SS Retail Ltd. is a multi-brand retail chain for mobile phones, accessories, and other electronic items, with operations across Maharashtra, Karnataka, Madhya Pradesh, Goa, and Gujarat. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -848,6 +849,58 @@
         648.4537443309881,
         662.0413880345391,
         661.5913193476125,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        623.0,
+        623.0,
+        601.0,
+        605.5999755859375,
+        147527,
+        678.2023508947368,
+        646.5928131807534,
+        659.8279993110646,
+        661.5913193476125,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        605.5999755859375,
+        609.9500122070312,
+        600.0,
+        608.2999877929688,
+        95136,
+        675.5257885932582,
+        644.7656440364101,
+        657.8072929770217,
+        661.5913193476125,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        608.2999877929688,
+        610.0,
+        577.2999877929688,
+        581.5499877929688,
+        129609,
+        672.9561498248951,
+        642.1199320268634,
+        654.8168104207843,
+        655.6505667241938,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        588.0,
+        599.0,
+        576.0499877929688,
+        595.6500244140625,
+        94155,
+        670.0559086552914,
+        639.5289538216125,
+        652.4965443028736,
+        650.2105131035322,
         "DOWN"
       ]
     ]

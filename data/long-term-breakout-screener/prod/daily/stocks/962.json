@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:962",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "EPL",
     "companyName": "EPL Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/EPL/consolidated/",
-    "marketCap": 6813.0,
-    "peRatio": 16.4,
-    "description": "EPL Limited (formerly known as Essel Propack Limited),is the largest specialty packaging global company, manufacturing laminated plastic tubes catering to the Beauty & Cosmetics, Pharma & Health, Food, Oral and Home. The company was acquired by the Blackstone group on Aug – 2019 from the Essel group of companies. The Blackstone Group is one of the leading investment firms in the world with an AUM of around USD 511 billion across sectors like private equity, real estate, hedge fund solutions and credit businesses. The Group also has an exposure in the packaging industry through acquisition of varied companies such as the USA based Graham Packaging, Owens-Illinois Inc, Ohio and China based packaging firm ShyaHsin. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for EPL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for EPL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 962: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79057,6 +79058,58 @@
         228.70552110816143,
         221.49718230181927,
         224.76276004267086,
+        226.02154797802672,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        206.10000610351562,
+        213.10000610351562,
+        204.5,
+        212.27999877929688,
+        472683,
+        228.0935401275871,
+        220.8306261331205,
+        224.27323999312677,
+        226.02154797802672,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        213.0,
+        225.0,
+        213.0,
+        216.44000244140625,
+        1463694,
+        227.972224828466,
+        220.52354275535106,
+        223.96605420678478,
+        226.02154797802672,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        217.4499969482422,
+        222.0,
+        212.64999389648438,
+        214.89999389648438,
+        893832,
+        227.73801993323207,
+        220.21477613343473,
+        223.61052242991025,
+        226.02154797802672,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        214.5,
+        224.5800018310547,
+        213.0,
+        222.99000549316406,
+        604622,
+        227.61417608608787,
+        219.93184373604512,
+        223.5861884323908,
         226.02154797802672,
         "DOWN"
       ]

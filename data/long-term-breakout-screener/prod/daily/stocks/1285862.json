@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285862",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "BUILDPRO",
     "companyName": "Shankara Buildpro",
     "screenerCompanyLink": "https://www.screener.in/company/BUILDPRO/consolidated/",
-    "marketCap": 1871.0,
-    "peRatio": 12.5,
-    "description": "SBL operates 94 retail showrooms, 36 fulfillment centers, and 20 warehouses, spread across southern and western India, where it sells building and home improvement products of many renowned brands. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 185 of 239 irregular observations); no inferred adjustment was applied."
+      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 188 of 242 irregular observations); no inferred adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1285862: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3099,6 +3100,58 @@
         176.18202594969972,
         181.1790488160496,
         178.7425422503673,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        152.25,
+        157.58999633789062,
+        150.82000732421875,
+        155.94000244140625,
+        140805,
+        186.48130657582703,
+        175.1874369839946,
+        180.1892822915538,
+        178.7425422503673,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        157.5,
+        157.5,
+        149.10000610351562,
+        150.9499969482422,
+        274945,
+        185.34478474932402,
+        174.16440047887778,
+        179.04264365063963,
+        178.7425422503673,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        149.6999969482422,
+        151.88999938964844,
+        141.02000427246094,
+        141.9199981689453,
+        140346,
+        184.03283238227792,
+        172.8646202354889,
+        177.58685363174968,
+        177.05227197742616,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        141.0,
+        151.49000549316406,
+        140.41000366210938,
+        149.61000061035156,
+        306557,
+        182.75664309250874,
+        171.59189017378776,
+        176.48972214071446,
+        176.81154825868745,
         "DOWN"
       ]
     ]

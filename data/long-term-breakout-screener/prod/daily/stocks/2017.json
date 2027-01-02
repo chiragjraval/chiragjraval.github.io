@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2017",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MARKSANS",
     "companyName": "Marksans Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/MARKSANS/consolidated/",
-    "marketCap": 12661.0,
-    "peRatio": 22.6,
+    "marketCap": 12355.0,
+    "peRatio": 22.1,
     "description": "Marksans Pharma is engaged in the Business of Formulation of pharmaceutical products [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for MARKSANS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78849,6 +78850,58 @@
         287.678116812211,
         292.5420639420859,
         303.0624334307949,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        281.0,
+        281.20001220703125,
+        275.1499938964844,
+        279.6499938964844,
+        370253,
+        297.83971183363974,
+        287.18681787433934,
+        292.0364925677486,
+        303.0624334307949,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        279.6499938964844,
+        281.79998779296875,
+        275.29998779296875,
+        276.04998779296875,
+        349952,
+        297.21070304773104,
+        286.7206676750699,
+        291.4095708118749,
+        303.0624334307949,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        277.0,
+        278.1000061035156,
+        266.1499938964844,
+        267.3999938964844,
+        843299,
+        296.46126395187946,
+        285.9139745857136,
+        290.46801877597727,
+        301.3659504051059,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        269.0,
+        273.45001220703125,
+        263.3500061035156,
+        272.0,
+        1026876,
+        295.55886192266973,
+        285.0291130766078,
+        289.7437827455468,
+        297.7468663509234,
         "DOWN"
       ]
     ]

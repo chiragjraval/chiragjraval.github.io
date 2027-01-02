@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1671",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JYOTISTRUC",
     "companyName": "Jyoti Structures",
     "screenerCompanyLink": "https://www.screener.in/company/JYOTISTRUC/consolidated/",
-    "marketCap": 1053.0,
-    "peRatio": 15.0,
+    "marketCap": 1071.0,
+    "peRatio": 15.3,
     "description": "Jyoti Structures Limited was incorporated in 1974. The company is engaged in Electricity, transmission, distribution and substation. The registered office of the Company is in Mumbai. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 42 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for JYOTISTRUC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25905,6 +25906,22 @@
         35.45196103284685,
         12.242491193114594,
         10.904885880303555,
+        8.407683263170815,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        8.829999923706055,
+        9.100000381469727,
+        9.600000381469727,
+        8.6899995803833,
+        8.829999923706055,
+        11.367238920122803,
+        28791895,
+        46365751.90756374,
+        32.46208147097799,
+        12.138864102461854,
+        10.818027594032174,
         8.407683263170815,
         "UP"
       ]

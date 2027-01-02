@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2719",
     "type": "stock",
@@ -13,11 +13,12 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for RELAXO.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 2719: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20818,6 +20819,22 @@
         351.16838494888185,
         324.38164042540643,
         321.24138025031084,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        244.35000610351562,
+        252.8000030517578,
+        252.8000030517578,
+        238.0500030517578,
+        244.35000610351562,
+        331.96201145850944,
+        27185,
+        192621.92143360985,
+        2.5431579549896477,
+        347.3108013450731,
+        320.99608601859666,
+        309.2122434459829,
         "DOWN"
       ]
     ]

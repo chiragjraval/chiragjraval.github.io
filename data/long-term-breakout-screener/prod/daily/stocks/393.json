@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:393",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "BANCOINDIA",
     "companyName": "Banco Products",
     "screenerCompanyLink": "https://www.screener.in/company/BANCOINDIA/consolidated/",
-    "marketCap": 9749.0,
-    "peRatio": 19.2,
+    "marketCap": 9674.0,
+    "peRatio": 19.0,
     "description": "Banco Products (India) Ltd manufactures and supplies engine cooling modules and systems for automotive and industrial applications in both the domestic and international markets. It was Incorporated in 1961, promoted by Mr. Mehul K. Patel who has more than 40 years of experience in the automotive industry [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -64160,6 +64160,58 @@
         679.5012342399629,
         675.4031951646472,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        685.0,
+        688.0,
+        677.0499877929688,
+        681.5999755859375,
+        101170,
+        694.3227625988559,
+        669.7827757526446,
+        679.583537822158,
+        675.4031951646472,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        681.2999877929688,
+        695.75,
+        678.8499755859375,
+        688.75,
+        139640,
+        694.3787326930184,
+        670.1383522166952,
+        679.9430069271714,
+        675.4031951646472,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        688.0,
+        707.7999877929688,
+        661.7000122070312,
+        670.0499877929688,
+        220001,
+        694.9050564224283,
+        669.8074369221987,
+        679.5550453924968,
+        759.9297116261837,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        671.0,
+        677.5499877929688,
+        658.1500244140625,
+        673.7000122070312,
+        147829,
+        694.2244654957829,
+        669.3502834905071,
+        679.3254362479688,
+        746.6517336829586,
+        "DOWN"
       ]
     ]
   },
@@ -64175,7 +64227,7 @@
       "boundaryDate": "2007-08-30",
       "splitRatio": 0.5000000015965732,
       "observedCloseRatio": 0.48437497120911466,
-      "observedAdjCloseRatio": 0.48437503099975754,
+      "observedAdjCloseRatio": 0.48437493335052784,
       "symbol": "BANCOINDIA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 169,
@@ -64200,7 +64252,7 @@
       "boundaryDate": "2007-11-23",
       "splitRatio": 0.19999618911547185,
       "observedCloseRatio": 0.18164117027057397,
-      "observedAdjCloseRatio": 0.18164111591604234,
+      "observedAdjCloseRatio": 0.18164122036103875,
       "symbol": "BANCOINDIA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 228,

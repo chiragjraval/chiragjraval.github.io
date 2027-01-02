@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1272977",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SYNGENE.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1272977: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -36522,6 +36523,58 @@
         436.8147879889235,
         422.62770816198673,
         429.8143438424127,
+        475.019569050339,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        447.6000061035156,
+        451.1000061035156,
+        442.0,
+        445.6499938964844,
+        314793,
+        437.3749926208683,
+        423.3874058811245,
+        430.4353497268861,
+        475.019569050339,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        445.6499938964844,
+        452.8500061035156,
+        443.3500061035156,
+        444.95001220703125,
+        496099,
+        437.98185589469756,
+        424.17025294866926,
+        431.00455217708793,
+        475.019569050339,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        444.95001220703125,
+        448.75,
+        430.1000061035156,
+        432.0,
+        653365,
+        438.40413605568983,
+        424.402792288075,
+        431.0435893466139,
+        475.019569050339,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        431.0,
+        443.5,
+        431.0,
+        442.1499938964844,
+        347745,
+        438.6039738574275,
+        424.6615063159936,
+        431.4791346230794,
         475.019569050339,
         "DOWN"
       ]

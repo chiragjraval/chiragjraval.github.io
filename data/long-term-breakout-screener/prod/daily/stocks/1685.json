@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1685",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "KAJARIACER",
     "companyName": "Kajaria Ceramics",
     "screenerCompanyLink": "https://www.screener.in/company/KAJARIACER/consolidated/",
-    "marketCap": 17485.0,
-    "peRatio": 27.6,
+    "marketCap": 16888.0,
+    "peRatio": 26.6,
     "description": "Kajaria Ceramics Ltd is primarily engaged in manufacturing and trading of ceramic and vitrified tiles in India. [1] It is the largest manufacturer of ceramic/ vitrified tiles in India and 8th largest in the world. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79032,58 @@
         1169.6995332995612,
         1201.2745102444983,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1118.0,
+        1130.800048828125,
+        1106.0,
+        1124.4000244140625,
+        119266,
+        1185.1700662253456,
+        1155.667303889869,
+        1167.9230819707182,
+        1197.3671092688764,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1127.5,
+        1127.5,
+        1106.5999755859375,
+        1121.9000244140625,
+        81109,
+        1182.9084950008223,
+        1153.7430949367736,
+        1166.1182561841827,
+        1194.39037148652,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1120.199951171875,
+        1126.0,
+        1089.0,
+        1099.800048828125,
+        268069,
+        1180.6767893145156,
+        1151.2041500372923,
+        1163.5175421702197,
+        1188.2063453241963,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1100.0999755859375,
+        1104.0,
+        1062.0999755859375,
+        1091.9000244140625,
+        259018,
+        1177.6698564002209,
+        1147.7098686862587,
+        1160.7090120621353,
+        1168.255705908964,
+        "DOWN"
       ]
     ]
   },
@@ -79047,7 +79099,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.0381384865896286,
-      "observedAdjCloseRatio": 2.038137873918821,
+      "observedAdjCloseRatio": 2.0381385307826063,
       "symbol": "KAJARIACER.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,

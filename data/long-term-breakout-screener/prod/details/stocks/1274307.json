@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274307",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "HAL",
     "companyName": "Hind.Aeronautics",
     "screenerCompanyLink": "https://www.screener.in/company/HAL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 359834.0,
+    "peRatio": 37.5,
+    "description": "Hindustan Aeronautics Ltd (HAL), a 71.64% Government-owned Maha-Ratna CPSE, designs, manufactures, upgrades and provides lifecycle MRO for aircraft, helicopters, aero -engines, avionics /accessories and aerostructures, principally for India’s armed forces. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HAL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274307: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for HAL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7331,6 +7331,22 @@
         4601.69216373989,
         4929.6555814071135,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        5433.0,
+        5678.0,
+        5679.5,
+        5247.5,
+        5433.0,
+        4772.089980577936,
+        4308189,
+        5065462.733721246,
+        65.46511627906978,
+        4899.620723524194,
+        4627.017961240287,
+        4929.6555814071135,
+        "UP"
       ]
     ]
   },
@@ -8887,10 +8903,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 5678.0,
-      "holdWeeks": 2,
-      "returnPct": 3.983151726032408,
+      "exitDate": "2027-01-01",
+      "exitPrice": 5433.0,
+      "holdWeeks": 3,
+      "returnPct": -0.5036168849006484,
       "momentumScore": 69.60093896713616,
       "fundamentalsScore": 78.57142857142858,
       "fundamentalsQuarter": "2026-09-30",
@@ -8926,10 +8942,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 5678.0,
-      "holdWeeks": 32,
-      "returnPct": 18.80648995555898,
+      "exitDate": "2027-01-01",
+      "exitPrice": 5433.0,
+      "holdWeeks": 33,
+      "returnPct": 13.68010918079463,
       "momentumScore": 37.62626262626263,
       "fundamentalsScore": 77.27272727272728,
       "fundamentalsQuarter": "2026-03-31",
@@ -8965,10 +8981,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 5678.0,
-      "holdWeeks": 18,
-      "returnPct": 12.435643564356447,
+      "exitDate": "2027-01-01",
+      "exitPrice": 5433.0,
+      "holdWeeks": 19,
+      "returnPct": 7.584158415841591,
       "momentumScore": 60.48780487804878,
       "fundamentalsScore": 77.94117647058823,
       "fundamentalsQuarter": "2026-06-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284694",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "EXICOM",
     "companyName": "Exicom Tele-Sys.",
     "screenerCompanyLink": "https://www.screener.in/company/EXICOM/consolidated/",
-    "marketCap": null,
+    "marketCap": 1875.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1994, Exicom Tele-Systems Ltd manufactures EV chargers and Critical Power components [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284694: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2386,6 +2386,22 @@
         136.50536041645873,
         118.79215207632322,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        134.6300048828125,
+        135.5500030517578,
+        138.0,
+        125.36000061035156,
+        134.6300048828125,
+        143.51643742376248,
+        1301257,
+        9053012.7456694,
+        44.62809917355372,
+        153.47493491015558,
+        136.06828748288592,
+        118.79215207632322,
+        "UP"
       ]
     ]
   },
@@ -2803,10 +2819,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 135.5500030517578,
-      "holdWeeks": 26,
-      "returnPct": -22.093224454157813,
+      "exitDate": "2027-01-01",
+      "exitPrice": 134.6300048828125,
+      "holdWeeks": 27,
+      "returnPct": -22.62198940610872,
       "momentumScore": 97.31182795698925,
       "fundamentalsScore": 31.81818181818182,
       "fundamentalsQuarter": "2026-03-31",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286272",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SFCTECH",
     "companyName": "SFC Enviro.",
     "screenerCompanyLink": "https://www.screener.in/company/SFCTECH/consolidated/",
-    "marketCap": 4354.0,
-    "peRatio": 28.0,
-    "description": "Incorporated in March 2005, SFC Environmental Technologies Limited is an environmental technology company engaged in providing technology, design, engineering, manufacturing, supply, installation, and commissioning solutions for wastewater treatment, wastewater recycling and reuse, and solid waste treatment. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286272: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -156,6 +157,22 @@
         448.8500061035156,
         null,
         2811666,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        434.6499938964844,
+        453.20001220703125,
+        454.8999938964844,
+        418.1000061035156,
+        434.6499938964844,
+        null,
+        1165105,
         null,
         null,
         null,

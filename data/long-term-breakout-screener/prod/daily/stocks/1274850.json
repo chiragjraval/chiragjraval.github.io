@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274850",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "KALYANKJIL",
     "companyName": "Kalyan Jewellers",
     "screenerCompanyLink": "https://www.screener.in/company/KALYANKJIL/consolidated/",
-    "marketCap": 73778.0,
-    "peRatio": 46.9,
-    "description": "Kalyan Jewellers India Ltd. designs manufacture and sells a range of gold, studded and other jewellery products across various price points. It is one of the largest jewellery retailers in India based on revenue as of FY20. The co.  was founded by the current Chairman, MD and Promoter, Mr T.S. Kalyanaraman [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274850: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18489,6 +18491,58 @@
         637.9481732607223,
         651.3190189020047,
         639.1739783652156,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        715.0,
+        717.1500244140625,
+        706.6500244140625,
+        713.9000244140625,
+        3482764,
+        666.0338268515202,
+        640.6423635020298,
+        653.773175980909,
+        639.1739783652156,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        710.3499755859375,
+        727.4500122070312,
+        707.2999877929688,
+        726.0,
+        6412721,
+        668.4423047085991,
+        643.2563879840275,
+        656.6056004522459,
+        642.7829250393012,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        730.0,
+        731.8499755859375,
+        715.0,
+        715.0,
+        11906852,
+        670.9288800371221,
+        646.069862965046,
+        658.895576905099,
+        651.2371276525586,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        715.5999755859375,
+        726.0,
+        658.3499755859375,
+        694.75,
+        14184443,
+        673.0885318003723,
+        646.5514360090026,
+        660.3016327127422,
+        651.2371276525586,
         "UP"
       ]
     ]

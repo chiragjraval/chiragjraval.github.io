@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285230",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "LAXMIDENTL",
     "companyName": "Laxmi Dental",
     "screenerCompanyLink": "https://www.screener.in/company/LAXMIDENTL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1061.0,
+    "peRatio": 29.2,
+    "description": "Incorporated in 2004, Laxmi Dental is an integrated dental products company offering a comprehensive portfolio of Dental Products [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1285230: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6244,6 +6244,58 @@
         203.24112020389381,
         194.89897420250617,
         198.78523529636686,
+        188.74045729325675,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        205.0,
+        205.19000244140625,
+        198.36000061035156,
+        200.3300018310547,
+        32916,
+        203.31754695830605,
+        195.03470072830402,
+        198.84581437615856,
+        188.74045729325675,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        201.1999969482422,
+        201.9199981689453,
+        192.39999389648438,
+        194.64999389648438,
+        97748,
+        203.26274112342918,
+        194.93137889176208,
+        198.68127239656351,
+        188.74045729325675,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        194.64999389648438,
+        199.88999938964844,
+        191.0,
+        193.02999877929688,
+        128127,
+        203.13047674171227,
+        194.77720717051653,
+        198.45965382333736,
+        188.74045729325675,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        191.0500030517578,
+        197.0,
+        189.1999969482422,
+        195.11000061035156,
+        42765,
+        202.8900658890961,
+        194.55849304415284,
+        198.32829487380852,
         188.74045729325675,
         "UP"
       ]

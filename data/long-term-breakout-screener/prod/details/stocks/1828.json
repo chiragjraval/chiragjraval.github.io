@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1828",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KRBL",
     "companyName": "KRBL",
     "screenerCompanyLink": "https://www.screener.in/company/KRBL/consolidated/",
-    "marketCap": 8337.0,
-    "peRatio": 9.87,
-    "description": "KRBL is worlds leading basmati rice producer and has fully integrated operations in every aspect of basmati value chain, right from seed development, contract farming, procurement of paddy, storage, processing, packaging, branding and marketing.(Source : 202003 Annual Report Page No:181)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KRBL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KRBL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1828: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -26289,6 +26290,22 @@
         35.776804210756644,
         394.9392419749804,
         365.3563071067217,
+        443.15603719777823,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        358.04998779296875,
+        359.20001220703125,
+        376.8999938964844,
+        346.6499938964844,
+        358.04998779296875,
+        378.22106701767575,
+        71177,
+        138720.32043272315,
+        38.30457509743566,
+        394.23182048170605,
+        364.62272619651634,
         443.15603719777823,
         "DOWN"
       ]

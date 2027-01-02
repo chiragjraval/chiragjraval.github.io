@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3303",
     "type": "stock",
@@ -247,7 +247,7 @@
       "Failed to fetch Screener market cap for company 3303: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -19625,6 +19625,22 @@
         251.82845616955288,
         365.66688115264947,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        278.70001220703125,
+        293.0,
+        293.0,
+        270.1000061035156,
+        278.70001220703125,
+        266.25199899404424,
+        1184437,
+        3922048.3710449794,
+        19.670389469047187,
+        283.3257431515059,
+        252.5449875395122,
+        365.66688115264947,
+        "DOWN"
       ]
     ]
   },
@@ -23619,7 +23635,7 @@
       "boundaryDate": "2007-03-23",
       "splitRatio": 0.2492810843205804,
       "observedCloseRatio": 0.24143968305647392,
-      "observedAdjCloseRatio": 0.24143968145051567,
+      "observedAdjCloseRatio": 0.24143964629883338,
       "symbol": "SUVEN.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 863,

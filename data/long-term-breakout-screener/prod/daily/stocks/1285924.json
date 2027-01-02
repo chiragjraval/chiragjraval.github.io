@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285924",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "SKYWAYS",
     "companyName": "Skyways Air Ser.",
     "screenerCompanyLink": "https://www.screener.in/company/SKYWAYS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1629.0,
+    "peRatio": 29.0,
+    "description": "Incorporated in 1984, Skyways Air Services Limited (SASL) is a leading air freight forwarding and logistics company in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285924: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1045,6 +1044,58 @@
         112.98171468763321,
         115.37762324263532,
         128.25781023682754,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        112.4800033569336,
+        112.9000015258789,
+        108.4000015258789,
+        109.55999755859375,
+        425257,
+        118.52923573964527,
+        112.80203966168206,
+        115.14948105894742,
+        126.3330656073925,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        109.4000015258789,
+        128.3800048828125,
+        108.80000305175781,
+        123.87000274658203,
+        66849564,
+        118.91554041192634,
+        112.64509704952818,
+        115.49146230159975,
+        126.3330656073925,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        118.5,
+        121.30000305175781,
+        112.9000015258789,
+        114.08000183105469,
+        9057844,
+        119.00904875074326,
+        112.65509330350272,
+        115.43611091059799,
+        126.3330656073925,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        112.94999694824219,
+        113.76000213623047,
+        111.19999694824219,
+        112.13999938964844,
+        1132514,
+        118.80320378546826,
+        112.59803070133566,
+        115.30685163526664,
+        126.3330656073925,
         "DOWN"
       ]
     ]

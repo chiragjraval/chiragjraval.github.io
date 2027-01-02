@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:785",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "DEEPAKFERT",
     "companyName": "Deepak Fertilis.",
     "screenerCompanyLink": "https://www.screener.in/company/DEEPAKFERT/consolidated/",
-    "marketCap": 16936.0,
-    "peRatio": 14.5,
-    "description": "Incorporated in 1979, Deepak Fertilisers and Petrochemicals Corporation Ltd is in the business of fertlisers, agri services, bulk chemicals, mining chemicals and real estate [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 18 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 785: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25905,6 +25906,22 @@
         21.921860476345685,
         1407.6272641945138,
         1292.1604939400243,
+        1119.1783235088767,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        1368.800048828125,
+        1337.800048828125,
+        1374.5999755859375,
+        1296.0,
+        1368.800048828125,
+        1347.965494042511,
+        820749,
+        1877244.5330532219,
+        19.71992505783672,
+        1406.3320764059422,
+        1292.3110628051213,
         1119.1783235088767,
         "UP"
       ]

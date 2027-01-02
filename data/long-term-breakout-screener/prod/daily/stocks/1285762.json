@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285762",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "PWL",
     "companyName": "Physicswallah",
     "screenerCompanyLink": "https://www.screener.in/company/PWL/consolidated/",
-    "marketCap": 41021.0,
-    "peRatio": 274.0,
-    "description": "Physicswallah is an edtech company offering test preparation courses for various competitive examinations like JEE, NEET, UPSC, etc., and upskilling courses like Data science and analytics, banking and finance, software development, etc [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285762: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3577,6 +3579,58 @@
         139.96187922744363,
         134.4455742747228,
         137.07251029582503,
+        130.48825281229165,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        143.10000610351562,
+        143.10000610351562,
+        139.27999877929688,
+        140.44000244140625,
+        2013257,
+        140.08494302650527,
+        134.63515954941198,
+        137.20456881133802,
+        130.48825281229165,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        140.64999389648438,
+        142.5399932861328,
+        140.3000030517578,
+        141.74000549316406,
+        2122258,
+        140.181219507275,
+        134.85731027499418,
+        137.38242907337042,
+        130.48825281229165,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        147.0,
+        149.11000061035156,
+        140.02999877929688,
+        142.1999969482422,
+        21950931,
+        140.53136778582703,
+        135.06016080457468,
+        137.57135330375755,
+        130.48825281229165,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        141.0,
+        143.38999938964844,
+        140.16000366210938,
+        141.86000061035156,
+        3656313,
+        140.64347098597688,
+        135.2601546421251,
+        137.73953555107494,
         130.48825281229165,
         "UP"
       ]

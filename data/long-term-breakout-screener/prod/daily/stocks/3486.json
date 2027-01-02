@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3486",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TRITURBINE",
     "companyName": "Triveni Turbine",
     "screenerCompanyLink": "https://www.screener.in/company/TRITURBINE/consolidated/",
-    "marketCap": 15590.0,
-    "peRatio": 50.4,
-    "description": "Triveni Turbine Ltd is primarily engaged in business of manufacture and supply of power generating equipment and solutions. [1] It was a division of Triveni Engineering & Industries Ltd [2] since 1970s and was demerged w.e.f from Oct 2010 into a separate entity. [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3486: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -48623,6 +48624,58 @@
         497.17278086499,
         479.94235496220034,
         487.98782655514833,
+        506.33538665234255,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        492.6499938964844,
+        498.0,
+        486.04998779296875,
+        495.54998779296875,
+        225011,
+        497.2052208310688,
+        480.18186997517165,
+        488.2843818978079,
+        506.33538665234255,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        495.54998779296875,
+        495.54998779296875,
+        484.6499938964844,
+        491.29998779296875,
+        620562,
+        497.14030973153547,
+        480.35709052110553,
+        488.40264095252013,
+        506.33538665234255,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        489.3500061035156,
+        491.25,
+        468.25,
+        471.29998779296875,
+        1046359,
+        496.9093171930439,
+        479.8823026575328,
+        487.7319486717534,
+        506.33538665234255,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        479.0,
+        479.0,
+        461.54998779296875,
+        472.0,
+        243407,
+        496.20699102861084,
+        479.1633883491186,
+        487.11500950815525,
         506.33538665234255,
         "DOWN"
       ]

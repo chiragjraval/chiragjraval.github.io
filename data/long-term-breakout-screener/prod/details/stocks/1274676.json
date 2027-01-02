@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274676",
     "type": "stock",
@@ -14,11 +14,12 @@
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SBC.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1274676: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -6292,6 +6293,22 @@
         46.83874121748136,
         68.64170708530787,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        60.470001220703125,
+        79.05999755859375,
+        79.48999786376953,
+        52.16999816894531,
+        60.470001220703125,
+        49.849241601150496,
+        7220748,
+        4544629.844656183,
+        59.72602739726027,
+        52.30166476451453,
+        47.04781011753877,
+        90.94821477371801,
+        "DOWN"
       ]
     ]
   },
@@ -7346,10 +7363,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 79.25,
-      "holdWeeks": 56,
-      "returnPct": 203.1752174844479,
+      "exitDate": "2027-01-01",
+      "exitPrice": 60.470001220703125,
+      "holdWeeks": 57,
+      "returnPct": 131.33130310878863,
       "momentumScore": 80.61889250814332,
       "fundamentalsScore": 67.5,
       "fundamentalsQuarter": "2025-09-30",
@@ -7385,10 +7402,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 79.25,
-      "holdWeeks": 73,
-      "returnPct": 353.89464006603407,
+      "exitDate": "2027-01-01",
+      "exitPrice": 60.470001220703125,
+      "holdWeeks": 74,
+      "returnPct": 246.33450396042505,
       "momentumScore": 35.86206896551724,
       "fundamentalsScore": 65.78947368421052,
       "fundamentalsQuarter": "2025-06-30",
@@ -7424,10 +7441,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 79.25,
-      "holdWeeks": 14,
-      "returnPct": 62.56410256410256,
+      "exitDate": "2027-01-01",
+      "exitPrice": 60.470001220703125,
+      "holdWeeks": 15,
+      "returnPct": 24.04102814503206,
       "momentumScore": 67.1919770773639,
       "fundamentalsScore": 71.73913043478261,
       "fundamentalsQuarter": "2026-06-30",

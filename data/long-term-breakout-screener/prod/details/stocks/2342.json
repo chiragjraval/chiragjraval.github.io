@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2342",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "OPTIEMUS",
     "companyName": "Optiemus Infra.",
     "screenerCompanyLink": "https://www.screener.in/company/OPTIEMUS/consolidated/",
-    "marketCap": 6389.0,
-    "peRatio": 83.1,
-    "description": "Optiemus Infracom Ltd is primarily engaged in the distribution of mobile handsets of reputed brands like Nokia and Samsung for last 25 years. The group first started distribution of Nokia handsets in Delhi General Trade market in 1995. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2342: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20754,6 +20755,22 @@
         582.6664313274405,
         615.9061946917799,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        713.2999877929688,
+        724.8499755859375,
+        724.8499755859375,
+        664.0999755859375,
+        713.2999877929688,
+        618.4591687795958,
+        31844,
+        138548.20705828865,
+        68.29174495888762,
+        656.0048100488434,
+        585.8599036513032,
+        615.9061946917799,
+        "UP"
       ]
     ]
   },
@@ -24656,10 +24673,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 717.5499877929688,
-      "holdWeeks": 12,
-      "returnPct": -5.851871048010793,
+      "exitDate": "2027-01-01",
+      "exitPrice": 713.2999877929688,
+      "holdWeeks": 13,
+      "returnPct": -6.409504042022363,
       "momentumScore": 90.07724205219937,
       "fundamentalsScore": 52.41935483870968,
       "fundamentalsQuarter": "2026-06-30",
@@ -24695,10 +24712,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 717.5499877929688,
-      "holdWeeks": 24,
-      "returnPct": 34.839792327933395,
+      "exitDate": "2027-01-01",
+      "exitPrice": 713.2999877929688,
+      "holdWeeks": 25,
+      "returnPct": 34.041145366546985,
       "momentumScore": 51.66264414052024,
       "fundamentalsScore": 52.41935483870968,
       "fundamentalsQuarter": "2026-06-30",

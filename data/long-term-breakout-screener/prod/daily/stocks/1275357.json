@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275357",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ACI",
     "companyName": "Archean Chemical",
     "screenerCompanyLink": "https://www.screener.in/company/ACI/consolidated/",
-    "marketCap": 7028.0,
-    "peRatio": 70.4,
-    "description": "Archean Chemical Industries Limited is India's largest exporter of bromine and industrial salt in Fiscal 2021. The company is the leading specialty marine chemical manufacturer in India and is focused on producing and exporting bromine, industrial salt, and sulphate of potash to customers around the world. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1275357: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -13173,6 +13174,58 @@
         506.98823403401803,
         485.5966347935969,
         496.40454732859865,
+        502.4464644730253,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        559.8499755859375,
+        572.0,
+        554.5,
+        568.25,
+        162634,
+        509.53771505229184,
+        488.29872754678917,
+        499.2220160608105,
+        502.4464644730253,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        571.0,
+        579.1500244140625,
+        556.5,
+        560.2000122070312,
+        415364,
+        512.2676095370672,
+        490.9732872508367,
+        501.61331002732896,
+        502.4464644730253,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        562.0,
+        567.7999877929688,
+        529.0,
+        531.2000122070312,
+        544690,
+        514.4453498608281,
+        492.4645308880588,
+        502.77357285790555,
+        502.4464644730253,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        533.8499755859375,
+        556.7999877929688,
+        531.2000122070312,
+        548.0999755859375,
+        1074080,
+        516.1063160542453,
+        493.9835693711558,
+        504.55107884724015,
         502.4464644730253,
         "UP"
       ]

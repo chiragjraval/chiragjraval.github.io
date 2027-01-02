@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3095",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "SJVN",
     "companyName": "SJVN",
     "screenerCompanyLink": "https://www.screener.in/company/SJVN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 22482.0,
+    "peRatio": 22.7,
+    "description": "SJVN(Satluj Jal Vidyut Nigam) is engaged in the business of Electricity generation. The company is also engaged in the business of providing consultancy for hydro-power projects. SJVN was declared Navaratna status in Aug,24. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 3095: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -53319,6 +53319,58 @@
         56.70223928628467,
         58.35098708364345,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        61.20000076293945,
+        61.790000915527344,
+        59.91999816894531,
+        60.43000030517578,
+        6738360,
+        57.93038571741317,
+        55.70237164955396,
+        56.848425992907856,
+        58.35098708364345,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        60.0,
+        60.41999816894531,
+        59.0,
+        59.099998474121094,
+        3772987,
+        58.028017578257575,
+        55.831690408394984,
+        56.936722952955435,
+        58.35098708364345,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        59.599998474121094,
+        61.95000076293945,
+        57.099998474121094,
+        57.90999984741211,
+        8795867,
+        58.18182084040196,
+        55.88142797959993,
+        56.97489067430668,
+        68.59427495871802,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        57.4900016784668,
+        57.79999923706055,
+        56.849998474121094,
+        57.52000045776367,
+        2422470,
+        58.1668474441925,
+        55.91941113624782,
+        56.9962675285599,
+        66.14876334369782,
+        "DOWN"
       ]
     ]
   },

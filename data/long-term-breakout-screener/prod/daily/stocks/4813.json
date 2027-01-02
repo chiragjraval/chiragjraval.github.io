@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:4813",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "531910",
     "companyName": "JOJO",
     "screenerCompanyLink": "https://www.screener.in/company/531910/",
-    "marketCap": 1776.0,
-    "peRatio": 248.0,
-    "description": "Incorporated in 1995, Jojo Ltd is in the business of offering digital entertainment services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JOJO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for JOJO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 4813: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87494,6 +87495,58 @@
         23.759800181570412,
         24.654074721556682,
         33.45335636938373,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        27.0,
+        27.0,
+        25.25,
+        25.549999237060547,
+        121974,
+        25.794114957627556,
+        23.818239390136277,
+        24.689209016282327,
+        33.45335636938373,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        25.450000762939453,
+        26.149999618530273,
+        24.549999237060547,
+        25.049999237060547,
+        104119,
+        25.808071218839427,
+        23.846935854721544,
+        24.703357652391276,
+        33.25875403104785,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        25.899999618530273,
+        25.899999618530273,
+        22.049999237060547,
+        23.049999237060547,
+        295133,
+        25.811676254121423,
+        23.77646775206817,
+        24.638520067476346,
+        32.24787868516352,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        23.0,
+        25.5,
+        22.25,
+        24.549999237060547,
+        213778,
+        25.799453655920583,
+        23.71660627159491,
+        24.635048662362003,
+        32.24787868516352,
         "DOWN"
       ]
     ]

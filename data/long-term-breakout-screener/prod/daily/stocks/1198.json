@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1198",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "GRASIM",
     "companyName": "Grasim Inds",
     "screenerCompanyLink": "https://www.screener.in/company/GRASIM/consolidated/",
-    "marketCap": 212158.0,
-    "peRatio": 40.4,
-    "description": "Grasim Industries Limited is the flagship company of the Aditya Birla group, it ranks amongst India's largest private sector companies. On standalone basis, GIL’s core businesses comprise of viscose Staple fibre (VSF), caustic soda, speciality chemicals, rayon-grade wood pulp (RGWP) with plants at multiple locations. It also has certain other businesses such as fertiliser, textile, etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for GRASIM.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1198: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 5 date(s) (2005-08-05, 2005-08-12, 2005-08-19, and 2 more): calculated value must be positive (received -113.0137922511629); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 5 date(s) (2005-08-05, 2005-08-12, 2005-08-19, and 2 more): calculated value must be positive (received -113.0137922511629); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79033,6 +79034,58 @@
         3133.993123389434,
         3065.9658501707663,
         3101.460704791573,
+        2996.3908467993874,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        3086.89990234375,
+        3140.199951171875,
+        3078.39990234375,
+        3126.89990234375,
+        551709,
+        3134.23652840051,
+        3066.453460059903,
+        3102.4583203818547,
+        2996.3908467993874,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3126.89990234375,
+        3127.0,
+        3081.300048828125,
+        3109.39990234375,
+        435052,
+        3133.9527429730388,
+        3067.0356792272846,
+        3102.730539282321,
+        2996.3908467993874,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3102.10009765625,
+        3176.0,
+        3074.39990234375,
+        3176.0,
+        1510039,
+        3135.6016550133118,
+        3067.3244722906757,
+        3105.603851467328,
+        2996.3908467993874,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3140.300048828125,
+        3145.0,
+        3092.699951171875,
+        3120.199951171875,
+        567069,
+        3135.9702175618095,
+        3068.319589109546,
+        3106.1762475341725,
         2996.3908467993874,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274900",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "GCSL",
     "companyName": "Gretex Corporate",
     "screenerCompanyLink": "https://www.screener.in/company/GCSL/consolidated/",
-    "marketCap": 1406.0,
-    "peRatio": 65.9,
+    "marketCap": 1025.0,
+    "peRatio": 48.0,
     "description": "Gretex Corporate Services Ltd (GCSL; formerly Dynamic Tradeserv Pvt Ltd) is a SEBI-registered Category-I merchant banker providing capital-market and corporate-finance advisory, led by SME/Mainboard IPO execution. The consolidated group also includes broking, market-making and depository services through material subsidiary Gretex Share Broking Ltd (GSBL). [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -19,7 +19,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for GCSL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4533,6 +4533,22 @@
         554.3386207496521,
         722.118034306923,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        455.6499938964844,
+        884.0,
+        884.0,
+        455.6499938964844,
+        455.6499938964844,
+        580.6260530113444,
+        124955,
+        88780.19740990753,
+        12.549019607843137,
+        626.8004358874641,
+        550.4684785201162,
+        1025.5608860468415,
+        "DOWN"
       ]
     ]
   },
@@ -5311,10 +5327,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 878.6500244140625,
-      "holdWeeks": 24,
-      "returnPct": 72.28431851256127,
+      "exitDate": "2027-01-01",
+      "exitPrice": 455.6499938964844,
+      "holdWeeks": 25,
+      "returnPct": -10.656863941865813,
       "momentumScore": 67.90393013100436,
       "fundamentalsScore": 64.28571428571429,
       "fundamentalsQuarter": "2026-06-30",
@@ -5350,10 +5366,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 878.6500244140625,
-      "holdWeeks": 57,
-      "returnPct": 133.6213799933382,
+      "exitDate": "2027-01-01",
+      "exitPrice": 455.6499938964844,
+      "holdWeeks": 58,
+      "returnPct": 21.15128596171143,
       "momentumScore": 42.3469387755102,
       "fundamentalsScore": 63.63636363636363,
       "fundamentalsQuarter": "2025-09-30",
@@ -5389,10 +5405,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 878.6500244140625,
-      "holdWeeks": 28,
-      "returnPct": 127.747551118527,
+      "exitDate": "2027-01-01",
+      "exitPrice": 455.6499938964844,
+      "holdWeeks": 29,
+      "returnPct": 18.105238028415684,
       "momentumScore": 56.44444444444444,
       "fundamentalsScore": 61.53846153846153,
       "fundamentalsQuarter": "2026-03-31",

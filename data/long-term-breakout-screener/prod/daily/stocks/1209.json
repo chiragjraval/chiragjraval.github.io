@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1209",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "GREENPLY",
     "companyName": "Greenply Industr",
     "screenerCompanyLink": "https://www.screener.in/company/GREENPLY/consolidated/",
-    "marketCap": 3123.0,
-    "peRatio": 22.6,
-    "description": "Greenply Industries Ltd is an interior-infrastructure company with products spanning plywood and blockboards, MDF and pre-laminated MDF, decorative veneers, flush and PVC/WPC doors, specialty plywood, HDF flooring and furniture fittings. The group sells predominantly in India through a pan-India trade network. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GREENPLY.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for GREENPLY.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1209: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -82384,6 +82386,58 @@
         272.67526797801173,
         263.9261808461799,
         267.629874995154,
+        267.4145815706118,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        256.8999938964844,
+        278.1499938964844,
+        247.89999389648438,
+        253.89999389648438,
+        148524,
+        272.8899631120695,
+        263.29770292658395,
+        267.0914482854023,
+        267.4145815706118,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        250.0,
+        253.75,
+        241.25,
+        245.8000030517578,
+        23153,
+        272.13937632336086,
+        262.4330871255414,
+        266.2564896487888,
+        267.4145815706118,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        245.9499969482422,
+        250.0,
+        241.1999969482422,
+        246.0,
+        6536,
+        271.27116548715065,
+        261.6004169225101,
+        265.46211750569904,
+        267.4145815706118,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        245.8000030517578,
+        248.25,
+        242.5,
+        247.89999389648438,
+        2383,
+        270.368374683733,
+        260.8513809647646,
+        264.77340677592593,
         267.4145815706118,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3252",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "TVSHLTD",
     "companyName": "TVS Holdings",
     "screenerCompanyLink": "https://www.screener.in/company/TVSHLTD/consolidated/",
-    "marketCap": 23991.0,
-    "peRatio": 11.0,
-    "description": "Sundaram Clayton Ltd was incorporated in Chennai in 1962 and is part of the TVS group, led by Mr. Venu Srinivasan. It is engaged in the business of manufacturing and distributing aluminum die castings. [1] Sundaram Clayton manufactures non-ferrous gravity and pressure die castings.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 18 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TVSHLTD.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TVSHLTD.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3252: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80580,6 +80581,58 @@
         12569.858929792957,
         12210.406437085607,
         12379.559937813281,
+        12573.646523890042,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        11666.849609375,
+        12370.0,
+        11500.0,
+        12187.25,
+        737,
+        12562.021324703039,
+        12182.547361121466,
+        12372.018371624525,
+        12573.646523890042,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        11755.400390625,
+        11918.7001953125,
+        11564.0,
+        11631.900390625,
+        358,
+        12536.793045119095,
+        12158.290601861801,
+        12342.994137075524,
+        12573.646523890042,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        11683.0498046875,
+        11750.0,
+        11501.0,
+        11609.599609375,
+        574,
+        12505.938415898738,
+        12132.514499828005,
+        12314.233567361778,
+        12573.646523890042,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        11709.25,
+        11709.25,
+        11517.0,
+        11627.2998046875,
+        186,
+        12474.695732922317,
+        12108.376676305339,
+        12287.294988433376,
         12573.646523890042,
         "DOWN"
       ]

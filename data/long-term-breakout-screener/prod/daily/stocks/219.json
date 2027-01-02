@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:219",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "APOLLOTYRE",
     "companyName": "Apollo Tyres",
     "screenerCompanyLink": "https://www.screener.in/company/APOLLOTYRE/consolidated/",
-    "marketCap": 27773.0,
-    "peRatio": 13.4,
-    "description": "Apollo, established in 1972, manufactures automatic bias and radial tyres, and tubes. It has plants in Kochi, Vadodara, Pune, and Chennai. The product profile includes prominent tyre brands in the T&B, light truck, passenger car, and farm vehicle segments in India, catering to both original equipment manufacturers, and the replacement market. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for APOLLOTYRE.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for APOLLOTYRE.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 219: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80747,6 +80748,58 @@
         430.5298971811348,
         419.16625811250015,
         425.0567924889069,
+        420.43413962293124,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        440.25,
+        440.5,
+        434.3999938964844,
+        437.29998779296875,
+        244171,
+        430.920881605404,
+        419.7636595157936,
+        425.5369177949486,
+        420.43413962293124,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        435.1499938964844,
+        438.3999938964844,
+        424.1499938964844,
+        426.8500061035156,
+        491253,
+        431.21418012662286,
+        419.9356726287619,
+        425.5884114541081,
+        420.43413962293124,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        427.25,
+        437.25,
+        420.45001220703125,
+        424.95001220703125,
+        1002232,
+        431.4508789451867,
+        419.95584280830184,
+        425.5633761895169,
+        420.43413962293124,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        420.45001220703125,
+        431.45001220703125,
+        416.0,
+        429.8500061035156,
+        599292,
+        431.45084495545507,
+        419.8007117177802,
+        425.7314793233992,
         420.43413962293124,
         "UP"
       ]

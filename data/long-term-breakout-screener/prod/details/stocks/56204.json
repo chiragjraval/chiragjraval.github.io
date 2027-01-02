@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:56204",
     "type": "stock",
@@ -13,11 +13,11 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 98 of 157 irregular observations); no inferred adjustment was applied.",
+      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 101 of 160 irregular observations); no inferred adjustment was applied.",
       "Failed to fetch Screener market cap for company 56204: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -10098,6 +10098,22 @@
         4616.839507239993,
         4414.308771542637,
         385.12791384671243,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        50.88999938964844,
+        57.400001525878906,
+        59.400001525878906,
+        50.72999954223633,
+        50.88999938964844,
+        4251.576417174913,
+        1507122,
+        2410481.9632150424,
+        0.0,
+        4438.116389368851,
+        4243.18803538576,
+        355.442624140508,
         "DOWN"
       ]
     ]

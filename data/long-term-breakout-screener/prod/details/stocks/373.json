@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:373",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "BAJAJFINSV",
     "companyName": "Bajaj Finserv",
     "screenerCompanyLink": "https://www.screener.in/company/BAJAJFINSV/consolidated/",
-    "marketCap": 292376.0,
-    "peRatio": 27.1,
+    "marketCap": 289156.0,
+    "peRatio": 26.8,
     "description": "Bajaj Finserv Ltd. is the holding company for the various financial services businesses under the Bajaj group. It serves millions of customers by providing solutions for asset acquisition through financing, asset protection through general insurance, family and income protection in the form of life and health insurance, and retirement and savings solutions. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for BAJAJFINSV.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22563,6 +22563,22 @@
         1810.931343517935,
         1896.6561743226187,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1815.5999755859375,
+        1824.0,
+        1872.0,
+        1797.949951171875,
+        1815.5999755859375,
+        1854.0755981276998,
+        67742,
+        455245.2133115344,
+        28.56667633302022,
+        1902.5273826611776,
+        1810.4222693082856,
+        1896.6561743226187,
+        "DOWN"
       ]
     ]
   },
@@ -24580,6 +24596,12 @@
     {
       "peakDate": "2026-08-07",
       "peakPrice": 2119.300048828125,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1990.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

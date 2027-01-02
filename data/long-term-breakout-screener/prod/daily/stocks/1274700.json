@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274700",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "IRCTC",
     "companyName": "I R C T C",
     "screenerCompanyLink": "https://www.screener.in/company/IRCTC/",
-    "marketCap": 34312.0,
-    "peRatio": 24.9,
+    "marketCap": 34156.0,
+    "peRatio": 24.8,
     "description": "Incorporated in 1999, IRCTC is a Navratna (Category 1, Central Public Sector Enterprises ) and the only company authorized by the Indian government to provide online railway tickets, catering services, and packaged drinking water at railway stations and trains in India [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for IRCTC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -23209,6 +23210,58 @@
         445.21254821115537,
         448.5637769047018,
         451.8673871884922,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        426.20001220703125,
+        426.6000061035156,
+        420.0,
+        423.6000061035156,
+        737136,
+        452.83857019101504,
+        444.22382083032574,
+        447.5848055007337,
+        446.71565060587346,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        424.5,
+        431.79998779296875,
+        422.54998779296875,
+        426.6499938964844,
+        908043,
+        452.01352774403284,
+        443.3738665935667,
+        446.7638324966455,
+        446.71565060587346,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        428.0,
+        432.8999938964844,
+        425.25,
+        428.79998779296875,
+        938867,
+        451.26397739707016,
+        442.6631267271523,
+        446.0593679984621,
+        446.71565060587346,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        430.8500061035156,
+        434.0,
+        427.0,
+        431.79998779296875,
+        826502,
+        450.5869586756164,
+        442.0488864633424,
+        445.5001766178545,
+        446.71565060587346,
         "DOWN"
       ]
     ]

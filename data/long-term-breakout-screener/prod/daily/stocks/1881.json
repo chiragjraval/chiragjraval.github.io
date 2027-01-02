@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1881",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "LGBBROSLTD",
     "companyName": "L G Balakrishnan",
     "screenerCompanyLink": "https://www.screener.in/company/LGBBROSLTD/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4652.0,
+    "peRatio": 14.6,
+    "description": "L.G. Balakrishnan & Bros Ltd is a major manufacturer of chains, sprockets and metal formed parts for automotive applications. Its business segments include transmission, metal forming and others. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for LGBBROSLTD.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1881: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for LGBBROSLTD.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -60860,6 +60859,58 @@
         1568.703949863843,
         1589.6763622511187,
         1619.839123432822,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1483.5,
+        1487.9000244140625,
+        1441.5999755859375,
+        1473.800048828125,
+        9466,
+        1612.8809473878243,
+        1563.7194802843173,
+        1585.1321930972758,
+        1605.3802294000866,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1473.0,
+        1492.800048828125,
+        1445.5999755859375,
+        1462.0,
+        15356,
+        1608.171892542346,
+        1559.087342845165,
+        1580.3034796424806,
+        1605.3802294000866,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1452.800048828125,
+        1464.0,
+        1385.0,
+        1402.5999755859375,
+        31695,
+        1602.5180928348032,
+        1552.260388223786,
+        1573.3347147775182,
+        1574.8545055894608,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1402.0,
+        1455.0,
+        1402.0,
+        1440.5999755859375,
+        10606,
+        1596.7330695863795,
+        1546.3678239797161,
+        1568.1294308876525,
+        1574.8545055894608,
         "DOWN"
       ]
     ]

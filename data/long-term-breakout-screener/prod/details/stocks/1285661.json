@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285661",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "IVALUE",
     "companyName": "Ivalue Infosolut",
     "screenerCompanyLink": "https://www.screener.in/company/IVALUE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1928.0,
+    "peRatio": 19.0,
+    "description": "Incorporated in 2008, iValue Infosolutions Limited is a Strategic Technology Advisor, secures and manages enterprises’ digital assets in hybrid-cloud environments. With 500+ experts, the company offers custom solutions and services, partnering with top OEMs across India, SAARC and SEA. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285661: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1090,6 +1090,22 @@
         238.79075248788791,
         207.54804908782805,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        336.94000244140625,
+        317.0,
+        343.2200012207031,
+        306.1199951171875,
+        336.94000244140625,
+        255.40790123350175,
+        15649940,
+        6674396.300548302,
+        95.0,
+        271.7834631418344,
+        241.4311149439389,
+        214.23374253109603,
+        "UP"
       ]
     ]
   },
@@ -1333,8 +1349,8 @@
     {
       "peakDate": "2026-07-17",
       "peakPrice": 321.45001220703125,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "status": "BROKEN",
+      "breakoutDate": "2027-01-01"
     }
   ],
   "breakouts": [
@@ -1360,6 +1376,45 @@
       "breakoutCandleStrength": "Strong",
       "breakoutVolumePct": null,
       "breakoutVolumeStrength": "Non-Strong",
+      "followUpDate": null,
+      "followUpType": null,
+      "followUpBodyPct": null,
+      "followUpCandleStrength": null,
+      "followUpVolumePct": null,
+      "followUpVolumeStrength": null,
+      "followUpCase1Date": null,
+      "followUpCase1BodyPct": null,
+      "followUpCase1CandleStrength": null,
+      "followUpCase1VolumePct": null,
+      "followUpCase1VolumeStrength": null,
+      "followUpCase2Date": null,
+      "followUpCase2BodyPct": null,
+      "followUpCase2CandleStrength": null,
+      "followUpCase2VolumePct": null,
+      "followUpCase2VolumeStrength": null
+    },
+    {
+      "eventId": "stock:1285661:2026-07-17:2027-01-01",
+      "peakDate": "2026-07-17",
+      "peakPrice": 321.45001220703125,
+      "breakoutDate": "2027-01-01",
+      "entryDate": null,
+      "entryPrice": null,
+      "weeksToBreak": 24,
+      "isLongTerm": false,
+      "isAth": false,
+      "status": "PENDING_ENTRY",
+      "exitDate": null,
+      "exitPrice": null,
+      "holdWeeks": null,
+      "returnPct": null,
+      "momentumScore": 95.0,
+      "fundamentalsScore": 66.66666666666666,
+      "fundamentalsQuarter": "2026-09-30",
+      "breakoutBodyPct": 53.746628466232835,
+      "breakoutCandleStrength": "Non-Strong",
+      "breakoutVolumePct": 234.477236521217,
+      "breakoutVolumeStrength": "Strong",
       "followUpDate": null,
       "followUpType": null,
       "followUpBodyPct": null,

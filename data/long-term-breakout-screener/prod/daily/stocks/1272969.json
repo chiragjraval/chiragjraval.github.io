@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1272969",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ADANIENSOL",
     "companyName": "Adani Energy Sol",
     "screenerCompanyLink": "https://www.screener.in/company/ADANIENSOL/consolidated/",
-    "marketCap": 154459.0,
-    "peRatio": 41.7,
+    "marketCap": 151157.0,
+    "peRatio": 40.8,
     "description": "AESL, part of the Adani portfolio, is a multidimensional organization with presence in various facets of the energy domain, namely power transmission, distribution, smart metering, and cooling solutions. AESL is India's largest private transmission company. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -36612,6 +36613,58 @@
         1333.1767297837962,
         1355.227396068151,
         1388.0987738234458,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1261.9000244140625,
+        1263.5999755859375,
+        1227.300048828125,
+        1249.699951171875,
+        2865709,
+        1377.9377191649855,
+        1329.0247030796522,
+        1351.0890648957482,
+        1388.0987738234458,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1245.0,
+        1267.5,
+        1237.4000244140625,
+        1258.5,
+        1765419,
+        1373.6068282173392,
+        1325.4315784260996,
+        1347.4581211743462,
+        1388.0987738234458,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1255.0,
+        1267.5,
+        1204.0,
+        1204.0,
+        3496108,
+        1369.4457761303847,
+        1320.669555742723,
+        1341.8323125008424,
+        1387.3563322169693,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1210.0,
+        1242.0,
+        1202.0,
+        1231.300048828125,
+        2502959,
+        1364.4479025566443,
+        1316.0158476743811,
+        1337.4977139254418,
+        1370.4456989952723,
         "DOWN"
       ]
     ]

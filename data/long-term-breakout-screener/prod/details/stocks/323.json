@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:323",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "AURIONPRO",
     "companyName": "Aurionpro Sol.",
     "screenerCompanyLink": "https://www.screener.in/company/AURIONPRO/consolidated/",
-    "marketCap": 2788.0,
-    "peRatio": 13.6,
-    "description": "Established in 1997, Aurionpro Solutions Limited works in providing business solutions in the fields of Transaction Banking Platform, Customer Experience (ACE Platform), Smart city and Smart Transportation experience and Cybersecurity solution. The company primarily offers software products and consulting services to banking industry in India and abroad.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for AURIONPRO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for AURIONPRO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 323: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17715,6 +17716,22 @@
         819.7350326432087,
         742.017763557176,
         728.7957345635789,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        481.95001220703125,
+        517.9500122070312,
+        521.75,
+        476.8999938964844,
+        481.95001220703125,
+        758.7496725142094,
+        770956,
+        1715502.7350382507,
+        3.8989352201934073,
+        808.0493450885731,
+        731.6209882763646,
+        707.4742819812217,
         "DOWN"
       ]
     ]

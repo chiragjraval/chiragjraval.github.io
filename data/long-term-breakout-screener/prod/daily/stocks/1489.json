@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1489",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 40 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for INFY.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1489: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100587,6 +100588,58 @@
         1123.470721310696,
         1137.658074352591,
         1190.2941807816492,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1090.0,
+        1097.699951171875,
+        1081.5,
+        1093.300048828125,
+        3898791,
+        1150.7129517863787,
+        1121.824810671061,
+        1135.9185439398668,
+        1180.8997236409843,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1091.0,
+        1092.5,
+        1077.0999755859375,
+        1088.5,
+        4099265,
+        1148.430090932011,
+        1120.0708955696837,
+        1134.058993197127,
+        1171.829783015167,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1093.9000244140625,
+        1104.0,
+        1082.5,
+        1088.0,
+        4602820,
+        1146.6877344248733,
+        1118.5975271159707,
+        1132.2527581697886,
+        1171.829783015167,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1089.0,
+        1097.4000244140625,
+        1080.699951171875,
+        1086.4000244140625,
+        6842095,
+        1144.7548830519002,
+        1117.1113476671826,
+        1130.4546117479956,
+        1170.3591438956057,
         "DOWN"
       ]
     ]

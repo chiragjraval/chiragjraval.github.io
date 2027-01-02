@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275119",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "RATEGAIN",
     "companyName": "Rategain Travel",
     "screenerCompanyLink": "https://www.screener.in/company/RATEGAIN/consolidated/",
-    "marketCap": 5820.0,
-    "peRatio": 20.4,
+    "marketCap": 5596.0,
+    "peRatio": 19.6,
     "description": "RateGain Travel Technologies Ltd is the leading distribution technology company globally and the largest Software as a Service (SaaS) provider in the travel and hospitality industry in India. The firm offers travel and hospitality services across different verticals like hotels, airlines, online travel agents, meta-search companies, package providers, car rentals, cruises, and ferries. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4240,6 +4241,22 @@
         763.5034978721303,
         693.5858234912637,
         754.1526856031057,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        473.0,
+        503.1499938964844,
+        522.0,
+        470.3500061035156,
+        473.0,
+        711.4618843965781,
+        1294256,
+        2194787.4906232827,
+        0.0,
+        754.0327724653802,
+        684.831477711352,
+        712.5524210100803,
         "DOWN"
       ]
     ]

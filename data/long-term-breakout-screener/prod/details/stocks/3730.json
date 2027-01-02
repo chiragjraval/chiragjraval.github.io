@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3730",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "WEBELSOLAR",
     "companyName": "Websol Energy",
     "screenerCompanyLink": "https://www.screener.in/company/WEBELSOLAR/",
-    "marketCap": 2783.0,
-    "peRatio": 8.01,
-    "description": "Websol Energy System Limited is engaged in the business of manufacturing photovoltaic crystalline solar cells and related modules in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for WEBELSOLAR.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for WEBELSOLAR.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3730: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20802,6 +20804,22 @@
         88.7282062107754,
         79.32970320555418,
         86.87251298493909,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        62.08000183105469,
+        64.5,
+        64.5,
+        59.61000061035156,
+        62.08000183105469,
+        82.3578447915331,
+        461396,
+        1413150.0277956745,
+        13.940269662379325,
+        87.7780804770195,
+        78.55638153515409,
+        85.23889716410297,
         "DOWN"
       ]
     ]

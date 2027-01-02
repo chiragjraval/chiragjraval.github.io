@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3281",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "SPLPETRO",
     "companyName": "Supreme Petroch.",
     "screenerCompanyLink": "https://www.screener.in/company/SPLPETRO/",
-    "marketCap": 12129.0,
-    "peRatio": 22.6,
-    "description": "Supreme Petrochem Ltd (SPL) is a petrochemical company engaged in the business of manufacturing Polystyrene, Compounds of Styrenics and other Polymers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SPLPETRO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SPLPETRO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3281: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87470,6 +87471,58 @@
         690.3055303546292,
         698.0920301918856,
         672.4840621155787,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        618.7999877929688,
+        630.4500122070312,
+        610.4000244140625,
+        627.9000244140625,
+        2479,
+        704.6000551059395,
+        687.171981102058,
+        695.3394025143239,
+        665.5756705524583,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        627.75,
+        646.0499877929688,
+        626.8499755859375,
+        638.75,
+        1387,
+        702.3039740348426,
+        684.8064122582886,
+        693.1202102588602,
+        665.5756705524583,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        638.7999877929688,
+        638.7999877929688,
+        619.6500244140625,
+        620.9500122070312,
+        1167,
+        699.8136216332005,
+        682.2512597938091,
+        690.2900064136904,
+        665.5756705524583,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        626.6500244140625,
+        635.0,
+        623.2999877929688,
+        631.7000122070312,
+        2869,
+        697.271910980918,
+        679.9394452055409,
+        687.9923595820567,
+        665.5756705524583,
         "DOWN"
       ]
     ]

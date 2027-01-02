@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275253",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "KALAMANDIR",
     "companyName": "Sai Silks",
     "screenerCompanyLink": "https://www.screener.in/company/KALAMANDIR/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1534.0,
+    "peRatio": 12.0,
+    "description": "Incorporated in 2005, Sai Silks (Kalamandir) Limited provides ethnic apparel and value-fashion products through its four store formats - ‘Kalamandir‘, ‘VaraMahalakshmi Silks‘, ‘Mandir‘ and ‘KLM Fashion Mall''. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1275253: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2755,6 +2754,22 @@
         96.70386291716324,
         71.20008886071705,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        86.77999877929688,
+        89.30000305175781,
+        91.27999877929688,
+        82.69999694824219,
+        86.77999877929688,
+        100.2027278592583,
+        3652498,
+        7871651.159146743,
+        58.68055555555556,
+        106.28338746869632,
+        96.15469170269574,
+        71.20008886071705,
+        "UP"
       ]
     ]
   },
@@ -3194,6 +3209,12 @@
     {
       "peakDate": "2026-06-25",
       "peakPrice": 113.58999633789062,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 105.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

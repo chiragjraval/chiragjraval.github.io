@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3003",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "LLOYDSENT",
     "companyName": "Lloyds Enterpris",
     "screenerCompanyLink": "https://www.screener.in/company/LLOYDSENT/consolidated/",
-    "marketCap": 8055.0,
-    "peRatio": 77.2,
+    "marketCap": 7808.0,
+    "peRatio": 74.9,
     "description": "Company core business  is trading in Iron & Steel products [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for LLOYDSENT.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16674,6 +16675,22 @@
         69.17221749169782,
         62.94022570798538,
         71.32102896955683,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        49.56999969482422,
+        55.36000061035156,
+        55.36000061035156,
+        48.619998931884766,
+        49.56999969482422,
+        65.03839074835335,
+        550679,
+        1746047.7457461203,
+        17.25838264299803,
+        68.63056192772346,
+        62.37864818735398,
+        69.0159266905821,
         "DOWN"
       ]
     ]

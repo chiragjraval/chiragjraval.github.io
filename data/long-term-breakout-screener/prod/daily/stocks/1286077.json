@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286077",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ARDEE",
     "companyName": "Ardee Industries",
     "screenerCompanyLink": "https://www.screener.in/company/ARDEE/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1103.0,
+    "peRatio": 14.9,
+    "description": "Incorporated in 1993, Ardee Industries Limited focusses on the sustainable recovery and recycling of end-of- life energy storage products and non-ferrous scrap. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286077: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1227,6 +1226,58 @@
         41.418184961784235,
         42.07169760570679,
         39.79938798298577,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        35.7599983215332,
+        36.119998931884766,
+        34.0,
+        34.779998779296875,
+        1045196,
+        42.89213626230944,
+        41.12727574759662,
+        41.785748632122086,
+        39.398947094233094,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        34.70000076293945,
+        35.34000015258789,
+        34.65999984741211,
+        34.849998474121094,
+        343159,
+        42.59597406192821,
+        40.87365708484429,
+        41.513758429847535,
+        39.10905295701437,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        34.849998474121094,
+        35.22999954223633,
+        33.5,
+        33.619998931884766,
+        852192,
+        42.30711231605794,
+        40.58449406190922,
+        41.204199233848996,
+        38.582147295102,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        33.56999969482422,
+        34.59000015258789,
+        33.540000915527344,
+        34.27000045776367,
+        556545,
+        42.004480466510095,
+        40.308239428717776,
+        40.932269870080944,
+        38.17543307676123,
         "DOWN"
       ]
     ]

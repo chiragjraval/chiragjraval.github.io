@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275190",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "EUREKAFORB",
     "companyName": "Eureka Forbes",
     "screenerCompanyLink": "https://www.screener.in/company/EUREKAFORB/",
-    "marketCap": 7713.0,
-    "peRatio": 36.4,
-    "description": "Eureka Forbes Limited is India’s leading health and hygiene brand. Its product portfolio encompasses water purification, vacuum cleaning and air purification. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275190: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4033,6 +4034,22 @@
         28.699551569506728,
         453.5677580901508,
         418.6521164039958,
+        314.30245031023134,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        360.79998779296875,
+        405.95001220703125,
+        418.1000061035156,
+        354.5,
+        360.79998779296875,
+        432.2991591060211,
+        33948,
+        83554.71075875364,
+        9.598214285714286,
+        452.1768658553808,
+        416.13634713325087,
         314.30245031023134,
         "UP"
       ]

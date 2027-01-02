@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1420",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "INDIACEM",
     "companyName": "India Cements",
     "screenerCompanyLink": "https://www.screener.in/company/INDIACEM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7502.0,
+    "peRatio": 47.2,
+    "description": "India Cements Ltd is a leading cement manufacturing company headquartered in Chennai. It was incorporated in the year 1946 by Shri S N N Sankaralinga Iyer and Sri T S Narayanaswami. While retaining cement over the years as its mainstay, India Cements has ventured into related fields like shipping, captive power and coal mining that have purposeful synergy to the core business. The co is also a sponsor of the IPL franchise “Chennai Super Kings”. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 27 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for INDIACEM.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1420: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for INDIACEM.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -103291,6 +103291,58 @@
         297.4766826897199,
         301.7552010322949,
         282.43978452281,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        250.0500030517578,
+        252.35000610351562,
+        247.64999389648438,
+        251.3000030517578,
+        21703,
+        305.8156335556622,
+        295.52269489390676,
+        299.7765658173719,
+        275.3183097326384,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        250.25,
+        251.3000030517578,
+        243.5,
+        244.89999389648438,
+        45078,
+        303.677765692764,
+        293.4825892117928,
+        297.62454338910175,
+        272.5264812007808,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        246.1999969482422,
+        249.0,
+        239.0500030517578,
+        239.9499969482422,
+        22119,
+        301.5335395871654,
+        291.34797798983067,
+        295.36279646985236,
+        269.6238323177633,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        239.25,
+        243.5500030517578,
+        234.4499969482422,
+        241.25,
+        29005,
+        299.25967540930634,
+        289.11668461565074,
+        293.2407260200542,
+        264.76894954375064,
         "DOWN"
       ]
     ]

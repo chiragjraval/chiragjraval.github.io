@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1103",
     "type": "stock",
@@ -13,11 +13,12 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
       "Failed to fetch Screener market cap for company 1103: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87496,6 +87497,58 @@
         726.1201520993242,
         749.5054507108482,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        706.4000244140625,
+        707.7999877929688,
+        701.1500244140625,
+        706.5999755859375,
+        2292,
+        736.2418491199471,
+        716.1629897660652,
+        725.3546549811522,
+        749.5054507108482,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        706.0,
+        706.0,
+        695.0,
+        695.5,
+        1750,
+        735.0558942524983,
+        715.3330685987685,
+        724.1838841975775,
+        749.5054507108482,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        693.5999755859375,
+        701.4000244140625,
+        692.0,
+        697.75,
+        1847,
+        733.7360562196186,
+        714.4180463007775,
+        723.1472612878687,
+        743.7338323918235,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        700.7999877929688,
+        700.7999877929688,
+        687.2000122070312,
+        695.25,
+        4324,
+        732.4444456930834,
+        713.3506724147483,
+        722.0532510412856,
+        740.4104308420942,
+        "DOWN"
       ]
     ]
   },
@@ -87511,7 +87564,7 @@
       "boundaryDate": "2025-01-02",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.9994620823921085,
-      "observedAdjCloseRatio": 4.999461535341563,
+      "observedAdjCloseRatio": 4.99946173517877,
       "symbol": "GARFIBRES.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 6240,
@@ -87524,7 +87577,7 @@
       "boundaryDate": "2025-01-01",
       "splitRatio": 0.2002265029285544,
       "observedCloseRatio": 0.20479188803656043,
-      "observedAdjCloseRatio": 0.20479189912728024,
+      "observedAdjCloseRatio": 0.20479189062368283,
       "symbol": "GARFIBRES.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 6239,

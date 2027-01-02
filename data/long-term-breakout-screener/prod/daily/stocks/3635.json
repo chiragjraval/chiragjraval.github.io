@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3635",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "VENUSREM",
     "companyName": "Venus Remedies",
     "screenerCompanyLink": "https://www.screener.in/company/VENUSREM/consolidated/",
-    "marketCap": 1818.0,
-    "peRatio": 14.9,
-    "description": "Incorporated in 1989, Venus Remedies Ltd is a research-based pharmaceutical company focused on complex injectable formulations across critical care, oncology, anti-infectives and specialty therapies. It operates across 100+ countries, with a product basket of 195+, 1,100+ marketing authorisations and 700+ dossiers filed.{# {# https://www.bseindia.com/xml-data/corpfiling/AttachHis/29971821-bfab-4659-a9d8-7cf5dc170d02.pdf#page=36 #} #}",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3635: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -83115,6 +83116,58 @@
         1456.0333127356682,
         1306.5310285083424,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1359.9000244140625,
+        1359.949951171875,
+        1334.0,
+        1345.5,
+        970,
+        1489.050771517194,
+        1423.453268780197,
+        1451.698673020544,
+        1306.5310285083424,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1336.4000244140625,
+        1370.9000244140625,
+        1291.5,
+        1305.199951171875,
+        4309,
+        1484.4174088856987,
+        1418.2786307888168,
+        1445.9536251049099,
+        1512.1094850650438,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1279.050048828125,
+        1320.0,
+        1242.199951171875,
+        1261.3499755859375,
+        3177,
+        1477.9696673607693,
+        1411.3735845293288,
+        1438.7142663002444,
+        1469.9932290279025,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1252.8499755859375,
+        1303.0,
+        1252.8499755859375,
+        1289.699951171875,
+        3784,
+        1471.108111777994,
+        1405.1569724139017,
+        1432.8705676677594,
+        1462.973923214956,
+        "DOWN"
       ]
     ]
   },

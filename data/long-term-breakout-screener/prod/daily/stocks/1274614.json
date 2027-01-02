@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274614",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "KPIGREEN",
     "companyName": "KPI Green Energy",
     "screenerCompanyLink": "https://www.screener.in/company/KPIGREEN/consolidated/",
-    "marketCap": 5430.0,
-    "peRatio": 12.6,
-    "description": "Incorporated in 2008, KPI Green Energy Ltd is part of KP Group. They develop, build, own, manage, and maintain renewable power facilities (solar and wind solar hybrid power project) as an Independent Power Producer (IPP) and as a service provider to Captive Power Producers (CPPs) under the ‘Solarism’ brand. [1] Group Companies: [2] KP Energy Limited KP Green Engineering Private Limited KPF Green Hydrogen & Ammonia Technology Private Limited KP Human Development Foundation",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274614: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -25418,6 +25420,58 @@
         301.9150493201871,
         306.5521323474053,
         312.25177956146916,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        279.1000061035156,
+        280.0,
+        274.0,
+        275.54998779296875,
+        41312,
+        312.7098309852309,
+        300.8203415037092,
+        305.3363619727215,
+        307.03160343637694,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        275.04998779296875,
+        281.0,
+        270.8999938964844,
+        275.04998779296875,
+        25322,
+        311.46630820149636,
+        299.64699453872,
+        304.1486610244959,
+        306.0084418720361,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        275.04998779296875,
+        278.8500061035156,
+        257.79998779296875,
+        258.5,
+        57255,
+        310.1872375309873,
+        298.0059354506513,
+        302.3585174549078,
+        301.69260287282077,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        259.3999938964844,
+        261.1499938964844,
+        250.0,
+        254.89999389648438,
+        270513,
+        308.26420836885,
+        296.1233497467042,
+        300.49739888398926,
+        288.95084044930826,
         "DOWN"
       ]
     ]

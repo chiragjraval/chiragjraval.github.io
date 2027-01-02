@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:519",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "BLUESTARCO",
     "companyName": "Blue Star",
     "screenerCompanyLink": "https://www.screener.in/company/BLUESTARCO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 31850.0,
+    "peRatio": 59.4,
+    "description": "Blue star manufacturers air purifiers, air coolers, water purifiers, cold storage and speciality products. The Company offers turnkey solutions in MEP (Mechanical, Electrical, Plumbing, and Fire-fighting) Projects. It is the largest after-sales service provider for air conditioning and commercial refrigeration products in the country. [1] [2]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 519: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79032,58 @@
         1675.1115819680006,
         1797.428343123967,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1608.9000244140625,
+        1649.300048828125,
+        1599.199951171875,
+        1640.0,
+        371315,
+        1701.380663113773,
+        1646.839412049556,
+        1673.7346571849416,
+        1794.4655381084453,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1641.0,
+        1657.800048828125,
+        1622.5999755859375,
+        1640.0,
+        150488,
+        1699.6716194162966,
+        1645.8888459137277,
+        1672.4117294521989,
+        1794.4655381084453,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1630.0999755859375,
+        1652.4000244140625,
+        1590.300048828125,
+        1598.199951171875,
+        206429,
+        1697.8178313769934,
+        1643.7088930868413,
+        1669.5014636372841,
+        1787.3586349401062,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1578.0,
+        1590.0,
+        1516.0,
+        1567.0,
+        387885,
+        1693.5896811269151,
+        1638.700701201083,
+        1665.4817983966063,
+        1727.0677238386738,
+        "DOWN"
       ]
     ]
   },
@@ -79047,7 +79099,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.0041261240315134,
-      "observedAdjCloseRatio": 2.0041262544066742,
+      "observedAdjCloseRatio": 2.004126254101012,
       "symbol": "BLUESTARCO.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,

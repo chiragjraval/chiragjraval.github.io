@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:399",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "BANARISUG",
     "companyName": "Bannari Amm.Sug.",
     "screenerCompanyLink": "https://www.screener.in/company/BANARISUG/",
-    "marketCap": 3831.0,
-    "peRatio": 34.8,
-    "description": "Bannari Amman Sugars is an integrated South Indian sugar and bio-energy producer operating five sugar mills in Tamil Nadu and Karnataka, with bagasse cogeneration, two molasses-based distilleries, seven windmills, agri-natural fertiliser/biocompost and a scaled-down granite operation. Capacity comprises 23,700 TCD sugarcane crushing, 217.5 KLPD distillery, 129.8 MW cogeneration and 8.75 MW wind power. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 399: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20482,22 @@
         3535.3647864978952,
         3351.657533041843,
         3635.778629848435,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3079.0,
+        3104.39990234375,
+        3105.60009765625,
+        3050.0,
+        3079.0,
+        3403.815735695408,
+        1333,
+        6204.224031025359,
+        28.215870905688003,
+        3518.511269288419,
+        3339.8278258637315,
+        3567.2308449885913,
         "DOWN"
       ]
     ]

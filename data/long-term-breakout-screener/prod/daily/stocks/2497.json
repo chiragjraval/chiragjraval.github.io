@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2497",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "PNBGILTS",
     "companyName": "PNB Gilts",
     "screenerCompanyLink": "https://www.screener.in/company/PNBGILTS/",
-    "marketCap": 1559.0,
-    "peRatio": 8.15,
+    "marketCap": 1451.0,
+    "peRatio": 7.57,
     "description": "The Co’s primary activities include supporting government borrowing program via underwriting of government securities issuances and trading in a gamut of fixed income instruments such as Government securities, Treasury Bills, State Development Loans, Corporate Bonds, Interest Rate Swaps and various money market instruments such as Certificates of Deposits, Commercial Papers etc. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85011,6 +85012,58 @@
         81.1820265432421,
         77.39149367729568,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        86.69000244140625,
+        89.41999816894531,
+        84.4000015258789,
+        87.83000183105469,
+        25210,
+        83.20233074197752,
+        79.53778949896552,
+        81.44273145648965,
+        77.39149367729568,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        87.23999786376953,
+        87.94000244140625,
+        82.5,
+        84.0199966430664,
+        57765,
+        83.38812178901394,
+        79.65395461665315,
+        81.54380067949266,
+        77.39149367729568,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        83.0,
+        84.06999969482422,
+        78.80999755859375,
+        79.47000122070312,
+        132306,
+        83.41486209904572,
+        79.62085826143513,
+        81.46247521052052,
+        77.39149367729568,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        79.94999694824219,
+        82.4000015258789,
+        78.41000366210938,
+        80.05999755859375,
+        32036,
+        83.37506364519604,
+        79.57337376734392,
+        81.40747608691555,
+        77.39149367729568,
+        "UP"
       ]
     ]
   },
@@ -85026,7 +85079,7 @@
       "boundaryDate": "2001-09-25",
       "splitRatio": 1.3333333333333333,
       "observedCloseRatio": 1.2500000227064756,
-      "observedAdjCloseRatio": 1.2499999803682615,
+      "observedAdjCloseRatio": 1.2500002748443164,
       "symbol": "PNBGILTS.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 261,

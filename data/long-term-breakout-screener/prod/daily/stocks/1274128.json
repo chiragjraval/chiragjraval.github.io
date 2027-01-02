@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274128",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "ABCAPITAL",
     "companyName": "Aditya Birla Cap",
     "screenerCompanyLink": "https://www.screener.in/company/ABCAPITAL/consolidated/",
-    "marketCap": 111075.0,
-    "peRatio": 24.9,
-    "description": "Aditya Birla Capital Limited, the holding company for the financial services businesses of the Aditya Birla Group, is a universal financial solutions group catering to the diverse financial needs of its customers across their life stages. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274128: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -29941,6 +29943,58 @@
         407.30238032608275,
         397.3609866043101,
         402.72926761043504,
+        386.8339628569402,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        401.0,
+        408.20001220703125,
+        399.1000061035156,
+        405.1499938964844,
+        1324379,
+        407.33758157631604,
+        397.4291834474162,
+        402.8241980530252,
+        386.8339628569402,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        406.0,
+        407.29998779296875,
+        400.79998779296875,
+        403.25,
+        1296945,
+        407.33610731030245,
+        397.5613718531242,
+        402.84089616859285,
+        386.8339628569402,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        404.25,
+        415.8999938964844,
+        395.1000061035156,
+        395.1000061035156,
+        6272238,
+        407.6719459999567,
+        397.4648477060807,
+        402.53733185231533,
+        386.8339628569402,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        397.45001220703125,
+        408.20001220703125,
+        394.6000061035156,
+        408.20001220703125,
+        2266701,
+        407.69265447866553,
+        397.35250097656836,
+        402.75939774857875,
         386.8339628569402,
         "UP"
       ]

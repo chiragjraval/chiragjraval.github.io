@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3740",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "WELSPUNLIV",
     "companyName": "Welspun Living",
     "screenerCompanyLink": "https://www.screener.in/company/WELSPUNLIV/consolidated/",
-    "marketCap": 25395.0,
-    "peRatio": 57.8,
-    "description": "Welspun Living Limited, part of the US$ 2.7 billion Welspun Group, is one of the largest home textile manufacturers in the world. The Company offers a wide spectrum of Home & Technical textile products and Flooring solutions.  The Company has established itself as a thought leader within the home textile industry over the years and continue to focus on the enablers viz. Innovation, Branding and Sustainability to consolidate its leadership position. [1] It manufactures a wide range of home textile products ranging from towels, bath robes to sheets, tob and basic& fashion bedding. It also entered into the business of carpets flooring solutions recently. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for WELSPUNLIV.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for WELSPUNLIV.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3740: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85871,6 +85872,58 @@
         255.522487304837,
         260.6996035350208,
         301.2359264855429,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        263.1000061035156,
+        267.3500061035156,
+        261.75,
+        265.04998779296875,
+        102309,
+        266.56660258736173,
+        255.76670348896104,
+        260.8702068392541,
+        297.5512232570819,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        265.04998779296875,
+        271.1000061035156,
+        264.0,
+        267.6000061035156,
+        100955,
+        266.744383117407,
+        256.089577861943,
+        261.1341205358918,
+        297.5512232570819,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        267.0,
+        280.0,
+        264.04998779296875,
+        270.29998779296875,
+        488742,
+        267.26421123044986,
+        256.4017508004146,
+        261.4935663106791,
+        297.5512232570819,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        269.5,
+        273.1499938964844,
+        261.3500061035156,
+        270.79998779296875,
+        175311,
+        267.495026236961,
+        256.5958000279872,
+        261.8585240158669,
+        297.5512232570819,
         "DOWN"
       ]
     ]

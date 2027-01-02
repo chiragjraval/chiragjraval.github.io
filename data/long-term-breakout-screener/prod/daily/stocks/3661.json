@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3661",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "VIMTALABS",
     "companyName": "Vimta Labs",
     "screenerCompanyLink": "https://www.screener.in/company/VIMTALABS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1910.0,
+    "peRatio": 23.4,
+    "description": "Incorporated in 1990, Vimta Labs Ltd is a contract research and testing services provider [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 7 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VIMTALABS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3661: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for VIMTALABS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79060,6 +79059,58 @@
         485.71184937730277,
         491.6419121337796,
         476.5105957468611,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        441.04998779296875,
+        441.04998779296875,
+        430.6000061035156,
+        433.95001220703125,
+        13150,
+        498.4415505605238,
+        483.550600621468,
+        489.37948468567186,
+        472.20203037383516,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        435.04998779296875,
+        437.1499938964844,
+        430.0,
+        431.1000061035156,
+        2649,
+        496.0379601031105,
+        481.45057706768495,
+        487.09401493735203,
+        468.45932520022114,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        431.25,
+        432.54998779296875,
+        410.75,
+        412.70001220703125,
+        8241,
+        493.54823569879125,
+        478.67800541797186,
+        484.17660306557474,
+        459.58588566115606,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        414.8999938964844,
+        425.0,
+        409.3999938964844,
+        422.54998779296875,
+        9196,
+        490.86006959295634,
+        475.9612206524234,
+        481.75987305488434,
+        456.0223013675014,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3757",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "WINDMACHIN",
     "companyName": "Windsor Machines",
     "screenerCompanyLink": "https://www.screener.in/company/WINDMACHIN/consolidated/",
-    "marketCap": null,
+    "marketCap": 2689.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1963, Windsor Machines Ltd is in the business of manufacturing plastic processing machinery [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 23 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for WINDMACHIN.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3757: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for WINDMACHIN.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87484,6 +87483,58 @@
         285.46220856915585,
         290.79836116166507,
         312.45002234131346,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        274.8500061035156,
+        279.6000061035156,
+        273.25,
+        273.54998779296875,
+        1044,
+        297.30896588986917,
+        284.98329842918895,
+        290.12195436289267,
+        312.45002234131346,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        269.79998779296875,
+        275.25,
+        264.1499938964844,
+        264.54998779296875,
+        1454,
+        296.443908403992,
+        284.1663060945731,
+        289.1191321444643,
+        305.472907066193,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        266.95001220703125,
+        268.79998779296875,
+        260.0,
+        264.95001220703125,
+        1918,
+        295.35983308591267,
+        283.21860781635456,
+        288.1713235194669,
+        299.23560934053074,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        264.20001220703125,
+        265.8999938964844,
+        254.9499969482422,
+        260.45001220703125,
+        7009,
+        294.2045452745626,
+        282.1100348411345,
+        287.0842132719204,
+        295.0620484064777,
         "DOWN"
       ]
     ]

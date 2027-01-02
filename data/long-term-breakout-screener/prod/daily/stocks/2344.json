@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2344",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "OFSS",
     "companyName": "Oracle Fin.Serv.",
     "screenerCompanyLink": "https://www.screener.in/company/OFSS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 78966.0,
+    "peRatio": 22.1,
+    "description": "Oracle Financial Services Software Ltd provides financial software, custom application development, consulting, IT infrastructure management, and outsourced business processing services to the financial services industry. The company was incorporated in 1989 and is based in Mumbai, India. Oracle Financial Services Software Limited is a subsidiary of Oracle Global (Mauritius) Limited. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for OFSS.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2344: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for OFSS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79059,6 +79058,58 @@
         9736.332108537923,
         9855.873651980393,
         10004.464469518536,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        9323.0,
+        9379.0,
+        9105.0,
+        9148.5,
+        99453,
+        9981.38955476823,
+        9711.573986634476,
+        9828.133508765477,
+        10004.464469518536,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        9128.5,
+        9177.0,
+        8976.0,
+        9011.0,
+        104038,
+        9949.844866345946,
+        9682.727947942927,
+        9796.08905744134,
+        9835.29593900586,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        9037.0,
+        9230.0,
+        8955.0,
+        9051.5,
+        235495,
+        9921.615655901007,
+        9654.189597043205,
+        9766.88948656129,
+        9835.29593900586,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        9006.0,
+        9164.0,
+        8980.0,
+        9164.0,
+        52581,
+        9891.905238022537,
+        9627.75078931602,
+        9743.246761598102,
+        9816.074710594747,
         "DOWN"
       ]
     ]

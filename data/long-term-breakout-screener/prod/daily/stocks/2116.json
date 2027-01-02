@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2116",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CGCL",
     "companyName": "Capri Global",
     "screenerCompanyLink": "https://www.screener.in/company/CGCL/consolidated/",
-    "marketCap": 24471.0,
-    "peRatio": 18.7,
-    "description": "Capri Global is a diversified Non-Banking Financial Company (NBFC) with a presence across diverse segments like MSME, Affordable Housing, Construction Finance segments, and Car Loan distribution; forayed into Gold Loans in Aug 22. Capri Global also owns UP Warriorz which is an Indian professional franchise women's cricket team that compete in the Women's Premier League (WPL), based in Lucknow, Uttar Pradesh. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 2 malformed or conflicting daily row(s)."
+      "NSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 2116: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80684,6 +80685,58 @@
         235.9263718721749,
         257.66608007168196,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        216.0,
+        219.0,
+        208.3000030517578,
+        215.64999389648438,
+        957102,
+        241.10890977967694,
+        229.58391457671237,
+        235.13121979469685,
+        257.66608007168196,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        215.64999389648438,
+        220.0,
+        212.35000610351562,
+        215.5500030517578,
+        421438,
+        240.2811093961602,
+        228.9080750287439,
+        234.36332894203258,
+        257.66608007168196,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        217.5500030517578,
+        223.5,
+        213.5,
+        215.14999389648438,
+        829180,
+        239.62302667474214,
+        228.30383679232258,
+        233.60986482259932,
+        257.66608007168196,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        214.89999389648438,
+        249.0,
+        212.35000610351562,
+        237.10000610351562,
+        824445,
+        239.9907511188699,
+        227.6781963731537,
+        233.74673310812545,
+        257.66608007168196,
+        "DOWN"
       ]
     ]
   },
@@ -80699,7 +80752,7 @@
       "boundaryDate": "2016-04-05",
       "splitRatio": 0.6318106074639385,
       "observedCloseRatio": 0.6475600500416037,
-      "observedAdjCloseRatio": 0.6475601579912972,
+      "observedAdjCloseRatio": 0.6475599654806893,
       "symbol": "CGCL.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 3558,
@@ -80724,7 +80777,7 @@
       "boundaryDate": "2024-03-01",
       "splitRatio": 4.0,
       "observedCloseRatio": 3.8864874317322524,
-      "observedAdjCloseRatio": 3.88648718893213,
+      "observedAdjCloseRatio": 3.8864874290931097,
       "symbol": "CGCL.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 5512,

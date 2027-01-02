@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270795",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "INOXWIND",
     "companyName": "Inox Wind",
     "screenerCompanyLink": "https://www.screener.in/company/INOXWIND/consolidated/",
-    "marketCap": 8913.0,
-    "peRatio": 28.6,
+    "marketCap": 8137.0,
+    "peRatio": 26.1,
     "description": "Inox Wind Limited is a part of the Inox Group. The company is engaged in the business of manufacturing Wind Turbine Generators (WTGs) and is a wind energy solutions provider servicing IPPs, Utilities, PSUs, Corporates and Retail Investors. [1] Inox Wind Ltd is a fully integrated player in the wind energy market and provides end-to-end turnkey solutions.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for INOXWIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9824,6 +9825,22 @@
         6.581196581196581,
         86.6791898485036,
         79.557344554714,
+        67.05083923992697,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        46.529998779296875,
+        52.790000915527344,
+        56.2400016784668,
+        45.099998474121094,
+        46.529998779296875,
+        81.08284505116696,
+        254635077,
+        71337756.85220896,
+        2.559726962457338,
+        85.48549619477667,
+        78.20607608096527,
         67.05083923992697,
         "DOWN"
       ]

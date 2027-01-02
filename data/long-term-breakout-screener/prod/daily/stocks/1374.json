@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1374",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "AGI",
     "companyName": "AGI Greenpac",
     "screenerCompanyLink": "https://www.screener.in/company/AGI/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4186.0,
+    "peRatio": 11.7,
+    "description": "Incorporated in 1960, AGI Greenpac Ltd manufactures and sells Container Glass bottles, PET bottles and Security Caps and Closures under Packaging Products segment [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1374: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79058,6 +79057,58 @@
         675.9355730212986,
         653.8772341424435,
         664.0495186801057,
+        662.145462640211,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        644.9000244140625,
+        647.7999877929688,
+        614.1500244140625,
+        617.75,
+        46576,
+        674.8322167378348,
+        652.3193043491736,
+        662.2338512808859,
+        662.145462640211,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        617.9000244140625,
+        640.7999877929688,
+        608.2000122070312,
+        636.5,
+        90504,
+        673.4976195243106,
+        650.589136029874,
+        661.2246806424198,
+        662.145462640211,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        633.2000122070312,
+        646.5,
+        622.5499877929688,
+        641.9000244140625,
+        48406,
+        672.4388893468868,
+        649.489561589211,
+        660.4668509864058,
+        662.145462640211,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        637.0499877929688,
+        655.0,
+        630.8499755859375,
+        650.7999877929688,
+        43306,
+        671.7550113332834,
+        648.7585974322199,
+        660.0877583121534,
         662.145462640211,
         "DOWN"
       ]

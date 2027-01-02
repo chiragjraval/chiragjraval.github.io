@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286207",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "ORIENTCABL",
     "companyName": "Orient Cables",
     "screenerCompanyLink": "https://www.screener.in/company/ORIENTCABL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3704.0,
+    "peRatio": 68.8,
+    "description": "Incorporated in September 2005, Orient Cables (India) Limited is a manufacturer of networking cables and passive networking equipment. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286207: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -225,6 +225,22 @@
         null,
         null,
         479.21789535522464,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        319.8999938964844,
+        340.04998779296875,
+        350.0,
+        312.1499938964844,
+        319.8999938964844,
+        null,
+        984726,
+        null,
+        null,
+        null,
+        null,
+        461.133607345581,
         "DOWN"
       ]
     ]

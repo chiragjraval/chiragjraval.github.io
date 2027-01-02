@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286105",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "LALITHAA",
     "companyName": "Lalithaa Jewel",
     "screenerCompanyLink": "https://www.screener.in/company/LALITHAA/",
-    "marketCap": 15479.0,
-    "peRatio": 15.1,
+    "marketCap": 15596.0,
+    "peRatio": 15.2,
     "description": "Incorporated in November 1985, Lalithaa Jewellery Mart Limited is a jewellery retail company with a strong regional presence across South India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1120,6 +1121,58 @@
         319.3035275121396,
         303.9914450277836,
         311.18827599822663,
+        306.7222052090432,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        275.0,
+        280.8999938964844,
+        264.04998779296875,
+        279.1000061035156,
+        1988332,
+        317.7975065860355,
+        302.4251133715163,
+        309.92991247294384,
+        306.7222052090432,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        277.5,
+        281.8500061035156,
+        273.0,
+        273.95001220703125,
+        641548,
+        316.38780068476024,
+        301.27118735694705,
+        308.51893599192766,
+        306.7222052090432,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        273.95001220703125,
+        280.0,
+        265.75,
+        274.79998779296875,
+        1601022,
+        314.9608281088873,
+        299.87819961745896,
+        307.19662429785086,
+        306.7222052090432,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        272.04998779296875,
+        283.95001220703125,
+        264.8999938964844,
+        281.25,
+        2909415,
+        313.74471768136357,
+        298.50650527546,
+        306.1791096195038,
         306.7222052090432,
         "DOWN"
       ]

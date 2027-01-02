@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1257",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GUJTHEM",
     "companyName": "Guj. Themis Bio.",
     "screenerCompanyLink": "https://www.screener.in/company/GUJTHEM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4398.0,
+    "peRatio": 226.0,
+    "description": "Incorporated in 1981, Gujarat Themis Biosyn Ltd manufactures and sells finished Active Pharmaceutical Ingredients products by fermentation process [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1257: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20900,6 +20899,22 @@
         346.53512494005065,
         311.89056328495224,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        317.54998779296875,
+        322.20001220703125,
+        337.70001220703125,
+        313.8999938964844,
+        317.54998779296875,
+        361.4382011666507,
+        118007,
+        83718.53057384645,
+        20.229355251569075,
+        381.3555396896884,
+        345.25531587951866,
+        311.89056328495224,
+        "UP"
       ]
     ]
   },
@@ -24937,7 +24952,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.51020423389219,
-      "observedAdjCloseRatio": 5.51020444279717,
+      "observedAdjCloseRatio": 5.510204316730292,
       "symbol": "GUJTHEM.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 128,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284360",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "NXST",
     "companyName": "Nexus Select",
     "screenerCompanyLink": "https://www.screener.in/company/NXST/consolidated/",
-    "marketCap": 24949.0,
-    "peRatio": 42.9,
-    "description": "Nexus Select Trust (NST) is the owner of India's leading consumption center platform of high-quality assets that serve as essential consumption infrastructure and is the first publicly listed consumption center REIT in India. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284360: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11586,6 +11587,58 @@
         160.4076815415635,
         161.7000282059892,
         154.9179681175957,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        163.0,
+        165.0,
+        161.30999755859375,
+        164.22000122070312,
+        507520,
+        163.15203681074937,
+        160.44306648340785,
+        161.79885067715446,
+        154.9179681175957,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        164.0,
+        168.0,
+        163.25,
+        166.9600067138672,
+        524171,
+        163.3421530142494,
+        160.55314230758793,
+        162.00124895310398,
+        156.5833275450464,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        165.6999969482422,
+        169.1999969482422,
+        165.0,
+        166.0399932861328,
+        389263,
+        163.57187238420988,
+        160.72752888376095,
+        162.15963108381098,
+        157.70249418019017,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        166.0399932861328,
+        166.3000030517578,
+        165.0,
+        165.25,
+        104858,
+        163.67885790058432,
+        160.8950767706723,
+        162.28082202170074,
+        157.70249418019017,
         "UP"
       ]
     ]

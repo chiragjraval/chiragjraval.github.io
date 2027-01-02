@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:775",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 5:1 on 2005-09-20 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for DCW.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 775: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         42.152918739864155,
         52.427792142459936,
         47.78621278451666,
+        54.501426311489276,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        44.20000076293945,
+        45.54999923706055,
+        45.54999923706055,
+        42.11000061035156,
+        44.20000076293945,
+        49.59381513223669,
+        2480181,
+        7415436.808032404,
+        34.78216253802162,
+        52.15807477362074,
+        47.563616228667044,
         54.501426311489276,
         "DOWN"
       ]

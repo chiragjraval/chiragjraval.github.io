@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:667",
     "type": "stock",
@@ -8,18 +8,20 @@
     "companyCode": "CUB",
     "companyName": "City Union Bank",
     "screenerCompanyLink": "https://www.screener.in/company/CUB/",
-    "marketCap": 19631.0,
-    "peRatio": 13.2,
-    "description": "City Union Bank Limited is a banking company. The Bank's segments include Treasury, Corporate and Wholesale Banking, Retail Banking and Other Banking Operations.(Source : Company Web-site )",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.1:1 on 2017-07-13 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.1:1 on 2018-07-10 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.33333:1 on 2026-06-12 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for CUB.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CUB.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 667: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20485,6 +20487,22 @@
         199.499536756264,
         184.1854135344388,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        192.11000061035156,
+        197.0,
+        199.57000732421875,
+        187.0,
+        192.11000061035156,
+        207.51076115936166,
+        27940843,
+        20340274.923917763,
+        15.649782974278548,
+        216.90067620591356,
+        199.00935884425368,
+        184.1854135344388,
+        "UP"
       ]
     ]
   },
@@ -22744,6 +22762,12 @@
       "peakPrice": 248.85000610351562,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 253.99000549316406,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -24981,10 +25005,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 196.85000610351562,
-      "holdWeeks": 4,
-      "returnPct": -21.620541155716445,
+      "exitDate": "2027-01-01",
+      "exitPrice": 192.11000061035156,
+      "holdWeeks": 5,
+      "returnPct": -23.507861724443092,
       "momentumScore": 82.57591118967389,
       "fundamentalsScore": 93.97590361445783,
       "fundamentalsQuarter": "2026-09-30",
@@ -25020,10 +25044,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 196.85000610351562,
-      "holdWeeks": 15,
-      "returnPct": -16.41188700487659,
+      "exitDate": "2027-01-01",
+      "exitPrice": 192.11000061035156,
+      "holdWeeks": 16,
+      "returnPct": -18.42462819093352,
       "momentumScore": 69.95726495726495,
       "fundamentalsScore": 93.90243902439025,
       "fundamentalsQuarter": "2026-06-30",

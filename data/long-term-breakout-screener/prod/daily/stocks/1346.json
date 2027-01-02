@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1346",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "HINDOILEXP",
     "companyName": "Hind.Oil Explor.",
     "screenerCompanyLink": "https://www.screener.in/company/HINDOILEXP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2696.0,
+    "peRatio": 65.5,
+    "description": "Hindustan Oil Exploration Company Limited was incorporated in 1983, It is engaged in the exploration, development and production of crude oil and natural gas in India, both onshore and offshore. The company is India's first private E&P company and its assets are geographically spread across Tamil Nadu, Maharashtra, Gujarat, Assam and Arunachal Pradesh (both offshore and onshore). [1] [2] [3]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 20 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1346: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100807,6 +100806,58 @@
         205.83336427629635,
         194.83854168089462,
         200.15925701490434,
+        196.21812028569536,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        209.0,
+        212.9499969482422,
+        205.25,
+        210.60000610351562,
+        230406,
+        206.11244791049032,
+        195.24683416399682,
+        200.5686981556342,
+        196.21812028569536,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        210.69000244140625,
+        213.5,
+        207.10000610351562,
+        209.38999938964844,
+        277165,
+        206.40215583556915,
+        195.7116644361348,
+        200.91463153736024,
+        196.21812028569536,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        208.4499969482422,
+        209.77999877929688,
+        200.17999267578125,
+        202.6699981689453,
+        419264,
+        206.53462026473494,
+        195.88689299455234,
+        200.98346944448122,
+        196.21812028569536,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        203.5800018310547,
+        205.47999572753906,
+        201.2899932861328,
+        203.61000061035156,
+        143409,
+        206.49326243974687,
+        196.0987792804967,
+        201.08647066667223,
         196.21812028569536,
         "UP"
       ]

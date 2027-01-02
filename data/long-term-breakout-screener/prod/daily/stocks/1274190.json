@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274190",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "CSBBANK",
     "companyName": "CSB Bank",
     "screenerCompanyLink": "https://www.screener.in/company/CSBBANK/",
-    "marketCap": 4832.0,
-    "peRatio": 7.02,
-    "description": "CSB Bank (formerly The Catholic Syrian Bank Ltd) is engaged in the business of banking Services ,oldest private sector banks in India with a history of over 98 years, and a strong base in Kerala , Bank focus on SME, retail, and NRI customers.(Source : Company Web-site )",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274190: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -22753,6 +22754,58 @@
         302.12218883515436,
         292.0909533320425,
         296.7343185482029,
+        293.06706613748304,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        272.5,
+        290.5,
+        271.04998779296875,
+        281.79998779296875,
+        1118642,
+        301.66641672397185,
+        291.26581742854944,
+        296.1486585185859,
+        293.06706613748304,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        279.25,
+        288.04998779296875,
+        276.79998779296875,
+        284.04998779296875,
+        274722,
+        301.13243911883444,
+        290.69852999185997,
+        295.6742008430715,
+        293.06706613748304,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        281.5,
+        284.70001220703125,
+        268.6000061035156,
+        272.5,
+        179442,
+        300.48803022033235,
+        289.8319212119249,
+        294.7654086531471,
+        293.06706613748304,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        273.29998779296875,
+        276.8500061035156,
+        267.0,
+        271.0,
+        115473,
+        299.561048882418,
+        288.93655175263376,
+        293.8334318432198,
         293.06706613748304,
         "DOWN"
       ]

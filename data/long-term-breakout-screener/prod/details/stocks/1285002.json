@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285002",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "KRN",
     "companyName": "KRN Heat Exchan",
     "screenerCompanyLink": "https://www.screener.in/company/KRN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6753.0,
+    "peRatio": 58.7,
+    "description": "KRN Heat Exchanger and Refrigeration (KHERL), manufactures fin and tube-type heat exchangers for the Heat Ventilation Air Conditioning, and Refrigeration Industry. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1285002: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1905,6 +1905,22 @@
         12.777777777777779,
         1180.737476779651,
         1047.2501577434334,
+        1421.6530389585296,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1022.7999877929688,
+        1029.199951171875,
+        1090.0,
+        999.0,
+        1022.7999877929688,
+        1107.3727436066663,
+        857573,
+        2556985.9805430067,
+        11.538461538461538,
+        1177.1791443569196,
+        1045.3579946946713,
         1421.6530389585296,
         "DOWN"
       ]

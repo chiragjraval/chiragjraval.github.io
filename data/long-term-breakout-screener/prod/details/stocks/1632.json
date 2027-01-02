@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1632",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "JKCEMENT",
     "companyName": "J K Cements",
     "screenerCompanyLink": "https://www.screener.in/company/JKCEMENT/consolidated/",
-    "marketCap": 38275.0,
-    "peRatio": 38.7,
-    "description": "The Company is engaged in the manufacturing and selling of Cement and Cement related products with over 4 decades of experience in cement manufacturing. It is an affiliate of the multi-disciplinary industrial conglomerate JK Organisation. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1632: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17985,6 +17987,22 @@
         5114.490365617558,
         5770.998731920399,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        5021.5,
+        5028.25,
+        5196.0,
+        4918.0,
+        5021.5,
+        5259.44789800229,
+        6394,
+        44026.42461287302,
+        27.773136516645554,
+        5434.6530285302815,
+        5106.784861083537,
+        5770.998731920399,
+        "DOWN"
       ]
     ]
   },
@@ -20140,6 +20158,12 @@
     {
       "peakDate": "2026-07-24",
       "peakPrice": 5785.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 5593.9501953125,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

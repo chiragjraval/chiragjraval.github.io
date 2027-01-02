@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:218",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "APOLLOHOSP",
     "companyName": "Apollo Hospitals",
     "screenerCompanyLink": "https://www.screener.in/company/APOLLOHOSP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 138443.0,
+    "peRatio": 61.2,
+    "description": "Apollo Hospitals was established in 1983 by Dr. Prathap C Reddy, renowned architect of modern healthcare in India. As the nation’s first corporate hospital, Apollo Hospitals is acclaimed for pioneering the private healthcare revolution in the country. Apollo Hospitals has emerged as Asia’s foremost integrated healthcare services provider and has a robust presence across the healthcare ecosystem, including Hospitals, Pharmacies, Primary Care & Diagnostic Clinics and several Retail Health models. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 218: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22115,6 +22114,22 @@
         8168.71224157155,
         8347.326839355195,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        9620.0,
+        9484.5498046875,
+        9620.0,
+        9389.5,
+        9620.0,
+        8438.403957386538,
+        70938,
+        110542.23707265947,
+        51.021546187497435,
+        8593.06315775005,
+        8216.586271313843,
+        8350.9217433103,
+        "UP"
       ]
     ]
   },
@@ -26515,10 +26530,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 9518.650390625,
-      "holdWeeks": 0,
-      "returnPct": -1.3606267600352995,
+      "exitDate": "2027-01-01",
+      "exitPrice": 9620.0,
+      "holdWeeks": 1,
+      "returnPct": -0.31036632009819876,
       "momentumScore": 59.44940856822923,
       "fundamentalsScore": 84.33734939759036,
       "fundamentalsQuarter": "2026-09-30",
@@ -26554,10 +26569,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 9518.650390625,
-      "holdWeeks": 2,
-      "returnPct": 2.921572691708385,
+      "exitDate": "2027-01-01",
+      "exitPrice": 9620.0,
+      "holdWeeks": 3,
+      "returnPct": 4.017427751038949,
       "momentumScore": 52.16515167718248,
       "fundamentalsScore": 84.33734939759036,
       "fundamentalsQuarter": "2026-09-30",
@@ -26595,7 +26610,7 @@
       "boundaryDate": "2001-07-02",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9681144145817322,
-      "observedAdjCloseRatio": 1.9681147820365639,
+      "observedAdjCloseRatio": 1.9681137289506925,
       "symbol": "APOLLOHOSP.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 249,

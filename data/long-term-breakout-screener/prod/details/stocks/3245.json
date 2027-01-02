@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3245",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "SUNPHARMA",
     "companyName": "Sun Pharma.Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/SUNPHARMA/consolidated/",
-    "marketCap": 517896.0,
-    "peRatio": 42.1,
+    "marketCap": 513218.0,
+    "peRatio": 41.7,
     "description": "Sun Pharmaceutical Industries Ltd is engaged in the business of manufacturing, developing and marketing a wide range of branded and generic formulations and Active Pharma Ingredients (APIs). The company and its subsidiaries has various manufacturing facilities spread across the world with trading and other incidental and related activities extending to global market. [1] It is the largest pharmaceutical company in India. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -18,7 +18,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for SUNPHARMA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25892,6 +25892,22 @@
         1804.011719744284,
         1876.6492223481096,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2136.0,
+        2138.0,
+        2206.199951171875,
+        2109.0,
+        2136.0,
+        1856.0368448617235,
+        11244782,
+        11401577.272041282,
+        59.215886683912515,
+        1896.9696879154737,
+        1815.9720444601944,
+        1879.4543562656422,
+        "UP"
       ]
     ]
   },
@@ -30736,10 +30752,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2130.5,
-      "holdWeeks": 0,
-      "returnPct": -1.8564606560553698,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2136.0,
+      "holdWeeks": 1,
+      "returnPct": -1.6030978462024281,
       "momentumScore": 68.38920990038159,
       "fundamentalsScore": 80.72289156626506,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:306",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ASTEC",
     "companyName": "Astec Lifescienc",
     "screenerCompanyLink": "https://www.screener.in/company/ASTEC/consolidated/",
-    "marketCap": 1086.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "The Company is into manufacturing of agrochemical active ingredients (technical), bulk and formulations, intermediate products and it sells its products in India as well as exports them to approximately 24 countries. Astec also has undertaken a number of custom synthesis projects, for its clients in Europe, Japan and the US. It is present only in business to business sale (B2B). [1] [2] [3]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 306: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -54839,6 +54840,58 @@
         553.2527876338129,
         563.8105987024812,
         546.6492230982034,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        486.0,
+        489.79998779296875,
+        481.75,
+        487.5,
+        8242,
+        575.4172146774902,
+        550.4487567462123,
+        560.8180262043447,
+        545.6008764272866,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        486.8500061035156,
+        493.0,
+        484.0,
+        486.3999938964844,
+        8945,
+        572.1851670430789,
+        547.8429231483217,
+        557.8996719961933,
+        545.043294277722,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        488.70001220703125,
+        497.79998779296875,
+        448.54998779296875,
+        457.29998779296875,
+        33970,
+        569.2681011901334,
+        543.949082546151,
+        553.9545863411649,
+        538.8389526429186,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        455.79998779296875,
+        456.79998779296875,
+        422.8500061035156,
+        434.3999938964844,
+        121738,
+        564.8575869392643,
+        539.2000991562437,
+        549.2661709511775,
+        509.25755982003295,
         "DOWN"
       ]
     ]

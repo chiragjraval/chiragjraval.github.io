@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2300",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "NRBBEARING",
     "companyName": "NRB Bearings",
     "screenerCompanyLink": "https://www.screener.in/company/NRBBEARING/consolidated/",
-    "marketCap": 5128.0,
-    "peRatio": 35.5,
-    "description": "NRB Bearings have pioneered in the manufacturing of needle roller bearings in India since 1965. More than 90% of the vehicles running on Indian roads are running on bearings manufactured by NRB. The Company is engaged in the business of manufacturing ball and roller bearings having its applications in automotive sector as well as across all mobility applications.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for NRBBEARING.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NRBBEARING.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2300: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79070,6 +79071,58 @@
         494.7255895354595,
         473.9730117213989,
         484.29088837271985,
+        470.09577673878,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        514.0,
+        533.2999877929688,
+        500.5,
+        512.6500244140625,
+        515297,
+        496.238311035754,
+        475.01328577154015,
+        485.40301135473334,
+        470.09577673878,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        512.0,
+        531.9000244140625,
+        510.95001220703125,
+        516.0999755859375,
+        254235,
+        497.63680959960925,
+        476.42256916116725,
+        486.6068138736041,
+        470.09577673878,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        518.7000122070312,
+        526.0,
+        504.25,
+        508.8500061035156,
+        287361,
+        498.74909157609517,
+        477.5138409587685,
+        487.4790959218359,
+        470.09577673878,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        512.8499755859375,
+        528.8499755859375,
+        501.8500061035156,
+        525.6500244140625,
+        267620,
+        499.9295184000106,
+        478.4682003762096,
+        488.9759950783938,
         470.09577673878,
         "UP"
       ]

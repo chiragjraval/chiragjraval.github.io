@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:891",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "EIHOTEL",
     "companyName": "EIH",
     "screenerCompanyLink": "https://www.screener.in/company/EIHOTEL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 21972.0,
+    "peRatio": 29.1,
+    "description": "EIH is primarily engaged in owning and managing premium luxury hotels and cruisers under the luxury Oberoi, Trident and Maidens brands. The Company is also engaged in flight catering, airport restaurants, project management and corporate air charters.(Source : 202003 Annual Report Page No:124)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 46 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for EIHOTEL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 891: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for EIHOTEL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100511,6 +100510,58 @@
         334.8485725816999,
         335.2678510146726,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        346.0,
+        355.45001220703125,
+        344.1000061035156,
+        348.04998779296875,
+        154645,
+        341.638134278034,
+        330.063207532185,
+        335.3662751390046,
+        335.2678510146726,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        348.1000061035156,
+        350.95001220703125,
+        345.0,
+        347.70001220703125,
+        119864,
+        342.0033059615241,
+        330.64896409955026,
+        335.84995110245666,
+        335.2678510146726,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        346.45001220703125,
+        353.3999938964844,
+        342.25,
+        343.5,
+        183548,
+        342.45023490015,
+        331.10390668388163,
+        336.1499530200074,
+        335.2678510146726,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        342.45001220703125,
+        355.0,
+        338.3999938964844,
+        352.04998779296875,
+        168393,
+        342.9423825511245,
+        331.3900277510425,
+        336.77348379541763,
+        335.2678510146726,
+        "UP"
       ]
     ]
   },
@@ -100526,7 +100577,7 @@
       "boundaryDate": "1996-11-06",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.5013919216826737,
-      "observedAdjCloseRatio": 1.5013920192290489,
+      "observedAdjCloseRatio": 1.5013916600169388,
       "symbol": "EIHOTEL.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 176,

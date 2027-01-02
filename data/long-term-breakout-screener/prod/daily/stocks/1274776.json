@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274776",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "542543",
     "companyName": "Energy InfrTrust",
     "screenerCompanyLink": "https://www.screener.in/company/542543/consolidated/",
-    "marketCap": 4315.0,
-    "peRatio": 35.5,
-    "description": "Incorporated in 2018, Energy Infrastructure Trust is registered as a contributory irrevocable trust set up under the Indian Trusts Act, and registered as an infrastructure investment trust under SEBI [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274776: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7595,6 +7596,58 @@
         66.92298118243656,
         67.33452226298266,
         67.37126320105551,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        65.5,
+        65.5,
+        64.80000305175781,
+        64.98999786376953,
+        375000,
+        67.70459863263412,
+        66.83972713809622,
+        67.24258012968019,
+        67.37126320105551,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        64.98999786376953,
+        65.19000244140625,
+        64.98999786376953,
+        65.19000244140625,
+        925000,
+        67.60598701729185,
+        66.76718873518145,
+        67.16208688700279,
+        67.28079194733007,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        65.0,
+        65.48999786376953,
+        65.0,
+        65.45999908447266,
+        325000,
+        67.52300705048705,
+        66.69788721615473,
+        67.0953383457271,
+        67.28079194733007,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        65.01000213623047,
+        66.25,
+        65.01000213623047,
+        65.98999786376953,
+        375000,
+        67.47308520536991,
+        66.63169564439299,
+        67.05199166016013,
+        67.28079194733007,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3315",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SWANCORP",
     "companyName": "Swan Corp",
     "screenerCompanyLink": "https://www.screener.in/company/SWANCORP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7719.0,
+    "peRatio": 10.5,
+    "description": "Swan Energy Limited (SEL) was originally incorporated in 1909 as Swan Mills Ltd. (SML), a manufacturer and marketer of cotton and polyester textile products in India. Over the years, it diversified into Real estate and is developing a Floating Storage and Regasification Units -based liquid natural gas (LNG) import terminal at Jafrabad in Gujarat. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 3315: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -75966,6 +75965,58 @@
         256.90728162375024,
         239.67772761166106,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        264.8999938964844,
+        267.1000061035156,
+        258.70001220703125,
+        260.6499938964844,
+        32427,
+        262.39132483285823,
+        251.6233498286076,
+        257.0540546540535,
+        239.67772761166106,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        260.0,
+        261.8500061035156,
+        251.64999389648438,
+        258.5,
+        56845,
+        262.37009664739384,
+        251.6243946940145,
+        257.11075839311025,
+        239.67772761166106,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        258.5,
+        260.0,
+        240.8000030517578,
+        249.25,
+        54574,
+        262.2771516808294,
+        251.19990874725934,
+        256.80249335808634,
+        239.67772761166106,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        248.5500030517578,
+        250.25,
+        244.5500030517578,
+        248.25,
+        27280,
+        261.80549867373804,
+        250.93912813174947,
+        256.4671014616908,
+        239.67772761166106,
+        "UP"
       ]
     ]
   },
@@ -75981,7 +76032,7 @@
       "boundaryDate": "2006-10-13",
       "splitRatio": 0.49999040684677726,
       "observedCloseRatio": 0.47641373901702716,
-      "observedAdjCloseRatio": 0.47641374819868204,
+      "observedAdjCloseRatio": 0.47641378226901726,
       "symbol": "SWANCORP.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 864,

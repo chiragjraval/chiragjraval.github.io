@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:308",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ASTRAMICRO",
     "companyName": "Astra Microwave",
     "screenerCompanyLink": "https://www.screener.in/company/ASTRAMICRO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 18065.0,
+    "peRatio": 83.6,
+    "description": "Astra Microwave Products is engaged in the business of design, development and manufacture of sub-systems for Radio Frequency and microwave systems used in defense, space, meteorology and telecommunication.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ASTRAMICRO.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 308: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ASTRAMICRO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -71142,6 +71141,58 @@
         1673.8615861055985,
         1707.5071351111465,
         1632.6743148692294,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1901.9000244140625,
+        1916.800048828125,
+        1828.0,
+        1889.5999755859375,
+        568886,
+        1745.1756879289649,
+        1679.906229787732,
+        1714.6480308160403,
+        1653.7219041342596,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1885.4000244140625,
+        1951.5,
+        1805.0999755859375,
+        1822.0,
+        517985,
+        1753.2668374219465,
+        1684.8157884464852,
+        1718.8579119605095,
+        1653.7219041342596,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1826.0,
+        1890.4000244140625,
+        1812.5,
+        1863.300048828125,
+        697303,
+        1758.6446094608532,
+        1689.823012428976,
+        1724.5223094847297,
+        1653.7219041342596,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1850.0,
+        1876.699951171875,
+        1830.199951171875,
+        1870.699951171875,
+        260871,
+        1763.2742307044227,
+        1695.3279904188937,
+        1730.2547660214805,
+        1653.7219041342596,
         "UP"
       ]
     ]

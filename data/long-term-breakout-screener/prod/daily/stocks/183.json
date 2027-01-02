@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:183",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ANANTRAJ",
     "companyName": "Anant Raj",
     "screenerCompanyLink": "https://www.screener.in/company/ANANTRAJ/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 13907.0,
+    "peRatio": 23.3,
+    "description": "Anant Raj Ltd was incorporated in 1985 as Anant Raj Clay Products by Ashok Sarin. It is primarily engaged in the development and construction of IT parks, hospitality projects, SEZs, office complexes, shopping malls and residential projects in the State of Delhi, Haryana, Andhra Pradesh, Rajasthan and NCR. The Company has successfully developed more than 20 msf of real estate projects in the Housing, Commercial, IT Parks, Shopping Malls, Hospitality, Residential and Affordable Housing sub-segments. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 183: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -64928,6 +64927,58 @@
         463.96453491080734,
         445.19897387455046,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        411.5,
+        414.1000061035156,
+        405.1499938964844,
+        408.75,
+        668371,
+        471.1276602475018,
+        455.50857145136445,
+        461.79925903195215,
+        445.19897387455046,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        407.54998779296875,
+        409.0,
+        403.29998779296875,
+        405.20001220703125,
+        405330,
+        468.6912814142665,
+        453.46117601378035,
+        459.57968072509254,
+        445.19897387455046,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        404.0,
+        407.29998779296875,
+        386.29998779296875,
+        387.75,
+        876313,
+        466.2837797036274,
+        450.8274039266897,
+        456.7628305005791,
+        441.84406206029513,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        385.5,
+        394.75,
+        383.8999938964844,
+        386.8999938964844,
+        2188925,
+        463.4785334407401,
+        448.20279961177977,
+        454.0231114180656,
+        433.1196656198906,
+        "DOWN"
       ]
     ]
   },
@@ -64943,7 +64994,7 @@
       "boundaryDate": "2006-12-18",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.087892469012073,
-      "observedAdjCloseRatio": 5.087891847738719,
+      "observedAdjCloseRatio": 5.087893189562677,
       "symbol": "ANANTRAJ.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 55,

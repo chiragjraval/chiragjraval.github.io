@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285947",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "CITIUSINVT",
     "companyName": "Citius Transnet",
     "screenerCompanyLink": "https://www.screener.in/company/CITIUSINVT/consolidated/",
-    "marketCap": 6952.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Citius TransNet InvIT is a transport sector-focused infrastructure investment trust established with an objective to acquire, manage and invest in portfolio of transport infrastructure assets including roads in India. It is registered with SEBI as an InvIT on 1st Aug 2025. The units of the Trust are listed on NSE and BSE since 29th Apr 2026. [1] [2]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1285947: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2161,6 +2162,58 @@
         114.90012003125084,
         113.12965423452572,
         113.88527511246924,
+        109.72167863819107,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        113.11000061035156,
+        113.11000061035156,
+        112.9000015258789,
+        113.0,
+        225,
+        114.82991926964695,
+        113.12064824595134,
+        113.85055844139202,
+        109.72167863819107,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        113.97000122070312,
+        114.06999969482422,
+        112.5999984741211,
+        112.62000274658203,
+        395,
+        114.80011850200685,
+        113.10023060784034,
+        113.80230135532105,
+        109.72167863819107,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        112.5,
+        112.5,
+        112.0999984741211,
+        112.0999984741211,
+        26,
+        114.70991777643796,
+        113.06100581828272,
+        113.73554437958772,
+        109.72167863819107,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        114.0,
+        116.0,
+        112.0199966430664,
+        115.98999786376953,
+        208778,
+        114.7605092361855,
+        113.02018192905855,
+        113.82395432014387,
         109.72167863819107,
         "UP"
       ]

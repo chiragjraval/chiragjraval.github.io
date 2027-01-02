@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2931",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SEAMECLTD",
     "companyName": "SEAMEC Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/SEAMECLTD/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3439.0,
+    "peRatio": 11.8,
+    "description": "SEAMEC Ltd owns and operates 4 multi-support vessels for the provision of diving services, manned and unmanned subsea operations and related activities. It has also diversified into main fleet shipping vertical by acquiring 3 bulk carriers of various sizes. [1] It owns the largest fleet of multi-functional vessels in India. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SEAMECLTD.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2931: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SEAMECLTD.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22131,6 +22130,22 @@
         1502.074487602579,
         1381.1885277784854,
         1735.0652618872714,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1364.050048828125,
+        1381.050048828125,
+        1414.949951171875,
+        1323.449951171875,
+        1364.050048828125,
+        1435.1987564208198,
+        3599,
+        14736.59428997608,
+        42.172876282933494,
+        1498.6578391151004,
+        1378.9242698723438,
+        1724.881056708768,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285797",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "VIDYAWIRES",
     "companyName": "Vidya Wires",
     "screenerCompanyLink": "https://www.screener.in/company/VIDYAWIRES/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1375.0,
+    "peRatio": 20.5,
+    "description": "Incorporated in 1971, Vidya Wires Limited is engaged in manufacturing  copper and aluminum wires. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285797: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3371,6 +3371,58 @@
         73.335521810534,
         74.56207527457599,
         74.38161366564776,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        65.0999984741211,
+        65.30000305175781,
+        63.0,
+        63.369998931884766,
+        638707,
+        76.23214482192078,
+        72.93020722972875,
+        74.12317031996064,
+        73.47737287162462,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        63.0,
+        63.880001068115234,
+        62.25,
+        62.75,
+        514294,
+        75.7477470276539,
+        72.51137557366096,
+        73.6771636407465,
+        71.94863506566332,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        62.689998626708984,
+        63.79999923706055,
+        60.029998779296875,
+        60.529998779296875,
+        1106524,
+        75.27920789861102,
+        72.02190981701924,
+        73.16158854814063,
+        71.04127022395295,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        61.5,
+        64.81999969482422,
+        60.599998474121094,
+        63.75,
+        1586470,
+        74.86904287101153,
+        71.57399172514089,
+        72.79250664429198,
+        71.04127022395295,
         "DOWN"
       ]
     ]

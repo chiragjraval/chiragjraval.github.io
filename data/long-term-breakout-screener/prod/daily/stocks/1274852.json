@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274852",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "NAZARA",
     "companyName": "Nazara Technolo.",
     "screenerCompanyLink": "https://www.screener.in/company/NAZARA/consolidated/",
-    "marketCap": 15146.0,
-    "peRatio": 1127.0,
+    "marketCap": 14774.0,
+    "peRatio": 1099.0,
     "description": "Nazara Technologies is the leading India based diversified gaming and sports media platform with presence in India and across emerging and developed global markets such as Africa and North America, and offerings across the interactive gaming, eSports and gamified early learning ecosystems.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for NAZARA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18477,6 +18478,58 @@
         393.32507554670315,
         379.0815711777803,
         385.8628768257471,
+        400.96450547411627,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        374.1499938964844,
+        378.8999938964844,
+        370.6000061035156,
+        375.6499938964844,
+        991282,
+        392.75938607022397,
+        378.7489607827111,
+        385.46237161283483,
+        400.96450547411627,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        373.6499938964844,
+        375.6499938964844,
+        367.45001220703125,
+        372.20001220703125,
+        1294619,
+        392.088429514391,
+        378.3058647601354,
+        384.9422790871171,
+        400.96450547411627,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        372.70001220703125,
+        376.3999938964844,
+        355.79998779296875,
+        372.1000061035156,
+        2125094,
+        391.47319674506133,
+        377.42328134965834,
+        384.4386605387406,
+        400.96450547411627,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        370.0,
+        373.45001220703125,
+        363.6499938964844,
+        371.75,
+        407081,
+        390.7664051945504,
+        376.88315242992604,
+        383.9410660078096,
         400.96450547411627,
         "DOWN"
       ]

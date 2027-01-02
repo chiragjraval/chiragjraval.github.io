@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1996",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 28 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for MRPL.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1996: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25907,6 +25908,22 @@
         173.75860635020194,
         158.851072008941,
         192.25747862691125,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        143.69000244140625,
+        149.3000030517578,
+        149.3000030517578,
+        141.10000610351562,
+        143.69000244140625,
+        163.57471582706728,
+        7327195,
+        48834323.64925311,
+        47.14203154971065,
+        172.7994454365375,
+        158.1549517773557,
+        183.57223140508927,
         "DOWN"
       ]
     ]

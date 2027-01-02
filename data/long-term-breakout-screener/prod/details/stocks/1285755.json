@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285755",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "GROWW",
     "companyName": "Billionbrains",
     "screenerCompanyLink": "https://www.screener.in/company/GROWW/consolidated/",
-    "marketCap": 153985.0,
-    "peRatio": 57.2,
+    "marketCap": 156181.0,
+    "peRatio": 58.0,
     "description": "Incorporated in 2017, Groww is a Bengaluru-based fintech company that provides retail investors direct-to-customer digital investment platform, providing multiple financial products and services. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -977,6 +978,22 @@
         186.11671896688742,
         193.41422798364636,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        249.0,
+        235.8000030517578,
+        253.8800048828125,
+        234.60000610351562,
+        249.0,
+        198.00689617811778,
+        82610846,
+        214256916.0355024,
+        62.121212121212125,
+        205.00796716494676,
+        188.0180243447944,
+        195.56581131931495,
+        "UP"
       ]
     ]
   },
@@ -1216,10 +1233,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 239.82000732421875,
-      "holdWeeks": 36,
-      "returnPct": 27.563833683095073,
+      "exitDate": "2027-01-01",
+      "exitPrice": 249.0,
+      "holdWeeks": 37,
+      "returnPct": 32.446808510638306,
       "momentumScore": null,
       "fundamentalsScore": 66.66666666666667,
       "fundamentalsQuarter": "2026-03-31",
@@ -1255,10 +1272,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 239.82000732421875,
-      "holdWeeks": 2,
-      "returnPct": -1.227345836113447,
+      "exitDate": "2027-01-01",
+      "exitPrice": 249.0,
+      "holdWeeks": 3,
+      "returnPct": 2.5535407208872707,
       "momentumScore": 60.34482758620689,
       "fundamentalsScore": 80.0,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274061",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "DOLLAR",
     "companyName": "Dollar Industrie",
     "screenerCompanyLink": "https://www.screener.in/company/DOLLAR/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1315.0,
+    "peRatio": 11.8,
+    "description": "Dollar Industries Limited is engaged in manufacture and sale of hosiery products in knitted inner wears, casual wears and thermal wears. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for DOLLAR.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274061: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for DOLLAR.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -31114,6 +31114,58 @@
         250.94602571931858,
         254.3023044143566,
         257.6611829863112,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        235.0500030517578,
+        239.35000610351562,
+        233.1999969482422,
+        238.60000610351562,
+        28845,
+        258.4781600876391,
+        250.2501030224136,
+        253.6865280100099,
+        257.6611829863112,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        238.60000610351562,
+        245.1999969482422,
+        228.0,
+        231.39999389648438,
+        547613,
+        257.95744780766273,
+        249.37754996271113,
+        252.81254628006775,
+        257.6611829863112,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        230.0,
+        234.75,
+        217.0,
+        219.10000610351562,
+        130270,
+        257.0473518152054,
+        248.10784212103619,
+        251.49048588098728,
+        254.90739655581731,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        220.5,
+        228.8000030517578,
+        218.64999389648438,
+        226.60000610351562,
+        53210,
+        255.93961264801138,
+        246.95263238674005,
+        250.51438863481192,
+        252.8991581209387,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285694",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PACEDIGITK",
     "companyName": "Pace Digitek",
     "screenerCompanyLink": "https://www.screener.in/company/PACEDIGITK/consolidated/",
-    "marketCap": 3605.0,
-    "peRatio": 10.9,
-    "description": "Incorporated in 2007, Pace Digitek provides solutions for telecom infra and solar industries. It is involved in the manufacturing, installation and commissioning of DC Power systems, lithium batteries, monitoring systems and inverter. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285694: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3955,6 +3956,58 @@
         169.72771137139821,
         163.3537819437235,
         166.1215697636385,
+        153.50223387550608,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        169.89999389648438,
+        172.0,
+        166.22000122070312,
+        168.49000549316406,
+        916334,
+        169.8168207293826,
+        163.4661826996835,
+        166.2144495961689,
+        153.50223387550608,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        167.89999389648438,
+        167.89999389648438,
+        164.5,
+        164.94000244140625,
+        252230,
+        169.7416510496611,
+        163.50672455459784,
+        166.1644712763743,
+        153.50223387550608,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        164.66000366210938,
+        165.80999755859375,
+        158.50999450683594,
+        160.2100067138672,
+        533875,
+        169.5874685598153,
+        163.3107743566464,
+        165.93096286215834,
+        153.50223387550608,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        160.0,
+        160.99000549316406,
+        152.5,
+        155.57000732421875,
+        699492,
+        169.25031314543682,
+        162.88682242109164,
+        165.52465088027836,
         153.50223387550608,
         "UP"
       ]

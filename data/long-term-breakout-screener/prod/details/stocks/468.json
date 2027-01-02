@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:468",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "BIL",
     "companyName": "Bhartiya Intl.",
     "screenerCompanyLink": "https://www.screener.in/company/BIL/consolidated/",
-    "marketCap": 1478.0,
-    "peRatio": 38.9,
-    "description": "Incorporated in 1983, Bhartiya International Ltd is in the business of manufacturing and trading of leather products and textile products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BIL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BIL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 468: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22565,6 +22566,22 @@
         858.839628290209,
         810.8301115774905,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1109.6500244140625,
+        1108.699951171875,
+        1127.300048828125,
+        1056.5999755859375,
+        1109.6500244140625,
+        913.2801492275563,
+        1548,
+        3533.6983527463863,
+        82.69886903663456,
+        973.5274047607717,
+        866.5949360272964,
+        810.8301115774905,
+        "UP"
       ]
     ]
   },
@@ -26854,10 +26871,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1114.449951171875,
-      "holdWeeks": 14,
-      "returnPct": 2.7758543149016823,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1109.6500244140625,
+      "holdWeeks": 15,
+      "returnPct": 2.33319955713136,
       "momentumScore": 81.27946612758592,
       "fundamentalsScore": 71.34146341463415,
       "fundamentalsQuarter": "2026-06-30",

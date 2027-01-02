@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1397",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "IGARASHI",
     "companyName": "Igarashi Motors",
     "screenerCompanyLink": "https://www.screener.in/company/IGARASHI/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1024.0,
+    "peRatio": 56.1,
+    "description": "Incorporated in 1992, Igarashi Motors India manufactures DC motors and sub assemblies for automotive applications and BLDC motors for consumer products such as fans. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.12376:1 on 2018-09-27 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for IGARASHI.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1397: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for IGARASHI.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86338,6 +86338,58 @@
         363.0433425446501,
         349.87850431746523,
         354.93037953540124,
+        307.30297758655735,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        330.70001220703125,
+        335.04998779296875,
+        329.1000061035156,
+        329.70001220703125,
+        2770,
+        361.94556392693715,
+        349.0636612502515,
+        353.94095336566124,
+        307.30297758655735,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        329.29998779296875,
+        337.0,
+        327.5,
+        334.3999938964844,
+        4198,
+        360.9673065180376,
+        348.2180274757319,
+        353.17464122961513,
+        307.30297758655735,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        332.3999938964844,
+        333.0,
+        324.79998779296875,
+        326.0,
+        1123,
+        359.8705493996832,
+        347.2996729783686,
+        352.1089690245322,
+        307.30297758655735,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        330.5,
+        330.5,
+        320.0,
+        323.54998779296875,
+        1110,
+        358.71876314871525,
+        346.22909756745224,
+        350.9890089762356,
         307.30297758655735,
         "UP"
       ]

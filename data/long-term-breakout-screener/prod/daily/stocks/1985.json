@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1985",
     "type": "stock",
@@ -13,10 +13,11 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Failed to fetch Screener market cap for company 1985: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79033,58 @@
         720.35796242716,
         719.5923665831367,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        648.2999877929688,
+        648.2999877929688,
+        624.7000122070312,
+        633.2000122070312,
+        17274,
+        737.3150154076823,
+        702.977639966337,
+        716.9400035949982,
+        718.1410431286298,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        637.0,
+        641.7999877929688,
+        623.5999755859375,
+        626.2000122070312,
+        11454,
+        733.5693280502426,
+        699.864790382792,
+        713.381572560176,
+        711.6369241673293,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        631.9500122070312,
+        635.2000122070312,
+        608.0999755859375,
+        614.7000122070312,
+        30291,
+        729.7117078210971,
+        696.2661701946801,
+        709.511707448288,
+        700.823253112901,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        611.0,
+        623.5499877929688,
+        609.0,
+        619.7999877929688,
+        9104,
+        725.5485031141117,
+        692.8439674419475,
+        705.9936007951383,
+        691.89592352915,
+        "DOWN"
       ]
     ]
   },
@@ -79047,7 +79100,7 @@
       "boundaryDate": "2007-10-09",
       "splitRatio": 4.0,
       "observedCloseRatio": 3.9193492092989777,
-      "observedAdjCloseRatio": 3.9193496412200073,
+      "observedAdjCloseRatio": 3.9193481618704817,
       "symbol": "MANINDS.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 1343,
@@ -79063,8 +79116,8 @@
           "2007-10-19",
           "2007-10-26"
         ],
-        "preScreenerToYfinanceMedian": 0.21145052265306027,
-        "postScreenerToYfinanceMedian": 0.8427304677486971
+        "preScreenerToYfinanceMedian": 0.21053948297617373,
+        "postScreenerToYfinanceMedian": 0.8420362910866306
       }
     }
   ],

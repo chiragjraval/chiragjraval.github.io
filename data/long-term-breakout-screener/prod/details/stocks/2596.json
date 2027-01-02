@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2596",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PSB",
     "companyName": "Pun. & Sind Bank",
     "screenerCompanyLink": "https://www.screener.in/company/PSB/",
-    "marketCap": 13553.0,
-    "peRatio": 9.02,
+    "marketCap": 13446.0,
+    "peRatio": 8.95,
     "description": "Punjab & Sind Bank is engaged in the Business of Deposits,Loans & Advances and Remittances & Collections.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 2 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -13392,6 +13393,22 @@
         23.886138613861384,
         24.930777973007984,
         23.255588342416427,
+        23.3405526155519,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        18.780000686645508,
+        19.190000534057617,
+        19.600000381469727,
+        18.530000686645508,
+        18.780000686645508,
+        23.708625586121535,
+        5040223,
+        9164744.035301954,
+        20.457354758961678,
+        24.721727871379034,
+        23.07027117944502,
         23.3405526155519,
         "DOWN"
       ]

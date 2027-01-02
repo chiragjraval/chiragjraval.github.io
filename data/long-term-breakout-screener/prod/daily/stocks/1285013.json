@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285013",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "DIFFNKG",
     "companyName": "Diffusion Eng",
     "screenerCompanyLink": "https://www.screener.in/company/DIFFNKG/consolidated/",
-    "marketCap": 1848.0,
-    "peRatio": 31.9,
-    "description": "Incorporated in 1982, Diffusion Engineers Ltd manufactures welding consumables, wear plates and wear parts, and heavy engineering machinery [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285013: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7181,6 +7182,58 @@
         445.737641574604,
         431.18835583403217,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        499.0,
+        508.0,
+        491.54998779296875,
+        499.25,
+        325150,
+        458.1109644070166,
+        438.58853654698197,
+        447.8361654344235,
+        437.3935540404795,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        502.8500061035156,
+        502.8500061035156,
+        441.8999938964844,
+        452.20001220703125,
+        732167,
+        459.86543663040874,
+        438.7183976195115,
+        448.0072966804081,
+        437.3935540404795,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        448.0,
+        448.6499938964844,
+        406.0,
+        413.5,
+        409875,
+        459.4256153467254,
+        437.4353232030601,
+        446.6540693596078,
+        508.170470189614,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        415.0,
+        437.5,
+        399.79998779296875,
+        429.79998779296875,
+        204698,
+        458.56578729391265,
+        435.959427696782,
+        445.99312498444544,
+        502.72092347582833,
+        "DOWN"
       ]
     ]
   },

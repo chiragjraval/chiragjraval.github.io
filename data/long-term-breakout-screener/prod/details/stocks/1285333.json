@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285333",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JUBLCPL",
     "companyName": "Jubilant Agri",
     "screenerCompanyLink": "https://www.screener.in/company/JUBLCPL/consolidated/",
-    "marketCap": 2621.0,
-    "peRatio": 24.3,
-    "description": "Incorporated in 2008, Jubilant Agri and Consumer Products Ltd manufactures and sells Performance Polymers and Chemicals, P&K Fertilizers, and Agri Nutrients [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1285333: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1603,6 +1604,22 @@
         1823.790716970346,
         1578.6510765380517,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1728.199951171875,
+        1770.0999755859375,
+        1777.0,
+        1696.0999755859375,
+        1728.199951171875,
+        1912.306076953425,
+        13741,
+        42835.82120736074,
+        17.36111111111111,
+        2011.0888376293178,
+        1818.7832369160556,
+        1578.6510765380517,
+        "UP"
       ]
     ]
   },
@@ -1888,10 +1905,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1774.300048828125,
-      "holdWeeks": 18,
-      "returnPct": -25.767714623280135,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1728.199951171875,
+      "holdWeeks": 19,
+      "returnPct": -27.696427643027622,
       "momentumScore": 57.69230769230769,
       "fundamentalsScore": 91.66666666666666,
       "fundamentalsQuarter": "2026-06-30",

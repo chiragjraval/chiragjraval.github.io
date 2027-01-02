@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3373",
     "type": "stock",
@@ -8,18 +8,20 @@
     "companyCode": "TATASTEEL",
     "companyName": "Tata Steel",
     "screenerCompanyLink": "https://www.screener.in/company/TATASTEEL/consolidated/",
-    "marketCap": 197801.0,
-    "peRatio": 16.6,
-    "description": "Tata Steel Ltd is Asia's first integrated private steel company setup in 1907. [1] The company has presence across the entire value chain of steel manufacturing from mining and processing iron ore and coal to producing and distributing finished products. [2] The company has a target to increase domestic steelmaking capacity to 30 MnTPA by 2025. [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 10:1 on 2022-07-28 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for TATASTEEL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3373: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 1 date(s) (2003-12-19): calculated value must be positive (received -8.570335802184822); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 1 date(s) (2003-12-19): calculated value must be positive (received -8.570335802184822); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25908,6 +25910,22 @@
         185.33530274938846,
         175.62179596101373,
         189.7622049831346,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        156.8000030517578,
+        158.41000366210938,
+        159.97999572753906,
+        152.22000122070312,
+        156.8000030517578,
+        179.1502686253266,
+        82941749,
+        133636601.322032,
+        20.92266964281948,
+        184.34097698382575,
+        174.70407852021725,
+        184.62448240962584,
         "DOWN"
       ]
     ]

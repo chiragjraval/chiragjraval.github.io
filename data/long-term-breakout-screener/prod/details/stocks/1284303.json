@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284303",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "543787",
     "companyName": "Macfos",
     "screenerCompanyLink": "https://www.screener.in/company/543787/",
-    "marketCap": 1248.0,
-    "peRatio": 43.4,
-    "description": "Macfos Ltd operates Robu.in, a specialised e-commerce platform for electronic and mechanical parts. Portfolio covers robotic parts, drone parts, e-bike parts, IoT & wire less products, 3D printers & parts, DIY kits, development boards, Raspberry Pi products, sensors, motors, motor drivers, pumps, batteries & chargers, electronic modules, displays and other components. The company launched its **website **in 2014 , **Android app **in **2017 **and **iOS app **in Jan-23 [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.1:1 on 2026-03-10 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for ROBU.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ROBU.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1284303: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3235,6 +3236,22 @@
         969.7315838733037,
         863.9694380010702,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1185.449951171875,
+        1171.0999755859375,
+        1220.0,
+        1101.050048828125,
+        1185.449951171875,
+        1029.9605965491662,
+        7260,
+        36031.17408523548,
+        27.586206896551722,
+        1088.8124577304036,
+        974.8813275970222,
+        863.9694380010702,
+        "UP"
       ]
     ]
   },
@@ -3854,10 +3871,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1170.0999755859375,
-      "holdWeeks": 42,
-      "returnPct": 36.93387660455676,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1185.449951171875,
+      "holdWeeks": 43,
+      "returnPct": 38.730245894894665,
       "momentumScore": 50.0,
       "fundamentalsScore": 72.22222222222223,
       "fundamentalsQuarter": "2025-12-31",
@@ -3893,10 +3910,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1170.0999755859375,
-      "holdWeeks": 31,
-      "returnPct": 12.509613037109379,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1185.449951171875,
+      "holdWeeks": 32,
+      "returnPct": 13.985572228064914,
       "momentumScore": 63.829787234042556,
       "fundamentalsScore": 75.0,
       "fundamentalsQuarter": "2026-03-31",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3121",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "SDBL",
     "companyName": "Som Distilleries",
     "screenerCompanyLink": "https://www.screener.in/company/SDBL/consolidated/",
-    "marketCap": null,
+    "marketCap": 1246.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1993, Som Distilleries & Breweries Ltd. is one of the leading alcoholic beverages manufacturers in India engaged in the manufacturing and sale of Beer and Indian Made Foreign Liquor (IMFL). [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SDBL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3121: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for SDBL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20900,6 +20900,22 @@
         78.1423034936986,
         63.25840497825253,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        60.540000915527344,
+        63.689998626708984,
+        67.0,
+        59.209999084472656,
+        60.540000915527344,
+        80.21910914884788,
+        204611,
+        395085.5208181722,
+        32.30010187898457,
+        84.52418942093234,
+        77.39986018353288,
+        80.94616937930039,
+        "DOWN"
       ]
     ]
   },

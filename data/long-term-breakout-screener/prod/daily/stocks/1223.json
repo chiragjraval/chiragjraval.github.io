@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1223",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GUFICBIO",
     "companyName": "Gufic BioScience",
     "screenerCompanyLink": "https://www.screener.in/company/GUFICBIO/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4050.0,
+    "peRatio": 49.3,
+    "description": "Gufic Biosciences Limited is engaged in the manufacture of pharmaceuticals, medicinal chemicals and botanical products.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1223: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79020,6 +79019,58 @@
         413.00679440293214,
         419.4722365140128,
         446.1430731050744,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        407.0,
+        411.8500061035156,
+        404.70001220703125,
+        409.04998779296875,
+        3517,
+        425.98469195812197,
+        412.681038238387,
+        419.06352087789344,
+        443.7140485540973,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        406.54998779296875,
+        412.8999938964844,
+        406.3999938964844,
+        407.79998779296875,
+        2141,
+        425.4715665439401,
+        412.43472277399866,
+        418.62181369809247,
+        443.49512935542583,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        411.1499938964844,
+        411.1499938964844,
+        389.5,
+        394.6499938964844,
+        2416,
+        424.90993624403995,
+        411.53532188090065,
+        417.68174233332354,
+        437.2806170302348,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        390.70001220703125,
+        395.3999938964844,
+        388.79998779296875,
+        394.04998779296875,
+        1376,
+        423.75268360295934,
+        410.6437401519621,
+        416.75500686115276,
+        427.34005074957463,
         "DOWN"
       ]
     ]

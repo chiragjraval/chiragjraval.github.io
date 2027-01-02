@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274850",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "KALYANKJIL",
     "companyName": "Kalyan Jewellers",
     "screenerCompanyLink": "https://www.screener.in/company/KALYANKJIL/consolidated/",
-    "marketCap": 73778.0,
-    "peRatio": 46.9,
-    "description": "Kalyan Jewellers India Ltd. designs manufacture and sells a range of gold, studded and other jewellery products across various price points. It is one of the largest jewellery retailers in India based on revenue as of FY20. The co.  was founded by the current Chairman, MD and Promoter, Mr T.S. Kalyanaraman [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274850: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4849,6 +4851,22 @@
         519.9914168544279,
         521.8573415321619,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        694.75,
+        715.0,
+        731.8499755859375,
+        658.3499755859375,
+        694.75,
+        554.0801906192265,
+        35986780,
+        55118869.56381379,
+        88.0,
+        578.4314309464039,
+        525.4172426870362,
+        521.8573415321619,
+        "UP"
       ]
     ]
   },
@@ -5883,10 +5901,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 717.2999877929688,
-      "holdWeeks": 5,
-      "returnPct": 3.3573469442317982,
+      "exitDate": "2027-01-01",
+      "exitPrice": 694.75,
+      "holdWeeks": 6,
+      "returnPct": 0.10806916426513435,
       "momentumScore": 93.28358208955223,
       "fundamentalsScore": 93.47826086956522,
       "fundamentalsQuarter": "2026-09-30",
@@ -5922,10 +5940,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 717.2999877929688,
-      "holdWeeks": 22,
-      "returnPct": 24.986924077118488,
+      "exitDate": "2027-01-01",
+      "exitPrice": 694.75,
+      "holdWeeks": 23,
+      "returnPct": 21.057670403363772,
       "momentumScore": 58.366533864541836,
       "fundamentalsScore": 93.18181818181819,
       "fundamentalsQuarter": "2026-06-30",
@@ -5961,10 +5979,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 717.2999877929688,
-      "holdWeeks": 23,
-      "returnPct": 52.45483268713469,
+      "exitDate": "2027-01-01",
+      "exitPrice": 694.75,
+      "holdWeeks": 24,
+      "returnPct": 47.662061636556864,
       "momentumScore": 36.0,
       "fundamentalsScore": 93.18181818181819,
       "fundamentalsQuarter": "2026-06-30",

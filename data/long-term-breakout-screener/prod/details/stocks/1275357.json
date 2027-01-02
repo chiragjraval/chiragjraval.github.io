@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275357",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ACI",
     "companyName": "Archean Chemical",
     "screenerCompanyLink": "https://www.screener.in/company/ACI/consolidated/",
-    "marketCap": 7028.0,
-    "peRatio": 70.4,
-    "description": "Archean Chemical Industries Limited is India's largest exporter of bromine and industrial salt in Fiscal 2021. The company is the leading specialty marine chemical manufacturer in India and is focused on producing and exporting bromine, industrial salt, and sulphate of potash to customers around the world. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1275357: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3457,6 +3458,22 @@
         75.66844919786095,
         547.7787483937537,
         502.0436393071548,
+        423.56808753176165,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        548.0999755859375,
+        559.8499755859375,
+        579.1500244140625,
+        529.0,
+        548.0999755859375,
+        524.5082429773095,
+        2196768,
+        1887877.4580662793,
+        64.62765957446808,
+        549.0089945121972,
+        503.10075149118796,
         423.56808753176165,
         "UP"
       ]

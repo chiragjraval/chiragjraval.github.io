@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285596",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "BLUESTONE",
     "companyName": "Bluestone Jewel",
     "screenerCompanyLink": "https://www.screener.in/company/BLUESTONE/consolidated/",
-    "marketCap": 11881.0,
-    "peRatio": 113.0,
-    "description": "Incorporated in 2011, BlueStone Jewellery and Lifestyle Limited manufactures and provides diamond, gold, platinum and studded jewellery. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285596: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1169,6 +1171,22 @@
         631.4805246486098,
         634.8876514976681,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        779.25,
+        775.0,
+        794.5999755859375,
+        755.7000122070312,
+        779.25,
+        672.1454114635242,
+        1742745,
+        6015445.302643906,
+        55.55555555555556,
+        709.3298085090074,
+        636.3518771018812,
+        634.8876514976681,
+        "UP"
       ]
     ]
   },
@@ -1434,10 +1452,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 775.6500244140625,
-      "holdWeeks": 20,
-      "returnPct": -5.799125404930516,
+      "exitDate": "2027-01-01",
+      "exitPrice": 779.25,
+      "holdWeeks": 21,
+      "returnPct": -5.361916821107693,
       "momentumScore": 100.0,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30",
@@ -1473,10 +1491,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 775.6500244140625,
-      "holdWeeks": 21,
-      "returnPct": -2.1878909944435643,
+      "exitDate": "2027-01-01",
+      "exitPrice": 779.25,
+      "holdWeeks": 22,
+      "returnPct": -1.733921815889028,
       "momentumScore": 100.0,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284687",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JUNIPER",
     "companyName": "Juniper Hotels",
     "screenerCompanyLink": "https://www.screener.in/company/JUNIPER/consolidated/",
-    "marketCap": 4917.0,
-    "peRatio": 24.2,
-    "description": "Incorporated in September 1985, Juniper Hotels Limited is a luxury hotel development and ownership company. [1] The company’s portfolio comprises seven hotels with 1836 keys (including 245 serviced apartments) across strategic locations in India.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284687: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2401,6 +2402,22 @@
         95.86776859504133,
         227.89591613570553,
         210.86079108078206,
+        237.21601355543473,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        208.6999969482422,
+        213.33999633789062,
+        221.4499969482422,
+        205.36000061035156,
+        208.6999969482422,
+        217.70117234334427,
+        505677,
+        1000870.3036024913,
+        93.44262295081967,
+        227.64313499109915,
+        210.64507380743186,
         237.21601355543473,
         "DOWN"
       ]

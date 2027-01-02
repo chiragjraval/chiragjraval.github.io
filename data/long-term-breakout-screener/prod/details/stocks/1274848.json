@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274848",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "LXCHEM",
     "companyName": "Laxmi Organic",
     "screenerCompanyLink": "https://www.screener.in/company/LXCHEM/consolidated/",
-    "marketCap": 3799.0,
-    "peRatio": 22.1,
-    "description": "Laxmi Organic Industries Limited was established in 1989 and is in the business of specialty chemicals. The Company primarily manufactures Ethyl Acetate, Acetic Acid and Diketene Derivative Products (DDP). DDP is a specialty chemical group, the technology and business of which has been acquired by the company from Clariant Chemicals India Limited. The company’s business operations are carried in over 30 countries including 11 offices located in India",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274848: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4850,6 +4852,22 @@
         158.0029879457654,
         139.76355193223156,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        132.10000610351562,
+        141.3000030517578,
+        141.3000030517578,
+        130.0,
+        132.10000610351562,
+        162.2675776763166,
+        1470778,
+        5319796.93784016,
+        30.363636363636363,
+        171.26062088646967,
+        156.90483155573537,
+        176.5064947650816,
+        "DOWN"
       ]
     ]
   },
@@ -5638,10 +5656,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 142.2100067138672,
-      "holdWeeks": 21,
-      "returnPct": -25.544499102687336,
+      "exitDate": "2027-01-01",
+      "exitPrice": 132.10000610351562,
+      "holdWeeks": 22,
+      "returnPct": -30.837693139520617,
       "momentumScore": 91.86507936507937,
       "fundamentalsScore": 52.272727272727266,
       "fundamentalsQuarter": "2026-06-30",

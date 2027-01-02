@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1319",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "HFCL",
     "companyName": "HFCL",
     "screenerCompanyLink": "https://www.screener.in/company/HFCL/consolidated/",
-    "marketCap": 26916.0,
-    "peRatio": 31.0,
-    "description": "HFCL Ltd (Himachal Futuristic Communications Limited) is a diverse telecom infrastructure enabler with active interest spanning telecom infrastructure development, system integration, and manufacture and supply of high end telecom equipment, Optical Fiber and Optic Fiber Cable (OFC). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1319: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20384,6 +20386,22 @@
         183.83333415740873,
         163.900667614768,
         242.7001126618953,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        164.08999633789062,
+        175.0,
+        178.19000244140625,
+        160.0,
+        164.08999633789062,
+        173.01456155718495,
+        32241528,
+        92712346.2467444,
+        17.764766716580304,
+        183.61202703129098,
+        163.74770025732613,
+        235.2301044474636,
         "DOWN"
       ]
     ]

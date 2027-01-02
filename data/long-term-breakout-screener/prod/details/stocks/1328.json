@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1328",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "HINDALCO",
     "companyName": "Hindalco Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/HINDALCO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 203599.0,
+    "peRatio": 8.74,
+    "description": "Incorporated in 1958, Hindalco Industries Ltd. is a flagship company of the Aditya Birla Group. The Co and its subsidiaries are primarily engaged in the production of Aluminium and Copper. It is also engaged in the manufacturing of aluminium sheet, extrusion and light gauge products for use in packaging markets like beverage and food, can and foil products, etc. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 31 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HINDALCO.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1328: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for HINDALCO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25906,6 +25906,22 @@
         39.69350185299195,
         955.0428898254562,
         903.5601651730406,
+        1040.6916276505494,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        908.9500122070312,
+        918.0,
+        920.9000244140625,
+        873.3499755859375,
+        908.9500122070312,
+        928.6839337558458,
+        25631451,
+        26265899.35368509,
+        38.67123494874393,
+        953.7039539269701,
+        902.3754518558992,
         1040.6916276505494,
         "DOWN"
       ]

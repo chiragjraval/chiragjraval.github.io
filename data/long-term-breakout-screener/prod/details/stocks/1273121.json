@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273121",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "INDIGO",
     "companyName": "Interglobe Aviat",
     "screenerCompanyLink": "https://www.screener.in/company/INDIGO/",
-    "marketCap": 206921.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Interglobe Aviation Ltd (Indigo) is India’s largest passenger airline operating as a low-cost carrier. Serving 86 destinations including 24 international destinations, it provides passengers with a simple, unbundled product, fulfilling its singular brand promise of providing “low fares, on-time flights, and a courteous and hassle-free service” to its customers. IndiGo commenced operations in August 2006 with a single aircraft and has grown its fleet to 262 aircrafts. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1273121: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9330,6 +9331,22 @@
         4939.486444098379,
         4727.414095769198,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        5385.0,
+        5300.0,
+        5444.5,
+        5257.0,
+        5385.0,
+        5115.1107836639685,
+        2931254,
+        4888782.171659458,
+        37.207207207207205,
+        5249.999483132013,
+        4951.937956094521,
+        4727.414095769198,
+        "UP"
       ]
     ]
   },
@@ -11342,10 +11359,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 5300.0,
-      "holdWeeks": 25,
-      "returnPct": -1.8682053762922757,
+      "exitDate": "2027-01-01",
+      "exitPrice": 5385.0,
+      "holdWeeks": 26,
+      "returnPct": -0.2943935757233729,
       "momentumScore": 59.375,
       "fundamentalsScore": 66.66666666666667,
       "fundamentalsQuarter": "2026-03-31",
@@ -11381,10 +11398,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 5300.0,
-      "holdWeeks": 3,
-      "returnPct": -5.776101050409322,
+      "exitDate": "2027-01-01",
+      "exitPrice": 5385.0,
+      "holdWeeks": 4,
+      "returnPct": -4.264963048387582,
       "momentumScore": 78.81818181818181,
       "fundamentalsScore": 67.04545454545455,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2027-01-02T07:09:55",
+  "entity": {
+    "id": "stock:1285614",
+    "type": "stock",
+    "screenerCompanyId": "1285614",
+    "companyCode": "ANONDITA",
+    "companyName": "Anondita Medi.",
+    "screenerCompanyLink": "https://www.screener.in/company/ANONDITA/consolidated/",
+    "marketCap": 1673.0,
+    "peRatio": 41.6,
+    "description": "Founded in March 2024, Anondita Medicare Limited manufactures flavored male condoms, with its flagship product branded as “COBRA.” [1]",
+    "dataQualityWarnings": []
+  },
+  "asOfWeek": "2027-01-01",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2027-01-01",
+        857.0,
+        888.9500122070312,
+        856.2000122070312,
+        878.6500244140625,
+        51200,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "ANONDITA-SM.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

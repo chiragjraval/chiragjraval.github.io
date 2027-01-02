@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:831",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "FERMENTA",
     "companyName": "Fermenta Biotec.",
     "screenerCompanyLink": "https://www.screener.in/company/FERMENTA/consolidated/",
-    "marketCap": 1278.0,
-    "peRatio": 27.5,
-    "description": "Incorporated in 1951, Fermenta Biotech Ltd manufactures Active Pharmaceutical Ingredient, Aqua CHL, Biotechnology and Nutraceutical products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for FERMENTA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for FERMENTA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 831: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85832,6 +85833,58 @@
         451.5513961520189,
         482.81071118613875,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        453.95001220703125,
+        453.95001220703125,
+        431.20001220703125,
+        434.25,
+        1706,
+        463.33943698047887,
+        440.8423246064262,
+        450.87291002841033,
+        482.81071118613875,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        441.0,
+        441.0,
+        433.45001220703125,
+        433.5,
+        661,
+        462.46338062830324,
+        440.55243000252835,
+        450.1916194390609,
+        482.81071118613875,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        436.8999938964844,
+        437.25,
+        412.0,
+        414.75,
+        4655,
+        461.4746206036639,
+        439.43272686517435,
+        448.80175201007813,
+        482.81071118613875,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        418.29998779296875,
+        426.29998779296875,
+        410.0,
+        423.6499938964844,
+        1567,
+        460.0952232385386,
+        438.2785022822263,
+        447.8154085546431,
+        478.8137082638511,
+        "DOWN"
       ]
     ]
   },
@@ -85847,7 +85900,7 @@
       "boundaryDate": "2001-12-31",
       "splitRatio": 3.0,
       "observedCloseRatio": 2.8333333333333335,
-      "observedAdjCloseRatio": 2.833333351511137,
+      "observedAdjCloseRatio": 2.833332733465937,
       "symbol": "FERMENTA.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 393,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285751",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "STUDDS",
     "companyName": "Studds Accessor.",
     "screenerCompanyLink": "https://www.screener.in/company/STUDDS/consolidated/",
-    "marketCap": 1777.0,
-    "peRatio": 25.8,
-    "description": "Incorporated in 1975,Studds Accessories Limited is a manufacturer of two-wheeler helmets and motorcycle accessories. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285751: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3671,6 +3672,58 @@
         438.38617692022177,
         442.2484281207937,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        451.0,
+        453.70001220703125,
+        449.95001220703125,
+        450.75,
+        13083,
+        448.6887655717838,
+        430.802581776574,
+        438.87103272727194,
+        442.2484281207937,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        452.0,
+        453.5,
+        440.1000061035156,
+        445.25,
+        19797,
+        448.87744143171386,
+        431.16718665214034,
+        439.1211883065946,
+        442.2484281207937,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        441.29998779296875,
+        450.0,
+        430.54998779296875,
+        433.45001220703125,
+        21245,
+        448.92146333635253,
+        431.14298277531014,
+        438.8987892438666,
+        501.1280892986407,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        436.29998779296875,
+        436.29998779296875,
+        422.04998779296875,
+        427.6000061035156,
+        30324,
+        448.4265035111218,
+        430.786394736787,
+        438.4556997089509,
+        488.2177736549095,
+        "DOWN"
       ]
     ]
   },

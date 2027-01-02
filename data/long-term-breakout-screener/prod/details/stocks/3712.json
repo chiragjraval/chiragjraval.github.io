@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3712",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "VSTTILLERS",
     "companyName": "VST Till. Tract.",
     "screenerCompanyLink": "https://www.screener.in/company/VSTTILLERS/",
-    "marketCap": 2805.0,
-    "peRatio": 26.1,
-    "description": "V.S.T. Tillers Tractors Ltd manufactures and trades agricultural machinery, including power tillers, compact and higher-HP tractors, power weeders, reapers, brush cutters and diesel engines. It also distributes spares, lubricants and electric pumps and manufactures precision components for agriculture, automotive, locomotive and other industrial applications. The company has over 70% domestic power -tiller market share. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VSTTILLERS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VSTTILLERS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3712: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20867,6 +20868,22 @@
         4505.473037617278,
         4207.726103505006,
         4018.3296468311555,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3200.0,
+        3222.949951171875,
+        3249.75,
+        3050.949951171875,
+        3200.0,
+        4276.929855013618,
+        2194,
+        3538.3752018587056,
+        4.621307297192509,
+        4456.228996926405,
+        4162.362332825276,
+        3894.286672382415,
         "DOWN"
       ]
     ]

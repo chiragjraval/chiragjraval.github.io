@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:636",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "CHENNPETRO",
     "companyName": "C P C L",
     "screenerCompanyLink": "https://www.screener.in/company/CHENNPETRO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 17061.0,
+    "peRatio": 2.99,
+    "description": "Chennai Petroleum Corporation Limited is in the business of refining crude oil to produce & supply various petroleum products and manufacture and sale of lubricating oil additives. [1]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 636: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79031,6 +79031,58 @@
         1285.7719641107374,
         1306.685104092663,
         1278.12357178209,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1159.4000244140625,
+        1159.4000244140625,
+        1130.0,
+        1136.800048828125,
+        378802,
+        1332.4123051903239,
+        1279.6632596358065,
+        1300.0229450626812,
+        1272.1477337034867,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1138.0,
+        1149.9000244140625,
+        1122.0,
+        1124.699951171875,
+        336643,
+        1325.2549608461568,
+        1273.4803867089122,
+        1293.1475335375517,
+        1259.02296887806,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1129.5999755859375,
+        1188.0,
+        1129.5999755859375,
+        1157.0,
+        1780458,
+        1319.8724133619937,
+        1267.838017645266,
+        1287.8084145752946,
+        1259.02296887806,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1155.0,
+        1161.699951171875,
+        1133.9000244140625,
+        1141.0999755859375,
+        282787,
+        1313.6695717074795,
+        1262.5855473224738,
+        1282.055142458065,
+        1259.02296887806,
         "DOWN"
       ]
     ]

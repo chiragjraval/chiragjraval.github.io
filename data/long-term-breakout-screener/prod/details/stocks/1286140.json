@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286140",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PERNIASPOP",
     "companyName": "Purple Style",
     "screenerCompanyLink": "https://www.screener.in/company/PERNIASPOP/consolidated/",
-    "marketCap": 3946.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in August 2015, Purple Style Labs Limited currently owns and operates a multi-brand luxury omni-channel fashion platform, Pernia’s Pop-Up Shop (PPUS). [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286140: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -284,6 +285,22 @@
         475.1499938964844,
         null,
         710645,
+        null,
+        null,
+        null,
+        null,
+        373.00572851513675,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        460.29998779296875,
+        478.3500061035156,
+        499.45001220703125,
+        458.04998779296875,
+        460.29998779296875,
+        null,
+        401741,
         null,
         null,
         null,

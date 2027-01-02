@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273580",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "KIOCL",
     "companyName": "KIOCL",
     "screenerCompanyLink": "https://www.screener.in/company/KIOCL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 18855.0,
+    "peRatio": 309.0,
+    "description": "KIOCL is a flagship company under the Ministry of Steel, GoI, with Miniratna status. It is an export-oriented unit with expertise in iron ore mining, filtration technology, and the production of high-quality pellets. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1273580: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -32387,6 +32386,58 @@
         332.51001735855283,
         320.84297509947686,
         325.1475382709956,
+        325.9926165040489,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        321.0,
+        322.04998779296875,
+        310.1499938964844,
+        311.25,
+        245895,
+        332.09982012068684,
+        320.4236425032811,
+        324.6025367701722,
+        325.9926165040489,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        310.0,
+        313.0,
+        305.8500061035156,
+        307.0,
+        57286,
+        331.3508075669344,
+        319.8521273503491,
+        323.9122412105576,
+        325.9926165040489,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        306.25,
+        311.8999938964844,
+        301.0,
+        303.3999938964844,
+        73178,
+        330.58803056025005,
+        319.1128282385707,
+        323.10783935510375,
+        325.9926165040489,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        301.5,
+        328.70001220703125,
+        301.5,
+        313.8999938964844,
+        968876,
+        330.5139906248297,
+        318.42212909196013,
+        322.7467473763344,
         325.9926165040489,
         "DOWN"
       ]

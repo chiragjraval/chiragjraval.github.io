@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274145",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "ICICIGI",
     "companyName": "ICICI Lombard",
     "screenerCompanyLink": "https://www.screener.in/company/ICICIGI/",
-    "marketCap": 83772.0,
-    "peRatio": 32.8,
+    "marketCap": 86310.0,
+    "peRatio": 33.8,
     "description": "ICICI Lombard General Insurance Co. Ltd is one of the leading and established private sector general insurance companies in India. It offers a well-diversified range of products and risk management solutions through multiple distribution channels. [1] It was established in 2001 as a JV between ICICI Bank and Fairfax Financial Holdings Ltd. ICICI held 64% stake and the rest was held by JV partner. Fairfax Financial exited in 2019 by selling its remaining 5% stake in the company for ~2,600 crores. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7761,6 +7762,22 @@
         1668.1319353109625,
         1742.4996893997456,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1733.300048828125,
+        1663.0,
+        1743.9000244140625,
+        1645.4000244140625,
+        1733.300048828125,
+        1714.2244157068876,
+        2514474,
+        3701853.893800818,
+        40.80962800875274,
+        1762.061141830704,
+        1667.2404878248094,
+        1742.4996893997456,
+        "DOWN"
       ]
     ]
   },
@@ -8846,6 +8863,12 @@
     {
       "peakDate": "2026-10-16",
       "peakPrice": 1786.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1774.800048828125,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

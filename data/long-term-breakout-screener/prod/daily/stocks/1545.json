@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1545",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "ISGEC",
     "companyName": "ISGEC Heavy",
     "screenerCompanyLink": "https://www.screener.in/company/ISGEC/consolidated/",
-    "marketCap": 7174.0,
-    "peRatio": 29.7,
-    "description": "ISGEC Heavy Engineering Ltd is a diversified heavy engineering company engaged in manufacturing and project business with an extensive global presence. It manufactures process plant equipment, presses, Iron & Steel castings & Boiler pressure parts. It also undertakes turnkey projects for setting-up boilers, power plants, sugar plants, distilleries, factories and others. It also has strengths in the business of construction. [1] It is also engaged in the business of manufacture of sugar and its by-products through a subsidiary. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ISGEC.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ISGEC.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1545: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -57829,6 +57830,58 @@
         978.5423692973934,
         950.8123792113627,
         964.9737808571266,
+        1043.488326447039,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        978.0,
+        985.75,
+        965.7000122070312,
+        975.9000244140625,
+        586,
+        978.8250214818094,
+        951.3962079562908,
+        965.4022609966144,
+        1043.488326447039,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        977.0999755859375,
+        1014.9000244140625,
+        974.5999755859375,
+        1005.4000244140625,
+        876,
+        980.2397274791526,
+        952.3061596280417,
+        966.9708007384751,
+        1043.488326447039,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1018.0,
+        1021.0499877929688,
+        980.5999755859375,
+        992.7999877929688,
+        1427,
+        981.8401298444004,
+        953.4157210381552,
+        967.9837100347297,
+        1043.488326447039,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        998.7999877929688,
+        1022.0,
+        980.9500122070312,
+        1020.25,
+        1744,
+        983.4150267132475,
+        954.4954971624248,
+        970.0333684647403,
         1043.488326447039,
         "DOWN"
       ]

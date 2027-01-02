@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:453",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "BEPL",
     "companyName": "Bhansali Engg.",
     "screenerCompanyLink": "https://www.screener.in/company/BEPL/consolidated/",
-    "marketCap": 2501.0,
-    "peRatio": 11.3,
+    "marketCap": 2491.0,
+    "peRatio": 11.2,
     "description": "Bhansali Engineering Polymers Ltd is engaged in manufacturing and sale of ABS Resins, AES Resins, ASA resins, SAN resins and their alloys with other plastics in the Indian market. Its customers include leading companies dealing in Automobiles, Home Appliances, Electronics, Healthcare and Kitchenware. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for BEPL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -69868,6 +69868,58 @@
         110.12131559707429,
         109.46468803903187,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        100.41999816894531,
+        101.0,
+        99.5,
+        100.51000213623047,
+        133029,
+        111.79438646351576,
+        108.32892242760245,
+        109.74440134370786,
+        109.15928062504042,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        100.01000213623047,
+        100.98999786376953,
+        99.41000366210938,
+        99.72000122070312,
+        130644,
+        111.37068494980022,
+        107.97916090738704,
+        109.35128761339395,
+        108.69235158597388,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        99.5,
+        100.9000015258789,
+        98.0,
+        99.12999725341797,
+        236234,
+        110.96006991356802,
+        107.5878212639601,
+        108.95045269731646,
+        107.96311696143411,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        99.5,
+        101.79000091552734,
+        98.51000213623047,
+        101.48999786376953,
+        181142,
+        110.60045936462525,
+        107.2318283569903,
+        108.65788584109895,
+        107.96311696143411,
+        "DOWN"
       ]
     ]
   },
@@ -69883,7 +69935,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.520625007644296,
-      "observedAdjCloseRatio": 1.5206248221474474,
+      "observedAdjCloseRatio": 1.5206245142747175,
       "symbol": "BEPL.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 92,

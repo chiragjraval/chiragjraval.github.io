@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3154",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "SPMLINFRA",
     "companyName": "SPML Infra",
     "screenerCompanyLink": "https://www.screener.in/company/SPMLINFRA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1166.0,
+    "peRatio": 12.7,
+    "description": "Incorporated in 1981, SPML Infra Ltd is in the business of infrastructure development [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3154: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79070,6 +79069,58 @@
         149.07116378072158,
         141.7956246128253,
         144.95966641714529,
+        129.6278355002075,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        139.83999633789062,
+        139.83999633789062,
+        136.10000610351562,
+        136.69000244140625,
+        143369,
+        148.70915721433607,
+        141.5722670242249,
+        144.63536586907708,
+        129.6278355002075,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        142.5800018310547,
+        150.0,
+        135.00999450683594,
+        138.27999877929688,
+        5180682,
+        148.75977850004838,
+        141.31492300393515,
+        144.3861357871249,
+        129.6278355002075,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        138.0,
+        138.66000366210938,
+        135.5,
+        137.8300018310547,
+        316081,
+        148.3637088985606,
+        141.0868868077024,
+        144.12903249473,
+        129.6278355002075,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        138.6999969482422,
+        138.6999969482422,
+        136.0,
+        136.75999450683594,
+        155158,
+        147.98473980246968,
+        140.88740105053762,
+        143.84005061285183,
         129.6278355002075,
         "UP"
       ]

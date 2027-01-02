@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:785",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "DEEPAKFERT",
     "companyName": "Deepak Fertilis.",
     "screenerCompanyLink": "https://www.screener.in/company/DEEPAKFERT/consolidated/",
-    "marketCap": 16936.0,
-    "peRatio": 14.5,
-    "description": "Incorporated in 1979, Deepak Fertilisers and Petrochemicals Corporation Ltd is in the business of fertlisers, agri services, bulk chemicals, mining chemicals and real estate [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 18 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 785: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100833,6 +100834,58 @@
         1364.7870366396378,
         1385.5200973118428,
         1469.585149879631,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1337.800048828125,
+        1344.4000244140625,
+        1296.0,
+        1341.5999755859375,
+        228300,
+        1408.6331711874075,
+        1362.0895057910245,
+        1383.7977395971016,
+        1445.406676395574,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1337.0,
+        1372.699951171875,
+        1326.800048828125,
+        1340.300048828125,
+        193606,
+        1407.2240253044456,
+        1360.7056055179698,
+        1382.09194780224,
+        1445.406676395574,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1342.199951171875,
+        1362.199951171875,
+        1309.800048828125,
+        1329.800048828125,
+        167375,
+        1405.4583753384625,
+        1358.7093091771917,
+        1380.0412850973728,
+        1445.406676395574,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1326.800048828125,
+        1374.5999755859375,
+        1302.0,
+        1368.800048828125,
+        231468,
+        1404.248242014834,
+        1356.4854146996547,
+        1379.6004523025003,
+        1445.406676395574,
         "DOWN"
       ]
     ]

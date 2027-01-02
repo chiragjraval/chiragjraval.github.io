@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274867",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "DEEPINDS",
     "companyName": "Deep Industries",
     "screenerCompanyLink": "https://www.screener.in/company/DEEPINDS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3683.0,
+    "peRatio": 8.69,
+    "description": "Incorporated in 1991, Deep Industries Ltd is in the business of Oil and Gas field services. The company specializes in providing Air & Gas Compression Services, Drilling and Workover Services, Gas Dehydration Services, etc.. The company also provides integrated project management services. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for DEEPINDS.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274867: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for DEEPINDS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18259,6 +18258,58 @@
         629.7346993007626,
         641.2666328535178,
         668.0154208474896,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        597.7999877929688,
+        599.0,
+        575.0999755859375,
+        579.9000244140625,
+        68081,
+        654.1607421765453,
+        627.5921611158675,
+        638.8600991892254,
+        661.1384827077557,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        575.5499877929688,
+        592.1500244140625,
+        575.5499877929688,
+        583.5999755859375,
+        81740,
+        651.7289493231146,
+        625.551291573793,
+        636.6930355185083,
+        655.509662513152,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        587.75,
+        587.75,
+        565.0999755859375,
+        567.4500122070312,
+        85835,
+        649.2199709182865,
+        623.1806517311321,
+        633.9776228396269,
+        647.7136858858602,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        566.0,
+        575.5499877929688,
+        559.4000244140625,
+        572.7999877929688,
+        79809,
+        646.3309519721956,
+        620.6794506598745,
+        631.5784998966207,
+        636.4798234007898,
         "DOWN"
       ]
     ]

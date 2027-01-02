@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274904",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "DEVYANI",
     "companyName": "Devyani Intl.",
     "screenerCompanyLink": "https://www.screener.in/company/DEVYANI/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 15074.0,
+    "peRatio": 1287.0,
+    "description": "Devyani International Limited (DIL) is the largest franchisee of Yum Brands in India and is among the largest operators of chain quick service restaurants (QSR) in India. In addition, DIL is a franchisee for the Costa Coffee brand and stores in India. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274904: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4514,6 +4514,22 @@
         123.99883789325453,
         114.52491441809511,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        121.01000213623047,
+        120.0,
+        122.0,
+        116.0999984741211,
+        121.01000213623047,
+        128.47196272021026,
+        5218032,
+        13650967.226467468,
+        63.779527559055126,
+        133.52466171920685,
+        123.68907948466106,
+        114.52491441809511,
+        "UP"
       ]
     ]
   },
@@ -5325,10 +5341,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 120.19000244140625,
-      "holdWeeks": 19,
-      "returnPct": -11.2268240023379,
+      "exitDate": "2027-01-01",
+      "exitPrice": 121.01000213623047,
+      "holdWeeks": 20,
+      "returnPct": -10.621166495490375,
       "momentumScore": 63.94849785407725,
       "fundamentalsScore": 77.5,
       "fundamentalsQuarter": "2026-06-30",

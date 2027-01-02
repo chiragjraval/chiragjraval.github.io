@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:97569",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "DELTACORP",
     "companyName": "Delta Corp",
     "screenerCompanyLink": "https://www.screener.in/company/DELTACORP/consolidated/",
-    "marketCap": 2035.0,
-    "peRatio": 14.9,
+    "marketCap": 1961.0,
+    "peRatio": 14.4,
     "description": "Delta Corp is currently operates in the Gaming, Hospitality and online skill gaming segment.(Source : 202003-01 Annual Report Page No:113)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for DELTACORP.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -62781,6 +62782,58 @@
         78.30804518657217,
         74.10375522616677,
         75.89745608781828,
+        67.98600242965554,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        73.91000366210938,
+        77.69999694824219,
+        73.91000366210938,
+        76.16000366210938,
+        134077,
+        78.28420015761805,
+        74.0961571256155,
+        75.90775207112382,
+        67.98600242965554,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        75.41000366210938,
+        76.68000030517578,
+        74.9800033569336,
+        75.55000305175781,
+        93485,
+        78.22129035948306,
+        74.13081776213778,
+        75.89372269781535,
+        67.98600242965554,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        75.91000366210938,
+        76.19999694824219,
+        72.6500015258789,
+        72.9800033569336,
+        99875,
+        78.1420239511991,
+        74.07274653718646,
+        75.77945919425136,
+        67.98600242965554,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        72.55999755859375,
+        73.69000244140625,
+        72.25,
+        72.80999755859375,
+        77521,
+        77.9674348723837,
+        74.0012662808262,
+        75.66300971834322,
         67.98600242965554,
         "UP"
       ]

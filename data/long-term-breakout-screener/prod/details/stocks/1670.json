@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1670",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "JYOTIRES",
     "companyName": "Jyoti Resins",
     "screenerCompanyLink": "https://www.screener.in/company/JYOTIRES/",
-    "marketCap": 1067.0,
-    "peRatio": 16.2,
-    "description": "Jyoti Resins And Adhesives Ltd. is a manufacturer of synthetic resin adhesives. The company manufactures various types of wood adhesives (white glue), under the brand name of EURO 7000 , which was launched in 2006, and is now the second largest selling wood adhesive brand in India in the retail segment.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JYOTIRES.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for JYOTIRES.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1670: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21284,6 +21285,22 @@
         918.4295337146024,
         785.4016579024503,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        889.5,
+        1013.8499755859375,
+        1013.8499755859375,
+        843.0,
+        889.5,
+        948.1661993228225,
+        12275,
+        41435.68861834218,
+        25.301291765894494,
+        991.1707193971787,
+        915.471512784618,
+        785.4016579024503,
+        "UP"
       ]
     ]
   },
@@ -25069,10 +25086,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 909.7000122070312,
-      "holdWeeks": 26,
-      "returnPct": -10.166396062311856,
+      "exitDate": "2027-01-01",
+      "exitPrice": 889.5,
+      "holdWeeks": 27,
+      "returnPct": -12.161163427149402,
       "momentumScore": 29.612677962431658,
       "fundamentalsScore": 76.54320987654322,
       "fundamentalsQuarter": "2026-03-31",

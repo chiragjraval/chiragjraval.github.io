@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:745",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "CUPID",
     "companyName": "Cupid",
     "screenerCompanyLink": "https://www.screener.in/company/CUPID/",
-    "marketCap": 50243.0,
-    "peRatio": 296.0,
-    "description": "Established in 1993, CUPID Limited is India's premier manufacturer of male and female condoms, personal lubricant, and IVD kits. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.2:1 on 2018-10-11 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for CUPID.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CUPID.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 745: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87521,6 +87523,58 @@
         375.7337536118995,
         386.74249985303607,
         467.0638698476334,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        400.0,
+        404.95001220703125,
+        370.75,
+        373.95001220703125,
+        1865626,
+        394.9016460629611,
+        375.5383122937858,
+        386.2408336708398,
+        456.9524962906044,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        376.3500061035156,
+        404.8500061035156,
+        376.04998779296875,
+        379.6000061035156,
+        3098113,
+        395.29177782925734,
+        375.5583779996361,
+        385.98040906035646,
+        456.9524962906044,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        380.0,
+        381.95001220703125,
+        273.3500061035156,
+        295.0,
+        10406657,
+        394.7685713342681,
+        371.55020655272943,
+        382.41254988151894,
+        424.5460263899208,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        289.1499938964844,
+        292.04998779296875,
+        200.35000610351562,
+        200.35000610351562,
+        1514788,
+        390.7403915875505,
+        364.8364732017799,
+        375.2728422823816,
+        361.80141062837015,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274339",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ORIENTELEC",
     "companyName": "Orient Electric",
     "screenerCompanyLink": "https://www.screener.in/company/ORIENTELEC/",
-    "marketCap": 3879.0,
-    "peRatio": 28.9,
-    "description": "Orient Electric is one of the leading consumer electrical brands in India with a diverse portfolio of fans, lighting, home appliances and switch-gears. The company takes pride in its R&D capabilities, spirit of continuous innovation and commitment to manufacturing cutting-edge lifestyle electrical products that meet the needs and expectations of modern consumers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274339: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -27706,6 +27707,58 @@
         187.76781064234683,
         180.63924609239967,
         183.90516171118475,
+        162.93037888386243,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        184.0,
+        185.1999969482422,
+        178.2100067138672,
+        180.60000610351562,
+        207400,
+        187.66711206610742,
+        180.54398180304548,
+        183.77554776578594,
+        162.93037888386243,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        180.0,
+        182.58999633789062,
+        178.72999572753906,
+        180.9600067138672,
+        150848,
+        187.4680094885303,
+        180.47284509420209,
+        183.6651343912009,
+        162.93037888386243,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        182.17999267578125,
+        184.49000549316406,
+        174.10000610351562,
+        175.57000732421875,
+        195910,
+        187.35122501812378,
+        180.22292983966537,
+        183.34767842778984,
+        162.93037888386243,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        175.0,
+        178.8699951171875,
+        173.0500030517578,
+        177.7100067138672,
+        87246,
+        187.0186277671067,
+        179.94163859308074,
+        183.126593262538,
         162.93037888386243,
         "UP"
       ]

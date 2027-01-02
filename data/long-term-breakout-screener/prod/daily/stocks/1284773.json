@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284773",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TBOTEK",
     "companyName": "TBO Tek",
     "screenerCompanyLink": "https://www.screener.in/company/TBOTEK/consolidated/",
-    "marketCap": 16198.0,
-    "peRatio": 57.0,
-    "description": "Incorporated in 2006, TBO Tek Ltd is in the business of operating multiple online technology platforms and providing access to book global travel inventory aggregated through travel suppliers like airlines, hotels, etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284773: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8455,6 +8456,58 @@
         1549.125360684882,
         1617.9504164126959,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1469.0999755859375,
+        1494.5,
+        1456.0999755859375,
+        1480.5999755859375,
+        39383,
+        1570.6357510553753,
+        1522.464156130865,
+        1546.438090681002,
+        1604.405380874942,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1488.0,
+        1508.699951171875,
+        1473.800048828125,
+        1477.5999755859375,
+        35491,
+        1568.2068961579832,
+        1520.5557597660518,
+        1543.7385567557055,
+        1604.405380874942,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1480.0,
+        1648.4000244140625,
+        1465.699951171875,
+        1577.699951171875,
+        299503,
+        1571.3517247170453,
+        1518.404551585888,
+        1545.070376144575,
+        1604.405380874942,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1513.300048828125,
+        1689.0,
+        1491.199951171875,
+        1660.5999755859375,
+        369698,
+        1575.965382571279,
+        1517.3377045108286,
+        1549.6009486716873,
+        1448.4289427986757,
+        "UP"
       ]
     ]
   },

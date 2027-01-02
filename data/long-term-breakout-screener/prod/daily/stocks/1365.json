@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1365",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "HONDAPOWER",
     "companyName": "Honda India",
     "screenerCompanyLink": "https://www.screener.in/company/HONDAPOWER/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1795.0,
+    "peRatio": 19.1,
+    "description": "Honda India Power Products Ltd is engaged in manufacturing and marketing of portable gensets, water pumps, general purpose engines, lawn mowers, brush cutters and tillers. [1] In July 2020, the company changed its name from 'Honda Siel power Products Ltd' to 'Honda India Power Products Ltd'. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1365: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87470,6 +87469,58 @@
         1860.912220610845,
         1882.4071718500322,
         1929.0512900648193,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1796.449951171875,
+        1796.449951171875,
+        1765.0,
+        1784.449951171875,
+        49,
+        1905.9814011583812,
+        1857.1509570574785,
+        1878.5657122155947,
+        1911.351616043191,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1800.0,
+        1800.0,
+        1763.5999755859375,
+        1784.0,
+        117,
+        1901.825267779621,
+        1853.482291117418,
+        1874.8572529130224,
+        1910.2839715287155,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1790.199951171875,
+        1798.199951171875,
+        1700.0,
+        1728.5999755859375,
+        453,
+        1897.7615298734352,
+        1847.4633777402646,
+        1869.1216734099996,
+        1894.195546299672,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1728.0,
+        1753.0,
+        1723.949951171875,
+        1747.6500244140625,
+        84,
+        1892.0846071333006,
+        1842.619713953269,
+        1864.3580793317276,
+        1877.776003876736,
         "DOWN"
       ]
     ]

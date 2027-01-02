@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286138",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "ESDS",
     "companyName": "ESDS Software",
     "screenerCompanyLink": "https://www.screener.in/company/ESDS/consolidated/",
-    "marketCap": 12002.0,
-    "peRatio": 93.1,
+    "marketCap": 12656.0,
+    "peRatio": 98.1,
     "description": "ESDS delivers India's enterprise cloud, GPU, data centre and AI infrastructure, built in India and governed by Indian law. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -304,6 +305,22 @@
         null,
         null,
         1617.9165053273316,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1028.4000244140625,
+        1059.9000244140625,
+        1076.0,
+        991.0,
+        1028.4000244140625,
+        null,
+        724297,
+        null,
+        null,
+        null,
+        null,
+        1615.429395682326,
         "DOWN"
       ]
     ]

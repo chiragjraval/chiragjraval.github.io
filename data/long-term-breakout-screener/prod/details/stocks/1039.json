@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1039",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "FORCEMOT",
     "companyName": "Force Motors",
     "screenerCompanyLink": "https://www.screener.in/company/FORCEMOT/consolidated/",
-    "marketCap": 35082.0,
-    "peRatio": 33.6,
+    "marketCap": 37025.0,
+    "peRatio": 35.5,
     "description": "Force Motors Ltd was established in 1958, is the flagship company of the Abhay Firodia group. The company is in the business of manufacturing fully vertically integrated small and light CVs, multi-utility vehicles, and agricultural tractors, which it supplies to various countries in the Middle East, Asia, Latin America, and Africa. It was known as Bajaj Tempo till 2005 [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20962,6 +20963,22 @@
         18337.039071358668,
         21346.038065680983,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        27191.5,
+        26560.0,
+        27200.0,
+        26150.0,
+        27191.5,
+        19507.776227411887,
+        34252,
+        40539.82053459629,
+        78.42091919534883,
+        20188.957499908458,
+        18643.42969601127,
+        22036.434259112884,
+        "UP"
       ]
     ]
   },
@@ -23189,8 +23206,8 @@
     {
       "peakDate": "2026-02-20",
       "peakPrice": 26485.94921875,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "status": "BROKEN",
+      "breakoutDate": "2027-01-01"
     },
     {
       "peakDate": "2026-08-14",
@@ -24995,6 +25012,45 @@
       "followUpCase2VolumeStrength": null
     },
     {
+      "eventId": "stock:1039:2026-02-20:2027-01-01",
+      "peakDate": "2026-02-20",
+      "peakPrice": 26485.94921875,
+      "breakoutDate": "2027-01-01",
+      "entryDate": null,
+      "entryPrice": null,
+      "weeksToBreak": 45,
+      "isLongTerm": false,
+      "isAth": true,
+      "status": "PENDING_ENTRY",
+      "exitDate": null,
+      "exitPrice": null,
+      "holdWeeks": null,
+      "returnPct": null,
+      "momentumScore": 78.42091919534883,
+      "fundamentalsScore": 63.25301204819277,
+      "fundamentalsQuarter": "2026-09-30",
+      "breakoutBodyPct": 60.14285714285714,
+      "breakoutCandleStrength": "Non-Strong",
+      "breakoutVolumePct": 84.48976721732075,
+      "breakoutVolumeStrength": "Non-Strong",
+      "followUpDate": null,
+      "followUpType": null,
+      "followUpBodyPct": null,
+      "followUpCandleStrength": null,
+      "followUpVolumePct": null,
+      "followUpVolumeStrength": null,
+      "followUpCase1Date": null,
+      "followUpCase1BodyPct": null,
+      "followUpCase1CandleStrength": null,
+      "followUpCase1VolumePct": null,
+      "followUpCase1VolumeStrength": null,
+      "followUpCase2Date": null,
+      "followUpCase2BodyPct": null,
+      "followUpCase2CandleStrength": null,
+      "followUpCase2VolumePct": null,
+      "followUpCase2VolumeStrength": null
+    },
+    {
       "eventId": "stock:1039:2026-08-14:2026-11-20",
       "peakDate": "2026-08-14",
       "peakPrice": 19454.25,
@@ -25005,10 +25061,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 26540.0,
-      "holdWeeks": 4,
-      "returnPct": 30.908837277142265,
+      "exitDate": "2027-01-01",
+      "exitPrice": 27191.5,
+      "holdWeeks": 5,
+      "returnPct": 34.122368079179125,
       "momentumScore": 50.49111555820231,
       "fundamentalsScore": 63.25301204819277,
       "fundamentalsQuarter": "2026-09-30",

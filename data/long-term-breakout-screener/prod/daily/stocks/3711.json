@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3711",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "VSTIND",
     "companyName": "VST Industries",
     "screenerCompanyLink": "https://www.screener.in/company/VSTIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3186.0,
+    "peRatio": 12.2,
+    "description": "VST Industries is engaged inter-alia in manufacture and trading of Cigarettes, Tobacco and Tobacco products.(Source : 202003 Annual Report Page No: 93)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VSTIND.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3711: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for VSTIND.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87286,6 +87286,58 @@
         196.48517168149849,
         192.94904205070185,
         194.37177556403586,
+        194.66845867673,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        189.25,
+        189.25,
+        185.0,
+        185.8000030517578,
+        7990,
+        196.2014394586946,
+        192.63731491145865,
+        194.0356276223779,
+        194.66845867673,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        185.0,
+        185.85000610351562,
+        184.5,
+        185.35000610351562,
+        6028,
+        195.79550089574641,
+        192.318204522774,
+        193.69501501379506,
+        194.66845867673,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        186.89999389648438,
+        186.89999389648438,
+        183.10000610351562,
+        183.9499969482422,
+        15185,
+        195.44665748401064,
+        191.9567065455482,
+        193.31285744259694,
+        194.66845867673,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        184.0500030517578,
+        185.89999389648438,
+        183.10000610351562,
+        185.0,
+        5167,
+        195.07227851979394,
+        191.60938495958612,
+        192.98686303308332,
         194.66845867673,
         "DOWN"
       ]

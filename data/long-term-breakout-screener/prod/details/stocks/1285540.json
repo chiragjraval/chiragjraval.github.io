@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285540",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "SMARTWORKS",
     "companyName": "Smartworks Cowor",
     "screenerCompanyLink": "https://www.screener.in/company/SMARTWORKS/consolidated/",
-    "marketCap": 5428.0,
-    "peRatio": 95.8,
+    "marketCap": 5354.0,
+    "peRatio": 94.5,
     "description": "Incorporated in 2015, Smartworks Coworking Spaces Limited is engaged in the business of customized managed workspace solutions, offering fully serviced, tech-enabled office environments. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1250,6 +1250,22 @@
         471.27815736422303,
         429.640841087864,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        458.1000061035156,
+        480.70001220703125,
+        489.0,
+        449.45001220703125,
+        458.1000061035156,
+        487.4047482098593,
+        267381,
+        865387.436990674,
+        31.0,
+        507.824183245799,
+        470.42215167178415,
+        429.640841087864,
+        "UP"
       ]
     ]
   },
@@ -1495,6 +1511,12 @@
       "peakPrice": 567.9000244140625,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 531.2000122070312,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -1509,10 +1531,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 481.20001220703125,
-      "holdWeeks": 17,
-      "returnPct": -10.888886628327544,
+      "exitDate": "2027-01-01",
+      "exitPrice": 458.1000061035156,
+      "holdWeeks": 18,
+      "returnPct": -15.166665536385992,
       "momentumScore": 100.0,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30",

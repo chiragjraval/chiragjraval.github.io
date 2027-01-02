@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3374",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "TTML",
     "companyName": "Tata Tele. Mah.",
     "screenerCompanyLink": "https://www.screener.in/company/TTML/",
-    "marketCap": null,
+    "marketCap": 5486.0,
     "peRatio": null,
-    "description": null,
+    "description": "Tata Teleservices Ltd is engaged in the business of Wired and wireless telecommunication activities and holds a Unified License with Access Service Authorisation in  Maharashtra and Goa and also as in Internet Service Provider Category  The co. is focused on providing various wireline voice, data, and managed telecom services. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.13333:1 on 2013-08-07 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for TTML.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3374: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TTML.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21891,6 +21891,22 @@
         42.79164518041653,
         38.962475076911495,
         40.082663746896216,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        27.309999465942383,
+        29.389999389648438,
+        29.6299991607666,
+        26.799999237060547,
+        27.309999465942383,
+        39.86244278907405,
+        18673368,
+        48812613.464712836,
+        5.104749502726063,
+        42.275502199253786,
+        38.485515240054596,
+        38.34089689155474,
         "DOWN"
       ]
     ]

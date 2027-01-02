@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:89",
     "type": "stock",
@@ -18,7 +18,7 @@
       "Failed to fetch Screener market cap for company 89: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22180,6 +22180,22 @@
         744.1006032332722,
         738.5810821863996,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1022.9000244140625,
+        1024.199951171875,
+        1027.0999755859375,
+        943.2000122070312,
+        1022.9000244140625,
+        798.0350043181204,
+        232626,
+        350618.01183000737,
+        49.635023870476715,
+        843.517032950933,
+        751.9084231930275,
+        738.5810821863996,
+        "UP"
       ]
     ]
   },
@@ -26520,10 +26536,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1021.75,
-      "holdWeeks": 1,
-      "returnPct": -11.306423611111116,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1022.9000244140625,
+      "holdWeeks": 2,
+      "returnPct": -11.20659510294596,
       "momentumScore": 48.94283990916832,
       "fundamentalsScore": 58.433734939759034,
       "fundamentalsQuarter": "2026-09-30",

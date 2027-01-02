@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3461",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TCI",
     "companyName": "Transport Corp.",
     "screenerCompanyLink": "https://www.screener.in/company/TCI/consolidated/",
-    "marketCap": 5525.0,
-    "peRatio": 12.0,
-    "description": "Transport Corporation of India is engaged in the Business of Freight Transport,Supply Chain Solutions and Transport through Seaways.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3461: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20482,22 @@
         938.8823034842059,
         880.0434104359961,
         906.6247047015609,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        720.5999755859375,
+        750.0,
+        755.0999755859375,
+        708.8499755859375,
+        720.5999755859375,
+        898.3351026423835,
+        98799,
+        440840.94438162976,
+        8.323709868620561,
+        931.6751533705483,
+        873.3299424026604,
+        900.8522153105064,
         "DOWN"
       ]
     ]

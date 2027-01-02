@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1888",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "LICHSGFIN",
     "companyName": "LIC Housing Fin.",
     "screenerCompanyLink": "https://www.screener.in/company/LICHSGFIN/consolidated/",
-    "marketCap": 30716.0,
-    "peRatio": 5.2,
-    "description": "LIC Housing Finance Limited is a housing finance company registered with National Housing Bank (NHB) and is mainly engaged in financing purchase / construction of residential flats / houses to individuals and project finance to developers, Loan against Property (LAP), Lease Rental Discounting (LRD)for commercial properties as well as purchase of commercial shops/showrooms. etc.(Source : 201903 Annual Report Page No: 36 and 50)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for LICHSGFIN.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for LICHSGFIN.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1888: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79030,6 +79032,58 @@
         574.6716733456781,
         556.6657887783031,
         564.6365208161933,
+        591.2122430247845,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        572.25,
+        580.8499755859375,
+        559.5,
+        562.5,
+        1376630,
+        574.9139597080413,
+        556.7769343164089,
+        564.5527356861464,
+        591.2122430247845,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        562.5,
+        563.4500122070312,
+        555.7999877929688,
+        560.0499877929688,
+        1657782,
+        574.4643931393742,
+        556.7386226880386,
+        564.3761573373944,
+        591.2122430247845,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        559.2000122070312,
+        570.0499877929688,
+        545.0499877929688,
+        545.0499877929688,
+        1483717,
+        574.2912792042212,
+        556.2802448490163,
+        563.6182683356523,
+        591.2122430247845,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        545.0499877929688,
+        558.0,
+        544.9500122070312,
+        558.0,
+        659163,
+        573.652405509938,
+        555.835922000311,
+        563.3979440871954,
         591.2122430247845,
         "DOWN"
       ]

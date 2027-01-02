@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3800",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ZENSARTECH",
     "companyName": "Zensar Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/ZENSARTECH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 12813.0,
+    "peRatio": 16.0,
+    "description": "Zensar Technologies is a leading digital solutions and technology services company. It is a part of the Mumbai-based RPG group and is headquartered in Pune, India. It operates in two segments: Application Management Service and Infrastructure management service. It is focused on industry verticals, such as Hitech & manufacturing, consumer services, and banking, financial services, and insurance. They have offices located in India, the USA, UK, Europe, and Africa. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3800: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79033,6 +79032,58 @@
         538.5304879277401,
         537.1779258404187,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        544.5999755859375,
+        553.7999877929688,
+        536.5,
+        542.5999755859375,
+        252530,
+        548.3386648010378,
+        529.7060778813658,
+        538.690075679042,
+        537.1779258404187,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        542.5999755859375,
+        564.6500244140625,
+        540.0999755859375,
+        559.5,
+        812352,
+        548.978325962333,
+        530.1136817129176,
+        539.506151142609,
+        537.1779258404187,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        556.7000122070312,
+        566.0499877929688,
+        550.2000122070312,
+        553.3499755859375,
+        408179,
+        549.6478028968677,
+        530.9013809479809,
+        540.049046218818,
+        537.1779258404187,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        550.0499877929688,
+        558.7999877929688,
+        548.3499755859375,
+        557.4500122070312,
+        223330,
+        550.0067121084795,
+        531.5856395612342,
+        540.7314370418852,
+        537.1779258404187,
+        "UP"
       ]
     ]
   },
@@ -79048,7 +79099,7 @@
       "boundaryDate": "2009-02-19",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9602940514425937,
-      "observedAdjCloseRatio": 1.9602937620938954,
+      "observedAdjCloseRatio": 1.960293774215131,
       "symbol": "ZENSARTECH.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1675,
@@ -79061,7 +79112,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.110125817361107,
-      "observedAdjCloseRatio": 5.110126843448371,
+      "observedAdjCloseRatio": 5.110127511704931,
       "symbol": "ZENSARTECH.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -79074,7 +79125,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.1999999951823553,
       "observedCloseRatio": 0.200000004270582,
-      "observedAdjCloseRatio": 0.20000002288493057,
+      "observedAdjCloseRatio": 0.19999993134521724,
       "symbol": "ZENSARTECH.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,
@@ -79099,7 +79150,7 @@
       "boundaryDate": "2009-02-24",
       "splitRatio": 0.5050504977156773,
       "observedCloseRatio": 0.5259203440507169,
-      "observedAdjCloseRatio": 0.52592032977459,
+      "observedAdjCloseRatio": 0.5259204911268461,
       "symbol": "ZENSARTECH.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1677,

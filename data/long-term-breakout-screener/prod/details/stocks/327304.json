@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:327304",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "NIBE",
     "companyName": "NIBE",
     "screenerCompanyLink": "https://www.screener.in/company/NIBE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1692.0,
+    "peRatio": 1282.0,
+    "description": "Incorporated in 2005. Nibe Ltd is in the business of manufacturing critical components for Defence, E-Vehicles and Software Development.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NIBE.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 327304: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NIBE.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -11555,6 +11554,22 @@
         1333.0888054800823,
         1198.3951050408257,
         1473.2154718957545,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1064.0,
+        1093.550048828125,
+        1093.550048828125,
+        1023.5999755859375,
+        1064.0,
+        1248.9341758508328,
+        11496,
+        46807.72898944333,
+        5.187319884726225,
+        1323.6951287486331,
+        1191.5403940818105,
+        1409.0864478995384,
         "DOWN"
       ]
     ]

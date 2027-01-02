@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:841",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "DLF",
     "companyName": "DLF",
     "screenerCompanyLink": "https://www.screener.in/company/DLF/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 193074.0,
+    "peRatio": 42.0,
+    "description": "DLF Ltd with its subsidiaries, associates and JVs is engaged in real estate development, from the identification and acquisition of land to planning, execution, construction and marketing of projects. It is also engaged in business of leasing, generation of power, provision of maintenance services, hospitality and recreational services which are related to the overall development of real estate business. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 841: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16307,6 +16307,22 @@
         670.2248422271902,
         683.6528804037619,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        788.1500244140625,
+        779.0,
+        791.75,
+        768.0499877929688,
+        788.1500244140625,
+        696.6300774921896,
+        7633954,
+        15836406.11176579,
+        74.92431886982845,
+        712.4627234439879,
+        674.061122445456,
+        683.6528804037619,
+        "UP"
       ]
     ]
   },
@@ -19492,10 +19508,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 779.2000122070312,
-      "holdWeeks": 24,
-      "returnPct": 15.053527088524365,
+      "exitDate": "2027-01-01",
+      "exitPrice": 788.1500244140625,
+      "holdWeeks": 25,
+      "returnPct": 16.375049747369875,
       "momentumScore": 53.523316062176164,
       "fundamentalsScore": 49.31506849315069,
       "fundamentalsQuarter": "2026-06-30",
@@ -19531,10 +19547,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 779.2000122070312,
-      "holdWeeks": 6,
-      "returnPct": 4.032044353408715,
+      "exitDate": "2027-01-01",
+      "exitPrice": 788.1500244140625,
+      "holdWeeks": 7,
+      "returnPct": 5.2269725519442645,
       "momentumScore": 82.706002034588,
       "fundamentalsScore": 49.32432432432432,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274859",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "UFBL",
     "companyName": "United Foodbrands",
     "screenerCompanyLink": "https://www.screener.in/company/UFBL/consolidated/",
-    "marketCap": 2036.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2006, Barbeque Nation Hospitality Ltd is in the business of operating a casual dining restaurant chain. [1]",
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274859: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4817,6 +4819,22 @@
         554.3774286987009,
         489.37490556491633,
         719.191667747219,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        514.1500244140625,
+        517.9000244140625,
+        532.0999755859375,
+        505.20001220703125,
+        514.1500244140625,
+        524.4527052388613,
+        76596,
+        597723.8284865365,
+        28.937728937728938,
+        553.5038030864356,
+        489.99549798225416,
+        711.5274783894893,
         "DOWN"
       ]
     ]

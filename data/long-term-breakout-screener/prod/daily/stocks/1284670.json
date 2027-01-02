@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284670",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ENTERO",
     "companyName": "Entero Healthcar",
     "screenerCompanyLink": "https://www.screener.in/company/ENTERO/consolidated/",
-    "marketCap": 7568.0,
-    "peRatio": 53.0,
-    "description": "Incorporated in 2018, Entero Healthcare Solutions Ltd is in the business of distribution and marketing of pharmaceutical and surgical products and allied services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284670: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9195,6 +9196,58 @@
         1713.277976201998,
         1746.613742767714,
         1895.472864043256,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1760.0,
+        1760.0999755859375,
+        1710.300048828125,
+        1723.4000244140625,
+        47019,
+        1785.5262570267346,
+        1713.161194736356,
+        1745.7034008714925,
+        1895.472864043256,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1723.4000244140625,
+        1741.5,
+        1680.0,
+        1683.300048828125,
+        31417,
+        1783.7997371433332,
+        1711.860755727087,
+        1743.256210595282,
+        1895.472864043256,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1683.5,
+        1690.0,
+        1626.9000244140625,
+        1671.199951171875,
+        123686,
+        1780.1213160788889,
+        1708.5289623422625,
+        1740.430474931619,
+        1856.1237453090928,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1684.0999755859375,
+        1684.0999755859375,
+        1644.9000244140625,
+        1669.9000244140625,
+        52856,
+        1776.3557733144594,
+        1706.03370987449,
+        1737.6645749113227,
+        1854.1663451434179,
         "DOWN"
       ]
     ]

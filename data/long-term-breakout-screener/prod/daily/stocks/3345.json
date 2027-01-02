@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3345",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "TALBROAUTO",
     "companyName": "Talbros Auto.",
     "screenerCompanyLink": "https://www.screener.in/company/TALBROAUTO/consolidated/",
-    "marketCap": 2733.0,
-    "peRatio": 22.4,
-    "description": "Talbros Automotive Components is engaged in the business of manufacturing Gaskets and forging.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TALBROAUTO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TALBROAUTO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3345: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85493,6 +85494,58 @@
         416.3929930509437,
         397.79880576593126,
         406.15259387206135,
+        387.678979032803,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        429.75,
+        450.79998779296875,
+        426.3999938964844,
+        440.1000061035156,
+        26200,
+        417.74228696239567,
+        398.92042098673727,
+        407.4838649399615,
+        387.678979032803,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        441.04998779296875,
+        452.3999938964844,
+        440.0,
+        446.0,
+        13901,
+        419.1014127245168,
+        400.53138486961035,
+        408.99430160898265,
+        387.678979032803,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        446.0,
+        451.6000061035156,
+        437.25,
+        440.45001220703125,
+        7893,
+        420.3758673668305,
+        401.9713305609982,
+        410.2278588873375,
+        387.678979032803,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        444.8500061035156,
+        444.8500061035156,
+        429.79998779296875,
+        439.3999938964844,
+        6351,
+        421.33563751336715,
+        403.062650452448,
+        411.37186418181386,
         387.678979032803,
         "UP"
       ]

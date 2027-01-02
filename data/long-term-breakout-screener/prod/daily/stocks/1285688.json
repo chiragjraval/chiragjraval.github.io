@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285688",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "JAINREC",
     "companyName": "Jain Resource",
     "screenerCompanyLink": "https://www.screener.in/company/JAINREC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10592.0,
+    "peRatio": 29.7,
+    "description": "Incorporated in 2022, Jain Resource Recycling and its subsidiaries specialize in recycling non-ferrous metal scrap and producing lead, copper, and aluminium alloys. Its lead ingots are London Metal Exchange-registered, ensuring international quality standards. The company also trades non-ferrous metals and commodities. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285688: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3970,6 +3970,58 @@
         284.29829582483984,
         299.07181318635276,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        287.79998779296875,
+        307.79998779296875,
+        285.0,
+        302.79998779296875,
+        191315,
+        289.6197596590463,
+        279.9711768467684,
+        285.02385237260955,
+        266.3779530358258,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        304.95001220703125,
+        311.8999938964844,
+        294.0,
+        297.3500061035156,
+        143140,
+        290.49349433502425,
+        280.5213267743461,
+        285.5072309502922,
+        270.5601620047041,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        296.04998779296875,
+        304.79998779296875,
+        283.0,
+        300.6000061035156,
+        187110,
+        291.05453329415934,
+        280.6185296459404,
+        286.0991044857127,
+        270.5601620047041,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        300.8999938964844,
+        310.0,
+        297.04998779296875,
+        307.6000061035156,
+        134540,
+        291.79749277281974,
+        281.262900553667,
+        286.94227709817557,
+        270.5601620047041,
+        "UP"
       ]
     ]
   },

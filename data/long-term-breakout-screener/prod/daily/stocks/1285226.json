@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2027-01-02T07:09:55",
+  "entity": {
+    "id": "stock:1285226",
+    "type": "stock",
+    "screenerCompanyId": "1285226",
+    "companyCode": "CAPINVIT",
+    "companyName": "Capital Infra",
+    "screenerCompanyLink": "https://www.screener.in/company/CAPINVIT/consolidated/",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1285226: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  "asOfWeek": "2027-01-01",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2027-01-01",
+        79.11000061035156,
+        80.20999908447266,
+        79.11000061035156,
+        79.94999694824219,
+        8946,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "CAPINVIT.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

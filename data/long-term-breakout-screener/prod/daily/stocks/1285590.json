@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285590",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "JSWCEMENT",
     "companyName": "JSW Cement",
     "screenerCompanyLink": "https://www.screener.in/company/JSWCEMENT/consolidated/",
-    "marketCap": 16633.0,
-    "peRatio": 21.1,
-    "description": "JSW Cement is a leading Indian manufacturer of green cement, known for its sustainability and use in major infrastructure projects",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285590: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4396,6 +4398,58 @@
         124.99014666551803,
         121.73244520578423,
         123.24134682374513,
+        119.79423889559834,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        122.19999694824219,
+        122.69999694824219,
+        121.16999816894531,
+        121.7300033569336,
+        382201,
+        124.90033687268368,
+        121.71038845924153,
+        123.18207845249762,
+        119.79423889559834,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        121.69999694824219,
+        124.69000244140625,
+        120.0,
+        123.54000091552734,
+        877337,
+        124.89208846361399,
+        121.64331440201637,
+        123.1961146275184,
+        119.79423889559834,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        124.05000305175781,
+        125.05000305175781,
+        120.5,
+        122.3499984741211,
+        1106827,
+        124.8982811925608,
+        121.59847854311377,
+        123.16293360189498,
+        119.79423889559834,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        123.0,
+        128.2899932861328,
+        121.22000122070312,
+        127.44000244140625,
+        5486763,
+        125.03128950995578,
+        121.5836362951761,
+        123.33066179167973,
         119.79423889559834,
         "UP"
       ]

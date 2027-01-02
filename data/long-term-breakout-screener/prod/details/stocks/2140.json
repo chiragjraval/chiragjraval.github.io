@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2140",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "MPSLTD",
     "companyName": "MPS",
     "screenerCompanyLink": "https://www.screener.in/company/MPSLTD/consolidated/",
-    "marketCap": 3313.0,
-    "peRatio": 17.4,
-    "description": "MPS is a B2B learning and platform solutions company powering education, and research for corporates. MPS has unlocked a new growth trajectory due to the combined effect of lower attention spans, rapid growth in digital consumption, and the recent advances in AI/ML.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MPSLTD.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for MPSLTD.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2140: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20947,6 +20948,22 @@
         2297.6793924730077,
         2101.2083315684936,
         2552.093525248463,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1939.050048828125,
+        1940.0,
+        1962.0,
+        1869.0,
+        1939.050048828125,
+        2179.511868087294,
+        1852,
+        9381.439447987075,
+        53.260875259995075,
+        2284.5154947289684,
+        2092.102122487376,
+        2445.841716668929,
         "DOWN"
       ]
     ]

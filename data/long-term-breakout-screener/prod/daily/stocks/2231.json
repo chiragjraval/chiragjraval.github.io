@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2231",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "NELCO",
     "companyName": "NELCO",
     "screenerCompanyLink": "https://www.screener.in/company/NELCO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1539.0,
+    "peRatio": 253.0,
+    "description": "Incorporated in 1940, Nelco Ltd provides domestic satellite communication services to close user group networks [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for NELCO.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2231: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 1 date(s) (2000-05-05): calculated value must be positive (received -1.8900001525878878); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 1 date(s) (2000-05-05): calculated value must be positive (received -1.8900001525878878); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86952,6 +86951,58 @@
         744.8642847942309,
         753.4352739470557,
         732.2593551144897,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        676.0,
+        676.2999877929688,
+        663.0999755859375,
+        667.0,
+        1645,
+        766.651500349328,
+        741.6578412958665,
+        750.0456553608967,
+        727.7584104477672,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        667.3499755859375,
+        686.5499877929688,
+        659.5,
+        672.0499877929688,
+        5891,
+        763.5102645628041,
+        738.4359651666169,
+        746.9870017307819,
+        727.7584104477672,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        672.0499877929688,
+        707.0,
+        655.25,
+        658.7000122070312,
+        9233,
+        761.2941757564197,
+        735.1737704542006,
+        743.5247668474976,
+        727.7584104477672,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        659.9500122070312,
+        675.1500244140625,
+        656.9500122070312,
+        667.9500122070312,
+        2087,
+        757.9159737429939,
+        732.1061720915665,
+        740.5610509792441,
+        727.7584104477672,
         "DOWN"
       ]
     ]

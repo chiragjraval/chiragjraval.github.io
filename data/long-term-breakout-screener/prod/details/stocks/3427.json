@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3427",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "TINNARUBR",
     "companyName": "Tinna Rubber",
     "screenerCompanyLink": "https://www.screener.in/company/TINNARUBR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1748.0,
+    "peRatio": 26.1,
+    "description": "Tina Rubber & Infrastructure Ltd is primarily engaged in conversion of End of life tyres (ELT) into crumb rubber and steel wires obtained in the process. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TINNARUBR.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3427: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TINNARUBR.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -23411,6 +23410,22 @@
         56.838179983242185,
         958.0376841130648,
         858.0209349716482,
+        1122.7433061563597,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        989.25,
+        969.9500122070312,
+        995.0,
+        921.0999755859375,
+        989.25,
+        905.3956870402168,
+        13645,
+        42611.4143569731,
+        58.26041203844444,
+        959.4871866968662,
+        860.4946228388752,
         1122.7433061563597,
         "DOWN"
       ]

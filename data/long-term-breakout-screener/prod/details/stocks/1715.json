@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1715",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KANSAINER",
     "companyName": "Kansai Nerolac",
     "screenerCompanyLink": "https://www.screener.in/company/KANSAINER/consolidated/",
-    "marketCap": 14249.0,
-    "peRatio": 21.7,
+    "marketCap": 14044.0,
+    "peRatio": 21.4,
     "description": "Having started its operations in 1920 as Gahagan Paints & Varnish in Mumbai,  Kansai Nerolac Paints is principally engaged in the manufacturing of Paints and is a market leader in Industrial coatings. [1] The company is subsidiary of Kansai Paints Co. Ltd Japan, from whom it continuously gets support and guidance in improvement of quality standards and getting best technology upgrades.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "weekly supertrend set to null on 2 date(s) (2003-12-12, 2003-12-19): calculated value must be positive (received -1.2779956160759807); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 2 date(s) (2003-12-12, 2003-12-19): calculated value must be positive (received -1.2779956160759807); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20484,22 @@
         196.75180854957225,
         212.7693007601889,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        171.7100067138672,
+        179.1999969482422,
+        179.83999633789062,
+        167.85000610351562,
+        171.7100067138672,
+        200.6804054544003,
+        739913,
+        1690375.570128239,
+        9.003006503113713,
+        208.06511915245446,
+        195.61840453207984,
+        209.07882928964952,
+        "DOWN"
       ]
     ]
   },
@@ -24288,7 +24305,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.4834373677584696,
-      "observedAdjCloseRatio": 1.4834375402786548,
+      "observedAdjCloseRatio": 1.483437234553311,
       "symbol": "KANSAINER.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -24301,7 +24318,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.6666070416720097,
       "observedCloseRatio": 0.6666666666666666,
-      "observedAdjCloseRatio": 0.6666664868619456,
+      "observedAdjCloseRatio": 0.6666666666666666,
       "symbol": "KANSAINER.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

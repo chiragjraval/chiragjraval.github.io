@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3267",
     "type": "stock",
@@ -18,7 +18,7 @@
       "Failed to fetch Screener market cap for company 3267: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20772,6 +20772,22 @@
         316.8019999515319,
         275.3856248582819,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        356.25,
+        348.29998779296875,
+        357.70001220703125,
+        342.3500061035156,
+        356.25,
+        330.79319674945623,
+        33774,
+        160884.96418760146,
+        60.187677882546566,
+        342.0998789794556,
+        317.80388254572733,
+        285.87206695009047,
+        "UP"
       ]
     ]
   },
@@ -22903,8 +22919,8 @@
     {
       "peakDate": "2026-07-10",
       "peakPrice": 343.3999938964844,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "status": "BROKEN",
+      "breakoutDate": "2027-01-01"
     }
   ],
   "breakouts": [
@@ -24194,6 +24210,45 @@
       "followUpCase2CandleStrength": null,
       "followUpCase2VolumePct": null,
       "followUpCase2VolumeStrength": null
+    },
+    {
+      "eventId": "stock:3267:2026-07-10:2027-01-01",
+      "peakDate": "2026-07-10",
+      "peakPrice": 343.3999938964844,
+      "breakoutDate": "2027-01-01",
+      "entryDate": null,
+      "entryPrice": null,
+      "weeksToBreak": 25,
+      "isLongTerm": false,
+      "isAth": false,
+      "status": "PENDING_ENTRY",
+      "exitDate": null,
+      "exitPrice": null,
+      "holdWeeks": null,
+      "returnPct": null,
+      "momentumScore": 60.187677882546566,
+      "fundamentalsScore": 56.14144891253325,
+      "fundamentalsQuarter": "2026-09-30",
+      "breakoutBodyPct": 51.791589875722934,
+      "breakoutCandleStrength": "Non-Strong",
+      "breakoutVolumePct": 20.99263916335743,
+      "breakoutVolumeStrength": "Non-Strong",
+      "followUpDate": null,
+      "followUpType": null,
+      "followUpBodyPct": null,
+      "followUpCandleStrength": null,
+      "followUpVolumePct": null,
+      "followUpVolumeStrength": null,
+      "followUpCase1Date": null,
+      "followUpCase1BodyPct": null,
+      "followUpCase1CandleStrength": null,
+      "followUpCase1VolumePct": null,
+      "followUpCase1VolumeStrength": null,
+      "followUpCase2Date": null,
+      "followUpCase2BodyPct": null,
+      "followUpCase2CandleStrength": null,
+      "followUpCase2VolumePct": null,
+      "followUpCase2VolumeStrength": null
     }
   ],
   "priceSource": "yfinance",
@@ -24208,7 +24263,7 @@
       "boundaryDate": "2006-04-04",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9117647883801328,
-      "observedAdjCloseRatio": 1.911764922907424,
+      "observedAdjCloseRatio": 1.9117644487350636,
       "symbol": "SUNTECK.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1056,

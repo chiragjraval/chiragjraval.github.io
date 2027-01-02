@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275190",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "EUREKAFORB",
     "companyName": "Eureka Forbes",
     "screenerCompanyLink": "https://www.screener.in/company/EUREKAFORB/",
-    "marketCap": 7713.0,
-    "peRatio": 36.4,
-    "description": "Eureka Forbes Limited is India’s leading health and hygiene brand. Its product portfolio encompasses water purification, vacuum cleaning and air purification. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275190: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -15320,6 +15321,58 @@
         386.0414755290332,
         364.8769294459707,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        405.95001220703125,
+        418.1000061035156,
+        396.6000061035156,
+        398.95001220703125,
+        11414,
+        393.530607447839,
+        379.20681029027696,
+        386.5476926536606,
+        364.8769294459707,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        396.5,
+        400.20001220703125,
+        376.70001220703125,
+        383.0,
+        6716,
+        393.7921527325132,
+        379.1085044830909,
+        386.4085674515562,
+        364.8769294459707,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        378.5,
+        381.0,
+        367.5,
+        368.1499938964844,
+        10809,
+        393.2904996841794,
+        378.6532690131658,
+        385.6925449592005,
+        364.8769294459707,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        367.3500061035156,
+        367.3500061035156,
+        354.5,
+        360.79998779296875,
+        5009,
+        392.27322542611415,
+        377.70608199304166,
+        384.7163662467993,
+        406.2179912075718,
+        "DOWN"
       ]
     ]
   },

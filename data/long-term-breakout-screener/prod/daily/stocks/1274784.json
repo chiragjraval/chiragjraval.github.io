@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274784",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ROUTE",
     "companyName": "Route Mobile",
     "screenerCompanyLink": "https://www.screener.in/company/ROUTE/consolidated/",
-    "marketCap": 2589.0,
-    "peRatio": 7.42,
-    "description": "Route Mobile Limited is a cloud communications platform service provider catering to enterprises, OTT players, and mobile network operators (MNOs). RML's portfolio comprises solutions in Business Messaging, Voice, Email, SMS filtering, analytics, and monetization. [1] Route Mobile Became a part of Proximus Group in May'24 [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274784: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -20167,6 +20168,58 @@
         432.49555387874955,
         438.3681888066051,
         450.88536142879514,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        412.54998779296875,
+        422.0,
+        406.45001220703125,
+        409.8999938964844,
+        94442,
+        445.5361067484317,
+        431.4741600877018,
+        437.2517890062082,
+        450.88536142879514,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        409.8999938964844,
+        413.5,
+        407.20001220703125,
+        408.75,
+        46466,
+        444.27978883672847,
+        430.5222327198324,
+        436.1340717902784,
+        449.34031623444616,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        410.75,
+        412.6000061035156,
+        395.20001220703125,
+        398.6499938964844,
+        125626,
+        443.0374444158182,
+        429.1370476016833,
+        434.6641079513061,
+        444.21128644205623,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        396.79998779296875,
+        400.1499938964844,
+        387.0,
+        395.8500061035156,
+        117386,
+        441.35558361113846,
+        427.48461436240166,
+        433.14198631021634,
+        433.800144675292,
         "DOWN"
       ]
     ]

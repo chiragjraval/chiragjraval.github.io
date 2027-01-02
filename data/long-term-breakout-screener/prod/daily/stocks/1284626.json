@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284626",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "JYOTICNC",
     "companyName": "Jyoti CNC Auto.",
     "screenerCompanyLink": "https://www.screener.in/company/JYOTICNC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 27489.0,
+    "peRatio": 89.0,
+    "description": "Jyoti CNC Automation is a leading manufacturer of simultaneous 5-axis CNC machines in India, with a 10% market share in the country. It has years of expertise in designing & manufacturing tools for companies in Aerospace, Defence, Auto Components, General Engineering and other industries. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284626: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9469,6 +9469,58 @@
         1065.2635936945662,
         1087.6840103207057,
         1066.7901297849562,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1165.699951171875,
+        1186.0,
+        1149.699951171875,
+        1183.5,
+        364159,
+        1111.617382053466,
+        1068.5748233995587,
+        1091.4415001120508,
+        1066.7901297849562,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1184.0,
+        1196.0,
+        1169.199951171875,
+        1184.0,
+        313128,
+        1114.9265043258793,
+        1072.5209068416104,
+        1095.071245205696,
+        1066.7901297849562,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1190.0,
+        1222.5,
+        1181.0999755859375,
+        1204.5,
+        1607779,
+        1119.145072783688,
+        1076.7789095374665,
+        1099.3625689231196,
+        1077.9696630293622,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1216.0,
+        1236.5,
+        1188.0999755859375,
+        1229.800048828125,
+        962871,
+        1123.7472267921707,
+        1081.1444415393673,
+        1104.4777642135118,
+        1086.3326881815042,
         "UP"
       ]
     ]

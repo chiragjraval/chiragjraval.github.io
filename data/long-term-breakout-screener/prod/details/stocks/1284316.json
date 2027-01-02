@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284316",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "DIVGIITTS",
     "companyName": "Divgi Torq",
     "screenerCompanyLink": "https://www.screener.in/company/DIVGIITTS/",
-    "marketCap": 2272.0,
-    "peRatio": 28.8,
-    "description": "Incorporated in 1964, Divgi Torqtransfer System Ltd manufactures Auto Components and Parts [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 3 malformed or conflicting daily row(s)."
+      "BSE: Dropped 3 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284316: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3201,6 +3203,22 @@
         906.2339638828216,
         814.5915797079076,
         993.3219248429275,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        718.0,
+        719.0,
+        750.0,
+        704.7999877929688,
+        718.0,
+        848.0480281090457,
+        280947,
+        589222.545538864,
+        12.209302325581396,
+        900.1071417697698,
+        810.2860270837924,
+        984.6322189309004,
         "DOWN"
       ]
     ]

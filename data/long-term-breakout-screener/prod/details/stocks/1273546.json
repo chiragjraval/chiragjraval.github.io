@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273546",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ENDURANCE",
     "companyName": "Endurance Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/ENDURANCE/consolidated/",
-    "marketCap": 42382.0,
-    "peRatio": 42.2,
+    "marketCap": 44327.0,
+    "peRatio": 44.1,
     "description": "Endurance Technologies is engaged in the business of manufacturing and selling of aluminium die casting (including alloy wheel), suspension, transmission, braking and embedded electronic products with operations spread across India and Europe with 19 plants in India and 14 in Europe.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8546,6 +8547,22 @@
         2521.5448592847356,
         2373.8788524522606,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        3148.60009765625,
+        2856.0,
+        3175.0,
+        2842.10009765625,
+        3148.60009765625,
+        2622.856392886412,
+        1093664,
+        711815.1848207064,
+        73.22134387351778,
+        2719.1297496651287,
+        2534.1156529463633,
+        2397.796001345706,
+        "UP"
       ]
     ]
   },
@@ -9629,8 +9646,8 @@
     {
       "peakDate": "2024-06-14",
       "peakPrice": 3061.300048828125,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "status": "BROKEN",
+      "breakoutDate": "2027-01-01"
     },
     {
       "peakDate": "2024-11-14",
@@ -9641,14 +9658,14 @@
     {
       "peakDate": "2025-07-04",
       "peakPrice": 3030.0,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "status": "BROKEN",
+      "breakoutDate": "2027-01-01"
     },
     {
       "peakDate": "2025-09-12",
       "peakPrice": 3079.89990234375,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "status": "BROKEN",
+      "breakoutDate": "2027-01-01"
     },
     {
       "peakDate": "2026-02-27",
@@ -9665,8 +9682,8 @@
     {
       "peakDate": "2026-08-21",
       "peakPrice": 3072.0,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "status": "BROKEN",
+      "breakoutDate": "2027-01-01"
     }
   ],
   "breakouts": [
@@ -10249,6 +10266,45 @@
       "followUpCase1CandleStrength": "Non-Strong",
       "followUpCase1VolumePct": 232.85055155285445,
       "followUpCase1VolumeStrength": "Strong",
+      "followUpCase2Date": null,
+      "followUpCase2BodyPct": null,
+      "followUpCase2CandleStrength": null,
+      "followUpCase2VolumePct": null,
+      "followUpCase2VolumeStrength": null
+    },
+    {
+      "eventId": "stock:1273546:2024-06-14:2027-01-01",
+      "peakDate": "2024-06-14",
+      "peakPrice": 3061.300048828125,
+      "breakoutDate": "2027-01-01",
+      "entryDate": null,
+      "entryPrice": null,
+      "weeksToBreak": 133,
+      "isLongTerm": true,
+      "isAth": true,
+      "status": "PENDING_ENTRY",
+      "exitDate": null,
+      "exitPrice": null,
+      "holdWeeks": null,
+      "returnPct": null,
+      "momentumScore": 73.22134387351778,
+      "fundamentalsScore": 82.14285714285714,
+      "fundamentalsQuarter": "2026-09-30",
+      "breakoutBodyPct": 87.89431766012153,
+      "breakoutCandleStrength": "Strong",
+      "breakoutVolumePct": 153.64437614174733,
+      "breakoutVolumeStrength": "Non-Strong",
+      "followUpDate": null,
+      "followUpType": null,
+      "followUpBodyPct": null,
+      "followUpCandleStrength": null,
+      "followUpVolumePct": null,
+      "followUpVolumeStrength": null,
+      "followUpCase1Date": null,
+      "followUpCase1BodyPct": null,
+      "followUpCase1CandleStrength": null,
+      "followUpCase1VolumePct": null,
+      "followUpCase1VolumeStrength": null,
       "followUpCase2Date": null,
       "followUpCase2BodyPct": null,
       "followUpCase2CandleStrength": null,

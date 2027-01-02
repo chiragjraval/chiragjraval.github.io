@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284431",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "FLAIR",
     "companyName": "Flair Writing",
     "screenerCompanyLink": "https://www.screener.in/company/FLAIR/consolidated/",
-    "marketCap": 2316.0,
-    "peRatio": 18.0,
-    "description": "Incorporated in 1976, Flair Writing Industries (Flair) is engaged in developing and manufacturing writing instruments and is among the Top 3 players in the overall writing instruments industry [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284431: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2611,6 +2612,22 @@
         253.70975370446612,
         270.7565614705659,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        219.39999389648438,
+        219.0500030517578,
+        223.8000030517578,
+        216.3000030517578,
+        219.39999389648438,
+        259.43719746803833,
+        129937,
+        571857.512140084,
+        31.48148148148148,
+        269.99644129524665,
+        252.2427046592619,
+        264.13340700197614,
+        "DOWN"
       ]
     ]
   },
@@ -3010,6 +3027,12 @@
     {
       "peakDate": "2026-05-08",
       "peakPrice": 345.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 259.9800109863281,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

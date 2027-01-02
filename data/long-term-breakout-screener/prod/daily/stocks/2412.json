@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2412",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "PARACABLES",
     "companyName": "Paramount Comm.",
     "screenerCompanyLink": "https://www.screener.in/company/PARACABLES/consolidated/",
-    "marketCap": 1845.0,
-    "peRatio": 25.7,
+    "marketCap": 1767.0,
+    "peRatio": 24.6,
     "description": "Paramount Communications Ltd is engaged in manufacturing of Wires and Cables comprising of power cables, telecom cables, railway cables and specialised cables. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -64080,6 +64081,58 @@
         58.662615741007855,
         59.86663478240573,
         62.15646978193272,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        55.97999954223633,
+        56.900001525878906,
+        54.79999923706055,
+        55.91999816894531,
+        870943,
+        61.41407398784588,
+        58.51114058399032,
+        59.71186471913278,
+        62.15646978193272,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        55.900001525878906,
+        56.560001373291016,
+        55.279998779296875,
+        55.4900016784668,
+        402963,
+        61.22371819903981,
+        58.384429140669006,
+        59.54630146263608,
+        62.15646978193272,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        55.40999984741211,
+        55.90999984741211,
+        52.4900016784668,
+        52.970001220703125,
+        971149,
+        61.01533708721127,
+        58.15327512254343,
+        59.28840733550146,
+        61.58535772736845,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        53.119998931884766,
+        55.650001525878906,
+        52.5,
+        54.9900016784668,
+        1061396,
+        60.8049317710806,
+        57.93157805891427,
+        59.11984240777461,
+        61.58535772736845,
         "DOWN"
       ]
     ]

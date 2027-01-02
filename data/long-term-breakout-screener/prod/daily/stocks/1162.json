@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1162",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "GPIL",
     "companyName": "Godawari Power",
     "screenerCompanyLink": "https://www.screener.in/company/GPIL/consolidated/",
-    "marketCap": 13820.0,
-    "peRatio": 18.2,
-    "description": "Godawari Power & Ispat is mainly engaged in the business of Mining of Iron Ore and Manufacturing of Iron Ore Pellets, Sponge Iron, Steel Billets, Wire Rods, H.B. Wire and Ferro Alloys with generation of Electricity.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GPIL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GPIL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1162: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -66344,6 +66346,58 @@
         213.9954010760871,
         200.1545521116115,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        208.39999389648438,
+        208.39999389648438,
+        201.75,
+        205.22999572753906,
+        766569,
+        217.3679109256064,
+        210.57344330375122,
+        213.65165968986952,
+        200.1545521116115,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        204.60000610351562,
+        206.38999938964844,
+        202.0,
+        203.83999633789062,
+        450002,
+        216.93740459086297,
+        210.23722984085902,
+        213.26688857802722,
+        200.1545521116115,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        203.8000030517578,
+        205.63999938964844,
+        194.5,
+        195.3300018310547,
+        1417064,
+        216.49436909277614,
+        209.62008357259003,
+        212.56348125461653,
+        219.99608978913605,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        195.3300018310547,
+        200.67999267578125,
+        195.3300018310547,
+        199.0399932861328,
+        516033,
+        215.87419746858026,
+        209.0596882101769,
+        212.03314839310738,
+        217.54347559171657,
+        "DOWN"
       ]
     ]
   },
@@ -66359,7 +66413,7 @@
       "boundaryDate": "2024-01-01",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.878811008596777,
-      "observedAdjCloseRatio": 4.878811034163357,
+      "observedAdjCloseRatio": 4.878810946371029,
       "symbol": "GPIL.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 4364,

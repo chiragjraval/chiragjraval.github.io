@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1671",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JYOTISTRUC",
     "companyName": "Jyoti Structures",
     "screenerCompanyLink": "https://www.screener.in/company/JYOTISTRUC/consolidated/",
-    "marketCap": 1053.0,
-    "peRatio": 15.0,
+    "marketCap": 1071.0,
+    "peRatio": 15.3,
     "description": "Jyoti Structures Limited was incorporated in 1974. The company is engaged in Electricity, transmission, distribution and substation. The registered office of the Company is in Mumbai. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 42 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for JYOTISTRUC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100547,6 +100548,58 @@
         10.40638746508007,
         10.600710707580784,
         10.585294133053022,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        9.100000381469727,
+        9.600000381469727,
+        8.819999694824219,
+        8.899999618530273,
+        7915497,
+        10.876249600730203,
+        10.344176179971996,
+        10.534016155069,
+        10.585294133053022,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        8.899999618530273,
+        9.020000457763672,
+        8.779999732971191,
+        8.829999923706055,
+        4404467,
+        10.8034555166923,
+        10.282835927148435,
+        10.467191989133198,
+        10.341138962265745,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        8.829999923706055,
+        9.0600004196167,
+        8.6899995803833,
+        8.720000267028809,
+        10156894,
+        10.735084728571689,
+        10.220371756687058,
+        10.398674666697731,
+        10.283025231978502,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        8.819999694824219,
+        8.970000267028809,
+        8.699999809265137,
+        8.829999923706055,
+        6315037,
+        10.665865730079812,
+        10.160749327376394,
+        10.337158010109823,
+        10.183222884256725,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:685",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "COLPAL",
     "companyName": "Colgate-Palmoliv",
     "screenerCompanyLink": "https://www.screener.in/company/COLPAL/",
-    "marketCap": 43599.0,
-    "peRatio": 31.5,
-    "description": "Colgate-Palmolive India Ltd is engaged in manufacturing/ trading of toothpaste, tooth powder, toothbrush, mouthwash and personal care products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for COLPAL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for COLPAL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 685: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79071,6 +79072,58 @@
         1710.7217866736482,
         1729.620710968389,
         1735.8709936315693,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1601.199951171875,
+        1614.300048828125,
+        1596.0,
+        1603.0,
+        120447,
+        1747.2993499507381,
+        1706.2228930786032,
+        1724.6551928911972,
+        1724.3289443172405,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1603.0,
+        1603.0,
+        1579.699951171875,
+        1593.800048828125,
+        552439,
+        1741.6405519134541,
+        1701.2612090822608,
+        1719.5236186142142,
+        1705.6010181472352,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1600.300048828125,
+        1615.9000244140625,
+        1572.0,
+        1577.4000244140625,
+        340678,
+        1736.7095508350467,
+        1696.1921420594272,
+        1713.9501443318554,
+        1705.6010181472352,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1585.0,
+        1596.699951171875,
+        1576.699951171875,
+        1595.800048828125,
+        185960,
+        1731.2189782992361,
+        1691.5061737893272,
+        1709.3168072532778,
+        1697.096302238323,
         "DOWN"
       ]
     ]

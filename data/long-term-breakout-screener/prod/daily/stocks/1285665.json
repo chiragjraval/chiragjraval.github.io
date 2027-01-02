@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285665",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GKENERGY",
     "companyName": "GK Energy",
     "screenerCompanyLink": "https://www.screener.in/company/GKENERGY/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1566.0,
+    "peRatio": 6.9,
+    "description": "Incorporated in 2008, GK Energy Limited provides EPC services for solar-powered agricultural water pump systems under Component B of PM-KUSUM Scheme.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1285665: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4023,6 +4022,58 @@
         93.66162656564696,
         94.99983808988587,
         86.11725934989006,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        74.5999984741211,
+        75.48999786376953,
+        73.0999984741211,
+        74.87000274658203,
+        343569,
+        96.90013356670799,
+        92.85528820911652,
+        94.21043278230533,
+        86.11725934989006,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        74.30000305175781,
+        76.62999725341797,
+        73.61000061035156,
+        73.87000274658203,
+        293676,
+        96.10522626030446,
+        92.10057104838064,
+        93.41276885933578,
+        86.11725934989006,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        74.0,
+        77.0,
+        72.30000305175781,
+        72.55000305175781,
+        544242,
+        95.35600170107683,
+        91.32407818576799,
+        92.59462118060725,
+        86.11725934989006,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        72.55000305175781,
+        75.8499984741211,
+        71.56999969482422,
+        75.04000091552734,
+        446916,
+        94.59106039805896,
+        90.5494084410251,
+        91.90620469962373,
+        85.6399862881263,
         "DOWN"
       ]
     ]

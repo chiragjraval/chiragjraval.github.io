@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1622",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "JINDALPHOT",
     "companyName": "Jindal Photo",
     "screenerCompanyLink": "https://www.screener.in/company/JINDALPHOT/consolidated/",
-    "marketCap": 1141.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 1986, Jindal Photo Ltd  holds Investments in the Securities of Group Companies and provides Management Consultancy [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1622: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -69697,6 +69698,58 @@
         1092.476309090518,
         1100.3956939524146,
         1077.140899379418,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1116.5999755859375,
+        1117.0,
+        1111.0,
+        1111.5999755859375,
+        1609,
+        1111.8519936876075,
+        1093.2027283418702,
+        1100.8350775458862,
+        1079.4768094414762,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1112.0,
+        1129.0,
+        1112.0,
+        1122.0999755859375,
+        1891,
+        1112.5244645233877,
+        1093.939876250032,
+        1101.6689951160843,
+        1084.20912117311,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1123.0,
+        1128.0,
+        1120.0,
+        1121.0999755859375,
+        1526,
+        1113.1313482675687,
+        1094.9618418872858,
+        1102.4309943501962,
+        1088.938209055799,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1120.0,
+        1122.0,
+        1082.0,
+        1120.4000244140625,
+        921,
+        1113.4791385315857,
+        1094.4535343622942,
+        1103.135662195838,
+        1088.938209055799,
         "UP"
       ]
     ]

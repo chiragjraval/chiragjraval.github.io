@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1447",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "IMFA",
     "companyName": "Indian Metals",
     "screenerCompanyLink": "https://www.screener.in/company/IMFA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5118.0,
+    "peRatio": 8.91,
+    "description": "Indian Metals and Ferro Alloys Limited (IMFA) is a leading, fully integrated producer of Ferro Chrome in India which is primarily used in the production of stainless steel. It was set up in 1961. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for IMFA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1447: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for IMFA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -71909,6 +71908,58 @@
         1039.8490218171228,
         1051.1255593406781,
         1042.4180780304903,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        955.1500244140625,
+        956.0,
+        943.4000244140625,
+        950.4000244140625,
+        1820,
+        1065.919543739469,
+        1036.0667081934735,
+        1047.1755383631637,
+        1027.9488044071288,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        942.0999755859375,
+        961.1500244140625,
+        942.0999755859375,
+        945.9000244140625,
+        1245,
+        1061.8109351384726,
+        1032.3817382872955,
+        1043.203949580846,
+        1027.7639276285252,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        937.0499877929688,
+        952.4000244140625,
+        930.0,
+        936.4500122070312,
+        3879,
+        1057.5203111884957,
+        1028.366768158382,
+        1039.017520664226,
+        1016.4450543969227,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        934.7000122070312,
+        977.7999877929688,
+        934.7000122070312,
+        943.6500244140625,
+        3815,
+        1054.3940239965143,
+        1024.6935620426427,
+        1035.277618850494,
+        1016.4450543969227,
         "DOWN"
       ]
     ]

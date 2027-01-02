@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274286",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "ASTERDM",
     "companyName": "Aster DM Quality",
     "screenerCompanyLink": "https://www.screener.in/company/ASTERDM/consolidated/",
-    "marketCap": 77069.0,
-    "peRatio": 147.0,
+    "marketCap": 73512.0,
+    "peRatio": 140.0,
     "description": "Aster DM Healthcare Limited is one of the largest integrated private healthcare service providers operating in GCC (Gulf Cooperation Council) countries and an emerging player in India. With an inherent emphasis on clinical excellence, it is one of the few entities in the world with a strong presence across primary, secondary, tertiary and quaternary healthcare. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7408,6 +7409,22 @@
         750.8229194015012,
         699.3394658609078,
         695.0204118223594,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        857.7000122070312,
+        875.0499877929688,
+        893.9000244140625,
+        845.0,
+        857.7000122070312,
+        733.5518013544533,
+        4476791,
+        6713633.595313024,
+        50.229885057471265,
+        756.4337862647388,
+        705.051643670284,
+        704.5658865092641,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274685",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SPANDANA",
     "companyName": "Spandana Sphoort",
     "screenerCompanyLink": "https://www.screener.in/company/SPANDANA/consolidated/",
-    "marketCap": 1319.0,
+    "marketCap": 1268.0,
     "peRatio": null,
     "description": "Spandana Sphoorty Financial is primarily engaged in the business of micro finance providing small value unsecured loans to low-income customers in semi-urban and rural areas.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -6177,6 +6178,22 @@
         240.6328135464922,
         220.72891245865895,
         202.19109620236856,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        142.5399932861328,
+        153.10000610351562,
+        154.0500030517578,
+        139.44000244140625,
+        142.5399932861328,
+        224.97399254306092,
+        1268803,
+        1345984.404833345,
+        5.167597765363128,
+        237.23740921336537,
+        217.54111206582553,
+        191.70999088511022,
         "DOWN"
       ]
     ]

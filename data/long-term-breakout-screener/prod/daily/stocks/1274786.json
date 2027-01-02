@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274786",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "CAMS",
     "companyName": "Cams Services",
     "screenerCompanyLink": "https://www.screener.in/company/CAMS/",
-    "marketCap": 17444.0,
-    "peRatio": 37.5,
-    "description": "The company is a mutual funds transfer agency. It provides investor services, distributor services and asset management companies (AMC) services.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CAMS.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for CAMS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274786: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -20051,6 +20053,58 @@
         724.4968830717204,
         687.1150866576779,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        715.0,
+        721.0,
+        703.5499877929688,
+        709.3499755859375,
+        71482,
+        735.7192010618022,
+        714.7241933819445,
+        723.9028866997289,
+        687.1150866576779,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        709.3499755859375,
+        709.4000244140625,
+        694.5,
+        702.0,
+        53486,
+        734.6870764873811,
+        713.9310877591231,
+        723.0439499664062,
+        687.1150866576779,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        702.0,
+        721.6500244140625,
+        682.0,
+        682.0,
+        978345,
+        734.1758195433295,
+        712.6788882391575,
+        721.434383301057,
+        763.3994866515342,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        685.0,
+        703.0,
+        685.0,
+        700.5499877929688,
+        89436,
+        732.9532383847676,
+        711.5934416415434,
+        720.615387398779,
+        760.7795808918443,
+        "DOWN"
       ]
     ]
   },

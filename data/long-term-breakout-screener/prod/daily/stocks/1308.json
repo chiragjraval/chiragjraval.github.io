@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1308",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "HEROMOTOCO",
     "companyName": "Hero Motocorp",
     "screenerCompanyLink": "https://www.screener.in/company/HEROMOTOCO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 105285.0,
+    "peRatio": 17.3,
+    "description": "Hero Moto Corp earlier also known as “Hero Honda” is one of India’s first motorcycle manufacturers. The company started in 1984 as a Technological collaboration with Honda, Japan. Before this collaboration, Hero was selling Cycles under the brand name, Hero Cycles. In 2011, Honda group sold its 26% stake in the company to the Munjals (promoters) and ended the JV. Post the termination of JV, the name of the company was changed to Hero Motocorp. [1] [2]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1308: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79031,6 +79031,58 @@
         5286.277186195999,
         5356.835203100545,
         5650.577529999306,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        5234.0,
+        5250.0,
+        5166.0,
+        5250.0,
+        193510,
+        5412.885162383485,
+        5281.560433796157,
+        5352.645587292681,
+        5598.444776999375,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        5250.5,
+        5311.0,
+        5215.0,
+        5261.0,
+        336853,
+        5408.889665819427,
+        5278.950220706112,
+        5349.051642692968,
+        5598.444776999375,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        5261.0,
+        5324.5,
+        5208.0,
+        5208.0,
+        434033,
+        5405.580267159842,
+        5276.167859109794,
+        5343.520205724616,
+        5598.444776999375,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        5264.0,
+        5355.0,
+        5178.0,
+        5330.0,
+        493147,
+        5403.596727271221,
+        5272.318139144704,
+        5342.990001578552,
+        5598.444776999375,
         "DOWN"
       ]
     ]

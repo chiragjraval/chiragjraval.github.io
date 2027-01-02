@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285202",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "SANATHAN",
     "companyName": "Sanathan Textile",
     "screenerCompanyLink": "https://www.screener.in/company/SANATHAN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5478.0,
+    "peRatio": 53.8,
+    "description": "Incorporated in 2005, Sanathan Textiles Ltd manufactures and exports polyester yarn, cotton yarn and yarn for technical textile [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285202: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1715,6 +1714,22 @@
         470.27965433453977,
         470.5700759452704,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        631.4000244140625,
+        615.5,
+        638.3499755859375,
+        612.5999755859375,
+        631.4000244140625,
+        498.7999164209644,
+        173620,
+        506333.28016337,
+        88.60759493670886,
+        520.8482346722009,
+        475.860843403222,
+        479.8655494298449,
+        "UP"
       ]
     ]
   },
@@ -2046,10 +2061,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 623.9000244140625,
-      "holdWeeks": 5,
-      "returnPct": 2.446637834821419,
+      "exitDate": "2027-01-01",
+      "exitPrice": 631.4000244140625,
+      "holdWeeks": 6,
+      "returnPct": 3.678164928417482,
       "momentumScore": 83.33333333333333,
       "fundamentalsScore": 38.888888888888886,
       "fundamentalsQuarter": "2026-09-30",
@@ -2085,10 +2100,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 623.9000244140625,
-      "holdWeeks": 12,
-      "returnPct": 18.612171941836976,
+      "exitDate": "2027-01-01",
+      "exitPrice": 631.4000244140625,
+      "holdWeeks": 13,
+      "returnPct": 20.038027455144956,
       "momentumScore": 82.3076923076923,
       "fundamentalsScore": 31.25,
       "fundamentalsQuarter": "2026-06-30",

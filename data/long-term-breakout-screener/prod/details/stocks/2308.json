@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2308",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "NUCLEUS",
     "companyName": "Nucleus Soft.",
     "screenerCompanyLink": "https://www.screener.in/company/NUCLEUS/consolidated/",
-    "marketCap": 1636.0,
-    "peRatio": 15.0,
-    "description": "Nucleus Software provides lending and transaction banking products to the global financial services industry. As a pioneer in retail and corporate banking software since 1986. Their software powers the operations of more than 200 Financial Institutions in over 50 countries, supporting retail lending, corporate banking, cash management, mobile and internet banking, automotive finance and other business areas. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 2:1 on 2007-08-03 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for NUCLEUS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NUCLEUS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2308: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22370,6 +22371,22 @@
         23.80378381182448,
         770.2269933882567,
         720.2988489350529,
+        728.7341846137092,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        623.2000122070312,
+        616.9500122070312,
+        632.9000244140625,
+        608.0,
+        623.2000122070312,
+        734.4884675273038,
+        2667,
+        8701.582286904035,
+        25.212714586642967,
+        764.8416220559353,
+        715.8949725062273,
         728.7341846137092,
         "DOWN"
       ]

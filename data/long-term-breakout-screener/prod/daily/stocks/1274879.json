@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274879",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "SONACOMS",
     "companyName": "Sona BLW Precis.",
     "screenerCompanyLink": "https://www.screener.in/company/SONACOMS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 64170.0,
+    "peRatio": 79.5,
+    "description": "Sona BLW Precision Forgings is an India-based automotive technology company. The company is engaged in designing, manufacturing and supplying engineered automotive systems and components such as differential assemblies, gears, conventional and micro-hybrid motors, BSG systems and EV Traction motors across all vehicle categories. The company develops mechanical and electrical hardware systems, components as well as base and application software solutions.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1274879: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -17724,6 +17724,58 @@
         903.0929270154602,
         916.3600854708917,
         918.1929380086051,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        973.9500122070312,
+        1008.0,
+        969.4500122070312,
+        1005.0,
+        4006749,
+        930.8208780169815,
+        905.6951656504237,
+        919.8361605504646,
+        918.1929380086051,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1005.1500244140625,
+        1016.4500122070312,
+        993.0499877929688,
+        1010.0,
+        2067793,
+        934.1788832793364,
+        909.1208449501314,
+        923.3719973916228,
+        929.122951194805,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1006.0,
+        1034.0,
+        1001.0499877929688,
+        1034.0,
+        5605082,
+        938.0934368762252,
+        912.7259093753407,
+        927.7103504350886,
+        939.5756463096994,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1021.0,
+        1034.0,
+        999.0,
+        1034.0,
+        1731534,
+        941.8544785673536,
+        916.109207046896,
+        931.8785719866537,
+        939.5756463096994,
         "UP"
       ]
     ]

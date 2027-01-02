@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285509",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "HDBFS",
     "companyName": "HDB FINANC SER",
     "screenerCompanyLink": "https://www.screener.in/company/HDBFS/",
-    "marketCap": 40567.0,
-    "peRatio": 13.7,
-    "description": "Incorporated in 2007, HDB Financial Services Limited (HDBFS) is a non-deposit-taking NBFC and a subsidiary of HDFC Bank engaged in providing lending solutions. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1285509: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4801,6 +4803,58 @@
         537.4332505984911,
         543.1014369417209,
         533.1531315259236,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        497.1000061035156,
+        497.8500061035156,
+        493.0,
+        493.8999938964844,
+        209540,
+        548.308273831951,
+        535.6907701828641,
+        541.1719685870057,
+        527.9778314958899,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        493.8999938964844,
+        494.1499938964844,
+        487.25,
+        487.95001220703125,
+        410104,
+        546.1844197168348,
+        533.7911321364772,
+        539.0848330426929,
+        522.0675407169064,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        488.04998779296875,
+        489.0,
+        479.0,
+        480.1000061035156,
+        372104,
+        543.9418934534294,
+        531.6424602879879,
+        536.77170257449,
+        515.2307893917978,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        480.6000061035156,
+        483.8999938964844,
+        473.79998779296875,
+        476.1499938964844,
+        350557,
+        541.5873091570787,
+        529.3741280332813,
+        534.3943806655485,
+        509.98770312839923,
         "DOWN"
       ]
     ]

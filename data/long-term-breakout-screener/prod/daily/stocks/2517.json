@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2517",
     "type": "stock",
@@ -8,17 +8,19 @@
     "companyCode": "POCL",
     "companyName": "Pondy Oxides",
     "screenerCompanyLink": "https://www.screener.in/company/POCL/",
-    "marketCap": 2746.0,
-    "peRatio": 20.7,
-    "description": "Incorporated in 1995, Pondy Oxides and Chemicals Ltd manufactures Lead Metal and Alloys and other Non-ferrous metals [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for POCL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2517: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 7 date(s) (2004-06-25, 2004-07-02, 2004-07-09, and 4 more): calculated value must be positive (received -1.2562001526355742); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 7 date(s) (2004-06-25, 2004-07-02, 2004-07-09, and 4 more): calculated value must be positive (received -1.2562001526355742); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -72961,6 +72963,58 @@
         386.782359281355,
         372.8807615318668,
         379.5411219291447,
+        374.9733941145046,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        352.8999938964844,
+        365.3500061035156,
+        345.0,
+        359.45001220703125,
+        26603,
+        385.94187484300835,
+        371.7873983345387,
+        378.75323527337554,
+        374.9733941145046,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        360.0,
+        362.75,
+        352.04998779296875,
+        354.3999938964844,
+        18472,
+        385.03238955504725,
+        371.01338223486925,
+        377.798206199772,
+        374.9733941145046,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        355.0,
+        355.8999938964844,
+        340.5,
+        343.8999938964844,
+        15191,
+        383.88994266647614,
+        369.81677900997244,
+        376.46886454081954,
+        374.9733941145046,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        345.0,
+        348.54998779296875,
+        342.8999938964844,
+        346.54998779296875,
+        6595,
+        382.50406208320135,
+        368.7612188094435,
+        375.2955752565901,
         374.9733941145046,
         "DOWN"
       ]

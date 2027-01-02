@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285973",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "BAGMANE",
     "companyName": "Bagmane Prime REIT",
     "screenerCompanyLink": "https://www.screener.in/company/BAGMANE/consolidated/",
-    "marketCap": 36669.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Bagmane REIT has been registered with SEBI on July 15, 2025 as a real estate investment trust. The principal place of business of REIT is situated at Bagmane Tech Park, Bangalore. It owns and manages premium Grade A+ business parks in Bangalore. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1285973: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -558,6 +559,22 @@
         18636,
         null,
         100.0,
+        null,
+        null,
+        102.74431159736633,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        108.25,
+        108.98999786376953,
+        109.38999938964844,
+        107.01000213623047,
+        108.25,
+        null,
+        61811,
+        null,
+        92.85714285714286,
         null,
         null,
         102.74431159736633,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285532",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "TRAVELFOOD",
     "companyName": "Travel Food",
     "screenerCompanyLink": "https://www.screener.in/company/TRAVELFOOD/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 13932.0,
+    "peRatio": 26.5,
+    "description": "Incorporated in 2007, Travel Food Services Ltd provides Travel QSR and Lounge services in India and abroad. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1285532: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4697,6 +4697,58 @@
         1159.81162794772,
         1128.1604376963583,
         1142.7231212241452,
+        1143.4652323285613,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1093.0,
+        1114.199951171875,
+        1074.0999755859375,
+        1080.800048828125,
+        22974,
+        1158.022934740824,
+        1126.0404195743808,
+        1140.2947654439092,
+        1143.4652323285613,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1080.800048828125,
+        1091.9000244140625,
+        1076.0,
+        1085.199951171875,
+        23112,
+        1155.4298794338922,
+        1124.0780501793072,
+        1138.1341844920648,
+        1143.4652323285613,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1080.0,
+        1088.199951171875,
+        1042.0,
+        1046.5999755859375,
+        16918,
+        1152.793411658911,
+        1120.859303113452,
+        1134.5446076722167,
+        1143.4652323285613,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1046.5999755859375,
+        1080.0,
+        1037.5999755859375,
+        1075.0999755859375,
+        18670,
+        1149.9387680644438,
+        1117.594231445706,
+        1132.2134456296174,
         1143.4652323285613,
         "DOWN"
       ]

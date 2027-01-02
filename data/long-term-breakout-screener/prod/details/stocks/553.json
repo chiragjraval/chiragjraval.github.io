@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:553",
     "type": "stock",
@@ -19,7 +19,7 @@
       "Failed to fetch Screener market cap for company 553: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25893,6 +25893,22 @@
         5102.330434955759,
         5210.146803416876,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        4594.39990234375,
+        4686.0,
+        4749.0,
+        4519.89990234375,
+        4594.39990234375,
+        5177.3528721982675,
+        1263639,
+        1521710.2845651074,
+        10.531395285732376,
+        5315.006902325656,
+        5079.490021912151,
+        5210.146803416876,
+        "DOWN"
       ]
     ]
   },
@@ -28240,6 +28256,12 @@
     {
       "peakDate": "2026-08-14",
       "peakPrice": 5689.5,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 5213.39990234375,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -30754,7 +30776,7 @@
       "boundaryDate": "1999-09-22",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.388787870115747,
-      "observedAdjCloseRatio": 1.3887873689162047,
+      "observedAdjCloseRatio": 1.3887880280674774,
       "symbol": "BRITANNIA.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 945,

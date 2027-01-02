@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1467",
     "type": "stock",
@@ -14,11 +14,12 @@
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for INDOKEM.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1467: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22564,6 +22565,22 @@
         528.1192096172948,
         432.0226324457334,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        451.54998779296875,
+        458.6000061035156,
+        489.95001220703125,
+        425.0,
+        451.54998779296875,
+        556.2087600142804,
+        2340,
+        25319.527823214255,
+        38.87698709472426,
+        596.6330093770162,
+        524.0753190440676,
+        432.0226324457334,
+        "UP"
       ]
     ]
   },
@@ -26523,10 +26540,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 450.54998779296875,
-      "holdWeeks": 9,
-      "returnPct": -42.96835597557358,
+      "exitDate": "2027-01-01",
+      "exitPrice": 451.54998779296875,
+      "holdWeeks": 10,
+      "returnPct": -42.84177369709256,
       "momentumScore": 68.46916187471376,
       "fundamentalsScore": 54.21686746987952,
       "fundamentalsQuarter": "2026-09-30",

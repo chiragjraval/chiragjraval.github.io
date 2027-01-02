@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270733",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "VINCOFE",
     "companyName": "Vintage Coffee",
     "screenerCompanyLink": "https://www.screener.in/company/VINCOFE/consolidated/",
-    "marketCap": 2154.0,
-    "peRatio": 27.4,
-    "description": "Incorporated in 1980, Vintage Coffee and Beverages Ltd manufactures and exports instant coffee and chicory [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1270733: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -23741,6 +23743,58 @@
         153.03223991567657,
         155.58927053946397,
         166.3759227858194,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        149.14999389648438,
+        149.14999389648438,
+        146.10000610351562,
+        146.35000610351562,
+        37088,
+        159.1822640342854,
+        152.76038760931732,
+        155.22694644393658,
+        165.96260941991403,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        147.0,
+        147.89999389648438,
+        144.39999389648438,
+        144.8000030517578,
+        51512,
+        158.7398220680971,
+        152.4325290323435,
+        154.81804670306684,
+        163.703842374407,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        143.60000610351562,
+        145.6999969482422,
+        140.0,
+        140.64999389648438,
+        70472,
+        158.22845637712243,
+        151.94497887421238,
+        154.2624367890832,
+        160.3584611887241,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        133.0,
+        143.4499969482422,
+        133.0,
+        142.60000610351562,
+        21239,
+        157.6489089485389,
+        151.20203852620406,
+        153.80508656611977,
+        157.11761400173648,
         "DOWN"
       ]
     ]

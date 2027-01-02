@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3531",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "UNICHEMLAB",
     "companyName": "Unichem Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/UNICHEMLAB/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3502.0,
+    "peRatio": 29.5,
+    "description": "Unichem Laboratories Ltd is involved in pharmaceuticals in Generics, APIs and Contract Manufacturing (CMO) areas. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.5:1 on 1994-07-01 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for UNICHEMLAB.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3531: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for UNICHEMLAB.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -117984,6 +117983,58 @@
         501.68297521310774,
         502.51992329590206,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        518.5,
+        518.5,
+        499.0,
+        508.70001220703125,
+        2987,
+        513.5537926210219,
+        491.6933717272981,
+        501.9581531344381,
+        502.51992329590206,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        504.29998779296875,
+        515.5999755859375,
+        504.29998779296875,
+        509.6499938964844,
+        3789,
+        513.6340350902343,
+        492.1877488279126,
+        502.259793948636,
+        502.51992329590206,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        514.9500122070312,
+        514.9500122070312,
+        487.0,
+        489.54998779296875,
+        3424,
+        513.685642035991,
+        491.9843076974063,
+        501.76137017782554,
+        574.3122037964331,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        488.79998779296875,
+        495.0,
+        481.25,
+        491.95001220703125,
+        3857,
+        512.9528717600698,
+        491.56335445437077,
+        501.376611041716,
+        558.2534779236257,
+        "DOWN"
       ]
     ]
   },

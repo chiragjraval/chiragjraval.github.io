@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273279",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "GOKULAGRO",
     "companyName": "Gokul Agro",
     "screenerCompanyLink": "https://www.screener.in/company/GOKULAGRO/consolidated/",
-    "marketCap": 5374.0,
-    "peRatio": 11.5,
-    "description": "Incorporated in 2014, Gokul Agro Resources Ltd. is in the business of manufacturing and trading edible & non-edible oils, meals, and other agro products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GOKULAGRO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GOKULAGRO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273279: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9042,6 +9043,22 @@
         214.68245403435805,
         197.49800570488063,
         231.647420154759,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        175.33999633789062,
+        184.0,
+        184.83999633789062,
+        172.3000030517578,
+        175.33999633789062,
+        203.18059352248548,
+        429421,
+        2998630.985195153,
+        14.24581005586592,
+        213.51216157567305,
+        196.50984873809148,
+        225.15617362268154,
         "DOWN"
       ]
     ]

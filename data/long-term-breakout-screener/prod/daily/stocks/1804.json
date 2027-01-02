@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1804",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "KMCSHIL",
     "companyName": "KMC Speciality",
     "screenerCompanyLink": "https://www.screener.in/company/KMCSHIL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2719.0,
+    "peRatio": 44.5,
+    "description": "Incorporated in 1982, KMC Speciality Hospitals (India) is in the healthcare sector running, operating, maintaining multi-specialty hospital in Trichy. The company belongs to the Kauvery Hospitals group. The Company is primarily engaged in the business of rendering medical and healthcare services.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KMCSHIL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1804: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for KMCSHIL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -69701,6 +69700,58 @@
         174.3433226820575,
         173.73314182246335,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        175.35000610351562,
+        175.85000610351562,
+        172.0,
+        174.25,
+        25313,
+        178.42943718463619,
+        170.697763122366,
+        174.33966296903566,
+        173.73314182246335,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        174.25,
+        176.3000030517578,
+        174.0500030517578,
+        175.3000030517578,
+        15365,
+        178.34592996373902,
+        170.82922351175395,
+        174.37732336443653,
+        173.73314182246335,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        176.0500030517578,
+        176.85000610351562,
+        166.5,
+        168.39999389648438,
+        48071,
+        178.28726628294595,
+        170.6594500407048,
+        174.14291828726195,
+        191.6417017889636,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        166.6999969482422,
+        170.14999389648438,
+        163.9499969482422,
+        168.8000030517578,
+        53946,
+        177.96815756190824,
+        170.39633423315723,
+        173.93339219959512,
+        186.8800233703211,
+        "DOWN"
       ]
     ]
   },

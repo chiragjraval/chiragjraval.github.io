@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284496",
     "type": "stock",
@@ -8,15 +8,14 @@
     "companyCode": "KODYTECH",
     "companyName": "Kody Technolab",
     "screenerCompanyLink": "https://www.screener.in/company/KODYTECH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2835.0,
+    "peRatio": 162.0,
+    "description": "Incorporated in 2017, Kody Technolab Ltd is in the business of manufacturing & assembly of robots & their accessories, software developer, app developer & related service sector [1]",
     "dataQualityWarnings": [
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Failed to fetch Screener market cap for company 1284496: HTTP Error 429: Too Many Requests"
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10405,6 +10404,58 @@
         1724.510489221691,
         1800.3515966799773,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1849.800048828125,
+        1849.9000244140625,
+        1755.0999755859375,
+        1766.8499755859375,
+        7100,
+        1762.0263611104833,
+        1690.3038103971905,
+        1726.1708612359753,
+        2053.9871858238903,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1764.0,
+        1788.949951171875,
+        1706.0,
+        1739.699951171875,
+        6500,
+        1763.0821881717143,
+        1690.9193472443596,
+        1726.701413782481,
+        1998.698428179001,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1740.0,
+        1760.0,
+        1660.0,
+        1678.9000244140625,
+        8100,
+        1762.9613180473334,
+        1689.7068238230122,
+        1724.8268494935237,
+        1966.1011073337572,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1670.550048828125,
+        1846.75,
+        1670.0999755859375,
+        1834.4000244140625,
+        22300,
+        1766.247148712144,
+        1688.9379278137153,
+        1729.1238367453095,
+        1966.1011073337572,
+        "DOWN"
       ]
     ]
   },

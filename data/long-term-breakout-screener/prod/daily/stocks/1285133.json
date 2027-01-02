@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2027-01-02T07:09:55",
+  "entity": {
+    "id": "stock:1285133",
+    "type": "stock",
+    "screenerCompanyId": "1285133",
+    "companyCode": "DANISH",
+    "companyName": "Danish Power",
+    "screenerCompanyLink": "https://www.screener.in/company/DANISH/",
+    "marketCap": 1743.0,
+    "peRatio": 21.8,
+    "description": "Founded in July 1985, Danish Power Limited manufactures various types of transformers, including inverter duty transformers for use in renewable power projects such as solar power plants and wind farms. [1]",
+    "dataQualityWarnings": []
+  },
+  "asOfWeek": "2027-01-01",
+  "daily": {
+    "columns": [
+      "date",
+      "open",
+      "high",
+      "low",
+      "close",
+      "volume",
+      "ema50High",
+      "ema50Low",
+      "ema50",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2027-01-01",
+        885.0,
+        885.5499877929688,
+        872.0499877929688,
+        884.9500122070312,
+        3600,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "DANISH-SM.NS",
+  "selectedExchange": "NSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

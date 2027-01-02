@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:529",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "BOMDYEING",
     "companyName": "Bombay Dyeing",
     "screenerCompanyLink": "https://www.screener.in/company/BOMDYEING/consolidated/",
-    "marketCap": 1871.0,
-    "peRatio": 57.6,
+    "marketCap": 1847.0,
+    "peRatio": 56.9,
     "description": "Bombay Dyeing & Manufacturing Company is currently engaged in the business of Real Estate Development, Polyester Staple Fibre and Retail (Textiles). [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 57 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for BOMDYEING.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100326,6 +100327,58 @@
         98.18197500159174,
         99.4333647398407,
         101.30862922771202,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        91.94999694824219,
+        91.94999694824219,
+        90.0999984741211,
+        90.58999633789062,
+        283733,
+        101.09714588072055,
+        97.8650347456125,
+        99.08656597897992,
+        99.77626369568789,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        90.80000305175781,
+        93.4000015258789,
+        89.5,
+        92.25,
+        613576,
+        100.79529708249147,
+        97.5369941673532,
+        98.81846535235327,
+        99.77626369568789,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        91.43000030517578,
+        92.5,
+        86.22000122070312,
+        86.98999786376953,
+        621516,
+        100.46999131455063,
+        97.09319052238654,
+        98.35460388221273,
+        99.38552610357799,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        87.18000030517578,
+        89.19999694824219,
+        86.75,
+        88.83000183105469,
+        242126,
+        100.02803075116599,
+        96.68757520778315,
+        97.98109007628497,
+        97.73297050249754,
         "DOWN"
       ]
     ]

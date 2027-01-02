@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1328",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "HINDALCO",
     "companyName": "Hindalco Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/HINDALCO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 203599.0,
+    "peRatio": 8.74,
+    "description": "Incorporated in 1958, Hindalco Industries Ltd. is a flagship company of the Aditya Birla Group. The Co and its subsidiaries are primarily engaged in the production of Aluminium and Copper. It is also engaged in the manufacturing of aluminium sheet, extrusion and light gauge products for use in packaging markets like beverage and food, can and foil products, etc. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 31 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HINDALCO.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1328: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for HINDALCO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100705,6 +100705,58 @@
         926.1200518412517,
         883.6104458325993,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        918.0,
+        918.0,
+        906.0999755859375,
+        918.0,
+        3028934,
+        934.4889391267876,
+        915.2084222595837,
+        925.8016184357124,
+        883.6104458325993,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        914.0,
+        917.2999877929688,
+        900.0,
+        901.7000122070312,
+        4937867,
+        933.8148626038928,
+        914.6120135435216,
+        924.8564574071366,
+        883.6104458325993,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        904.0,
+        906.2000122070312,
+        873.3499755859375,
+        875.0499877929688,
+        10277233,
+        932.731927294212,
+        912.9938944079302,
+        922.9032625203065,
+        945.7776449226764,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        891.0,
+        920.9000244140625,
+        890.0,
+        908.9500122070312,
+        7387417,
+        932.2679311028336,
+        912.0921730585995,
+        922.3560762335113,
+        945.7776449226764,
+        "DOWN"
       ]
     ]
   },

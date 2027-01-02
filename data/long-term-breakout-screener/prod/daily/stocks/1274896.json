@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274896",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "ALIVUS",
     "companyName": "Alivus Life",
     "screenerCompanyLink": "https://www.screener.in/company/ALIVUS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 19073.0,
+    "peRatio": 27.7,
+    "description": "Glenmark Life Sciences, a subsidiary of Nirma Limited, a diversified conglomerate with interest in consumer products, cement, chemicals and pharmaceuticals. It is a leading developer and manufacturer of select, high-value, non-commoditized, active pharmaceutical ingredients (APIs) in chronic therapeutic areas. The company further operates in Contract Development and manufacturing operations to offer services to specialty Pharmaceutical companies.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1274896: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -17321,6 +17321,58 @@
         1390.6031608105307,
         1413.8010704805,
         1366.2680223934162,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1512.4000244140625,
+        1521.4000244140625,
+        1485.0,
+        1510.300048828125,
+        83669,
+        1442.4356728857344,
+        1394.3049976414902,
+        1417.585344141191,
+        1366.2680223934162,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1513.5999755859375,
+        1568.0,
+        1510.300048828125,
+        1555.0,
+        246013,
+        1447.3597641451174,
+        1398.8538231782209,
+        1422.9741541748697,
+        1397.735650384761,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1552.0999755859375,
+        1593.9000244140625,
+        1522.300048828125,
+        1530.5999755859375,
+        222642,
+        1453.1064410184094,
+        1403.6948516350799,
+        1427.1947746223625,
+        1409.3471073189412,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1531.0,
+        1577.0,
+        1504.800048828125,
+        1565.0,
+        121660,
+        1457.965011958864,
+        1407.659761328925,
+        1432.59890110776,
+        1409.3471073189412,
         "UP"
       ]
     ]

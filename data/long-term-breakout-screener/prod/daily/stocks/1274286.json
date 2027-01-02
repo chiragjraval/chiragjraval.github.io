@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274286",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "ASTERDM",
     "companyName": "Aster DM Quality",
     "screenerCompanyLink": "https://www.screener.in/company/ASTERDM/consolidated/",
-    "marketCap": 77069.0,
-    "peRatio": 147.0,
+    "marketCap": 73512.0,
+    "peRatio": 140.0,
     "description": "Aster DM Healthcare Limited is one of the largest integrated private healthcare service providers operating in GCC (Gulf Cooperation Council) countries and an emerging player in India. With an inherent emphasis on clinical excellence, it is one of the few entities in the world with a strong presence across primary, secondary, tertiary and quaternary healthcare. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28369,6 +28370,58 @@
         764.41327623945,
         779.3148820995513,
         791.1190426833393,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        875.0499877929688,
+        879.7999877929688,
+        856.0,
+        869.0999755859375,
+        596722,
+        795.071047371397,
+        768.0049124653541,
+        782.8358661578409,
+        791.1190426833393,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        873.0,
+        893.9000244140625,
+        865.0999755859375,
+        867.0,
+        888912,
+        798.9466935299329,
+        771.8125619994946,
+        786.1364204261608,
+        791.4171567432124,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        869.0,
+        888.0,
+        853.3499755859375,
+        868.2000122070312,
+        2005467,
+        802.4389800581708,
+        775.0101076303355,
+        789.354600495999,
+        791.4171567432124,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        870.8499755859375,
+        870.8499755859375,
+        845.0,
+        857.7000122070312,
+        985690,
+        805.1217641965147,
+        777.754809291891,
+        792.034812719961,
+        791.4171567432124,
         "UP"
       ]
     ]

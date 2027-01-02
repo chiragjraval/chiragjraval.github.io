@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3108",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SRF",
     "companyName": "SRF",
     "screenerCompanyLink": "https://www.screener.in/company/SRF/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 73899.0,
+    "peRatio": 31.3,
+    "description": "Incorporated in 1970, SRF Ltd manufactures and sells technical textiles, chemicals, packaging films, aluminum foils, and other polymers [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SRF.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3108: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SRF.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87353,6 +87352,58 @@
         2523.011564560937,
         2551.28481130462,
         2679.3612385951483,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        2432.60009765625,
+        2475.5,
+        2396.89990234375,
+        2450.300048828125,
+        17271,
+        2581.7835230076084,
+        2518.066009179871,
+        2547.3246245408354,
+        2660.9175952043834,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        2459.14990234375,
+        2462.300048828125,
+        2419.050048828125,
+        2443.800048828125,
+        34920,
+        2577.097896569197,
+        2514.1830303425477,
+        2543.2648372579843,
+        2655.895928457383,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        2449.949951171875,
+        2496.0,
+        2449.949951171875,
+        2476.64990234375,
+        6406,
+        2573.917586899817,
+        2511.6640860613447,
+        2540.652486869191,
+        2655.895928457383,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2464.60009765625,
+        2483.0,
+        2438.0,
+        2476.449951171875,
+        2972,
+        2570.3521913351183,
+        2508.7752983726646,
+        2538.134740371257,
+        2655.895928457383,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3159",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "TGVSL",
     "companyName": "TGV Sraac",
     "screenerCompanyLink": "https://www.screener.in/company/TGVSL/",
-    "marketCap": 1173.0,
-    "peRatio": 7.46,
-    "description": "Incorporated in 1981, TGV Sraac Ltd is a producer of Chlor-Alkali products, Chloromethane and also manufactures Castor Derivatives and Fatty Acids [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TGVSL.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for TGVSL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3159: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85037,6 +85039,58 @@
         114.01092910414462,
         115.9066684583861,
         120.4405276805224,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        109.25,
+        112.0,
+        108.0999984741211,
+        109.80000305175781,
+        6658,
+        118.10038158432052,
+        113.77912790296723,
+        115.66719138361636,
+        120.4405276805224,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        109.80000305175781,
+        110.19999694824219,
+        108.44999694824219,
+        108.9000015258789,
+        4147,
+        117.79056257898411,
+        113.57014237533096,
+        115.40181138919529,
+        120.4405276805224,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        110.4000015258789,
+        111.0999984741211,
+        107.6500015258789,
+        108.80000305175781,
+        15804,
+        117.52818751604832,
+        113.33797998907794,
+        115.1429169445899,
+        120.4405276805224,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        104.0,
+        109.5,
+        104.0,
+        108.0999984741211,
+        10074,
+        117.21335663306604,
+        112.9717846953886,
+        114.86672406339504,
+        118.47047846540615,
         "DOWN"
       ]
     ]

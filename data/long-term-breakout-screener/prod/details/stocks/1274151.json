@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274151",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "540718",
     "companyName": "Aayush Art",
     "screenerCompanyLink": "https://www.screener.in/company/540718/",
-    "marketCap": 2073.0,
-    "peRatio": 185.0,
-    "description": "Incorporated in 2009, Aayush Art and Bullion Ltd manufactures and trades all types of gold, diamond and silver ornaments and jewellery [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274151: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7761,6 +7762,22 @@
         1191.9793895395123,
         1269.6734666949972,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1352.6500244140625,
+        1352.0,
+        1359.0,
+        1343.5,
+        1352.6500244140625,
+        1215.5630365078546,
+        303500,
+        356373.3579020497,
+        58.205689277899346,
+        1229.4311013557622,
+        1197.9213742634531,
+        1269.6734666949972,
+        "UP"
       ]
     ]
   },
@@ -8220,6 +8237,12 @@
       "peakPrice": 1350.0,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1369.9000244140625,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -8429,10 +8452,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1354.949951171875,
-      "holdWeeks": 151,
-      "returnPct": 1803.019675909307,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1352.6500244140625,
+      "holdWeeks": 152,
+      "returnPct": 1799.7894415604428,
       "momentumScore": 47.69736842105263,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2023-09-30",
@@ -8468,10 +8491,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1354.949951171875,
-      "holdWeeks": 155,
-      "returnPct": 2177.226808692227,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1352.6500244140625,
+      "holdWeeks": 156,
+      "returnPct": 2173.3613855698527,
       "momentumScore": 22.833333333333332,
       "fundamentalsScore": null,
       "fundamentalsQuarter": "2023-09-30",
@@ -8507,10 +8530,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1354.949951171875,
-      "holdWeeks": 20,
-      "returnPct": 13.670297917103614,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1352.6500244140625,
+      "holdWeeks": 21,
+      "returnPct": 13.477351041448205,
       "momentumScore": 42.87356321839081,
       "fundamentalsScore": 67.94871794871796,
       "fundamentalsQuarter": "2026-03-31",
@@ -8546,10 +8569,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1354.949951171875,
-      "holdWeeks": 18,
-      "returnPct": 8.482782319605686,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1352.6500244140625,
+      "holdWeeks": 19,
+      "returnPct": 8.298640865817664,
       "momentumScore": 50.11441647597254,
       "fundamentalsScore": 67.94871794871796,
       "fundamentalsQuarter": "2026-03-31",

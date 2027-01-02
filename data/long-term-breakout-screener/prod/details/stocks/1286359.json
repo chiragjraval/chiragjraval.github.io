@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 4,
+  "generatedAt": "2027-01-02T07:09:55",
+  "entity": {
+    "id": "stock:1286359",
+    "type": "stock",
+    "screenerCompanyId": "1286359",
+    "companyCode": "SUPREET",
+    "companyName": "Supreet Chemical",
+    "screenerCompanyLink": "https://www.screener.in/company/SUPREET/",
+    "marketCap": 1506.0,
+    "peRatio": 25.6,
+    "description": "Incorporated on July 7, 1992, Supreet Chemicals Limited manufactures the specialty chemical intermediates. [1]",
+    "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
+      "NSE history quality issue: too_short."
+    ]
+  },
+  "asOfWeek": "2027-01-01",
+  "weekly": {
+    "columns": [
+      "date",
+      "price",
+      "open",
+      "high",
+      "low",
+      "close",
+      "ema50",
+      "volume",
+      "volumeEma50",
+      "momentumScore",
+      "ema50High",
+      "ema50Low",
+      "supertrend",
+      "supertrendDirection"
+    ],
+    "rows": [
+      [
+        "2027-01-01",
+        149.9499969482422,
+        144.89999389648438,
+        151.60000610351562,
+        135.6999969482422,
+        149.9499969482422,
+        null,
+        642497,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "quarterly": {
+    "columns": [
+      "date",
+      "sales",
+      "gpm",
+      "opm",
+      "npm",
+      "grossProfit",
+      "operatingProfit",
+      "netProfit",
+      "salesTtm",
+      "grossProfitTtm",
+      "operatingProfitTtm",
+      "netProfitTtm",
+      "salesDurability",
+      "grossProfitDurability",
+      "operatingProfitDurability",
+      "netProfitDurability",
+      "fundamentalsScore",
+      "priorQuarterCount"
+    ],
+    "rows": [
+      [
+        "2026-06-30",
+        106.26,
+        40.1,
+        24.44,
+        14.25,
+        42.61026000000001,
+        25.969944,
+        15.142050000000001,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "peaks": [],
+  "breakouts": [],
+  "priceSource": "yfinance",
+  "adjustmentMode": "yfinance_auto_adjust_false",
+  "generatedBy": "ltb-yfinance",
+  "selectedSymbol": "SUPREET.BO",
+  "selectedExchange": "BSE",
+  "appliedOverrides": [],
+  "appliedSplitAdjustments": [],
+  "indicatorMetadata": {
+    "emaPeriod": 50,
+    "supertrendAtrPeriod": 10,
+    "supertrendMultiplier": 3.0,
+    "supertrendDirectionValues": [
+      "UP",
+      "DOWN"
+    ]
+  }
+}

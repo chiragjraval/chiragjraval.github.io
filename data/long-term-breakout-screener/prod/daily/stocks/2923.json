@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2923",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "SCHNEIDER",
     "companyName": "Schneider Elect.",
     "screenerCompanyLink": "https://www.screener.in/company/SCHNEIDER/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 24778.0,
+    "peRatio": 145.0,
+    "description": "Schneider Electric Infrastructure Limited, incorporated in 2011, is engaged in the business of manufacturing, designing, building and servicing technologically advanced products and systems for the electricity network. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 2923: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -47376,6 +47376,58 @@
         1082.4913651705565,
         1101.9162616601554,
         1156.2114532507915,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1044.0999755859375,
+        1048.5999755859375,
+        1025.0999755859375,
+        1034.800048828125,
+        41372,
+        1121.5271406691127,
+        1080.240722441748,
+        1099.2842533138014,
+        1150.702350075775,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1032.5,
+        1054.699951171875,
+        1032.5,
+        1050.800048828125,
+        164553,
+        1118.906466571182,
+        1078.368537247954,
+        1097.382911961422,
+        1150.702350075775,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1048.0,
+        1059.0,
+        994.0,
+        1000.7000122070312,
+        658309,
+        1116.557193372312,
+        1075.059967159799,
+        1093.5914256965439,
+        1144.2144101531746,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1013.7999877929688,
+        1057.0,
+        1010.0999755859375,
+        1045.300048828125,
+        181684,
+        1114.221617161633,
+        1072.5125165098436,
+        1091.6976462115078,
+        1144.2144101531746,
         "DOWN"
       ]
     ]

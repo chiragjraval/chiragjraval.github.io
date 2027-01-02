@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1667",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "JYOTHYLAB",
     "companyName": "Jyothy Labs",
     "screenerCompanyLink": "https://www.screener.in/company/JYOTHYLAB/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6779.0,
+    "peRatio": 32.8,
+    "description": "Jyothy Labs Limited was founded in 1983 by Mr. M. P. Ramachandran in Thrissur, Kerala.  JLL is renowned brand in the domestic FMCG industry.It has a diversified product portfolio spanning four major categories of fabric care, dishwashing, household insecticides (HI) and personal care and an established market position in the post-wash (under Ujala brand) and the dishwashing segments (under Pril and Exo brands). [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JYOTHYLAB.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1667: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for JYOTHYLAB.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -60965,6 +60964,58 @@
         197.99359707173502,
         189.1086207877703,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        202.1999969482422,
+        202.99000549316406,
+        198.97999572753906,
+        199.47000122070312,
+        129383,
+        200.9421751150367,
+        195.13909013734846,
+        198.05149527365535,
+        189.1086207877703,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        199.0500030517578,
+        217.13999938964844,
+        196.1699981689453,
+        198.5,
+        3370740,
+        201.57738391011952,
+        195.17951790329346,
+        198.06908369429632,
+        189.1086207877703,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        198.4600067138672,
+        199.1300048828125,
+        189.7899932861328,
+        191.58999633789062,
+        463445,
+        201.48140826198983,
+        194.96816399673813,
+        197.8150018371824,
+        189.1086207877703,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        194.6300048828125,
+        194.6300048828125,
+        187.5,
+        188.3000030517578,
+        291722,
+        201.2127257765319,
+        194.67529482039546,
+        197.44186462991087,
+        213.60445613833014,
+        "DOWN"
       ]
     ]
   },

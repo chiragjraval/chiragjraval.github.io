@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1790",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "KIRLFER",
     "companyName": "Kirl. Ferrous",
     "screenerCompanyLink": "https://www.screener.in/company/KIRLFER/",
-    "marketCap": 5597.0,
-    "peRatio": 14.1,
-    "description": "KFIL, incorporated in 1991, is a part of the Pune-based Kirloskar Group. KFIL manufactures pig  iron and ferrous castings such as cylinder blocks, cylinder heads, and transmission parts and different types of housings required by automobile, tractor and diesel engine industries. It is one of the leading players in foundry-grade pig iron manufacturing and ferrous castings in the domestic market. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 2 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1790: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 2 date(s) (2002-09-06, 2002-09-13): calculated value must be positive (received -0.18900010585784877); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 2 date(s) (2002-09-06, 2002-09-13): calculated value must be positive (received -0.18900010585784877); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20485,22 @@
         458.2744428270369,
         426.1497874248448,
         444.6256872876203,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        329.8999938964844,
+        350.0,
+        375.6499938964844,
+        325.04998779296875,
+        329.8999938964844,
+        435.9934184994776,
+        1090041,
+        188423.2982725258,
+        8.076320456780177,
+        455.03426835917213,
+        422.18508940006535,
+        443.67310848805744,
         "DOWN"
       ]
     ]

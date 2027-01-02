@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284784",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "GODIGIT",
     "companyName": "Go Digit General",
     "screenerCompanyLink": "https://www.screener.in/company/GODIGIT/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 23063.0,
+    "peRatio": 28.4,
+    "description": "Incorporated in 2016, Go Digit General Insurance Ltd provides motor, health, and other insurances [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284784: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8376,6 +8376,58 @@
         254.90156341741934,
         247.17506746442245,
         251.31510619684414,
+        261.29592264790256,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        250.0,
+        261.5,
+        248.89999389648438,
+        259.1000061035156,
+        970016,
+        255.16032563634408,
+        247.24271163822883,
+        251.62039638926265,
+        261.29592264790256,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        259.1000061035156,
+        260.70001220703125,
+        252.0,
+        252.5500030517578,
+        156252,
+        255.37756824695927,
+        247.4292719661414,
+        251.65685155249776,
+        261.29592264790256,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        253.5,
+        256.8500061035156,
+        246.85000610351562,
+        248.5,
+        114638,
+        255.4353109080007,
+        247.40655565780315,
+        251.53305345239983,
+        261.29592264790256,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        251.0,
+        252.5500030517578,
+        247.10000610351562,
+        249.35000610351562,
+        112154,
+        255.3221615803049,
+        247.39453410665465,
+        251.44744375244358,
         261.29592264790256,
         "DOWN"
       ]

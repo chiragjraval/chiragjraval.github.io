@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:393",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "BANCOINDIA",
     "companyName": "Banco Products",
     "screenerCompanyLink": "https://www.screener.in/company/BANCOINDIA/consolidated/",
-    "marketCap": 9749.0,
-    "peRatio": 19.2,
+    "marketCap": 9674.0,
+    "peRatio": 19.0,
     "description": "Banco Products (India) Ltd manufactures and supplies engine cooling modules and systems for automotive and industrial applications in both the domestic and international markets. It was Incorporated in 1961, promoted by Mr. Mehul K. Patel who has more than 40 years of experience in the automotive industry [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16754,6 +16754,22 @@
         613.8877933869089,
         588.5341255440887,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        673.7000122070312,
+        685.0,
+        707.7999877929688,
+        658.1500244140625,
+        673.7000122070312,
+        639.7296773154414,
+        608640,
+        2142560.3591407333,
+        40.382728164867515,
+        668.1590391234228,
+        615.6235671526797,
+        588.5341255440887,
+        "UP"
       ]
     ]
   },
@@ -20449,10 +20465,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 688.0,
-      "holdWeeks": 1,
-      "returnPct": -13.350125944584379,
+      "exitDate": "2027-01-01",
+      "exitPrice": 673.7000122070312,
+      "holdWeeks": 2,
+      "returnPct": -15.151131963849974,
       "momentumScore": 61.95866141732283,
       "fundamentalsScore": 74.6987951807229,
       "fundamentalsQuarter": "2026-09-30",
@@ -20490,7 +20506,7 @@
       "boundaryDate": "2007-08-30",
       "splitRatio": 0.5000000015965732,
       "observedCloseRatio": 0.48437497120911466,
-      "observedAdjCloseRatio": 0.48437503099975754,
+      "observedAdjCloseRatio": 0.48437493335052784,
       "symbol": "BANCOINDIA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 169,
@@ -20515,7 +20531,7 @@
       "boundaryDate": "2007-11-23",
       "splitRatio": 0.19999618911547185,
       "observedCloseRatio": 0.18164117027057397,
-      "observedAdjCloseRatio": 0.18164111591604234,
+      "observedAdjCloseRatio": 0.18164122036103875,
       "symbol": "BANCOINDIA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 228,

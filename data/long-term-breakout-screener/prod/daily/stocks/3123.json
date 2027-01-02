@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3123",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SOMANYCERA",
     "companyName": "Somany Ceramics",
     "screenerCompanyLink": "https://www.screener.in/company/SOMANYCERA/consolidated/",
-    "marketCap": 1991.0,
-    "peRatio": 14.4,
-    "description": "Somany Ceramics Ltd is engaged in manufacturing and trading of complete decor solutions, its products include ceramic wall and floor tiles, polished vitrified tiles, glazed vitrified tiles, sanitary-ware, bath fittings and allied products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SOMANYCERA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SOMANYCERA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3123: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87482,6 +87483,58 @@
         523.4254617567697,
         531.2560087179769,
         544.4504377785605,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        491.1000061035156,
+        492.20001220703125,
+        485.0,
+        487.70001220703125,
+        952,
+        540.8466525668493,
+        521.918580903563,
+        529.54793042343,
+        538.8075092620305,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        486.0,
+        486.79998779296875,
+        458.1499938964844,
+        459.25,
+        22077,
+        538.7271755168932,
+        519.4178520013246,
+        526.7911488381975,
+        526.526749180554,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        468.45001220703125,
+        473.04998779296875,
+        451.0,
+        452.54998779296875,
+        3182,
+        536.1515995277197,
+        516.7347989816649,
+        523.8797307579924,
+        517.2865727366197,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        452.75,
+        455.75,
+        446.70001220703125,
+        454.20001220703125,
+        3025,
+        532.9985956246719,
+        513.9883367552087,
+        521.1471927756019,
+        503.6754233975281,
         "DOWN"
       ]
     ]

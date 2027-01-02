@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1947",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RAMCOCEM",
     "companyName": "The Ramco Cement",
     "screenerCompanyLink": "https://www.screener.in/company/RAMCOCEM/consolidated/",
-    "marketCap": 16562.0,
-    "peRatio": 110.0,
+    "marketCap": 16406.0,
+    "peRatio": 109.0,
     "description": "Ramco Cements Ltd is engaged in manufacture of cement, Ready Mix Concrete (RMC) and Dry mortar products. It primarily caters to the domestic market of India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for RAMCOCEM.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20482,22 @@
         914.7510433835996,
         856.4735691593397,
         881.1818638731969,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        681.8499755859375,
+        709.25,
+        711.0,
+        672.0999755859375,
+        681.8499755859375,
+        875.8853257876982,
+        1061687,
+        1147366.4391948583,
+        4.569180203333344,
+        906.7608063881644,
+        849.2432321564612,
+        863.6173661872655,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2981",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "SHILPAMED",
     "companyName": "Shilpa Medicare",
     "screenerCompanyLink": "https://www.screener.in/company/SHILPAMED/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 18313.0,
+    "peRatio": 57.3,
+    "description": "Shilpa Medicare Incorporated in 1987 manufactures niche APIs, intermediates, and formulations and also undertakes contract research and manufacturing service for some of its customers. The company’s formulation products consist of 16 injectable dosage forms, 19 oral solid dosage forms under SML and 13 formulations under SML’s wholly owned subsidiary Shilpa Therapeutics. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SHILPAMED.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2981: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SHILPAMED.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79033,6 +79032,58 @@
         946.3484616815147,
         904.5713590729068,
         923.6342585862449,
+        878.1681089006687,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        956.25,
+        998.5499877929688,
+        935.6500244140625,
+        989.2999877929688,
+        52608,
+        948.3955803525521,
+        905.7901302627561,
+        926.2093852218027,
+        878.1681089006687,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        985.1500244140625,
+        1013.0,
+        978.2000122070312,
+        984.5999755859375,
+        36950,
+        950.9290870053933,
+        908.6297334762571,
+        928.499212294906,
+        878.1681089006687,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        987.9500122070312,
+        1002.6500244140625,
+        924.9500122070312,
+        933.1500244140625,
+        55671,
+        952.9573590606352,
+        909.2697444068757,
+        928.6815970838925,
+        878.1681089006687,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        936.0,
+        946.2999877929688,
+        902.3499755859375,
+        940.5,
+        21341,
+        952.6962856775896,
+        908.9983809237017,
+        929.1450638649163,
         878.1681089006687,
         "UP"
       ]

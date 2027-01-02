@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284471",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "RISHABH",
     "companyName": "Rishabh Instrum.",
     "screenerCompanyLink": "https://www.screener.in/company/RISHABH/consolidated/",
-    "marketCap": 2026.0,
-    "peRatio": 26.4,
-    "description": "Rishabh Instruments limited, with an experience of nearly three decades is an organization that has built its core competence in manufacturing, design and development of Test and Measuring Instruments and Industrial Control Products on strong fundamentals; in terms of people, infrastructure and financials. The company provides a hands-on, value driven, professional environment considering people its most important asset. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284471: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2786,6 +2787,22 @@
         597.0062082396356,
         539.3417367388245,
         709.1217442727807,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        497.8500061035156,
+        521.0,
+        536.4500122070312,
+        490.6499938964844,
+        497.8500061035156,
+        562.7602664399884,
+        283977,
+        899519.6441629523,
+        26.71232876712329,
+        594.6314554540434,
+        537.4322566273602,
+        681.2320674040964,
         "DOWN"
       ]
     ]

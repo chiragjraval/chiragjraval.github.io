@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2923",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "SCHNEIDER",
     "companyName": "Schneider Elect.",
     "screenerCompanyLink": "https://www.screener.in/company/SCHNEIDER/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 24778.0,
+    "peRatio": 145.0,
+    "description": "Schneider Electric Infrastructure Limited, incorporated in 2011, is engaged in the business of manufacturing, designing, building and servicing technologically advanced products and systems for the electricity network. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 2923: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12369,6 +12369,22 @@
         1141.9631655770095,
         1042.9348403929225,
         1321.6566128257825,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1045.300048828125,
+        1044.0999755859375,
+        1059.0,
+        994.0,
+        1045.300048828125,
+        1091.2026870543098,
+        1045918,
+        1411363.1353287445,
+        2.1476510067114094,
+        1138.7097081034012,
+        1041.0158270441805,
+        1310.0451548236097,
         "DOWN"
       ]
     ]

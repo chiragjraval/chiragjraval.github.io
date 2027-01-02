@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274694",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "IIFLCAPS",
     "companyName": "IIFL Capital",
     "screenerCompanyLink": "https://www.screener.in/company/IIFLCAPS/consolidated/",
-    "marketCap": 11953.0,
-    "peRatio": 19.5,
-    "description": "Incorporated in 1996 as a broking arm of the IIFL Group, IIFL Securities Limited provides retail and institutional equities, financial products distribution, commodity broking, currency broking, investment banking, financial planning and wealth management services to retail and institutional customers across India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 incomplete daily row(s)."
+      "BSE: Dropped 2 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274694: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -6112,6 +6113,22 @@
         30.45325779036827,
         340.39749382482046,
         319.85906529721603,
+        373.24929590349603,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        321.3999938964844,
+        323.5,
+        325.5,
+        309.0,
+        321.3999938964844,
+        329.70081689995027,
+        900510,
+        4269833.610834463,
+        32.06214689265537,
+        339.81327838070985,
+        319.433219599286,
         373.24929590349603,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3418",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "VEEDOL",
     "companyName": "Veedol Corporat",
     "screenerCompanyLink": "https://www.screener.in/company/VEEDOL/consolidated/",
-    "marketCap": 2278.0,
-    "peRatio": 9.99,
-    "description": "Veedol Corporation Ltd, formerly Tide Water Oil Co. (India) Ltd, manufactures and markets automotive, OEM and industrial lubricants, greases, transmission fluids, coolants, EV fluids and vehicle-care products under the Veedol and ENEOS brands. It operates five Indian plants, has subsidiaries in the UK and UAE and sells across 70+ countries. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VEEDOL.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for VEEDOL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3418: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79656,6 +79658,58 @@
         1334.3289686822193,
         1343.3461711587995,
         1356.712450365517,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1309.050048828125,
+        1313.949951171875,
+        1302.5,
+        1307.1500244140625,
+        281,
+        1353.8209143690035,
+        1333.080773831936,
+        1341.9267144237117,
+        1356.712450365517,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1307.300048828125,
+        1318.0,
+        1300.0,
+        1303.050048828125,
+        733,
+        1352.4161726290426,
+        1331.7834885836248,
+        1340.4021393023163,
+        1356.712450365517,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1304.550048828125,
+        1304.550048828125,
+        1295.0,
+        1296.5999755859375,
+        95,
+        1350.539069734889,
+        1330.3409988352473,
+        1338.68440739187,
+        1350.2331023529553,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1300.0,
+        1306.300048828125,
+        1296.0999755859375,
+        1300.0,
+        34,
+        1348.8042061699177,
+        1328.9982136097842,
+        1337.1673718078753,
+        1349.672304324691,
         "DOWN"
       ]
     ]

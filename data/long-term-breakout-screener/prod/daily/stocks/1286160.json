@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286160",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "STEAMHOUSE",
     "companyName": "Steamhouse India",
     "screenerCompanyLink": "https://www.screener.in/company/STEAMHOUSE/",
-    "marketCap": 4070.0,
-    "peRatio": 93.5,
-    "description": "Incorporated in June 2015, SteamHouse India is an industrial gas company specialising in the generation and centralised distribution of steam and nitrogen through its pipeline network. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286160: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -901,6 +902,58 @@
         141.08449247815173,
         144.83044778750318,
         169.08487996396417,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        146.5,
+        150.9600067138672,
+        142.35000610351562,
+        143.6300048828125,
+        1317754,
+        149.27575447013146,
+        141.1341204634601,
+        144.78337159516238,
+        169.08487996396417,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        144.39999389648438,
+        152.3000030517578,
+        143.27000427246094,
+        149.52999877929688,
+        761286,
+        149.39435245372465,
+        141.2178806128327,
+        144.96951383767748,
+        169.08487996396417,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        150.60000610351562,
+        150.60000610351562,
+        142.82000732421875,
+        145.5500030517578,
+        724686,
+        149.4416329890106,
+        141.28070911131843,
+        144.9922781205826,
+        169.08487996396417,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        145.89999389648438,
+        145.89999389648438,
+        139.6199951171875,
+        143.77999877929688,
+        671947,
+        149.30274518146058,
+        141.21558307233292,
+        144.9447377542577,
+        166.60897670262605,
         "DOWN"
       ]
     ]

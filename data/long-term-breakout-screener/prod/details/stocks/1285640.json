@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285640",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "SHRINGARMS",
     "companyName": "Shringar House",
     "screenerCompanyLink": "https://www.screener.in/company/SHRINGARMS/",
-    "marketCap": 1976.0,
-    "peRatio": 14.4,
+    "marketCap": 1844.0,
+    "peRatio": 13.4,
     "description": "Incorporated in January 2009, Shringar House of Mangalsutra Limited manufactures and designs Mangalsutra in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1106,6 +1106,22 @@
         222.5131144576888,
         341.8546958001882,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        190.9499969482422,
+        209.25,
+        211.25,
+        178.39999389648438,
+        190.9499969482422,
+        233.7034646944933,
+        5410232,
+        8334366.221950445,
+        0.0,
+        249.39915437835793,
+        220.78318816117098,
+        304.7675835748384,
+        "DOWN"
       ]
     ]
   },
@@ -1415,11 +1431,11 @@
       "weeksToBreak": 34,
       "isLongTerm": false,
       "isAth": true,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 212.0500030517578,
-      "holdWeeks": 9,
-      "returnPct": -32.46815189434464,
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
+      "exitPrice": 209.25,
+      "holdWeeks": 10,
+      "returnPct": -33.35987261146497,
       "momentumScore": 100.0,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-09-30",

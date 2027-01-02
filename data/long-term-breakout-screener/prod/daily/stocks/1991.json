@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1991",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MANGLMCEM",
     "companyName": "Mangalam Cement",
     "screenerCompanyLink": "https://www.screener.in/company/MANGLMCEM/",
-    "marketCap": 2545.0,
-    "peRatio": 21.7,
+    "marketCap": 2428.0,
+    "peRatio": 20.7,
     "description": "Mangalam Cement Limited, part of the B.K. Birla Group is a North and Central India-focused cement manufacturer selling under the Birla Uttam and Mangalam ProMaxX brands. It operates an integrated cement complex at Morak, Rajasthan, a grinding unit at Aligarh, Uttar Pradesh, and a small MDF-board division at Nabarangpur, Odisha.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78993,6 +78994,58 @@
         931.4826018042905,
         874.5208443055513,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1020.5,
+        1029.0,
+        931.0,
+        957.2000122070312,
+        871958,
+        951.268684801117,
+        916.8578688999361,
+        932.4911277024373,
+        874.5208443055513,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        938.5499877929688,
+        938.5499877929688,
+        914.4500122070312,
+        923.5499877929688,
+        269591,
+        950.769912369425,
+        916.7634431472732,
+        932.1404947648111,
+        874.5208443055513,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        929.0999755859375,
+        930.0,
+        865.0,
+        870.0499877929688,
+        199100,
+        949.9554060019966,
+        914.7335042003212,
+        929.7055729227782,
+        1024.5889512093763,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        867.0,
+        894.0,
+        849.25,
+        885.1500244140625,
+        72961,
+        947.7610763548595,
+        912.1655236434459,
+        927.9582965106716,
+        999.4300560884386,
+        "DOWN"
       ]
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285151",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "BLACKBUCK",
     "companyName": "Blackbuck",
     "screenerCompanyLink": "https://www.screener.in/company/BLACKBUCK/consolidated/",
-    "marketCap": 9776.0,
-    "peRatio": 53.2,
-    "description": "Incorporated in 2015, Zinka Logistics Solutions Ltd provides a digital trucking platform for payments, telematics, loads marketplace, and vehicle financing services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285151: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6752,6 +6753,58 @@
         537.4293773975535,
         546.6619599369798,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        523.8499755859375,
+        536.5999755859375,
+        520.9000244140625,
+        530.0999755859375,
+        196920,
+        546.498396124492,
+        528.6546191027693,
+        537.1419498755293,
+        546.6619599369798,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        529.4500122070312,
+        542.75,
+        522.5,
+        540.9000244140625,
+        287448,
+        546.3514001980413,
+        528.4132614908959,
+        537.2893253476287,
+        546.6619599369798,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        540.0,
+        552.7000122070312,
+        533.2999877929688,
+        545.4500122070312,
+        780555,
+        546.6003653748645,
+        528.6048978164674,
+        537.6093522832915,
+        546.6619599369798,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        545.4500122070312,
+        568.0,
+        535.5999755859375,
+        563.2999877929688,
+        827311,
+        547.4395667327129,
+        528.8792145917408,
+        538.6168281856318,
+        495.31227599840344,
+        "UP"
       ]
     ]
   },

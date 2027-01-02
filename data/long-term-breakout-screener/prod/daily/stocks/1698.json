@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1698",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KSL",
     "companyName": "Kalyani Steels",
     "screenerCompanyLink": "https://www.screener.in/company/KSL/",
-    "marketCap": 3277.0,
-    "peRatio": 11.5,
-    "description": "Kalyani Steels Ltd, a Kalyani Group specialty-steel company, manufactures forging and engineering-quality carbon /alloy-steel long products through the blast-furnace route. Its integrated Ginigera, Karnataka plant supplies critical grades for automotive, bearings, energy, oil & gas, engineering, seamless tube, defence and railway applications, with group forging companies as key customers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for KSL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KSL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1698: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -58297,6 +58298,58 @@
         825.9694705460317,
         836.9161473734075,
         847.3933669386965,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        767.7999877929688,
+        781.0,
+        749.0,
+        751.4500122070312,
+        23105,
+        851.9701943537228,
+        822.9510599363834,
+        833.5645342296281,
+        841.687267330095,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        755.1500244140625,
+        761.0,
+        738.5,
+        746.5,
+        29708,
+        848.4027357516161,
+        819.6392536643684,
+        830.1502387696427,
+        825.5185405970855,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        747.4000244140625,
+        757.0,
+        716.25,
+        720.6500244140625,
+        22737,
+        844.8183147417487,
+        815.5847731285108,
+        825.8561127164827,
+        817.041686537377,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        720.0,
+        738.4000244140625,
+        720.0,
+        733.3499755859375,
+        21978,
+        840.6450484543885,
+        811.836350652883,
+        822.2284210643045,
+        807.0950374148892,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:444",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "BHAGERIA",
     "companyName": "Bhageria Indust.",
     "screenerCompanyLink": "https://www.screener.in/company/BHAGERIA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1457.0,
+    "peRatio": 12.1,
+    "description": "Incorporated in 1989, Bhageria Industries Ltd is in the business of Chemicals and Solar power generation & distribution [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BHAGERIA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 444: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BHAGERIA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20885,6 +20884,22 @@
         249.8072438507078,
         290.5239840036485,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        326.95001220703125,
+        318.8500061035156,
+        330.0,
+        290.0,
+        326.95001220703125,
+        268.76141531571034,
+        32619,
+        67608.68504367406,
+        83.72943087038098,
+        285.60282226916377,
+        251.38343036636633,
+        290.5239840036485,
+        "UP"
       ]
     ]
   },
@@ -24871,10 +24886,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 294.8500061035156,
-      "holdWeeks": 13,
-      "returnPct": -16.235793720592152,
+      "exitDate": "2027-01-01",
+      "exitPrice": 326.95001220703125,
+      "holdWeeks": 14,
+      "returnPct": -7.116473804820666,
       "momentumScore": 95.24857091763428,
       "fundamentalsScore": 59.75609756097561,
       "fundamentalsQuarter": "2026-06-30",
@@ -24910,10 +24925,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 294.8500061035156,
-      "holdWeeks": 15,
-      "returnPct": -7.1045961646499345,
+      "exitDate": "2027-01-01",
+      "exitPrice": 326.95001220703125,
+      "holdWeeks": 16,
+      "returnPct": 3.00882750289575,
       "momentumScore": 94.05458089668616,
       "fundamentalsScore": 59.75609756097561,
       "fundamentalsQuarter": "2026-06-30",

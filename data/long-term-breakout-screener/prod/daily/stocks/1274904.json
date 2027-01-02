@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274904",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "DEVYANI",
     "companyName": "Devyani Intl.",
     "screenerCompanyLink": "https://www.screener.in/company/DEVYANI/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 15074.0,
+    "peRatio": 1287.0,
+    "description": "Devyani International Limited (DIL) is the largest franchisee of Yum Brands in India and is among the largest operators of chain quick service restaurants (QSR) in India. In addition, DIL is a franchisee for the Costa Coffee brand and stores in India. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274904: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -17254,6 +17254,58 @@
         127.56387988465796,
         123.22056177611121,
         125.45342520993069,
+        116.35165568529942,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        120.0,
+        120.0999984741211,
+        116.69999694824219,
+        117.80000305175781,
+        1494767,
+        127.27117865287221,
+        122.9648533514889,
+        125.1532910076494,
+        116.35165568529942,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        117.41999816894531,
+        120.98999786376953,
+        116.83999633789062,
+        120.08000183105469,
+        1057166,
+        127.0248578376133,
+        122.7246628803674,
+        124.9543384909202,
+        116.35165568529942,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        119.80000305175781,
+        120.9000015258789,
+        116.0999984741211,
+        118.37000274658203,
+        783870,
+        126.78466739401588,
+        122.46487211933814,
+        124.6961292460442,
+        116.35165568529942,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        117.77999877929688,
+        122.0,
+        116.8499984741211,
+        121.01000213623047,
+        1882229,
+        126.59703337856428,
+        122.24468099599629,
+        124.55157524173778,
         116.35165568529942,
         "UP"
       ]

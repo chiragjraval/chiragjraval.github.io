@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2462",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "PFIZER",
     "companyName": "Pfizer",
     "screenerCompanyLink": "https://www.screener.in/company/PFIZER/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 16331.0,
+    "peRatio": 20.5,
+    "description": "Pfizer Ltd is engaged in manufacturing, marketing, trading and export of pharmaceutical products. It manufactures products through its own facility and also has various independent contract/ third party manufacturers based across the country and sells its products through independent distributors primarily in India. [1] It is the 3rd largest multinational pharmaceutical company in India. [2]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 2462: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20481,22 @@
         4467.6102241005,
         4242.568110802216,
         4244.769064335163,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3579.60009765625,
+        3702.5,
+        3707.300048828125,
+        3570.300048828125,
+        3579.60009765625,
+        4304.285237593212,
+        47786,
+        174479.16814157134,
+        7.477355502528648,
+        4437.794138795702,
+        4216.204657391468,
+        4185.447272647741,
         "DOWN"
       ]
     ]

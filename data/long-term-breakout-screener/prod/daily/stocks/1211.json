@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1211",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GRINDWELL",
     "companyName": "Grindwell Norton",
     "screenerCompanyLink": "https://www.screener.in/company/GRINDWELL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 18806.0,
+    "peRatio": 40.7,
+    "description": "Grindwell Norton Limited is engaged in the business of manufacturing Abrasives, Ceramics & Plastics and providing IT Services. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for GRINDWELL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1211: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GRINDWELL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -65084,6 +65083,58 @@
         1790.4465149431298,
         1814.606692109531,
         1841.0907235994616,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1706.0,
+        1750.0,
+        1706.0,
+        1739.5,
+        58643,
+        1839.972666785627,
+        1787.1348869061444,
+        1811.6613316346475,
+        1841.0907235994616,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1739.5,
+        1746.300048828125,
+        1696.0,
+        1700.300048828125,
+        26246,
+        1836.2992307872937,
+        1783.5609697725702,
+        1807.2942225049799,
+        1841.0907235994616,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1700.0,
+        1729.300048828125,
+        1686.300048828125,
+        1702.5999755859375,
+        47826,
+        1832.1031844359538,
+        1779.746816010043,
+        1803.1885657630567,
+        1841.0907235994616,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1702.800048828125,
+        1717.9000244140625,
+        1682.5999755859375,
+        1689.4000244140625,
+        59601,
+        1827.6246291409777,
+        1775.9371359934114,
+        1798.7262700238805,
+        1837.5542472582454,
         "DOWN"
       ]
     ]

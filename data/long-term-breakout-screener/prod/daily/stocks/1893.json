@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1893",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "LINCOLN",
     "companyName": "Lincoln Pharma.",
     "screenerCompanyLink": "https://www.screener.in/company/LINCOLN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1268.0,
+    "peRatio": 13.1,
+    "description": "Incorporated in 1979, Lincoln Pharmaceuticals Ltd is in the business of manufacturing and trading of pharmaceutical products [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for LINCOLN.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1893: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for LINCOLN.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79008,6 +79007,58 @@
         534.7854042089473,
         545.7710227354871,
         564.6955326694371,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        663.8499755859375,
+        672.5499877929688,
+        643.1500244140625,
+        662.5499877929688,
+        28633,
+        559.1526227642281,
+        539.0349971581675,
+        550.3505899926433,
+        579.7934964923371,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        660.0,
+        660.0,
+        617.9000244140625,
+        621.5999755859375,
+        12168,
+        563.1074218715133,
+        542.1277433250652,
+        553.1446835453216,
+        579.7934964923371,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        621.0,
+        642.0,
+        603.6500244140625,
+        635.9000244140625,
+        12304,
+        566.2012484647873,
+        544.5403817991436,
+        556.3899910303703,
+        579.7934964923371,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        637.5999755859375,
+        644.9000244140625,
+        624.1500244140625,
+        637.0,
+        4191,
+        569.2874749726021,
+        547.6623285683561,
+        559.5511678527088,
+        579.7934964923371,
         "UP"
       ]
     ]

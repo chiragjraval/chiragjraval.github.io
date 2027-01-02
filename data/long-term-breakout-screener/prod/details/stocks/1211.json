@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1211",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GRINDWELL",
     "companyName": "Grindwell Norton",
     "screenerCompanyLink": "https://www.screener.in/company/GRINDWELL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 18806.0,
+    "peRatio": 40.7,
+    "description": "Grindwell Norton Limited is engaged in the business of manufacturing Abrasives, Ceramics & Plastics and providing IT Services. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for GRINDWELL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1211: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GRINDWELL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16979,6 +16978,22 @@
         1907.2582058622638,
         1783.4355731951186,
         2060.067550478411,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1689.4000244140625,
+        1706.0,
+        1750.0,
+        1682.5999755859375,
+        1689.4000244140625,
+        1831.831600778763,
+        192316,
+        271194.1653244421,
+        6.582768635043562,
+        1901.091217397077,
+        1779.4812360339745,
+        2038.9358015340854,
         "DOWN"
       ]
     ]

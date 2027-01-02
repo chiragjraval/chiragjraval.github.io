@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1244",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "GNFC",
     "companyName": "G N F C",
     "screenerCompanyLink": "https://www.screener.in/company/GNFC/consolidated/",
-    "marketCap": 6154.0,
-    "peRatio": 5.85,
-    "description": "Gujarat Narmada Valley Fertilizers & Chemicals Limited (GNFC), is a joint sector enterprise promoted by the Gujarat State Investments Limited (GSIL), a Government of Gujarat undertaking, and the Gujarat State Fertilizers & Chemicals Ltd.(GSFC). The company was set up in Bharuch in 1976 while its manufacturing and marketing operations were started in 1982. The company operates businesses mainly in the Industrial Chemicals, Fertilizers apart from the small presence of IT services. In the chemical segment, it has a product portfolio of various bulk chemicals that are used in industries for manufacturing various specialty chemicals as well as end products.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1244: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79030,6 +79032,58 @@
         465.34483457065085,
         469.8013290773749,
         446.12607738147386,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        420.1000061035156,
+        425.70001220703125,
+        417.0,
+        418.79998779296875,
+        137094,
+        475.4117531600237,
+        463.44895870513517,
+        467.8012764779864,
+        446.12607738147386,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        419.0,
+        426.3500061035156,
+        417.1000061035156,
+        422.20001220703125,
+        109991,
+        473.48776307937635,
+        461.63135272075795,
+        466.0129916046156,
+        446.12607738147386,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        420.1000061035156,
+        426.75,
+        409.8999938964844,
+        412.1499938964844,
+        206904,
+        471.6549096252832,
+        459.60267198255116,
+        463.90071718468886,
+        446.12607738147386,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        413.0,
+        420.0,
+        412.79998779296875,
+        416.6499938964844,
+        120027,
+        469.62922689487993,
+        457.7672726025676,
+        462.04774764397496,
+        446.0314074781525,
         "DOWN"
       ]
     ]

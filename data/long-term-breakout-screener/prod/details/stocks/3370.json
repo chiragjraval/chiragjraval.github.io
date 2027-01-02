@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3370",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "TMPV",
     "companyName": "Tata Motors PVeh",
     "screenerCompanyLink": "https://www.screener.in/company/TMPV/consolidated/",
-    "marketCap": 92095.0,
-    "peRatio": 19.4,
-    "description": "Tata Motors Group is a global automobile manufacturer. Part of the multi-national conglomerate, the Tata group, it offers a wide and diverse portfolio of cars, sports utility vehicles, etc. It has operations in India, the UK, South Korea, South Africa, China, Brazil, Austria and Slovakia through a strong global network of subsidiaries, associate companies and Joint Ventures (JVs), including Jaguar Land Rover in the UK and TMCV 40% stack [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
-      "NSE: Dropped 29 malformed or conflicting daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 29 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 3370: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -30082,6 +30084,22 @@
         330.7886416409738,
         311.0140149868361,
         307.0286230254736,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        245.5,
+        248.5,
+        250.5500030517578,
+        240.9499969482422,
+        245.5,
+        316.6600326424801,
+        1523378,
+        3650525.4625668614,
+        13.048110513575022,
+        327.64202836296533,
+        308.26640643630304,
+        298.15576255398094,
         "DOWN"
       ]
     ]

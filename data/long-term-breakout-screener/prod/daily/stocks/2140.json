@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2140",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "MPSLTD",
     "companyName": "MPS",
     "screenerCompanyLink": "https://www.screener.in/company/MPSLTD/consolidated/",
-    "marketCap": 3313.0,
-    "peRatio": 17.4,
-    "description": "MPS is a B2B learning and platform solutions company powering education, and research for corporates. MPS has unlocked a new growth trajectory due to the combined effect of lower attention spans, rapid growth in digital consumption, and the recent advances in AI/ML.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MPSLTD.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for MPSLTD.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2140: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80892,6 +80893,58 @@
         2143.2729873492,
         2176.1830406329973,
         2159.1706685403055,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1940.0,
+        1962.0,
+        1929.550048828125,
+        1947.050048828125,
+        349,
+        2210.026793721262,
+        2134.8916956424914,
+        2167.197433111238,
+        2140.2761114519003,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1937.6500244140625,
+        1952.800048828125,
+        1920.0999755859375,
+        1932.3499755859375,
+        285,
+        2199.9394703921193,
+        2126.468490934391,
+        2157.987728894559,
+        2121.3110125137414,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1944.949951171875,
+        1960.0,
+        1869.0,
+        1895.800048828125,
+        524,
+        2190.53007939635,
+        2116.3716873683366,
+        2147.7058590880324,
+        2108.174900276039,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1895.800048828125,
+        1955.0,
+        1890.9000244140625,
+        1939.050048828125,
+        694,
+        2181.2936056945323,
+        2107.52966137013,
+        2139.5232782935263,
+        2108.174900276039,
         "DOWN"
       ]
     ]

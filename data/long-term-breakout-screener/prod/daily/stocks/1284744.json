@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284744",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "BHARTIHEXA",
     "companyName": "Bharti Hexacom",
     "screenerCompanyLink": "https://www.screener.in/company/BHARTIHEXA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 72485.0,
+    "peRatio": 36.4,
+    "description": "IIncorporated in 1995, Bharti Hexacom Ltd provides consumer mobile services, fixed- line telephone and broadband services in Rajasthan and Northeast telecom circles [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284744: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8728,6 +8727,58 @@
         1529.6290441434528,
         1549.1922054147249,
         1593.8760328802489,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1464.0,
+        1482.5,
+        1445.699951171875,
+        1461.5999755859375,
+        116562,
+        1571.3978041959676,
+        1526.3377071641753,
+        1545.7572160096745,
+        1586.8748534356707,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1454.300048828125,
+        1475.0999755859375,
+        1448.0,
+        1469.0,
+        64193,
+        1567.6214187602802,
+        1523.2656402165605,
+        1542.7471291073343,
+        1580.17737053351,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1464.300048828125,
+        1473.199951171875,
+        1421.0999755859375,
+        1437.800048828125,
+        53290,
+        1563.9186161097546,
+        1519.2591435643794,
+        1538.631557331679,
+        1569.5446005211745,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1430.699951171875,
+        1451.800048828125,
+        1423.0,
+        1442.9000244140625,
+        51853,
+        1559.5218095496907,
+        1515.4842751893057,
+        1534.877379570204,
+        1556.1952124905415,
         "DOWN"
       ]
     ]

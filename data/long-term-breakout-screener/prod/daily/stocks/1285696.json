@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285696",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "TRUALT",
     "companyName": "TruAlt Bioenergy",
     "screenerCompanyLink": "https://www.screener.in/company/TRUALT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2616.0,
+    "peRatio": 11.4,
+    "description": "Incorporated in 2021, Trualt Bioenergy Limited is engaged in the production of biofuels, with a primary focus on the ethanol sector. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285696: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3956,6 +3956,58 @@
         318.726990657784,
         327.99316721149285,
         240.4025351097972,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        314.3999938964844,
+        344.70001220703125,
+        314.0,
+        318.29998779296875,
+        82543,
+        337.87507191296925,
+        318.5416184751258,
+        327.6130425284135,
+        253.04728678680576,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        309.95001220703125,
+        315.45001220703125,
+        294.54998779296875,
+        302.75,
+        29216,
+        336.995657806854,
+        317.6007702130804,
+        326.63802125278943,
+        253.04728678680576,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        299.95001220703125,
+        312.25,
+        286.0,
+        290.20001220703125,
+        25191,
+        336.02523985364405,
+        316.36152432237134,
+        325.20907972158324,
+        253.04728678680576,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        285.6499938964844,
+        291.54998779296875,
+        282.20001220703125,
+        289.20001220703125,
+        10423,
+        334.28111232185285,
+        315.0218571805933,
+        323.79695942689494,
+        253.04728678680576,
         "UP"
       ]
     ]

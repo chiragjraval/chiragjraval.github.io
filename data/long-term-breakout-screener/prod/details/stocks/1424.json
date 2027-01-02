@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1424",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for IIFL.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1424: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -18082,6 +18083,22 @@
         576.7657824968591,
         525.1019086048706,
         647.7175181001664,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        464.1000061035156,
+        475.1000061035156,
+        500.8999938964844,
+        438.1000061035156,
+        464.1000061035156,
+        545.2681489476424,
+        28028754,
+        17606319.81282495,
+        29.627427165460517,
+        573.7906535321385,
+        521.690069291092,
+        646.8907598814584,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286089",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MOLBIO",
     "companyName": "Molbio Diagnosti",
     "screenerCompanyLink": "https://www.screener.in/company/MOLBIO/consolidated/",
-    "marketCap": 17897.0,
-    "peRatio": 247.0,
-    "description": "Molbio Diagnostics is an innovative point- of-care (POC) diagnostics company that develops affordable, rapid, and accurate diagnostic solutions for infectious and non-communicable diseases. Its flagship product, Truenat, is a portable, battery-powered PCR testing platform that delivers results within an hour. Designed for use in resource-limited settings, it enables quick and decentralised disease diagnosis at the point of care. Through its wholly owned subsidiary, Bigtec Labs, Molbio has strong research and development capabilities focused on creating diagnostic platforms for point-of- care (POC) testing. From product development to large-scale deployment, the company aims to improve access to reliable and affordable healthcare for everyone. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286089: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -332,6 +333,22 @@
         1497.199951171875,
         null,
         937325,
+        null,
+        null,
+        null,
+        null,
+        2031.5818253862835,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1463.5999755859375,
+        1501.300048828125,
+        1575.0,
+        1415.5,
+        1463.5999755859375,
+        null,
+        1875890,
         null,
         null,
         null,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2490",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PIXTRANS",
     "companyName": "Pix Transmission",
     "screenerCompanyLink": "https://www.screener.in/company/PIXTRANS/consolidated/",
-    "marketCap": 2166.0,
-    "peRatio": 15.4,
-    "description": "PIX Transmissions Ltd. is the leading manufacturer of Belts and related mechanical Power Transmission products in India. The Company features state-of-the-art Belt manufacturing units as well as an ultra-sophisticated, automated Rubber Mixing facility. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2490: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85102,6 +85103,58 @@
         1676.8349320437544,
         1694.8775131789328,
         1745.7733779203202,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1615.0,
+        1615.0,
+        1594.0,
+        1604.449951171875,
+        296,
+        1714.8471890961025,
+        1673.5865033361563,
+        1691.3313342766953,
+        1709.1685437903975,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1599.4000244140625,
+        1623.949951171875,
+        1589.3499755859375,
+        1603.25,
+        159,
+        1711.2825915304466,
+        1670.2831100910496,
+        1687.8771643050604,
+        1709.1685437903975,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1612.4000244140625,
+        1612.4000244140625,
+        1586.199951171875,
+        1595.050048828125,
+        238,
+        1707.4048438003922,
+        1666.9857313099055,
+        1684.2368852667494,
+        1701.28352364405,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1595.199951171875,
+        1622.0,
+        1595.050048828125,
+        1614.800048828125,
+        295,
+        1704.0556342395926,
+        1664.1647241537573,
+        1681.513872073078,
+        1701.28352364405,
         "DOWN"
       ]
     ]

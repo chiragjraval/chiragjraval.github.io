@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3371",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "TATAPOWER",
     "companyName": "Tata Power Co.",
     "screenerCompanyLink": "https://www.screener.in/company/TATAPOWER/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 103777.0,
+    "peRatio": 24.2,
+    "description": "Tata Power Company Ltd is primarily involved in the business of the generation, transmission and distribution of electricity. It aims to produce electricity completely through renewable sources. It also manufactures solar roofs and plans to build 1 lakh ev charging stations by 2025 [1] The company is India's largest vertically-integrated power company. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 32 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for TATAPOWER.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3371: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TATAPOWER.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100652,6 +100652,58 @@
         333.27261953272506,
         336.38379844071596,
         335.8019530306059,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        315.04998779296875,
+        318.25,
+        313.5,
+        317.70001220703125,
+        2813348,
+        339.1603422431905,
+        332.4972226883045,
+        335.6511009413558,
+        333.0967577275453,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        315.1000061035156,
+        317.3999938964844,
+        313.75,
+        316.1499938964844,
+        5638085,
+        338.30699524920203,
+        331.7620374848416,
+        334.8863516454785,
+        332.25958256514235,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        315.54998779296875,
+        326.0,
+        315.5,
+        326.0,
+        5173800,
+        337.8243679845275,
+        331.1243105246517,
+        334.5378672672245,
+        332.25958256514235,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        321.5,
+        322.5,
+        317.79998779296875,
+        321.0,
+        3286027,
+        337.22341237729114,
+        330.6017880645857,
+        334.00697051164707,
+        332.25958256514235,
         "DOWN"
       ]
     ]

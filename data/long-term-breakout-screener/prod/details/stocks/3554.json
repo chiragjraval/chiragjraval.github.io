@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3554",
     "type": "stock",
@@ -8,17 +8,19 @@
     "companyCode": "UPL",
     "companyName": "UPL",
     "screenerCompanyLink": "https://www.screener.in/company/UPL/consolidated/",
-    "marketCap": 41267.0,
-    "peRatio": 21.6,
-    "description": "UPL is principally engaged in the business of agrochemicals, industrial chemicals, chemical intermediates, speciality chemicals and production and sale of field crops and vegetable seeds.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.5:1 on 2019-07-02 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for UPL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for UPL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3554: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25603,6 +25605,22 @@
         608.5131726418025,
         571.3451867922321,
         600.3116396801826,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        472.04998779296875,
+        481.8500061035156,
+        492.0,
+        463.25,
+        472.04998779296875,
+        583.2133267135596,
+        178860,
+        432529.0961708813,
+        11.275552026230852,
+        603.9440286166338,
+        567.1061598592033,
+        582.9204812053283,
         "DOWN"
       ]
     ]

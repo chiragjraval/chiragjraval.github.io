@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:616",
     "type": "stock",
@@ -8,17 +8,19 @@
     "companyCode": "CESC",
     "companyName": "CESC",
     "screenerCompanyLink": "https://www.screener.in/company/CESC/consolidated/",
-    "marketCap": 16611.0,
-    "peRatio": 10.7,
-    "description": "Incorporated in 1978, CESC Ltd is in the business of generation and distribution of Electricity [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for CESC.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 616: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 10 date(s) (2005-09-02, 2005-09-09, 2005-09-16, and 7 more): calculated value must be positive (received -19.584310936997383); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 10 date(s) (2005-09-02, 2005-09-09, 2005-09-16, and 7 more): calculated value must be positive (received -19.584310936997383); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79034,6 +79036,58 @@
         130.28615286195208,
         122.034837545346,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        127.26000213623047,
+        127.26000213623047,
+        124.70999908447266,
+        125.30999755859375,
+        1257471,
+        131.94719593932754,
+        128.52755205094397,
+        130.09100951672232,
+        122.034837545346,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        125.0999984741211,
+        125.5,
+        123.20999908447266,
+        123.44999694824219,
+        925718,
+        131.69436472602058,
+        128.31902056206275,
+        129.83057765129175,
+        122.034837545346,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        123.51000213623047,
+        124.87999725341797,
+        120.5,
+        121.94999694824219,
+        2553480,
+        131.4271346290558,
+        128.01239230472694,
+        129.52153527078,
+        132.66845311898302,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        121.5,
+        123.25,
+        121.5,
+        122.94999694824219,
+        549404,
+        131.10646268281832,
+        127.75700437120824,
+        129.26382788558243,
+        131.88060904304663,
+        "DOWN"
       ]
     ]
   },

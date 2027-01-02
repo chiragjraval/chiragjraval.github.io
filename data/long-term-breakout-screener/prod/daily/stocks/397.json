@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:397",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "MAHABANK",
     "companyName": "Bank of Maha",
     "screenerCompanyLink": "https://www.screener.in/company/MAHABANK/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 65686.0,
+    "peRatio": 8.21,
+    "description": "Bank of Maharashtra is engaged in providing banking services. The Bank's segments include Treasury, Corporate/Wholesale Banking, Retail Banking and Other banking operations. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 397: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -73000,6 +72999,58 @@
         90.25974723695066,
         92.08936331759377,
         99.55034366739797,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        87.94999694824219,
+        88.58999633789062,
+        86.4800033569336,
+        87.5999984741211,
+        15933020,
+        93.56680267287155,
+        90.11152198675391,
+        91.91330979432034,
+        99.55034366739797,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        87.5999984741211,
+        87.77999877929688,
+        85.37000274658203,
+        86.1500015258789,
+        12978816,
+        93.339869186849,
+        89.92558005576677,
+        91.68729770536184,
+        98.56587852285864,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        86.30000305175781,
+        87.55999755859375,
+        85.6500015258789,
+        87.5,
+        21073727,
+        93.1132075543684,
+        89.75791030949667,
+        91.52308995221041,
+        97.96978833597805,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        87.0199966430664,
+        87.16999816894531,
+        84.62000274658203,
+        86.5,
+        8737662,
+        92.88014051964593,
+        89.55642373840197,
+        91.32610603251588,
+        96.9873095481566,
         "DOWN"
       ]
     ]

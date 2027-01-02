@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3151",
     "type": "stock",
@@ -12,12 +12,11 @@
     "peRatio": null,
     "description": "SpiceJet Ltd is principally engaged in the business of providing air transport services for the carriage of passengers and cargo. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s).",
       "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
       "Screener weekly closes did not confirm a stable price-scale change for SPICEJET.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -103368,6 +103367,58 @@
         8.38263464345394,
         8.499202711975672,
         8.486470637405535,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        1797518,
+        8.555750805720884,
+        8.352335250907291,
+        8.46433202262425,
+        8.158823529795963,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        0,
+        8.518662544065727,
+        8.32322406983306,
+        8.430828811286608,
+        8.103941190167808,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        0,
+        8.483028724044106,
+        8.295254503702918,
+        8.398639451373972,
+        8.054547084502467,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        0,
+        8.448792308729216,
+        8.268381783303369,
+        8.367712419301048,
+        8.010092389403662,
         "DOWN"
       ]
     ]

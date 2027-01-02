@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284639",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "EPACK",
     "companyName": "Epack Durable",
     "screenerCompanyLink": "https://www.screener.in/company/EPACK/consolidated/",
-    "marketCap": 1283.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2019, EPACK Durable Limited is an Original Design Manufacturer (ODM) of room air conditioners (RAC). [1]",
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284639: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2464,6 +2466,22 @@
         221.30394745378157,
         202.08951252556662,
         182.7310564297921,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        124.19999694824219,
+        136.60000610351562,
+        138.2899932861328,
+        121.0999984741211,
+        124.19999694824219,
+        205.65292477546592,
+        1202286,
+        4501417.0504582515,
+        0.0,
+        218.04849827073653,
+        198.91345315100014,
+        174.2819398920375,
         "DOWN"
       ]
     ]

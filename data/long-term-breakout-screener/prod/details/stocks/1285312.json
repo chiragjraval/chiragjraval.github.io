@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285312",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "ITCHOTELS",
     "companyName": "ITC Hotels",
     "screenerCompanyLink": "https://www.screener.in/company/ITCHOTELS/consolidated/",
-    "marketCap": 41114.0,
-    "peRatio": 41.6,
+    "marketCap": 42435.0,
+    "peRatio": 42.9,
     "description": "ITC Hotels is an Indian hospitality company that operates and manages hotels, with over 200 hotels. It has a franchise agreement to operate most of its hotels as part of The Luxury Collection of Marriott International. It operates hotels across 90+ destinations under brands like ITC Hotels, Mementos, Epiq Collection Storii, Welcomhotel, Fortune, and Welcome Heritage. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1633,6 +1634,22 @@
         171.50311117520522,
         169.7895504989583,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        201.0500030517578,
+        196.0,
+        203.89999389648438,
+        193.91000366210938,
+        201.0500030517578,
+        177.5549059403041,
+        18810166,
+        23357388.44323709,
+        79.72972972972974,
+        183.18692961276463,
+        172.38181284135834,
+        169.7895504989583,
+        "UP"
       ]
     ]
   },
@@ -1943,10 +1960,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 195.80999755859375,
-      "holdWeeks": 23,
-      "returnPct": 5.728942108631219,
+      "exitDate": "2027-01-01",
+      "exitPrice": 201.0500030517578,
+      "holdWeeks": 24,
+      "returnPct": 8.55831877143347,
       "momentumScore": 66.3265306122449,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30",
@@ -1982,10 +1999,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 195.80999755859375,
-      "holdWeeks": 2,
-      "returnPct": -1.6030163022141997,
+      "exitDate": "2027-01-01",
+      "exitPrice": 201.0500030517578,
+      "holdWeeks": 3,
+      "returnPct": 1.030152287315489,
       "momentumScore": 90.0,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-09-30",

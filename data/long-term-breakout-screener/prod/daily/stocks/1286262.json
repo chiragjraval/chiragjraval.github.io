@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286262",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "TONBO",
     "companyName": "Tonbo Imaging",
     "screenerCompanyLink": "https://www.screener.in/company/TONBO/",
-    "marketCap": 9916.0,
-    "peRatio": 119.0,
-    "description": "Tonbo Imaging India Ltd is a defence- electronics company designing electro- optical and infrared sensing, processing, communication and guidance systems for surveillance, targeting and control. Over 28,000 systems were deployed across 24 countries by June 2026. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286262: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -584,6 +586,58 @@
         1775.0,
         1780.9000244140625,
         546615,
+        null,
+        null,
+        null,
+        1553.197599912245,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1779.5,
+        1780.9000244140625,
+        1734.199951171875,
+        1742.5,
+        410228,
+        null,
+        null,
+        null,
+        1553.197599912245,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1745.0,
+        1762.300048828125,
+        1702.5999755859375,
+        1713.4000244140625,
+        408195,
+        null,
+        null,
+        null,
+        1553.197599912245,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1711.5,
+        1720.0,
+        1638.0,
+        1680.800048828125,
+        695177,
+        null,
+        null,
+        null,
+        1553.197599912245,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1684.699951171875,
+        1767.0,
+        1673.0,
+        1756.5,
+        1045010,
         null,
         null,
         null,

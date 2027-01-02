@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1585",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JAMNAAUTO",
     "companyName": "Jamna Auto Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/JAMNAAUTO/consolidated/",
-    "marketCap": 4539.0,
-    "peRatio": 17.6,
-    "description": "Incorporated in 1965, Jamna Auto Industries Limited manufactures conventional leaf springs, parabolic leaf  springs,  air  suspensions  and  lift  axles, predominantly  for  Commercial Vehicles. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JAMNAAUTO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for JAMNAAUTO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1585: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -84752,6 +84753,58 @@
         125.46431515902553,
         127.48031158818131,
         125.39011745532517,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        115.0,
+        115.55000305175781,
+        113.75,
+        114.30000305175781,
+        46119,
+        129.3146388102332,
+        125.00493025082847,
+        126.96343674361567,
+        124.5411081511989,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        114.25,
+        114.75,
+        111.8499984741211,
+        112.19999694824219,
+        63320,
+        128.74347650394952,
+        124.48905057331052,
+        126.38447832026769,
+        123.0719956576122,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        112.75,
+        113.30000305175781,
+        109.69999694824219,
+        111.75,
+        102559,
+        128.13785009405964,
+        123.90908768605294,
+        125.81057720966895,
+        121.37479860955118,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        111.4000015258789,
+        117.5,
+        109.94999694824219,
+        116.8499984741211,
+        151028,
+        127.72067950213574,
+        123.36167236300153,
+        125.45918196513766,
+        121.37479860955118,
         "DOWN"
       ]
     ]

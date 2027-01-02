@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3663",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "VINATIORGA",
     "companyName": "Vinati Organics",
     "screenerCompanyLink": "https://www.screener.in/company/VINATIORGA/",
-    "marketCap": 12777.0,
-    "peRatio": 28.0,
-    "description": "Vinati Organics Ltd is an integrated B2B manufacturer of the specialty monomers, aromatics, butyl phenols, antioxidants, polymers and inorganic /specialty intermediates, with four manufacturing sites in Maharashtra and exports to global chemical customers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.5:1 on 2007-11-22 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for VINATIORGA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VINATIORGA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3663: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -29154,6 +29155,22 @@
         17.71305128817228,
         1339.0423267685687,
         1261.9774684316446,
+        1237.1080677005968,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1136.050048828125,
+        1191.5999755859375,
+        1269.0999755859375,
+        1114.0,
+        1136.050048828125,
+        1289.9739042209646,
+        52707,
+        46046.148649136165,
+        18.799455092130902,
+        1336.299489467289,
+        1256.1744304539332,
         1237.1080677005968,
         "DOWN"
       ]

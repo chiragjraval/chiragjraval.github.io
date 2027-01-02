@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1632",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "JKCEMENT",
     "companyName": "J K Cements",
     "screenerCompanyLink": "https://www.screener.in/company/JKCEMENT/consolidated/",
-    "marketCap": 38275.0,
-    "peRatio": 38.7,
-    "description": "The Company is engaged in the manufacturing and selling of Cement and Cement related products with over 4 decades of experience in cement manufacturing. It is an affiliate of the multi-disciplinary industrial conglomerate JK Organisation. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1632: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -68902,6 +68904,58 @@
         5200.227106419977,
         5072.151795265784,
         5133.84627950181,
+        5306.727816174813,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        5028.25,
+        5028.25,
+        4928.4501953125,
+        4984.10009765625,
+        535,
+        5193.482906168213,
+        5066.516438404871,
+        5127.97388021375,
+        5306.727816174813,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        4958.7001953125,
+        5127.2998046875,
+        4953.5498046875,
+        5088.75,
+        992,
+        5190.887490423872,
+        5062.086374337523,
+        5126.435688832818,
+        5306.727816174813,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        5121.2998046875,
+        5196.0,
+        4972.60009765625,
+        5011.39990234375,
+        2790,
+        5191.087980995485,
+        5058.577108585316,
+        5121.924481519522,
+        5306.727816174813,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        4970.89990234375,
+        5125.0,
+        4918.0,
+        5021.5,
+        2077,
+        5188.496295466251,
+        5053.0642807976565,
+        5117.986266557972,
         5306.727816174813,
         "DOWN"
       ]

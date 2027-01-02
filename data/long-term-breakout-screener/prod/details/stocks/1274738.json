@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274738",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SBICARD",
     "companyName": "SBI Cards",
     "screenerCompanyLink": "https://www.screener.in/company/SBICARD/",
-    "marketCap": 50728.0,
-    "peRatio": 19.5,
-    "description": "SBI Cards and Payment Services Limited is a non-deposit accepting systemically important nonbanking financial company registered with the RBI. The Company is engaged in issuing credit cards to consumers in India. It is headquartered in Gurgaon, Haryana. It is a subsidiary of India’s largest commercial bank, the State Bank of India. [1] [2] [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274738: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5697,6 +5698,22 @@
         663.8977792456305,
         626.465307137753,
         646.6566037401343,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        522.0,
+        538.0,
+        540.0,
+        516.5999755859375,
+        522.0,
+        638.7101150921791,
+        5805437,
+        6810898.963976007,
+        28.963414634146343,
+        659.0390428046254,
+        622.1568627631721,
+        626.9459604559646,
         "DOWN"
       ]
     ]

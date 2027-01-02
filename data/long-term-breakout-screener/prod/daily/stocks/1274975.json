@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274975",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ABSLAMC",
     "companyName": "Aditya AMC",
     "screenerCompanyLink": "https://www.screener.in/company/ABSLAMC/consolidated/",
-    "marketCap": 25835.0,
-    "peRatio": 26.1,
-    "description": "Incorporated in 1994, Aditya Birla Sun Life AMC is set up as a joint venture between Aditya Birla Capital Ltd and Sun Life AMC. The Co. offers Mutual Fund services, Portfolio Management services, offshore and real estate offerings. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274975: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -16761,6 +16762,58 @@
         902.0728036669387,
         916.746377079915,
         946.329037163686,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        872.0,
+        879.0499877929688,
+        856.0,
+        874.4500122070312,
+        70220,
+        928.8722031174104,
+        900.266027052549,
+        915.0876961045078,
+        939.5537570410623,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        874.4500122070312,
+        905.0,
+        874.4500122070312,
+        899.0499877929688,
+        160442,
+        927.9360382892768,
+        899.2536343135092,
+        914.4587663668004,
+        939.5537570410623,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        899.0499877929688,
+        958.8499755859375,
+        887.2000122070312,
+        908.4000244140625,
+        4356416,
+        929.1483495558125,
+        898.7809432505102,
+        914.2211686431638,
+        939.5537570410623,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        904.0499877929688,
+        923.75,
+        881.0,
+        918.4500122070312,
+        337537,
+        928.9366495732316,
+        898.0836513583333,
+        914.3870056456684,
+        939.5537570410623,
         "DOWN"
       ]
     ]

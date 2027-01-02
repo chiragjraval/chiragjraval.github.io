@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1553",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "CEMPRO",
     "companyName": "Cemindia Project",
     "screenerCompanyLink": "https://www.screener.in/company/CEMPRO/consolidated/",
-    "marketCap": 25550.0,
-    "peRatio": 40.9,
-    "description": "Cemindia Projects Ltd. is engaged in the business of providing design, engineering, procurement and construction (EPC) services for infrastructure projects in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CEMPRO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CEMPRO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1553: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22148,6 +22149,22 @@
         1061.2106993651905,
         1519.3994099279844,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1354.9000244140625,
+        1389.949951171875,
+        1401.1500244140625,
+        1278.050048828125,
+        1354.9000244140625,
+        1131.459630670641,
+        140333,
+        172036.19072481117,
+        35.499162841474416,
+        1184.6757918665724,
+        1069.7142032656977,
+        1519.3994099279844,
+        "DOWN"
       ]
     ]
   },
@@ -24393,6 +24410,12 @@
     {
       "peakDate": "2026-07-24",
       "peakPrice": 1650.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1456.199951171875,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

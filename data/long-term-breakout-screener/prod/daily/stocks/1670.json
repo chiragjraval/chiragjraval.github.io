@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1670",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "JYOTIRES",
     "companyName": "Jyoti Resins",
     "screenerCompanyLink": "https://www.screener.in/company/JYOTIRES/",
-    "marketCap": 1067.0,
-    "peRatio": 16.2,
-    "description": "Jyoti Resins And Adhesives Ltd. is a manufacturer of synthetic resin adhesives. The company manufactures various types of wood adhesives (white glue), under the brand name of EURO 7000 , which was launched in 2006, and is now the second largest selling wood adhesive brand in India in the retail segment.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JYOTIRES.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for JYOTIRES.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1670: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -82258,6 +82259,58 @@
         925.7450628252464,
         886.4473687193172,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1013.8499755859375,
+        1013.8499755859375,
+        890.0,
+        891.9000244140625,
+        1929,
+        950.951534725027,
+        911.1328915359601,
+        924.4178064169646,
+        886.4473687193172,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        890.0,
+        893.8499755859375,
+        866.9000244140625,
+        868.0999755859375,
+        3824,
+        948.7122578960432,
+        909.3982692958856,
+        922.2092640314341,
+        1021.6169545390139,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        869.8499755859375,
+        885.8499755859375,
+        849.1500244140625,
+        854.2000122070312,
+        2669,
+        946.2470703544703,
+        907.0355930260102,
+        919.5422345481243,
+        1005.627744436675,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        851.9500122070312,
+        901.25,
+        843.0,
+        889.5,
+        3853,
+        944.4824793601774,
+        904.5243932995,
+        918.3641077030998,
+        1005.627744436675,
+        "DOWN"
       ]
     ]
   },

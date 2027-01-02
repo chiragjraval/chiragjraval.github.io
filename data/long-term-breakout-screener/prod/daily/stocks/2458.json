@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2458",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "PERSISTENT",
     "companyName": "Persistent Systems",
     "screenerCompanyLink": "https://www.screener.in/company/PERSISTENT/consolidated/",
-    "marketCap": 101291.0,
-    "peRatio": 54.2,
-    "description": "Persistent Systems provides software engineering and strategy services to help companies implement and modernize their businesses. It has its own software and frameworks with pre-built integration and acceleration [1] . It also has partnership with providers such as Salesforce and AWS [2] .",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for PERSISTENT.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PERSISTENT.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2458: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -53720,6 +53721,58 @@
         6168.923404285632,
         5996.365845508346,
         6085.318407969842,
+        5900.602102321462,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        6030.0,
+        6116.0,
+        5982.0,
+        6108.0,
+        199883,
+        6166.847976666589,
+        5995.802479017823,
+        6086.207882167104,
+        5900.602102321462,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        6075.5,
+        6135.0,
+        6034.0,
+        6108.0,
+        139414,
+        6165.599036405154,
+        5997.300421017125,
+        6087.062475023296,
+        5900.602102321462,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        6107.0,
+        6287.5,
+        6079.5,
+        6139.0,
+        899789,
+        6170.37946635005,
+        6000.523933918414,
+        6089.099240708658,
+        5900.602102321462,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        6151.0,
+        6185.0,
+        6060.0,
+        6136.0,
+        192515,
+        6170.952820610833,
+        6002.856328666711,
+        6090.938486171064,
         5900.602102321462,
         "UP"
       ]

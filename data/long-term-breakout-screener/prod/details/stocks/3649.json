@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3649",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "VIDHIING",
     "companyName": "Vidhi Specialty",
     "screenerCompanyLink": "https://www.screener.in/company/VIDHIING/",
-    "marketCap": 1354.0,
-    "peRatio": 22.4,
-    "description": "Vidhi Specialty Food Ingredients Limited, incorporated in 1994, is a leading manufacturer of Superior Synthetic and Natural Food Grade Colours. The company is Asia’s 2nd largest food colour manufacture. The company’s products have applications in industries of Food & Beverage, Confectionary, Pharmaceuticals, Pet Foods, Cosmetics, Inkjet Inks, Personal Care, and Home Care. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VIDHIING.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VIDHIING.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3649: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21507,6 +21508,22 @@
         308.48915361821844,
         273.3767477334204,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        278.25,
+        279.3999938964844,
+        282.54998779296875,
+        270.0,
+        278.25,
+        317.784473230996,
+        26583,
+        51184.33106668843,
+        39.944360580159525,
+        331.42708169675797,
+        306.979775044955,
+        273.3767477334204,
+        "UP"
       ]
     ]
   },
@@ -25688,10 +25705,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 275.6000061035156,
-      "holdWeeks": 16,
-      "returnPct": -22.584267948450666,
+      "exitDate": "2027-01-01",
+      "exitPrice": 278.25,
+      "holdWeeks": 17,
+      "returnPct": -21.83988764044944,
       "momentumScore": 64.27501973016649,
       "fundamentalsScore": 68.29268292682927,
       "fundamentalsQuarter": "2026-06-30",

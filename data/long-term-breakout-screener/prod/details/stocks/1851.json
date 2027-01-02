@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1851",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "LAOPALA",
     "companyName": "La Opala RG",
     "screenerCompanyLink": "https://www.screener.in/company/LAOPALA/",
-    "marketCap": 1665.0,
-    "peRatio": 17.9,
-    "description": "La Opala RG is a leading manufacturer and marketer of tablewares (opal and glass) in India.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 2:1 on 2018-03-22 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for LAOPALA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for LAOPALA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1851: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20867,6 +20868,22 @@
         17.417409958225132,
         184.71330488464045,
         171.88778283522527,
+        177.8021273538564,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        145.39999389648438,
+        145.60000610351562,
+        154.64999389648438,
+        144.0,
+        145.39999389648438,
+        175.48124335551321,
+        23004,
+        40785.66869374403,
+        16.666453773026326,
+        183.53435151255593,
+        170.79414429266743,
         177.8021273538564,
         "DOWN"
       ]

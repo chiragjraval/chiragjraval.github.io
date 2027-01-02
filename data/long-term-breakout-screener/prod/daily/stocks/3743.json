@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3743",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "AYMSYNTEX",
     "companyName": "AYM Syntex",
     "screenerCompanyLink": "https://www.screener.in/company/AYMSYNTEX/",
-    "marketCap": 1396.0,
-    "peRatio": 34.3,
+    "marketCap": 1451.0,
+    "peRatio": 35.6,
     "description": "Incorporated in 1985, AYM Syntex Ltd is a manufacturer and exporter of Polyester Filament Yarn, Nylon Filament Yarn and Bulk, Continuous Filament Yarn [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for AYMSYNTEX.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -77536,6 +77537,58 @@
         264.69751290162,
         252.35728604094595,
         257.1070205385339,
+        265.4098872308568,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        236.64999389648438,
+        239.89999389648438,
+        232.5,
+        236.4499969482422,
+        3248,
+        263.7250611759284,
+        251.57856894130103,
+        256.2969411820519,
+        265.4098872308568,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        235.64999389648438,
+        240.0,
+        234.85000610351562,
+        235.35000610351562,
+        862,
+        262.79466662000965,
+        250.922546869231,
+        255.47549274759953,
+        265.4098872308568,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        232.39999389648438,
+        252.60000610351562,
+        229.10000610351562,
+        249.75,
+        6252,
+        262.39487601151967,
+        250.06676095685003,
+        255.2509636202427,
+        265.4098872308568,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        245.0500030517578,
+        255.6999969482422,
+        243.8000030517578,
+        250.85000610351562,
+        1639,
+        262.1323317345284,
+        249.82100574488564,
+        255.07837705095926,
         265.4098872308568,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273262",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "HITECH",
     "companyName": "Hi-Tech Pipes",
     "screenerCompanyLink": "https://www.screener.in/company/HITECH/consolidated/",
-    "marketCap": 1507.0,
-    "peRatio": 18.3,
+    "marketCap": 1443.0,
+    "peRatio": 17.5,
     "description": "Hi-Tech Pipes business of manufacturing of ERW Steel Round & Section Pipes, cold Rolled Strips & Engineering Products and distribution of the same across india.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for HITECH.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9091,6 +9091,22 @@
         80.15433455102007,
         83.94413114129603,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        70.08999633789062,
+        75.51000213623047,
+        75.83999633789062,
+        68.5,
+        70.08999633789062,
+        82.49374303720651,
+        2883038,
+        5247780.016276904,
+        19.62962962962963,
+        86.49423850699556,
+        79.69730182352909,
+        83.94413114129603,
+        "DOWN"
       ]
     ]
   },
@@ -10044,6 +10060,12 @@
     {
       "peakDate": "2026-06-25",
       "peakPrice": 97.16999816894531,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 87.98999786376953,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

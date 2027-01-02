@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284840",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "BANSALWIRE",
     "companyName": "Bansal Wire Inds",
     "screenerCompanyLink": "https://www.screener.in/company/BANSALWIRE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4032.0,
+    "peRatio": 25.4,
+    "description": "Incorporated in 1985, Bansal Wire Industries Ltd manufactures and sells wires of multiple varieties [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284840: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7934,6 +7933,58 @@
         57.08742482090768,
         54.9602589931673,
         55.90964115115824,
+        55.265509809432444,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        54.61000061035156,
+        55.0099983215332,
+        53.0,
+        54.779998779296875,
+        227000,
+        57.00595711504985,
+        54.88338609147446,
+        55.86534145030093,
+        55.265509809432444,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        54.29999923706055,
+        54.5099983215332,
+        52.52000045776367,
+        52.9900016784668,
+        175929,
+        56.9080763780492,
+        54.79070430191718,
+        55.752583027876064,
+        55.265509809432444,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        53.0,
+        53.63999938964844,
+        50.66999816894531,
+        50.849998474121094,
+        166366,
+        56.77991649615113,
+        54.62910798297711,
+        55.56032481008175,
+        55.265509809432444,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        50.5,
+        51.79999923706055,
+        50.5,
+        51.380001068115234,
+        139314,
+        56.58462562324562,
+        54.46718217972311,
+        55.39639054569091,
         55.265509809432444,
         "DOWN"
       ]

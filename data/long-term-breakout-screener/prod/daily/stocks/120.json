@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:120",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "ALEMBICLTD",
     "companyName": "Alembic",
     "screenerCompanyLink": "https://www.screener.in/company/ALEMBICLTD/consolidated/",
-    "marketCap": 2828.0,
-    "peRatio": 7.97,
+    "marketCap": 2662.0,
+    "peRatio": 7.5,
     "description": "Alembic Limited is engaged in the businesses of Pharmaceuticals, Real Estate, and Power Assets. The company was started in 1907 as the flagship company of the Alembic Group. In 2010, the company demerged its core pharmaceutical business (formulations) into a wholly-owned subsidiary, Alembic Pharma Ltd and after the demerger, APL became the flagship company of the Alembic Group. With its registered office in Vadodra, Alembic Ltd currently holds a 28.41% stake in Alembic Pharma Ltd and a 19.01% stake in another group entity Paushak Limited. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79123,6 +79123,58 @@
         104.92332990012007,
         100.35214419116998,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        109.5999984741211,
+        112.73999786376953,
+        107.16999816894531,
+        110.13999938964844,
+        502112,
+        107.64911631994539,
+        103.20341598083778,
+        105.12790517421922,
+        100.35214419116998,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        110.05999755859375,
+        111.98999786376953,
+        107.30000305175781,
+        107.80000305175781,
+        330745,
+        107.81934696872281,
+        103.36406645420719,
+        105.23269332627956,
+        100.35214419116998,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        107.80000305175781,
+        108.8499984741211,
+        100.0,
+        100.6500015258789,
+        948385,
+        107.85976467481687,
+        103.2321422795324,
+        105.05297992234229,
+        100.35214419116998,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        100.25,
+        101.80000305175781,
+        96.1500015258789,
+        100.30000305175781,
+        839315,
+        107.62212696410867,
+        102.95441126958521,
+        104.86658867251545,
+        114.18484083423579,
+        "DOWN"
       ]
     ]
   },
@@ -79138,7 +79190,7 @@
       "boundaryDate": "2004-11-04",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.040527893964324,
-      "observedAdjCloseRatio": 5.040528573909219,
+      "observedAdjCloseRatio": 5.040528276169714,
       "symbol": "ALEMBICLTD.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 613,
@@ -79151,7 +79203,7 @@
       "boundaryDate": "2007-12-18",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.177319647102306,
-      "observedAdjCloseRatio": 2.1773191007749184,
+      "observedAdjCloseRatio": 2.1773199838243285,
       "symbol": "ALEMBICLTD.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1392,
@@ -79164,7 +79216,7 @@
       "boundaryDate": "2007-12-19",
       "splitRatio": 0.49976986553512875,
       "observedCloseRatio": 0.4594978491202415,
-      "observedAdjCloseRatio": 0.4594978877264337,
+      "observedAdjCloseRatio": 0.459497835225356,
       "symbol": "ALEMBICLTD.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1393,

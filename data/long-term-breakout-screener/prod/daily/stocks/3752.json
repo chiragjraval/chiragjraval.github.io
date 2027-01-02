@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3752",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "WHIRLPOOL",
     "companyName": "Whirlpool India",
     "screenerCompanyLink": "https://www.screener.in/company/WHIRLPOOL/consolidated/",
-    "marketCap": 9612.0,
-    "peRatio": 36.6,
-    "description": "Whirlpool of India Ltd is one of the leading manufacturers and marketers of major home appliances in the country. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3752: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78668,6 +78669,58 @@
         806.2863529214552,
         806.5972921871936,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        750.0,
+        750.3499755859375,
+        733.7999877929688,
+        743.3499755859375,
+        139948,
+        817.5090202607743,
+        794.4329102341146,
+        803.8182596926114,
+        797.7450611374195,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        745.75,
+        762.4500122070312,
+        741.0,
+        751.0999755859375,
+        104812,
+        815.349843474353,
+        792.3375019896395,
+        801.7508760021536,
+        797.7450611374195,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        752.5499877929688,
+        756.2999877929688,
+        737.5999755859375,
+        742.1500244140625,
+        109001,
+        813.0341628593967,
+        790.1909323267492,
+        799.4135877045815,
+        797.7450611374195,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        742.1500244140625,
+        755.9000244140625,
+        731.2000122070312,
+        749.9000244140625,
+        211827,
+        810.7936084105602,
+        787.8775629102897,
+        797.4718793402475,
+        797.7450611374195,
+        "DOWN"
       ]
     ]
   },
@@ -78683,7 +78736,7 @@
       "boundaryDate": "2010-01-08",
       "splitRatio": 0.15035713129360398,
       "observedCloseRatio": 0.14918496333456976,
-      "observedAdjCloseRatio": 0.14918493988798792,
+      "observedAdjCloseRatio": 0.1491849731878112,
       "symbol": "WHIRLPOOL.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1862,

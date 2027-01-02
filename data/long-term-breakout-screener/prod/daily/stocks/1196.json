@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1196",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "GRANULES",
     "companyName": "Granules India",
     "screenerCompanyLink": "https://www.screener.in/company/GRANULES/consolidated/",
-    "marketCap": 23014.0,
-    "peRatio": 32.8,
-    "description": "Granules India Ltd and its subsidiaries are primarily involved in the manufacturing and selling of Active Pharma Ingredients (APIs), Pharmaceutical Formulation Intermediates (PFIs) and Finished Dosages. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for GRANULES.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GRANULES.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1196: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -69034,6 +69035,58 @@
         848.577817785294,
         822.2184943270271,
         835.8383648548847,
+        879.4183546319472,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        845.2000122070312,
+        852.5,
+        832.0999755859375,
+        843.75,
+        551961,
+        848.7316288525374,
+        822.606003396004,
+        836.148625056654,
+        879.4183546319472,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        840.0,
+        860.0,
+        840.0,
+        856.2999877929688,
+        824710,
+        849.173525760281,
+        823.2881209098862,
+        836.9388745757252,
+        879.4183546319472,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        856.2999877929688,
+        859.8499755859375,
+        792.0999755859375,
+        802.4500122070312,
+        1417120,
+        849.5922100671695,
+        822.0650563873784,
+        835.5863701691097,
+        879.4183546319472,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        807.0,
+        821.5999755859375,
+        801.5499877929688,
+        811.9000244140625,
+        706028,
+        848.494475381631,
+        821.26054389348,
+        834.6574938649902,
         879.4183546319472,
         "DOWN"
       ]

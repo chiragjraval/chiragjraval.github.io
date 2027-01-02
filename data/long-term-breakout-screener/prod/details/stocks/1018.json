@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1018",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "63MOONS",
     "companyName": "63 Moons Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/63MOONS/consolidated/",
-    "marketCap": 3816.0,
+    "marketCap": 3869.0,
     "peRatio": null,
     "description": "63 Moons Techs is engaged in Computer Programming, Consultancy and related services.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for 63MOONS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -26482,6 +26483,22 @@
         760.802968944332,
         656.6262598399319,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        822.4500122070312,
+        847.7000122070312,
+        863.4000244140625,
+        811.5499877929688,
+        822.4500122070312,
+        801.2612050484546,
+        40101,
+        143957.40543873917,
+        71.93418116267847,
+        850.925994572551,
+        762.7930481148667,
+        656.6262598399319,
+        "UP"
       ]
     ]
   },
@@ -29908,10 +29925,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 845.75,
-      "holdWeeks": 1,
-      "returnPct": -12.175493250259606,
+      "exitDate": "2027-01-01",
+      "exitPrice": 822.4500122070312,
+      "holdWeeks": 2,
+      "returnPct": -14.5950143087195,
       "momentumScore": 79.71911708980674,
       "fundamentalsScore": 55.0,
       "fundamentalsQuarter": "2026-09-30",
@@ -29947,10 +29964,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 845.75,
-      "holdWeeks": 20,
-      "returnPct": -10.875178974602962,
+      "exitDate": "2027-01-01",
+      "exitPrice": 822.4500122070312,
+      "holdWeeks": 21,
+      "returnPct": -13.330523038383358,
       "momentumScore": 79.92628325415495,
       "fundamentalsScore": 53.84615384615385,
       "fundamentalsQuarter": "2026-06-30",

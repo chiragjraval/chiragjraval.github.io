@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1297",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "HCLTECH",
     "companyName": "HCL Technologies",
     "screenerCompanyLink": "https://www.screener.in/company/HCLTECH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 384798.0,
+    "peRatio": 20.2,
+    "description": "HCL Tech is a leading global IT services company, which is ranked amongst the top five Indian IT services companies in terms of revenues. Since its inception into the global landscape after its IPO in 1999, HCL Tech has focused on transformational outsourcing, and offers an integrated portfolio of services including software-led IT solutions, remote infrastructure management, engineering and R&D services and BPO. The company leverages its extensive global offshore infrastructure and network of offices in 46 countries to provide multi-service delivery in key industry verticals.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HCLTECH.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1297: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for HCLTECH.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87482,6 +87482,58 @@
         1394.7855142664744,
         1414.272828949227,
         1544.946330828411,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1392.0,
+        1408.0,
+        1384.9000244140625,
+        1408.0,
+        26420,
+        1434.820672239744,
+        1394.3978479977523,
+        1414.0268356571005,
+        1526.609180655726,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1400.949951171875,
+        1409.199951171875,
+        1385.050048828125,
+        1395.0,
+        67288,
+        1433.81593808022,
+        1394.031267638159,
+        1413.280685239175,
+        1521.5132223069504,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1403.3499755859375,
+        1422.0,
+        1398.1500244140625,
+        1409.0,
+        113002,
+        1433.352567959427,
+        1394.192787511724,
+        1413.1128152297956,
+        1521.5132223069504,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1402.5999755859375,
+        1435.0,
+        1395.449951171875,
+        1435.0,
+        99288,
+        1433.4171731374888,
+        1394.242088047416,
+        1413.9711362011763,
+        1521.5132223069504,
         "DOWN"
       ]
     ]

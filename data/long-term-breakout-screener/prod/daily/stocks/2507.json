@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2507",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "POLYMED",
     "companyName": "Poly Medicure",
     "screenerCompanyLink": "https://www.screener.in/company/POLYMED/consolidated/",
-    "marketCap": 20212.0,
-    "peRatio": 64.0,
-    "description": "Poly Medicure Limited is an India-based manufacturer and exporter of medical devices. The Company exports plastic medical disposables/surgical devices. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for POLYMED.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for POLYMED.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2507: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -77561,6 +77563,58 @@
         1701.379035084324,
         1638.19989122939,
         1672.6849830453045,
+        1772.9295067821909,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1971.199951171875,
+        1992.5,
+        1933.949951171875,
+        1986.0999755859375,
+        10929,
+        1712.79554351239,
+        1649.797932795762,
+        1684.9757670665058,
+        1772.9295067821909,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2006.949951171875,
+        2006.949951171875,
+        1954.1500244140625,
+        1977.800048828125,
+        7842,
+        1724.3310104794286,
+        1661.7333089376564,
+        1696.4590722336281,
+        1772.9295067821909,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1974.949951171875,
+        1974.949951171875,
+        1840.0,
+        1888.3499755859375,
+        32738,
+        1734.1592042320735,
+        1668.7241595675523,
+        1703.9842056984246,
+        1772.9295067821909,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1871.4000244140625,
+        1945.449951171875,
+        1871.4000244140625,
+        1935.699951171875,
+        110415,
+        1742.4451158767718,
+        1676.672232698788,
+        1713.0710976777757,
         1772.9295067821909,
         "UP"
       ]

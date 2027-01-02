@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3316",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SWARAJENG",
     "companyName": "Swaraj Engines",
     "screenerCompanyLink": "https://www.screener.in/company/SWARAJENG/",
-    "marketCap": 4259.0,
-    "peRatio": 19.8,
-    "description": "Swaraj Engines was established in 1989  it manufactures diesel engines specifically for tractors in the range of 22 HP to above 65 HP and hi-tech engine components. [1] [2] [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for SWARAJENG.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SWARAJENG.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3316: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         3713.9648082898375,
         3535.1789927423397,
         3936.2109855018357,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3508.199951171875,
+        3500.0,
+        3539.800048828125,
+        3468.10009765625,
+        3508.199951171875,
+        3602.880794503783,
+        13988,
+        101799.23840824726,
+        19.48395510615422,
+        3707.134817722712,
+        3532.5484478370026,
+        3917.1949894907148,
         "DOWN"
       ]
     ]

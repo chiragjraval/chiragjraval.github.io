@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:648",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CHOLAFIN",
     "companyName": "Cholaman.Inv.&Fn",
     "screenerCompanyLink": "https://www.screener.in/company/CHOLAFIN/consolidated/",
-    "marketCap": 153402.0,
-    "peRatio": 24.7,
-    "description": "Cholamandalam Investment & Finance Company is one of the premier diversified non-banking finance companies in India, engaged in providing vehicle finance, home loans and Loan against property. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CHOLAFIN.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CHOLAFIN.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 648: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22563,6 +22564,22 @@
         1634.9026496768518,
         1510.3479775588821,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1739.0,
+        1754.0,
+        1765.0999755859375,
+        1675.25,
+        1739.0,
+        1694.1553296858679,
+        850779,
+        800673.5165798013,
+        26.830028041675398,
+        1741.6242081267378,
+        1636.4848987091323,
+        1510.3479775588821,
+        "UP"
       ]
     ]
   },
@@ -24802,6 +24819,12 @@
     {
       "peakDate": "2026-08-07",
       "peakPrice": 1952.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1905.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

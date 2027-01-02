@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2205",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "NFL",
     "companyName": "Natl.Fertilizer",
     "screenerCompanyLink": "https://www.screener.in/company/NFL/consolidated/",
-    "marketCap": 3000.0,
-    "peRatio": 7.38,
-    "description": "National Fertilizers Limited is engaged in production and marketing of Neem Coated Urea, Bio-Fertilizers (solid & liquid) and other allied Industrial products. It is also engaged in trading of Imported and Domestic Fertilizers, Compost, Seeds and other Agro products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2205: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20895,6 +20897,22 @@
         26.460243763499204,
         74.43499028244136,
         69.96948837326356,
+        70.64726258065986,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        59.720001220703125,
+        62.959999084472656,
+        62.959999084472656,
+        58.2400016784668,
+        59.720001220703125,
+        71.29537660821886,
+        117711,
+        422369.44738326734,
+        20.56492572136773,
+        73.98499062761907,
+        69.50950850287938,
         70.64726258065986,
         "DOWN"
       ]

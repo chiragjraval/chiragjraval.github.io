@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286142",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "DEEPA",
     "companyName": "Deepa Jewellers",
     "screenerCompanyLink": "https://www.screener.in/company/DEEPA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1659.0,
+    "peRatio": 14.5,
+    "description": "Incorporated in 2016, Deepa Jewellers Ltd. is engaged in the retail and wholesale trading of gold and diamond jewellery, offering a wide range of traditional and contemporary designs. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286142: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -980,6 +979,58 @@
         186.59970776031585,
         191.1023828741432,
         189.16180369339185,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        173.0,
+        175.8000030517578,
+        168.41000366210938,
+        169.33999633789062,
+        299175,
+        196.1768093623525,
+        185.88638603097442,
+        190.2489559511529,
+        189.16180369339185,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        169.0,
+        172.58999633789062,
+        168.0,
+        168.72000122070312,
+        437077,
+        195.25183630256967,
+        185.18495912779898,
+        189.40468321662547,
+        189.16180369339185,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        168.97000122070312,
+        170.0,
+        165.1999969482422,
+        168.22999572753906,
+        318484,
+        194.2615682122728,
+        184.40123512075755,
+        188.5743033150927,
+        188.86857479477436,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        168.0,
+        173.0,
+        167.89999389648438,
+        171.05999755859375,
+        323672,
+        193.42778122355622,
+        183.75412762176643,
+        187.88746779523,
+        188.86857479477436,
         "DOWN"
       ]
     ]

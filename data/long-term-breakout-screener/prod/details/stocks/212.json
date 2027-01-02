@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:212",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "APCOTEXIND",
     "companyName": "Apcotex Industri",
     "screenerCompanyLink": "https://www.screener.in/company/APCOTEXIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2535.0,
+    "peRatio": 14.5,
+    "description": "Apcotex Industries Ltd is a leading producer of Synthetic Rubber (Nitrile Rubber, High Styrene Rubber, Nitrile Polyblends and Nitrile Powder) and Synthetic Latex (XSB Latex, VP Latex, Styrene Acrylics, and Nitrile Latex) in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for APCOTEXIND.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 212: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for APCOTEXIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20388,6 +20387,22 @@
         521.3232951602546,
         477.7308681312153,
         614.6134981013931,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        488.0,
+        481.1499938964844,
+        494.95001220703125,
+        476.5,
+        488.0,
+        495.78826912750054,
+        134939,
+        1224769.8105097797,
+        28.41091492776886,
+        520.2890487699322,
+        477.68259879273626,
+        613.4921553102968,
         "DOWN"
       ]
     ]

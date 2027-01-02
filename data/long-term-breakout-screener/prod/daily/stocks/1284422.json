@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284422",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "JIOFIN",
     "companyName": "Jio Financial",
     "screenerCompanyLink": "https://www.screener.in/company/JIOFIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 137981.0,
+    "peRatio": 80.6,
+    "description": "JFSL was originally incorporated as Reliance Strategic Investments Private Limited in July, 1999 under the Companies Act 1956.  Jio Financial Services Limited was incorporated in  July, 23. JFSL is a NBFC-ND-SI registered with RBI. The company is a holding company and will operate its financial services business through its consumer-facing subsidiaries namely Jio Finance Limited (JFL), Jio Insurance Broking Limited (JIBL), and Jio Payment Solutions Limited (JPSL) and joint venture namely Jio Payments Bank Limited (JPBL). [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284422: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10768,6 +10768,58 @@
         215.45503628013026,
         217.27202261205758,
         215.6799785243025,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        203.02999877929688,
+        204.10000610351562,
+        200.52999877929688,
+        203.8000030517578,
+        10358943,
+        219.23737906817607,
+        214.8697406918623,
+        216.7437081194968,
+        214.55102908176536,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        203.8000030517578,
+        203.9499969482422,
+        200.3800048828125,
+        201.61000061035156,
+        9820504,
+        218.6378738870022,
+        214.30151575817408,
+        216.15022939364798,
+        214.24842251147945,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        202.5,
+        204.85000610351562,
+        194.3000030517578,
+        197.36000061035156,
+        25530900,
+        218.0971731896106,
+        213.51714271086365,
+        215.41335767665595,
+        213.61508492952095,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        197.36000061035156,
+        199.88999938964844,
+        195.8300018310547,
+        199.88999938964844,
+        8649020,
+        217.3831663739258,
+        212.823529343028,
+        214.80459852814585,
+        211.7140721946255,
         "DOWN"
       ]
     ]

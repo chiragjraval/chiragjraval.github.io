@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2490",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PIXTRANS",
     "companyName": "Pix Transmission",
     "screenerCompanyLink": "https://www.screener.in/company/PIXTRANS/consolidated/",
-    "marketCap": 2166.0,
-    "peRatio": 15.4,
-    "description": "PIX Transmissions Ltd. is the leading manufacturer of Belts and related mechanical Power Transmission products in India. The Company features state-of-the-art Belt manufacturing units as well as an ultra-sophisticated, automated Rubber Mixing facility. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2490: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21986,6 +21987,22 @@
         1605.2795650217838,
         1529.7335192228754,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1614.800048828125,
+        1615.0,
+        1623.949951171875,
+        1586.199951171875,
+        1614.800048828125,
+        1654.0874497904888,
+        988,
+        11766.254574594914,
+        27.576078548135946,
+        1723.2853865084337,
+        1604.531344870807,
+        1529.7335192228754,
+        "UP"
       ]
     ]
   },
@@ -25553,10 +25570,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1620.8499755859375,
-      "holdWeeks": 18,
-      "returnPct": -14.27022692429497,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1614.800048828125,
+      "holdWeeks": 19,
+      "returnPct": -14.59021881489817,
       "momentumScore": 76.68090922360372,
       "fundamentalsScore": 68.25396825396825,
       "fundamentalsQuarter": "2026-06-30",
@@ -25592,10 +25609,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1620.8499755859375,
-      "holdWeeks": 30,
-      "returnPct": 7.3410579858236735,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1614.800048828125,
+      "holdWeeks": 31,
+      "returnPct": 6.940400584644046,
       "momentumScore": 63.5993794290205,
       "fundamentalsScore": 67.74193548387098,
       "fundamentalsQuarter": "2026-03-31",
@@ -25631,10 +25648,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1620.8499755859375,
-      "holdWeeks": 25,
-      "returnPct": -8.779581964907146,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1614.800048828125,
+      "holdWeeks": 26,
+      "returnPct": -9.120068040880858,
       "momentumScore": 74.07074376317061,
       "fundamentalsScore": 67.74193548387098,
       "fundamentalsQuarter": "2026-03-31",

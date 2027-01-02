@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3225",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SUBROS",
     "companyName": "Subros",
     "screenerCompanyLink": "https://www.screener.in/company/SUBROS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3991.0,
+    "peRatio": 22.7,
+    "description": "Subros Limited was incorporated in 1985 as a joint venture public limited company with Suri family of India (36.79% ownership), Denso Corporation, Japan (20% ownership) & Suzuki Motor Corporation, Japan (11.96% ownership). It is engaged in the business of manufacturing and supplying Auto Air Conditioning products for all major Automakers in Passenger and Commercial Vehicle Space. It has a technical collaboration with Denso Corporation [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SUBROS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3225: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SUBROS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79031,58 @@
         660.341532706283,
         639.8462987940414,
         648.2575136351983,
+        593.1981249471041,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        636.5999755859375,
+        636.5999755859375,
+        620.3499755859375,
+        626.2999877929688,
+        2940,
+        659.4104912505832,
+        639.081737099606,
+        647.396434190405,
+        593.1981249471041,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        629.25,
+        634.0499877929688,
+        616.9000244140625,
+        621.7999877929688,
+        1898,
+        658.4159617032258,
+        638.2118660138984,
+        646.3926519787409,
+        593.1981249471041,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        626.1500244140625,
+        626.2000122070312,
+        606.0499877929688,
+        608.0,
+        3979,
+        657.1525911347476,
+        636.9506158875874,
+        644.8870577834962,
+        593.1981249471041,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        604.9000244140625,
+        610.7000122070312,
+        598.2000122070312,
+        603.3499755859375,
+        2738,
+        655.3309213728763,
+        635.430984370703,
+        643.2581525992782,
         593.1981249471041,
         "UP"
       ]

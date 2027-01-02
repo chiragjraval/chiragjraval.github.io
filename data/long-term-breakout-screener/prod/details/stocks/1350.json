@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1350",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "HINDUNILVR",
     "companyName": "Hind. Unilever",
     "screenerCompanyLink": "https://www.screener.in/company/HINDUNILVR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 501591.0,
+    "peRatio": 44.8,
+    "description": "Hindustan Unilever is in the FMCG business comprising primarily of Home Care, Beauty & Personal Care and Foods & Refreshment segments. The Company has manufacturing facilities across the country and sells primarily in India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 28 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HINDUNILVR.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1350: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for HINDUNILVR.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25906,6 +25906,22 @@
         35.840244329361774,
         2179.035289756194,
         2082.626406149931,
+        1935.3532075454773,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        2122.0,
+        2125.0,
+        2166.60009765625,
+        2103.60009765625,
+        2122.0,
+        2128.95742124057,
+        4286123,
+        7986782.359793438,
+        33.80647252974395,
+        2178.547635164039,
+        2083.4489038560614,
         1935.3532075454773,
         "UP"
       ]

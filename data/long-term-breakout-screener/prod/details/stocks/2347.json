@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2347",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ORCHPHARMA",
     "companyName": "Orchid Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/ORCHPHARMA/consolidated/",
-    "marketCap": 6377.0,
-    "peRatio": 122.0,
-    "description": "Orchid Pharma is a pharmaceutical company engaged in the development and manufacture of active pharmaceutical ingredients (APIs) and finished dosage forms. It is also engaged in research of new drugs. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ORCHPHARMA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ORCHPHARMA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2347: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20867,6 +20868,22 @@
         865.248579507343,
         832.5723215775683,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1013.7000122070312,
+        1070.5999755859375,
+        1091.6500244140625,
+        984.0,
+        1013.7000122070312,
+        914.0577936682563,
+        24907,
+        48050.154344643066,
+        59.08523610155177,
+        964.6876264581623,
+        869.9054979580355,
+        832.5723215775683,
+        "UP"
       ]
     ]
   },
@@ -23991,10 +24008,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1080.5,
-      "holdWeeks": 28,
-      "returnPct": 28.165591085370224,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1013.7000122070312,
+      "holdWeeks": 29,
+      "returnPct": 20.24198171935325,
       "momentumScore": 54.030746364674954,
       "fundamentalsScore": 61.53846153846154,
       "fundamentalsQuarter": "2026-03-31",
@@ -24030,10 +24047,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1080.5,
-      "holdWeeks": 27,
-      "returnPct": 14.441558233349205,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1013.7000122070312,
+      "holdWeeks": 28,
+      "returnPct": 7.366412751631435,
       "momentumScore": 66.72171001330214,
       "fundamentalsScore": 61.53846153846154,
       "fundamentalsQuarter": "2026-03-31",

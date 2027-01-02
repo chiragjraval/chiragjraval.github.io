@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2484",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "SWANDEF",
     "companyName": "Swan Defence",
     "screenerCompanyLink": "https://www.screener.in/company/SWANDEF/consolidated/",
-    "marketCap": 12896.0,
-    "peRatio": 36.9,
-    "description": "Incorporated in 1997, Swan Defence and Heavy Industries Ltd is engaged in the construction of vessels, repairs, and refits of ships and rigs and heavy engineering [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SWANDEF.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SWANDEF.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2484: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -55216,6 +55217,58 @@
         2694.6571373756847,
         2577.6346607327055,
         2645.7977337727093,
+        2698.174952720799,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        2524.89990234375,
+        2549.89990234375,
+        2452.199951171875,
+        2467.10009765625,
+        5330,
+        2688.980383060707,
+        2572.715652514634,
+        2638.7899833367696,
+        2698.174952720799,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        2440.10009765625,
+        2464.0,
+        2401.10009765625,
+        2409.89990234375,
+        3750,
+        2680.157622940679,
+        2565.9856307554815,
+        2629.8139017292006,
+        2698.174952720799,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        2400.0,
+        2465.0,
+        2371.10009765625,
+        2379.39990234375,
+        4027,
+        2671.720069099868,
+        2558.3430608300214,
+        2619.9937448905553,
+        2698.174952720799,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2380.0,
+        2419.800048828125,
+        2311.699951171875,
+        2360.5,
+        3608,
+        2661.840852618623,
+        2548.670782019898,
+        2609.8175196007296,
         2698.174952720799,
         "DOWN"
       ]

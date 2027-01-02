@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3341",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "KRISHNAGVK",
     "companyName": "Krishna GVK Luxury Hotels",
     "screenerCompanyLink": "https://www.screener.in/company/KRISHNAGVK/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1800.0,
+    "peRatio": 12.6,
+    "description": "TajGVK Hotels & Resorts Limited, incorporated in 1995, is a joint venture between the Hyderabad-based GVK Group and Indian Hotels Company Limited (IHCL). The Company is engaged in the business of owning, operating & managing hotels, palaces, and resorts under the brand name of “ TAJ ” [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KRISHNAGVK.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3341: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for KRISHNAGVK.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78657,6 +78656,58 @@
         304.73355579234504,
         308.0099650853893,
         307.54405514105355,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        287.70001220703125,
+        290.95001220703125,
+        285.5,
+        286.29998779296875,
+        12557,
+        312.01628831137685,
+        303.97929870244917,
+        307.158593426863,
+        307.54405514105355,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        286.5,
+        288.75,
+        282.20001220703125,
+        284.45001220703125,
+        17094,
+        311.1038848481856,
+        303.1252090359622,
+        306.26806083000685,
+        306.66746842642357,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        284.20001220703125,
+        286.5,
+        281.1000061035156,
+        282.6499938964844,
+        19334,
+        310.13902661884504,
+        302.26147558763097,
+        305.3418621267315,
+        304.4932173113203,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        282.0,
+        300.25,
+        278.20001220703125,
+        293.95001220703125,
+        120754,
+        309.75122165340014,
+        301.31788878839177,
+        304.89512291419425,
+        304.4932173113203,
         "DOWN"
       ]
     ]

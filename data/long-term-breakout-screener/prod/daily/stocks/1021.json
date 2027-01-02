@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1021",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "FCL",
     "companyName": "Fineotex Chem",
     "screenerCompanyLink": "https://www.screener.in/company/FCL/consolidated/",
-    "marketCap": 5067.0,
-    "peRatio": 38.8,
+    "marketCap": 4700.0,
+    "peRatio": 36.0,
     "description": "Incorporated in 1979, Fineotex Chemicals  Ltd is engaged in the business of manufacturing auxiliaries and specialty chemicals for textiles, construction, water treatment, fertilizer, leather, and paint industries [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for FCL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -50627,6 +50628,58 @@
         46.90808856875635,
         47.93457879886373,
         50.47281613494405,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        45.439998626708984,
+        45.45000076293945,
+        43.27000045776367,
+        43.5,
+        526473,
+        49.27556202928234,
+        46.76541844675664,
+        47.760673747927896,
+        50.47281613494405,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        43.619998931884766,
+        44.36000061035156,
+        41.97999954223633,
+        42.38999938964844,
+        457435,
+        49.082794914814464,
+        46.577754960304866,
+        47.55005906721106,
+        50.23701564924674,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        42.439998626708984,
+        42.83000183105469,
+        40.33000183105469,
+        40.52000045776367,
+        432785,
+        48.83758734290232,
+        46.33274503366761,
+        47.27437049429156,
+        48.69031584671221,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        40.540000915527344,
+        40.59000015258789,
+        38.540000915527344,
+        39.060001373291016,
+        711819,
+        48.51415255112528,
+        46.02714722511308,
+        46.952238371899384,
+        46.57928291926755,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1572",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "JAICORPLTD",
     "companyName": "Jai Corp",
     "screenerCompanyLink": "https://www.screener.in/company/JAICORPLTD/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1339.0,
+    "peRatio": 13.6,
+    "description": "Jai Corp Ltd, incorporated in 1985, is engaged in the manufacturing businesses of Steel, Plastic Processing and Spinning yarn. It is also involved in Investment Advisory Services, Development of Land and Buildings. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1572: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 1 date(s) (2003-12-12): calculated value must be positive (received -0.1826089778612623); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 1 date(s) (2003-12-12): calculated value must be positive (received -0.1826089778612623); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79075,6 +79074,58 @@
         87.49150725051837,
         85.63737721118014,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        79.0,
+        79.25,
+        77.51000213623047,
+        78.19999694824219,
+        211935,
+        88.67400938260579,
+        86.08867336188976,
+        87.12713429748794,
+        84.89759888798181,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        78.19999694824219,
+        78.19999694824219,
+        76.81999969482422,
+        77.11000061035156,
+        186015,
+        88.26326379694447,
+        85.7251959631813,
+        86.73430552544338,
+        83.78983553543851,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        77.11000061035156,
+        78.12000274658203,
+        73.75,
+        74.58999633789062,
+        288807,
+        87.86548885379301,
+        85.25558043521342,
+        86.25805810632366,
+        82.8978556897804,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        74.69999694824219,
+        77.19999694824219,
+        74.0,
+        76.38999938964844,
+        318447,
+        87.4472342692616,
+        84.81418512402858,
+        85.87107541155208,
+        82.8265664434342,
+        "DOWN"
       ]
     ]
   },
@@ -79090,7 +79141,7 @@
       "boundaryDate": "2006-12-18",
       "splitRatio": 19.890463389447703,
       "observedCloseRatio": 19.04738968989742,
-      "observedAdjCloseRatio": 19.04738877815352,
+      "observedAdjCloseRatio": 19.047391004243124,
       "symbol": "JAICORPLTD.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1143,
@@ -79115,7 +79166,7 @@
       "boundaryDate": "2007-10-05",
       "splitRatio": 0.09998096957481505,
       "observedCloseRatio": 0.09523608956969987,
-      "observedAdjCloseRatio": 0.09523607660068825,
+      "observedAdjCloseRatio": 0.09523605166694753,
       "symbol": "JAICORPLTD.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1341,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285861",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "AMAGI",
     "companyName": "Amagi Media Labs",
     "screenerCompanyLink": "https://www.screener.in/company/AMAGI/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 13605.0,
+    "peRatio": 78.2,
+    "description": "Founded in 2008, Amagi Media Labs Ltd. is engaged in cloud-based broadcast and connected TV technology. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285861: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -819,6 +818,22 @@
         null,
         479.0930523269292,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        599.2999877929688,
+        565.25,
+        608.3499755859375,
+        565.25,
+        599.2999877929688,
+        490.51599975585935,
+        2184676,
+        3117385.52,
+        8.695652173913043,
+        518.8909985351562,
+        466.847998046875,
+        479.0930523269292,
+        "UP"
       ]
     ]
   },
@@ -1058,10 +1073,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 569.0,
-      "holdWeeks": 26,
-      "returnPct": 15.87415011603579,
+      "exitDate": "2027-01-01",
+      "exitPrice": 599.2999877929688,
+      "holdWeeks": 27,
+      "returnPct": 22.044598857751986,
       "momentumScore": null,
       "fundamentalsScore": 83.33333333333334,
       "fundamentalsQuarter": "2026-03-31",

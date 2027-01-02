@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:524",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "BODALCHEM",
     "companyName": "Bodal Chemicals",
     "screenerCompanyLink": "https://www.screener.in/company/BODALCHEM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1736.0,
+    "peRatio": 12.0,
+    "description": "Bodal Chemicals Limited is one of India’s leading integrated Dyestuff companies and is the largest domestic manufacturer of Dye Intermediates. It offers a wide range of Dyestuffs, Dye Intermediates, Basic Chemicals, and its variants to diverse customers across India and the world. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BODALCHEM.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 524: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BODALCHEM.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87471,6 +87470,58 @@
         146.3414450633677,
         138.73593590561293,
         142.3270792387769,
+        148.3624617408967,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        128.0,
+        134.4499969482422,
+        126.0999984741211,
+        134.4499969482422,
+        16296,
+        145.87511376473532,
+        138.24040894751522,
+        142.01817405091276,
+        148.3624617408967,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        140.64999389648438,
+        141.14999389648438,
+        130.3000030517578,
+        133.89999389648438,
+        32237,
+        145.68981494637254,
+        137.92902048101493,
+        141.69981404485677,
+        148.3624617408967,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        130.0,
+        134.1999969482422,
+        127.25,
+        127.4000015258789,
+        14025,
+        145.23923384840663,
+        137.5102353641124,
+        141.13903708332822,
+        148.3624617408967,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        127.0,
+        133.75,
+        126.0,
+        133.60000610351562,
+        46546,
+        144.78867565827304,
+        137.0588535851276,
+        140.84338880961008,
         148.3624617408967,
         "DOWN"
       ]

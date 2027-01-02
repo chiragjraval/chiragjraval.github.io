@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:689",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "JWL",
     "companyName": "Jupiter Wagons",
     "screenerCompanyLink": "https://www.screener.in/company/JWL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 8139.0,
+    "peRatio": 47.2,
+    "description": "Commercial Engineers & Body Builders Company Ltd (CEBBCO) is primarily involved in the business of manufacturing metal fabrication comprising load bodies for commercial vehicles, rail freight wagons, and components. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 689: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -51939,6 +51939,58 @@
         203.44216833918864,
         206.58311992417276,
         218.21027888507143,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        196.49000549316406,
+        197.94000244140625,
+        194.1199951171875,
+        195.0800018310547,
+        620720,
+        210.73318533124373,
+        203.076592918718,
+        206.1320172538544,
+        216.35075307175958,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        195.39999389648438,
+        195.4499969482422,
+        191.0500030517578,
+        191.3800048828125,
+        466665,
+        210.13384461034173,
+        202.6049619435431,
+        205.55350696479394,
+        212.85867703216175,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        191.99000549316406,
+        194.8000030517578,
+        181.10000610351562,
+        182.2100067138672,
+        1170304,
+        209.53251749039728,
+        201.7616303419734,
+        204.63807558240467,
+        209.70781299105496,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        181.89999389648438,
+        188.6999969482422,
+        181.3300018310547,
+        187.14999389648438,
+        949993,
+        208.71555590050886,
+        200.96039000821187,
+        203.9522684574666,
+        206.8080254968811,
         "DOWN"
       ]
     ]

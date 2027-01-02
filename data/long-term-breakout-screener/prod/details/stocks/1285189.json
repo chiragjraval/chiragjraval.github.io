@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285189",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ROSSTECH",
     "companyName": "Rossell Techsys",
     "screenerCompanyLink": "https://www.screener.in/company/ROSSTECH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6143.0,
+    "peRatio": 202.0,
+    "description": "Incorporated in 2020, Rossell Techsys Inc Ltd is in the business of aerospace and defence [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1285189: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1748,6 +1747,22 @@
         1086.9573393057312,
         1226.6718061867302,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1534.5999755859375,
+        1689.949951171875,
+        1689.949951171875,
+        1466.25,
+        1534.5999755859375,
+        1166.7826410318708,
+        44201,
+        101127.76441722612,
+        51.85185185185185,
+        1241.1939305089243,
+        1101.8315612937417,
+        1226.6718061867302,
+        "UP"
       ]
     ]
   },
@@ -2079,10 +2094,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1668.25,
-      "holdWeeks": 36,
-      "returnPct": 82.3224043715847,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1534.5999755859375,
+      "holdWeeks": 37,
+      "returnPct": 67.71584432633198,
       "momentumScore": 45.34883720930233,
       "fundamentalsScore": 85.71428571428571,
       "fundamentalsQuarter": "2026-03-31",
@@ -2118,10 +2133,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1668.25,
-      "holdWeeks": 15,
-      "returnPct": 44.56239168110918,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1534.5999755859375,
+      "holdWeeks": 16,
+      "returnPct": 32.98093375961331,
       "momentumScore": 57.8125,
       "fundamentalsScore": 87.5,
       "fundamentalsQuarter": "2026-06-30",

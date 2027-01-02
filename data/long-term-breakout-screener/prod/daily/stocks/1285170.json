@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285170",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "EIEL",
     "companyName": "Enviro Infra",
     "screenerCompanyLink": "https://www.screener.in/company/EIEL/consolidated/",
-    "marketCap": 2633.0,
-    "peRatio": 15.2,
-    "description": "Established in 2009, Enviro Infra Engineers is engaged in the design, construction, operation, and maintenance of water and Waste-Water Treatment Plants (WWTPs) and water supply projects (WSSPs) for government agencies/entities. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285170: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6698,6 +6700,58 @@
         168.3527396890751,
         170.47121486337926,
         169.58115029842563,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        149.00999450683594,
+        155.14999389648438,
+        144.0,
+        145.39999389648438,
+        1074968,
+        173.65134685739366,
+        167.39773028950353,
+        169.4880297274226,
+        168.29303038577055,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        145.39999389648438,
+        150.6699981689453,
+        143.55999755859375,
+        148.63999938964844,
+        619849,
+        172.75011749706238,
+        166.46291724123256,
+        168.67045991025498,
+        166.09422814065053,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        148.0,
+        150.8300018310547,
+        142.1999969482422,
+        143.10000610351562,
+        499683,
+        171.89050511800326,
+        165.5114301709192,
+        167.66769701587305,
+        166.09422814065053,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        142.52000427246094,
+        150.7899932861328,
+        142.1199951171875,
+        148.0500030517578,
+        1014030,
+        171.06303406577305,
+        164.5941189923415,
+        166.89837568394697,
+        166.09422814065053,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3279",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SUPREMEIND",
     "companyName": "Supreme Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/SUPREMEIND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 36520.0,
+    "peRatio": 32.3,
+    "description": "Supreme Industries Limited is India’s leading plastics product manufacturer, offering a wide and comprehensive range of plastic products in India. The company operates in various product categories viz. Plastic Piping System, Cross Laminated Films & Products, Protective Packaging Products, Industrial Moulded Components, Moulded Furniture, Storage & Material Handling Products, Performance Packaging Films and Composite LPG Cylinders. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SUPREMEIND.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3279: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SUPREMEIND.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22564,6 +22563,22 @@
         3375.7526232604887,
         3556.871791023051,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        2908.800048828125,
+        2913.0,
+        2952.800048828125,
+        2852.60009765625,
+        2908.800048828125,
+        3445.284323422307,
+        14973,
+        98976.57386540422,
+        17.245977247531265,
+        3570.46268949401,
+        3355.2368379426753,
+        3495.099736432465,
+        "DOWN"
       ]
     ]
   },
@@ -26960,7 +26975,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9346573243377456,
-      "observedAdjCloseRatio": 1.934657458693556,
+      "observedAdjCloseRatio": 1.9346574471315292,
       "symbol": "SUPREMEIND.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 650,

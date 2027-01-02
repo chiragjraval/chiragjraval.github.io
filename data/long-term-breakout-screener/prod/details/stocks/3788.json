@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3788",
     "type": "stock",
@@ -14,11 +14,12 @@
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for ZEEL.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 3788: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22563,6 +22564,22 @@
         90.53306436463255,
         82.47345844836299,
         83.51729494581465,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        53.93000030517578,
+        59.45000076293945,
+        59.45000076293945,
+        53.119998931884766,
+        53.93000030517578,
+        84.49047554489493,
+        14300223,
+        5476215.670305194,
+        3.1177805867245354,
+        89.31412069397791,
+        81.32234238889326,
+        77.97706447467068,
         "DOWN"
       ]
     ]

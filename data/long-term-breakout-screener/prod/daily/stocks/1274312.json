@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274312",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "YASHO",
     "companyName": "Yasho Industries",
     "screenerCompanyLink": "https://www.screener.in/company/YASHO/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4370.0,
+    "peRatio": 54.6,
+    "description": "Yasho Industries Ltd is a manufacturer of specialty chemicals, food antioxidants, aroma chemicals, rubber accelerators and lubricant additives. It has a wide geographical presence with exports to Europe, America, Middle East and Asia. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274312: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28022,6 +28021,58 @@
         3598.57886454374,
         3777.9541105468898,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        3750.050048828125,
+        3875.10009765625,
+        3668.75,
+        3788.75,
+        3359,
+        3686.104472089462,
+        3535.458967763175,
+        3606.03655613026,
+        3374.3356838758496,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3813.0,
+        3819.10009765625,
+        3674.39990234375,
+        3711.10009765625,
+        1093,
+        3691.3199868175716,
+        3540.9076318643743,
+        3610.1566950136325,
+        3374.3356838758496,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3715.449951171875,
+        3715.449951171875,
+        3483.10009765625,
+        3495.39990234375,
+        1180,
+        3692.266259929505,
+        3538.6406697385655,
+        3605.656428634422,
+        3374.3356838758496,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3486.550048828125,
+        3538.300048828125,
+        3432.39990234375,
+        3530.050048828125,
+        992,
+        3686.2283692980786,
+        3534.4743651348476,
+        3602.6914725635866,
+        3374.3356838758496,
+        "UP"
       ]
     ]
   },

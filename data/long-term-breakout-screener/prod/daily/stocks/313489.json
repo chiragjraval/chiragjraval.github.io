@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:313489",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "VMART",
     "companyName": "V-Mart Retail",
     "screenerCompanyLink": "https://www.screener.in/company/VMART/",
-    "marketCap": 6128.0,
-    "peRatio": 46.7,
-    "description": "V-Mart Retail is engaged in the business of Value Retailing through the chain of stores situated at various cities in India.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VMART.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VMART.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 313489: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -44412,6 +44413,58 @@
         788.6592740519897,
         763.7697738879206,
         776.0274563196334,
+        801.0634262791309,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        722.2999877929688,
+        747.9000244140625,
+        718.5999755859375,
+        740.8499755859375,
+        206958,
+        787.0608721054043,
+        761.9984092486271,
+        774.6479472712532,
+        801.0634262791309,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        742.7000122070312,
+        780.0999755859375,
+        738.0499877929688,
+        759.0,
+        124603,
+        786.7878957713076,
+        761.0592554660523,
+        774.0343022802236,
+        801.0634262791309,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        760.0,
+        770.0,
+        741.5499877929688,
+        749.8499755859375,
+        116571,
+        786.1295469175309,
+        760.2941861455391,
+        773.0858973118203,
+        801.0634262791309,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        743.1500244140625,
+        758.0999755859375,
+        741.0999755859375,
+        753.8499755859375,
+        77405,
+        785.0303480417821,
+        759.541472005947,
+        772.331547440217,
         801.0634262791309,
         "DOWN"
       ]

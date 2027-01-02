@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1906",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "IZMO",
     "companyName": "IZMO",
     "screenerCompanyLink": "https://www.screener.in/company/IZMO/consolidated/",
-    "marketCap": 1162.0,
-    "peRatio": 21.6,
-    "description": "Izmo ltd. (founded in 1995) is into the business of interactive marketing solutions. It is the World leader in Automotive Interactive Marketing Solutions. [1] The co. offers hi-tech automotive e-retailing solutions in North America, Europe, and Asia. They offer sales performance coaching, OEM-certified CRM and ILM Solutions, etc.It also owns the world's largest collection of Automotive Images and Animation and has a client base of some of the largest automotive retail groups in the world. izmo.ai platform is for AI solutions for Automotive. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for IZMO.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for IZMO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1906: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85764,6 +85766,58 @@
         812.089884035908,
         774.1505575573395,
         788.2541015877387,
+        832.9655036715953,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        731.0999755859375,
+        839.75,
+        715.5499877929688,
+        801.6500244140625,
+        190295,
+        813.1745944658724,
+        771.8524959979525,
+        788.7794318946534,
+        832.9655036715953,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        773.0,
+        784.0,
+        763.0499877929688,
+        774.0,
+        14167,
+        812.0304927221127,
+        771.5072995977571,
+        788.1998463301572,
+        832.9655036715953,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        771.25,
+        771.25,
+        745.0,
+        750.2999877929688,
+        5039,
+        810.4312577134025,
+        770.4677976527471,
+        786.7135773679146,
+        832.9655036715953,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        750.7000122070312,
+        763.0,
+        738.9500122070312,
+        753.2000122070312,
+        5486,
+        808.5712083913082,
+        769.2318060666406,
+        785.3993199106251,
         832.9655036715953,
         "DOWN"
       ]

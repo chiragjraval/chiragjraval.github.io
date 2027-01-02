@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1224",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "GUJALKALI",
     "companyName": "Gujarat Alkalies",
     "screenerCompanyLink": "https://www.screener.in/company/GUJALKALI/consolidated/",
-    "marketCap": 4162.0,
-    "peRatio": 31.4,
-    "description": "Incorporated in 1973, Gujarat Alkalies and Chemicals Ltd is promoted by the Government of Gujarat, with promoter-group shareholding of 47.28% as of FY26. The company operates manufacturing complexes at Vadodara and Dahej, Gujarat, and has 50+ years of operating history in chlor-alkali and allied chemicals. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GUJALKALI.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GUJALKALI.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1224: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -23408,6 +23410,22 @@
         28.61370553891374,
         636.5612791533263,
         584.5824611495178,
+        696.1410713491381,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        558.4000244140625,
+        564.0999755859375,
+        576.0,
+        543.0499877929688,
+        558.4000244140625,
+        605.1175186130024,
+        140810,
+        2981015.227505357,
+        33.003531089960944,
+        634.1863270296665,
+        582.9537367041629,
         696.1410713491381,
         "DOWN"
       ]

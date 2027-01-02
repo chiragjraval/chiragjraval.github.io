@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284767",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "INDGN",
     "companyName": "Indegene",
     "screenerCompanyLink": "https://www.screener.in/company/INDGN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 17252.0,
+    "peRatio": 40.4,
+    "description": "Incorporated in 1998, Indegene Ltd provides solutions consisting of analytics, technology and commercial, medical, regulatory and safety services to life science and health care organizations [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284767: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8481,6 +8480,58 @@
         669.3824598031938,
         649.6419951232884,
         659.0156604472547,
+        657.5599910453341,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        706.1500244140625,
+        716.9000244140625,
+        695.0,
+        711.0499877929688,
+        277659,
+        671.2458937095023,
+        651.4207404125713,
+        661.0562223039494,
+        657.5599910453341,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        707.0499877929688,
+        732.7999877929688,
+        707.0499877929688,
+        724.2999877929688,
+        613587,
+        673.6597797519912,
+        653.602279525528,
+        663.5363699701855,
+        657.5599910453341,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        727.2000122070312,
+        734.5499877929688,
+        707.4500122070312,
+        711.2000122070312,
+        405581,
+        676.0476310477159,
+        655.7139553169595,
+        665.4055324108461,
+        657.5599910453341,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        713.7999877929688,
+        718.5,
+        696.0,
+        716.1500244140625,
+        294720,
+        677.7124298301584,
+        657.2938002064905,
+        667.3955124894037,
         657.5599910453341,
         "UP"
       ]

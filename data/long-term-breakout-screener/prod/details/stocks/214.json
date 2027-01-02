@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:214",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "APLAPOLLO",
     "companyName": "APL Apollo Tubes",
     "screenerCompanyLink": "https://www.screener.in/company/APLAPOLLO/consolidated/",
-    "marketCap": 44287.0,
-    "peRatio": 33.8,
-    "description": "APL Apollo Tubes Limited (APL Apollo) is one of India’s leading branded steel products manufacturers. Headquartered at Delhi NCR, the Company runs 10 manufacturing facilities churning out over 1,500 varieties of MS Black Pipes, Galvanised Tubes, Pre-Galvanised Tubes, Structural ERW Steel Tubes and Hollow Sections to serve industry applications like urban infrastructures, housing, irrigation, solar plants, greenhouses and engineering. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for APLAPOLLO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for APLAPOLLO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 214: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16947,6 +16948,22 @@
         1989.586469068901,
         1851.5065563716664,
         2143.5290296999183,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1573.0,
+        1601.0,
+        1606.0,
+        1536.4000244140625,
+        1573.0,
+        1907.614945273216,
+        222602,
+        1526728.6374343163,
+        13.67604267701261,
+        1974.543862438748,
+        1839.1494374713682,
+        2056.9785986537545,
         "DOWN"
       ]
     ]

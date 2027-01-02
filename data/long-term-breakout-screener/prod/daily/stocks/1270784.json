@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270784",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "AGIIL",
     "companyName": "AGI Infra",
     "screenerCompanyLink": "https://www.screener.in/company/AGIIL/consolidated/",
-    "marketCap": 2413.0,
-    "peRatio": 21.7,
-    "description": "Incorporated in 2005, AGI Infra Ltd is in the business of Real Estate and Construction Services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for AGIIL.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for AGIIL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1270784: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -37717,6 +37719,58 @@
         304.12013675668646,
         310.75265776499293,
         304.6713849718004,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        198.0500030517578,
+        198.0500030517578,
+        198.0500030517578,
+        198.0500030517578,
+        391238,
+        316.49538919958474,
+        299.96052367021866,
+        306.3329458154543,
+        280.8092467797962,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        178.25,
+        178.25,
+        178.25,
+        178.25,
+        41761,
+        311.07400138783635,
+        295.1875619576611,
+        301.31008519524045,
+        258.6733202707619,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        169.35000610351562,
+        169.35000610351562,
+        169.35000610351562,
+        169.35000610351562,
+        70454,
+        305.51619765119636,
+        290.2527558457339,
+        296.1351801328199,
+        244.40099251614663,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        160.89999389648438,
+        160.89999389648438,
+        160.89999389648438,
+        160.89999389648438,
+        147253,
+        299.844973974541,
+        285.1800985143908,
+        290.8318394961009,
+        230.98088532996167,
         "DOWN"
       ]
     ]

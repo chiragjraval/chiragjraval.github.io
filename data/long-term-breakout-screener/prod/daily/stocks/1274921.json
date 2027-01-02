@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274921",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "ACUTAAS",
     "companyName": "Acutaas Chemical",
     "screenerCompanyLink": "https://www.screener.in/company/ACUTAAS/consolidated/",
-    "marketCap": 36793.0,
-    "peRatio": 83.8,
-    "description": "Ami Organics Limited is one of the leading research and development-driven manufacturers of specialty chemicals. The company manufactures different types of Advanced Pharmaceutical Intermediates and Active Pharmaceutical Ingredients (API) for New Chemical Entities, and materials for agrochemicals and fine chemicals. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ACUTAAS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ACUTAAS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274921: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -17007,6 +17009,58 @@
         4048.7151066754323,
         3908.9012714429055,
         3988.0566144407458,
+        4092.6679716723274,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        4540.5,
+        4548.89990234375,
+        4410.2998046875,
+        4490.2001953125,
+        438481,
+        4068.330196701641,
+        3928.563959021125,
+        4007.7485195729714,
+        4092.6679716723274,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        4498.60009765625,
+        4542.0,
+        4436.7998046875,
+        4468.2998046875,
+        405294,
+        4086.905483105498,
+        3948.4947764982376,
+        4025.809354283345,
+        4092.6679716723274,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        4479.89990234375,
+        4533.2998046875,
+        4161.2998046875,
+        4200.0,
+        933668,
+        4104.4111427753805,
+        3956.840071721346,
+        4032.6403599977234,
+        4092.6679716723274,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        4222.89990234375,
+        4271.0,
+        4155.7998046875,
+        4255.0,
+        318148,
+        4110.94403913713,
+        3964.642414190607,
+        4041.360345880166,
         4092.6679716723274,
         "UP"
       ]

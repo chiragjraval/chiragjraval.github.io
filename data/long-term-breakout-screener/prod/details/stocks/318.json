@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:318",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ATULAUTO",
     "companyName": "Atul Auto",
     "screenerCompanyLink": "https://www.screener.in/company/ATULAUTO/consolidated/",
-    "marketCap": 1039.0,
-    "peRatio": 22.7,
-    "description": "Incorporated in 1986, Atul Auto Ltd manufactures and exports Auto rickshaws [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for ATULAUTO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ATULAUTO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 318: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -11313,6 +11314,22 @@
         18.51032448377581,
         464.2834592144491,
         426.9372041680321,
+        466.09185483140635,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        369.70001220703125,
+        384.95001220703125,
+        397.3999938964844,
+        360.1000061035156,
+        369.70001220703125,
+        439.3970593894658,
+        651440,
+        1440171.4484029156,
+        9.646539027982326,
+        461.66057822158774,
+        424.3161375772668,
         466.09185483140635,
         "DOWN"
       ]

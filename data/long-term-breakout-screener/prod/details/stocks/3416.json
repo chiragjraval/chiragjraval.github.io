@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3416",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "THOMASCOOK",
     "companyName": "Thomas Cook (I)",
     "screenerCompanyLink": "https://www.screener.in/company/THOMASCOOK/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5601.0,
+    "peRatio": 24.8,
+    "description": "Established in 1881, Thomas Cook (India) Limited is a leading integrated travel and financial services company in India, offering forex, MICE, leisure travel, insurance, and visa services. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for THOMASCOOK.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3416: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for THOMASCOOK.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20483,22 @@
         110.0829230479323,
         97.19390182120017,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        120.5199966430664,
+        120.80000305175781,
+        123.93000030517578,
+        118.91000366210938,
+        120.5199966430664,
+        115.3750334887321,
+        2792126,
+        13851884.898672394,
+        69.76438848369932,
+        122.05144792814562,
+        110.42908307201768,
+        97.19390182120017,
+        "UP"
       ]
     ]
   },
@@ -22743,6 +22758,12 @@
       "peakPrice": 120.87000274658203,
       "status": "BROKEN",
       "breakoutDate": "2026-11-27"
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 155.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -24512,10 +24533,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 119.95999908447266,
-      "holdWeeks": 3,
-      "returnPct": -7.00775264769562,
+      "exitDate": "2027-01-01",
+      "exitPrice": 120.5199966430664,
+      "holdWeeks": 4,
+      "returnPct": -6.5736460131268215,
       "momentumScore": 85.51877106210975,
       "fundamentalsScore": 67.46987951807229,
       "fundamentalsQuarter": "2026-09-30",

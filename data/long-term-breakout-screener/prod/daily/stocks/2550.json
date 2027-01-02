@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2550",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "PREMEXPLN",
     "companyName": "Prem. Explosives",
     "screenerCompanyLink": "https://www.screener.in/company/PREMEXPLN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3022.0,
+    "peRatio": 109.0,
+    "description": "Premier Explosives Limited is engaged in the manufacturing of industrial explosives and detonators. It also undertakes operation and maintenance (O&M) services of solid propellant plants at the Sriharikota Centre of ISRO and Solid Fuel Complex at Jagdalpur under the umbrella of DRDO. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 2550: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85129,6 +85129,58 @@
         579.0947988063222,
         515.2086257491524,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        553.6500244140625,
+        554.75,
+        532.6500244140625,
+        538.5,
+        17159,
+        589.9905689026184,
+        570.388395724338,
+        577.5028459119566,
+        515.2086257491524,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        586.9500122070312,
+        607.5999755859375,
+        566.0,
+        574.4500122070312,
+        698177,
+        590.6811338705917,
+        570.2163017743641,
+        577.383126943136,
+        515.2086257491524,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        571.5499877929688,
+        572.9500122070312,
+        545.0,
+        556.2999877929688,
+        54276,
+        589.9857957661384,
+        569.2274271949773,
+        576.5563371725411,
+        515.2086257491524,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        553.0,
+        563.0499877929688,
+        536.75,
+        555.1500244140625,
+        11299,
+        588.9294895711121,
+        567.9538025990958,
+        575.7168739271107,
+        515.2086257491524,
+        "UP"
       ]
     ]
   },
@@ -85144,7 +85196,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.81927720533779,
-      "observedAdjCloseRatio": 4.81927716209857,
+      "observedAdjCloseRatio": 4.819278144165161,
       "symbol": "PREMEXPLN.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 468,

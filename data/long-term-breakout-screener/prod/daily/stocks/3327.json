@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3327",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SYMPHONY",
     "companyName": "Symphony",
     "screenerCompanyLink": "https://www.screener.in/company/SYMPHONY/consolidated/",
-    "marketCap": 3476.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Symphony was established in 1988, in Ahmedabad, India. The company is engaged in the manufacturing and trading of residential, commercial, and industrial air coolers in the domestic and international markets. It is the largest air cooler manufacturer in the world. [1] 97% of the revenue comes from the sale of Air coolers. [2]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for SYMPHONY.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SYMPHONY.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3327: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -49809,6 +49810,58 @@
         533.6444276407982,
         492.88478486426516,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        511.3999938964844,
+        511.3999938964844,
+        503.5,
+        506.1000061035156,
+        17647,
+        541.372360467127,
+        526.0405213664541,
+        532.5642542471793,
+        492.88478486426516,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        507.0,
+        510.45001220703125,
+        500.0,
+        501.0,
+        25600,
+        540.159719358888,
+        525.0193244501226,
+        531.3264403551331,
+        492.88478486426516,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        500.0,
+        506.0,
+        490.0,
+        492.3500061035156,
+        25204,
+        538.8201225212846,
+        523.6460176089413,
+        529.7979527374226,
+        538.0864149086332,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        488.0,
+        494.95001220703125,
+        483.5,
+        489.8500061035156,
+        26689,
+        537.0997260383728,
+        522.0716639772181,
+        528.2313665949165,
+        528.7377831833949,
+        "DOWN"
       ]
     ]
   },

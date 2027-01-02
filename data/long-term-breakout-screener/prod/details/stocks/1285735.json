@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285735",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "CRAMC",
     "companyName": "Canara Robeco",
     "screenerCompanyLink": "https://www.screener.in/company/CRAMC/",
-    "marketCap": 4271.0,
-    "peRatio": 18.6,
-    "description": "Incorporated in 1993, Canara Robeco Asset Management Company Ltd is primarily engaged in managing mutual funds and providing investment advisory services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285735: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1040,6 +1042,22 @@
         257.06286474302976,
         239.03969721707577,
         251.7799549371508,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        208.1199951171875,
+        209.14999389648438,
+        214.8000030517578,
+        204.5,
+        208.1199951171875,
+        245.23285015561268,
+        595412,
+        3605606.2111144364,
+        13.513513513513514,
+        255.40549761788185,
+        237.6851992869944,
+        250.02294792591084,
         "DOWN"
       ]
     ]

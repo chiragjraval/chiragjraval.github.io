@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3367",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "TATACONSUM",
     "companyName": "Tata Consumer",
     "screenerCompanyLink": "https://www.screener.in/company/TATACONSUM/consolidated/",
-    "marketCap": 105949.0,
-    "peRatio": 61.6,
+    "marketCap": 107691.0,
+    "peRatio": 62.6,
     "description": "Tata Consumer Products Ltd. is part of Tata Group and is engaged in the food & beverages segment globally. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 43 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for TATACONSUM.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -30083,6 +30084,22 @@
         1063.0907400995939,
         1003.4249720857044,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1089.300048828125,
+        1135.9000244140625,
+        1138.3499755859375,
+        1063.5999755859375,
+        1089.300048828125,
+        1089.4373119916786,
+        184748,
+        317352.54770827934,
+        38.73522237108855,
+        1115.1125429600356,
+        1063.1107101186662,
+        1003.4249720857044,
+        "UP"
       ]
     ]
   },
@@ -32484,6 +32501,12 @@
     {
       "peakDate": "2026-05-15",
       "peakPrice": 1282.6500244140625,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1187.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }
@@ -35154,7 +35177,7 @@
       "boundaryDate": "1992-10-09",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.4158416155704925,
-      "observedAdjCloseRatio": 1.4158420870968234,
+      "observedAdjCloseRatio": 1.415841398081858,
       "symbol": "TATACONSUM.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 461,

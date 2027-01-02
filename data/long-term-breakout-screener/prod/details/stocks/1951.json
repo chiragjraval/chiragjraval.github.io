@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1951",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "POONAWALLA",
     "companyName": "Poonawalla Fin",
     "screenerCompanyLink": "https://www.screener.in/company/POONAWALLA/consolidated/",
-    "marketCap": 49706.0,
-    "peRatio": 45.7,
+    "marketCap": 49805.0,
+    "peRatio": 45.8,
     "description": "Poonawalla Fincorp Limited (erstwhile Magma Fincorp Limited) is a non-deposit taking NBFC registered with RBI. It is engaged in providing consumer and MSME financing, as well as General Insurance services. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -18,7 +18,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for POONAWALLA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20788,6 +20788,22 @@
         443.16439379355563,
         425.92244853304373,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        522.9500122070312,
+        531.9500122070312,
+        536.8499755859375,
+        514.2000122070312,
+        522.9500122070312,
+        463.59064935829764,
+        352069,
+        844142.5237473514,
+        60.47487540102878,
+        480.79808333052523,
+        445.9501043195743,
+        425.92244853304373,
+        "UP"
       ]
     ]
   },
@@ -24615,10 +24631,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 531.9500122070312,
-      "holdWeeks": 0,
-      "returnPct": -2.3676175015027723,
+      "exitDate": "2027-01-01",
+      "exitPrice": 522.9500122070312,
+      "holdWeeks": 1,
+      "returnPct": -4.019448354632815,
       "momentumScore": 72.05848622551056,
       "fundamentalsScore": 74.09638554216868,
       "fundamentalsQuarter": "2026-09-30",
@@ -24771,10 +24787,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 531.9500122070312,
-      "holdWeeks": 4,
-      "returnPct": 2.6930525496199342,
+      "exitDate": "2027-01-01",
+      "exitPrice": 522.9500122070312,
+      "holdWeeks": 5,
+      "returnPct": 0.9556008121681892,
       "momentumScore": 73.23599925293775,
       "fundamentalsScore": 74.09638554216868,
       "fundamentalsQuarter": "2026-09-30",
@@ -24810,10 +24826,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 531.9500122070312,
-      "holdWeeks": 18,
-      "returnPct": 6.475181286689735,
+      "exitDate": "2027-01-01",
+      "exitPrice": 522.9500122070312,
+      "holdWeeks": 19,
+      "returnPct": 4.673740155775263,
       "momentumScore": 52.235630850158586,
       "fundamentalsScore": 73.78048780487805,
       "fundamentalsQuarter": "2026-06-30",

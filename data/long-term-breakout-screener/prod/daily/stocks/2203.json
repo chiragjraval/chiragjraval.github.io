@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2203",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NATIONALUM",
     "companyName": "Natl. Aluminium",
     "screenerCompanyLink": "https://www.screener.in/company/NATIONALUM/consolidated/",
-    "marketCap": 53556.0,
-    "peRatio": 7.51,
+    "marketCap": 51481.0,
+    "peRatio": 7.19,
     "description": "Incorporated in 1981, National Aluminium Company Limited (NALCO) manufactures and sells Alumina and Aluminium [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for NATIONALUM.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -89899,6 +89900,58 @@
         307.826652638458,
         312.2023376503398,
         317.0301035949549,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        289.95001220703125,
+        292.5,
+        285.3500061035156,
+        291.04998779296875,
+        111692,
+        315.2809614235474,
+        306.94521551944064,
+        311.37283373436446,
+        313.01209994932657,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        292.0,
+        293.5,
+        288.5,
+        288.5,
+        73933,
+        314.4268060736044,
+        306.2218737343645,
+        310.4758598624286,
+        313.01209994932657,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        288.20001220703125,
+        290.1499938964844,
+        268.1499938964844,
+        277.0,
+        1555299,
+        313.47477422352125,
+        304.72885883876137,
+        309.16308104429413,
+        306.61054238351505,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        278.3999938964844,
+        290.8500061035156,
+        278.3500061035156,
+        284.0,
+        419284,
+        312.5875284148936,
+        303.6943940256145,
+        308.176293552361,
+        306.61054238351505,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274783",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "HAPPSTMNDS",
     "companyName": "Happiest Minds",
     "screenerCompanyLink": "https://www.screener.in/company/HAPPSTMNDS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4309.0,
+    "peRatio": 17.5,
+    "description": "Incorporated in 2011, Happiest Minds Technologies Ltd is a next generation IT solutions & services Company [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1274783: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5282,6 +5282,22 @@
         389.3076480957415,
         359.82531116900645,
         361.48310637488447,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        283.0,
+        279.3999938964844,
+        285.0,
+        276.1000061035156,
+        283.0,
+        367.7593482789457,
+        1176817,
+        7273697.8733070465,
+        28.47682119205298,
+        385.217152091987,
+        356.5419658723206,
+        351.3573024512632,
         "DOWN"
       ]
     ]

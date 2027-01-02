@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284306",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "NSLNISP",
     "companyName": "NMDC Steel",
     "screenerCompanyLink": "https://www.screener.in/company/NSLNISP/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9900.0,
+    "peRatio": 38.2,
+    "description": "National Mineral Development Corporation (NMDC), a Navratna Public Sector Enterprise under the Ministry of Steel, Government of India is the single largest producer of iron ore in India. It owns and operates iron ore mines in Chhattisgarh and Karnataka and has its registered office at Hyderabad, Telangana. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284306: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3249,6 +3249,22 @@
         42.62686617154799,
         39.65354461683243,
         42.37787352243147,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        33.529998779296875,
+        34.58000183105469,
+        34.75,
+        33.40999984741211,
+        33.529998779296875,
+        40.58492997206894,
+        7651018,
+        25418123.75444397,
+        12.857142857142858,
+        42.31796945893826,
+        39.40869972391398,
+        41.356086345664394,
         "DOWN"
       ]
     ]

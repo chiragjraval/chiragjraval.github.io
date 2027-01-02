@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1040",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "FORTIS",
     "companyName": "Fortis Health.",
     "screenerCompanyLink": "https://www.screener.in/company/FORTIS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 68943.0,
+    "peRatio": 64.3,
+    "description": "FHL was incorporated in February 1996. The company’s first healthcare facility became operational in Mohali, Punjab in 2001. It is a leading integrated healthcare service provider in India. The healthcare verticals of the company primarily comprise hospitals, diagnostics and day care specialty facilities. Currently, the company operates its healthcare delivery services in India, Nepal, Dubai and Sri Lanka with 36 healthcare facilities with approximately 4,000 operational beds. [1] Company controls its diagnostics business through its 57% owned subsidiary SRL Limited. It is amongst the largest private diagnostics chains. It has a presence in over 600 cities and towns, with an established strength of 415 laboratories, 8,200 direct clients and 1,400 Collection Centers. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1040: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -63003,6 +63003,58 @@
         833.644575123036,
         846.7243089431565,
         838.7843659259811,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        907.5999755859375,
+        919.0499877929688,
+        904.5,
+        918.0,
+        1110978,
+        860.1746302823501,
+        836.4232192358581,
+        849.5194340826406,
+        838.7843659259811,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        914.0,
+        928.4000244140625,
+        912.5999755859375,
+        920.9500122070312,
+        2115351,
+        862.8501359345742,
+        839.4105430142927,
+        852.3206332247736,
+        847.889570103658,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        921.9500122070312,
+        932.0,
+        890.0,
+        908.5499877929688,
+        3612688,
+        865.5618953096889,
+        841.394443288242,
+        854.5257059529381,
+        847.889570103658,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        904.0,
+        910.25,
+        890.3499755859375,
+        910.25,
+        477682,
+        867.3143700034267,
+        843.3142680842301,
+        856.7109723861563,
+        847.889570103658,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1806",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "KNRCON",
     "companyName": "KNR Construct.",
     "screenerCompanyLink": "https://www.screener.in/company/KNRCON/consolidated/",
-    "marketCap": 2610.0,
-    "peRatio": 8.58,
-    "description": "KNR Constructions Ltd, incorporated in 1995, is a Hyderabad-based infrastructure project development company providing EPC services in segments such as roads and highways, irrigation and urban water infrastructure management. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KNRCON.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KNRCON.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1806: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -15777,6 +15779,22 @@
         134.62542336040474,
         124.29812099188433,
         119.12742126672326,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        93.52999877929688,
+        95.5,
+        95.83999633789062,
+        92.69999694824219,
+        93.52999877929688,
+        127.22942559074326,
+        1385019,
+        7130640.223645187,
+        10.490605427974948,
+        133.10442622226694,
+        123.05897887252581,
+        116.43617381473355,
         "DOWN"
       ]
     ]

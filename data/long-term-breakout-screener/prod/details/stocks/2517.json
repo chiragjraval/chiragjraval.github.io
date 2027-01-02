@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2517",
     "type": "stock",
@@ -8,17 +8,19 @@
     "companyCode": "POCL",
     "companyName": "Pondy Oxides",
     "screenerCompanyLink": "https://www.screener.in/company/POCL/",
-    "marketCap": 2746.0,
-    "peRatio": 20.7,
-    "description": "Incorporated in 1995, Pondy Oxides and Chemicals Ltd manufactures Lead Metal and Alloys and other Non-ferrous metals [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for POCL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2517: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 7 date(s) (2004-06-25, 2004-07-02, 2004-07-09, and 4 more): calculated value must be positive (received -1.2562001526355742); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 7 date(s) (2004-06-25, 2004-07-02, 2004-07-09, and 4 more): calculated value must be positive (received -1.2562001526355742); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -18978,6 +18980,22 @@
         8.813290378021126,
         468.2286985560044,
         427.162458804603,
+        439.48778802441467,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        346.54998779296875,
+        352.8999938964844,
+        365.3500061035156,
+        340.5,
+        346.54998779296875,
+        442.0366507190369,
+        66861,
+        233494.1528310043,
+        5.390488775403753,
+        464.19424002845585,
+        423.76393100834406,
         439.48778802441467,
         "DOWN"
       ]

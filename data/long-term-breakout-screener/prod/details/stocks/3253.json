@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3253",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SUNDARMFIN",
     "companyName": "Sundaram Finance",
     "screenerCompanyLink": "https://www.screener.in/company/SUNDARMFIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 44929.0,
+    "peRatio": 19.5,
+    "description": "Sundaram Finance is a registered deposit taking NBFC established in 1954. The Co. is engaged in retail finance across multiple domains like Vehicle finance, Home Finance, Mutual Funds, General insurance and Financial service distribution [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SUNDARMFIN.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3253: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SUNDARMFIN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20481,22 @@
         12.040578669502018,
         4626.480531631632,
         4344.6635116538255,
+        4690.990687292668,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        4050.89990234375,
+        4051.699951171875,
+        4135.0,
+        3982.5,
+        4050.89990234375,
+        4457.614689831169,
+        140300,
+        309673.9777283433,
+        13.596041156776195,
+        4607.206785293137,
+        4330.461021000734,
         4690.990687292668,
         "DOWN"
       ]

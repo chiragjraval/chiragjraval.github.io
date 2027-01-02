@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274818",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "RBA",
     "companyName": "Restaurant Brand",
     "screenerCompanyLink": "https://www.screener.in/company/RBA/consolidated/",
-    "marketCap": 6275.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Burger King India Ltd is an international QSR chain in India. It started operations in 2014 and has established ~681 restaurants across major cities in India & Indonesia. The company is an Exclusive National Master Franchisee of Burger King in India and its subsidiaries are Exclusive National Master Franchisee of the brands Burger King and Popeyes in Indonesia [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274818: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -19415,6 +19416,58 @@
         91.58471594406267,
         87.65525404047997,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        89.1500015258789,
+        89.88999938964844,
+        85.12000274658203,
+        86.61000061035156,
+        2952639,
+        93.40511740110476,
+        89.82147192246241,
+        91.38962906823086,
+        97.91689750229845,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        87.0,
+        89.19999694824219,
+        86.80000305175781,
+        88.11000061035156,
+        3082876,
+        93.24021071667877,
+        89.70298294714065,
+        91.26101618752972,
+        97.91689750229845,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        88.11000061035156,
+        89.77999877929688,
+        86.18000030517578,
+        86.86000061035156,
+        4501636,
+        93.1045161308991,
+        89.56482676510282,
+        91.08842734136587,
+        97.91689750229845,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        87.4800033569336,
+        91.29000091552734,
+        86.1500015258789,
+        87.68000030517578,
+        7279060,
+        93.03335867147275,
+        89.43091204983914,
+        90.9547635360251,
+        97.91689750229845,
+        "DOWN"
       ]
     ]
   },

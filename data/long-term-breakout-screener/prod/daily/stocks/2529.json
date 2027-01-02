@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2529",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PRAJIND",
     "companyName": "Praj Industries",
     "screenerCompanyLink": "https://www.screener.in/company/PRAJIND/consolidated/",
-    "marketCap": 4311.0,
-    "peRatio": 79.2,
+    "marketCap": 4164.0,
+    "peRatio": 76.5,
     "description": "Praj Industries Ltd., founded in 1983  is a leading biotechnology and engineering company globally. It offers sustainable solutions in bioenergy, water purification, process equipment, breweries, and wastewater treatment. Company is focused on the environment , energy and farm-to-fuel technology solution. Company has global offices in Thailand, Philippines, and the USA. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for PRAJIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79030,6 +79031,58 @@
         261.0702345555254,
         251.56880031403813,
         255.30328977367196,
+        225.49150240969334,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        230.0,
+        232.5,
+        227.08999633789062,
+        231.9199981689453,
+        295472,
+        259.9498332004068,
+        250.6088472169343,
+        254.38629794603565,
+        225.49150240969334,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        231.85000610351562,
+        239.8300018310547,
+        231.44000244140625,
+        233.27000427246094,
+        772672,
+        259.16082020553023,
+        249.8571278139724,
+        253.55820799805235,
+        225.49150240969334,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        232.5500030517578,
+        234.8300018310547,
+        224.5,
+        225.72999572753906,
+        448295,
+        258.20667046535476,
+        248.862730644797,
+        252.46690555607145,
+        225.49150240969334,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        225.72999572753906,
+        226.25,
+        220.1999969482422,
+        225.74000549316406,
+        449720,
+        256.9534677020075,
+        247.7387018723831,
+        251.4187918281143,
         225.49150240969334,
         "UP"
       ]

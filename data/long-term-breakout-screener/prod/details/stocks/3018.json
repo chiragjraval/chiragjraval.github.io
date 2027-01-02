@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3018",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "RENUKA",
     "companyName": "Sh.Renuka Sugar",
     "screenerCompanyLink": "https://www.screener.in/company/RENUKA/consolidated/",
-    "marketCap": 3880.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Shree Renuka Sugars Ltd is a Wilmar- controlled integrated sugar and bioenergy company engaged in sugar milling and refining, ethanol, cogeneration, sugar trading and engineering. It operates mills across Karnataka, Maharashtra and Uttar Pradesh and port-based refineries at Kandla and Haldia. [1] [2]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for RENUKA.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for RENUKA.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3018: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17698,6 +17699,22 @@
         24.359859855305164,
         22.293176582049522,
         23.968639916702436,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        17.06999969482422,
+        18.299999237060547,
+        18.309999465942383,
+        16.760000228881836,
+        17.06999969482422,
+        22.87624985419751,
+        21226246,
+        56072140.05170779,
+        20.971597913112774,
+        24.12261042827133,
+        22.076189274082164,
+        23.572834839395234,
         "DOWN"
       ]
     ]

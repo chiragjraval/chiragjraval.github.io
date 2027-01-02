@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3810",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "ZYDUSWELL",
     "companyName": "Zydus Wellness",
     "screenerCompanyLink": "https://www.screener.in/company/ZYDUSWELL/consolidated/",
-    "marketCap": 13932.0,
-    "peRatio": 55.4,
-    "description": "Zydus Wellness operates as an integrated consumer Company with business encompassing the entire value chain in the development, production, marketing and distribution of health and wellness products. The product portfolio of the Company includes brands like Sugar free, Everyuth and Nutralite.(Source : 202003 Annual Report Page No: 83)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ZYDUSWELL.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ZYDUSWELL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3810: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22562,6 +22564,22 @@
         499.83893151613813,
         461.91722246982783,
         537.9041438375184,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        423.3500061035156,
+        433.3500061035156,
+        438.75,
+        411.1000061035156,
+        423.3500061035156,
+        474.240945532001,
+        27704,
+        249428.52830252756,
+        5.757076672683857,
+        497.44328714295625,
+        459.9243904554626,
+        530.342357729093,
         "DOWN"
       ]
     ]

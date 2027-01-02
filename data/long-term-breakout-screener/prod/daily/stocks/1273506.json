@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273506",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GNA",
     "companyName": "GNA Axles",
     "screenerCompanyLink": "https://www.screener.in/company/GNA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2318.0,
+    "peRatio": 16.0,
+    "description": "GNA Axles is engaged in the Business of manufacturing auto components for the four-wheeler industry, primary product being Rear Axles, Shafts, Spindles & other Automobiles Components for sale in domestic and foreign market.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GNA.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1273506: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GNA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -32947,6 +32946,58 @@
         540.9792484017665,
         519.7935795992115,
         529.8147970814167,
+        525.4296235052036,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        495.0,
+        499.5,
+        484.25,
+        486.6000061035156,
+        119979,
+        539.3526112095404,
+        518.3997137325757,
+        528.1200993960089,
+        525.4296235052036,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        485.20001220703125,
+        485.20001220703125,
+        470.0,
+        473.8500061035156,
+        80337,
+        537.2289798761087,
+        516.5016857430629,
+        525.991860443362,
+        525.4296235052036,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        473.8999938964844,
+        481.5,
+        462.0,
+        463.04998779296875,
+        75071,
+        535.0435296848888,
+        514.364364733531,
+        523.5235517119742,
+        525.4296235052036,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        465.8500061035156,
+        483.79998779296875,
+        460.1000061035156,
+        482.25,
+        95082,
+        533.0339790224606,
+        512.2363506696089,
+        521.9049810566027,
         525.4296235052036,
         "DOWN"
       ]

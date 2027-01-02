@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:385",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "BALMLAWRIE",
     "companyName": "Balmer Lawrie",
     "screenerCompanyLink": "https://www.screener.in/company/BALMLAWRIE/consolidated/",
-    "marketCap": 2727.0,
-    "peRatio": 9.03,
-    "description": "Balmer Lawrie & Company Ltd is engaged in the business of Industrial Packaging, Greases & Lubricants, Leather Chemicals, Logistic Services and Infrastructure, Refinery & Oil Field and Travel & Vacation Services in India. [1] It is a central public-sector undertaking under the administrative control of Ministry of Petroleum and Natural Gas, GoI, since 1972. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BALMLAWRIE.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BALMLAWRIE.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 385: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22562,6 +22563,22 @@
         22.160775315114225,
         179.7983102979879,
         169.7690840689487,
+        178.5417855943674,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        157.10000610351562,
+        160.0500030517578,
+        160.9499969482422,
+        155.14999389648438,
+        157.10000610351562,
+        173.5339656453938,
+        25722,
+        84160.53893420295,
+        16.434662618823303,
+        179.05916075486064,
+        169.19578641512658,
         178.5417855943674,
         "DOWN"
       ]

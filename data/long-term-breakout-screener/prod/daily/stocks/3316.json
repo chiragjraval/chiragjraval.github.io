@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3316",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SWARAJENG",
     "companyName": "Swaraj Engines",
     "screenerCompanyLink": "https://www.screener.in/company/SWARAJENG/",
-    "marketCap": 4259.0,
-    "peRatio": 19.8,
-    "description": "Swaraj Engines was established in 1989  it manufactures diesel engines specifically for tractors in the range of 22 HP to above 65 HP and hi-tech engine components. [1] [2] [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for SWARAJENG.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SWARAJENG.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3316: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79018,6 +79019,58 @@
         3533.871640216265,
         3474.0663232411835,
         3501.617548724758,
+        3396.800095426615,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        3500.0,
+        3509.39990234375,
+        3485.0,
+        3492.0,
+        2542,
+        3532.9119642212645,
+        3474.495094878784,
+        3501.2403899512383,
+        3396.800095426615,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3495.699951171875,
+        3524.89990234375,
+        3476.199951171875,
+        3504.300048828125,
+        4398,
+        3532.597765716264,
+        3474.561951988317,
+        3501.3603765738612,
+        3396.800095426615,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3504.300048828125,
+        3519.699951171875,
+        3491.60009765625,
+        3502.89990234375,
+        4131,
+        3532.0919690674646,
+        3475.23011456353,
+        3501.4207501334645,
+        3396.800095426615,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3502.39990234375,
+        3539.800048828125,
+        3468.10009765625,
+        3508.199951171875,
+        2917,
+        3532.3942467051374,
+        3474.950506057362,
+        3501.686601154579,
         3396.800095426615,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:661",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "CIPLA",
     "companyName": "Cipla",
     "screenerCompanyLink": "https://www.screener.in/company/CIPLA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 119738.0,
+    "peRatio": 38.6,
+    "description": "Incorporated in 1935, Cipla Ltd is in the business of manufacturing, developing, and marketing a wide range of branded and generic formulations and APIs [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 41 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for CIPLA.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 661: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for CIPLA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25909,6 +25908,22 @@
         1385.3479381810319,
         1371.53106470516,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1508.300048828125,
+        1540.0,
+        1547.5,
+        1487.5999755859375,
+        1508.300048828125,
+        1422.2979840999983,
+        6238388,
+        7154663.56669952,
+        52.50263195479366,
+        1448.5972937747251,
+        1389.3578220008321,
+        1371.53106470516,
+        "UP"
       ]
     ]
   },
@@ -30216,10 +30231,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1536.5999755859375,
-      "holdWeeks": 0,
-      "returnPct": -2.127390090067671,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1508.300048828125,
+      "holdWeeks": 1,
+      "returnPct": -3.9299331956608285,
       "momentumScore": 75.58651004232388,
       "fundamentalsScore": 77.67857142857143,
       "fundamentalsQuarter": "2026-09-30",
@@ -30255,10 +30270,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1536.5999755859375,
-      "holdWeeks": 1,
-      "returnPct": 1.7615877871481889,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1508.300048828125,
+      "holdWeeks": 2,
+      "returnPct": -0.11257954780629076,
       "momentumScore": 53.885390428211586,
       "fundamentalsScore": 77.67857142857143,
       "fundamentalsQuarter": "2026-09-30",
@@ -30296,7 +30311,7 @@
       "boundaryDate": "2004-05-12",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.8842692157431005,
-      "observedAdjCloseRatio": 4.884268858668384,
+      "observedAdjCloseRatio": 4.884268782345407,
       "symbol": "CIPLA.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2141,

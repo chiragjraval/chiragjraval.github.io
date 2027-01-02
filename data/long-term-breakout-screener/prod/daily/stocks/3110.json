@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3110",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SOBHA",
     "companyName": "Sobha",
     "screenerCompanyLink": "https://www.screener.in/company/SOBHA/consolidated/",
-    "marketCap": 13035.0,
-    "peRatio": 68.2,
+    "marketCap": 12849.0,
+    "peRatio": 67.2,
     "description": "Sobha Limited, incorporated in 1995, is a real estate developer engaged in construction to operations of townships, housing projects, commercial premises, and other related activities. The Co. is also engaged in manufacturing activities related to interiors, glazing and metal works, and concrete products. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -64172,6 +64173,58 @@
         1250.3891225734435,
         1269.9749822350334,
         1342.4185537974404,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1199.0,
+        1227.0999755859375,
+        1176.5999755859375,
+        1218.699951171875,
+        68563,
+        1289.8333576366845,
+        1247.4954305347178,
+        1267.964196703145,
+        1331.0016740036338,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1213.300048828125,
+        1221.4000244140625,
+        1181.9000244140625,
+        1185.4000244140625,
+        110232,
+        1287.1496975103073,
+        1244.9230616672412,
+        1264.726386025142,
+        1329.7365529899891,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1190.300048828125,
+        1206.199951171875,
+        1166.0,
+        1173.4000244140625,
+        63040,
+        1283.9751976538982,
+        1241.8280396410748,
+        1261.1449600796093,
+        1313.437836655834,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1175.0,
+        1220.0999755859375,
+        1172.199951171875,
+        1212.199951171875,
+        41765,
+        1281.4702869845664,
+        1239.0975263677728,
+        1259.2255479655805,
+        1313.437836655834,
         "DOWN"
       ]
     ]

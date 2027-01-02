@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3093",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "SIYSIL",
     "companyName": "Siyaram Silk",
     "screenerCompanyLink": "https://www.screener.in/company/SIYSIL/consolidated/",
-    "marketCap": 2211.0,
-    "peRatio": 9.84,
-    "description": "Siyaram Silk Mills Ltd is a Textile manufacturing company. It is engaged in manufacturing fabrics and readymade garments, especially in the men’s wear section. [1] [2] The Company exports to countries like UAE, Australia, Bahrain, Bangladesh, Cambodia, Canada, etc. [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.5:1 on 2006-10-19 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for SIYSIL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SIYSIL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3093: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86652,6 +86653,58 @@
         519.4350456736636,
         486.3299042627462,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        493.6499938964844,
+        493.6499938964844,
+        475.5,
+        480.8500061035156,
+        1844,
+        526.9790913901259,
+        511.8113354986316,
+        517.9219068669911,
+        529.9567578889765,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        480.8500061035156,
+        496.0,
+        479.29998779296875,
+        492.45001220703125,
+        2058,
+        525.7642250611013,
+        510.5363806866448,
+        516.9230090371888,
+        529.9567578889765,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        490.79998779296875,
+        495.6499938964844,
+        477.45001220703125,
+        479.1499938964844,
+        2612,
+        524.5832748193517,
+        509.23887604038543,
+        515.4417143257887,
+        529.9567578889765,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        481.6499938964844,
+        492.5,
+        475.3999938964844,
+        490.29998779296875,
+        1679,
+        523.3251071793771,
+        507.9118610543501,
+        514.4557642656781,
+        529.9567578889765,
+        "DOWN"
       ]
     ]
   },

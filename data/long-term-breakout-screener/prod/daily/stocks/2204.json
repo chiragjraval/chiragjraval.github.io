@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2204",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "NBCC",
     "companyName": "NBCC",
     "screenerCompanyLink": "https://www.screener.in/company/NBCC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 18808.0,
+    "peRatio": 25.5,
+    "description": "NBCC (India) Limited is a Government of India Navratna Enterprise under the Ministry of Housing and Urban Affairs. The Co. operates in three major segments - Project Management Consultancy, Engineering Procurement & Construction, and Real Estate. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NBCC.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2204: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NBCC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -47182,6 +47182,58 @@
         75.0380544361747,
         75.88055090646805,
         76.30349000402204,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        72.0,
+        72.0999984741211,
+        70.88999938964844,
+        71.0199966430664,
+        4224636,
+        76.8253864325937,
+        74.87538561082073,
+        75.68994093535426,
+        76.30349000402204,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        71.0,
+        71.4000015258789,
+        70.20999908447266,
+        70.69999694824219,
+        4180646,
+        76.61262624017351,
+        74.69242927645413,
+        75.4942568574283,
+        75.88534908508063,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        70.51000213623047,
+        71.5999984741211,
+        67.62999725341797,
+        68.19999694824219,
+        7099706,
+        76.4160526022891,
+        74.41547115790371,
+        75.20820744922493,
+        75.37831213189483,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        68.0199966430664,
+        69.5999984741211,
+        67.70999908447266,
+        69.44999694824219,
+        3570413,
+        76.14875636196878,
+        74.15251146874957,
+        74.9823952727158,
+        74.40898143750418,
         "DOWN"
       ]
     ]

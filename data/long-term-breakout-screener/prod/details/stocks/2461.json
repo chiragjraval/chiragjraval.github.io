@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2461",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PETRONET",
     "companyName": "Petronet LNG",
     "screenerCompanyLink": "https://www.screener.in/company/PETRONET/consolidated/",
-    "marketCap": 50722.0,
-    "peRatio": 10.9,
+    "marketCap": 49155.0,
+    "peRatio": 10.6,
     "description": "Petronet LNG Ltd was formed to develop, design, construct, own and operate Liquefied Natural Gas (LNG) Import and regasification terminals in India. [1] It was incorporated in 1998 as a Joint Venture among GAIL, Indian Oil, Bharat Petroleum & ONGC holding 12.5% each. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for PETRONET.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -19042,6 +19043,22 @@
         289.11276259102726,
         297.14437431581973,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        336.95001220703125,
+        339.20001220703125,
+        346.8999938964844,
+        331.25,
+        336.95001220703125,
+        299.21060604463685,
+        13020384,
+        13215381.588624371,
+        81.05239750950109,
+        305.9980378465883,
+        290.7652032737321,
+        297.14437431581973,
+        "UP"
       ]
     ]
   },
@@ -22602,10 +22619,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 339.8999938964844,
-      "holdWeeks": 2,
-      "returnPct": -0.903791866914172,
+      "exitDate": "2027-01-01",
+      "exitPrice": 336.95001220703125,
+      "holdWeeks": 3,
+      "returnPct": -1.7638448376002147,
       "momentumScore": 82.49890704659887,
       "fundamentalsScore": 65.06024096385542,
       "fundamentalsQuarter": "2026-09-30",
@@ -22680,10 +22697,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 339.8999938964844,
-      "holdWeeks": 6,
-      "returnPct": 8.248405699517324,
+      "exitDate": "2027-01-01",
+      "exitPrice": 336.95001220703125,
+      "holdWeeks": 7,
+      "returnPct": 7.308921085041797,
       "momentumScore": 67.13439496311925,
       "fundamentalsScore": 65.06024096385542,
       "fundamentalsQuarter": "2026-09-30",

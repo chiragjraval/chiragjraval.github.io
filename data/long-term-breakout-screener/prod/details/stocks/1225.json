@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1225",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "GAEL",
     "companyName": "Guj. Ambuja Exp",
     "screenerCompanyLink": "https://www.screener.in/company/GAEL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6522.0,
+    "peRatio": 12.7,
+    "description": "Gujarat Ambuja Exports is engaged in the manufacturing of Corn Starch Derivatives, Soya Derivatives, Feed Ingredients, Cotton Yarn, and Edible Oils. Since its incorporation in 1991, GAEL strives to serve the Food, Pharmaceutical, Feed, and many other industries with a long-term growth strategy in the Agro-Processing sector. (Source: Company Website)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 2 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GAEL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1225: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GAEL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20482,22 @@
         24.28295367544736,
         153.3172627601256,
         141.7263921481623,
+        167.04708206601316,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        140.97999572753906,
+        137.60000610351562,
+        146.99000549316406,
+        136.14999389648438,
+        140.97999572753906,
+        146.762880818867,
+        2206144,
+        4239777.608086704,
+        22.783565470702293,
+        153.06913502416631,
+        141.50770986378276,
         167.04708206601316,
         "DOWN"
       ]

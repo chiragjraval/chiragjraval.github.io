@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274254",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "APOLLO",
     "companyName": "Apollo Micro Sys",
     "screenerCompanyLink": "https://www.screener.in/company/APOLLO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 14897.0,
+    "peRatio": 107.0,
+    "description": "Apollo Micro Systems Ltd is a pioneer in design, development, assembly and testing of electronic and electro mechanical solutions. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for APOLLO.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274254: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for APOLLO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28669,6 +28669,58 @@
         433.9766967629158,
         417.0763059786751,
         424.0578883796796,
+        394.44855937972847,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        412.20001220703125,
+        417.25,
+        402.54998779296875,
+        410.1000061035156,
+        3050189,
+        433.3207478702525,
+        416.50664644198076,
+        423.510520447281,
+        394.44855937972847,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        409.0,
+        415.0,
+        405.70001220703125,
+        410.8500061035156,
+        1945731,
+        432.60228716945824,
+        416.0828568641396,
+        423.014029688702,
+        394.44855937972847,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        411.0,
+        415.0,
+        402.3999938964844,
+        405.5,
+        2662063,
+        431.9120013981069,
+        415.5462740026629,
+        422.3272049950274,
+        394.44855937972847,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        404.6499938964844,
+        408.1000061035156,
+        399.25,
+        406.20001220703125,
+        3833533,
+        430.9781976610641,
+        414.90720443393104,
+        421.6947660621648,
         394.44855937972847,
         "UP"
       ]

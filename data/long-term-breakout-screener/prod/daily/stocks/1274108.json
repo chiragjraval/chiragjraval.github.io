@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274108",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "AVADHSUGAR",
     "companyName": "Avadh Sugar",
     "screenerCompanyLink": "https://www.screener.in/company/AVADHSUGAR/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1622.0,
+    "peRatio": 19.3,
+    "description": "Incorporated in 2015, Avadh Sugar & Energy Ltd manufactures and sells sugar and its by-products, spirits and power [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for AVADHSUGAR.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274108: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for AVADHSUGAR.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -30205,6 +30204,58 @@
         842.0689502862679,
         860.9066534805521,
         934.226421908073,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        819.9500122070312,
+        819.9500122070312,
+        786.0,
+        796.25,
+        37689,
+        879.54369417781,
+        839.8701679221006,
+        858.3710984420991,
+        910.1812730033986,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        792.0,
+        809.0,
+        787.7000122070312,
+        797.5,
+        10361,
+        876.7772747982881,
+        837.824279462686,
+        855.9839965424089,
+        901.2256426513009,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        802.0,
+        828.7000122070312,
+        802.0,
+        806.4000244140625,
+        43224,
+        874.8918919515721,
+        836.4194057582671,
+        854.0395270471797,
+        901.2256426513009,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        806.4000244140625,
+        816.4500122070312,
+        793.5499877929688,
+        810.75,
+        27404,
+        872.6000535302176,
+        834.7382521125692,
+        852.3418985355256,
+        901.2256426513009,
         "DOWN"
       ]
     ]

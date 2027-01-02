@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285192",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "IGIL",
     "companyName": "International Gemological",
     "screenerCompanyLink": "https://www.screener.in/company/IGIL/consolidated/",
-    "marketCap": 19966.0,
-    "peRatio": 30.0,
-    "description": "International Gemological Institute Ltd is world's largest independent certification and acccreditation services provider in the fields of diamond, gemstone and jewellery [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285192: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6476,6 +6478,58 @@
         441.79361144382455,
         423.22047699991305,
         431.5336243041552,
+        440.1292291751988,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        465.04998779296875,
+        467.95001220703125,
+        457.70001220703125,
+        459.20001220703125,
+        45064,
+        442.8193526502248,
+        424.57261563548633,
+        432.6185806925033,
+        440.1292291751988,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        458.6499938964844,
+        464.25,
+        457.75,
+        458.75,
+        29456,
+        443.6597701933532,
+        425.87368953213394,
+        433.6433422339738,
+        440.1292291751988,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        467.04998779296875,
+        467.04998779296875,
+        434.95001220703125,
+        445.0,
+        79324,
+        444.5770336286323,
+        426.2296237546789,
+        434.08870136205326,
+        440.1292291751988,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        445.0,
+        459.25,
+        439.6000061035156,
+        458.0,
+        44269,
+        445.1524440745683,
+        426.75395247424115,
+        435.0263993478551,
         440.1292291751988,
         "UP"
       ]

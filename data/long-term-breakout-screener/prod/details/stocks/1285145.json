@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285145",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ACMESOLAR",
     "companyName": "ACME Solar Hold.",
     "screenerCompanyLink": "https://www.screener.in/company/ACMESOLAR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 28647.0,
+    "peRatio": 38.1,
+    "description": "Incorporated in 2015, ACME Solar Holdings is a renewable energy company in India with a portfolio of solar, wind, hybrid, and firm and dispatchable renewable energy (“FDRE”) projects. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285145: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1811,6 +1810,22 @@
         340.8070944414459,
         350.48901157818017,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        409.3500061035156,
+        404.04998779296875,
+        421.3999938964844,
+        397.04998779296875,
+        409.3500061035156,
+        357.6575862009325,
+        4246221,
+        7386902.33422416,
+        34.11764705882353,
+        373.4635848970462,
+        343.01269810228996,
+        350.48901157818017,
+        "UP"
       ]
     ]
   },
@@ -2246,10 +2261,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 404.8999938964844,
-      "holdWeeks": 28,
-      "returnPct": 14.702547846029578,
+      "exitDate": "2027-01-01",
+      "exitPrice": 409.3500061035156,
+      "holdWeeks": 29,
+      "returnPct": 15.96317453357383,
       "momentumScore": 100.0,
       "fundamentalsScore": 68.75,
       "fundamentalsQuarter": "2026-03-31",

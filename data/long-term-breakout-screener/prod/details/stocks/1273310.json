@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273310",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "CCAVENUE",
     "companyName": "AvenuesAI",
     "screenerCompanyLink": "https://www.screener.in/company/CCAVENUE/consolidated/",
-    "marketCap": 3825.0,
-    "peRatio": 13.0,
+    "marketCap": 3768.0,
+    "peRatio": 12.8,
     "description": "Incorporated in 2017, Infibeam Avenues Ltd is in the business of software development services, maintenance, web development, payment gateway services, e-commerce and other ancillary services [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for CCAVENUE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8993,6 +8994,22 @@
         154.42343904925542,
         140.90331470253133,
         153.35164522082323,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        108.72000122070312,
+        112.04000091552734,
+        112.04000091552734,
+        105.01000213623047,
+        108.72000122070312,
+        145.21703744037583,
+        4878049,
+        6594242.134363469,
+        5.898876404494382,
+        152.76134343616803,
+        139.49573381757835,
+        144.2684822703962,
         "DOWN"
       ]
     ]

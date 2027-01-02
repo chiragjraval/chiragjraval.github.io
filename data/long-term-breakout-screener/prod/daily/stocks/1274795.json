@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274795",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "UTIAMC",
     "companyName": "UTI AMC",
     "screenerCompanyLink": "https://www.screener.in/company/UTIAMC/",
-    "marketCap": 10371.0,
-    "peRatio": 17.2,
-    "description": "UTI Asset Management Company Ltd is primarily engaged in the activities of raising funds for and to render investment management services to schemes of UTI Mutual Fund. It is registered with SEBI under the SEBI (Mutual Funds) Regulations, 1996. [1] It was the first to introduce Mutual Funds in India and is focused solely on Investment management and related services. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274795: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -19985,6 +19986,58 @@
         834.6994786370783,
         841.6513320707174,
         851.963052689721,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        811.25,
+        811.25,
+        800.0,
+        805.7999877929688,
+        1712,
+        849.3354562996215,
+        833.3387147689576,
+        840.2453970010018,
+        850.9580190455926,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        807.9500122070312,
+        809.0,
+        795.2999877929688,
+        804.0,
+        429095,
+        847.7536736996364,
+        831.8469999855855,
+        838.8240088833155,
+        847.0597146996271,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        804.0,
+        814.3499755859375,
+        796.2999877929688,
+        802.0499877929688,
+        4478,
+        846.4437247540011,
+        830.4529995074438,
+        837.3818904091843,
+        847.0597146996271,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        798.0499877929688,
+        810.5,
+        794.0,
+        808.5,
+        4984,
+        845.0341669205109,
+        829.023470114995,
+        836.249267255883,
+        847.0597146996271,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:685",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "COLPAL",
     "companyName": "Colgate-Palmoliv",
     "screenerCompanyLink": "https://www.screener.in/company/COLPAL/",
-    "marketCap": 43599.0,
-    "peRatio": 31.5,
-    "description": "Colgate-Palmolive India Ltd is engaged in manufacturing/ trading of toothpaste, tooth powder, toothbrush, mouthwash and personal care products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for COLPAL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for COLPAL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 685: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         1991.0137384986401,
         1887.7890903715295,
         1933.5188184583612,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1595.800048828125,
+        1601.199951171875,
+        1615.9000244140625,
+        1572.0,
+        1595.800048828125,
+        1917.9344874140254,
+        1199524,
+        2046685.267975714,
+        2.9080221406057114,
+        1976.3033967698332,
+        1875.405204474607,
+        1872.2526607179022,
         "DOWN"
       ]
     ]

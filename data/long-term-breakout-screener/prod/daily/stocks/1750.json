@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1750",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "KENNAMET",
     "companyName": "Kennametal India",
     "screenerCompanyLink": "https://www.screener.in/company/KENNAMET/",
-    "marketCap": 6973.0,
-    "peRatio": 25.7,
-    "description": "Kennametal India Ltd was incorporated in 1938, it is a 75% subsidiary of Kennametal Inc. It manufactures carbide tools and special-purpose machines for automotive, defense, railways, infrastructure and General engineering segments. The manufacturing unit is in Bengaluru. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KENNAMET.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for KENNAMET.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1750: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -117940,6 +117942,58 @@
         3531.8844049104873,
         3574.592889022763,
         3563.3387696786876,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        3304.75,
+        3304.75,
+        3171.0,
+        3181.199951171875,
+        1009,
+        3644.518800141303,
+        3517.732075306155,
+        3559.1657149893945,
+        3539.9798927108186,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        3181.199951171875,
+        3199.949951171875,
+        3141.050048828125,
+        3174.60009765625,
+        841,
+        3627.084727632698,
+        3502.960231130546,
+        3544.084710388095,
+        3460.0643741428617,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        3195.25,
+        3196.64990234375,
+        3022.0,
+        3032.5,
+        1574,
+        3610.2049305625433,
+        3484.099045596015,
+        3524.02256488268,
+        3422.327858603576,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3045.050048828125,
+        3200.0,
+        3027.0,
+        3190.800048828125,
+        1395,
+        3594.1184626973454,
+        3466.173592827544,
+        3510.9550152334814,
+        3422.327858603576,
         "DOWN"
       ]
     ]

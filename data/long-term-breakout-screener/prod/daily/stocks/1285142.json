@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285142",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "SWIGGY",
     "companyName": "Swiggy",
     "screenerCompanyLink": "https://www.screener.in/company/SWIGGY/consolidated/",
-    "marketCap": 57801.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Founded in 2014, Swiggy Ltd is a new-age, consumer-first technology company offering users an easy-to-use convenience platform, accessible through a unified app. [1]",
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1285142: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6829,6 +6831,58 @@
         200.50211868131092,
         205.16132545972025,
         178.9359702652984,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        206.32000732421875,
+        211.88999938964844,
+        204.8000030517578,
+        211.0,
+        34825953,
+        210.54113836126297,
+        200.6706631664265,
+        205.39029308875084,
+        178.9359702652984,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        211.0,
+        211.77999877929688,
+        207.25999450683594,
+        207.60000610351562,
+        17253732,
+        210.5897211227545,
+        200.92906831703078,
+        205.47694850109457,
+        181.12290744184915,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        208.97999572753906,
+        213.4499969482422,
+        199.0500030517578,
+        202.4600067138672,
+        36299303,
+        210.7018888021854,
+        200.85537948309852,
+        205.3586370584582,
+        181.12290744184915,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        203.5,
+        204.89999389648438,
+        193.5,
+        202.0,
+        41933364,
+        210.47436351176577,
+        200.56693322885937,
+        205.2269258012638,
+        181.12290744184915,
         "UP"
       ]
     ]

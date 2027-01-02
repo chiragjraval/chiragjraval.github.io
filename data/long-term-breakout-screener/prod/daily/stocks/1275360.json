@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275360",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RUSTOMJEE",
     "companyName": "Keystone Realtor",
     "screenerCompanyLink": "https://www.screener.in/company/RUSTOMJEE/consolidated/",
-    "marketCap": 5355.0,
-    "peRatio": 25.6,
+    "marketCap": 5194.0,
+    "peRatio": 24.8,
     "description": "Incorporated in 1995, Keystone Realtors Limited is one of the prominent real estate developers. The company is engaged primarily in the business of real estate construction, development, and other related activities in India [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -13134,6 +13135,58 @@
         370.2361269801405,
         379.33902604994995,
         368.3910381520203,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        413.79998779296875,
+        421.0,
+        411.29998779296875,
+        420.1000061035156,
+        27194,
+        387.40215605901227,
+        371.8464744629966,
+        380.93749585597214,
+        368.3910381520203,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        420.0,
+        428.0,
+        415.8500061035156,
+        422.0,
+        19687,
+        388.99422837042357,
+        373.57210315478164,
+        382.5477901361301,
+        370.78451691658256,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        425.0,
+        429.54998779296875,
+        410.0,
+        412.5,
+        36230,
+        390.58465030856263,
+        375.0006481291039,
+        383.7223866013799,
+        370.78451691658256,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        411.0,
+        418.8500061035156,
+        410.54998779296875,
+        413.6499938964844,
+        12754,
+        391.6930956338549,
+        376.39473988062804,
+        384.8960182600115,
+        370.78451691658256,
         "UP"
       ]
     ]

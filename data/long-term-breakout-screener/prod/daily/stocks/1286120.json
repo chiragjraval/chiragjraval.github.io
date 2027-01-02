@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286120",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "SYMBIOTEC",
     "companyName": "Symbiotec Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/SYMBIOTEC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 11734.0,
+    "peRatio": 79.4,
+    "description": "Symbiotec is a research-driven, science- based pharmaceutical and biotechnology company with a strong global leadership position in Corticosteroid and Steroidal Hormone Active Pharmaceutical Ingredients (APIs). It has evolved from a Lab-Scale Steroid manufacturer into a fully integrated global platform. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286120: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1045,6 +1044,58 @@
         1451.6506530864613,
         1489.4067797140244,
         1528.527734995767,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1817.0,
+        1830.0,
+        1742.0,
+        1761.5999755859375,
+        336551,
+        1536.990256203117,
+        1463.0369019850314,
+        1500.0810226893936,
+        1540.9699505098622,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1762.5,
+        1807.199951171875,
+        1750.699951171875,
+        1767.5999755859375,
+        353446,
+        1547.5867148293428,
+        1474.3178058747114,
+        1510.5719620186699,
+        1541.472906630751,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1764.0,
+        1772.800048828125,
+        1715.5999755859375,
+        1737.199951171875,
+        247015,
+        1556.4186102802755,
+        1483.77985174574,
+        1519.459334142325,
+        1541.472906630751,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1734.0,
+        1752.0,
+        1691.0,
+        1746.4000244140625,
+        203317,
+        1564.088468700657,
+        1491.9061320694364,
+        1528.358969054942,
+        1541.472906630751,
         "UP"
       ]
     ]

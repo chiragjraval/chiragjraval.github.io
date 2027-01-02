@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:490",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "BIRLACORPN",
     "companyName": "Birla Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/BIRLACORPN/consolidated/",
-    "marketCap": 6081.0,
-    "peRatio": 12.1,
-    "description": "Birla corporation It is a company of M.P Birla Group. The Co is engaged in the manufacturing of cement of various kinds and also has a presence in the jute goods industry. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 490: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79033,58 @@
         819.7252948348266,
         772.117437970827,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        784.0,
+        792.75,
+        773.5999755859375,
+        789.6500244140625,
+        17343,
+        829.3336692735318,
+        808.6238514834022,
+        818.545872465385,
+        772.117437970827,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        785.8499755859375,
+        797.0,
+        769.2000122070312,
+        772.1500244140625,
+        33932,
+        828.0656822431972,
+        807.0778185706034,
+        816.7264274437645,
+        772.117437970827,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        772.1500244140625,
+        786.7000122070312,
+        755.0,
+        756.9000244140625,
+        35259,
+        826.4434991045241,
+        805.0355511756778,
+        814.3802939916193,
+        839.5178285213934,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        756.5999755859375,
+        770.0,
+        751.0,
+        763.8499755859375,
+        20703,
+        824.2300285514056,
+        802.9165099531023,
+        812.398712877671,
+        828.00104017609,
+        "DOWN"
       ]
     ]
   },

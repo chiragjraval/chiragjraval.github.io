@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:372",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "BAJFINANCE",
     "companyName": "Bajaj Finance",
     "screenerCompanyLink": "https://www.screener.in/company/BAJFINANCE/consolidated/",
-    "marketCap": 691415.0,
-    "peRatio": 31.6,
+    "marketCap": 699219.0,
+    "peRatio": 32.0,
     "description": "Bajaj Finance is mainly engaged in the business of lending. BFL has a diversified lending portfolio across retail, SME and commercial customers with a significant presence in urban and rural India. It also accepts public and corporate deposits and offers variety of financial services products to its customers.(Source : 202003 Annual Report Page No:124)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -19,7 +19,7 @@
       "weekly supertrend set to null on 22 date(s) (2005-09-30, 2005-10-07, 2005-10-14, and 19 more): calculated value must be positive (received -31.19011533531456); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20485,6 +20485,22 @@
         973.7166374201296,
         919.8819438358198,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1104.0999755859375,
+        1075.9000244140625,
+        1115.4000244140625,
+        1064.0999755859375,
+        1104.0999755859375,
+        1010.3829527230888,
+        23828349,
+        38216776.93815651,
+        37.50650924005771,
+        1036.0013755043944,
+        977.2610820540829,
+        919.8819438358198,
+        "UP"
       ]
     ]
   },
@@ -22624,6 +22640,12 @@
       "peakPrice": 1176.4000244140625,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1148.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -24393,10 +24415,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1075.0,
-      "holdWeeks": 20,
-      "returnPct": -8.611752497081337,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1104.0999755859375,
+      "holdWeeks": 21,
+      "returnPct": -6.137895965754314,
       "momentumScore": 56.980084884100556,
       "fundamentalsScore": 90.85365853658536,
       "fundamentalsQuarter": "2026-06-30",
@@ -24432,10 +24454,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1075.0,
-      "holdWeeks": 24,
-      "returnPct": 3.3653846153846256,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1104.0999755859375,
+      "holdWeeks": 25,
+      "returnPct": 6.163459190955534,
       "momentumScore": 37.98123579411024,
       "fundamentalsScore": 90.85365853658536,
       "fundamentalsQuarter": "2026-06-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285676",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ARSSBL",
     "companyName": "Anand Rathi Shar",
     "screenerCompanyLink": "https://www.screener.in/company/ARSSBL/",
-    "marketCap": 2680.0,
-    "peRatio": 16.6,
-    "description": "Incorporated in 1991, Anand Rathi Share and Stock Brokers Limited is a Full-Service broking company. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285676: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3995,6 +3996,58 @@
         474.55792276467815,
         480.2879453335005,
         474.78360511476876,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        431.0,
+        431.0,
+        419.0,
+        424.8500061035156,
+        118115,
+        487.04650230772813,
+        472.3791806954751,
+        478.1139085009521,
+        466.36441760803655,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        427.6499938964844,
+        427.6499938964844,
+        421.3999938964844,
+        423.0,
+        40223,
+        484.71722746807154,
+        470.37999689943626,
+        475.9525787558167,
+        463.62796974371724,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        424.0,
+        428.5,
+        419.1000061035156,
+        421.3500061035156,
+        85530,
+        482.51263031246094,
+        468.3690168682237,
+        473.811301396903,
+        461.8126794832127,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        422.0,
+        438.45001220703125,
+        414.75,
+        436.25,
+        109993,
+        480.78468450440494,
+        466.2663103243718,
+        472.3383091852598,
+        461.8126794832127,
         "DOWN"
       ]
     ]

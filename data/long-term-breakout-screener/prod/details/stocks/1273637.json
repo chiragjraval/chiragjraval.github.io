@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273637",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "PRICOLLTD",
     "companyName": "Pricol Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/PRICOLLTD/consolidated/",
-    "marketCap": 7305.0,
-    "peRatio": 25.3,
-    "description": "Pricol Limited is engaged in the business of manufacturing and selling of instrument clusters and other allied automobile components to OEMs and replacement markets. [1] The business was started in 1974 and is headquartered in Coimbatore, Tamil Nadu. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 2:1 on 2004-07-08 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for PRICOLLTD.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PRICOLLTD.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273637: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20484,22 @@
         660.5837922073287,
         610.0900598571654,
         775.2247765972727,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        570.0,
+        599.0,
+        609.5999755859375,
+        565.0,
+        570.0,
+        632.6644140567121,
+        2666489,
+        2752173.667266842,
+        32.62538327937045,
+        658.5844268496271,
+        608.3218222157079,
+        744.9497903926235,
         "DOWN"
       ]
     ]

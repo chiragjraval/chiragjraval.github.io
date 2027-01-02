@@ -1,24 +1,22 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273600",
     "type": "stock",
     "screenerCompanyId": "1273600",
-    "companyCode": "TCIEXP",
+    "companyCode": "TCIEXG",
     "companyName": "TCI Express",
-    "screenerCompanyLink": "https://www.screener.in/company/TCIEXP/",
+    "screenerCompanyLink": "https://www.screener.in/company/TCIEXG/",
     "marketCap": null,
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Failed to fetch Screener market cap for company 1273600: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8419,6 +8417,22 @@
         545.6959815766987,
         498.16560224889923,
         484.7212083421547,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        320.70001220703125,
+        345.79998779296875,
+        358.0,
+        316.5,
+        320.70001220703125,
+        507.3223193528647,
+        211594,
+        546550.27683073,
+        1.3052208835341366,
+        538.3353548482007,
+        491.04146098423655,
+        473.64908750793927,
         "DOWN"
       ]
     ]

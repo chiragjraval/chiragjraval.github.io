@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274092",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "AUBANK",
     "companyName": "AU Small Finance",
     "screenerCompanyLink": "https://www.screener.in/company/AUBANK/",
-    "marketCap": 78002.0,
-    "peRatio": 24.7,
-    "description": "AU Small Finance Bank Limited is engaged in providing a range of banking and financial services including retail banking, wholesale banking, treasury operations and other services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for AUBANK.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for AUBANK.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274092: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -30412,6 +30413,58 @@
         979.0181163156611,
         954.8043478242872,
         968.7289763628316,
+        911.3532124850802,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        952.4000244140625,
+        960.5,
+        945.0,
+        960.5,
+        973092,
+        978.2919156758313,
+        954.4198635958837,
+        968.4062714074265,
+        911.3532124850802,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        958.0999755859375,
+        963.4000244140625,
+        951.5999755859375,
+        960.4000244140625,
+        1903544,
+        977.7079199400757,
+        954.3092797523565,
+        968.0923009370986,
+        911.3532124850802,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        957.7999877929688,
+        978.7999877929688,
+        944.4000244140625,
+        978.7999877929688,
+        6522018,
+        977.7507461303853,
+        953.920681503796,
+        968.5122102255641,
+        911.3532124850802,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        956.0,
+        969.0,
+        940.0999755859375,
+        965.5,
+        4261380,
+        977.4075796154683,
+        953.378693036429,
+        968.3940843343655,
         911.3532124850802,
         "UP"
       ]

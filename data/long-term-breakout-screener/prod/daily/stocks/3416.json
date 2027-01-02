@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3416",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "THOMASCOOK",
     "companyName": "Thomas Cook (I)",
     "screenerCompanyLink": "https://www.screener.in/company/THOMASCOOK/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5601.0,
+    "peRatio": 24.8,
+    "description": "Established in 1881, Thomas Cook (India) Limited is a leading integrated travel and financial services company in India, offering forex, MICE, leisure travel, insurance, and visa services. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for THOMASCOOK.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3416: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for THOMASCOOK.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79031,58 @@
         122.83955921139668,
         116.6572954342922,
         119.65928519091115,
+        117.47469409107214,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        120.80000305175781,
+        123.93000030517578,
+        119.0,
+        123.05999755859375,
+        1227365,
+        122.88232160723115,
+        116.74916620157487,
+        119.79264646023204,
+        117.47469409107214,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        122.2699966430664,
+        123.5999984741211,
+        120.0999984741211,
+        122.11000061035156,
+        886281,
+        122.91046579808958,
+        116.88057138873354,
+        119.88352309357005,
+        117.47469409107214,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        122.11000061035156,
+        123.44999694824219,
+        120.08000183105469,
+        120.76000213623047,
+        456948,
+        122.93162388240928,
+        117.00603924921673,
+        119.9178948207332,
+        117.47469409107214,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        120.4000015258789,
+        121.91999816894531,
+        118.91000366210938,
+        120.5199966430664,
+        221532,
+        122.89195228580286,
+        117.08070452031056,
+        119.94150665690313,
         117.47469409107214,
         "UP"
       ]

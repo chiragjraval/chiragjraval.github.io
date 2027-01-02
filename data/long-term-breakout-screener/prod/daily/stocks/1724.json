@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1724",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "KARURVYSYA",
     "companyName": "Karur Vysya Bank",
     "screenerCompanyLink": "https://www.screener.in/company/KARURVYSYA/",
-    "marketCap": 30051.0,
-    "peRatio": 10.2,
-    "description": "Karur Vysya Bank is engaged in providing a wide range of banking and financial services including commercial banking and treasury operations. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 36 malformed or conflicting daily row(s).",
@@ -18,11 +18,12 @@
       "Yahoo split 1.1:1 on 2018-08-14 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.2:1 on 2025-08-26 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for KARURVYSYA.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1724: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 1 date(s) (2005-09-16): calculated value must be positive (received -0.1581927836829511); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 1 date(s) (2005-09-16): calculated value must be positive (received -0.1581927836829511); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100604,6 +100605,58 @@
         335.50199187663725,
         341.01274250538194,
         346.2775044657857,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        306.3500061035156,
+        314.5,
+        302.29998779296875,
+        313.79998779296875,
+        2284386,
+        347.2026628606226,
+        334.1999525008071,
+        339.9455756539147,
+        346.2775044657857,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        314.79998779296875,
+        314.79998779296875,
+        308.3999938964844,
+        309.5,
+        5457700,
+        345.9319697207146,
+        333.18818941828465,
+        338.75163151062395,
+        346.2775044657857,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        309.5,
+        312.95001220703125,
+        295.0,
+        295.0,
+        4955422,
+        344.6385596221388,
+        331.69061336266566,
+        337.03588125530536,
+        342.6820802594698,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        296.6000061035156,
+        304.6000061035156,
+        296.3500061035156,
+        304.0,
+        3590678,
+        343.0684202684673,
+        330.30470719564016,
+        335.7403565001954,
+        338.191374674929,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286013",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "VISL",
     "companyName": "Vedanta Iron & Steel",
     "screenerCompanyLink": "https://www.screener.in/company/VISL/consolidated/",
-    "marketCap": 8188.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Vedanta Iron & Steel Ltd is a mining and steel-producing company demerged from the Vedanta Group. It operates primarily across India and Africa, producing iron ore, wire rods, TMT bars, pig iron, ductile iron pipes, and metallurgical coke. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286013: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1759,6 +1760,58 @@
         24.83863537336211,
         25.14742243621053,
         23.17237339528974,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        20.770000457763672,
+        21.049999237060547,
+        20.350000381469727,
+        20.8799991607666,
+        12419377,
+        25.553272197489214,
+        24.662610471719272,
+        24.98007250384018,
+        22.982135624699975,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        20.979999542236328,
+        21.170000076293945,
+        20.579999923706055,
+        20.700000762939453,
+        6292701,
+        25.381379173128614,
+        24.502508097287382,
+        24.81222655321662,
+        22.982135624699975,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        20.700000762939453,
+        20.969999313354492,
+        19.670000076293945,
+        19.670000076293945,
+        12965025,
+        25.20838388451002,
+        24.31299797881705,
+        24.610570612945146,
+        22.71782951764333,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        19.649999618530273,
+        20.489999771118164,
+        18.8799991607666,
+        20.34000015258789,
+        19928890,
+        25.023349213396614,
+        24.099939201638605,
+        24.443097261558588,
+        22.326046489585053,
         "DOWN"
       ]
     ]

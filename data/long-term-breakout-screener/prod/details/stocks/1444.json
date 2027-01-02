@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1444",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "INDIANHUME",
     "companyName": "Indian Hume Pipe",
     "screenerCompanyLink": "https://www.screener.in/company/INDIANHUME/",
-    "marketCap": 1555.0,
-    "peRatio": 19.1,
-    "description": "The Indian Hume Pipe Co. Ltd. was incorporated in 1926. The Company is in the business of manufacturing, laying and joining of pipelines. The Company has also been undertaking infrastructure development programmes by way of execution on turnkey basis the combined water supply projects. The company also manufactures and supplies Concrete Railway Sleepers to Indian Railways. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 3 malformed or conflicting daily row(s)."
+      "BSE: Dropped 3 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1444: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20484,22 @@
         327.2966476694929,
         381.7871150009081,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        292.8500061035156,
+        297.0,
+        305.3500061035156,
+        284.45001220703125,
+        292.8500061035156,
+        338.728158472355,
+        58974,
+        401774.9434697008,
+        19.76350782180917,
+        355.9435272279208,
+        325.61638745527875,
+        377.94132211004256,
+        "DOWN"
       ]
     ]
   },
@@ -24555,7 +24572,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.022315756109986,
-      "observedAdjCloseRatio": 2.0223154558131204,
+      "observedAdjCloseRatio": 2.0223156264087296,
       "symbol": "INDIANHUME.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 799,
@@ -24568,7 +24585,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.49637695527617254,
       "observedCloseRatio": 0.49968770064745277,
-      "observedAdjCloseRatio": 0.49968778853244733,
+      "observedAdjCloseRatio": 0.4996877023312704,
       "symbol": "INDIANHUME.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 798,

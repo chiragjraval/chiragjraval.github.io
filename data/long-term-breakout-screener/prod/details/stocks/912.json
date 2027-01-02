@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:912",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "ELLEN",
     "companyName": "Ellen.Indl.Gas",
     "screenerCompanyLink": "https://www.screener.in/company/ELLEN/",
-    "marketCap": 3410.0,
-    "peRatio": 28.5,
+    "marketCap": 3297.0,
+    "peRatio": 27.6,
     "description": "Ellenbarrie Industrial Gases Ltd. is engaged in the business of oxygen and nitrogen. The Company is a manufacturer and supplier of industrial gases in the eastern and southern India, both in bulk and packaged form. It is engaged in the medical, chemical, construction, defense and energy businesses.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1282,6 +1282,22 @@
         309.8250973014181,
         346.79622738406647,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        224.5500030517578,
+        245.0,
+        246.6999969482422,
+        220.60000610351562,
+        224.5500030517578,
+        319.76809375127385,
+        840965,
+        2716837.1778956195,
+        51.92307692307692,
+        340.6920154945664,
+        306.3260741171867,
+        325.7391075448297,
+        "DOWN"
       ]
     ]
   },
@@ -1860,11 +1876,11 @@
       "weeksToBreak": 13,
       "isLongTerm": false,
       "isAth": false,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 243.60000610351562,
-      "holdWeeks": 18,
-      "returnPct": -27.575441747265828,
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
+      "exitPrice": 245.0,
+      "holdWeeks": 19,
+      "returnPct": -27.15921047892046,
       "momentumScore": 100.0,
       "fundamentalsScore": 76.19047619047619,
       "fundamentalsQuarter": "2026-06-30",

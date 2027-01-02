@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285799",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MEESHO",
     "companyName": "Meesho",
     "screenerCompanyLink": "https://www.screener.in/company/MEESHO/consolidated/",
-    "marketCap": 124289.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "The Company is an app-based marketplace that is operated under the brand of Meesho that connects sellers and end consumers. Its offerings span categories including fashion, accessories, electronics, home and kitchen items, health, and fitness equipment, and office supplies. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285799: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -914,6 +915,22 @@
         192.00486712338562,
         211.5685090883503,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        277.95001220703125,
+        264.75,
+        285.0,
+        262.6499938964844,
+        277.95001220703125,
+        205.51869636827936,
+        28500571,
+        109671642.01147601,
+        82.75862068965517,
+        214.28202205205775,
+        194.77526425174244,
+        216.8284312388107,
+        "UP"
       ]
     ]
   },
@@ -1121,10 +1138,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 266.5,
-      "holdWeeks": 10,
-      "returnPct": 11.04166666666666,
+      "exitDate": "2027-01-01",
+      "exitPrice": 277.95001220703125,
+      "holdWeeks": 11,
+      "returnPct": 15.812505086263018,
       "momentumScore": 85.29411764705883,
       "fundamentalsScore": 75.0,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1625",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "JSWHL",
     "companyName": "JSW Holdings",
     "screenerCompanyLink": "https://www.screener.in/company/JSWHL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 13632.0,
+    "peRatio": 73.2,
+    "description": "JSW Holdings Ltd is a core investment company (CIC) and is primarily engaged in the business of investing and financing. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1625: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -69035,6 +69034,58 @@
         11610.025295353145,
         11091.664180462576,
         11381.882612312571,
+        11930.573926909474,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        13693.0,
+        13749.0,
+        12600.0,
+        12845.0,
+        25037,
+        11693.90665631969,
+        11150.814604758161,
+        11439.259764770903,
+        11930.573926909474,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        13085.0,
+        13295.0,
+        12750.0,
+        12893.0,
+        27305,
+        11756.694630581664,
+        11213.527757512744,
+        11496.26918576028,
+        11930.573926909474,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        12894.0,
+        13199.0,
+        12212.0,
+        12285.0,
+        16854,
+        11813.255625460815,
+        11252.68353172793,
+        11527.199805926544,
+        11930.573926909474,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        12531.0,
+        12800.0,
+        12120.0,
+        12662.0,
+        14779,
+        11851.951483285882,
+        11286.695942248403,
+        11571.701774321582,
         11930.573926909474,
         "UP"
       ]

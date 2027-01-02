@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2945",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SESHAPAPER",
     "companyName": "Seshasayee Paper",
     "screenerCompanyLink": "https://www.screener.in/company/SESHAPAPER/consolidated/",
-    "marketCap": 1261.0,
-    "peRatio": 10.6,
-    "description": "Seshasayee Paper & Boards is engaged in the business of manufacture and sale of printing and writing paper. SPBL is the flagship company of SPB-ESVIN Group headquarted at Chennai. The company was incorporated in the year 1960, Seshasayee Paper has six decades of experience in the Indian paper industry.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2945: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79020,6 +79021,58 @@
         210.7349812029101,
         215.84169653381417,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        203.1999969482422,
+        205.4499969482422,
+        200.0,
+        200.92999267578125,
+        19395,
+        214.68853955523173,
+        207.4638223085584,
+        210.35047184890504,
+        215.84169653381417,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        201.8800048828125,
+        204.89999389648438,
+        199.0,
+        203.1699981689453,
+        28951,
+        214.30467501959458,
+        207.1319077082228,
+        210.06888464576937,
+        215.84169653381417,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        203.24000549316406,
+        205.5,
+        198.00999450683594,
+        201.64999389648438,
+        37854,
+        213.95939364627716,
+        206.7741856218939,
+        209.73873206736607,
+        215.84169653381417,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        201.3000030517578,
+        208.0,
+        198.5,
+        204.08999633789062,
+        7552,
+        213.72569193465847,
+        206.44970775436866,
+        209.51721301915134,
+        215.84169653381417,
+        "DOWN"
       ]
     ]
   },
@@ -79035,7 +79088,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.926365829299812,
-      "observedAdjCloseRatio": 4.926366550017928,
+      "observedAdjCloseRatio": 4.926366211108748,
       "symbol": "SESHAPAPER.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -79048,7 +79101,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.2000000013460355,
       "observedCloseRatio": 0.20000000367858956,
-      "observedAdjCloseRatio": 0.19999999162121268,
+      "observedAdjCloseRatio": 0.20000001955050375,
       "symbol": "SESHAPAPER.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

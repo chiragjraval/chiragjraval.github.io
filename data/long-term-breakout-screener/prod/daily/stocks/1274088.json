@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274088",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "CDSL",
     "companyName": "C D S L",
     "screenerCompanyLink": "https://www.screener.in/company/CDSL/consolidated/",
-    "marketCap": 28006.0,
+    "marketCap": 28033.0,
     "peRatio": 55.5,
     "description": "Central Depository Services Limited is a Market Infrastructure Institution (MII), part of the capital market structure, providing services to all market participants - exchanges, clearing corporations, depository participants (DPs), issuers and investors. It is a facilitator for holding of securities in the dematerialised form and an enabler for securities transactions. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -30502,6 +30503,58 @@
         1382.6897964584678,
         1359.0920322759682,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1371.0999755859375,
+        1373.800048828125,
+        1332.5,
+        1337.800048828125,
+        938911,
+        1401.4608482889682,
+        1364.3066986888596,
+        1380.9294141984542,
+        1463.6565419195847,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1335.5,
+        1345.800048828125,
+        1324.0,
+        1339.5,
+        725393,
+        1399.2780718395236,
+        1362.7260438383162,
+        1379.3047312887109,
+        1440.89590481747,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1340.0,
+        1360.9000244140625,
+        1304.5,
+        1304.5,
+        1182515,
+        1397.7730503718585,
+        1360.442669570147,
+        1376.3712124146439,
+        1440.89590481747,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1311.0999755859375,
+        1340.0,
+        1294.0,
+        1340.0,
+        941854,
+        1395.5074405533542,
+        1357.8370746850433,
+        1374.9448903591676,
+        1431.884669718557,
+        "DOWN"
       ]
     ]
   },
@@ -30517,7 +30570,7 @@
       "boundaryDate": "2017-07-03",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9969483585291075,
-      "observedAdjCloseRatio": 1.9969481607777464,
+      "observedAdjCloseRatio": 1.9969482895518897,
       "symbol": "CDSL.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1,

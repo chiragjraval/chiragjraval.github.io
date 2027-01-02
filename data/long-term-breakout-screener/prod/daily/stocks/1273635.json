@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273635",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "BSE",
     "companyName": "BSE",
     "screenerCompanyLink": "https://www.screener.in/company/BSE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 170088.0,
+    "peRatio": 55.2,
+    "description": "Bombay Stock Exchange (BSE Ltd) is an Indian Stock Exchange located at Dalal Street in Mumbai. The Co. facilitates a market for trading in equity, currencies, debt instruments, derivatives, and mutual funds. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Screener weekly closes did not confirm a stable price-scale change for BSE.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1273635: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BSE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -31789,6 +31789,58 @@
         3937.359891028659,
         3823.47275406866,
         3883.34321055375,
+        3916.268057223597,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        4240.0,
+        4257.0,
+        4146.5,
+        4222.5,
+        2105401,
+        3949.8947972628293,
+        3836.1404892032224,
+        3896.643476806544,
+        3916.268057223597,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        4236.0,
+        4262.7001953125,
+        4172.10009765625,
+        4232.7001953125,
+        1912922,
+        3962.161675617718,
+        3849.3153758092235,
+        3909.822171649915,
+        3916.268057223597,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        4205.0,
+        4235.0,
+        3966.0,
+        3966.0,
+        5953954,
+        3972.861217750357,
+        3853.891243424548,
+        3912.0252237420755,
+        3916.268057223597,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        4008.0,
+        4149.89990234375,
+        3986.39990234375,
+        4149.89990234375,
+        2871932,
+        3979.8039112638235,
+        3859.0876614213794,
+        3921.3536425107686,
         3916.268057223597,
         "UP"
       ]

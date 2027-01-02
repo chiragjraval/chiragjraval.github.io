@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1899",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "GYFTR",
     "companyName": "Gyftr",
     "screenerCompanyLink": "https://www.screener.in/company/GYFTR/consolidated/",
-    "marketCap": 1475.0,
-    "peRatio": 74.4,
-    "description": "The Company is engaged in the business of finance and trading in shares and securities, derivatives etc. It is a Non-Banking Financial Institution (NBFI). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GYFTR.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GYFTR.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1899: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22451,6 +22452,22 @@
         168.59603931774595,
         161.14988122503817,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        201.4499969482422,
+        205.0,
+        205.0,
+        161.89999389648438,
+        201.4499969482422,
+        178.29257091260502,
+        177669,
+        271834.34972081496,
+        67.92591301316133,
+        188.21535790660369,
+        168.3334493012259,
+        161.14988122503817,
+        "UP"
       ]
     ]
   },
@@ -26639,10 +26656,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 202.5,
-      "holdWeeks": 5,
-      "returnPct": -8.371040723981904,
+      "exitDate": "2027-01-01",
+      "exitPrice": 201.4499969482422,
+      "holdWeeks": 6,
+      "returnPct": -8.84615522703973,
       "momentumScore": 66.40390390390391,
       "fundamentalsScore": 52.64202172096909,
       "fundamentalsQuarter": "2026-09-30",

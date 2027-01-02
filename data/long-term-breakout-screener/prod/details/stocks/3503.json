@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3503",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TVSSRICHAK",
     "companyName": "TVS Srichakra",
     "screenerCompanyLink": "https://www.screener.in/company/TVSSRICHAK/consolidated/",
-    "marketCap": 3249.0,
-    "peRatio": 24.1,
-    "description": "TVS Srichakra, part of the TVS Group, is a leading manufacturer of two-wheeler tyres in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3503: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20896,6 +20897,22 @@
         51.773177297438664,
         4422.249173240019,
         4056.311235600495,
+        5309.957582131934,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        4061.0,
+        4295.7998046875,
+        4298.9501953125,
+        4025.0,
+        4061.0,
+        4213.556703609939,
+        659,
+        4102.885121990499,
+        41.20858634281453,
+        4417.413919203646,
+        4055.083344008319,
         5309.957582131934,
         "DOWN"
       ]

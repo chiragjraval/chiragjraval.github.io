@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2320",
     "type": "stock",
@@ -8,19 +8,19 @@
     "companyCode": "ONGC",
     "companyName": "O N G C",
     "screenerCompanyLink": "https://www.screener.in/company/ONGC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 272552.0,
+    "peRatio": 5.48,
+    "description": "ONGC is the largest crude oil and natural gas Company in India, contributing around 71 per cent to Indian domestic production",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 26 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 1.5:1 on 2006-10-27 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.5:1 on 2016-12-15 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for ONGC.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2320: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ONGC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25909,6 +25909,22 @@
         245.85335634687303,
         235.61263837489946,
         239.85153064901917,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        217.3300018310547,
+        216.42999267578125,
+        219.5500030517578,
+        212.89999389648438,
+        217.3300018310547,
+        238.85740053129487,
+        27580895,
+        60854605.20691376,
+        33.33031017594776,
+        244.82185229608422,
+        234.72194643456947,
+        239.46587633289653,
         "DOWN"
       ]
     ]

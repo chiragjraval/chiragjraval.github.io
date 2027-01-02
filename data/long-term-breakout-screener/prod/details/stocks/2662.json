@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2662",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "RKFORGE",
     "companyName": "Ramkrishna Forg.",
     "screenerCompanyLink": "https://www.screener.in/company/RKFORGE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 17428.0,
+    "peRatio": 89.4,
+    "description": "Ramkrishna Forgings Ltd is primarily engaged in manufacturing and sale of forged components of automobiles, railway wagons & coaches and engineering parts. [1] [2] It is the 2nd largest forging player in India. [3]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 2662: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -18946,6 +18946,22 @@
         647.2134083229491,
         698.5442758901232,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        915.1500244140625,
+        875.0,
+        923.2999877929688,
+        864.5999755859375,
+        915.1500244140625,
+        686.5384968896786,
+        3173981,
+        4351006.917646314,
+        82.44624735010467,
+        712.8832021718678,
+        655.7383717450272,
+        698.5442758901232,
+        "UP"
       ]
     ]
   },
@@ -22578,10 +22594,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 878.4500122070312,
-      "holdWeeks": 0,
-      "returnPct": -5.00162208169681,
+      "exitDate": "2027-01-01",
+      "exitPrice": 915.1500244140625,
+      "holdWeeks": 1,
+      "returnPct": -1.0327660502756242,
       "momentumScore": 80.71840501317723,
       "fundamentalsScore": 65.66265060240964,
       "fundamentalsQuarter": "2026-09-30",
@@ -22695,10 +22711,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 878.4500122070312,
-      "holdWeeks": 1,
-      "returnPct": 3.7131065179493827,
+      "exitDate": "2027-01-01",
+      "exitPrice": 915.1500244140625,
+      "holdWeeks": 2,
+      "returnPct": 8.046047746642571,
       "momentumScore": 71.84614550670491,
       "fundamentalsScore": 65.66265060240964,
       "fundamentalsQuarter": "2026-09-30",
@@ -22736,7 +22752,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.596165176178733,
-      "observedAdjCloseRatio": 4.596163343044838,
+      "observedAdjCloseRatio": 4.596165065027803,
       "symbol": "RKFORGE.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 317,
@@ -22749,7 +22765,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.19999999206785732,
       "observedCloseRatio": 0.19999999999999998,
-      "observedAdjCloseRatio": 0.2000000492180671,
+      "observedAdjCloseRatio": 0.1999999617192979,
       "symbol": "RKFORGE.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 316,

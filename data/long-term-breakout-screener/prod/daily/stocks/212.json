@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:212",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "APCOTEXIND",
     "companyName": "Apcotex Industri",
     "screenerCompanyLink": "https://www.screener.in/company/APCOTEXIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2535.0,
+    "peRatio": 14.5,
+    "description": "Apcotex Industries Ltd is a leading producer of Synthetic Rubber (Nitrile Rubber, High Styrene Rubber, Nitrile Polyblends and Nitrile Powder) and Synthetic Latex (XSB Latex, VP Latex, Styrene Acrylics, and Nitrile Latex) in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for APCOTEXIND.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 212: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for APCOTEXIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78592,6 +78591,58 @@
         502.90407046556084,
         512.646482957835,
         538.3140163798905,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        481.1499938964844,
+        491.3999938964844,
+        476.70001220703125,
+        482.75,
+        35796,
+        522.8991226844777,
+        501.87646033777537,
+        511.4740718614494,
+        538.3140163798905,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        480.1000061035156,
+        491.29998779296875,
+        480.0,
+        484.8500061035156,
+        31069,
+        521.6599409240264,
+        501.0185599323724,
+        510.4299908513343,
+        538.3140163798905,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        484.0,
+        489.45001220703125,
+        476.5,
+        481.6000061035156,
+        40637,
+        520.3968064645364,
+        500.05704777816175,
+        509.29940321416495,
+        537.3307071603349,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        486.45001220703125,
+        494.95001220703125,
+        482.95001220703125,
+        488.0,
+        27437,
+        519.3988929642421,
+        499.3861836381175,
+        508.464132499884,
+        537.3307071603349,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2754",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RICOAUTO",
     "companyName": "Rico Auto Inds",
     "screenerCompanyLink": "https://www.screener.in/company/RICOAUTO/consolidated/",
-    "marketCap": 1222.0,
+    "marketCap": 1180.0,
     "peRatio": null,
     "description": "Incorporated in 1983, Rico Auto Industries Ltd  is in the business of manufacturing and sale of auto components for two and four wheeler vehicles. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for RICOAUTO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20482,22 @@
         119.1526577260628,
         107.16592042504412,
         122.76773647980589,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        86.66000366210938,
+        90.94999694824219,
+        90.94999694824219,
+        84.55000305175781,
+        86.66000366210938,
+        111.32480722932351,
+        2548291,
+        13889160.714923132,
+        7.269212979271516,
+        118.04667102889337,
+        106.2790217045231,
+        119.74121694211834,
         "DOWN"
       ]
     ]

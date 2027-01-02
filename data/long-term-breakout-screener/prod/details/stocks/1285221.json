@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285221",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "SETL",
     "companyName": "Standard Engineering Technology",
     "screenerCompanyLink": "https://www.screener.in/company/SETL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10518.0,
+    "peRatio": 115.0,
+    "description": "Incorporated in September 2012, Standard Engineering Technology is a manufacturer of engineering equipment for the pharmaceutical and chemical sectors in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285221: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1667,6 +1666,22 @@
         278.3141454993611,
         394.83203314761903,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        502.95001220703125,
+        569.0,
+        575.0,
+        502.95001220703125,
+        502.95001220703125,
+        310.1022696232863,
+        1215422,
+        4033289.3306831634,
+        65.78947368421052,
+        326.04736332816725,
+        287.12339517417166,
+        394.83203314761903,
+        "UP"
       ]
     ]
   },
@@ -2017,10 +2032,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 559.5499877929688,
-      "holdWeeks": 25,
-      "returnPct": 162.8105669853733,
+      "exitDate": "2027-01-01",
+      "exitPrice": 502.95001220703125,
+      "holdWeeks": 26,
+      "returnPct": 136.2265762792521,
       "momentumScore": 100.0,
       "fundamentalsScore": 75.0,
       "fundamentalsQuarter": "2026-03-31",
@@ -2056,10 +2071,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 559.5499877929688,
-      "holdWeeks": 16,
-      "returnPct": 50.25510122551351,
+      "exitDate": "2027-01-01",
+      "exitPrice": 502.95001220703125,
+      "holdWeeks": 17,
+      "returnPct": 35.05639646890963,
       "momentumScore": 100.0,
       "fundamentalsScore": 78.57142857142857,
       "fundamentalsQuarter": "2026-06-30",
@@ -2095,10 +2110,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 559.5499877929688,
-      "holdWeeks": 0,
-      "returnPct": -0.08035932268415369,
+      "exitDate": "2027-01-01",
+      "exitPrice": 502.95001220703125,
+      "holdWeeks": 1,
+      "returnPct": -10.187497820172986,
       "momentumScore": 91.21621621621622,
       "fundamentalsScore": 81.25,
       "fundamentalsQuarter": "2026-09-30",

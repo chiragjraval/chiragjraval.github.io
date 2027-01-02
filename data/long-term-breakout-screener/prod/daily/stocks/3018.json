@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3018",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "RENUKA",
     "companyName": "Sh.Renuka Sugar",
     "screenerCompanyLink": "https://www.screener.in/company/RENUKA/consolidated/",
-    "marketCap": 3880.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Shree Renuka Sugars Ltd is a Wilmar- controlled integrated sugar and bioenergy company engaged in sugar milling and refining, ethanol, cogeneration, sugar trading and engineering. It operates mills across Karnataka, Maharashtra and Uttar Pradesh and port-based refineries at Kandla and Haldia. [1] [2]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for RENUKA.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for RENUKA.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3018: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -67853,6 +67854,58 @@
         19.654518232625524,
         17.82242680049699,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        18.299999237060547,
+        18.309999465942383,
+        18.059999465942383,
+        18.139999389648438,
+        2646349,
+        20.03571971420611,
+        19.202774290395155,
+        19.5951253368225,
+        17.82242680049699,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        18.149999618530273,
+        18.260000228881836,
+        17.649999618530273,
+        17.739999771118164,
+        3817477,
+        19.9660836559581,
+        19.141881166008297,
+        19.522375314638015,
+        20.32108019348464,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        17.790000915527344,
+        18.0,
+        16.799999237060547,
+        17.059999465942383,
+        7091860,
+        19.88898233611661,
+        19.050042658990737,
+        19.42581155586564,
+        19.889472090212834,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        17.06999969482422,
+        17.43000030517578,
+        16.760000228881836,
+        17.06999969482422,
+        7670560,
+        19.792551668236577,
+        18.960237073496273,
+        19.33342677700127,
+        19.536525514431297,
+        "DOWN"
       ]
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:756",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "DLINKINDIA",
     "companyName": "D-Link India",
     "screenerCompanyLink": "https://www.screener.in/company/DLINKINDIA/consolidated/",
-    "marketCap": 1423.0,
-    "peRatio": 12.9,
+    "marketCap": 1473.0,
+    "peRatio": 13.4,
     "description": "D-Link (India) Ltd is primarily engaged in marketing and distribution of networking products. It operates through a distribution network with a wide range of product portfolio and solutions with a nationwide reach across India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14257,6 +14258,22 @@
         448.7519254011783,
         420.6401766029164,
         476.2262687942509,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        396.20001220703125,
+        405.5,
+        405.5,
+        388.04998779296875,
+        396.20001220703125,
+        431.3147296718295,
+        140639,
+        567230.41336021,
+        11.413673232908458,
+        447.0557714638772,
+        419.3621299829185,
+        466.7795257397007,
         "DOWN"
       ]
     ]

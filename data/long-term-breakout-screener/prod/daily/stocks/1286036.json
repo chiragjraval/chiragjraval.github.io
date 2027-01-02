@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286036",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "KNACK",
     "companyName": "Knack Packaging",
     "screenerCompanyLink": "https://www.screener.in/company/KNACK/",
-    "marketCap": 2121.0,
-    "peRatio": 22.2,
-    "description": "Incorporated in 2013, Knack Packaging Ltd. is an integrated packaging solutions provider focusing on innovation, exports, and sustainability. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286036: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1551,6 +1552,58 @@
         193.28540096243438,
         195.92832661640531,
         194.52094913682436,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        178.8699951171875,
+        178.8699951171875,
+        174.0,
+        175.02999877929688,
+        210970,
+        199.00044988360688,
+        192.52911072861343,
+        195.10878434828342,
+        194.25885361279035,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        175.0,
+        179.88999938964844,
+        172.33999633789062,
+        174.6699981689453,
+        341445,
+        198.25102045247124,
+        191.73738075250668,
+        194.30726332164272,
+        194.25885361279035,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        175.67999267578125,
+        176.88999938964844,
+        171.11000061035156,
+        172.3300018310547,
+        335343,
+        197.4133333519684,
+        190.92846388418687,
+        193.44540992985497,
+        192.20982386166293,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        173.1999969482422,
+        173.89999389648438,
+        171.25,
+        172.02000427246094,
+        94899,
+        196.4912416086161,
+        190.15675941814033,
+        192.6051979432905,
+        189.75883659268413,
         "DOWN"
       ]
     ]

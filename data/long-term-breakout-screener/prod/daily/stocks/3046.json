@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3046",
     "type": "stock",
@@ -8,18 +8,18 @@
     "companyCode": "SHRIRAMFIN",
     "companyName": "Shriram Finance",
     "screenerCompanyLink": "https://www.screener.in/company/SHRIRAMFIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 198842.0,
+    "peRatio": 15.7,
+    "description": "Business Overview Shriram Transport Finance Company Ltd is a part of the SHRIRAM Group conglomerate which has a significant presence in the financing business. STFC is engaged in the business of commercial vehicle financing mainly focusing on trucks from preowned to new ones. It's a Deposit-taking NBFC comprising 1,758 branches, 831 rural centers, and partnerships with ~500 private financiers. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SHRIRAMFIN.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3046: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 2 date(s) (2000-05-12, 2000-05-19): calculated value must be positive (received -0.09548363983631125); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 2 date(s) (2000-05-12, 2000-05-19): calculated value must be positive (received -0.09548363983631125); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86912,6 +86912,58 @@
         913.587501819668,
         925.4651927743857,
         940.6241475364158,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        873.9000244140625,
+        874.0,
+        857.4000244140625,
+        860.4000244140625,
+        397044,
+        935.8036294675061,
+        911.3840713331738,
+        922.9136175445691,
+        932.7725825147508,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        868.0,
+        868.0,
+        847.1500244140625,
+        853.7999877929688,
+        190307,
+        933.1446636060352,
+        908.8650891010518,
+        920.2032791229378,
+        924.1953181597601,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        851.7999877929688,
+        859.3499755859375,
+        815.9500122070312,
+        815.9500122070312,
+        172966,
+        930.2507542719138,
+        905.2213605954039,
+        916.114915714471,
+        910.6282582676122,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        831.4500122070312,
+        842.5499877929688,
+        821.3499755859375,
+        836.7999877929688,
+        296720,
+        926.8115085276415,
+        901.9322866734641,
+        913.004526384216,
+        905.6104122992493,
         "DOWN"
       ]
     ]

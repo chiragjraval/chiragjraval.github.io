@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:177",
     "type": "stock",
@@ -18,7 +18,7 @@
       "Failed to fetch Screener market cap for company 177: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20420,6 +20420,22 @@
         534.8188111953685,
         580.0006426830194,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        537.7000122070312,
+        516.0999755859375,
+        541.5,
+        515.2999877929688,
+        537.7000122070312,
+        549.9749493277658,
+        6975,
+        46024.608939970436,
+        45.75355083954077,
+        568.1589026966609,
+        534.0533671403724,
+        580.0006426830194,
+        "DOWN"
       ]
     ]
   },
@@ -24357,7 +24373,7 @@
       "boundaryDate": "2017-12-07",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.0205479452054793,
-      "observedAdjCloseRatio": 2.0205484914162417,
+      "observedAdjCloseRatio": 2.020548047762438,
       "symbol": "AMRUTANJAN.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 3826,
@@ -24370,7 +24386,7 @@
       "boundaryDate": "2017-12-06",
       "splitRatio": 0.49950035826013495,
       "observedCloseRatio": 0.5076271186440678,
-      "observedAdjCloseRatio": 0.5076269625253824,
+      "observedAdjCloseRatio": 0.5076271288783104,
       "symbol": "AMRUTANJAN.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 3825,

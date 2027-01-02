@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:697",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "CONFIPET",
     "companyName": "Confidence Petro",
     "screenerCompanyLink": "https://www.screener.in/company/CONFIPET/consolidated/",
-    "marketCap": 1824.0,
-    "peRatio": 9.97,
-    "description": "Confidence Petroleum India Ltd is engaged in manufacturing of LPG cylinders and is also a supplier of auto LPG in India with its network of bottling plants and Auto LPG dispensing stations across India. It also supplies packed LPG cylinders and is also engaged in LPG bottling catering to industrial and commercial customers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CONFIPET.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for CONFIPET.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 697: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20865,6 +20867,22 @@
         69.28444220900381,
         61.34945262154575,
         80.38693882171165,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        52.7599983215332,
+        55.0,
+        55.939998626708984,
+        52.06999969482422,
+        52.7599983215332,
+        64.32643973367244,
+        204226,
+        831617.1507455907,
+        17.828665201958422,
+        68.76113069597264,
+        60.98555250677236,
+        76.9657429558979,
         "DOWN"
       ]
     ]

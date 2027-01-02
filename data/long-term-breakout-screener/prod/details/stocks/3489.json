@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3489",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CHOLAHLDNG",
     "companyName": "Chola Financial",
     "screenerCompanyLink": "https://www.screener.in/company/CHOLAHLDNG/consolidated/",
-    "marketCap": 25256.0,
-    "peRatio": 9.15,
-    "description": "Cholamandalam Financial Holdings Ltd, part of the Murugappa Group, is an RBI-registered Core Investment Company with interests in lending, general insurance, and risk-management services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CHOLAHLDNG.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CHOLAHLDNG.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3489: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         1584.446103642266,
         1475.2984965745259,
         1618.2839122563792,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1313.699951171875,
+        1351.4000244140625,
+        1359.0,
+        1263.9000244140625,
+        1313.699951171875,
+        1519.0387858348909,
+        477508,
+        880498.5757705087,
+        8.499459350178736,
+        1575.6050799700204,
+        1467.0083604113706,
+        1595.1351721900019,
         "DOWN"
       ]
     ]

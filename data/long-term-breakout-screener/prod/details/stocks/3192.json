@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3192",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 29 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Failed to fetch Screener market cap for company 3192: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25906,6 +25907,22 @@
         170.4641047948799,
         158.48016103820495,
         188.0350981818475,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        145.89999389648438,
+        152.5,
+        152.8300018310547,
+        140.5,
+        145.89999389648438,
+        163.7772535950082,
+        126907761,
+        94289768.04630059,
+        32.86583870320409,
+        169.7725713453181,
+        157.77505668376554,
+        181.35108680726628,
         "DOWN"
       ]
     ]

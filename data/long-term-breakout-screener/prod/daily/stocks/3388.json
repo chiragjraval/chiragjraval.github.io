@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3388",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "TIIL",
     "companyName": "Technocraf.Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/TIIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6170.0,
+    "peRatio": 16.3,
+    "description": "Technocraft Industries was incorporated in 1992. It has presence in five main business industries viz., Drum Closures, Scaffolding systems, Cotton Yarn, Fabric, Garments and Engineering Services. Company has manufacturing facilities in India and China. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 3388: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -63718,6 +63718,58 @@
         2843.262666469309,
         2740.638504339375,
         2785.0897133138114,
+        2608.928268728198,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2685.89990234375,
+        2704.60009765625,
+        2664.39990234375,
+        2694.5,
+        5470,
+        2837.8249186727185,
+        2737.648755241507,
+        2781.537175536799,
+        2608.928268728198,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2670.300048828125,
+        2694.300048828125,
+        2648.39990234375,
+        2653.10009765625,
+        1995,
+        2832.196492404303,
+        2734.1488002259084,
+        2776.500427384621,
+        2608.928268728198,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2642.0,
+        2680.10009765625,
+        2596.10009765625,
+        2652.60009765625,
+        9204,
+        2826.2319279043795,
+        2728.735125615334,
+        2771.6415909246853,
+        2608.928268728198,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2640.0,
+        2697.0,
+        2626.800048828125,
+        2658.699951171875,
+        2304,
+        2821.1640091630316,
+        2724.7376716236786,
+        2767.2125070128104,
         2608.928268728198,
         "UP"
       ]

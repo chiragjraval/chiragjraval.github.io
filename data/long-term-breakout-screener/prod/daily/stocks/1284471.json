@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284471",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "RISHABH",
     "companyName": "Rishabh Instrum.",
     "screenerCompanyLink": "https://www.screener.in/company/RISHABH/consolidated/",
-    "marketCap": 2026.0,
-    "peRatio": 26.4,
-    "description": "Rishabh Instruments limited, with an experience of nearly three decades is an organization that has built its core competence in manufacturing, design and development of Test and Measuring Instruments and Industrial Control Products on strong fundamentals; in terms of people, infrastructure and financials. The company provides a hands-on, value driven, professional environment considering people its most important asset. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284471: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10561,6 +10562,58 @@
         588.7193284676789,
         599.0654286007128,
         589.8658838590968,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        521.0,
+        523.7999877929688,
+        514.2999877929688,
+        517.3499755859375,
+        53152,
+        611.4185729367081,
+        585.8009229510236,
+        595.860901031506,
+        581.2017777729918,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        516.2000122070312,
+        523.1500244140625,
+        508.95001220703125,
+        510.95001220703125,
+        38241,
+        607.9570612299377,
+        582.7871617453769,
+        592.5310622540758,
+        576.246632954677,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        510.0,
+        536.4500122070312,
+        499.79998779296875,
+        503.1499938964844,
+        114809,
+        605.1528632290396,
+        579.5327627668512,
+        589.025922318484,
+        576.246632954677,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        503.0,
+        504.3999938964844,
+        490.6499938964844,
+        497.8500061035156,
+        77775,
+        601.2017703140374,
+        576.0471639876212,
+        585.4503961924069,
+        560.3047583500266,
         "DOWN"
       ]
     ]

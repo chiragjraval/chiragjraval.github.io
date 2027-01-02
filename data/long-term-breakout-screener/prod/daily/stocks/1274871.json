@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274871",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PGINVIT",
     "companyName": "Powergrid Infra.",
     "screenerCompanyLink": "https://www.screener.in/company/PGINVIT/consolidated/",
-    "marketCap": 8443.0,
-    "peRatio": 10.1,
-    "description": "Powergrid InvIT (Infrastructure Investment Trust) owns, constructs, operates, maintains, and invests in power transmission assets in India. Powergrid InvIT registered with SEBI as an InvIT on January 7, 2021. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274871: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18087,6 +18088,58 @@
         97.89804477247621,
         98.5714566722374,
         96.8318944524076,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        92.19999694824219,
+        92.25,
+        91.0999984741211,
+        91.37000274658203,
+        1635363,
+        99.04516031021448,
+        97.63145472156032,
+        98.28904671436857,
+        96.10320291671273,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        91.37000274658203,
+        94.0,
+        91.37000274658203,
+        93.33999633789062,
+        1645094,
+        98.8473108862845,
+        97.38590758528666,
+        98.09496630744786,
+        96.10320291671273,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        93.69000244140625,
+        93.80000305175781,
+        92.55999755859375,
+        92.83000183105469,
+        676335,
+        98.64937724571483,
+        97.19665621169086,
+        97.8884971122952,
+        96.10320291671273,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        92.75,
+        93.45999908447266,
+        92.30000305175781,
+        93.13999938964844,
+        812451,
+        98.44587221978377,
+        97.00463059757584,
+        97.70228151532866,
+        96.10320291671273,
         "DOWN"
       ]
     ]

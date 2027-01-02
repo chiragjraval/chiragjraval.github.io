@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1295",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "HBLENGINE",
     "companyName": "HBL Engineering",
     "screenerCompanyLink": "https://www.screener.in/company/HBLENGINE/consolidated/",
-    "marketCap": 19892.0,
-    "peRatio": 34.4,
-    "description": "Incorporated in 1983, HBL Engineering is an Indian research-driven manufacturing company that specializes in developing indigenous, cost-effective technology solutions—such as specialized batteries and railway safety systems—for critical global industries. The company is now expanding its focus toward domestic electric mobility solutions, including high-efficiency motors and drivetrain systems. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HBLENGINE.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HBLENGINE.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1295: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -28785,6 +28786,22 @@
         31.92421137100535,
         786.587526148549,
         723.9459370843779,
+        854.3962601971975,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        738.25,
+        724.7999877929688,
+        751.7999877929688,
+        710.5,
+        738.25,
+        752.900461885056,
+        161188,
+        640911.8462006955,
+        35.762603314397886,
+        785.2233089581342,
+        723.4186454340102,
         854.3962601971975,
         "DOWN"
       ]

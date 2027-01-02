@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285775",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "SUDEEPPHRM",
     "companyName": "Sudeep Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/SUDEEPPHRM/consolidated/",
-    "marketCap": 17440.0,
-    "peRatio": 92.6,
-    "description": "Incorporated in 1989, Sudeep Pharma Limited is a manufacturer of pharmaceutical excipients, food-grade minerals, and specialty nutrition ingredients serving over 100 countries. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285775: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3473,6 +3475,58 @@
         1367.52845324349,
         1297.9258988824733,
         1332.3599595403039,
+        1364.2875459404838,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1477.0,
+        1608.0,
+        1473.800048828125,
+        1601.0,
+        1151194,
+        1376.9587099790394,
+        1304.8229243705382,
+        1342.894863087743,
+        1364.2875459404838,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1600.0,
+        1600.0,
+        1514.4000244140625,
+        1522.800048828125,
+        274357,
+        1385.7054272347634,
+        1313.0416341761668,
+        1349.9499684108953,
+        1364.2875459404838,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1530.0,
+        1557.5,
+        1492.300048828125,
+        1543.0,
+        267346,
+        1392.4424693039884,
+        1320.0713759272242,
+        1357.520557884978,
+        1364.2875459404838,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1542.800048828125,
+        1565.0,
+        1522.699951171875,
+        1549.0,
+        114071,
+        1399.2094312920672,
+        1328.0175945642693,
+        1365.0295556149788,
         1364.2875459404838,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273332",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "NINSYS",
     "companyName": "NINtec Systems",
     "screenerCompanyLink": "https://www.screener.in/company/NINSYS/consolidated/",
-    "marketCap": 2654.0,
-    "peRatio": 73.2,
-    "description": "Incorporated in 1997, NINtec Systems Ltd provides software development services and solutions",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NINSYS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NINSYS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273332: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -34311,6 +34312,58 @@
         1145.6197056268593,
         1088.0229162786698,
         1123.682339654777,
+        1251.3450404520574,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1450.0,
+        1450.0,
+        1347.050048828125,
+        1391.25,
+        1431,
+        1157.5561877591392,
+        1098.1808430453152,
+        1134.17518908008,
+        1251.3450404520574,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1422.0,
+        1434.949951171875,
+        1384.300048828125,
+        1429.0,
+        318,
+        1168.4343745596389,
+        1109.401204056406,
+        1145.7369463710572,
+        1251.3450404520574,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1434.0,
+        1447.9000244140625,
+        1385.0999755859375,
+        1447.9000244140625,
+        515,
+        1179.393811808832,
+        1120.2129205869758,
+        1157.5864788433319,
+        1251.3450404520574,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1385.0,
+        1440.0,
+        1375.550048828125,
+        1398.1500244140625,
+        637,
+        1189.6136623261327,
+        1130.226141302315,
+        1167.0203433755175,
         1251.3450404520574,
         "UP"
       ]

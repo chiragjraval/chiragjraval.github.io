@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:100066",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "STEL",
     "companyName": "STEL Holdings",
     "screenerCompanyLink": "https://www.screener.in/company/STEL/consolidated/",
-    "marketCap": 1107.0,
-    "peRatio": 33.9,
-    "description": "Incorporated in 1990, STEL Holdings Ltd invests in securities of group companies [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 100066: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -50925,6 +50926,58 @@
         602.1021454076119,
         616.164537946178,
         694.3289900828023,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        592.5,
+        592.5,
+        571.2999877929688,
+        579.3499755859375,
+        976,
+        635.1726547257995,
+        600.8942176580181,
+        614.7208296183254,
+        681.2560886331157,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        591.7999877929688,
+        591.7999877929688,
+        573.1500244140625,
+        578.5999755859375,
+        1143,
+        633.4717658264727,
+        599.8062100798237,
+        613.304325538624,
+        677.4904803801558,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        565.0499877929688,
+        580.2999877929688,
+        556.8499755859375,
+        561.9000244140625,
+        1251,
+        631.386598060453,
+        598.1216518643772,
+        611.2884705925628,
+        661.1239122005386,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        561.9000244140625,
+        575.7000122070312,
+        553.0,
+        573.1500244140625,
+        1097,
+        629.2028103799267,
+        596.3521753206762,
+        609.7928452522294,
+        654.4540472256019,
         "DOWN"
       ]
     ]

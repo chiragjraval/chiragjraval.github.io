@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285605",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "VIKRAMSOLR",
     "companyName": "Vikram Solar",
     "screenerCompanyLink": "https://www.screener.in/company/VIKRAMSOLR/consolidated/",
-    "marketCap": 5243.0,
-    "peRatio": 22.0,
-    "description": "Incorporated in 2005, Vikram Solar Ltd manufactures solar PV modules and also provides EPC and O&M services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285605: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4308,6 +4309,58 @@
         149.00952803086102,
         140.61759012236823,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        148.11000061035156,
+        149.0,
+        144.91000366210938,
+        147.42999267578125,
+        2607844,
+        152.89793759144047,
+        145.8801163420437,
+        148.94758546791672,
+        140.61759012236823,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        147.4199981689453,
+        147.97999572753906,
+        143.5,
+        144.52000427246094,
+        2875748,
+        152.70507712618945,
+        145.78677844627728,
+        148.77395483280083,
+        140.61759012236823,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        145.19000244140625,
+        145.44000244140625,
+        138.69000244140625,
+        140.1999969482422,
+        2091731,
+        152.4201722365901,
+        145.5084735049098,
+        148.43772119026912,
+        164.26179347014997,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        139.6999969482422,
+        140.07000732421875,
+        135.7899932861328,
+        137.61000061035156,
+        2218788,
+        151.9358520439481,
+        145.1273566335852,
+        148.01310469693902,
+        159.23011332967792,
+        "DOWN"
       ]
     ]
   },

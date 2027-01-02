@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284882",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "CEIGALL",
     "companyName": "Ceigall India",
     "screenerCompanyLink": "https://www.screener.in/company/CEIGALL/consolidated/",
-    "marketCap": 6479.0,
-    "peRatio": 18.3,
-    "description": "Founded in 2002, Ceigall India Limited is an infrastructure construction company with expertise in specialized structural projects, including elevated roads, flyovers, bridges, railway overpasses, tunnels, highways, expressways, and runways. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284882: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7686,6 +7687,58 @@
         385.0092219690223,
         373.3905912745141,
         380.1231817116205,
+        357.7576370291656,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        373.5,
+        385.25,
+        369.0,
+        373.3500061035156,
+        128489,
+        385.01866424474696,
+        373.2184112245332,
+        379.85756698189084,
+        357.7576370291656,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        372.0,
+        375.20001220703125,
+        367.5,
+        368.6499938964844,
+        36105,
+        384.63361906679734,
+        372.9941598039633,
+        379.4180543118749,
+        357.7576370291656,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        365.3999938964844,
+        379.79998779296875,
+        360.5,
+        371.6499938964844,
+        162671,
+        384.44406489919623,
+        372.5041927528275,
+        379.1134244916635,
+        357.7576370291656,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        371.0,
+        373.95001220703125,
+        364.5,
+        370.95001220703125,
+        106275,
+        384.0325334210721,
+        372.190302840952,
+        378.7932906765799,
         357.7576370291656,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274053",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CNL",
     "companyName": "Creative Newtech",
     "screenerCompanyLink": "https://www.screener.in/company/CNL/consolidated/",
-    "marketCap": 1854.0,
-    "peRatio": 23.0,
-    "description": "Incorporated in 1992, Creative Newtech Ltd is a Distributor of I.T., Imaging, Lifestyle and Security of branded products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CNL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CNL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274053: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7907,6 +7908,22 @@
         952.5385897212137,
         966.7079144548754,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1134.5,
+        1263.0,
+        1275.0,
+        1118.5999755859375,
+        1134.5,
+        1013.1764609951621,
+        98459,
+        359168.50991173956,
+        78.96995708154506,
+        1076.5294612459447,
+        959.0508009315951,
+        966.7079144548754,
+        "UP"
       ]
     ]
   },
@@ -9507,10 +9524,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1262.0999755859375,
-      "holdWeeks": 19,
-      "returnPct": 14.580115804442805,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1134.5,
+      "holdWeeks": 20,
+      "returnPct": 2.9959146618247834,
       "momentumScore": 87.07865168539325,
       "fundamentalsScore": 87.14285714285714,
       "fundamentalsQuarter": "2026-06-30",
@@ -9546,10 +9563,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1262.0999755859375,
-      "holdWeeks": 23,
-      "returnPct": 48.77114538893357,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1134.5,
+      "holdWeeks": 24,
+      "returnPct": 33.73018596675561,
       "momentumScore": 62.01814058956916,
       "fundamentalsScore": 87.14285714285714,
       "fundamentalsQuarter": "2026-06-30",
@@ -9624,10 +9641,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1262.0999755859375,
-      "holdWeeks": 5,
-      "returnPct": -12.741983249259492,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1134.5,
+      "holdWeeks": 6,
+      "returnPct": -21.563884067301053,
       "momentumScore": 94.00871459694989,
       "fundamentalsScore": 87.5,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275302",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "DBOL",
     "companyName": "Dhampur Bio",
     "screenerCompanyLink": "https://www.screener.in/company/DBOL/consolidated/",
-    "marketCap": 1016.0,
-    "peRatio": 14.4,
-    "description": "Incorporated in 2022, Dhampur Bio Organics Ltd manufactures sugar, chemicals, ethanol, co-generation of power and other allied products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275302: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -13821,6 +13823,58 @@
         149.79456590347382,
         142.74327548779675,
         146.01216846856113,
+        139.92246204156086,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        159.00999450683594,
+        160.89999389648438,
+        153.5,
+        153.75999450683594,
+        80209,
+        150.23007288359187,
+        143.16510782160867,
+        146.3160047837876,
+        139.92246204156086,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        152.22000122070312,
+        155.6199951171875,
+        151.00999450683594,
+        151.1699981689453,
+        73217,
+        150.44144238294857,
+        143.47275043671561,
+        146.5063574655585,
+        139.92246204156086,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        152.0,
+        159.39999389648438,
+        152.0,
+        154.30999755859375,
+        317412,
+        150.79275812857745,
+        143.80715238037385,
+        146.81238256724615,
+        139.92246204156086,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        154.30999755859375,
+        157.38999938964844,
+        148.1300048828125,
+        153.02999877929688,
+        160344,
+        151.05147347214887,
+        143.97667600792045,
+        147.05621065399325,
         139.92246204156086,
         "UP"
       ]

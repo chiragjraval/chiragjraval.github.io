@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:988079",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "SKIPPER",
     "companyName": "Skipper",
     "screenerCompanyLink": "https://www.screener.in/company/SKIPPER/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5927.0,
+    "peRatio": 24.7,
+    "description": "Skipper Ltd  is engaged in manufacturing and selling of Transmission & Distribution Structures and Pipes & Fittings. It also undertakes EPC projects in the infrastructure segment. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 988079: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -10434,6 +10434,22 @@
         477.56955277910055,
         422.7359700588462,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        477.20001220703125,
+        498.79998779296875,
+        498.79998779296875,
+        470.45001220703125,
+        477.20001220703125,
+        496.6086433811017,
+        49535,
+        185565.70852178885,
+        23.157051282051285,
+        521.0976825796834,
+        477.2903551096077,
+        422.7359700588462,
+        "UP"
       ]
     ]
   },
@@ -13119,10 +13135,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 483.04998779296875,
-      "holdWeeks": 28,
-      "returnPct": -12.076817195604672,
+      "exitDate": "2027-01-01",
+      "exitPrice": 477.20001220703125,
+      "holdWeeks": 29,
+      "returnPct": -13.14161066593197,
       "momentumScore": 69.86531986531986,
       "fundamentalsScore": 76.62337662337663,
       "fundamentalsQuarter": "2026-03-31",

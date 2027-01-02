@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285639",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "STLNETWORK",
     "companyName": "STL Networks",
     "screenerCompanyLink": "https://www.screener.in/company/STLNETWORK/consolidated/",
-    "marketCap": 2203.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "STL Networks Ltd is the new name for Invenia, a company recently demerged from Sterlite Technologies to focus on digital infrastructure and IT services. Operating as a separate entity, it provides services in data centers, cloud networks, and cybersecurity digital infrastructure. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285639: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1136,6 +1137,22 @@
         84.52380952380952,
         35.47972773440873,
         30.988320619260655,
+        51.109485909608,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        41.40999984741211,
+        46.0,
+        46.5,
+        40.4900016784668,
+        41.40999984741211,
+        33.69372270361634,
+        18445820,
+        24341378.883639235,
+        77.90697674418604,
+        35.91189527423584,
+        31.360935562758936,
         51.109485909608,
         "DOWN"
       ]

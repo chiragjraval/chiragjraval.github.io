@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3649",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "VIDHIING",
     "companyName": "Vidhi Specialty",
     "screenerCompanyLink": "https://www.screener.in/company/VIDHIING/",
-    "marketCap": 1354.0,
-    "peRatio": 22.4,
-    "description": "Vidhi Specialty Food Ingredients Limited, incorporated in 1994, is a leading manufacturer of Superior Synthetic and Natural Food Grade Colours. The company is Asia’s 2nd largest food colour manufacture. The company’s products have applications in industries of Food & Beverage, Confectionary, Pharmaceuticals, Pet Foods, Cosmetics, Inkjet Inks, Personal Care, and Home Care. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VIDHIING.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VIDHIING.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3649: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -83191,6 +83192,58 @@
         303.7563835957871,
         293.0558692514761,
         297.60170223411086,
+        295.62349787070485,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        279.3999938964844,
+        279.3999938964844,
+        270.0,
+        270.0,
+        10228,
+        302.80123105855955,
+        292.1517175161241,
+        296.51928253865555,
+        295.62349787070485,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        270.0,
+        275.5,
+        270.0,
+        274.29998779296875,
+        39,
+        301.7305945464592,
+        291.2830227115702,
+        295.64793764666786,
+        295.62349787070485,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        274.6000061035156,
+        277.3999938964844,
+        270.79998779296875,
+        273.8500061035156,
+        428,
+        300.77645334449943,
+        290.4797664402525,
+        294.7931168018384,
+        295.62349787070485,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        273.95001220703125,
+        282.54998779296875,
+        272.54998779296875,
+        278.25,
+        15888,
+        300.06168998953746,
+        289.77663786584924,
+        294.144367123335,
         295.62349787070485,
         "DOWN"
       ]

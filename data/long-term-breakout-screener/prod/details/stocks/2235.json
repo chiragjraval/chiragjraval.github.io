@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2235",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "NESCO",
     "companyName": "NESCO",
     "screenerCompanyLink": "https://www.screener.in/company/NESCO/consolidated/",
-    "marketCap": 7408.0,
-    "peRatio": 18.4,
-    "description": "NESCO is engaged in the businesses of Licencing premises in IT park buildings and providing related services, licencing premises for exhibitions and providing services to the organisers, manufacturing of machines and capital equipment, and providing hospitality and catering services.(Source : 202003 Annual Report Page No:74)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 5:1 on 2017-09-15 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for NESCO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NESCO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2235: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22499,6 +22500,22 @@
         32.331788903803506,
         1137.7609465876562,
         1067.3823330390142,
+        1197.6728262030056,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1038.25,
+        1051.75,
+        1059.199951171875,
+        1027.25,
+        1038.25,
+        1093.932022664846,
+        4259,
+        16098.610097762168,
+        24.472883707403145,
+        1134.6801232380178,
+        1065.808516057092,
         1197.6728262030056,
         "DOWN"
       ]

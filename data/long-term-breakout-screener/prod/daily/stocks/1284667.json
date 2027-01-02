@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284667",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CAPITALSFB",
     "companyName": "Capital Small",
     "screenerCompanyLink": "https://www.screener.in/company/CAPITALSFB/",
-    "marketCap": 1229.0,
-    "peRatio": 7.6,
-    "description": "Incorporated in 1999, Capital Small Finance Bank Ltd is India's first Small Finance Bank [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284667: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9208,6 +9209,58 @@
         280.1590997630539,
         271.0749320669219,
         274.9985079421827,
+        286.7337168309434,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        261.0,
+        280.0,
+        258.70001220703125,
+        277.79998779296875,
+        59131,
+        280.1528605566597,
+        270.58964109202424,
+        275.1083698971155,
+        286.7337168309434,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        275.0,
+        281.95001220703125,
+        268.20001220703125,
+        276.6000061035156,
+        61575,
+        280.22333709196835,
+        270.4959301553579,
+        275.1668654346214,
+        286.7337168309434,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        275.5,
+        281.0,
+        270.54998779296875,
+        278.95001220703125,
+        61363,
+        280.25379446091074,
+        270.49805006271515,
+        275.3152241315787,
+        286.7337168309434,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        279.95001220703125,
+        283.8500061035156,
+        272.0,
+        280.04998779296875,
+        25813,
+        280.39482236846385,
+        270.55695006025576,
+        275.5009011379077,
         286.7337168309434,
         "DOWN"
       ]

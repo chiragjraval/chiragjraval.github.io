@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274883",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "DODLA",
     "companyName": "Dodla Dairy",
     "screenerCompanyLink": "https://www.screener.in/company/DODLA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6582.0,
+    "peRatio": 30.2,
+    "description": "Incorporated in the year 1995, Dodla Dairy Limited is an integrated dairy company based in Telangana. The company derives the majority of its revenue from the sale of Milk and dairy-based value added products in the branded consumer Market. Currently, its procurement is centered in 5 states and its products are available for purchase in 11 states. It has 94 milk chilling centers. Some of their plants are ISO 22000:2005 Certified while two are ISO 50001:2011 (EnMS) Certified.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274883: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4625,6 +4624,22 @@
         41.92307692307692,
         1126.120264262667,
         1045.41317432565,
+        1191.719165914238,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1098.5999755859375,
+        1090.800048828125,
+        1105.0,
+        1071.0,
+        1098.5999755859375,
+        1079.9320785484917,
+        174659,
+        337168.68594070466,
+        43.103448275862064,
+        1125.2920186053075,
+        1046.416579254056,
         1191.719165914238,
         "DOWN"
       ]

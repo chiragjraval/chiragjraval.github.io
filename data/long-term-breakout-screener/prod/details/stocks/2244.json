@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2244",
     "type": "stock",
@@ -8,18 +8,18 @@
     "companyCode": "NEULANDLAB",
     "companyName": "Neuland Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/NEULANDLAB/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 29900.0,
+    "peRatio": 66.1,
+    "description": "Neuland Laboratories is engaged in manufacturing and selling of bulk drugs and caters to both domestic and international markets. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NEULANDLAB.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2244: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NEULANDLAB.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22565,6 +22565,22 @@
         18250.309909788884,
         18877.674574330777,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        22994.55078125,
+        23885.5,
+        23885.5,
+        22770.099609375,
+        22994.55078125,
+        19185.604821391007,
+        15652,
+        19758.516877535356,
+        63.62938506728753,
+        19856.20483703898,
+        18427.556564674614,
+        18918.292216154667,
+        "UP"
       ]
     ]
   },
@@ -26806,10 +26822,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 23665.44921875,
-      "holdWeeks": 24,
-      "returnPct": 25.21236078226479,
+      "exitDate": "2027-01-01",
+      "exitPrice": 22994.55078125,
+      "holdWeeks": 25,
+      "returnPct": 21.66268055316729,
       "momentumScore": 68.6086529006883,
       "fundamentalsScore": 65.2439024390244,
       "fundamentalsQuarter": "2026-06-30",
@@ -26884,10 +26900,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 23665.44921875,
-      "holdWeeks": 19,
-      "returnPct": 1.5741222141056443,
+      "exitDate": "2027-01-01",
+      "exitPrice": 22994.55078125,
+      "holdWeeks": 20,
+      "returnPct": -1.30543097983441,
       "momentumScore": 86.70778508377776,
       "fundamentalsScore": 65.2439024390244,
       "fundamentalsQuarter": "2026-06-30",

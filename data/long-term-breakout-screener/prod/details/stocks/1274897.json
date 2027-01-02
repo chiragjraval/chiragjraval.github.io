@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274897",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "ROLEXRINGS",
     "companyName": "Rolex Rings",
     "screenerCompanyLink": "https://www.screener.in/company/ROLEXRINGS/",
-    "marketCap": 5115.0,
-    "peRatio": 22.9,
-    "description": "Rolex Rings is a leading manufacturer of forged and machined components in India and is one of the top 5 forging companies in India. The company is a Global supplier of hot rolled forged, machined bearing rings and automotive components for various segments of vehicles, Industrial Machinery, Wind Turbines and Railways",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ROLEXRINGS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ROLEXRINGS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274897: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4532,6 +4533,22 @@
         157.24749246443702,
         150.55014428322602,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        189.97000122070312,
+        188.0500030517578,
+        196.6999969482422,
+        179.88999938964844,
+        189.97000122070312,
+        166.2409076449761,
+        7568307,
+        12495385.661190987,
+        84.31372549019608,
+        174.88215398640597,
+        158.13543391248453,
+        150.55014428322602,
+        "UP"
       ]
     ]
   },
@@ -5403,10 +5420,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 189.25,
-      "holdWeeks": 34,
-      "returnPct": 19.87711778892436,
+      "exitDate": "2027-01-01",
+      "exitPrice": 189.97000122070312,
+      "holdWeeks": 35,
+      "returnPct": 20.333190027457505,
       "momentumScore": 84.24657534246575,
       "fundamentalsScore": 60.526315789473685,
       "fundamentalsQuarter": "2026-03-31",
@@ -5442,10 +5459,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 189.25,
-      "holdWeeks": 17,
-      "returnPct": 3.358816871369985,
+      "exitDate": "2027-01-01",
+      "exitPrice": 189.97000122070312,
+      "holdWeeks": 18,
+      "returnPct": 3.7520452693505346,
       "momentumScore": 86.22881355932202,
       "fundamentalsScore": 62.5,
       "fundamentalsQuarter": "2026-06-30",

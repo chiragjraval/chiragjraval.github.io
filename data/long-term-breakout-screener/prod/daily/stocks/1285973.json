@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285973",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "BAGMANE",
     "companyName": "Bagmane Prime REIT",
     "screenerCompanyLink": "https://www.screener.in/company/BAGMANE/consolidated/",
-    "marketCap": 36669.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Bagmane REIT has been registered with SEBI on July 15, 2025 as a real estate investment trust. The principal place of business of REIT is situated at Bagmane Tech Park, Bangalore. It owns and manages premium Grade A+ business parks in Bangalore. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1285973: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2031,6 +2032,58 @@
         107.36106023839116,
         105.92614588800024,
         106.60773417534493,
+        108.59868546554443,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        108.98999786376953,
+        109.38999938964844,
+        107.04000091552734,
+        107.93000030517578,
+        14104,
+        107.44062647961694,
+        105.96982647731502,
+        106.65958774906379,
+        108.59868546554443,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        107.33000183105469,
+        108.12999725341797,
+        107.01000213623047,
+        107.51000213623047,
+        2620,
+        107.46766062760913,
+        106.01061767962544,
+        106.69293733287425,
+        108.59868546554443,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        108.80000305175781,
+        108.80000305175781,
+        107.5,
+        107.95999908447266,
+        40557,
+        107.51990935012478,
+        106.06902482944406,
+        106.74262602901537,
+        108.59868546554443,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        107.51000213623047,
+        108.41999816894531,
+        107.05999755859375,
+        108.25,
+        4530,
+        107.55520695086284,
+        106.10788650509699,
+        106.80173873375988,
         108.59868546554443,
         "DOWN"
       ]

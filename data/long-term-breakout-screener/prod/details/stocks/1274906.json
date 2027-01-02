@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274906",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KRSNAA",
     "companyName": "Krsnaa Diagnost.",
     "screenerCompanyLink": "https://www.screener.in/company/KRSNAA/",
-    "marketCap": 1833.0,
-    "peRatio": 18.2,
-    "description": "Krsnaa Diagnostics Ltd provides a range of technology-enabled diagnostic services such as imaging, clinical laboratory, and teleradiology services to hospitals, medical colleges, and community health centers across India with an extensive network across non-metro and lower-tier cities and towns. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s)."
+      "BSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274906: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4513,6 +4514,22 @@
         68.77470355731225,
         604.91308527412,
         558.4536496094079,
+        605.2664836759698,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        549.0999755859375,
+        556.2000122070312,
+        575.0,
+        541.5999755859375,
+        549.0999755859375,
+        578.9947949174098,
+        203667,
+        902797.8216499584,
+        59.645669291338585,
+        603.7400231065075,
+        557.7927212163306,
         605.2664836759698,
         "DOWN"
       ]

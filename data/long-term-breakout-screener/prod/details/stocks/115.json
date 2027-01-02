@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:115",
     "type": "stock",
@@ -17,7 +17,7 @@
       "Failed to fetch Screener market cap for company 115: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20483,22 @@
         289.3929036233842,
         307.4238373359776,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        244.5500030517578,
+        251.75,
+        255.5500030517578,
+        239.6999969482422,
+        244.5500030517578,
+        295.41896006537485,
+        3735739,
+        2470539.9392622253,
+        1.9811829356825819,
+        306.1868129310154,
+        287.44416218514334,
+        301.6764540601435,
+        "DOWN"
       ]
     ]
   },
@@ -24681,7 +24697,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 10.0,
       "observedCloseRatio": 9.830481756071183,
-      "observedAdjCloseRatio": 9.830482153076924,
+      "observedAdjCloseRatio": 9.830483062042953,
       "symbol": "JSWDULUX.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -24694,7 +24710,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.09999724288903934,
       "observedCloseRatio": 0.09999999999999999,
-      "observedAdjCloseRatio": 0.09999999075359667,
+      "observedAdjCloseRatio": 0.10000000462320124,
       "symbol": "JSWDULUX.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

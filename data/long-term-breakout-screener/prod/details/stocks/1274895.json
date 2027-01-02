@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274895",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "TATVA",
     "companyName": "Tatva Chintan",
     "screenerCompanyLink": "https://www.screener.in/company/TATVA/consolidated/",
-    "marketCap": 3898.0,
-    "peRatio": 61.0,
-    "description": "Tatva Chintan Pharma Chem Limited was incorporated in 1996 and it is a manufacturer of a diverse portfolio of structure Directing Agents, Phase Transfer Catalysts, electrolyte salts for batteries, and Pharmaceutical and Agrochemical Intermediates and other Speciality chemicals [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274895: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4561,6 +4563,22 @@
         1425.4754230539347,
         1366.8032143747446,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1616.800048828125,
+        1695.4000244140625,
+        1695.4000244140625,
+        1574.300048828125,
+        1616.800048828125,
+        1501.007797773459,
+        91181,
+        451335.6254958086,
+        82.49027237354086,
+        1584.3442753201264,
+        1431.3116828882166,
+        1366.8032143747446,
+        "UP"
       ]
     ]
   },
@@ -5275,10 +5293,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1685.0,
-      "holdWeeks": 9,
-      "returnPct": -13.323045267489707,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1616.800048828125,
+      "holdWeeks": 10,
+      "returnPct": -16.831273208429785,
       "momentumScore": 95.32520325203252,
       "fundamentalsScore": 59.09090909090909,
       "fundamentalsQuarter": "2026-09-30",
@@ -5314,10 +5332,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1685.0,
-      "holdWeeks": 21,
-      "returnPct": -3.7582846123500713,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1616.800048828125,
+      "holdWeeks": 22,
+      "returnPct": -7.653643834982249,
       "momentumScore": 94.65811965811966,
       "fundamentalsScore": 57.142857142857146,
       "fundamentalsQuarter": "2026-06-30",

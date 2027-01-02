@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:424",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "BENARAS",
     "companyName": "Benares Hotels",
     "screenerCompanyLink": "https://www.screener.in/company/BENARAS/",
-    "marketCap": 1326.0,
-    "peRatio": 29.8,
-    "description": "Incorporated in 1971, Benares Hotels Limited (BHL) operates its hotels, viz. Taj Ganges and Taj Nadesar Palace in Varanasi, and Ginger, Gondia in Maharashtra. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 424: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80694,6 +80695,58 @@
         10347.688089021305,
         10199.210704870968,
         10253.154610859776,
+        10131.122869282006,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        10249.9501953125,
+        10250.0,
+        10200.0,
+        10200.0,
+        10,
+        10343.85718356949,
+        10199.241657621125,
+        10251.070116316256,
+        10131.122869282006,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        10200.0,
+        10200.0,
+        10200.0,
+        10200.0,
+        0,
+        10338.215725390293,
+        10199.271396537944,
+        10249.067366656795,
+        10131.122869282006,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        10240.0498046875,
+        10240.0498046875,
+        10201.0,
+        10201.0,
+        2,
+        10334.366081441165,
+        10199.339184909006,
+        10247.18237188594,
+        10131.122869282006,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        10201.0,
+        10300.0,
+        10201.0,
+        10254.349609375,
+        33,
+        10333.018391972884,
+        10199.404314912574,
+        10247.463440022766,
         10131.122869282006,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286071",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MVELECTRO",
     "companyName": "MV Electrosystems",
     "screenerCompanyLink": "https://www.screener.in/company/MVELECTRO/",
-    "marketCap": 1889.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2009, MV Electrosystems Ltd. is engaged in engaged in the design, development, assembly and manufacturing of electrical & power electronics equipment. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286071: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -369,6 +370,22 @@
         null,
         null,
         1008.3112756071469,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        664.5999755859375,
+        691.8499755859375,
+        708.0,
+        651.1500244140625,
+        664.5999755859375,
+        null,
+        830009,
+        null,
+        null,
+        null,
+        null,
+        971.9108716451093,
         "DOWN"
       ]
     ]

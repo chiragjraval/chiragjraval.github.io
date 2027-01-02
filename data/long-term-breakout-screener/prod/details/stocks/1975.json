@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1975",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CIEINDIA",
     "companyName": "CIE Automotive",
     "screenerCompanyLink": "https://www.screener.in/company/CIEINDIA/consolidated/",
-    "marketCap": 14615.0,
-    "peRatio": 15.8,
-    "description": "CIE Automotive Limited is a subsidiary of CIE Automotive S.A, Spain. Mahindra Vehicle Manufacturing Ltd. was a significant shareholder in the company. The company is engaged in the business of production and sale of automotive components to original equipment manufacturers and other customers in India and overseas. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CIEINDIA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CIEINDIA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1975: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22097,6 +22098,22 @@
         22.33621335847085,
         422.1227684446918,
         398.1685788442331,
+        422.6795308299768,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        377.5,
+        383.95001220703125,
+        390.54998779296875,
+        370.04998779296875,
+        377.5,
+        407.3096431237915,
+        23426,
+        272674.06232397165,
+        21.294321981832212,
+        420.88462018383996,
+        397.0658889990855,
         422.6795308299768,
         "DOWN"
       ]

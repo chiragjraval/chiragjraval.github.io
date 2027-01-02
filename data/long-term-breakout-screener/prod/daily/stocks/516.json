@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:516",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "MOREPENLAB",
     "companyName": "Morepen Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/MOREPENLAB/consolidated/",
-    "marketCap": 4263.0,
-    "peRatio": 22.6,
-    "description": "Morepen Laboratories Ltd is engaged in the business of manufacturing, producing, developing and marketing a wide range of Active Pharmaceutical Ingredients (APIs), branded and generic formulations and also the Home Health products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 12 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for MOREPENLAB.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for MOREPENLAB.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 516: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100911,6 +100913,58 @@
         89.23782285898871,
         91.42190947438714,
         86.17441635281067,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        77.41000366210938,
+        78.69999694824219,
+        74.19999694824219,
+        77.79000091552734,
+        1358039,
+        93.43528219235952,
+        88.64810419582219,
+        90.88732482502009,
+        86.17441635281067,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        77.0,
+        78.98999786376953,
+        77.0,
+        77.29000091552734,
+        898353,
+        92.86880045398344,
+        88.19131579598601,
+        90.35409643641253,
+        86.17441635281067,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        77.5,
+        78.06999969482422,
+        73.43000030517578,
+        73.44000244140625,
+        1214012,
+        92.28845532617328,
+        87.61244067869934,
+        89.6907986326868,
+        86.17441635281067,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        72.9000015258789,
+        73.44000244140625,
+        69.7699966430664,
+        69.7699966430664,
+        2025426,
+        91.54930031108438,
+        86.91273699102746,
+        88.90959071152523,
+        83.74316432854881,
         "DOWN"
       ]
     ]

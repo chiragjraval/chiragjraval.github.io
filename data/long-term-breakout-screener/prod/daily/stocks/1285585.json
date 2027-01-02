@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285585",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "KRT",
     "companyName": "Knowledge Realty",
     "screenerCompanyLink": "https://www.screener.in/company/KRT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 49541.0,
+    "peRatio": 46.2,
+    "description": "Knowledge Realty Trust is an office Real Estate Investment Trust (REIT) in India, backed by Blackstone and Sattva Group, with a portfolio of 46.3 msf of operational and under-construction  office  assets  spread  across six locations  in  India, including Hyderabad, Mumbai, and Bengaluru. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Failed to fetch Screener market cap for company 1285585: HTTP Error 429: Too Many Requests"
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4372,6 +4371,58 @@
         112.4885317629601,
         111.33456779228577,
         111.8367095577524,
+        114.14232959797303,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        111.88999938964844,
+        111.88999938964844,
+        110.7699966430664,
+        111.08999633789062,
+        25018,
+        112.46505990518317,
+        111.31242774721835,
+        111.80742668638527,
+        114.14232959797303,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        110.80999755859375,
+        111.79000091552734,
+        110.7300033569336,
+        111.01000213623047,
+        12227,
+        112.43858700362804,
+        111.28958757505032,
+        111.77615513539881,
+        114.14232959797303,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        111.0,
+        111.56999969482422,
+        110.12000274658203,
+        110.97000122070312,
+        20792,
+        112.40452475622398,
+        111.24372150334568,
+        111.74454125639113,
+        114.14232959797303,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        110.97000122070312,
+        111.4000015258789,
+        110.4000015258789,
+        111.12999725341797,
+        15870,
+        112.36513168836731,
+        111.2106344454058,
+        111.72044149156866,
         114.14232959797303,
         "DOWN"
       ]

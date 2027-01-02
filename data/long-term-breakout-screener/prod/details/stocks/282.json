@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:282",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ASHOKA",
     "companyName": "Ashoka Buildcon",
     "screenerCompanyLink": "https://www.screener.in/company/ASHOKA/consolidated/",
-    "marketCap": 2856.0,
-    "peRatio": 4.53,
-    "description": "Ashoka Buildcon Ltd is engaged in the business of construction and infrastructure facilities on EPC and BOT basis. It is also involved in the sale of RMC (ready mix and making switchgear concrete). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ASHOKA.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ASHOKA.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 282: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -13571,6 +13572,22 @@
         122.02029338649473,
         120.56580294880118,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        104.16000366210938,
+        102.75,
+        110.0,
+        100.25,
+        104.16000366210938,
+        124.75028107435416,
+        29439515,
+        11410956.260253245,
+        17.195121951219512,
+        130.6285442424585,
+        121.16655639094593,
+        120.56580294880118,
+        "DOWN"
       ]
     ]
   },
@@ -15148,6 +15165,12 @@
     {
       "peakDate": "2026-09-04",
       "peakPrice": 129.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 119.5,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

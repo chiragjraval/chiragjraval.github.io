@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1582",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "JPPOWER",
     "companyName": "JP Power Ven.",
     "screenerCompanyLink": "https://www.screener.in/company/JPPOWER/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7265.0,
+    "peRatio": 6.07,
+    "description": "Incorporated in 1994, Jaiprakash Power Venture Limited operates in coal mining, sand mining, cement grinding, and production of thermal and hydroelectric electricity [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1582: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -69658,6 +69658,58 @@
         13.018487923494455,
         13.15735518777347,
         12.057378728642584,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        10.930000305175781,
+        11.149999618530273,
+        10.720000267028809,
+        11.050000190734863,
+        3088823,
+        13.321069046093257,
+        12.928351152652665,
+        13.074713815340584,
+        12.057378728642584,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        11.100000381469727,
+        11.649999618530273,
+        10.859999656677246,
+        10.930000305175781,
+        4439700,
+        13.255536911679021,
+        12.84723932928108,
+        12.990607403177258,
+        12.057378728642584,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        11.0,
+        11.119999885559082,
+        10.220000267028809,
+        10.3100004196167,
+        4120081,
+        13.171790361635102,
+        12.744210346447659,
+        12.885485560684687,
+        12.057378728642584,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        10.399999618530273,
+        10.579999923706055,
+        10.25,
+        10.479999542236328,
+        3171959,
+        13.070151520932002,
+        12.646398175998732,
+        12.791152775647497,
+        11.790358908373982,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286065",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MANIPALHOS",
     "companyName": "Manipal Health",
     "screenerCompanyLink": "https://www.screener.in/company/MANIPALHOS/consolidated/",
-    "marketCap": 104882.0,
-    "peRatio": 112.0,
-    "description": "Incorporated in 2010, Manipal Health Enterprises Limited is a healthcare service providers, operating a large network of multi-specialty hospitals, clinics, and diagnostic centres across the country. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286065: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1290,6 +1291,58 @@
         747.0059406781248,
         721.4428602691113,
         734.7085742648483,
+        737.3254759737094,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        798.7999877929688,
+        802.75,
+        784.0,
+        795.5,
+        263760,
+        749.1919822201592,
+        723.8960814350286,
+        737.0925517446582,
+        737.3254759737094,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        792.2000122070312,
+        813.75,
+        792.2000122070312,
+        796.75,
+        290476,
+        751.7236691919176,
+        726.5746669554993,
+        739.4320595193775,
+        737.3254759737094,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        801.6500244140625,
+        801.6500244140625,
+        775.0999755859375,
+        783.8499755859375,
+        311894,
+        753.681565475139,
+        728.4776202351244,
+        741.1739385808112,
+        737.3254759737094,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        783.7999877929688,
+        815.0,
+        779.5,
+        807.9000244140625,
+        313126,
+        756.0862099663101,
+        730.4784978729627,
+        743.790647829174,
         737.3254759737094,
         "UP"
       ]

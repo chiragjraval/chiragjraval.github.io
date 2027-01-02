@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285143",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "SAGILITY",
     "companyName": "Sagility",
     "screenerCompanyLink": "https://www.screener.in/company/SAGILITY/consolidated/",
-    "marketCap": 18781.0,
-    "peRatio": 17.6,
+    "marketCap": 19076.0,
+    "peRatio": 18.0,
     "description": "Incorporated in July 2021, Sagility India Limited (formerly Berkmeer India Pvt. Ltd)  provides healthcare-focused technology-enabled solutions and services primarily to U.S.-based clients in the payer and provider segments. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6841,6 +6842,58 @@
         43.63998246497906,
         44.2494952960887,
         45.334649051226975,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        40.68000030517578,
+        40.86000061035156,
+        39.650001525878906,
+        40.0,
+        22169961,
+        44.764658936587246,
+        43.483512624230045,
+        44.08284842173229,
+        44.132186381516874,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        40.09000015258789,
+        40.7400016784668,
+        39.720001220703125,
+        40.060001373291016,
+        28395927,
+        44.606829240190365,
+        43.33592394173879,
+        43.92508971395028,
+        44.02546836897554,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        40.189998626708984,
+        40.849998474121094,
+        39.2400016784668,
+        39.5099983215332,
+        16211720,
+        44.45950254348177,
+        43.17529953925754,
+        43.75194887503196,
+        43.94391934244175,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        39.599998474121094,
+        40.45000076293945,
+        39.459999084472656,
+        40.45000076293945,
+        15423387,
+        44.30226717953893,
+        43.02960148220715,
+        43.62246071377343,
+        43.76102776677912,
         "DOWN"
       ]
     ]

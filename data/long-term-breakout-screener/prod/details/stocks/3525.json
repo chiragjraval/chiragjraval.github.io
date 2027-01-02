@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3525",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ULTRACEMCO",
     "companyName": "UltraTech Cem.",
     "screenerCompanyLink": "https://www.screener.in/company/ULTRACEMCO/consolidated/",
-    "marketCap": 347525.0,
-    "peRatio": 39.1,
-    "description": "UltraTech Cement is engaged in the manufacturing and sale of Cement and Cement related product primarily across globe. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ULTRACEMCO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ULTRACEMCO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3525: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22563,6 +22564,22 @@
         11407.257391662599,
         10911.67193914695,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        11558.75,
+        11790.7998046875,
+        11872.400390625,
+        11415.0498046875,
+        11558.75,
+        11679.713075056148,
+        26859,
+        123919.31119810052,
+        33.90500101982342,
+        11968.809414776337,
+        11407.562976487105,
+        10911.67193914695,
+        "UP"
       ]
     ]
   },
@@ -26903,10 +26920,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 11790.0,
-      "holdWeeks": 4,
-      "returnPct": -8.117100588324966,
+      "exitDate": "2027-01-01",
+      "exitPrice": 11558.75,
+      "holdWeeks": 5,
+      "returnPct": -9.919299103078982,
       "momentumScore": 60.212402727007685,
       "fundamentalsScore": 77.71084337349397,
       "fundamentalsQuarter": "2026-09-30",

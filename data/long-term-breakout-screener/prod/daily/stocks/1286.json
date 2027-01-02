@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "HATHWAY",
     "companyName": "Hathway Cable",
     "screenerCompanyLink": "https://www.screener.in/company/HATHWAY/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1535.0,
+    "peRatio": 22.7,
+    "description": "Hathway Cable & Datacom is engaged in distribution of internet services through cable and has strategic stake in entities engaged in Cable Television business.(Source : 202003-01 Annual Report Page No:103)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HATHWAY.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1286: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for HATHWAY.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -54047,6 +54046,58 @@
         9.163156255058878,
         9.262216476803495,
         9.233137264172154,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        8.960000038146973,
+        9.199999809265137,
+        8.899999618530273,
+        8.9399995803833,
+        2974523,
+        9.378241495749265,
+        9.152836386959716,
+        9.249580520081135,
+        9.233137264172154,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        8.920000076293945,
+        8.920000076293945,
+        8.739999771118164,
+        8.8100004196167,
+        737355,
+        9.360271244005919,
+        9.136646715750244,
+        9.232342084768804,
+        9.233137264172154,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        8.760000228881836,
+        8.850000381469727,
+        8.529999732971191,
+        8.579999923706055,
+        1164752,
+        9.340260621945676,
+        9.112856637994202,
+        9.206760039236931,
+        9.233137264172154,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        8.430000305175781,
+        8.630000114440918,
+        8.270000457763672,
+        8.449999809265137,
+        1898493,
+        9.312407268710196,
+        9.07980345445575,
+        9.17708316747333,
+        9.121426894645063,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274151",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "540718",
     "companyName": "Aayush Art",
     "screenerCompanyLink": "https://www.screener.in/company/540718/",
-    "marketCap": 2073.0,
-    "peRatio": 185.0,
-    "description": "Incorporated in 2009, Aayush Art and Bullion Ltd manufactures and trades all types of gold, diamond and silver ornaments and jewellery [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274151: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -29616,6 +29617,58 @@
         1342.7560711055153,
         1329.5456023257836,
         1337.6341864600815,
+        1324.1306891665402,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1352.0,
+        1359.0,
+        1351.5,
+        1357.0999755859375,
+        81625,
+        1343.393087924907,
+        1330.4065590973216,
+        1338.3975507395269,
+        1324.1306891665402,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1352.9000244140625,
+        1357.9000244140625,
+        1350.9000244140625,
+        1352.75,
+        77500,
+        1343.9619873950699,
+        1331.2102244038606,
+        1338.9603918869964,
+        1324.1306891665402,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1352.5,
+        1359.0,
+        1352.0,
+        1355.75,
+        70875,
+        1344.551713379577,
+        1332.0255097213562,
+        1339.618807891428,
+        1324.1306891665402,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1352.300048828125,
+        1356.800048828125,
+        1343.5,
+        1352.6500244140625,
+        73500,
+        1345.0320402599123,
+        1332.4754897322834,
+        1340.1298359903549,
         1324.1306891665402,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1331",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "HGS",
     "companyName": "Hinduja Global",
     "screenerCompanyLink": "https://www.screener.in/company/HGS/consolidated/",
-    "marketCap": 1416.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Hinduja Global Solutions Ltd is engaged in the business of business process management (BPM). It offers voice and non-voice based services such as contact center solutions and back office transaction processing across the globe. [1] The company is a part of Hinduja Group which has presence in Automotive, information Technology, media, entertainment & communications, infrastructure project, development, oil & specialty chemicals, power, real estate and healthcare. It employs ~200,000 people globally. [2]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 2:1 on 2022-02-22 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for HGS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HGS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1331: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85896,6 +85898,58 @@
         334.7143457861609,
         337.27255055260997,
         338.19318063301773,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        309.6000061035156,
+        312.95001220703125,
+        303.79998779296875,
+        304.8500061035156,
+        711,
+        342.3917653979752,
+        333.502018021722,
+        336.00107822127296,
+        335.0904828129885,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        305.0,
+        308.0,
+        302.95001220703125,
+        303.25,
+        955,
+        341.0430687157016,
+        332.3039001466361,
+        334.7167222125956,
+        331.03393697309593,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        304.70001220703125,
+        311.1499938964844,
+        301.0,
+        302.5,
+        439,
+        339.8707912718108,
+        331.0762962193171,
+        333.4533213415134,
+        331.03393697309593,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        302.5,
+        309.0,
+        300.3999938964844,
+        306.8500061035156,
+        260,
+        338.6601720062496,
+        329.8733039713629,
+        332.41005407727823,
+        330.7232311357077,
         "DOWN"
       ]
     ]

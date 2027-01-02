@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284451",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NIITMTS",
     "companyName": "NIIT Learning",
     "screenerCompanyLink": "https://www.screener.in/company/NIITMTS/consolidated/",
-    "marketCap": 2510.0,
-    "peRatio": 11.5,
-    "description": "NIIT Learning Systems Limited offers Managed Training Services to companies across 30 countries. The NLSL has comprehensive suite of Managed Training Services includes Custom Content and Curriculum Design, Learning Delivery, Learning Administration, Strategic Sourcing, Learning Technology, and L&D consulting services. The company also offers specialized solutions including immersive learning, customer education, talent pipeline as a service, DE&I training, digital and IT training as well as leadership and professional development services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284451: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2864,6 +2865,22 @@
         37.0,
         256.82106632573505,
         231.76857867522554,
+        225.74020137202308,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        178.38999938964844,
+        184.0,
+        184.00999450683594,
+        175.0,
+        178.38999938964844,
+        239.95706969616649,
+        332511,
+        1989636.7656695955,
+        26.158940397350996,
+        253.9657301759743,
+        229.54235990364808,
         225.74020137202308,
         "DOWN"
       ]

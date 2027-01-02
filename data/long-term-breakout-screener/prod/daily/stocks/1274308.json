@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274308",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "BANDHANBNK",
     "companyName": "Bandhan Bank",
     "screenerCompanyLink": "https://www.screener.in/company/BANDHANBNK/",
-    "marketCap": 23773.0,
+    "marketCap": 23853.0,
     "peRatio": 12.8,
     "description": "Incorporated in 2014, Bandhan Bank is a commercial bank focused on serving underbanked and underpenetrated markets in India. The company has a PAN-India presence and offers a wide range of banking products & services and asset & liability products and services designed for micro banking and general banking. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28109,6 +28110,58 @@
         159.9290798316257,
         162.20054517169697,
         164.31959669027697,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        152.10000610351562,
+        152.6300048828125,
+        149.5,
+        150.49000549316406,
+        8309796,
+        164.57832230527345,
+        159.52009630881687,
+        161.74130832155842,
+        164.31959669027697,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        150.0,
+        150.52999877929688,
+        143.16000366210938,
+        145.1199951171875,
+        35355842,
+        164.02740765719594,
+        158.87852404816167,
+        161.08949211746545,
+        161.15632920901683,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        146.3800048828125,
+        152.74000549316406,
+        145.1300048828125,
+        149.0,
+        28281111,
+        163.58476443507706,
+        158.33936643383427,
+        160.61539438736878,
+        161.15632920901683,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        147.52000427246094,
+        148.88999938964844,
+        144.14999389648438,
+        148.5,
+        10612985,
+        163.0084991391779,
+        157.78292045197742,
+        160.14028088198177,
+        161.15632920901683,
         "DOWN"
       ]
     ]

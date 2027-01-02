@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:63890",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "JTLIND",
     "companyName": "JTL Industries",
     "screenerCompanyLink": "https://www.screener.in/company/JTLIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2460.0,
+    "peRatio": 22.3,
+    "description": "JTL Infra Ltd is an integrated manufacturer and supplier of steel tubes, pipes and allied products with manufacturing facilities in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JTLIND.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 63890: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for JTLIND.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12068,6 +12067,22 @@
         71.80015462547273,
         66.05567575500172,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        62.59000015258789,
+        66.7300033569336,
+        67.31999969482422,
+        61.72999954223633,
+        62.59000015258789,
+        74.76060622088232,
+        467585,
+        1271455.5710909786,
+        13.498622589531681,
+        78.97850715753316,
+        71.40524658299287,
+        84.2067818646037,
+        "DOWN"
       ]
     ]
   },
@@ -14329,10 +14344,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 66.97000122070312,
-      "holdWeeks": 16,
-      "returnPct": -26.163171472961068,
+      "exitDate": "2027-01-01",
+      "exitPrice": 62.59000015258789,
+      "holdWeeks": 17,
+      "returnPct": -30.99227975905581,
       "momentumScore": 80.22598870056497,
       "fundamentalsScore": 66.39344262295081,
       "fundamentalsQuarter": "2026-06-30",
@@ -14368,10 +14383,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 66.97000122070312,
-      "holdWeeks": 24,
-      "returnPct": -19.671345790559258,
+      "exitDate": "2027-01-01",
+      "exitPrice": 62.59000015258789,
+      "holdWeeks": 25,
+      "returnPct": -24.925035275767783,
       "momentumScore": 80.21428571428571,
       "fundamentalsScore": 66.39344262295081,
       "fundamentalsQuarter": "2026-06-30",

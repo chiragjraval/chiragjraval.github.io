@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3188",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SBIN",
     "companyName": "SBI",
     "screenerCompanyLink": "https://www.screener.in/company/SBIN/consolidated/",
-    "marketCap": 1014046.0,
-    "peRatio": 11.9,
+    "marketCap": 987692.0,
+    "peRatio": 11.6,
     "description": "State Bank of India is a Fortune 500 company. It is an Indian Multinational, Public Sector banking and financial services statutory body headquartered in Mumbai. It is the largest and oldest bank in India with over 200 years of history. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for SBIN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -101067,6 +101068,58 @@
         1065.5680310123198,
         1077.3807589386047,
         1153.1782746792637,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1090.0,
+        1101.800048828125,
+        1083.0,
+        1101.800048828125,
+        6094242,
+        1088.500965466238,
+        1066.2516376392878,
+        1078.3383781499583,
+        1153.1782746792637,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1102.4000244140625,
+        1102.4000244140625,
+        1078.0,
+        1085.0999755859375,
+        6778784,
+        1089.0460266014468,
+        1066.7123577318648,
+        1078.6035388337223,
+        1153.1782746792637,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1088.4000244140625,
+        1092.699951171875,
+        1071.699951171875,
+        1071.699951171875,
+        6920159,
+        1089.1893177610714,
+        1066.9079496314732,
+        1078.3328099058067,
+        1151.4371746845236,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1074.0,
+        1083.0,
+        1068.5,
+        1083.0,
+        5711368,
+        1088.9465994175,
+        1066.9703829792586,
+        1078.515836968324,
+        1142.4135011613837,
         "DOWN"
       ]
     ]

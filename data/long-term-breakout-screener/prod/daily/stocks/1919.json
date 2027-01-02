@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1919",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "LTFOODS",
     "companyName": "L T Foods",
     "screenerCompanyLink": "https://www.screener.in/company/LTFOODS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 14316.0,
+    "peRatio": 21.8,
+    "description": "LT Foods Ltd. is a leading Indian-origin global FMCG company in the food and consumer goods space. It is a leading player globally in the specialty Rice and rice-based foods business for over the last 70 years. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for LTFOODS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1919: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for LTFOODS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -64164,6 +64163,58 @@
         416.2922985044212,
         403.3950111234926,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        410.1499938964844,
+        414.0,
+        407.1000061035156,
+        411.1000061035156,
+        23595,
+        422.24474151358766,
+        410.60570921816424,
+        416.08867919458174,
+        403.3950111234926,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        415.0,
+        415.0,
+        408.45001220703125,
+        409.95001220703125,
+        17555,
+        421.9606340032509,
+        410.52117208047275,
+        415.8479471558543,
+        403.3950111234926,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        410.0,
+        414.0,
+        401.0,
+        402.3500061035156,
+        19589,
+        421.6484522776332,
+        410.14779278319935,
+        415.318616134194,
+        442.4284997950854,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        402.75,
+        413.8500061035156,
+        400.75,
+        410.29998779296875,
+        16874,
+        421.3426308590404,
+        409.7792518897405,
+        415.12180717963616,
+        442.4284997950854,
+        "DOWN"
       ]
     ]
   },

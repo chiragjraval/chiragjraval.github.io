@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3194",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "STEELXIND",
     "companyName": "Steel Exchange",
     "screenerCompanyLink": "https://www.screener.in/company/STEELXIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1178.0,
+    "peRatio": 24.9,
+    "description": "Incorporated in 1999, Steel Exchange India Ltd manufactures steel products, trading of related products and generation and sale of power [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for STEELXIND.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3194: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for STEELXIND.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -70466,6 +70465,58 @@
         10.042058622416297,
         10.231912079802745,
         10.463818378766579,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        8.960000038146973,
+        9.0,
+        8.65999984741211,
+        8.850000381469727,
+        712573,
+        10.442836077296008,
+        9.9878602390828,
+        10.177719464181843,
+        10.181936252880279,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        8.800000190734863,
+        8.979999542236328,
+        8.800000190734863,
+        8.899999618530273,
+        56083,
+        10.385469938666217,
+        9.941277492088762,
+        10.127612803568056,
+        10.160742368192835,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        8.880000114440918,
+        9.039999961853027,
+        8.5600004196167,
+        8.600000381469727,
+        75906,
+        10.33270641016374,
+        9.887109763756525,
+        10.067706434074003,
+        10.087668304942278,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        8.739999771118164,
+        8.739999771118164,
+        8.300000190734863,
+        8.529999732971191,
+        203156,
+        10.2702473262796,
+        9.824870172657636,
+        10.007404210501344,
+        9.810901157828177,
         "DOWN"
       ]
     ]

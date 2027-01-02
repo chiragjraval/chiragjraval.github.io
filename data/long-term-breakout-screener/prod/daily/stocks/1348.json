@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1348",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "HINDPETRO",
     "companyName": "H P C L",
     "screenerCompanyLink": "https://www.screener.in/company/HINDPETRO/consolidated/",
-    "marketCap": 83379.0,
-    "peRatio": 58.0,
-    "description": "Hindustan Petroleum Corporation Ltd is mainly engaged in the business of refining of crude oil and marketing of petroleum products, production of hydrocarbons as well as providing services for management of E&P Blocks. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 28 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HINDPETRO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HINDPETRO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1348: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100692,6 +100693,58 @@
         379.2374438756171,
         367.29384573287444,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        392.1000061035156,
+        393.95001220703125,
+        388.20001220703125,
+        393.95001220703125,
+        2970112,
+        383.5083170896766,
+        375.05486573171726,
+        379.81440733959414,
+        367.29384573287444,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        391.29998779296875,
+        394.54998779296875,
+        391.29998779296875,
+        394.3999938964844,
+        3978548,
+        383.9413237839234,
+        375.6919293419624,
+        380.38639112613885,
+        369.7982478927494,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        395.1000061035156,
+        402.8500061035156,
+        393.0,
+        394.95001220703125,
+        4556460,
+        384.6828407376329,
+        376.3706772109051,
+        380.95751352146794,
+        374.1559353105057,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        394.0,
+        396.0,
+        391.25,
+        396.0,
+        1837880,
+        385.1266509047845,
+        376.95418006537943,
+        381.5474149519986,
+        374.1559353105057,
+        "UP"
       ]
     ]
   },
@@ -100707,7 +100760,7 @@
       "boundaryDate": "2002-09-09",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.3438509516875135,
-      "observedAdjCloseRatio": 1.3438508280929835,
+      "observedAdjCloseRatio": 1.343850915079368,
       "symbol": "HINDPETRO.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1716,

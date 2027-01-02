@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285676",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ARSSBL",
     "companyName": "Anand Rathi Shar",
     "screenerCompanyLink": "https://www.screener.in/company/ARSSBL/",
-    "marketCap": 2680.0,
-    "peRatio": 16.6,
-    "description": "Incorporated in 1991, Anand Rathi Share and Stock Brokers Limited is a Full-Service broking company. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285676: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1073,6 +1074,22 @@
         547.6844818750614,
         501.6734631866053,
         547.3366984781568,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        436.25,
+        431.0,
+        438.45001220703125,
+        414.75,
+        436.25,
+        517.9562810759966,
+        353861,
+        2240855.583878637,
+        7.692307692307693,
+        543.4007771821974,
+        498.2646999243855,
+        533.3955274096379,
         "DOWN"
       ]
     ]

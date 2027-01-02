@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285230",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "LAXMIDENTL",
     "companyName": "Laxmi Dental",
     "screenerCompanyLink": "https://www.screener.in/company/LAXMIDENTL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1061.0,
+    "peRatio": 29.2,
+    "description": "Incorporated in 2004, Laxmi Dental is an integrated dental products company offering a comprehensive portfolio of Dental Products [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1285230: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1649,6 +1649,22 @@
         72.97297297297297,
         235.92160916933446,
         214.26449662731903,
+        167.8985561171715,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        195.11000061035156,
+        205.0,
+        205.19000244140625,
+        189.1999969482422,
+        195.11000061035156,
+        222.71690316843865,
+        301556,
+        1257785.9586091733,
+        61.33333333333333,
+        234.7164481211804,
+        213.28157507127682,
         167.8985561171715,
         "UP"
       ]

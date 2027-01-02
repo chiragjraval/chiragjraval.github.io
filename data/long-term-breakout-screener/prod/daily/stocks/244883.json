@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:244883",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CARERATING",
     "companyName": "CARE Ratings",
     "screenerCompanyLink": "https://www.screener.in/company/CARERATING/consolidated/",
-    "marketCap": 5018.0,
-    "peRatio": 26.0,
-    "description": "CARE Ratings is a leading credit rating agency of India. The Company provides various credit ratings that helps corporates to raise capital for their various requirements and assists the investors to form an informed investment decision based on the credit risk and their own riskreturn expectations.(Source : 202003-01 Annual Report Page No:134)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s)."
+      "BSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 244883: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -44919,6 +44920,58 @@
         1643.495168067633,
         1600.9834859747866,
         1623.655943838045,
+        1583.1488864266043,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1694.800048828125,
+        1696.0,
+        1649.0,
+        1650.4000244140625,
+        19143,
+        1645.5541810845884,
+        1602.8664865247952,
+        1624.7047313116143,
+        1583.1488864266043,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1650.4000244140625,
+        1691.5999755859375,
+        1643.5,
+        1659.800048828125,
+        40635,
+        1647.3598985160138,
+        1604.45995764147,
+        1626.081018273046,
+        1583.1488864266043,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1652.0,
+        1684.0,
+        1626.199951171875,
+        1634.699951171875,
+        22382,
+        1648.796765240876,
+        1605.3125064073683,
+        1626.4190156416278,
+        1583.1488864266043,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1630.0999755859375,
+        1653.9000244140625,
+        1620.0999755859375,
+        1631.4000244140625,
+        22366,
+        1648.9968930515895,
+        1605.8924071594693,
+        1626.6143493189782,
         1583.1488864266043,
         "UP"
       ]

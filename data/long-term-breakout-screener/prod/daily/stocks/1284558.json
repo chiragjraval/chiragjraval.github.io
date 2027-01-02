@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284558",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "MAXESTATES",
     "companyName": "Max Estates",
     "screenerCompanyLink": "https://www.screener.in/company/MAXESTATES/consolidated/",
-    "marketCap": 9487.0,
-    "peRatio": 1389.0,
-    "description": "This is the real estate development arm of Max Group. Company is a leading Real Estate player in Delhi - NCR. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s)."
+      "BSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284558: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10144,6 +10145,58 @@
         583.2072783684517,
         563.3783953109687,
         574.1609749875124,
+        555.3597791308388,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        583.5,
+        584.2000122070312,
+        572.0,
+        575.75,
+        22164,
+        583.2462091072197,
+        563.7164974556366,
+        574.2232896938846,
+        555.3597791308388,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        575.75,
+        581.75,
+        570.4500122070312,
+        574.4000244140625,
+        8103,
+        583.18753424027,
+        563.9805568576521,
+        574.230220467225,
+        555.3597791308388,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        576.3499755859375,
+        579.0999755859375,
+        555.0,
+        574.4000244140625,
+        56141,
+        583.027237822453,
+        563.628378157352,
+        574.2368794455324,
+        555.3597791308388,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        578.0,
+        578.0,
+        560.0,
+        563.0499877929688,
+        30952,
+        582.8300912411803,
+        563.4860888178481,
+        573.7981778120985,
         555.3597791308388,
         "UP"
       ]

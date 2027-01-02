@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274108",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "AVADHSUGAR",
     "companyName": "Avadh Sugar",
     "screenerCompanyLink": "https://www.screener.in/company/AVADHSUGAR/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1622.0,
+    "peRatio": 19.3,
+    "description": "Incorporated in 2015, Avadh Sugar & Energy Ltd manufactures and sells sugar and its by-products, spirits and power [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for AVADHSUGAR.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274108: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for AVADHSUGAR.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7892,6 +7891,22 @@
         638.9120675500792,
         719.8260651039486,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        810.75,
+        819.9500122070312,
+        828.7000122070312,
+        786.0,
+        810.75,
+        678.9487943138122,
+        118678,
+        633981.9602506842,
+        87.20430107526882,
+        716.1361772282991,
+        644.6802217638017,
+        719.8260651039486,
+        "UP"
       ]
     ]
   },
@@ -9298,10 +9313,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 815.9500122070312,
-      "holdWeeks": 10,
-      "returnPct": -14.11504418809172,
+      "exitDate": "2027-01-01",
+      "exitPrice": 810.75,
+      "holdWeeks": 11,
+      "returnPct": -14.662385093711983,
       "momentumScore": 97.13024282560707,
       "fundamentalsScore": 52.631578947368425,
       "fundamentalsQuarter": "2026-09-30",
@@ -9532,10 +9547,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 815.9500122070312,
-      "holdWeeks": 19,
-      "returnPct": 33.76229708311988,
+      "exitDate": "2027-01-01",
+      "exitPrice": 810.75,
+      "holdWeeks": 20,
+      "returnPct": 32.909836065573764,
       "momentumScore": 94.5945945945946,
       "fundamentalsScore": 52.7027027027027,
       "fundamentalsQuarter": "2026-06-30",

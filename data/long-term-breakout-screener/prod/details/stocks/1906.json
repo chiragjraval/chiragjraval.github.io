@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1906",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "IZMO",
     "companyName": "IZMO",
     "screenerCompanyLink": "https://www.screener.in/company/IZMO/consolidated/",
-    "marketCap": 1162.0,
-    "peRatio": 21.6,
-    "description": "Izmo ltd. (founded in 1995) is into the business of interactive marketing solutions. It is the World leader in Automotive Interactive Marketing Solutions. [1] The co. offers hi-tech automotive e-retailing solutions in North America, Europe, and Asia. They offer sales performance coaching, OEM-certified CRM and ILM Solutions, etc.It also owns the world's largest collection of Automotive Images and Animation and has a client base of some of the largest automotive retail groups in the world. izmo.ai platform is for AI solutions for Automotive. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for IZMO.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for IZMO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1906: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22144,6 +22146,22 @@
         22.180521421337055,
         860.7695907561215,
         759.5455669830227,
+        998.0554318056468,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        753.2000122070312,
+        731.0999755859375,
+        839.75,
+        715.5499877929688,
+        753.2000122070312,
+        799.5220165005966,
+        214987,
+        63702.78229485538,
+        25.92653085466532,
+        859.9452930794108,
+        757.8202501520402,
         998.0554318056468,
         "DOWN"
       ]

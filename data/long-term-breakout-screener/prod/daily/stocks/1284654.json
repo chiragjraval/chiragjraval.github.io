@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284654",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "BLSE",
     "companyName": "BLS E-Services",
     "screenerCompanyLink": "https://www.screener.in/company/BLSE/consolidated/",
-    "marketCap": 3234.0,
-    "peRatio": 53.9,
+    "marketCap": 3352.0,
+    "peRatio": 55.8,
     "description": "Incorporated in 2016, BLS-E Services Ltd provides Digital Services including E-Governance, Business Correspondent and allied services [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for BLSE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9298,6 +9299,58 @@
         162.67158703031066,
         155.7015486492587,
         159.50908952438016,
+        167.69579198984795,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        181.08999633789062,
+        181.4600067138672,
+        174.39999389648438,
+        176.4499969482422,
+        594880,
+        163.40838780221486,
+        156.434821011895,
+        160.17343883511984,
+        167.69579198984795,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        177.9499969482422,
+        180.89999389648438,
+        174.39999389648438,
+        177.99000549316406,
+        643842,
+        164.09433313924507,
+        157.1393375956044,
+        160.8721277236706,
+        167.69579198984795,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        178.0,
+        182.52000427246094,
+        169.1199951171875,
+        181.08999633789062,
+        2151602,
+        164.81690847780254,
+        157.60916730233316,
+        161.66498531638513,
+        167.69579198984795,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        183.08999633789062,
+        187.85000610351562,
+        181.1300048828125,
+        182.97999572753906,
+        1370931,
+        165.72016720822265,
+        158.53155308980294,
+        162.50086807760684,
         167.69579198984795,
         "UP"
       ]

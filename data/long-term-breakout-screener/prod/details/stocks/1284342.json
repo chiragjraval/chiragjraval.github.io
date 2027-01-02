@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284342",
     "type": "stock",
@@ -8,14 +8,14 @@
     "companyCode": "543897",
     "companyName": "Sancode Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/543897/consolidated/",
-    "marketCap": 1271.0,
-    "peRatio": 2542.0,
-    "description": "Incorporated in 2016, Sancode Technologies Ltd provides technology development and technical/management consultancy services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Failed to fetch Screener market cap for company 1284342: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3121,6 +3121,22 @@
         669.4329761162542,
         1375.9404187850214,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1707.0,
+        1707.0,
+        1707.0,
+        1673.0,
+        1707.0,
+        753.6856286909176,
+        4250,
+        15053.495549717596,
+        97.30538922155688,
+        762.7637565945549,
+        708.7885456803226,
+        1394.4463769065192,
+        "UP"
       ]
     ]
   },
@@ -3606,9 +3622,9 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
+      "exitDate": "2027-01-01",
       "exitPrice": 1707.0,
-      "holdWeeks": 25,
+      "holdWeeks": 26,
       "returnPct": 463.55233885655497,
       "momentumScore": 82.14285714285714,
       "fundamentalsScore": 71.42857142857143,

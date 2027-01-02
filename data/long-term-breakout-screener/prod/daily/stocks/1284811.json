@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284811",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "DEEDEV",
     "companyName": "DEE Development",
     "screenerCompanyLink": "https://www.screener.in/company/DEEDEV/consolidated/",
-    "marketCap": 3847.0,
-    "peRatio": 43.9,
-    "description": "DEE Development Engineers Ltd is a design -led engineering and manufacturing company supplying specialised high-pressure process piping systems, pipe spools, fittings and bends, modular skids, pressure vessels and heavy-fabrication products. It serves power -including nuclear - oil & gas, refining, petrochemical, chemical and fertiliser industries, with manufacturing operations in India and Thailand. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284811: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8076,6 +8077,58 @@
         562.3356351308098,
         534.4462314151743,
         547.3743025179514,
+        483.7714349672631,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        535.0,
+        540.25,
+        507.1000061035156,
+        509.1000061035156,
+        135151,
+        561.4695317923467,
+        533.3738304225602,
+        545.8733497173853,
+        483.7714349672631,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        506.54998779296875,
+        514.0499877929688,
+        503.1000061035156,
+        511.6499938964844,
+        73734,
+        559.6099418315869,
+        532.1866216257349,
+        544.5312573322519,
+        483.7714349672631,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        505.04998779296875,
+        511.6000061035156,
+        488.3500061035156,
+        495.75,
+        147847,
+        557.7271992540155,
+        530.4675386640793,
+        542.6182668486342,
+        483.7714349672631,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        495.75,
+        508.79998779296875,
+        490.54998779296875,
+        497.6000061035156,
+        49906,
+        555.8084850790725,
+        528.902144512271,
+        540.8528448586295,
         483.7714349672631,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1584",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "J&KBANK",
     "companyName": "J & K Bank",
     "screenerCompanyLink": "https://www.screener.in/company/J&KBANK/consolidated/",
-    "marketCap": 14998.0,
-    "peRatio": 6.36,
+    "marketCap": 14453.0,
+    "peRatio": 6.12,
     "description": "Jammu & Kashmir Bank (J&K Bank), incorporated in Jammu & Kashmir, India, is a publicly held banking company engaged in providing a wide range of banking services including Retail Banking, Corporate Banking & Treasury Operations. [1] It is the only Private Sector Bank in the country assigned with responsibility of convening State/UT Level Bankers’ Committee (SLBC/UTLBC) meetings. The Bank continued to discharge its lead bank responsibility satisfactorily in 12 districts of UT of J&K, i.e. Srinagar, Ganderbal, Budgam, Baramulla, Bandipora, Kupwara, Anantnag, Kulgam, Pulwama, Shopian, Poonch and Rajouri. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78616,6 +78617,58 @@
         141.5108881161447,
         151.0460886152142,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        135.88999938964844,
+        138.5,
+        133.75,
+        136.50999450683594,
+        1890537,
+        144.2417229145051,
+        138.67211278139322,
+        141.31477464126985,
+        151.0460886152142,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        136.60000610351562,
+        137.66000366210938,
+        131.00999450683594,
+        132.9499969482422,
+        1415749,
+        143.98361627715622,
+        138.37163755493998,
+        140.98674414350407,
+        151.0460886152142,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        133.61000061035156,
+        137.39999389648438,
+        131.0,
+        133.27999877929688,
+        2947110,
+        143.72543500732596,
+        138.08255372925606,
+        140.68451883510377,
+        151.0460886152142,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        134.05999755859375,
+        134.49000549316406,
+        131.80999755859375,
+        132.64999389648438,
+        1113078,
+        143.36326130088824,
+        137.83657113432815,
+        140.36943942574615,
+        150.07734506651684,
+        "DOWN"
       ]
     ]
   },
@@ -78631,7 +78684,7 @@
       "boundaryDate": "2017-02-27",
       "splitRatio": 2.2123948617717004,
       "observedCloseRatio": 2.1624228574770674,
-      "observedAdjCloseRatio": 2.1624229508228985,
+      "observedAdjCloseRatio": 2.162423187249707,
       "symbol": "J&KBANK.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 3617,

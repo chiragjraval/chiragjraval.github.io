@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285444",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "ATHERENERG",
     "companyName": "Ather Energy",
     "screenerCompanyLink": "https://www.screener.in/company/ATHERENERG/",
-    "marketCap": 86757.0,
+    "marketCap": 83617.0,
     "peRatio": null,
     "description": "Incorporated in 2013, Ather Energy ltd is an Indian electric two-wheeler (E2W) company engaged in the design, development, and in-house assembly of electric scooters, battery packs, charging infrastructure, and supporting software systems [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -5333,6 +5334,58 @@
         1853.5582955553248,
         1896.7694743051045,
         1964.6557533356304,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2160.60009765625,
+        2174.89990234375,
+        2112.0,
+        2160.0,
+        1019044,
+        1933.1978851452632,
+        1863.6932643570767,
+        1907.0922400186298,
+        1964.6557533356304,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2160.0,
+        2214.89990234375,
+        2150.89990234375,
+        2160.0,
+        1252376,
+        1944.2450230746156,
+        1874.9562697683189,
+        1917.0101913904484,
+        1969.012489463934,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2160.0,
+        2169.300048828125,
+        2096.0,
+        2100.0,
+        1777226,
+        1953.070710359067,
+        1883.624651346032,
+        1924.186262316313,
+        1969.012489463934,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2120.0,
+        2127.89990234375,
+        2015.0,
+        2097.699951171875,
+        1550900,
+        1959.9267571035646,
+        1888.7766258030504,
+        1930.990720702806,
+        1969.012489463934,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285817",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "PARKHOSPS",
     "companyName": "Park Medi World",
     "screenerCompanyLink": "https://www.screener.in/company/PARKHOSPS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10309.0,
+    "peRatio": 40.2,
+    "description": "Park Medi World engaged in the business of, inter alia, establishing, maintaining and running hospitals, nursing homes, clinics, dispensaries, maternity homes, child welfare, family planning etc.(Source : 202503 Annual Report Page No:320)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285817: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3306,6 +3305,58 @@
         244.7627702599778,
         236.54593630737384,
         240.47551921331734,
+        248.0728630425742,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        231.72000122070312,
+        236.7899932861328,
+        231.0,
+        233.72999572753906,
+        352689,
+        244.45011233943487,
+        236.32844860904547,
+        240.21098888054172,
+        248.0728630425742,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        233.9499969482422,
+        236.64999389648438,
+        232.75,
+        235.6199951171875,
+        258397,
+        244.1442253416721,
+        236.18811729104368,
+        240.0309499094298,
+        248.0728630425742,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        236.89999389648438,
+        236.89999389648438,
+        229.5,
+        231.3000030517578,
+        177651,
+        243.86013783401768,
+        235.925838181591,
+        239.68855983657994,
+        248.0728630425742,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        230.10000610351562,
+        236.5,
+        226.72999572753906,
+        235.24000549316406,
+        648651,
+        243.5715049777817,
+        235.56521690888306,
+        239.51410672507345,
         248.0728630425742,
         "DOWN"
       ]

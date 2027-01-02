@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1162",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "GPIL",
     "companyName": "Godawari Power",
     "screenerCompanyLink": "https://www.screener.in/company/GPIL/consolidated/",
-    "marketCap": 13820.0,
-    "peRatio": 18.2,
-    "description": "Godawari Power & Ispat is mainly engaged in the business of Mining of Iron Ore and Manufacturing of Iron Ore Pellets, Sponge Iron, Steel Billets, Wire Rods, H.B. Wire and Ferro Alloys with generation of Electricity.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GPIL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GPIL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1162: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17298,6 +17300,22 @@
         226.5948585484026,
         240.79640309669372,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        199.0399932861328,
+        208.39999389648438,
+        208.39999389648438,
+        194.5,
+        199.0399932861328,
+        232.452672751456,
+        3149668,
+        8361165.409242573,
+        23.278875404155045,
+        242.45544834259124,
+        225.3362366445437,
+        240.79640309669372,
+        "DOWN"
       ]
     ]
   },
@@ -20962,7 +20980,7 @@
       "boundaryDate": "2024-01-01",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.878811008596777,
-      "observedAdjCloseRatio": 4.878811034163357,
+      "observedAdjCloseRatio": 4.878810946371029,
       "symbol": "GPIL.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 4364,

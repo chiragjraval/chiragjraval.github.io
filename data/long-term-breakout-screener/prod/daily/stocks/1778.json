@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1778",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "3BBLACKBIO",
     "companyName": "3B Blackbio",
     "screenerCompanyLink": "https://www.screener.in/company/3BBLACKBIO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1100.0,
+    "peRatio": 18.8,
+    "description": "Incorporated in 2011, 3B BlackBio Dx Ltd manufactures and exports PCR based Molecular Diagnostic kits, PCR  Enzymes & PCR Reagents, and agrochemical-based products [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1778: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86012,6 +86011,58 @@
         1350.4778517750317,
         1300.8558373137814,
         1322.0286799834682,
+        1370.835656316133,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1277.0,
+        1309.0999755859375,
+        1272.050048828125,
+        1305.1500244140625,
+        328,
+        1348.8551899636948,
+        1299.726198549638,
+        1321.366771921923,
+        1370.835656316133,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1309.0999755859375,
+        1309.0999755859375,
+        1281.0,
+        1283.949951171875,
+        1509,
+        1347.2961619488808,
+        1298.9918378222012,
+        1319.8994456179996,
+        1370.835656316133,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1298.8499755859375,
+        1303.8499755859375,
+        1256.4000244140625,
+        1259.8499755859375,
+        1735,
+        1345.5923899346478,
+        1297.321570629725,
+        1317.5445644402716,
+        1370.835656316133,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1264.199951171875,
+        1275.800048828125,
+        1250.0,
+        1267.0,
+        874,
+        1342.855435381451,
+        1295.4658227618927,
+        1315.5624246583002,
         1370.835656316133,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:219",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "APOLLOTYRE",
     "companyName": "Apollo Tyres",
     "screenerCompanyLink": "https://www.screener.in/company/APOLLOTYRE/consolidated/",
-    "marketCap": 27773.0,
-    "peRatio": 13.4,
-    "description": "Apollo, established in 1972, manufactures automatic bias and radial tyres, and tubes. It has plants in Kochi, Vadodara, Pune, and Chennai. The product profile includes prominent tyre brands in the T&B, light truck, passenger car, and farm vehicle segments in India, catering to both original equipment manufacturers, and the replacement market. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for APOLLOTYRE.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for APOLLOTYRE.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 219: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20897,6 +20898,22 @@
         47.835430328700454,
         446.8819881118205,
         419.09055566679785,
+        460.7813072777801,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        429.8500061035156,
+        440.25,
+        440.5,
+        416.0,
+        429.8500061035156,
+        431.1347383963068,
+        2336948,
+        4822784.719822772,
+        36.34408989357472,
+        446.63171406821965,
+        418.9693574053548,
         460.7813072777801,
         "DOWN"
       ]

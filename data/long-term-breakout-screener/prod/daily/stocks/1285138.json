@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285138",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "AFCONS",
     "companyName": "Afcons Infrastr.",
     "screenerCompanyLink": "https://www.screener.in/company/AFCONS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6292.0,
+    "peRatio": 44.7,
+    "description": "Incorporated in 1959, Afcons Infrastructure Limited is an infrastructure engineering and construction company. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285138: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6920,6 +6920,58 @@
         216.4868915063373,
         219.50498593395076,
         210.67001780306234,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        188.0,
+        188.42999267578125,
+        183.0,
+        183.57000732421875,
+        472926,
+        223.03014571993782,
+        215.17368007471623,
+        218.0957710865103,
+        206.7705109873557,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        183.00999450683594,
+        186.0,
+        179.6699981689453,
+        179.92999267578125,
+        1011857,
+        221.57798314268535,
+        213.78137882350953,
+        216.59907389393268,
+        203.68396281830763,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        179.0,
+        180.0,
+        168.61000061035156,
+        169.3300018310547,
+        1140110,
+        219.94747399983495,
+        212.0099522269151,
+        214.74538479342766,
+        196.48606748252178,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        169.0,
+        175.97000122070312,
+        168.61000061035156,
+        170.88999938964844,
+        2082367,
+        218.22286722418275,
+        210.30799333999104,
+        213.02556575798533,
+        194.4609615582442,
         "DOWN"
       ]
     ]

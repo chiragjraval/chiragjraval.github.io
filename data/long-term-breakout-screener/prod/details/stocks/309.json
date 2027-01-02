@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:309",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "ASTRAL",
     "companyName": "Astral",
     "screenerCompanyLink": "https://www.screener.in/company/ASTRAL/consolidated/",
-    "marketCap": 30384.0,
-    "peRatio": 51.4,
-    "description": "Astral Poly Technik Ltd was established in 1996, with the aim to manufacture pro-India plumbing and drainage systems in the country. The company is into manufacturing of Pipes, water tanks, bathware, specialised valves, paints, adhesives and sealants, infrastructure solutions, specialised fittings and construction chemicals. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
@@ -18,10 +18,11 @@
       "Yahoo split 1.25:1 on 2019-09-16 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.33333:1 on 2021-03-18 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.33333:1 on 2023-03-14 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for ASTRAL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ASTRAL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 309: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16550,6 +16551,22 @@
         1457.309599516105,
         1373.1442587629783,
         1403.431412345334,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1105.0,
+        1133.0,
+        1154.4000244140625,
+        1087.0,
+        1105.0,
+        1395.1429982357893,
+        2752902,
+        3205643.2508669803,
+        8.001988071570576,
+        1445.4307926493582,
+        1361.9229152820772,
+        1348.5332906420506,
         "DOWN"
       ]
     ]

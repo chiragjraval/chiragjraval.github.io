@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1298",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "HDFCBANK",
     "companyName": "HDFC Bank",
     "screenerCompanyLink": "https://www.screener.in/company/HDFCBANK/consolidated/",
-    "marketCap": 1328624.0,
-    "peRatio": 16.6,
-    "description": "HDFC Bank Limited (also known as HDFC) is an Indian banking and financial services company headquartered in Mumbai. It is India's largest private sector bank by assets and the world's tenth-largest bank by market capitalization as of May 2024. As of April 2024, HDFC Bank has a market capitalization of $145 billion, making it the third-largest company on the Indian stock exchanges. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 28 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HDFCBANK.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HDFCBANK.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1298: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100741,6 +100743,58 @@
         825.7785997288952,
         810.0527954314327,
         819.1749335252832,
+        827.4356036527403,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        860.0,
+        861.7999877929688,
+        851.0999755859375,
+        857.5499877929688,
+        15191390,
+        827.1912031823882,
+        811.6624887708251,
+        820.6798376142121,
+        827.4356036527403,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        861.4000244140625,
+        862.7999877929688,
+        845.2000122070312,
+        850.75,
+        23532295,
+        828.5876261082933,
+        812.9776857683233,
+        821.8590596685568,
+        827.4356036527403,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        855.0499877929688,
+        855.4000244140625,
+        830.9000244140625,
+        831.7999877929688,
+        23825125,
+        829.6390927085196,
+        813.6805225779601,
+        822.2488999871613,
+        827.4356036527403,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        836.5,
+        848.0,
+        831.0,
+        847.9000244140625,
+        15517410,
+        830.3591282885776,
+        814.3597177709813,
+        823.2548264352752,
         827.4356036527403,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275103",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "TARSONS",
     "companyName": "Tarsons Products",
     "screenerCompanyLink": "https://www.screener.in/company/TARSONS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1372.0,
+    "peRatio": 168.0,
+    "description": "Tarsons Products Ltd. (TPL) is an Indian labware company engaged in the **designing, development, manufacturing, and marketing of 'consumables', 'reusables' and 'others' **including benchtop equipment, used in various laboratories across research organizations, academia institutes, pharmaceutical companies, Contract Research Organizations, Diagnostic companies, and hospitals [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1275103: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -16359,6 +16358,58 @@
         286.2923673324241,
         290.95848744907204,
         293.4710261575276,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        262.0,
+        270.0,
+        254.6999969482422,
+        257.6499938964844,
+        25792,
+        297.4455129839166,
+        285.0534508467699,
+        289.6522720156372,
+        293.4710261575276,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        259.0,
+        264.20001220703125,
+        253.9499969482422,
+        257.75,
+        23694,
+        296.1417678554113,
+        283.83370755663157,
+        288.4012025248279,
+        291.32703869492155,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        259.0,
+        261.20001220703125,
+        243.6999969482422,
+        246.75,
+        38671,
+        294.77150292802384,
+        282.25983655238105,
+        286.7678220336582,
+        286.7268398608298,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        247.9499969482422,
+        261.54998779296875,
+        242.0,
+        257.25,
+        37932,
+        293.4686984129237,
+        280.6810194326798,
+        285.61026038527945,
+        286.7268398608298,
         "DOWN"
       ]
     ]

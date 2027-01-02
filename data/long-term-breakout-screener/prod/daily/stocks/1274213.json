@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274213",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "ICEMAKE",
     "companyName": "ICE Make Refrig.",
     "screenerCompanyLink": "https://www.screener.in/company/ICEMAKE/consolidated/",
-    "marketCap": 1178.0,
-    "peRatio": 93.0,
-    "description": "Incorporated in 1993, ICE Make Refrigeration Ltd provides customized cooling solutions across a wide range of industries [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1274213: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -29046,6 +29048,58 @@
         683.3382618070261,
         642.5985412405311,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        670.0,
+        679.3499755859375,
+        648.2999877929688,
+        655.7999877929688,
+        28881,
+        694.4947593041213,
+        670.0027940514366,
+        682.2583294927495,
+        642.5985412405311,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        659.0,
+        659.0,
+        630.2000122070312,
+        633.6500244140625,
+        35394,
+        693.1028079588617,
+        668.4419006457737,
+        680.352121450448,
+        721.480248865728,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        633.6500244140625,
+        644.7999877929688,
+        621.0,
+        639.9500122070312,
+        32775,
+        691.208579717062,
+        666.5814339537826,
+        678.7677250095296,
+        709.2322087203661,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        635.2999877929688,
+        644.7999877929688,
+        633.0499877929688,
+        639.25,
+        22918,
+        689.388634935725,
+        665.2664752808095,
+        677.2180103032737,
+        709.2322087203661,
+        "DOWN"
       ]
     ]
   },

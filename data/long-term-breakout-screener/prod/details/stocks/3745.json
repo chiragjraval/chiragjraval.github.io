@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3745",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "WENDT",
     "companyName": "Wendt India",
     "screenerCompanyLink": "https://www.screener.in/company/WENDT/consolidated/",
-    "marketCap": 1273.0,
-    "peRatio": 64.5,
-    "description": "Wendt India is a leading manufacturer of Super Abrasives, Machining Tools, and Precision Components. It is a preferred supplier for many of the automobile, auto component, engineering, aerospace, defense ceramics customers for their Super Abrasive Tooling solutions, Grinding & Honing Machines, and Precision components. [1] [2] The company is JV between 3M (via Wendt GmbH) and Carborundum Universal (Murugappa Group). Both the companies hold 37.5% shares in the company. [3] [4]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for WENDT.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for WENDT.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3745: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21828,6 +21829,22 @@
         8016.359635327067,
         7477.63993785115,
         7873.492118975335,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        6303.14990234375,
+        6480.0498046875,
+        6484.0498046875,
+        6165.10009765625,
+        6303.14990234375,
+        7646.6933551797765,
+        2126,
+        2779.0364052488044,
+        11.392064863561467,
+        7956.269053733358,
+        7426.167787255272,
+        7608.20772641374,
         "DOWN"
       ]
     ]

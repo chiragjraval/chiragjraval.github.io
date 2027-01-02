@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274865",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "LODHA",
     "companyName": "Lodha Developers",
     "screenerCompanyLink": "https://www.screener.in/company/LODHA/consolidated/",
-    "marketCap": 119613.0,
-    "peRatio": 27.5,
-    "description": "Lodha Developers Ltd is primarily engaged in the business of real estate development. It is among the largest real estate developers in terms of presales and development pipeline in India with a presence in MMR, Pune and entered in Bengaluru market in Nov'23. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for LODHA.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for LODHA.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274865: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4786,6 +4788,22 @@
         1066.2858711288509,
         1277.3036650295376,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1280.0,
+        1187.0,
+        1280.0,
+        1175.9000244140625,
+        1280.0,
+        1123.4943617974045,
+        6750548,
+        9169087.411593916,
+        66.23616236162361,
+        1165.6027262932596,
+        1070.58446537533,
+        943.7600345550923,
+        "UP"
       ]
     ]
   },

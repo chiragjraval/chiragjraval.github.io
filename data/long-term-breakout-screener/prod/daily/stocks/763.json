@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:763",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "DALMIASUG",
     "companyName": "Dalmia Bharat",
     "screenerCompanyLink": "https://www.screener.in/company/DALMIASUG/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3740.0,
+    "peRatio": 14.9,
+    "description": "Dalmia Bharat Sugar & Industries is mainly engaged in manufacturing of sugar, generation of power, manufacturing of Industrial alcohol and manufacturing of refractory products. [1] The company is among the youngest and largest sugar companies in India. Its is the fastest-growing sugar company with its presence in UP and Maharashtra.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for DALMIASUG.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 763: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for DALMIASUG.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79020,6 +79020,58 @@
         489.2887897902823,
         473.50957690045107,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        508.0,
+        508.70001220703125,
+        488.75,
+        493.5,
+        89797,
+        500.4950643112002,
+        476.5566350311347,
+        489.4539352887026,
+        473.50957690045107,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        492.3500061035156,
+        494.75,
+        470.3500061035156,
+        473.25,
+        132702,
+        500.2697676715453,
+        476.3132378182869,
+        488.8184868460084,
+        555.541687290947,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        471.6000061035156,
+        484.6499938964844,
+        466.79998779296875,
+        471.25,
+        99482,
+        499.6572275235037,
+        475.94016918984306,
+        488.1295265775375,
+        546.7725084910516,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        469.0,
+        480.0,
+        454.5,
+        463.6000061035156,
+        164916,
+        498.8863558559153,
+        475.09937824122176,
+        487.16758459816407,
+        538.8427658816925,
+        "DOWN"
       ]
     ]
   },

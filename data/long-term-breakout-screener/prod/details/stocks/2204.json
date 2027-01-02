@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2204",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "NBCC",
     "companyName": "NBCC",
     "screenerCompanyLink": "https://www.screener.in/company/NBCC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 18808.0,
+    "peRatio": 25.5,
+    "description": "NBCC (India) Limited is a Government of India Navratna Enterprise under the Ministry of Housing and Urban Affairs. The Co. operates in three major segments - Project Management Consultancy, Engineering Procurement & Construction, and Real Estate. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NBCC.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2204: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NBCC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12322,6 +12322,22 @@
         90.90868215159497,
         84.97593158315463,
         85.68800146642121,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        69.44999694824219,
+        72.0,
+        72.0999984741211,
+        67.62999725341797,
+        69.44999694824219,
+        86.76523314207903,
+        19075401,
+        42926879.40496994,
+        8.76010781671159,
+        90.17108671326267,
+        84.29569886434143,
+        84.90252605175732,
         "DOWN"
       ]
     ]

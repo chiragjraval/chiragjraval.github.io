@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284605",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "MUTHOOTMF",
     "companyName": "Muthoot Microfin",
     "screenerCompanyLink": "https://www.screener.in/company/MUTHOOTMF/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2383.0,
+    "peRatio": 7.32,
+    "description": "Founded in April 1992, Muthoot Microfin Limited, a subsidiary of Muthoot Pappachan Group, provides micro-loans to female customers with a focus on rural regions in India [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284605: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9651,6 +9650,58 @@
         156.19726005778855,
         158.4390576310015,
         155.33808665447387,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        142.25,
+        142.25,
+        140.5,
+        141.3800048828125,
+        47721,
+        161.0686962785603,
+        155.58168123199292,
+        157.7700751702882,
+        153.62078265821592,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        141.39999389648438,
+        142.77000427246094,
+        139.0,
+        139.55999755859375,
+        73451,
+        160.35110051361522,
+        154.93141922289516,
+        157.05595447963353,
+        153.03720781036307,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        138.60000610351562,
+        140.9600067138672,
+        135.75,
+        136.7899932861328,
+        147596,
+        159.59066546264472,
+        154.17920670435024,
+        156.26121090341783,
+        150.8549904778131,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        138.1999969482422,
+        139.4499969482422,
+        135.00999450683594,
+        137.30999755859375,
+        108315,
+        158.80083532482502,
+        153.427472892683,
+        155.5180260663659,
+        149.8119848687525,
         "DOWN"
       ]
     ]

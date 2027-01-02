@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:689",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "JWL",
     "companyName": "Jupiter Wagons",
     "screenerCompanyLink": "https://www.screener.in/company/JWL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 8139.0,
+    "peRatio": 47.2,
+    "description": "Commercial Engineers & Body Builders Company Ltd (CEBBCO) is primarily involved in the business of manufacturing metal fabrication comprising load bodies for commercial vehicles, rail freight wagons, and components. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 689: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -13554,6 +13554,22 @@
         240.82753677575002,
         243.7344685204997,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        187.14999389648438,
+        196.49000549316406,
+        197.94000244140625,
+        181.10000610351562,
+        187.14999389648438,
+        246.9699467695588,
+        3207682,
+        17682866.023134686,
+        15.2014652014652,
+        261.1021684707848,
+        238.4852806709565,
+        243.7344685204997,
+        "DOWN"
       ]
     ]
   },
@@ -15141,6 +15157,12 @@
     {
       "peakDate": "2026-05-08",
       "peakPrice": 308.6000061035156,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 242.99000549316406,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

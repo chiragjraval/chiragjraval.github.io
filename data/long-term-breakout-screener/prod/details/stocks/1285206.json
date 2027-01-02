@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285206",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "CARRARO",
     "companyName": "Carraro India",
     "screenerCompanyLink": "https://www.screener.in/company/CARRARO/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3535.0,
+    "peRatio": 24.0,
+    "description": "Incorporated in 1997, Carraro India Ltd manufactures axles and transmission systems for agricultural tractors and  construction vehicles [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285206: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1698,6 +1698,22 @@
         499.3578690289408,
         457.63902817172976,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        623.4000244140625,
+        642.2999877929688,
+        656.6500244140625,
+        602.25,
+        623.4000244140625,
+        528.4351224569587,
+        664690,
+        1641566.208641117,
+        54.48717948717949,
+        554.686236007587,
+        503.3928545572177,
+        461.7856570791832,
+        "UP"
       ]
     ]
   },
@@ -2035,10 +2051,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 639.7999877929688,
-      "holdWeeks": 59,
-      "returnPct": 21.86666434151785,
+      "exitDate": "2027-01-01",
+      "exitPrice": 623.4000244140625,
+      "holdWeeks": 60,
+      "returnPct": 18.742861793154763,
       "momentumScore": 73.52941176470588,
       "fundamentalsScore": 70.0,
       "fundamentalsQuarter": "2025-09-30",
@@ -2074,10 +2090,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 639.7999877929688,
-      "holdWeeks": 35,
-      "returnPct": 8.902125581781917,
+      "exitDate": "2027-01-01",
+      "exitPrice": 623.4000244140625,
+      "holdWeeks": 36,
+      "returnPct": 6.110642453457449,
       "momentumScore": 54.8780487804878,
       "fundamentalsScore": 78.57142857142857,
       "fundamentalsQuarter": "2026-03-31",
@@ -2113,10 +2129,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 639.7999877929688,
-      "holdWeeks": 1,
-      "returnPct": 1.7979296408860312,
+      "exitDate": "2027-01-01",
+      "exitPrice": 623.4000244140625,
+      "holdWeeks": 2,
+      "returnPct": -0.811451962758547,
       "momentumScore": 64.66666666666666,
       "fundamentalsScore": 83.33333333333333,
       "fundamentalsQuarter": "2026-09-30",

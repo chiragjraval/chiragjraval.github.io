@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285185",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "VMM",
     "companyName": "Vishal Mega Mart",
     "screenerCompanyLink": "https://www.screener.in/company/VMM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 38889.0,
+    "peRatio": 43.3,
+    "description": "Incorporated In 2001, Vishal Mega Mart is a hypermarket chain that sells a wide range of products like apparel, groceries, electronics, and home essentials. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285185: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1728,6 +1728,22 @@
         5.063291139240507,
         109.88363871192358,
         102.30086253230557,
+        103.35536781429568,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        84.9000015258789,
+        82.77999877929688,
+        86.9000015258789,
+        82.72000122070312,
+        84.9000015258789,
+        104.61684009266578,
+        55125354,
+        72417186.58053516,
+        5.0,
+        108.98231960658849,
+        101.53298561812508,
         103.35536781429568,
         "DOWN"
       ]

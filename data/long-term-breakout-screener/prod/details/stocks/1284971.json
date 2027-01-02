@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284971",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "KROSS",
     "companyName": "Kross Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/KROSS/",
-    "marketCap": 1700.0,
-    "peRatio": 24.5,
-    "description": "Incorporated in 1991, Kross Ltd manufactures high performance and safety critical components for the commercial vehicle, tractor and trailer axle industry [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284971: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1937,6 +1939,22 @@
         217.43224055146305,
         218.2014074813779,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        243.8000030517578,
+        256.45001220703125,
+        261.70001220703125,
+        237.0500030517578,
+        243.8000030517578,
+        230.28935873126483,
+        1750211,
+        6631321.693709367,
+        86.0215053763441,
+        243.25359248608433,
+        218.20156457108246,
+        218.2014074813779,
+        "UP"
       ]
     ]
   },
@@ -2306,10 +2324,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 257.29998779296875,
-      "holdWeeks": 12,
-      "returnPct": -3.6329633734199396,
+      "exitDate": "2027-01-01",
+      "exitPrice": 243.8000030517578,
+      "holdWeeks": 13,
+      "returnPct": -8.689137433798578,
       "momentumScore": 100.0,
       "fundamentalsScore": 72.22222222222223,
       "fundamentalsQuarter": "2026-06-30",
@@ -2345,10 +2363,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 257.29998779296875,
-      "holdWeeks": 67,
-      "returnPct": 13.472982488630091,
+      "exitDate": "2027-01-01",
+      "exitPrice": 243.8000030517578,
+      "holdWeeks": 68,
+      "returnPct": 7.519295722936192,
       "momentumScore": 97.91666666666666,
       "fundamentalsScore": 70.0,
       "fundamentalsQuarter": "2025-06-30",
@@ -2384,10 +2402,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 257.29998779296875,
-      "holdWeeks": 14,
-      "returnPct": 7.208328247070317,
+      "exitDate": "2027-01-01",
+      "exitPrice": 243.8000030517578,
+      "holdWeeks": 15,
+      "returnPct": 1.5833346048990782,
       "momentumScore": 98.05194805194805,
       "fundamentalsScore": 72.22222222222223,
       "fundamentalsQuarter": "2026-06-30",

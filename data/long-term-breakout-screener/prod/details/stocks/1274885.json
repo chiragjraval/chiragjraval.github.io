@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274885",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KIMS",
     "companyName": "Krishna Institu.",
     "screenerCompanyLink": "https://www.screener.in/company/KIMS/consolidated/",
-    "marketCap": 31981.0,
-    "peRatio": 157.0,
-    "description": "Krishna Medical Institution Ltd (KIMS) was Incorporated in the year 1973 and is one of the largest corporate healthcare groups in Andhra Pradesh and Telangana in terms of patients treated and treatments offered. The company offers multidisciplinary healthcare services with primary, secondary, and tertiary care across 2-3 tier cities and an additional quaternary healthcare facility in tier-1 cities.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KIMS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KIMS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274885: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4627,6 +4628,22 @@
         711.5952202632689,
         806.107757661175,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        792.0999755859375,
+        742.5999755859375,
+        800.0,
+        739.0999755859375,
+        792.0999755859375,
+        736.873836587022,
+        3090772,
+        2264716.696360196,
+        13.984674329501917,
+        758.454176344452,
+        712.6738381190597,
+        806.107757661175,
+        "DOWN"
       ]
     ]
   },
@@ -5262,6 +5279,12 @@
     {
       "peakDate": "2026-07-10",
       "peakPrice": 858.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 807.8499755859375,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

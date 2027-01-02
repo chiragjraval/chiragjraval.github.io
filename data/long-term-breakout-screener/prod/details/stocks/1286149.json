@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286149",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "ARCIL",
     "companyName": "A R C I",
     "screenerCompanyLink": "https://www.screener.in/company/ARCIL/consolidated/",
-    "marketCap": 3787.0,
-    "peRatio": 9.62,
-    "description": "ARCIL is India's first and one of the largest asset reconstruction companies, focused on acquiring and resolving non-performing assets (NPAs) and stressed loans from banks and financial institutions",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286149: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -272,6 +274,22 @@
         null,
         null,
         164.0224484412079,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        112.80999755859375,
+        121.33000183105469,
+        122.31999969482422,
+        111.69999694824219,
+        112.80999755859375,
+        null,
+        1426210,
+        null,
+        null,
+        null,
+        null,
+        160.66970310880586,
         "DOWN"
       ]
     ]

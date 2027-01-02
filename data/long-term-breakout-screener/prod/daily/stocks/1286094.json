@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286094",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "MILKYMIST",
     "companyName": "Milky Mist Dairy",
     "screenerCompanyLink": "https://www.screener.in/company/MILKYMIST/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 25709.0,
+    "peRatio": 147.0,
+    "description": "Incorporated in 2014, Milky Mist Dairy Food Ltd is in the business of processing of milk and manufacturing of milk related products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286094: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1175,6 +1174,58 @@
         302.55097336220297,
         309.6717804760429,
         349.46152754268155,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        313.25,
+        314.8999938964844,
+        301.79998779296875,
+        310.6499938964844,
+        427340,
+        316.70644929017277,
+        302.5215229477232,
+        309.7101417866485,
+        347.8379479023453,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        308.25,
+        312.95001220703125,
+        306.54998779296875,
+        310.6499938964844,
+        320720,
+        316.55913803201037,
+        302.67950196126225,
+        309.7469987321323,
+        347.20916867607565,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        310.6499938964844,
+        314.8999938964844,
+        305.0,
+        311.95001220703125,
+        915300,
+        316.49407355610737,
+        302.77050188435,
+        309.83339141742243,
+        346.63324692565556,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        313.20001220703125,
+        325.0,
+        309.0,
+        324.1499938964844,
+        1362118,
+        316.8276392990051,
+        303.01479592810097,
+        310.3948268087582,
+        346.63324692565556,
         "DOWN"
       ]
     ]

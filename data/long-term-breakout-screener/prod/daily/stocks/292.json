@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:292",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ASIANHOTNR",
     "companyName": "Asian Hotels (N)",
     "screenerCompanyLink": "https://www.screener.in/company/ASIANHOTNR/",
-    "marketCap": 1256.0,
-    "peRatio": 52.2,
-    "description": "Incorporated in 1982, Asian Hotels (North)  Ltd is in the business of Hospitality, Real estate and Power  Generation [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 292: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79017,6 +79018,58 @@
         324.78926006364287,
         307.198956544177,
         314.8589262879201,
+        342.47380400692373,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        295.79998779296875,
+        300.0,
+        291.3500061035156,
+        294.6000061035156,
+        62375,
+        323.8171322180098,
+        306.5774290759158,
+        314.06445882970814,
+        342.47380400692373,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        297.1499938964844,
+        331.70001220703125,
+        291.1000061035156,
+        321.75,
+        252891,
+        324.1262647665989,
+        305.97047131229226,
+        314.3658526010922,
+        342.47380400692373,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        330.0,
+        333.79998779296875,
+        303.1499938964844,
+        313.20001220703125,
+        134645,
+        324.50562645390755,
+        305.8598643548096,
+        314.32013336995254,
+        342.47380400692373,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        300.70001220703125,
+        319.8999938964844,
+        300.70001220703125,
+        309.79998779296875,
+        73298,
+        324.32501341243994,
+        305.65751721175945,
+        314.14287275909044,
         342.47380400692373,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285561",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "SHANTIGOLD",
     "companyName": "Shanti Gold",
     "screenerCompanyLink": "https://www.screener.in/company/SHANTIGOLD/",
-    "marketCap": 1404.0,
-    "peRatio": 8.14,
-    "description": "Incorporated in 2003, Shanti Gold International Ltd offers a wide range of designs and products of 22KT CZ gold jewellery. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285561: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4514,6 +4516,58 @@
         235.76320871182642,
         240.86406182326385,
         219.24936883710714,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        184.9199981689453,
+        184.9199981689453,
+        180.0,
+        180.9199981689453,
+        514409,
+        246.77716672107218,
+        233.57641621332343,
+        238.51331422897687,
+        211.82943149563278,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        181.1999969482422,
+        184.9499969482422,
+        180.14999389648438,
+        181.30999755859375,
+        272023,
+        244.35257182802005,
+        231.4812623969768,
+        236.2700469085697,
+        210.4224855079347,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        181.89999389648438,
+        181.9199981689453,
+        170.3699951171875,
+        171.55999755859375,
+        555742,
+        241.90423560609557,
+        229.08474211149488,
+        233.73239791445297,
+        204.69523863560804,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        172.1999969482422,
+        176.67999267578125,
+        170.0,
+        173.35000610351562,
+        342897,
+        239.34642215784794,
+        226.76769340124017,
+        231.36446098069072,
+        201.03921193391247,
         "DOWN"
       ]
     ]

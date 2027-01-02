@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2602",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "PURVA",
     "companyName": "Puravankara",
     "screenerCompanyLink": "https://www.screener.in/company/PURVA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4089.0,
+    "peRatio": 23.4,
+    "description": "The company is in the business of developing and selling real estate. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PURVA.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2602: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for PURVA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -61964,6 +61963,58 @@
         196.24427595631576,
         198.7200239874092,
         200.5608158946849,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        181.0,
+        181.47000122070312,
+        177.5,
+        177.7899932861328,
+        62979,
+        201.8292773798669,
+        195.50920631097006,
+        197.8992384697121,
+        197.1607597455444,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        177.80999755859375,
+        179.97999572753906,
+        172.35000610351562,
+        173.64999389648438,
+        153239,
+        200.97244280526584,
+        194.60100238126597,
+        196.94828770213454,
+        194.3621810244079,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        174.77999877929688,
+        175.27999877929688,
+        166.5399932861328,
+        167.67999267578125,
+        67543,
+        199.96489598071804,
+        193.50057065204507,
+        195.80051142659127,
+        189.90945977865658,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        167.67999267578125,
+        170.67999267578125,
+        166.80999755859375,
+        169.08999633789062,
+        44832,
+        198.8164684001323,
+        192.45388151112542,
+        194.75304024664223,
+        187.0055110236913,
         "DOWN"
       ]
     ]

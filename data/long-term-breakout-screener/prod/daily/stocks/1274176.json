@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274176",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GODREJAGRO",
     "companyName": "Godrej Agrovet",
     "screenerCompanyLink": "https://www.screener.in/company/GODREJAGRO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 11452.0,
+    "peRatio": 23.3,
+    "description": "Godrej Agrovet Limited is a diversified, Research & Development focused agri-business company, dedicated to improving the productivity of Indian farmers by innovating products and services that sustainably increase crop and livestock yields. It holds leading market positions in the different businesses in which it operates - Animal Feed, Crop Protection, Oil Palm, Dairy and Poultry and Processed Foods. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1274176: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -29554,6 +29553,58 @@
         597.9444521350641,
         579.6269488079894,
         589.009379610608,
+        605.7178885986991,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        575.25,
+        581.9500122070312,
+        570.0999755859375,
+        581.0499877929688,
+        90943,
+        597.31721919671,
+        579.2533420149678,
+        588.6972465981515,
+        605.7178885986991,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        580.5499877929688,
+        592.0,
+        579.3499755859375,
+        589.9500122070312,
+        95502,
+        597.108700796839,
+        579.2571315667705,
+        588.7463746612449,
+        605.7178885986991,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        587.6500244140625,
+        595.0,
+        585.1500244140625,
+        591.5499877929688,
+        169353,
+        597.0260066479434,
+        579.4882254039192,
+        588.8563202742537,
+        605.7178885986991,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        587.2000122070312,
+        593.5,
+        585.0,
+        591.9500122070312,
+        50008,
+        596.8877318774358,
+        579.704373427295,
+        588.9776415265195,
         605.7178885986991,
         "DOWN"
       ]

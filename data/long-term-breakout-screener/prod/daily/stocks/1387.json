@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1387",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "IDBI",
     "companyName": "IDBI Bank",
     "screenerCompanyLink": "https://www.screener.in/company/IDBI/consolidated/",
-    "marketCap": 77708.0,
-    "peRatio": 9.36,
+    "marketCap": 76966.0,
+    "peRatio": 9.27,
     "description": "IDBI Bank is engaged in the business of Monetary intermediation of commercial banks, saving banks, postal savings bank and discount houses.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 19 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for IDBI.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100859,6 +100860,58 @@
         76.92020719657488,
         77.6160255915438,
         76.59674539559064,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        72.25,
+        72.7300033569336,
+        71.76000213623047,
+        72.48999786376953,
+        1511404,
+        78.44344449786146,
+        76.71784621381627,
+        77.41500489633697,
+        76.17807465547006,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        72.48999786376953,
+        72.55999755859375,
+        71.94999694824219,
+        72.1500015258789,
+        1662293,
+        78.21272108847842,
+        76.53087173281337,
+        77.20853417592684,
+        75.97776215452265,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        72.1500015258789,
+        72.81999969482422,
+        70.37999725341797,
+        70.52999877929688,
+        2270939,
+        78.00124181813904,
+        76.28966096891551,
+        76.9466308270394,
+        75.68248761753719,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        71.0,
+        71.56999969482422,
+        70.4000015258789,
+        70.91000366210938,
+        2718464,
+        77.74903624467571,
+        76.05869393193369,
+        76.70990034998331,
+        75.01024029010964,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274160",
     "type": "stock",
@@ -13,11 +13,12 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SHAREINDIA.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1274160: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7731,6 +7732,22 @@
         164.22212421408824,
         156.51178241113143,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        160.5500030517578,
+        170.89999389648438,
+        174.3000030517578,
+        153.89999389648438,
+        160.5500030517578,
+        171.56007826967328,
+        118079,
+        452190.0337388346,
+        63.84615384615384,
+        180.86710899666835,
+        163.81733478986848,
+        156.51178241113143,
+        "UP"
       ]
     ]
   },
@@ -9151,10 +9168,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 170.5500030517578,
-      "holdWeeks": 13,
-      "returnPct": -24.867840065304925,
+      "exitDate": "2027-01-01",
+      "exitPrice": 160.5500030517578,
+      "holdWeeks": 14,
+      "returnPct": -29.27312640891726,
       "momentumScore": 83.97727272727272,
       "fundamentalsScore": 84.48275862068965,
       "fundamentalsQuarter": "2026-06-30",
@@ -9190,10 +9207,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 170.5500030517578,
-      "holdWeeks": 14,
-      "returnPct": -15.590200209960326,
+      "exitDate": "2027-01-01",
+      "exitPrice": 160.5500030517578,
+      "holdWeeks": 15,
+      "returnPct": -20.53947011788424,
       "momentumScore": 79.27107061503418,
       "fundamentalsScore": 84.48275862068965,
       "fundamentalsQuarter": "2026-06-30",
@@ -9229,10 +9246,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 170.5500030517578,
-      "holdWeeks": 23,
-      "returnPct": -4.880089152856382,
+      "exitDate": "2027-01-01",
+      "exitPrice": 160.5500030517578,
+      "holdWeeks": 24,
+      "returnPct": -10.457333898977971,
       "momentumScore": 67.09302325581396,
       "fundamentalsScore": 84.48275862068965,
       "fundamentalsQuarter": "2026-06-30",

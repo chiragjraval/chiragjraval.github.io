@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1268109",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "KOTIC",
     "companyName": "Kothari Indl",
     "screenerCompanyLink": "https://www.screener.in/company/KOTIC/consolidated/",
-    "marketCap": null,
+    "marketCap": 1025.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1970, Kothari Industrial Corporation Ltd manufactures fertilizers, FMCG and Health Care products [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KOTIC.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1268109: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for KOTIC.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7827,6 +7826,22 @@
         182.91746049425305,
         159.42056459424825,
         157.50037044697768,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        91.9000015258789,
+        97.0999984741211,
+        101.9000015258789,
+        88.19999694824219,
+        91.9000015258789,
+        165.11114134738074,
+        37358,
+        41116.03153412249,
+        5.097613882863341,
+        179.7403052405913,
+        156.62760115714997,
+        147.87283401263147,
         "DOWN"
       ]
     ]

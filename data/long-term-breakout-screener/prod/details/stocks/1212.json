@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1212",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "GRMOVER",
     "companyName": "GRM Overseas",
     "screenerCompanyLink": "https://www.screener.in/company/GRMOVER/consolidated/",
-    "marketCap": 1618.0,
-    "peRatio": 20.2,
-    "description": "Incorporated in 1995, GRM Overseas Ltd is in the business of milling, processing and marketing of branded /nonbranded basmati rice in the domestic and overseas market [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GRMOVER.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GRMOVER.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1212: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -18610,6 +18611,22 @@
         24.992806534713125,
         110.34931922603985,
         99.60250869927314,
+        99.23145158358577,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        77.44000244140625,
+        79.45999908447266,
+        81.86000061035156,
+        72.80000305175781,
+        77.44000244140625,
+        102.99642726437155,
+        2344532,
+        1309719.1287140967,
+        17.666296391719918,
+        109.23209104503246,
+        98.5514300464294,
         99.23145158358577,
         "DOWN"
       ]

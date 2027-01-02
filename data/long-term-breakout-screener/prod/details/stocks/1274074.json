@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274074",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "HUDCO",
     "companyName": "H U D C O",
     "screenerCompanyLink": "https://www.screener.in/company/HUDCO/consolidated/",
-    "marketCap": 30679.0,
-    "peRatio": 6.87,
-    "description": "Housing & Urban Development Corporation Ltd is primarily engaged in the business of financing housing and urban development activities in the country. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274074: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8063,6 +8065,22 @@
         6.210526315789474,
         189.05527027173616,
         176.56872608580136,
+        178.97984905797756,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        148.8300018310547,
+        146.52000427246094,
+        156.0,
+        144.85000610351562,
+        148.8300018310547,
+        180.28851616935086,
+        33059947,
+        16918131.946573503,
+        5.357142857142858,
+        187.75898516304065,
+        175.32485471394702,
         178.97984905797756,
         "DOWN"
       ]

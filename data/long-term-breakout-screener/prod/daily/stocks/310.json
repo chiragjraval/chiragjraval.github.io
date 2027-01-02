@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:310",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ASTRAZEN",
     "companyName": "Astrazeneca Phar",
     "screenerCompanyLink": "https://www.screener.in/company/ASTRAZEN/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 15391.0,
+    "peRatio": 81.8,
+    "description": "AstraZeneca Pharma India Ltd is engaged in the business of manufacture, distribution and marketing of pharmaceutical products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 310: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79058,6 +79057,58 @@
         6346.750439649368,
         6167.044488025982,
         6247.981340939797,
+        5934.199874493426,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        6115.0,
+        6250.0,
+        6075.0,
+        6228.0,
+        6776,
+        6342.956304761157,
+        6163.434900260258,
+        6247.197758942158,
+        5934.199874493426,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        6228.0,
+        6350.0,
+        6187.5,
+        6322.5,
+        7503,
+        6343.2325281038575,
+        6164.378629661816,
+        6250.1507880032495,
+        5934.199874493426,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        6322.5,
+        6373.5,
+        6080.0,
+        6112.0,
+        7115,
+        6344.419487786059,
+        6161.069663792725,
+        6244.733110042338,
+        5934.199874493426,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        6125.0,
+        6224.5,
+        6049.5,
+        6193.5,
+        6052,
+        6339.716762774841,
+        6156.694382859677,
+        6242.723968472051,
         5934.199874493426,
         "UP"
       ]

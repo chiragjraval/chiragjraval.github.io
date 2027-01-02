@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:852",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "DRREDDY",
     "companyName": "Dr Reddy's Labs",
     "screenerCompanyLink": "https://www.screener.in/company/DRREDDY/consolidated/",
-    "marketCap": 113475.0,
-    "peRatio": 40.5,
+    "marketCap": 109742.0,
+    "peRatio": 39.2,
     "description": "Dr. Reddy's Laboratories Ltd is a leading India-based pharmaceutical company which offers a portfolio of products and services, including Active Pharmaceutical Ingredients (APIs), Custom Pharmaceutical services (CPS), generics, biosimilars and differentiated formulations.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100587,6 +100587,58 @@
         1344.8819963050285,
         1425.7770828266955,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1302.0,
+        1366.0,
+        1302.0,
+        1358.5,
+        6264059,
+        1359.533960551886,
+        1328.1722986693483,
+        1345.4160356656155,
+        1425.7770828266955,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1356.800048828125,
+        1364.699951171875,
+        1349.0,
+        1358.0,
+        4006763,
+        1359.7365484193367,
+        1328.9890712705503,
+        1345.9095244630423,
+        1425.7770828266955,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1357.9000244140625,
+        1364.0,
+        1324.9000244140625,
+        1324.9000244140625,
+        1596514,
+        1359.9037425989707,
+        1328.8287164918645,
+        1345.0856225003372,
+        1425.7770828266955,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1332.199951171875,
+        1336.9000244140625,
+        1300.199951171875,
+        1314.800048828125,
+        3057394,
+        1359.001636003484,
+        1327.7060198126492,
+        1343.8979529445642,
+        1425.7770828266955,
+        "DOWN"
       ]
     ]
   },
@@ -100602,7 +100654,7 @@
       "boundaryDate": "2001-10-15",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9991370744057306,
-      "observedAdjCloseRatio": 1.9991377140373667,
+      "observedAdjCloseRatio": 1.9991371365678712,
       "symbol": "DRREDDY.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1473,
@@ -100628,7 +100680,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.1999989526971286,
       "observedCloseRatio": 0.1999999886999836,
-      "observedAdjCloseRatio": 0.19999999567169233,
+      "observedAdjCloseRatio": 0.20000006059630748,
       "symbol": "DRREDDY.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 2454,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273196",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "NH",
     "companyName": "Narayana Hrudaya",
     "screenerCompanyLink": "https://www.screener.in/company/NH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 40204.0,
+    "peRatio": 44.4,
+    "description": "Narayana Hrudayalaya Ltd is engaged in providing economical healthcare services. It has a network of multispecialty and super specialty hospitals spread across multiple locations. [1]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1273196: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -35248,6 +35248,58 @@
         1950.2478649437774,
         1949.393497621659,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1957.5999755859375,
+        1972.300048828125,
+        1925.5,
+        1929.699951171875,
+        166843,
+        1975.3647580608576,
+        1921.2070089668866,
+        1949.4420644037027,
+        2129.8516526746334,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1939.0,
+        1945.0999755859375,
+        1912.0,
+        1918.9000244140625,
+        119856,
+        1974.177903846155,
+        1920.8459497917147,
+        1948.2443373452854,
+        2115.0278359043114,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1918.9000244140625,
+        1936.9000244140625,
+        1891.5,
+        1914.199951171875,
+        296711,
+        1972.7160262213672,
+        1919.6951282312555,
+        1946.9092633777009,
+        2095.6500828314583,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1929.0,
+        2016.4000244140625,
+        1927.5999755859375,
+        2003.5999755859375,
+        281484,
+        1974.4291241897083,
+        1920.0051222451646,
+        1949.1324285623377,
+        2095.6500828314583,
+        "DOWN"
       ]
     ]
   },

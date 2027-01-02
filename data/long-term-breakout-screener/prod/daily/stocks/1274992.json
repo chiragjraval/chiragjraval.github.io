@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274992",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "NYKAA",
     "companyName": "FSN E-Commerce",
     "screenerCompanyLink": "https://www.screener.in/company/NYKAA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 111257.0,
+    "peRatio": 335.0,
+    "description": "FSN E-commerce Ventures Ltd. (FSNEV) popularly known as \"Nykaa\" is a digitally native consumer technology platform, delivering a content-led, lifestyle retail experience to consumers. The company has a diverse portfolio of beauty, personal care, and fashion products, including owned brand products manufactured by it. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NYKAA.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274992: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NYKAA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -16502,6 +16501,58 @@
         364.2778012523773,
         354.7310377463499,
         360.33562007632037,
+        352.4281957969056,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        376.0,
+        380.54998779296875,
+        374.6000061035156,
+        377.0,
+        3280028,
+        364.9159262147534,
+        355.5102129760427,
+        360.98912517136665,
+        352.4281957969056,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        378.04998779296875,
+        379.45001220703125,
+        369.6000061035156,
+        374.0,
+        5514240,
+        365.48589037131336,
+        356.0627538830024,
+        361.49935555680327,
+        352.4281957969056,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        373.1499938964844,
+        385.1499938964844,
+        372.20001220703125,
+        383.79998779296875,
+        20037846,
+        366.2570316860259,
+        356.69558754276824,
+        362.37389015429994,
+        352.4281957969056,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        380.8999938964844,
+        385.95001220703125,
+        376.45001220703125,
+        385.6000061035156,
+        2773420,
+        367.0293054319477,
+        357.4702708629354,
+        363.28471823073977,
         352.4281957969056,
         "UP"
       ]

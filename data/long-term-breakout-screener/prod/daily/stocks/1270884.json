@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270884",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SGFIN",
     "companyName": "SG Finserve",
     "screenerCompanyLink": "https://www.screener.in/company/SGFIN/",
-    "marketCap": 3974.0,
-    "peRatio": 21.2,
+    "marketCap": 3884.0,
+    "peRatio": 20.8,
     "description": "Incorporated in 1994, Moongipa Securities Ltd is in the business of Investing Activities, Investment Research, Investment Banking and Wealth Management",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -36755,6 +36756,58 @@
         639.5444444781971,
         654.7248103354932,
         697.3334006626422,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        625.0499877929688,
+        626.6500244140625,
+        601.0,
+        606.5499877929688,
+        13229,
+        670.4912118830771,
+        638.0328976359149,
+        652.8356016083354,
+        697.3334006626422,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        606.5999755859375,
+        606.5999755859375,
+        593.9000244140625,
+        598.5499877929688,
+        5483,
+        667.985673204758,
+        636.302196725254,
+        650.7067540077329,
+        679.8523545934607,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        600.5999755859375,
+        601.0,
+        580.0,
+        584.2999877929688,
+        32928,
+        665.3587840594735,
+        634.0942674419108,
+        648.1025670973501,
+        668.4421191341146,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        596.7999877929688,
+        596.7999877929688,
+        571.0999755859375,
+        587.4500122070312,
+        10133,
+        662.6702038137282,
+        631.6239030554021,
+        645.7240355330239,
+        661.8078925722657,
         "DOWN"
       ]
     ]

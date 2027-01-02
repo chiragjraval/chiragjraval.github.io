@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274897",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "ROLEXRINGS",
     "companyName": "Rolex Rings",
     "screenerCompanyLink": "https://www.screener.in/company/ROLEXRINGS/",
-    "marketCap": 5115.0,
-    "peRatio": 22.9,
-    "description": "Rolex Rings is a leading manufacturer of forged and machined components in India and is one of the top 5 forging companies in India. The company is a Global supplier of hot rolled forged, machined bearing rings and automotive components for various segments of vehicles, Industrial Machinery, Wind Turbines and Railways",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ROLEXRINGS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ROLEXRINGS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274897: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -17321,6 +17322,58 @@
         195.34988356614565,
         187.07737329004337,
         190.6255387709071,
+        211.6166887483148,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        188.0500030517578,
+        194.4499969482422,
+        184.50999450683594,
+        190.92999267578125,
+        1723565,
+        195.31459389485534,
+        186.97669176913325,
+        190.6374781397257,
+        211.6166887483148,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        191.08999633789062,
+        196.6999969482422,
+        191.08999633789062,
+        193.83999633789062,
+        1462397,
+        195.3689234263607,
+        187.13799783065315,
+        190.76306708867335,
+        211.6166887483148,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        194.5,
+        195.88999938964844,
+        181.5399932861328,
+        183.58999633789062,
+        2371549,
+        195.3893577778622,
+        186.91846824067196,
+        190.4817701964858,
+        211.6166887483148,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        184.0,
+        191.6300048828125,
+        179.88999938964844,
+        189.97000122070312,
+        2010796,
+        195.24193217413475,
+        186.64284201122004,
+        190.46170082488646,
         211.6166887483148,
         "DOWN"
       ]

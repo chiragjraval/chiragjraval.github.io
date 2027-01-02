@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1730",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "KSCL",
     "companyName": "Kaveri Seed Co.",
     "screenerCompanyLink": "https://www.screener.in/company/KSCL/consolidated/",
-    "marketCap": 4069.0,
-    "peRatio": 15.9,
+    "marketCap": 3977.0,
+    "peRatio": 15.5,
     "description": "Incorporated in 1976, Kaveri Seed Company Ltd is in the business of research, production, processing and marketing of various high quality hybrid seeds [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for KSCL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -61650,6 +61651,58 @@
         706.2616455752288,
         719.1751716440515,
         693.6080071309033,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        781.2999877929688,
+        802.0,
+        775.1500244140625,
+        788.1500244140625,
+        193096,
+        733.2927713595592,
+        708.9631506277321,
+        721.8800678311108,
+        711.5872149627348,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        787.7000122070312,
+        805.2999877929688,
+        775.0,
+        778.25,
+        84787,
+        736.1165837687125,
+        711.5528309952721,
+        724.0906534063613,
+        711.770980038727,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        778.25,
+        798.75,
+        762.0499877929688,
+        771.75,
+        101625,
+        738.5727961699396,
+        713.5331116540053,
+        725.9596473904255,
+        711.770980038727,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        772.0,
+        784.5,
+        771.0499877929688,
+        777.0499877929688,
+        52130,
+        740.3738629868047,
+        715.7886754241608,
+        727.9631901513096,
+        711.770980038727,
         "UP"
       ]
     ]

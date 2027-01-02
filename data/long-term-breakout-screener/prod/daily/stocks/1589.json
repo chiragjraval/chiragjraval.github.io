@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1589",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "JAYBARMARU",
     "companyName": "Jay Bharat Maru.",
     "screenerCompanyLink": "https://www.screener.in/company/JAYBARMARU/",
-    "marketCap": 1231.0,
-    "peRatio": 8.24,
-    "description": "Incorporated in 1987, Jay Bharat Maruti manufactures automobile components and assemblies [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for JAYBARMARU.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for JAYBARMARU.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1589: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79044,6 +79046,58 @@
         126.31385114411985,
         120.49486938802951,
         122.68710524339956,
+        126.24418893778531,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        109.0,
+        114.2699966430664,
+        108.4800033569336,
+        113.4000015258789,
+        594954,
+        125.8415431244707,
+        120.0236981711238,
+        122.32290509761444,
+        126.24418893778531,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        113.9000015258789,
+        115.63999938964844,
+        113.31999969482422,
+        114.75,
+        422402,
+        125.44148258585022,
+        119.76080803479833,
+        122.02592842711975,
+        126.24418893778531,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        115.0,
+        116.04000091552734,
+        113.4800033569336,
+        114.5,
+        440279,
+        125.07279703015129,
+        119.51450196899972,
+        121.73079397899741,
+        126.24418893778531,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        114.48999786376953,
+        116.0,
+        113.51000213623047,
+        115.0,
+        129588,
+        124.71700106818457,
+        119.2790313873225,
+        121.4668412739387,
         126.24418893778531,
         "DOWN"
       ]

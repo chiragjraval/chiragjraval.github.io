@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274794",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "MAZDOCK",
     "companyName": "Mazagon Dock",
     "screenerCompanyLink": "https://www.screener.in/company/MAZDOCK/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 74992.0,
+    "peRatio": 30.6,
+    "description": "Mazagon Dock Shipbuilders Limited (MDL), Mumbai, established in 1774, is a prominent shipyard in India. Initially a small dry dock, MDL has evolved into a renowned shipbuilding company. It has constructed 801 vessels since 1960, including warships, submarines, cargo/passenger ships, and offshore platforms. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MAZDOCK.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274794: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for MAZDOCK.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -19986,6 +19985,58 @@
         1975.898968326997,
         1919.7102165670847,
         1942.5837944760165,
+        1962.4891960233474,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1873.300048828125,
+        1877.800048828125,
+        1853.4000244140625,
+        1867.5,
+        275157,
+        1972.051951876061,
+        1917.1098168748094,
+        1939.6393319475453,
+        1962.4891960233474,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1861.0,
+        1866.9000244140625,
+        1827.0999755859375,
+        1853.5,
+        566598,
+        1967.9283468775511,
+        1913.5800191772066,
+        1936.2613189299946,
+        1962.4891960233474,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1862.699951171875,
+        1900.9000244140625,
+        1809.300048828125,
+        1876.5,
+        802498,
+        1965.2997852123162,
+        1909.4906085752818,
+        1933.917737795485,
+        1962.4891960233474,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1837.0999755859375,
+        1866.800048828125,
+        1820.199951171875,
+        1866.0,
+        561945,
+        1961.4370504521519,
+        1905.9890141673052,
+        1931.2542970976228,
         1962.4891960233474,
         "DOWN"
       ]

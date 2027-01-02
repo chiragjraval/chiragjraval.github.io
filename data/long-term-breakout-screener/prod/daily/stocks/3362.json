@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3362",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "TATACHEM",
     "companyName": "Tata Chemicals",
     "screenerCompanyLink": "https://www.screener.in/company/TATACHEM/consolidated/",
-    "marketCap": null,
+    "marketCap": 15957.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1939, Tata Chemicals Ltd manufactures and exports basic chemistry  and specialty products [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 45 malformed or conflicting daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 3362: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100522,6 +100522,58 @@
         654.9575341844717,
         634.0699173452083,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        638.2000122070312,
+        644.7999877929688,
+        631.5,
+        639.2000122070312,
+        282824,
+        667.573255963822,
+        646.4349283455273,
+        654.3395921461407,
+        634.0699173452083,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        642.2000122070312,
+        654.4000244140625,
+        625.2000122070312,
+        629.6500244140625,
+        766141,
+        667.0566586481452,
+        645.6021865361745,
+        653.3713738037063,
+        697.1491089641813,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        632.5,
+        641.5,
+        619.0,
+        622.25,
+        563202,
+        666.0544367403749,
+        644.5589635347559,
+        652.1509277721884,
+        692.673286500733,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        622.25,
+        641.4500122070312,
+        620.3499755859375,
+        638.25,
+        382601,
+        665.0895573469104,
+        643.6095914583317,
+        651.6057933497497,
+        692.673286500733,
+        "DOWN"
       ]
     ]
   },

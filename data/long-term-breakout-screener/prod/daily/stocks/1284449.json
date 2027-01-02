@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284449",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "TVSSCS",
     "companyName": "TVS Supply",
     "screenerCompanyLink": "https://www.screener.in/company/TVSSCS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4520.0,
+    "peRatio": 49.9,
+    "description": "TVS Supply Chain Solutions provides supply chain management services for international organizations, government departments, and large and medium-sized businesses. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284449: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10743,6 +10743,58 @@
         119.7383860183798,
         121.58134672410726,
         123.69200695122689,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        107.37999725341797,
+        108.86000061035156,
+        104.0999984741211,
+        104.66999816894531,
+        3021616,
+        123.9983350777918,
+        119.12511591860495,
+        120.91815658468916,
+        123.06699176327571,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        104.94999694824219,
+        105.4000015258789,
+        102.0999984741211,
+        102.45999908447266,
+        2507672,
+        123.2689886639913,
+        118.4574642541154,
+        120.19430727095518,
+        119.66829391446278,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        103.18000030517578,
+        104.0,
+        99.05999755859375,
+        101.0,
+        2592633,
+        122.51334204971712,
+        117.69677928566357,
+        119.44158933876085,
+        117.33846403473525,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        101.5,
+        102.4000015258789,
+        99.05999755859375,
+        101.62000274658203,
+        1317685,
+        121.7245835978019,
+        116.96592510028829,
+        118.74270359004795,
+        115.95961946231641,
         "DOWN"
       ]
     ]

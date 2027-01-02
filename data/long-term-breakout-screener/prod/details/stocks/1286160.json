@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286160",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "STEAMHOUSE",
     "companyName": "Steamhouse India",
     "screenerCompanyLink": "https://www.screener.in/company/STEAMHOUSE/",
-    "marketCap": 4070.0,
-    "peRatio": 93.5,
-    "description": "Incorporated in June 2015, SteamHouse India is an industrial gas company specialising in the generation and centralised distribution of steam and nitrogen through its pipeline network. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286160: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -268,6 +269,22 @@
         148.2899932861328,
         null,
         3329524,
+        null,
+        null,
+        null,
+        null,
+        121.37531333160399,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        143.77999877929688,
+        146.5,
+        152.3000030517578,
+        139.6199951171875,
+        143.77999877929688,
+        null,
+        3475673,
         null,
         null,
         null,

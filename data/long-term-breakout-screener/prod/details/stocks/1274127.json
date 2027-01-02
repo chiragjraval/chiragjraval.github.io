@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274127",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SERVOTECH",
     "companyName": "Servotech Renew",
     "screenerCompanyLink": "https://www.screener.in/company/SERVOTECH/",
-    "marketCap": 1295.0,
-    "peRatio": 28.2,
+    "marketCap": 1188.0,
+    "peRatio": 25.9,
     "description": "Incorporated in 2004, Servotech Renewable Power System Ltd. manufactures EV Chargers, Solar Products, and Power & Backup Products [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
       "Screener weekly closes did not confirm a stable price-scale change for SERVOTECH.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7841,6 +7842,22 @@
         85.36796425344032,
         77.99966726989462,
         75.51410873242905,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        53.27000045776367,
+        58.369998931884766,
+        58.619998931884766,
+        52.13999938964844,
+        53.27000045776367,
+        79.74926226790436,
+        1772373,
+        3595028.4053108534,
+        2.9220779220779223,
+        84.31902443690873,
+        76.98556264713987,
+        71.79369704284093,
         "DOWN"
       ]
     ]

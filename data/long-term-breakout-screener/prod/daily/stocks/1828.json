@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1828",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KRBL",
     "companyName": "KRBL",
     "screenerCompanyLink": "https://www.screener.in/company/KRBL/consolidated/",
-    "marketCap": 8337.0,
-    "peRatio": 9.87,
-    "description": "KRBL is worlds leading basmati rice producer and has fully integrated operations in every aspect of basmati value chain, right from seed development, contract farming, procurement of paddy, storage, processing, packaging, branding and marketing.(Source : 202003 Annual Report Page No:181)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KRBL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KRBL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1828: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -102601,6 +102602,58 @@
         388.1979634905396,
         392.42246174009597,
         395.0710026517649,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        359.20001220703125,
+        376.8999938964844,
+        356.3999938964844,
+        366.1000061035156,
+        18551,
+        399.3883648485079,
+        386.95098429077274,
+        391.39020857787716,
+        395.0710026517649,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        367.04998779296875,
+        371.1499938964844,
+        362.3999938964844,
+        363.1499938964844,
+        8016,
+        398.2809777523501,
+        385.98820035374183,
+        390.2827491786069,
+        395.0710026517649,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        363.8999938964844,
+        373.0,
+        348.6000061035156,
+        349.54998779296875,
+        16214,
+        397.2895668601011,
+        384.52199665765454,
+        388.68538598701326,
+        395.0710026517649,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        353.1000061035156,
+        360.6499938964844,
+        346.6499938964844,
+        358.04998779296875,
+        28396,
+        395.8527208615279,
+        383.0368200787851,
+        387.4839978225409,
+        392.55875325708575,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275090",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SIGACHI",
     "companyName": "Sigachi Indust.",
     "screenerCompanyLink": "https://www.screener.in/company/SIGACHI/",
-    "marketCap": 1045.0,
+    "marketCap": 1044.0,
     "peRatio": 41.7,
     "description": "Incorporated in 1989, Sigachi Industries Ltd is a manufacturing and selling of MCC. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SIGACHI.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4304,6 +4305,22 @@
         71.25,
         30.402207717133166,
         27.1642332150233,
+        36.063974836776666,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        26.670000076293945,
+        28.5,
+        28.5,
+        26.25,
+        26.670000076293945,
+        28.62611535777947,
+        4115699,
+        17420319.267064814,
+        73.02904564315352,
+        30.327611336069122,
+        27.128380932081214,
         36.063974836776666,
         "DOWN"
       ]

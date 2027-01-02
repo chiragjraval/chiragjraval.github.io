@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275360",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RUSTOMJEE",
     "companyName": "Keystone Realtor",
     "screenerCompanyLink": "https://www.screener.in/company/RUSTOMJEE/consolidated/",
-    "marketCap": 5355.0,
-    "peRatio": 25.6,
+    "marketCap": 5194.0,
+    "peRatio": 24.8,
     "description": "Incorporated in 1995, Keystone Realtors Limited is one of the prominent real estate developers. The company is engaged primarily in the business of real estate construction, development, and other related activities in India [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3456,6 +3457,22 @@
         76.7379679144385,
         427.0008070252567,
         395.90590587854297,
+        416.19950341425374,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        413.6499938964844,
+        413.79998779296875,
+        429.54998779296875,
+        410.0,
+        413.6499938964844,
+        410.69201477486854,
+        95865,
+        604841.5419320911,
+        47.340425531914896,
+        427.1007748985003,
+        396.45861545193344,
         416.19950341425374,
         "DOWN"
       ]

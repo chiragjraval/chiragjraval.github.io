@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1272265",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "IRCON",
     "companyName": "Ircon Intl.",
     "screenerCompanyLink": "https://www.screener.in/company/IRCON/consolidated/",
-    "marketCap": 10007.0,
-    "peRatio": 20.5,
+    "marketCap": 9585.0,
+    "peRatio": 19.6,
     "description": "Ircon International Limited (IRCON) commenced its business in 1976 as a railway construction company, it diversified progressively since 1985 as an integrated engineering and construction PSU specializing in large and technologically complex infrastructure projects in various sectors such as railways, highways, etc. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for IRCON.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -26471,6 +26472,58 @@
         110.17267830687143,
         106.54512513117741,
         107.98423334918685,
+        100.18170701988552,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        106.5999984741211,
+        107.16999816894531,
+        103.97000122070312,
+        105.19000244140625,
+        2293730,
+        110.05492614459982,
+        106.44413987978628,
+        107.8746556665288,
+        100.18170701988552,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        105.5999984741211,
+        106.5,
+        104.75,
+        105.95999908447266,
+        1511066,
+        109.91551727618413,
+        106.37770302175545,
+        107.79957109468347,
+        100.18170701988552,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        106.0,
+        107.79000091552734,
+        100.58999633789062,
+        101.54000091552734,
+        3972292,
+        109.83216369341328,
+        106.15073413219213,
+        107.5540977543244,
+        100.18170701988552,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        100.9000015258789,
+        102.41999816894531,
+        99.06999969482422,
+        101.45999908447266,
+        1978228,
+        109.54149053559101,
+        105.87305827190319,
+        107.31511349276158,
         100.18170701988552,
         "UP"
       ]

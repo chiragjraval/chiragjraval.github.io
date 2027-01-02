@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2600",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "PNB",
     "companyName": "Punjab Natl.Bank",
     "screenerCompanyLink": "https://www.screener.in/company/PNB/consolidated/",
-    "marketCap": 163947.0,
-    "peRatio": 7.17,
-    "description": "Punjab National Bank is India's first Swadeshi Bank. PNB is a Banking and Financial service bank owned by the Government of India with its headquarters is in New Delhi, India. It is the Second largest PSU after SBI. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for PNB.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PNB.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2600: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20484,22 @@
         118.29566342710709,
         127.28039714986568,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        143.5500030517578,
+        140.25,
+        144.39999389648438,
+        139.75,
+        143.5500030517578,
+        123.08145357724133,
+        78719515,
+        104052960.94665107,
+        85.78929513353897,
+        126.01995202140564,
+        119.13700995937741,
+        127.28039714986568,
+        "UP"
       ]
     ]
   },
@@ -24649,10 +24666,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 142.49000549316406,
-      "holdWeeks": 4,
-      "returnPct": -8.619244413460848,
+      "exitDate": "2027-01-01",
+      "exitPrice": 143.5500030517578,
+      "holdWeeks": 5,
+      "returnPct": -7.939453732781631,
       "momentumScore": 89.60302669603483,
       "fundamentalsScore": 79.51807228915663,
       "fundamentalsQuarter": "2026-09-30",
@@ -24805,10 +24822,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 142.49000549316406,
-      "holdWeeks": 5,
-      "returnPct": -1.0211177772621816,
+      "exitDate": "2027-01-01",
+      "exitPrice": 143.5500030517578,
+      "holdWeeks": 6,
+      "returnPct": -0.28480386425953075,
       "momentumScore": 86.22602378626476,
       "fundamentalsScore": 79.51807228915663,
       "fundamentalsQuarter": "2026-09-30",
@@ -24844,10 +24861,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 142.49000549316406,
-      "holdWeeks": 7,
-      "returnPct": 16.30887520083131,
+      "exitDate": "2027-01-01",
+      "exitPrice": 143.5500030517578,
+      "holdWeeks": 8,
+      "returnPct": 17.174108683902368,
       "momentumScore": 71.46488420259838,
       "fundamentalsScore": 79.51807228915663,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284303",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "543787",
     "companyName": "Macfos",
     "screenerCompanyLink": "https://www.screener.in/company/543787/",
-    "marketCap": 1248.0,
-    "peRatio": 43.4,
-    "description": "Macfos Ltd operates Robu.in, a specialised e-commerce platform for electronic and mechanical parts. Portfolio covers robotic parts, drone parts, e-bike parts, IoT & wire less products, 3D printers & parts, DIY kits, development boards, Raspberry Pi products, sensors, motors, motor drivers, pumps, batteries & chargers, electronic modules, displays and other components. The company launched its **website **in 2014 , **Android app **in **2017 **and **iOS app **in Jan-23 [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.1:1 on 2026-03-10 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for ROBU.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ROBU.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1284303: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -12263,6 +12264,58 @@
         1161.3791000336146,
         1115.1050470786558,
         1137.9480665487326,
+        1102.0119388981861,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1171.0999755859375,
+        1209.9000244140625,
+        1171.0999755859375,
+        1204.949951171875,
+        1650,
+        1163.2818813818674,
+        1117.300926627961,
+        1140.5755914359147,
+        1102.0119388981861,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1204.949951171875,
+        1204.949951171875,
+        1204.949951171875,
+        1204.949951171875,
+        0,
+        1164.9159233344167,
+        1120.738143276742,
+        1143.1000761314426,
+        1102.0119388981861,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1180.0,
+        1180.0,
+        1120.0,
+        1145.699951171875,
+        2310,
+        1165.5074557526748,
+        1120.7091964815756,
+        1143.202032015381,
+        1102.0119388981861,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1124.800048828125,
+        1220.0,
+        1101.050048828125,
+        1185.449951171875,
+        3300,
+        1167.6444182721777,
+        1119.9382495147736,
+        1144.8588131587728,
         1102.0119388981861,
         "UP"
       ]

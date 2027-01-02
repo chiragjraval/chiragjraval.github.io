@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1385",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ICRA",
     "companyName": "ICRA",
     "screenerCompanyLink": "https://www.screener.in/company/ICRA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4217.0,
+    "peRatio": 21.0,
+    "description": "ICRA Limited was set up in 1991 by leading financial/investment institutions, commercial banks and financial services companies as an independent and professional investment Information and Credit Rating Agency. [1] It is involved in rating, management consulting and outsourcing and information services etc. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1385: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -63199,6 +63198,58 @@
         4514.9356300494155,
         4377.594747102912,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        4475.7998046875,
+        4475.89990234375,
+        4360.39990234375,
+        4405.0,
+        15228,
+        4567.853257612125,
+        4468.716663341547,
+        4510.624428871008,
+        4377.594747102912,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        4414.39990234375,
+        4420.89990234375,
+        4368.2001953125,
+        4396.39990234375,
+        20665,
+        4562.090380934934,
+        4464.774841065899,
+        4506.145035673861,
+        4377.594747102912,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        4400.0,
+        4431.2998046875,
+        4256.2998046875,
+        4272.7001953125,
+        12386,
+        4556.961338729152,
+        4456.599349443216,
+        4496.9903360518465,
+        4646.351304082691,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        4272.7001953125,
+        4369.89990234375,
+        4260.0,
+        4328.89990234375,
+        21653,
+        4549.625596125803,
+        4448.889571033678,
+        4490.398554337804,
+        4620.216271330672,
+        "DOWN"
       ]
     ]
   },

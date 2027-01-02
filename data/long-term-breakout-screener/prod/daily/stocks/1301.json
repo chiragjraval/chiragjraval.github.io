@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1301",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "HEGAM",
     "companyName": "HEG Advanced Materials",
     "screenerCompanyLink": "https://www.screener.in/company/HEGAM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10220.0,
+    "peRatio": 28.3,
+    "description": "HEG Ltd is a leading manufacturer and exporter of graphite electrodes in India. It operates the largest single-site integrated graphite electrodes plant in the world. [1] It is a part of LNJ Bhilwara Group which also has presence across IT Enabled services, power generation & textiles. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1301: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87246,6 +87246,58 @@
         313.9667957854106,
         295.3226533572207,
         303.4876612687129,
+        305.18873365362265,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        323.6000061035156,
+        343.8999938964844,
+        323.6000061035156,
+        340.3500061035156,
+        275284,
+        315.1406466917273,
+        296.43156915119306,
+        304.9332434190973,
+        305.18873365362265,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        342.0,
+        354.0,
+        336.04998779296875,
+        338.29998779296875,
+        150397,
+        316.66454289989485,
+        297.98523262734113,
+        306.24174319846486,
+        305.18873365362265,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        339.6499938964844,
+        343.25,
+        324.20001220703125,
+        326.3500061035156,
+        145694,
+        317.707109844997,
+        299.0132631990937,
+        307.0303025280747,
+        305.18873365362265,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        326.0,
+        334.0,
+        326.0,
+        332.04998779296875,
+        171906,
+        318.34604671382067,
+        300.0715666030509,
+        308.01146665610975,
         305.18873365362265,
         "UP"
       ]

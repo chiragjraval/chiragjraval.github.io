@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1319",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "HFCL",
     "companyName": "HFCL",
     "screenerCompanyLink": "https://www.screener.in/company/HFCL/consolidated/",
-    "marketCap": 26916.0,
-    "peRatio": 31.0,
-    "description": "HFCL Ltd (Himachal Futuristic Communications Limited) is a diverse telecom infrastructure enabler with active interest spanning telecom infrastructure development, system integration, and manufacture and supply of high end telecom equipment, Optical Fiber and Optic Fiber Cable (OFC). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1319: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78627,6 +78629,58 @@
         190.90033009657887,
         195.47819712104405,
         198.72649408227062,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        175.0,
+        178.19000244140625,
+        172.41000366210938,
+        174.99000549316406,
+        6533927,
+        198.89722207492355,
+        190.17521925601145,
+        194.67473862583307,
+        198.36084845822324,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        175.0,
+        177.6999969482422,
+        173.5500030517578,
+        175.77000427246094,
+        5689697,
+        198.06595834446546,
+        189.52324999309954,
+        193.9333764943283,
+        197.62475903476422,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        175.39999389648438,
+        175.39999389648438,
+        166.99000549316406,
+        166.99000549316406,
+        10774973,
+        197.17709699356425,
+        188.63959334604326,
+        192.87677370996892,
+        193.62878245990106,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        161.0,
+        165.0,
+        160.0,
+        164.08999633789062,
+        9242931,
+        195.91525005264018,
+        187.5164720383553,
+        191.74788047969133,
+        184.78740613651837,
         "DOWN"
       ]
     ]

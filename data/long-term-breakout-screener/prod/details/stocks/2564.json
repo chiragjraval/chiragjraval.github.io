@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2564",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PFOCUS",
     "companyName": "Prime Focus",
     "screenerCompanyLink": "https://www.screener.in/company/PFOCUS/consolidated/",
-    "marketCap": 19068.0,
-    "peRatio": 84.9,
+    "marketCap": 18468.0,
+    "peRatio": 82.2,
     "description": "PFL was founded by Mr. Namit Naresh Malhotra in 1997. It started from Mumbai to being an integrated media and entertainment services powerhouse. [1] It is present in 18 cities (8 in India and 10 internationally) across 5 continents. [2] Prime Focus is engaged in the business of post-production activities including digital intermediate, visual effects, 2D to 3D conversion, and other technical and creative services to the Media and Entertainment industry. [3]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for PFOCUS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17169,6 +17170,22 @@
         274.3384191584758,
         243.76517372726394,
         334.3040686402952,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        241.22000122070312,
+        254.14999389648438,
+        255.11000061035156,
+        235.14999389648438,
+        241.22000122070312,
+        256.846550192048,
+        14683848,
+        15298646.908759005,
+        48.374536096189225,
+        273.5843635291376,
+        243.42732353782162,
+        333.75025259423,
         "DOWN"
       ]
     ]

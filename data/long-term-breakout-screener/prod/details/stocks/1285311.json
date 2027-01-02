@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285311",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "AGARWALEYE",
     "companyName": "Dr Agarwal's Hea",
     "screenerCompanyLink": "https://www.screener.in/company/AGARWALEYE/consolidated/",
-    "marketCap": 19886.0,
-    "peRatio": 111.0,
-    "description": "Incorporated in 2010, [1] Dr. Agarwal’s Health Care offers a wide array of eye care services, which include cataract and refractive surgeries, consultations, diagnoses, and non-surgical treatments. Additionally, they provide optical products, contact lenses, accessories, and pharmaceutical items related to eye care. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285311: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1618,6 +1619,22 @@
         476.2907600658656,
         463.8068422420371,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        583.1500244140625,
+        582.0,
+        608.5,
+        566.6500244140625,
+        583.1500244140625,
+        499.4204511158805,
+        1180645,
+        2252770.648507318,
+        82.1917808219178,
+        516.8221476257088,
+        479.83426062854,
+        470.8061720559193,
+        "UP"
       ]
     ]
   },
@@ -2027,10 +2044,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 580.0999755859375,
-      "holdWeeks": 3,
-      "returnPct": -0.7018207010308641,
+      "exitDate": "2027-01-01",
+      "exitPrice": 583.1500244140625,
+      "holdWeeks": 4,
+      "returnPct": -0.17973087487657136,
       "momentumScore": 75.0,
       "fundamentalsScore": 88.88888888888889,
       "fundamentalsQuarter": "2026-09-30",
@@ -2066,10 +2083,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 580.0999755859375,
-      "holdWeeks": 19,
-      "returnPct": 6.196791869279172,
+      "exitDate": "2027-01-01",
+      "exitPrice": 583.1500244140625,
+      "holdWeeks": 20,
+      "returnPct": 6.755153210812348,
       "momentumScore": 77.88461538461539,
       "fundamentalsScore": 87.5,
       "fundamentalsQuarter": "2026-06-30",

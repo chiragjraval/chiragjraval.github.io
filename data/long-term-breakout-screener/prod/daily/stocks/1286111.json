@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286111",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HORIZONIND",
     "companyName": "Horizon Industrial",
     "screenerCompanyLink": "https://www.screener.in/company/HORIZONIND/consolidated/",
-    "marketCap": 12541.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2009, Horizon Industrial Parks, backed by Blackstone Group, is India’s largest industrial and logistics infrastructure developer, owner, and operator by total network. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286111: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1122,6 +1123,58 @@
         46.731193229804205,
         47.551338248420215,
         47.75376911733007,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        45.0,
+        45.08000183105469,
+        43.5,
+        44.02000045776367,
+        1777981,
+        48.34603844698413,
+        46.60447976981188,
+        47.412854413492504,
+        47.75376911733007,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        43.810001373291016,
+        44.0,
+        43.400001525878906,
+        43.63999938964844,
+        1333804,
+        48.175605566710246,
+        46.47881395632431,
+        47.264899314518225,
+        47.75376911733007,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        43.63999938964844,
+        43.779998779296875,
+        41.5,
+        41.790000915527344,
+        3904544,
+        48.00322882994894,
+        46.283566350193944,
+        47.05019741651858,
+        47.48830173100023,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        41.790000915527344,
+        44.099998474121094,
+        41.279998779296875,
+        43.11000061035156,
+        2875945,
+        47.85016097285765,
+        46.087348014080334,
+        46.89567989470811,
+        47.48830173100023,
         "DOWN"
       ]
     ]

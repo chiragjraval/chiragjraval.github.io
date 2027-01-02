@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1131309",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "PDSL",
     "companyName": "PDS",
     "screenerCompanyLink": "https://www.screener.in/company/PDSL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6279.0,
+    "peRatio": 48.3,
+    "description": "PDS Ltd is engaged in trading of garments, investment holding, design, development, marketing, sourcing and distribution of readymade garments of all kinds and other consumer products worldwide. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PDSL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1131309: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for PDSL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -39097,6 +39096,58 @@
         431.79349850953133,
         412.33043326856347,
         420.88654499830164,
+        421.8982122366557,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        444.70001220703125,
+        444.70001220703125,
+        430.54998779296875,
+        439.5,
+        140894,
+        432.2996363015901,
+        413.0449256028539,
+        421.61648441013295,
+        421.8982122366557,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        438.04998779296875,
+        447.0,
+        438.0,
+        442.95001220703125,
+        104437,
+        432.8761211525081,
+        414.02355597136943,
+        422.4530933433446,
+        421.8982122366557,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        443.6499938964844,
+        443.70001220703125,
+        428.25,
+        432.8500061035156,
+        150877,
+        433.3005874683718,
+        414.5814557371981,
+        422.860815412371,
+        421.8982122366557,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        429.0,
+        446.0,
+        425.0,
+        443.8500061035156,
+        140626,
+        433.79860364608277,
+        414.9900261004453,
+        423.6839209296708,
         421.8982122366557,
         "UP"
       ]

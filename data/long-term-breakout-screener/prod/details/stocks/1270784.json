@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270784",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "AGIIL",
     "companyName": "AGI Infra",
     "screenerCompanyLink": "https://www.screener.in/company/AGIIL/consolidated/",
-    "marketCap": 2413.0,
-    "peRatio": 21.7,
-    "description": "Incorporated in 2005, AGI Infra Ltd is in the business of Real Estate and Construction Services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for AGIIL.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for AGIIL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1270784: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9857,6 +9859,22 @@
         315.41773561173534,
         278.99363042983947,
         401.4582309924884,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        160.89999389648438,
+        198.0500030517578,
+        198.0500030517578,
+        160.89999389648438,
+        160.89999389648438,
+        288.9425822568165,
+        650706,
+        331190.2919958347,
+        0.08503401360544217,
+        310.8150794329127,
+        274.36250742853144,
+        323.18601593105916,
         "DOWN"
       ]
     ]

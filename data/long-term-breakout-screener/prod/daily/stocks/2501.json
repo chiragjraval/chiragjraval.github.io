@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2501",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "POKARNA",
     "companyName": "Pokarna",
     "screenerCompanyLink": "https://www.screener.in/company/POKARNA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1992.0,
+    "peRatio": 16.2,
+    "description": "Incorporated in 1991, Pokarna Ltd is in the Granite and Quartz business [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for POKARNA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2501: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for POKARNA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -77150,6 +77149,58 @@
         703.5491707335296,
         647.5910587825958,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        666.0,
+        672.0999755859375,
+        653.9000244140625,
+        665.3499755859375,
+        1769,
+        720.0929467179576,
+        691.9776933397433,
+        702.0511630806828,
+        647.5910587825958,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        675.7000122070312,
+        678.6500244140625,
+        651.1500244140625,
+        653.25,
+        2365,
+        718.4677340785892,
+        690.3766082838342,
+        700.1373919794796,
+        647.5910587825958,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        655.7999877929688,
+        659.0,
+        635.0,
+        636.9000244140625,
+        3782,
+        716.1356660755073,
+        688.204976586429,
+        697.6574952122083,
+        726.0214572419336,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        632.0,
+        647.1500244140625,
+        632.0,
+        645.6500244140625,
+        5288,
+        713.4303467946664,
+        686.0008598575494,
+        695.6179865534575,
+        715.2393310489903,
+        "DOWN"
       ]
     ]
   },

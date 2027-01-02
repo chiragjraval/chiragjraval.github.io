@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:661",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "CIPLA",
     "companyName": "Cipla",
     "screenerCompanyLink": "https://www.screener.in/company/CIPLA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 119738.0,
+    "peRatio": 38.6,
+    "description": "Incorporated in 1935, Cipla Ltd is in the business of manufacturing, developing, and marketing a wide range of branded and generic formulations and APIs [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 41 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for CIPLA.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 661: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for CIPLA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100563,6 +100562,58 @@
         1453.0183373292327,
         1451.2279701754762,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1540.0,
+        1547.5,
+        1521.9000244140625,
+        1538.9000244140625,
+        930598,
+        1470.9670727045682,
+        1439.4469833443975,
+        1456.3862466266771,
+        1451.2279701754762,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1545.0,
+        1547.0,
+        1506.5,
+        1513.0,
+        2127813,
+        1473.9487561279186,
+        1442.076513409323,
+        1458.6063938177879,
+        1451.2279701754762,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1515.0,
+        1529.4000244140625,
+        1498.800048828125,
+        1513.5,
+        1832293,
+        1476.1233156685516,
+        1444.300965778688,
+        1460.7590842563059,
+        1451.2279701754762,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1501.0,
+        1508.300048828125,
+        1487.5999755859375,
+        1508.300048828125,
+        1347684,
+        1477.385148341476,
+        1445.998966163286,
+        1462.623435808142,
+        1451.2279701754762,
+        "UP"
       ]
     ]
   },
@@ -100578,7 +100629,7 @@
       "boundaryDate": "2004-05-12",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.8842692157431005,
-      "observedAdjCloseRatio": 4.884268858668384,
+      "observedAdjCloseRatio": 4.884268782345407,
       "symbol": "CIPLA.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2141,

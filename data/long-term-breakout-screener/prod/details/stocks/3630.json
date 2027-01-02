@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3630",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "VENKEYS",
     "companyName": "Venky's (India)",
     "screenerCompanyLink": "https://www.screener.in/company/VENKEYS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1929.0,
+    "peRatio": 8.99,
+    "description": "Venky’s India Ltd, a part of the VH group, is majorly engaged in poultry breeding and chicken meat processing. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VENKEYS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3630: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for VENKEYS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22564,6 +22563,22 @@
         1570.0360038376045,
         1454.3549965732368,
         1630.9119408376546,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1325.0,
+        1306.0,
+        1335.0,
+        1256.8499755859375,
+        1325.0,
+        1490.8327247910188,
+        14720,
+        27773.255580890986,
+        41.416833052824074,
+        1560.8189056478946,
+        1446.6097016325584,
+        1614.2657418710767,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1253",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "GSFC",
     "companyName": "G S F C",
     "screenerCompanyLink": "https://www.screener.in/company/GSFC/consolidated/",
-    "marketCap": 5222.0,
-    "peRatio": 9.18,
-    "description": "Incorporated in 1962, Gujarat State Fertilizers & Chemicals Ltd is a public sector company promoted by the Government of Gujarat. It is engaged in manufacturing of various fertilizers and industrial products like plastics & synthetic rubbers and man-made fibres [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 30 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for GSFC.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GSFC.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1253: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25906,6 +25908,22 @@
         162.33009951159013,
         153.56110599442732,
         154.44754896475854,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        130.52999877929688,
+        131.44000244140625,
+        132.9499969482422,
+        128.00999450683594,
+        130.52999877929688,
+        155.8493860855325,
+        1841508,
+        3987274.269762528,
+        18.142228607344887,
+        161.177938626753,
+        152.55910162236492,
+        152.43478640837057,
         "DOWN"
       ]
     ]

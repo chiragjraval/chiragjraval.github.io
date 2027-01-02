@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3489",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CHOLAHLDNG",
     "companyName": "Chola Financial",
     "screenerCompanyLink": "https://www.screener.in/company/CHOLAHLDNG/consolidated/",
-    "marketCap": 25256.0,
-    "peRatio": 9.15,
-    "description": "Cholamandalam Financial Holdings Ltd, part of the Murugappa Group, is an RBI-registered Core Investment Company with interests in lending, general insurance, and risk-management services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CHOLAHLDNG.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CHOLAHLDNG.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3489: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79072,6 +79073,58 @@
         1405.3862633641693,
         1297.335289288204,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1351.4000244140625,
+        1359.0,
+        1328.0,
+        1350.0,
+        80099,
+        1425.1613572608846,
+        1380.844057484505,
+        1403.2142530361627,
+        1297.335289288204,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1345.0,
+        1358.800048828125,
+        1320.199951171875,
+        1323.4000244140625,
+        112607,
+        1422.5589530086197,
+        1378.465857236951,
+        1400.0842832862766,
+        1297.335289288204,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1322.4000244140625,
+        1332.4000244140625,
+        1263.9000244140625,
+        1279.800048828125,
+        245285,
+        1419.0233087500096,
+        1373.9730794791908,
+        1395.367254483996,
+        1430.3248901835652,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1285.0,
+        1316.9000244140625,
+        1272.300048828125,
+        1313.699951171875,
+        39517,
+        1415.0184740701686,
+        1369.9859018066,
+        1392.1646151384227,
+        1426.9374084894275,
+        "DOWN"
       ]
     ]
   },

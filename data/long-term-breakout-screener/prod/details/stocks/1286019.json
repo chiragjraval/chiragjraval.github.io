@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286019",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TURTLEMINT",
     "companyName": "Turtlemint Fintech",
     "screenerCompanyLink": "https://www.screener.in/company/TURTLEMINT/consolidated/",
-    "marketCap": 1622.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2015, Turtlemint Limited is a technology-enabled insurance distribution platform that connects customers, insurance advisors (Digital Partners), and insurers. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286019: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -449,6 +450,22 @@
         null,
         null,
         88.62044829459188,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        52.61000061035156,
+        53.619998931884766,
+        56.099998474121094,
+        50.0,
+        52.61000061035156,
+        null,
+        3230623,
+        null,
+        null,
+        null,
+        null,
+        84.77840258775232,
         "DOWN"
       ]
     ]

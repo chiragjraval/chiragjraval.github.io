@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3402",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "TEXRAIL",
     "companyName": "Texmaco Rail",
     "screenerCompanyLink": "https://www.screener.in/company/TEXRAIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4672.0,
+    "peRatio": 23.7,
+    "description": "Texmaco Rail & Engineering Ltd is an engineering infrastructure co. & part of the Adventz Group, The co. is involved in the business of manufacturing Rolling stock, hydro-mechanical equipment, steel castings & construction of Rail EPC, bridges, and other steel structures. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 4 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TEXRAIL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3402: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TEXRAIL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -71557,6 +71557,58 @@
         116.91728029527748,
         112.29864549284677,
         114.193551324525,
+        108.48347993344854,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        111.0,
+        111.0,
+        108.25,
+        108.80999755859375,
+        576094,
+        116.68523008761954,
+        112.13987508136259,
+        113.9824315689983,
+        108.48347993344854,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        108.69999694824219,
+        111.30000305175781,
+        108.11000061035156,
+        110.72000122070312,
+        1138504,
+        116.47404471366418,
+        111.98184078838176,
+        113.85449312396712,
+        108.48347993344854,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        110.75,
+        113.4800033569336,
+        110.56999969482422,
+        112.62999725341797,
+        2846437,
+        116.35663132712574,
+        111.92647447098734,
+        113.80647367806324,
+        108.48347993344854,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        112.58000183105469,
+        115.9000015258789,
+        111.0999984741211,
+        115.44999694824219,
+        1244620,
+        116.33872427609646,
+        111.89406364758084,
+        113.87092557101144,
         108.48347993344854,
         "UP"
       ]

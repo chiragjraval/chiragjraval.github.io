@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284943",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PREMIERENE",
     "companyName": "Premier Energies",
     "screenerCompanyLink": "https://www.screener.in/company/PREMIERENE/consolidated/",
-    "marketCap": 31922.0,
-    "peRatio": 18.0,
+    "marketCap": 30959.0,
+    "peRatio": 17.5,
     "description": "Incorporated in April 1995, Premier Energies Limited specializes in manufacturing integrated solar cells and solar panels. Its product portfolio includes solar cells, solar modules, monofacial and bifacial modules, as well as EPC and O&M solutions. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1969,6 +1970,22 @@
         958.7636568550645,
         889.1984600652445,
         909.0081256813775,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        694.0,
+        703.0,
+        715.6500244140625,
+        675.0,
+        694.0,
+        910.9287712704838,
+        5786512,
+        8054908.201803854,
+        3.1578947368421053,
+        949.2297889162016,
+        880.7985204548428,
+        881.4073436308179,
         "DOWN"
       ]
     ]

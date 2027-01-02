@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:702",
     "type": "stock",
@@ -8,20 +8,19 @@
     "companyCode": "CONCOR",
     "companyName": "Container Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/CONCOR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 29475.0,
+    "peRatio": 24.2,
+    "description": "Container Corporation Of India (CONCOR) is engaged in the business of providing inland transportation of containers by rail. It also covers the Management of Ports, Air cargo complexes and establishes cold chains. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.25:1 on 2017-04-05 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.25:1 on 2019-02-04 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.25:1 on 2025-07-04 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for CONCOR.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 702: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for CONCOR.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79036,6 +79035,58 @@
         421.0808093015554,
         424.75553168314957,
         427.49026239614534,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        398.20001220703125,
+        399.6000061035156,
+        394.75,
+        397.8999938964844,
+        958721,
+        429.5354255223522,
+        420.0482285446317,
+        423.70237333857443,
+        422.20590063066203,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        396.20001220703125,
+        396.8999938964844,
+        390.5,
+        394.0,
+        1398042,
+        428.255604674279,
+        418.8894744840579,
+        422.53757438412055,
+        418.4478029382013,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        393.0,
+        401.25,
+        384.8500061035156,
+        385.20001220703125,
+        1127023,
+        427.1965613537191,
+        417.5545933710955,
+        421.0733562595288,
+        418.4478029382013,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        385.20001220703125,
+        395.25,
+        385.0,
+        392.0,
+        1249085,
+        425.9437550261223,
+        416.2779426506604,
+        419.93322464150805,
+        417.67372120391764,
         "DOWN"
       ]
     ]

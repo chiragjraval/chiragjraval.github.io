@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:100066",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "STEL",
     "companyName": "STEL Holdings",
     "screenerCompanyLink": "https://www.screener.in/company/STEL/consolidated/",
-    "marketCap": 1107.0,
-    "peRatio": 33.9,
-    "description": "Incorporated in 1990, STEL Holdings Ltd invests in securities of group companies [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 100066: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -13296,6 +13297,22 @@
         39.40149625935162,
         586.6557333451685,
         521.5857019501993,
+        699.7507181746461,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        573.1500244140625,
+        592.5,
+        592.5,
+        553.0,
+        573.1500244140625,
+        552.4881411636613,
+        4467,
+        37576.187318282304,
+        41.90535491905355,
+        586.884920272809,
+        522.8176352070543,
         699.7507181746461,
         "DOWN"
       ]

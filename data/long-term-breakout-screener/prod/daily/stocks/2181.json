@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2181",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "NACLIND",
     "companyName": "NACL Industries",
     "screenerCompanyLink": "https://www.screener.in/company/NACLIND/consolidated/",
-    "marketCap": 2713.0,
-    "peRatio": 323.0,
-    "description": "NACL is an established player and they deal in both technicals and formulations and they cater to the Indian market and to the international market as well. They have over 50 products covering all major crops. They have a strong logistic presence and the products are sold in more than 55,000 counters. NACL has become one of the reliable contract manufacturers for major MNCs. NACL exports products to over 30 countries and has forayed into International Brand business by registering brands in South-East Asia and Africa and are in the process of expanding reach in these regions.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.21429:1 on 2013-05-30 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for NACLIND.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NACLIND.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2181: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80619,6 +80620,58 @@
         126.70491892064976,
         121.21048486105333,
         123.3677972033249,
+        111.92285212290193,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        115.5999984741211,
+        116.25,
+        113.8499984741211,
+        115.5999984741211,
+        14326,
+        126.29492210023213,
+        120.92183833607561,
+        123.06317764531691,
+        111.92285212290193,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        113.94999694824219,
+        117.69999694824219,
+        113.94999694824219,
+        114.30000305175781,
+        9139,
+        125.9578662119188,
+        120.6484327914547,
+        122.71952373968715,
+        111.92285212290193,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        113.0999984741211,
+        115.75,
+        112.1500015258789,
+        113.0999984741211,
+        17147,
+        125.55755773302002,
+        120.3151609771184,
+        122.342287454763,
+        111.92285212290193,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        114.75,
+        114.75,
+        112.0,
+        113.55000305175781,
+        14080,
+        125.13373193956826,
+        119.98907623291768,
+        121.99749198797849,
         111.92285212290193,
         "UP"
       ]

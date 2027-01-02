@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285764",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "TENNIND",
     "companyName": "Tenneco Clean",
     "screenerCompanyLink": "https://www.screener.in/company/TENNIND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 20840.0,
+    "peRatio": 32.4,
+    "description": "Incorporated in 2018, Tenneco Clean Air India Limited is a subsidiary of Tenneco Inc., a global leader in designing and manufacturing clean air and powertrain products for automotive applications. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285764: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -960,6 +960,22 @@
         20.967741935483872,
         538.923694354128,
         497.48289020700497,
+        545.255582672459,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        522.5999755859375,
+        457.25,
+        547.6500244140625,
+        457.25,
+        522.5999755859375,
+        517.154043559676,
+        47615738,
+        9353008.94509349,
+        34.375,
+        539.2659033760862,
+        495.90512980673026,
         545.255582672459,
         "DOWN"
       ]

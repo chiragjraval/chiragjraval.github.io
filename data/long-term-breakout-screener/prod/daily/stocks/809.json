@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:809",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "DHANUKA",
     "companyName": "Dhanuka Agritech",
     "screenerCompanyLink": "https://www.screener.in/company/DHANUKA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3919.0,
+    "peRatio": 13.8,
+    "description": "Dhanuka Agritech manufactures a wide range of agro-chemicals like herbicides, insecticides, fungicides, plant growth regulators in various forms  liquid, dust, powder and granules.(Source : 202003 Annual Report Page No:93)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for DHANUKA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 809: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for DHANUKA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79007,6 +79006,58 @@
         889.0237276578906,
         899.5685884449352,
         903.6445036559978,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        840.7999877929688,
+        840.7999877929688,
+        828.9000244140625,
+        831.5,
+        600,
+        910.9261557238904,
+        886.665935373819,
+        896.89923203533,
+        898.2070595580378,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        828.0,
+        872.0,
+        828.0,
+        861.8499755859375,
+        1260,
+        909.3996398131496,
+        884.3653104571987,
+        895.5247513902558,
+        898.2070595580378,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        860.0999755859375,
+        879.0,
+        853.2999877929688,
+        860.7000122070312,
+        2610,
+        908.2074970753791,
+        883.1470625095818,
+        894.1590753438549,
+        898.2070595580378,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        861.3499755859375,
+        871.6500244140625,
+        848.25,
+        856.5,
+        948,
+        906.773870696504,
+        881.7785502543042,
+        892.6822488597821,
+        898.2070595580378,
         "DOWN"
       ]
     ]

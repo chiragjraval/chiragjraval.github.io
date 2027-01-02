@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3448",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "TFCILTD",
     "companyName": "Tour. Fin. Corp.",
     "screenerCompanyLink": "https://www.screener.in/company/TFCILTD/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4163.0,
+    "peRatio": 25.4,
+    "description": "Tourism Finance Corporation of India Ltd provides financial assistance to the tourism sector comprising hotels, resorts, restaurants, food courts, amusement parks, ropeways, multiplexes, etc. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TFCILTD.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3448: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TFCILTD.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22564,6 +22563,22 @@
         111.27889700328414,
         144.07717393357615,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        99.5999984741211,
+        162.0,
+        163.9499969482422,
+        99.5999984741211,
+        99.5999984741211,
+        116.75945044342767,
+        11340583,
+        5088572.31869639,
+        68.54351177236987,
+        123.38631987287147,
+        110.82090098253266,
+        186.76055958580616,
+        "DOWN"
       ]
     ]
   },
@@ -26646,10 +26661,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 161.0500030517578,
-      "holdWeeks": 32,
-      "returnPct": 95.99611371614193,
+      "exitDate": "2027-01-01",
+      "exitPrice": 99.5999984741211,
+      "holdWeeks": 33,
+      "returnPct": 21.212122056202176,
       "momentumScore": 68.81567377283969,
       "fundamentalsScore": 63.970588235294116,
       "fundamentalsQuarter": "2022-12-31",
@@ -26685,10 +26700,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 161.0500030517578,
-      "holdWeeks": 21,
-      "returnPct": 81.58755059022214,
+      "exitDate": "2027-01-01",
+      "exitPrice": 99.5999984741211,
+      "holdWeeks": 22,
+      "returnPct": 12.301269288973838,
       "momentumScore": 83.48515344327578,
       "fundamentalsScore": 63.970588235294116,
       "fundamentalsQuarter": "2022-12-31",

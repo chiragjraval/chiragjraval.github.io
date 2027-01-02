@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3421",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "TI",
     "companyName": "Tilaknagar Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/TI/consolidated/",
-    "marketCap": 12879.0,
-    "peRatio": 62.3,
-    "description": "Tilaknagar Industries Ltd. is primarily involved in manufacturing and sale of Indian Made Foreign Liquor (IMFL). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TI.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TI.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3421: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20484,22 @@
         472.24896152715513,
         467.9282433446835,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        516.5,
+        523.5499877929688,
+        527.5,
+        509.3500061035156,
+        516.5,
+        492.16389671836424,
+        61305,
+        354136.1686630434,
+        55.68019261224227,
+        513.5610001647565,
+        473.7039044517183,
+        467.9282433446835,
+        "UP"
       ]
     ]
   },
@@ -24664,10 +24681,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 522.8499755859375,
-      "holdWeeks": 73,
-      "returnPct": 5.626257694128789,
+      "exitDate": "2027-01-01",
+      "exitPrice": 516.5,
+      "holdWeeks": 74,
+      "returnPct": 4.343434343434338,
       "momentumScore": 61.81209932802966,
       "fundamentalsScore": 76.28205128205127,
       "fundamentalsQuarter": "2025-06-30",
@@ -24703,10 +24720,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 522.8499755859375,
-      "holdWeeks": 18,
-      "returnPct": -8.823792055797487,
+      "exitDate": "2027-01-01",
+      "exitPrice": 516.5,
+      "holdWeeks": 19,
+      "returnPct": -9.931120585009378,
       "momentumScore": 62.90191663175534,
       "fundamentalsScore": 75.60975609756098,
       "fundamentalsQuarter": "2026-06-30",

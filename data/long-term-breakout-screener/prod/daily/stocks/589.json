@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:589",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "CASTROLIND",
     "companyName": "Castrol India",
     "screenerCompanyLink": "https://www.screener.in/company/CASTROLIND/",
-    "marketCap": 18761.0,
+    "marketCap": 18814.0,
     "peRatio": 18.3,
     "description": "Castrol India Ltd is principally engaged in the business of manufacturing & marketing of automotive and industrial lubricants and related services. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -117992,6 +117993,58 @@
         191.236354307949,
         195.41561996009125,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        189.39999389648438,
+        190.35000610351562,
+        189.3000030517578,
+        189.64999389648438,
+        18453,
+        192.43668545426104,
+        190.08418971157678,
+        191.17414409573473,
+        195.41561996009125,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        189.3000030517578,
+        190.25,
+        189.10000610351562,
+        189.6999969482422,
+        25473,
+        192.3509330835057,
+        190.04559427596655,
+        191.1163344036762,
+        195.0546579202374,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        189.10000610351562,
+        190.0,
+        188.35000610351562,
+        188.85000610351562,
+        49461,
+        192.25873962925058,
+        189.97910062214495,
+        191.02745878406205,
+        194.51169060233474,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        188.0500030517578,
+        191.85000610351562,
+        188.0500030517578,
+        191.25,
+        103133,
+        192.24271086353548,
+        189.90344973703174,
+        191.0361858905694,
+        194.51169060233474,
+        "DOWN"
       ]
     ]
   },
@@ -118007,7 +118060,7 @@
       "boundaryDate": "1995-05-05",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.7708333333333333,
-      "observedAdjCloseRatio": 1.7708335206471604,
+      "observedAdjCloseRatio": 1.7708328842058156,
       "symbol": "CASTROLIND.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1131,
@@ -118020,7 +118073,7 @@
       "boundaryDate": "2017-12-07",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.994910941475827,
-      "observedAdjCloseRatio": 1.9949107840058657,
+      "observedAdjCloseRatio": 1.9949114893276578,
       "symbol": "CASTROLIND.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 6843,
@@ -118033,7 +118086,7 @@
       "boundaryDate": "2017-12-06",
       "splitRatio": 0.49987580744497984,
       "observedCloseRatio": 0.5028698979591837,
-      "observedAdjCloseRatio": 0.5028698690349854,
+      "observedAdjCloseRatio": 0.5028697504044332,
       "symbol": "CASTROLIND.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 6842,

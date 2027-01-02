@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1660",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "JUBLPHARMA",
     "companyName": "Jubilant Pharmo",
     "screenerCompanyLink": "https://www.screener.in/company/JUBLPHARMA/consolidated/",
-    "marketCap": 18441.0,
-    "peRatio": 62.4,
+    "marketCap": 18500.0,
+    "peRatio": 62.6,
     "description": "Jubilant Pharmova Ltd is an integrated global pharmaceuticals company having three business segments i.e. pharmaceuticals, contract research and development services and proprietary novel drugs. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -18,7 +18,7 @@
       "Yahoo split 1.05:1 on 2010-11-25 matched multiple price boundaries; left unchanged."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20484,22 @@
         948.7237170445321,
         954.384969061243,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1151.699951171875,
+        1173.25,
+        1182.199951171875,
+        1124.199951171875,
+        1151.699951171875,
+        993.2521923347084,
+        495117,
+        1040856.1025574749,
+        65.86611948207891,
+        1026.8142192643802,
+        955.6051379907025,
+        954.384969061243,
+        "UP"
       ]
     ]
   },
@@ -24539,10 +24555,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1173.3499755859375,
-      "holdWeeks": 13,
-      "returnPct": 9.250463276158062,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1151.699951171875,
+      "holdWeeks": 14,
+      "returnPct": 7.234632325128021,
       "momentumScore": 72.21154481313835,
       "fundamentalsScore": 64.02439024390245,
       "fundamentalsQuarter": "2026-06-30",
@@ -24578,10 +24594,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1173.3499755859375,
-      "holdWeeks": 0,
-      "returnPct": -1.070787295589748,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1151.699951171875,
+      "holdWeeks": 1,
+      "returnPct": -2.8961760669534597,
       "momentumScore": 68.67911623439001,
       "fundamentalsScore": 63.85542168674699,
       "fundamentalsQuarter": "2026-09-30",
@@ -24619,7 +24635,7 @@
       "boundaryDate": "2006-03-17",
       "splitRatio": 0.19999825153628786,
       "observedCloseRatio": 0.19240241470856762,
-      "observedAdjCloseRatio": 0.19240240133322276,
+      "observedAdjCloseRatio": 0.19240239357951217,
       "symbol": "JUBLPHARMA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 955,

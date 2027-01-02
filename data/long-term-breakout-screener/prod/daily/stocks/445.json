@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:445",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "BHAGCHEM",
     "companyName": "Bhagiradha Chem.",
     "screenerCompanyLink": "https://www.screener.in/company/BHAGCHEM/consolidated/",
-    "marketCap": 2022.0,
-    "peRatio": 73.7,
-    "description": "Bhagiradha Chemicals & Industries is an Agro Chemical Company in India involved in the manufacturing of insecticides, fungicides, herbicides etc. It was Promoted by late Sri S. Koteswara Rao, a former scientist of Indian Institute of Chemical Technology, Hyderabad in the year 1993. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BHAGCHEM.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BHAGCHEM.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 445: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78916,6 +78917,58 @@
         185.2986173182132,
         188.139902578563,
         181.5968622533469,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        157.0,
+        160.25,
+        154.35000610351562,
+        157.35000610351562,
+        2292,
+        191.46373986401164,
+        184.08494629018583,
+        186.93245565797292,
+        179.0471758754243,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        155.8000030517578,
+        158.1999969482422,
+        150.5,
+        152.25,
+        3030,
+        190.15927935751088,
+        182.76788957292365,
+        185.57235935766028,
+        176.2324530998936,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        151.85000610351562,
+        151.85000610351562,
+        147.60000610351562,
+        150.9499969482422,
+        2813,
+        188.65695491617774,
+        181.38875688784884,
+        184.21461965533015,
+        170.8142134356562,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        149.9499969482422,
+        167.10000610351562,
+        145.0,
+        164.8000030517578,
+        13144,
+        187.81158437450472,
+        179.96174681381555,
+        183.45326214146456,
+        170.8142134356562,
         "DOWN"
       ]
     ]

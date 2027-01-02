@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273603",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "LAURUSLABS",
     "companyName": "Laurus Labs",
     "screenerCompanyLink": "https://www.screener.in/company/LAURUSLABS/consolidated/",
-    "marketCap": 154313.0,
-    "peRatio": 115.0,
+    "marketCap": 145987.0,
+    "peRatio": 109.0,
     "description": "Founded in 2005, Laurus Labs is a research-driven pharmaceutical and biotechnology company having a global leadership position in select Active Pharmaceutical Ingredients (APIs) including anti-retroviral, oncology drugs (including High Potent APIs), Cardiovascular, and Gastro therapeutics. They also offer integrated CMO and CDMO services to Global Innovators from Clinical phase drug development to commercial manufacturing. Laurus employs 6,500+ people, including around 1,050+ scientists, at more than 11 facilities approved by global agencies USFDA, WHO-Geneva, Japan-PDMA, UK-MHRA, EMA, TGA etc. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for LAURUSLABS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8402,6 +8403,22 @@
         1699.9288956353705,
         2256.384786052655,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2687.0,
+        2900.0,
+        2904.89990234375,
+        2596.0,
+        2687.0,
+        1825.2427641663162,
+        13248332,
+        11125070.001354724,
+        88.12877263581488,
+        1873.241243965148,
+        1735.0689389437873,
+        2256.384786052655,
+        "UP"
       ]
     ]
   },
@@ -10226,10 +10243,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2916.0,
-      "holdWeeks": 32,
-      "returnPct": 136.5922920892495,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2687.0,
+      "holdWeeks": 33,
+      "returnPct": 118.01217038539554,
       "momentumScore": 71.38228941684665,
       "fundamentalsScore": 67.10526315789474,
       "fundamentalsQuarter": "2026-03-31",

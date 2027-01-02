@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284773",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TBOTEK",
     "companyName": "TBO Tek",
     "screenerCompanyLink": "https://www.screener.in/company/TBOTEK/consolidated/",
-    "marketCap": 16198.0,
-    "peRatio": 57.0,
-    "description": "Incorporated in 2006, TBO Tek Ltd is in the business of operating multiple online technology platforms and providing access to book global travel inventory aggregated through travel suppliers like airlines, hotels, etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284773: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2226,6 +2227,22 @@
         1453.5645057672928,
         1381.4056067356728,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1660.5999755859375,
+        1469.0999755859375,
+        1689.0,
+        1456.0999755859375,
+        1660.5999755859375,
+        1511.1495089545708,
+        744075,
+        814327.3050903727,
+        65.76576576576576,
+        1568.7653913696067,
+        1453.6639359562591,
+        1381.4056067356728,
+        "UP"
       ]
     ]
   },
@@ -2654,10 +2671,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1476.4000244140625,
-      "holdWeeks": 26,
-      "returnPct": -1.8285789981760447,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1660.5999755859375,
+      "holdWeeks": 27,
+      "returnPct": 10.419572353749196,
       "momentumScore": 48.19277108433735,
       "fundamentalsScore": 88.88888888888889,
       "fundamentalsQuarter": "2026-03-31",

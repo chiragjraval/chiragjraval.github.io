@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1989",
     "type": "stock",
@@ -13,11 +13,12 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for MANAPPURAM.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1989: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         309.2758329624139,
         285.9152183881192,
         327.01252597449627,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        239.5,
+        255.0500030517578,
+        260.3999938964844,
+        233.64999389648438,
+        239.5,
+        295.7067802075256,
+        1362198,
+        1351431.6916161182,
+        9.330574436606128,
+        307.359133391201,
+        283.8656017413884,
+        323.25876178036697,
         "DOWN"
       ]
     ]

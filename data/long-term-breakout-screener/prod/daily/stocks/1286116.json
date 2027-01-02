@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286116",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TEMPSENS",
     "companyName": "Tempsens Instruments",
     "screenerCompanyLink": "https://www.screener.in/company/TEMPSENS/consolidated/",
-    "marketCap": 5094.0,
-    "peRatio": 72.5,
-    "description": "Incorporated in 1990, Tempsens Instruments (India) Limited is a thermal engineering and specialised cable manufacturer, engaged in the design and manufacture of customized temperature sensing solutions, electrical heating solutions, and specialised cables. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286116: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1069,6 +1070,58 @@
         559.9490532771782,
         533.7812838587921,
         545.8230756633684,
+        536.8885335555923,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        607.9000244140625,
+        618.0,
+        592.2000122070312,
+        607.0999755859375,
+        577444,
+        562.2255609917987,
+        536.0722143822525,
+        548.2260913466064,
+        536.8885335555923,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        608.0,
+        618.0,
+        595.2000122070312,
+        597.25,
+        570190,
+        564.4127938940811,
+        538.3909515518517,
+        550.1485975683081,
+        536.8885335555923,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        598.5499877929688,
+        610.4500122070312,
+        575.5999755859375,
+        579.9500122070312,
+        697826,
+        566.218175004393,
+        539.8501289649531,
+        551.3172804953168,
+        536.8885335555923,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        580.0,
+        588.25,
+        571.0,
+        578.5999755859375,
+        295705,
+        567.0821681414757,
+        541.071692534955,
+        552.3871901067138,
         536.8885335555923,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270733",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "VINCOFE",
     "companyName": "Vintage Coffee",
     "screenerCompanyLink": "https://www.screener.in/company/VINCOFE/consolidated/",
-    "marketCap": 2154.0,
-    "peRatio": 27.4,
-    "description": "Incorporated in 1980, Vintage Coffee and Beverages Ltd manufactures and exports instant coffee and chicory [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1270733: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -6225,6 +6227,22 @@
         146.60694954405457,
         131.7170277757375,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        142.60000610351562,
+        149.14999389648438,
+        149.14999389648438,
+        133.0,
+        142.60000610351562,
+        152.2276603567001,
+        180311,
+        535542.6035438405,
+        22.1606648199446,
+        160.5610154402064,
+        146.07334367958185,
+        131.7170277757375,
+        "UP"
       ]
     ]
   },
@@ -7837,10 +7855,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 149.10000610351562,
-      "holdWeeks": 12,
-      "returnPct": -18.076919723343067,
+      "exitDate": "2027-01-01",
+      "exitPrice": 142.60000610351562,
+      "holdWeeks": 13,
+      "returnPct": -21.648348294771637,
       "momentumScore": 63.25648414985591,
       "fundamentalsScore": 74.375,
       "fundamentalsQuarter": "2026-06-30",
@@ -7876,10 +7894,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 149.10000610351562,
-      "holdWeeks": 16,
-      "returnPct": -17.074525265388786,
+      "exitDate": "2027-01-01",
+      "exitPrice": 142.60000610351562,
+      "holdWeeks": 17,
+      "returnPct": -20.689653123939976,
       "momentumScore": 54.373177842565596,
       "fundamentalsScore": 74.375,
       "fundamentalsQuarter": "2026-06-30",

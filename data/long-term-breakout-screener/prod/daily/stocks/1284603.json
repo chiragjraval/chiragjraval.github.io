@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284603",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HAPPYFORGE",
     "companyName": "Happy Forgings",
     "screenerCompanyLink": "https://www.screener.in/company/HAPPYFORGE/consolidated/",
-    "marketCap": 16735.0,
-    "peRatio": 47.6,
-    "description": "Incorporated in July 1979, Happy Forgings Limited is an Indian manufacturer specializing in designing and manufacturing heavy forgings and high-precision machined components. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284603: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9651,6 +9652,58 @@
         1858.957806647078,
         1731.3243997409254,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1775.0,
+        1786.5999755859375,
+        1747.0,
+        1754.0999755859375,
+        87340,
+        1895.7494897433962,
+        1824.371517190654,
+        1854.845734840759,
+        1731.3243997409254,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1764.0,
+        1788.0,
+        1742.300048828125,
+        1780.9000244140625,
+        80519,
+        1891.5240195573806,
+        1821.1530282352608,
+        1851.94590305932,
+        1731.3243997409254,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1800.0,
+        1801.699951171875,
+        1721.0,
+        1729.300048828125,
+        141081,
+        1888.0015070716745,
+        1817.2254585005446,
+        1847.1362617169202,
+        1953.7500093915583,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1743.9000244140625,
+        1759.9000244140625,
+        1720.9000244140625,
+        1734.300048828125,
+        448041,
+        1882.977919516474,
+        1813.4479904971531,
+        1842.7113121918696,
+        1926.6549990622402,
+        "DOWN"
       ]
     ]
   },

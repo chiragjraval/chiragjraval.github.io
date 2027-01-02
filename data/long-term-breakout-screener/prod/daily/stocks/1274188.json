@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274188",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "NAM-INDIA",
     "companyName": "Nippon Life Ind.",
     "screenerCompanyLink": "https://www.screener.in/company/NAM-INDIA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 62986.0,
+    "peRatio": 37.4,
+    "description": "Nippon Life India Asset Mgt. is engaged in managing mutual funds including exchange traded funds (ETFs); managed accounts, including portfolio management services, alternative investment funds and pension funds; and offshore funds and advisory mandates.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274188: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -29372,6 +29371,58 @@
         1011.853815201934,
         1026.5531255472158,
         1071.8765933839093,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        976.0,
+        978.0,
+        960.0999755859375,
+        975.0,
+        441527,
+        1042.9883291339154,
+        1009.8242528640519,
+        1024.5314343492857,
+        1058.8348933049267,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        973.0,
+        974.7999877929688,
+        963.0,
+        968.0,
+        573796,
+        1040.3142765323096,
+        1007.988007653697,
+        1022.3145153551961,
+        1053.3064088572467,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        968.0999755859375,
+        998.0,
+        955.0,
+        970.1500244140625,
+        2540258,
+        1038.6548931388857,
+        1005.9100465692384,
+        1020.2688490437791,
+        1053.3064088572467,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        971.0,
+        982.8499755859375,
+        958.9500122070312,
+        981.2000122070312,
+        898865,
+        1036.4664649995543,
+        1004.0684765942499,
+        1018.7367377952793,
+        1053.3064088572467,
         "DOWN"
       ]
     ]

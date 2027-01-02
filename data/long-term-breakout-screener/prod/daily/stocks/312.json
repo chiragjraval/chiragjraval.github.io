@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:312",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "511144",
     "companyName": "Axis Solution",
     "screenerCompanyLink": "https://www.screener.in/company/511144/",
-    "marketCap": 2240.0,
-    "peRatio": 73.5,
+    "marketCap": 2343.0,
+    "peRatio": 76.9,
     "description": "Incorporated in 1985, Axis Solutions Ltd manufactures various engineering products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for AXISOL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -68815,6 +68815,58 @@
         505.9968037479549,
         494.26200723088897,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        465.45001220703125,
+        475.0,
+        457.04998779296875,
+        474.0,
+        382,
+        511.39291978523664,
+        497.6928339469274,
+        504.74202713038807,
+        494.26200723088897,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        470.0,
+        483.0,
+        465.0,
+        470.95001220703125,
+        530,
+        510.2794719505215,
+        496.4107620274401,
+        503.41685007457016,
+        494.26200723088897,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        480.29998779296875,
+        480.3500061035156,
+        461.54998779296875,
+        480.25,
+        1591,
+        509.1057674075017,
+        495.0436728417746,
+        502.5083461500772,
+        494.26200723088897,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        477.8500061035156,
+        489.75,
+        470.6499938964844,
+        486.1000061035156,
+        674,
+        508.3467177052467,
+        494.087057981175,
+        501.86488183452576,
+        494.26200723088897,
+        "DOWN"
       ]
     ]
   },
@@ -68830,7 +68882,7 @@
       "boundaryDate": "2024-09-04",
       "splitRatio": 0.05,
       "observedCloseRatio": 0.0500000006604393,
-      "observedAdjCloseRatio": 0.049999999326969295,
+      "observedAdjCloseRatio": 0.05000000471121542,
       "symbol": "AXISOL.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 4720,

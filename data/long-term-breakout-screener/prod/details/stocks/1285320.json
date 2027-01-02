@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285320",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "AJAXENGG",
     "companyName": "Ajax Engineering",
     "screenerCompanyLink": "https://www.screener.in/company/AJAXENGG/",
-    "marketCap": 8320.0,
-    "peRatio": 34.4,
+    "marketCap": 8830.0,
+    "peRatio": 36.5,
     "description": "Incorporated in July 1992, Ajax Engineering Limited manufactures a wide range of concrete equipment and services across the value chain. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1586,6 +1586,22 @@
         558.5057902896585,
         535.0672273172611,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        756.2000122070312,
+        760.0,
+        763.7999877929688,
+        713.5,
+        756.2000122070312,
+        589.703552656274,
+        711122,
+        639927.4713789356,
+        97.88732394366197,
+        613.9294198523469,
+        564.5839945920249,
+        573.0955021441288,
+        "UP"
       ]
     ]
   },
@@ -1917,16 +1933,16 @@
       "peakDate": "2025-08-14",
       "peakPrice": 730.0999755859375,
       "breakoutDate": "2026-12-24",
-      "entryDate": null,
-      "entryPrice": null,
+      "entryDate": "2027-01-01",
+      "entryPrice": 760.0,
       "weeksToBreak": 71,
       "isLongTerm": true,
       "isAth": false,
-      "status": "PENDING_ENTRY",
-      "exitDate": null,
-      "exitPrice": null,
-      "holdWeeks": null,
-      "returnPct": null,
+      "status": "OPEN",
+      "exitDate": "2027-01-01",
+      "exitPrice": 756.2000122070312,
+      "holdWeeks": 0,
+      "returnPct": -0.49999839381167366,
       "momentumScore": 99.28571428571428,
       "fundamentalsScore": 66.66666666666667,
       "fundamentalsQuarter": "2026-09-30",
@@ -1962,10 +1978,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 753.2000122070312,
-      "holdWeeks": 0,
-      "returnPct": 15.876924954927896,
+      "exitDate": "2027-01-01",
+      "exitPrice": 756.2000122070312,
+      "holdWeeks": 1,
+      "returnPct": 16.338463416466343,
       "momentumScore": 86.23188405797102,
       "fundamentalsScore": 66.66666666666667,
       "fundamentalsQuarter": "2026-09-30",

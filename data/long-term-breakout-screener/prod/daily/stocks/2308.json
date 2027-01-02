@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2308",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "NUCLEUS",
     "companyName": "Nucleus Soft.",
     "screenerCompanyLink": "https://www.screener.in/company/NUCLEUS/consolidated/",
-    "marketCap": 1636.0,
-    "peRatio": 15.0,
-    "description": "Nucleus Software provides lending and transaction banking products to the global financial services industry. As a pioneer in retail and corporate banking software since 1986. Their software powers the operations of more than 200 Financial Institutions in over 50 countries, supporting retail lending, corporate banking, cash management, mobile and internet banking, automotive finance and other business areas. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 2:1 on 2007-08-03 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for NUCLEUS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NUCLEUS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2308: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86663,6 +86664,58 @@
         641.4761468559533,
         625.0924229733955,
         632.2856907450158,
+        591.3640715072054,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        616.9500122070312,
+        632.9000244140625,
+        615.9500122070312,
+        621.5999755859375,
+        207,
+        641.1398283288203,
+        624.7338970609892,
+        631.8666430917187,
+        591.3640715072054,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        621.75,
+        624.0999755859375,
+        616.0,
+        616.0,
+        35,
+        640.4715988094915,
+        624.3913912938916,
+        631.2444217940043,
+        591.3640715072054,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        616.0,
+        621.5499877929688,
+        608.0,
+        609.5,
+        435,
+        639.7295748480593,
+        623.7485916353077,
+        630.3916993707101,
+        591.3640715072054,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        620.25,
+        630.0,
+        617.2999877929688,
+        623.2000122070312,
+        1990,
+        639.3480228932335,
+        623.4957052101179,
+        630.1096724231148,
         591.3640715072054,
         "UP"
       ]

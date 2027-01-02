@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:214589",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "516038",
     "companyName": "KS Smart Technlogies",
     "screenerCompanyLink": "https://www.screener.in/company/516038/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1327.0,
+    "peRatio": 16.7,
+    "description": "Incorporated in 1991, Soma Paper and Industries Ltd is in the business of Coated Papers [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for KSSMART.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 214589: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 2 date(s) (2003-05-30, 2004-11-26): calculated value must be positive (received -2.4874660106907953); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 2 date(s) (2003-05-30, 2004-11-26): calculated value must be positive (received -2.4874660106907953); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -23412,6 +23411,22 @@
         130.18443582695832,
         112.37844066889805,
         128.1013979819184,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        78.1500015258789,
+        84.26000213623047,
+        86.9000015258789,
+        72.9000015258789,
+        78.1500015258789,
+        119.39839352195672,
+        24726,
+        49301.80302210181,
+        10.524986553796506,
+        128.48700703083756,
+        110.83026658485808,
+        123.2017608082383,
         "DOWN"
       ]
     ]

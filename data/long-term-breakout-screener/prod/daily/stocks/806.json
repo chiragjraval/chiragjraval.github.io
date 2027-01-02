@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:806",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "DHANBANK",
     "companyName": "Dhanlaxmi Bank",
     "screenerCompanyLink": "https://www.screener.in/company/DHANBANK/",
-    "marketCap": 1520.0,
-    "peRatio": 10.8,
-    "description": "Incorporated in 1927, Dhanlaxmi Bank Ltd is in the business of providing banking services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 806: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -73088,6 +73090,58 @@
         39.36604097829164,
         37.11298719903843,
         38.19552390633718,
+        35.52365870283461,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        40.0099983215332,
+        40.099998474121094,
+        38.0,
+        38.5099983215332,
+        1796760,
+        39.394823625186916,
+        37.14777201476242,
+        38.20785623634487,
+        35.52365870283461,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        38.20000076293945,
+        39.75,
+        37.2599983215332,
+        38.599998474121094,
+        4978198,
+        39.408752110473706,
+        37.152173046400485,
+        38.223234363316486,
+        35.52365870283461,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        38.0,
+        38.84000015258789,
+        36.599998474121094,
+        36.7400016784668,
+        2054170,
+        39.386448112125244,
+        37.13051914160521,
+        38.16506837567532,
+        35.52365870283461,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        36.209999084472656,
+        37.9900016784668,
+        36.209999084472656,
+        37.189998626708984,
+        2639286,
+        39.33168550688374,
+        37.09442031583531,
+        38.1268303463041,
         35.52365870283461,
         "UP"
       ]

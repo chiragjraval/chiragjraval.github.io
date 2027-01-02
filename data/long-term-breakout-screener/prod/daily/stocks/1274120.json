@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274120",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for COCHINSHIP.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1274120: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -30114,6 +30115,58 @@
         1152.924028527505,
         1166.2117339417077,
         1158.755644346923,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1065.0,
+        1068.0,
+        1054.300048828125,
+        1066.199951171875,
+        475462,
+        1179.7046895055219,
+        1149.0564214804706,
+        1162.2897032448516,
+        1139.7850786915276,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1061.0,
+        1064.699951171875,
+        1044.4000244140625,
+        1051.5,
+        760508,
+        1175.1946997669475,
+        1144.9522490464938,
+        1157.9450089999555,
+        1131.861514670031,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1050.5999755859375,
+        1065.0,
+        1023.4000244140625,
+        1060.300048828125,
+        836847,
+        1170.8733389917732,
+        1140.1854951393398,
+        1154.11579487557,
+        1126.2603790721687,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1040.0,
+        1046.9000244140625,
+        1031.4000244140625,
+        1046.699951171875,
+        497981,
+        1166.0116403808825,
+        1135.9193982481524,
+        1149.903408847974,
+        1121.674361916905,
         "DOWN"
       ]
     ]

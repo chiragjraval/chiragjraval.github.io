@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284687",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JUNIPER",
     "companyName": "Juniper Hotels",
     "screenerCompanyLink": "https://www.screener.in/company/JUNIPER/consolidated/",
-    "marketCap": 4917.0,
-    "peRatio": 24.2,
-    "description": "Incorporated in September 1985, Juniper Hotels Limited is a luxury hotel development and ownership company. [1] The company’s portfolio comprises seven hotels with 1836 keys (including 245 serviced apartments) across strategic locations in India.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284687: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9091,6 +9092,58 @@
         210.0442548272285,
         202.39671332269302,
         205.71569824564318,
+        197.1017860640371,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        213.33999633789062,
+        215.5800018310547,
+        211.58999633789062,
+        213.57000732421875,
+        48820,
+        210.26134294502563,
+        202.7572342252498,
+        206.02371036637163,
+        197.1017860640371,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        212.8000030517578,
+        221.4499969482422,
+        212.1999969482422,
+        218.97999572753906,
+        212862,
+        210.70011369024982,
+        203.1275386457593,
+        206.53179998837822,
+        197.1017860640371,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        220.00999450683594,
+        221.02000427246094,
+        207.2100067138672,
+        208.64999389648438,
+        113310,
+        211.10481528170908,
+        203.28763543274394,
+        206.6148664161471,
+        197.1017860640371,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        207.1999969482422,
+        211.74000549316406,
+        205.36000061035156,
+        208.6999969482422,
+        130685,
+        211.12972470176615,
+        203.36890465539523,
+        206.69663624093516,
         197.1017860640371,
         "UP"
       ]

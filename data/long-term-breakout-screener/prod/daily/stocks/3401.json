@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3401",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "TEXINFRA",
     "companyName": "Texmaco Infrast.",
     "screenerCompanyLink": "https://www.screener.in/company/TEXINFRA/consolidated/",
-    "marketCap": 1599.0,
-    "peRatio": 180.0,
-    "description": "Incorporated in 1939, Texmaco Infrastructure & Holdings Ltd is in the businesses of Real Estate, Mini Hydro Power, Trading of goods and Job work services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TEXINFRA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TEXINFRA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3401: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80709,6 +80710,58 @@
         124.0662472494761,
         119.91575917842636,
         122.1547627431763,
+        118.77438437712162,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        129.64999389648438,
+        129.64999389648438,
+        123.30000305175781,
+        124.0999984741211,
+        11234,
+        124.28521770622153,
+        120.04847462443936,
+        122.23104649733101,
+        118.77438437712162,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        125.44999694824219,
+        125.75,
+        122.0999984741211,
+        123.0,
+        2904,
+        124.3426601491148,
+        120.12892654011316,
+        122.26120153665137,
+        118.77438437712162,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        123.25,
+        125.0999984741211,
+        122.0,
+        123.80000305175781,
+        3781,
+        124.37235969127192,
+        120.20230196991264,
+        122.32154669410653,
+        118.77438437712162,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        122.9000015258789,
+        124.5999984741211,
+        121.8499984741211,
+        123.3499984741211,
+        5709,
+        124.38128670236405,
+        120.26691751909729,
+        122.36187813646004,
         118.77438437712162,
         "UP"
       ]

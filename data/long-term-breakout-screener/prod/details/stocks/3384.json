@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3384",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TCPLPACK",
     "companyName": "TCPL Packaging",
     "screenerCompanyLink": "https://www.screener.in/company/TCPLPACK/",
-    "marketCap": 4454.0,
-    "peRatio": 32.4,
-    "description": "Incorporated in 1987, TCPL Packaging Ltd manufactures paperboard-based packaging materials and flexible packaging products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3384: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21202,6 +21203,22 @@
         3478.1613897258794,
         3334.214024526448,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        4771.9501953125,
+        4824.2998046875,
+        4949.0,
+        4638.7001953125,
+        4771.9501953125,
+        3715.479814852655,
+        5211,
+        6566.237664043504,
+        90.6511892995932,
+        3899.146424495139,
+        3523.672715435159,
+        3453.559671867196,
+        "UP"
       ]
     ]
   },
@@ -25011,10 +25028,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 4835.89990234375,
-      "holdWeeks": 2,
-      "returnPct": 6.341943976772946,
+      "exitDate": "2027-01-01",
+      "exitPrice": 4771.9501953125,
+      "holdWeeks": 3,
+      "returnPct": 4.935683239417266,
       "momentumScore": 92.88900699479763,
       "fundamentalsScore": 80.12048192771084,
       "fundamentalsQuarter": "2026-09-30",
@@ -25050,10 +25067,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 4835.89990234375,
-      "holdWeeks": 18,
-      "returnPct": 18.657830998497115,
+      "exitDate": "2027-01-01",
+      "exitPrice": 4771.9501953125,
+      "holdWeeks": 19,
+      "returnPct": 17.08870556526807,
       "momentumScore": 83.47467909192719,
       "fundamentalsScore": 79.8780487804878,
       "fundamentalsQuarter": "2026-06-30",
@@ -25089,10 +25106,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 4835.89990234375,
-      "holdWeeks": 22,
-      "returnPct": 51.643145260073695,
+      "exitDate": "2027-01-01",
+      "exitPrice": 4771.9501953125,
+      "holdWeeks": 23,
+      "returnPct": 49.637823622217006,
       "momentumScore": 62.2144686926403,
       "fundamentalsScore": 79.8780487804878,
       "fundamentalsQuarter": "2026-06-30",

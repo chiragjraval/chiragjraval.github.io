@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285855",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "BHARATCOAL",
     "companyName": "Bharat Coking",
     "screenerCompanyLink": "https://www.screener.in/company/BHARATCOAL/",
-    "marketCap": 13198.0,
-    "peRatio": 220.0,
-    "description": "Incorporated in 1972, Bharat Coking Coal Limited (BCCL) is engaged in the production of coking coal, non-coking coal, and washed coal. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285855: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3019,6 +3021,58 @@
         30.24694151334272,
         30.541400987322696,
         30.07463872336034,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        28.5,
+        28.600000381469727,
+        28.010000228881836,
+        28.049999237060547,
+        1723794,
+        30.902190236970895,
+        30.159218325716804,
+        30.44369895790065,
+        30.07463872336034,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        28.010000228881836,
+        28.3799991607666,
+        27.899999618530273,
+        28.079999923706055,
+        2541948,
+        30.8032807830021,
+        30.070621513670275,
+        30.351004878128315,
+        30.07463872336034,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        28.079999923706055,
+        28.299999237060547,
+        26.420000076293945,
+        27.3799991607666,
+        13348617,
+        30.70511287923969,
+        29.927459888675127,
+        30.234494849996484,
+        29.948345335849428,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        27.170000076293945,
+        27.309999465942383,
+        26.760000228881836,
+        27.190000534057617,
+        3158183,
+        30.571971176757444,
+        29.80324578436951,
+        30.115102916038097,
+        29.550510638232502,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1085308",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "CEINSYS",
     "companyName": "Ceinsys Tech",
     "screenerCompanyLink": "https://www.screener.in/company/CEINSYS/consolidated/",
-    "marketCap": 1191.0,
-    "peRatio": 8.47,
-    "description": "Incorporated in 1998, Ceinsys Tech Ltd provides Enterprise Geospatial & Engineering Services and sale of software and electricity [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.1:1 on 2017-08-10 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for CEINSYS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CEINSYS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1085308: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -39019,6 +39020,58 @@
         652.4987782520035,
         625.2844180809589,
         634.1930343841093,
+        614.843209021589,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        573.5499877929688,
+        585.0999755859375,
+        536.0499877929688,
+        561.6500244140625,
+        13489,
+        649.8556879513735,
+        621.7850286579004,
+        631.3482104637153,
+        614.843209021589,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        562.3499755859375,
+        575.4000244140625,
+        557.0499877929688,
+        573.2000122070312,
+        2821,
+        646.9358580087339,
+        619.2463996043737,
+        629.0678889634532,
+        614.843209021589,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        570.2999877929688,
+        585.2000122070312,
+        553.0,
+        560.2000122070312,
+        8600,
+        644.5148444478829,
+        616.6485015806727,
+        626.3671879141818,
+        614.843209021589,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        560.5499877929688,
+        579.0499877929688,
+        559.2000122070312,
+        572.75,
+        4428,
+        641.947595167298,
+        614.3956196444515,
+        624.2645530940179,
         614.843209021589,
         "DOWN"
       ]

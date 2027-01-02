@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284340",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "AVALON",
     "companyName": "Avalon Tech",
     "screenerCompanyLink": "https://www.screener.in/company/AVALON/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 13801.0,
+    "peRatio": 93.0,
+    "description": "Incorporated in 1999, Avalon Technologies Limited is a leading fully integrated Electronic Manufacturing Services (\"EMS\") company with end-to-end capabilities in delivering box-build solutions, focusing on high-value precision-engineered products. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284340: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3123,6 +3123,22 @@
         1611.0505439534459,
         1704.493233416631,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2098.0,
+        2370.0,
+        2384.0,
+        2083.60009765625,
+        2098.0,
+        1739.7978599909109,
+        931898,
+        1964932.1443376387,
+        51.796407185628745,
+        1852.2420489095584,
+        1629.5818990006148,
+        1704.493233416631,
+        "UP"
       ]
     ]
   },
@@ -3805,10 +3821,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2375.5,
-      "holdWeeks": 32,
-      "returnPct": 70.89928057553956,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2098.0,
+      "holdWeeks": 33,
+      "returnPct": 50.935251798561154,
       "momentumScore": 80.45112781954887,
       "fundamentalsScore": 69.23076923076923,
       "fundamentalsQuarter": "2026-03-31",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:300",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "526433",
     "companyName": "ASM Technologies",
     "screenerCompanyLink": "https://www.screener.in/company/526433/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 11200.0,
+    "peRatio": 132.0,
+    "description": "ASM Technologies is engaged in the business of providing consulting and Product development services in the areas of Engineering Services and Product R&D. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 4 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ASMTEC.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 300: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ASMTEC.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21284,6 +21283,22 @@
         4624.579459986698,
         4989.708803579222,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        6852.35009765625,
+        6879.4501953125,
+        6964.75,
+        6359.7998046875,
+        6852.35009765625,
+        5024.790735291754,
+        26809,
+        108856.40797151267,
+        82.36450891246301,
+        5280.695238742624,
+        4692.627316641631,
+        4989.708803579222,
+        "UP"
       ]
     ]
   },
@@ -25423,10 +25438,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 6879.4501953125,
-      "holdWeeks": 20,
-      "returnPct": 39.00827294298723,
+      "exitDate": "2027-01-01",
+      "exitPrice": 6852.35009765625,
+      "holdWeeks": 21,
+      "returnPct": 38.460680088205265,
       "momentumScore": 81.42006152056807,
       "fundamentalsScore": 65.85365853658537,
       "fundamentalsQuarter": "2026-06-30",
@@ -25462,10 +25477,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 6879.4501953125,
-      "holdWeeks": 26,
-      "returnPct": 79.05908889413067,
+      "exitDate": "2027-01-01",
+      "exitPrice": 6852.35009765625,
+      "holdWeeks": 27,
+      "returnPct": 78.35372456158902,
       "momentumScore": 67.59162020245765,
       "fundamentalsScore": 65.4320987654321,
       "fundamentalsQuarter": "2026-03-31",

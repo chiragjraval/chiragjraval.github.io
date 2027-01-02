@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284994",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SANOFICONR",
     "companyName": "Sanofi Consumer",
     "screenerCompanyLink": "https://www.screener.in/company/SANOFICONR/",
-    "marketCap": 8442.0,
-    "peRatio": 30.2,
-    "description": "Incorporated in 2023, Sanofi Consumer Healthcare India Ltd manufactures and trading of drugs & pharmaceutical products. [1] It is a division of Sanofi, a global pharmaceutical company, focusing on over-the-counter (OTC) and consumer healthcare products. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284994: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7363,6 +7364,58 @@
         3580.937139062263,
         3635.247157699288,
         3365.1540194401236,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        3626.0,
+        3711.89990234375,
+        3626.0,
+        3674.800048828125,
+        2199,
+        3692.378942731995,
+        3582.7043100794294,
+        3636.798251469046,
+        3368.176241970937,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3642.699951171875,
+        3754.0,
+        3641.800048828125,
+        3657.60009765625,
+        3083,
+        3694.7954547817203,
+        3585.0217900303587,
+        3637.614010143054,
+        3393.543700781656,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3640.0,
+        3740.5,
+        3580.0,
+        3599.60009765625,
+        3295,
+        3696.5877898883195,
+        3584.824857087992,
+        3636.123268476905,
+        3393.543700781656,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3599.60009765625,
+        3807.699951171875,
+        3568.800048828125,
+        3765.800048828125,
+        7255,
+        3700.9451295464983,
+        3584.196433234664,
+        3641.2086324122474,
+        3393.543700781656,
         "UP"
       ]
     ]

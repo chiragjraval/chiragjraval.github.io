@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273603",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "LAURUSLABS",
     "companyName": "Laurus Labs",
     "screenerCompanyLink": "https://www.screener.in/company/LAURUSLABS/consolidated/",
-    "marketCap": 154313.0,
-    "peRatio": 115.0,
+    "marketCap": 145987.0,
+    "peRatio": 109.0,
     "description": "Founded in 2005, Laurus Labs is a research-driven pharmaceutical and biotechnology company having a global leadership position in select Active Pharmaceutical Ingredients (APIs) including anti-retroviral, oncology drugs (including High Potent APIs), Cardiovascular, and Gastro therapeutics. They also offer integrated CMO and CDMO services to Global Innovators from Clinical phase drug development to commercial manufacturing. Laurus employs 6,500+ people, including around 1,050+ scientists, at more than 11 facilities approved by global agencies USFDA, WHO-Geneva, Japan-PDMA, UK-MHRA, EMA, TGA etc. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for LAURUSLABS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -32219,6 +32220,58 @@
         2476.7930538963114,
         2639.882005288805,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        2900.0,
+        2904.89990234375,
+        2800.0,
+        2840.0,
+        1975146,
+        2521.036437517726,
+        2440.585061847316,
+        2491.0364635474366,
+        2639.882005288805,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2841.0,
+        2872.800048828125,
+        2831.800048828125,
+        2871.699951171875,
+        1259066,
+        2534.8310889416634,
+        2455.9268260426416,
+        2505.9644434542774,
+        2639.882005288805,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2839.5,
+        2839.5,
+        2596.0,
+        2631.300048828125,
+        8152688,
+        2546.778889375324,
+        2461.419891688028,
+        2510.8795652336444,
+        2957.9201142193174,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2684.0,
+        2692.0,
+        2603.10009765625,
+        2687.0,
+        1861432,
+        2552.4738348900173,
+        2466.9759781965863,
+        2517.786248949972,
+        2955.5403416596046,
+        "DOWN"
       ]
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2916",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "SOTL",
     "companyName": "Savita Oil Tech",
     "screenerCompanyLink": "https://www.screener.in/company/SOTL/",
-    "marketCap": 3796.0,
-    "peRatio": 6.33,
-    "description": "Savita Oil Technologies Limited, established in 1961, is a specialty petroleum products company engaged in manufacturing Transformer Oils, White Oils etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SOTL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SOTL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2916: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -82258,6 +82259,58 @@
         602.3068023858126,
         612.6439122909413,
         606.1665985160114,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        556.9500122070312,
+        561.0,
+        546.2999877929688,
+        550.4000244140625,
+        3278,
+        623.4150823704406,
+        600.110456715505,
+        610.2029755114559,
+        606.1665985160114,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        552.2000122070312,
+        559.0,
+        545.4500122070312,
+        550.75,
+        3685,
+        620.8890007088546,
+        597.9669098720354,
+        607.8714862757125,
+        606.1665985160114,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        550.3499755859375,
+        550.3499755859375,
+        527.2000122070312,
+        530.4500122070312,
+        3417,
+        618.1227644295245,
+        595.1917374145844,
+        604.8353500377251,
+        598.8599440133014,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        530.6500244140625,
+        540.25,
+        527.4000244140625,
+        533.7999877929688,
+        2543,
+        615.0689305303274,
+        592.5332388655444,
+        602.0496495575386,
+        591.7564599879478,
         "DOWN"
       ]
     ]

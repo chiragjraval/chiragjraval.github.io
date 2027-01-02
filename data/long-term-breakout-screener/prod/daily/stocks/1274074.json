@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274074",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "HUDCO",
     "companyName": "H U D C O",
     "screenerCompanyLink": "https://www.screener.in/company/HUDCO/consolidated/",
-    "marketCap": 30679.0,
-    "peRatio": 6.87,
-    "description": "Housing & Urban Development Corporation Ltd is primarily engaged in the business of financing housing and urban development activities in the country. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274074: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -30878,6 +30880,58 @@
         154.81404842917868,
         156.6503319650064,
         158.4005948633927,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        146.52000427246094,
+        146.5399932861328,
+        144.85000610351562,
+        145.75,
+        834562,
+        158.65249160916179,
+        154.42330167130953,
+        156.2228679663787,
+        156.58403314927023,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        145.75,
+        156.0,
+        145.75,
+        153.9600067138672,
+        25439568,
+        158.54847233037114,
+        154.08317219400328,
+        156.13412830941746,
+        156.58403314927023,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        152.75,
+        155.10000610351562,
+        146.3000030517578,
+        147.6199951171875,
+        4916902,
+        158.41323836069054,
+        153.77794987469954,
+        155.8002407332516,
+        156.58403314927023,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        147.99000549316406,
+        149.0,
+        145.75,
+        148.8300018310547,
+        1868915,
+        158.04409175831051,
+        153.46312831098584,
+        155.52689803120467,
+        156.58403314927023,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274565",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SKYGOLD",
     "companyName": "Sky Gold & Diam.",
     "screenerCompanyLink": "https://www.screener.in/company/SKYGOLD/consolidated/",
-    "marketCap": 15854.0,
-    "peRatio": 39.4,
+    "marketCap": 15267.0,
+    "peRatio": 38.0,
     "description": "Sky Gold Limited is engaged in the business of designing, manufacturing, and marketing gold jewellery. The co. follows a B2B model where the products are mainly sold to mid-range jewellers and boutique stores who sell these products through online platforms and retail stores. [1] [2] [3]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SKYGOLD.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -26381,6 +26382,58 @@
         915.1414666404755,
         870.9420812106259,
         892.1780689434141,
+        986.11607891874,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        899.4000244140625,
+        907.25,
+        885.0,
+        901.25,
+        46738,
+        914.831997360457,
+        871.4933721435426,
+        892.5338309456332,
+        986.11607891874,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        899.0499877929688,
+        911.4000244140625,
+        899.0,
+        907.5999755859375,
+        25466,
+        914.6974101860885,
+        872.5720634320312,
+        893.1246601472137,
+        986.11607891874,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        911.9500122070312,
+        918.7999877929688,
+        873.5,
+        909.5499877929688,
+        81579,
+        914.8582955824368,
+        872.6084531013634,
+        893.7687906431257,
+        986.11607891874,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        906.75,
+        906.75,
+        861.6500244140625,
+        892.9500122070312,
+        82535,
+        914.5403232066549,
+        872.1787107999006,
+        893.7366816848474,
         986.11607891874,
         "DOWN"
       ]

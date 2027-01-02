@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:840292",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "WONDERLA",
     "companyName": "Wonderla Holiday",
     "screenerCompanyLink": "https://www.screener.in/company/WONDERLA/",
-    "marketCap": 3058.0,
-    "peRatio": 28.4,
-    "description": "Wonderla Holidays is engaged in the business of Amusement Parks and Resort.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 840292: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -10593,6 +10594,22 @@
         56.556082148499215,
         531.3567984654941,
         498.2760880457667,
+        549.9623875703842,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        483.1499938964844,
+        492.75,
+        492.75,
+        472.75,
+        483.1499938964844,
+        513.490421743186,
+        63463,
+        355960.7396778478,
+        52.05047318611987,
+        529.842806368808,
+        497.27506498514845,
         549.9623875703842,
         "DOWN"
       ]

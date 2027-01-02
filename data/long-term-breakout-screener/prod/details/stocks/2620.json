@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2620",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "RADICO",
     "companyName": "Radico Khaitan",
     "screenerCompanyLink": "https://www.screener.in/company/RADICO/consolidated/",
-    "marketCap": 56506.0,
-    "peRatio": 70.3,
+    "marketCap": 57749.0,
+    "peRatio": 71.9,
     "description": "Incorporated in the year 1943, Radico Khaitan is one of the most recognised IMFL (Indian Made Foreign Liquor) brands in India. [1] The company was initially known as Rampur Distillery Company and was focussed on distillation and bottling for branded players  and canteen stores of armed forces. Later on in  the year 1997, Radico Khaitan  ventured into its own branded IMFL products and launched its first brand  8PM whisky which became its millionarie brand within a year of its launch. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -19681,6 +19682,22 @@
         3814.488155569922,
         4032.7170792597744,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        4350.0,
+        4235.0,
+        4359.0,
+        4185.2001953125,
+        4350.0,
+        3952.6732307752472,
+        2093524,
+        1878503.605223588,
+        55.369765635095234,
+        4067.7331679050053,
+        3829.0258826186505,
+        4032.7170792597744,
+        "UP"
       ]
     ]
   },
@@ -22673,10 +22690,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 4235.0,
-      "holdWeeks": 26,
-      "returnPct": 12.334217506631306,
+      "exitDate": "2027-01-01",
+      "exitPrice": 4350.0,
+      "holdWeeks": 27,
+      "returnPct": 15.384615384615374,
       "momentumScore": 67.91043210446371,
       "fundamentalsScore": 82.43243243243244,
       "fundamentalsQuarter": "2026-03-31",
@@ -22712,10 +22729,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 4235.0,
-      "holdWeeks": 32,
-      "returnPct": 21.695402298850585,
+      "exitDate": "2027-01-01",
+      "exitPrice": 4350.0,
+      "holdWeeks": 33,
+      "returnPct": 25.0,
       "momentumScore": 48.53221689723991,
       "fundamentalsScore": 82.43243243243244,
       "fundamentalsQuarter": "2026-03-31",
@@ -22753,7 +22770,7 @@
       "boundaryDate": "2006-01-06",
       "splitRatio": 4.999999822777758,
       "observedCloseRatio": 4.857740552074459,
-      "observedAdjCloseRatio": 4.857739181409725,
+      "observedAdjCloseRatio": 4.857742583405067,
       "symbol": "RADICO.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 657,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274120",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for COCHINSHIP.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1274120: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7875,6 +7876,22 @@
         1429.8374318040364,
         1327.4372198285846,
         1342.7812638781083,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1046.699951171875,
+        1065.0,
+        1068.0,
+        1023.4000244140625,
+        1046.699951171875,
+        1358.8230736572173,
+        2570798,
+        6196849.361684183,
+        3.5560344827586206,
+        1415.6477285960352,
+        1315.514192557427,
+        1286.8981204004538,
         "DOWN"
       ]
     ]

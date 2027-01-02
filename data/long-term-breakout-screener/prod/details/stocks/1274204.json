@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274204",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SILVERTUC",
     "companyName": "Silver Touch",
     "screenerCompanyLink": "https://www.screener.in/company/SILVERTUC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1500.0,
+    "peRatio": 31.7,
+    "description": "Incorporated in 1995, Silver Touch Technologies Ltd is a provider of IT Solutions, Digital Transformation & Emerging Technologies [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1274204: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7620,6 +7619,22 @@
         131.67906961765274,
         175.3415727805745,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        119.81999969482422,
+        124.18000030517578,
+        127.80000305175781,
+        116.19999694824219,
+        119.81999969482422,
+        138.17032624808422,
+        1088125,
+        2364959.399680391,
+        0.44642857142857145,
+        147.41161544623765,
+        131.0720471600288,
+        169.81991321369867,
+        "DOWN"
       ]
     ]
   },
@@ -9089,7 +9104,7 @@
       "boundaryDate": "2023-01-02",
       "splitRatio": 10.000019236862311,
       "observedCloseRatio": 9.80090339701971,
-      "observedAdjCloseRatio": 9.80090191170759,
+      "observedAdjCloseRatio": 9.800903163358901,
       "symbol": "SILVERTUC.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1255,
@@ -9114,7 +9129,7 @@
       "boundaryDate": "2024-01-01",
       "splitRatio": 0.09999280634857405,
       "observedCloseRatio": 0.09913706985274082,
-      "observedAdjCloseRatio": 0.09913707650663159,
+      "observedAdjCloseRatio": 0.0991370656089589,
       "symbol": "SILVERTUC.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1500,
@@ -9139,7 +9154,7 @@
       "boundaryDate": "2026-01-01",
       "splitRatio": 10.000000030251739,
       "observedCloseRatio": 9.925298806432234,
-      "observedAdjCloseRatio": 9.925299169172238,
+      "observedAdjCloseRatio": 9.925298748975049,
       "symbol": "SILVERTUC.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1995,

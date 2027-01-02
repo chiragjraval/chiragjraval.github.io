@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285812",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SKFINDUS",
     "companyName": "SKF India Indus.",
     "screenerCompanyLink": "https://www.screener.in/company/SKFINDUS/",
-    "marketCap": 13681.0,
-    "peRatio": 34.3,
-    "description": "SKF India Industrial Ltd is in the business of manufacturing and dealing in products, solutions, and services related to rolling bearings, seals, mechatronics, and lubrication systems. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285812: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -914,6 +915,22 @@
         2456.2960249072607,
         2342.240830833394,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2574.300048828125,
+        2709.10009765625,
+        2780.800048828125,
+        2550.0,
+        2574.300048828125,
+        2559.4381962337834,
+        132821,
+        184012.88676377578,
+        0.0,
+        2663.4829239351307,
+        2459.970690597172,
+        2342.240830833394,
+        "UP"
       ]
     ]
   },
@@ -1119,10 +1136,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2732.10009765625,
-      "holdWeeks": 25,
-      "returnPct": -6.944819562116821,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2574.300048828125,
+      "holdWeeks": 26,
+      "returnPct": -12.319480625745062,
       "momentumScore": 100.0,
       "fundamentalsScore": 50.0,
       "fundamentalsQuarter": "2026-03-31",
@@ -1158,10 +1175,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2732.10009765625,
-      "holdWeeks": 26,
-      "returnPct": 3.8821329907319457,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2574.300048828125,
+      "holdWeeks": 27,
+      "returnPct": -2.1178688658507583,
       "momentumScore": 100.0,
       "fundamentalsScore": 50.0,
       "fundamentalsQuarter": "2026-03-31",

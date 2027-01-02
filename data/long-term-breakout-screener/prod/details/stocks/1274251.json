@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274251",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "NEWGEN",
     "companyName": "Newgen Software",
     "screenerCompanyLink": "https://www.screener.in/company/NEWGEN/consolidated/",
-    "marketCap": 5157.0,
-    "peRatio": 14.8,
-    "description": "Newgen Software Technologies is a global software Company and is engaged in the business of software product development including designing and delivering end-to-end software solutions covering the entire spectrum of software services from workflow automation to Document management to imaging.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NEWGEN.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NEWGEN.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274251: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7473,6 +7475,22 @@
         567.0300007725181,
         517.1662721432488,
         491.0348583689809,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        345.70001220703125,
+        365.0,
+        365.54998779296875,
+        336.95001220703125,
+        345.70001220703125,
+        526.7837821619364,
+        1632595,
+        7801415.116327481,
+        15.831435079726653,
+        559.1288237929278,
+        510.0989678320246,
+        459.9188679544461,
         "DOWN"
       ]
     ]

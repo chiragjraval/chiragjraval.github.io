@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274776",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "542543",
     "companyName": "Energy InfrTrust",
     "screenerCompanyLink": "https://www.screener.in/company/542543/consolidated/",
-    "marketCap": 4315.0,
-    "peRatio": 35.5,
-    "description": "Incorporated in 2018, Energy Infrastructure Trust is registered as a contributory irrevocable trust set up under the Indian Trusts Act, and registered as an infrastructure investment trust under SEBI [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274776: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2000,6 +2001,22 @@
         75.71711141970097,
         73.39113119147461,
         71.82684655730961,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        65.98999786376953,
+        65.5,
+        66.25,
+        64.80000305175781,
+        65.98999786376953,
+        74.04614088259024,
+        2000000,
+        4656567.025030237,
+        6.185567010309279,
+        75.34585214834014,
+        73.05422420560336,
+        71.77116347323393,
         "DOWN"
       ]
     ]

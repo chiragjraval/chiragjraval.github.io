@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275098",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "LATENTVIEW",
     "companyName": "Latent View",
     "screenerCompanyLink": "https://www.screener.in/company/LATENTVIEW/consolidated/",
-    "marketCap": 3693.0,
-    "peRatio": 18.5,
-    "description": "Latent View Analytics Ltd provides analytics services such as data and analytics consulting, business analytics & insights, advanced predictive analytics, data engineering, and digital solutions. The company provides services to blue-chip companies in Technology, BFSI, CPG & Retail, Industrials, and other industry domains. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275098: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -16397,6 +16398,58 @@
         203.41552598314786,
         206.26910501431877,
         200.88202832804927,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        179.99000549316406,
+        180.5,
+        176.3000030517578,
+        176.77000427246094,
+        279646,
+        209.95957362675125,
+        202.3521721427012,
+        205.11227753424592,
+        198.23632427454123,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        176.8000030517578,
+        179.5,
+        174.39999389648438,
+        174.83999633789062,
+        230704,
+        208.76508054334923,
+        201.25600828990838,
+        203.92512925203593,
+        196.33268925309295,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        174.83999633789062,
+        176.5500030517578,
+        162.9600067138672,
+        164.00999450683594,
+        1280516,
+        207.50174417112996,
+        199.7542043065342,
+        202.3598298502634,
+        191.2764268585454,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        164.00999450683594,
+        171.88999938964844,
+        164.00999450683594,
+        170.33999633789062,
+        458522,
+        206.10520516009146,
+        198.352470588899,
+        201.10415010468014,
+        189.68327819124553,
         "DOWN"
       ]
     ]

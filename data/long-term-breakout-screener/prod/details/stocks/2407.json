@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2407",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HUHTAMAKI",
     "companyName": "Huhtamaki India",
     "screenerCompanyLink": "https://www.screener.in/company/HUHTAMAKI/",
-    "marketCap": 1601.0,
-    "peRatio": 11.7,
-    "description": "Having started its journey in 1935 , Huhtamaki is India's leading manufacturer and supplier of sustainable, flexible and innovative solutions in packaging and labelling products. It is the largest manufacturer of finished flexible packaging in terms of volume in the continent of Africa, India, Asia Pacific exluding Japan. It became member of Huhtamaki Packaging worldwide in 1999. From Paper Products Limited  to Huhtamaki PPL ltd, company has demonstrated the qualities of integrity, transparency & responsibility. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2407: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20482,22 @@
         234.66954199534118,
         213.13235790834077,
         282.5544388706289,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        213.64999389648438,
+        215.11000061035156,
+        216.74000549316406,
+        203.9499969482422,
+        213.64999389648438,
+        221.76210534229335,
+        114159,
+        2009991.1149493759,
+        45.12752749962476,
+        233.96642291682443,
+        212.77226532167026,
+        272.46100288761875,
         "DOWN"
       ]
     ]

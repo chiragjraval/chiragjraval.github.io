@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1340",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ALGOQUANT",
     "companyName": "Algoquant Fin",
     "screenerCompanyLink": "https://www.screener.in/company/ALGOQUANT/",
-    "marketCap": 1951.0,
-    "peRatio": 44.0,
-    "description": "Incorporated in 1983, Algoquant Fintech Ltd is in the business of trading in financial instruments [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 5 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1340: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20484,22 @@
         64.22948351337067,
         65.84753886716504,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        67.70999908447266,
+        70.19999694824219,
+        72.0199966430664,
+        63.959999084472656,
+        67.70999908447266,
+        67.09689545948564,
+        1756891,
+        1659092.323455903,
+        59.61054833838246,
+        70.18152408302562,
+        64.21891549655113,
+        65.84753886716504,
+        "UP"
       ]
     ]
   },
@@ -24169,10 +24186,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 70.0,
-      "holdWeeks": 8,
-      "returnPct": -7.272483798021656,
+      "exitDate": "2027-01-01",
+      "exitPrice": 67.70999908447266,
+      "holdWeeks": 9,
+      "returnPct": -10.3059994694089,
       "momentumScore": 75.68056081671975,
       "fundamentalsScore": 45.532128514056225,
       "fundamentalsQuarter": "2026-09-30",
@@ -24208,10 +24225,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 70.0,
-      "holdWeeks": 13,
-      "returnPct": -4.07016742636489,
+      "exitDate": "2027-01-01",
+      "exitPrice": 67.70999908447266,
+      "holdWeeks": 14,
+      "returnPct": -7.20844463236503,
       "momentumScore": 68.02312139637444,
       "fundamentalsScore": 46.186440677966104,
       "fundamentalsQuarter": "2026-06-30",

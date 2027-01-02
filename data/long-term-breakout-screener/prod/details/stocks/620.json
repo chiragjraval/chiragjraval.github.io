@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:620",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "CHAMBLFERT",
     "companyName": "Chambal Fert.",
     "screenerCompanyLink": "https://www.screener.in/company/CHAMBLFERT/consolidated/",
-    "marketCap": 13416.0,
-    "peRatio": 7.02,
-    "description": "Chambal Fertilisers & Chemicals Ltd is engaged in production of Urea from its own manufacturing plants. It also markets/ deals in other fertilisers and agri-inputs. It also has a Joint Venture for manufacture of Phospohric Acid in Morocco. The company was also engaged in Software business, However, in FY21, it sold assets and transferred certain liabilities of the business to cease the operations of the software business. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 620: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20480,6 +20482,22 @@
         434.45827732930576,
         410.2102825638514,
         402.0360101598791,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        318.70001220703125,
+        334.0,
+        336.75,
+        314.20001220703125,
+        318.70001220703125,
+        415.52642240192796,
+        1997342,
+        3473702.3481331584,
+        2.5002756854612675,
+        430.6265801791369,
+        406.44517392240755,
+        389.7149088387154,
         "DOWN"
       ]
     ]

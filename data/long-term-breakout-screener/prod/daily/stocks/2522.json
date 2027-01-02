@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2522",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "PFC",
     "companyName": "Power Fin.Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/PFC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 102468.0,
+    "peRatio": 3.89,
+    "description": "Power Finance Corporation Limited is a Systemically Important Non-Deposit taking NBFC registered with the RBI as an Infrastructure Finance Company. It is engaged in extending financial assistance to the Indian power sector. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.25:1 on 2023-09-21 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for PFC.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2522: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for PFC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -63640,6 +63640,58 @@
         329.5681079055604,
         322.2936205501782,
         325.45116803852784,
+        323.8733623187115,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        304.79998779296875,
+        310.29998779296875,
+        302.3999938964844,
+        308.79998779296875,
+        11823420,
+        328.81249535212544,
+        321.51347832846477,
+        324.79818057791766,
+        323.8733623187115,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        307.8500061035156,
+        309.6499938964844,
+        305.3999938964844,
+        307.5,
+        4149281,
+        328.06102470680617,
+        320.881576978191,
+        324.11982055525425,
+        323.8733623187115,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        308.04998779296875,
+        312.3999938964844,
+        300.6499938964844,
+        304.6000061035156,
+        4521100,
+        327.4468666358132,
+        320.08818156322207,
+        323.3543376355782,
+        323.8733623187115,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        303.95001220703125,
+        308.8500061035156,
+        302.29998779296875,
+        308.6000061035156,
+        4405490,
+        326.7175779874878,
+        319.3906053369376,
+        322.77573639902675,
         323.8733623187115,
         "DOWN"
       ]

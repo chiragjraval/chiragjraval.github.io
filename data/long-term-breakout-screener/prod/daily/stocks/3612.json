@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3612",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "VTL",
     "companyName": "Vardhman Textile",
     "screenerCompanyLink": "https://www.screener.in/company/VTL/consolidated/",
-    "marketCap": 14402.0,
-    "peRatio": 14.2,
-    "description": "Vardhman textiles is engaged in the business of manufacturing Yarn, Fabric, Acrylic Fiber and Garments, the Group has over the years developed as a business conglomerate with a presence in India and in 75 countries across the globe. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VTL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VTL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3612: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87483,6 +87484,58 @@
         527.151644108353,
         537.549916432357,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        492.45001220703125,
+        494.29998779296875,
+        490.0,
+        493.0,
+        3599,
+        534.4871192952502,
+        520.2091152795616,
+        525.8123639472411,
+        531.2399076992775,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        492.70001220703125,
+        502.6000061035156,
+        490.1499938964844,
+        496.45001220703125,
+        6331,
+        533.2366442681234,
+        519.0303262057155,
+        524.6608991731152,
+        531.2399076992775,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        494.04998779296875,
+        499.6000061035156,
+        481.75,
+        485.6499938964844,
+        11159,
+        531.917560418531,
+        517.5683526290208,
+        523.1310597505022,
+        531.0543383589734,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        485.6499938964844,
+        498.70001220703125,
+        480.0,
+        495.6000061035156,
+        10906,
+        530.6149114690604,
+        516.095083898471,
+        522.0514105878754,
+        531.0543383589734,
+        "DOWN"
       ]
     ]
   },
@@ -87498,7 +87551,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.412470953566791,
-      "observedAdjCloseRatio": 1.412470959850602,
+      "observedAdjCloseRatio": 1.4124709415615804,
       "symbol": "VTL.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 650,

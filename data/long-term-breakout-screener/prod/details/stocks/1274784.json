@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274784",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ROUTE",
     "companyName": "Route Mobile",
     "screenerCompanyLink": "https://www.screener.in/company/ROUTE/consolidated/",
-    "marketCap": 2589.0,
-    "peRatio": 7.42,
-    "description": "Route Mobile Limited is a cloud communications platform service provider catering to enterprises, OTT players, and mobile network operators (MNOs). RML's portfolio comprises solutions in Business Messaging, Voice, Email, SMS filtering, analytics, and monetization. [1] Route Mobile Became a part of Proximus Group in May'24 [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274784: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5265,6 +5266,22 @@
         561.3939237742568,
         520.8628396764087,
         525.818653269971,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        395.8500061035156,
+        412.54998779296875,
+        422.0,
+        387.0,
+        395.8500061035156,
+        529.1542138959207,
+        383920,
+        1731285.6448050763,
+        14.784053156146179,
+        555.9274953909526,
+        515.6133165518437,
+        508.30177970322785,
         "DOWN"
       ]
     ]

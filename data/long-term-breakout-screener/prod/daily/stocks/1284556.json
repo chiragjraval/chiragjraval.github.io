@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284556",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "ESAFSFB",
     "companyName": "ESAF Small Fin",
     "screenerCompanyLink": "https://www.screener.in/company/ESAFSFB/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2061.0,
+    "peRatio": 7.61,
+    "description": "Incorporated in 1992, ESAF Small Finance Bank provides micro, retail and corporate banking, para banking activities such as debit card, third party financial product distribution, in addition to treasury and permitted foreign exchange business [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284556: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 2 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10027,6 +10027,58 @@
         42.28982952824369,
         40.50468587826482,
         41.37362307174855,
+        43.5158278867642,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        39.689998626708984,
+        41.5,
+        38.400001525878906,
+        40.9900016784668,
+        899536,
+        42.258855821253746,
+        40.422149236994784,
+        41.35857909554142,
+        43.5158278867642,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        40.9900016784668,
+        41.38999938964844,
+        40.0,
+        41.119998931884766,
+        511691,
+        42.22478302001432,
+        40.405594364955775,
+        41.34922301069214,
+        43.5158278867642,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        41.25,
+        41.459999084472656,
+        40.66999816894531,
+        41.16999816894531,
+        546281,
+        42.19479149313033,
+        40.41596314158282,
+        41.3421945855256,
+        43.5158278867642,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        40.900001525878906,
+        42.09000015258789,
+        39.79999923706055,
+        41.79999923706055,
+        862762,
+        42.19068202879534,
+        40.39180769434666,
+        41.36014770911521,
         43.5158278867642,
         "DOWN"
       ]

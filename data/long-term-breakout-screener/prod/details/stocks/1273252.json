@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273252",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "QUICKHEAL",
     "companyName": "Quick Heal Tech",
     "screenerCompanyLink": "https://www.screener.in/company/QUICKHEAL/consolidated/",
-    "marketCap": null,
+    "marketCap": 1202.0,
     "peRatio": null,
-    "description": null,
+    "description": "Quick Heal Technologies is engaged in the business of providing security software products. The Company caters to both domestic and international market.",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1273252: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9106,6 +9106,22 @@
         181.1311462374157,
         186.41064168482242,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        217.4600067138672,
+        239.63999938964844,
+        246.0,
+        217.4600067138672,
+        217.4600067138672,
+        194.53490888331893,
+        9452166,
+        13048264.98317075,
+        81.05360443622921,
+        208.71566171290024,
+        182.55580743257067,
+        186.41064168482242,
+        "UP"
       ]
     ]
   },
@@ -10877,10 +10893,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 245.6699981689453,
-      "holdWeeks": 0,
-      "returnPct": -14.257291781055226,
+      "exitDate": "2027-01-01",
+      "exitPrice": 217.4600067138672,
+      "holdWeeks": 1,
+      "returnPct": -24.103024203490865,
       "momentumScore": 93.22820037105751,
       "fundamentalsScore": 42.42424242424242,
       "fundamentalsQuarter": "2026-09-30",
@@ -10916,10 +10932,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 245.6699981689453,
-      "holdWeeks": 1,
-      "returnPct": 4.084226343898956,
+      "exitDate": "2027-01-01",
+      "exitPrice": 217.4600067138672,
+      "holdWeeks": 2,
+      "returnPct": -7.867640622577731,
       "momentumScore": 82.99256505576209,
       "fundamentalsScore": 42.42424242424242,
       "fundamentalsQuarter": "2026-09-30",

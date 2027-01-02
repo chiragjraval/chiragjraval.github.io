@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274251",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "NEWGEN",
     "companyName": "Newgen Software",
     "screenerCompanyLink": "https://www.screener.in/company/NEWGEN/consolidated/",
-    "marketCap": 5157.0,
-    "peRatio": 14.8,
-    "description": "Newgen Software Technologies is a global software Company and is engaged in the business of software product development including designing and delivering end-to-end software solutions covering the entire spectrum of software services from workflow automation to Document management to imaging.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NEWGEN.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NEWGEN.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274251: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28617,6 +28619,58 @@
         422.4091620967253,
         427.0908651605756,
         405.3385603836582,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        365.0,
+        365.54998779296875,
+        359.1499938964844,
+        361.04998779296875,
+        343098,
+        433.34179521972527,
+        419.9284104025982,
+        424.5010268324342,
+        396.7946961055463,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        360.1499938964844,
+        364.5,
+        353.8500061035156,
+        354.8999938964844,
+        351128,
+        430.64211697581453,
+        417.3371004300852,
+        421.77157456043614,
+        393.3702359554409,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        354.5,
+        362.3999938964844,
+        337.04998779296875,
+        339.20001220703125,
+        630352,
+        427.96595528642905,
+        414.1885862090218,
+        418.53347407598886,
+        388.10570228909603,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        340.70001220703125,
+        348.0,
+        336.95001220703125,
+        345.70001220703125,
+        308017,
+        424.830035471275,
+        411.1596225226693,
+        415.67725988504935,
+        380.33264274133876,
         "DOWN"
       ]
     ]

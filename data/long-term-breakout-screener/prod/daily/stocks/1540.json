@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1540",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "IPCALAB",
     "companyName": "Ipca Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/IPCALAB/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 45723.0,
+    "peRatio": 31.7,
+    "description": "Ipca Laboratories is an integrated pharmaceutical company manufacturing branded and generic formulations, APIs and intermediates. Indian branded formulations are its core profit engine, complemented by formulation exports across Europe, Africa, the Americas, Asia, CIS and Australasia. The consolidated business includes Unichem Laboratories and its US, Brazil, Europe and South Africa operations. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 25 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for IPCALAB.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1540: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for IPCALAB.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -106671,6 +106670,58 @@
         1880.3102630076385,
         1819.904969357908,
         1848.1248695057284,
+        1889.5822817886817,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1790.4000244140625,
+        1825.800048828125,
+        1780.0,
+        1816.5999755859375,
+        9233,
+        1878.1726075496183,
+        1818.3400685987742,
+        1846.8885991559328,
+        1889.5822817886817,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1810.949951171875,
+        1825.0999755859375,
+        1785.199951171875,
+        1797.9000244140625,
+        36321,
+        1876.0913278647681,
+        1817.0404561506607,
+        1844.9674785778202,
+        1889.5822817886817,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1798.0,
+        1876.300048828125,
+        1796.0,
+        1821.6500244140625,
+        68310,
+        1876.099513000586,
+        1816.2153402231838,
+        1844.053068610614,
+        1889.5822817886817,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1815.1500244140625,
+        1819.6500244140625,
+        1790.0,
+        1814.199951171875,
+        64505,
+        1873.8858075658206,
+        1815.187287665412,
+        1842.8823581228203,
         1889.5822817886817,
         "DOWN"
       ]

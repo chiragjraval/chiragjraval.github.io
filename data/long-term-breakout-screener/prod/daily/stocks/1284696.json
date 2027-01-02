@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284696",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "INDUSINVIT",
     "companyName": "Indus Inf. Trust",
     "screenerCompanyLink": "https://www.screener.in/company/INDUSINVIT/consolidated/",
-    "marketCap": 7943.0,
-    "peRatio": 14.7,
-    "description": "Incorporated in 2022, Indus Infra Trust is a SEBI-registered infrastructure investment trust [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Dropped 2 malformed or conflicting daily row(s)."
+      "Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284696: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8921,6 +8922,58 @@
         131.35474914152516,
         129.03934503515788,
         130.05548124923385,
+        124.75522790080583,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        130.60000610351562,
+        131.55999755859375,
+        129.66000366210938,
+        130.0,
+        11471,
+        131.36279809905727,
+        129.06368458915597,
+        130.05330551396978,
+        124.75522790080583,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        128.0,
+        130.0,
+        128.0,
+        129.27999877929688,
+        21432,
+        131.30935503634916,
+        129.0219714680126,
+        130.02297975966889,
+        124.75522790080583,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        129.02000427246094,
+        130.99000549316406,
+        129.02000427246094,
+        130.3800048828125,
+        9281,
+        131.2968315248517,
+        129.02189432308901,
+        130.0369807448902,
+        124.75522790080583,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        128.86000061035156,
+        130.52999877929688,
+        128.86000061035156,
+        129.5500030517578,
+        10798,
+        131.26675965247702,
+        129.01554555004049,
+        130.01788358045363,
         124.75522790080583,
         "UP"
       ]

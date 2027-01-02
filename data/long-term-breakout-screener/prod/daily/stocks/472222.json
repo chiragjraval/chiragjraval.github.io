@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:472222",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "BALUFORGE",
     "companyName": "Balu Forge",
     "screenerCompanyLink": "https://www.screener.in/company/BALUFORGE/consolidated/",
-    "marketCap": 5583.0,
-    "peRatio": 20.0,
-    "description": "Balu Forge Industries Ltd is engaged in the manufacturing of fully finished and semi-finished forged crankshafts and Forged Components. It has the capability to manufacture components conforming to the New Emission Regulations & the New Energy Vehicles [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BALUFORGE.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for BALUFORGE.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 472222: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -48403,6 +48405,58 @@
         498.63134570171735,
         507.459553244827,
         536.6644602893813,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        479.8999938964844,
+        485.25,
+        464.95001220703125,
+        466.3500061035156,
+        31641,
+        516.3490009881206,
+        497.3105090940826,
+        505.8474141412462,
+        530.2305276881775,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        459.75,
+        466.5,
+        454.0,
+        457.1499938964844,
+        72600,
+        514.3941382042727,
+        495.61205775705974,
+        503.93771138654967,
+        513.6174694261956,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        458.29998779296875,
+        466.95001220703125,
+        438.0,
+        441.45001220703125,
+        32910,
+        512.5335842435966,
+        493.35276137443,
+        501.48721337950974,
+        509.1907322492011,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        440.1000061035156,
+        442.6000061035156,
+        429.3500061035156,
+        432.25,
+        33535,
+        509.7910909832013,
+        490.8428494030216,
+        498.7720285410976,
+        490.9941596346325,
         "DOWN"
       ]
     ]

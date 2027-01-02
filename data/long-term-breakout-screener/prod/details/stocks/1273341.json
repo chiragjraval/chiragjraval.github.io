@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273341",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "THYROCARE",
     "companyName": "Thyrocare Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/THYROCARE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7952.0,
+    "peRatio": 45.4,
+    "description": "Thyrocare Technologies is engaged in the business of healthcare industry and is involved in providing quality diagnostic services at affordable costs to patients, laboratories and hospitals in India.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 3:1 on 2025-11-28 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for THYROCARE.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1273341: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for THYROCARE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8917,6 +8916,22 @@
         470.77224415119827,
         606.6014968854108,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        492.0,
+        482.29998779296875,
+        527.7999877929688,
+        474.25,
+        492.0,
+        488.6301444211559,
+        1073452,
+        2923012.9629585077,
+        27.599243856332702,
+        515.6167625809777,
+        470.90862673350426,
+        606.6014968854108,
+        "DOWN"
       ]
     ]
   },
@@ -10054,6 +10069,12 @@
     {
       "peakDate": "2026-08-14",
       "peakPrice": 662.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 558.1500244140625,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

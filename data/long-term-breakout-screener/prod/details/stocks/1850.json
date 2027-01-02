@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1850",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "LTF",
     "companyName": "L&T Finance Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/LTF/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 66376.0,
+    "peRatio": 19.3,
+    "description": "L&T Finance Ltd. is a NBFC, offering a range of financial products and services. [1] Company has filed requisite application for necessary registration as Systemically Important Non- Deposit Accepting Core Investment Company (NBFC-CIC) [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1850: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12883,6 +12882,22 @@
         265.13661186738557,
         303.72952223840775,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        261.75,
+        264.04998779296875,
+        270.8500061035156,
+        253.25,
+        261.75,
+        273.90455663459016,
+        24891075,
+        26587834.428709548,
+        12.226512226512227,
+        284.0501975195144,
+        264.6704702255273,
+        303.72952223840775,
+        "DOWN"
       ]
     ]
   },
@@ -14452,6 +14467,12 @@
     {
       "peakDate": "2026-08-28",
       "peakPrice": 327.29998779296875,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 292.3999938964844,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

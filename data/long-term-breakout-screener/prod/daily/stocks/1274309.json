@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274309",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SANDHAR",
     "companyName": "Sandhar Tech",
     "screenerCompanyLink": "https://www.screener.in/company/SANDHAR/consolidated/",
-    "marketCap": 2800.0,
-    "peRatio": 14.6,
-    "description": "Sandhar Technologies Ltd and its joint ventures are primarily engaged in the manufacturing and assembling of automotive components for the automotive industry in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274309: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28084,6 +28085,58 @@
         499.41634332809554,
         507.0327340162571,
         512.5461620311753,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        465.0,
+        468.04998779296875,
+        458.29998779296875,
+        464.79998779296875,
+        32508,
+        516.0324247488677,
+        497.8039372286788,
+        505.37654788985367,
+        505.88506474890056,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        464.79998779296875,
+        470.79998779296875,
+        462.1000061035156,
+        468.54998779296875,
+        61742,
+        514.2586036917736,
+        496.4037830669077,
+        503.9323690625249,
+        505.88506474890056,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        471.0,
+        472.45001220703125,
+        464.20001220703125,
+        469.1000061035156,
+        119631,
+        512.6190510845288,
+        495.1408900920106,
+        502.5663940445246,
+        505.88506474890056,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        462.95001220703125,
+        468.79998779296875,
+        456.0,
+        464.1499938964844,
+        54524,
+        510.90065644564413,
+        493.60595322565723,
+        501.059868548523,
+        501.8072373789505,
         "DOWN"
       ]
     ]

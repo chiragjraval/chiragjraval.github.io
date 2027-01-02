@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1790",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "KIRLFER",
     "companyName": "Kirl. Ferrous",
     "screenerCompanyLink": "https://www.screener.in/company/KIRLFER/",
-    "marketCap": 5597.0,
-    "peRatio": 14.1,
-    "description": "KFIL, incorporated in 1991, is a part of the Pune-based Kirloskar Group. KFIL manufactures pig  iron and ferrous castings such as cylinder blocks, cylinder heads, and transmission parts and different types of housings required by automobile, tractor and diesel engine industries. It is one of the leading players in foundry-grade pig iron manufacturing and ferrous castings in the domestic market. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 2 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1790: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 2 date(s) (2002-09-06, 2002-09-13): calculated value must be positive (received -0.18900010585784877); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 2 date(s) (2002-09-06, 2002-09-13): calculated value must be positive (received -0.18900010585784877); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79021,6 +79022,58 @@
         391.4831883129941,
         396.68757141305633,
         385.42933938431025,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        350.0,
+        350.0,
+        336.0,
+        337.0,
+        7764,
+        402.60512284855093,
+        389.3073770066022,
+        394.3468823380345,
+        383.13640544587923,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        336.0,
+        375.6499938964844,
+        335.0,
+        342.6499938964844,
+        1041026,
+        401.5480589680777,
+        387.1776759475198,
+        392.31955337954236,
+        383.13640544587923,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        348.95001220703125,
+        348.95001220703125,
+        325.04998779296875,
+        329.0,
+        25304,
+        399.4853904676445,
+        384.74129601989034,
+        389.83643363916815,
+        383.13640544587923,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        331.1499938964844,
+        340.0,
+        327.0,
+        329.8999938964844,
+        15947,
+        397.1526300571486,
+        382.47693147009073,
+        387.485985021808,
+        382.9903946786885,
         "DOWN"
       ]
     ]

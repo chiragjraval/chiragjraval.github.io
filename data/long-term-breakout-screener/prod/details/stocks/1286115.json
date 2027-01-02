@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286115",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "GAJA",
     "companyName": "Gaja Alternative Asset",
     "screenerCompanyLink": "https://www.screener.in/company/GAJA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1647.0,
+    "peRatio": 16.2,
+    "description": "Incorporated in 1999, Gaja Alternative Asset Management Ltd is an alternative asset management company and fund manager. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286115: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -321,6 +321,22 @@
         null,
         null,
         163.9290821141969,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        115.43000030517578,
+        120.0,
+        120.0,
+        112.19999694824219,
+        115.43000030517578,
+        null,
+        356177,
+        null,
+        null,
+        null,
+        null,
+        157.08967274310925,
         "DOWN"
       ]
     ]

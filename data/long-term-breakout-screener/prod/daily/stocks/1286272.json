@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286272",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SFCTECH",
     "companyName": "SFC Enviro.",
     "screenerCompanyLink": "https://www.screener.in/company/SFCTECH/consolidated/",
-    "marketCap": 4354.0,
-    "peRatio": 28.0,
-    "description": "Incorporated in March 2005, SFC Environmental Technologies Limited is an environmental technology company engaged in providing technology, design, engineering, manufacturing, supply, installation, and commissioning solutions for wastewater treatment, wastewater recycling and reuse, and solid waste treatment. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286272: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -498,6 +499,58 @@
         null,
         null,
         505.09000511547276,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        453.20001220703125,
+        454.8999938964844,
+        436.29998779296875,
+        445.45001220703125,
+        318909,
+        null,
+        null,
+        null,
+        505.09000511547276,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        449.0,
+        450.8999938964844,
+        438.0,
+        441.04998779296875,
+        239838,
+        null,
+        null,
+        null,
+        505.09000511547276,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        444.0,
+        445.3500061035156,
+        418.1000061035156,
+        431.3500061035156,
+        447269,
+        null,
+        null,
+        null,
+        505.09000511547276,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        431.3500061035156,
+        437.45001220703125,
+        419.5,
+        434.6499938964844,
+        159089,
+        null,
+        null,
+        null,
+        503.0022264014774,
         "DOWN"
       ]
     ]

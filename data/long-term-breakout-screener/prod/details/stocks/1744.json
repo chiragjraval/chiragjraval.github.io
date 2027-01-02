@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1744",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for KEI.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1744: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17379,6 +17380,22 @@
         4601.669397335142,
         4261.928232995269,
         4604.808844954094,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3718.0,
+        3501.0,
+        3760.199951171875,
+        3391.5,
+        3718.0,
+        4372.515803475916,
+        3827074,
+        2181990.9132062634,
+        11.319001281384402,
+        4568.670595524818,
+        4227.793792485651,
+        4555.417877450872,
         "DOWN"
       ]
     ]

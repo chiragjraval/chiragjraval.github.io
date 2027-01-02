@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274119",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SIS",
     "companyName": "SIS",
     "screenerCompanyLink": "https://www.screener.in/company/SIS/consolidated/",
-    "marketCap": 4882.0,
-    "peRatio": 11.3,
+    "marketCap": 4926.0,
+    "peRatio": 11.4,
     "description": "Security & Intelligence Serv.(India)is directly and indirectly engaged in rendering security and related services consisting of manned guarding, training, and indirectly engaged in paramedic and emergency response services; loss prevention, asset protection and mobile patrols; facility management services consisting of cleaning, housekeeping and pest control management services in the areas of facility management; cash logistics services consisting of cash-in-transit, ATM cash replenishment activities and secure transportation of precious items and bullion; and alarm monitoring and response services consisting of trading and installation of electronic security devices and systems through its subsidiaries, joint ventures and associates.(Source : 202003-01 Annual Report Page No:101)",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SIS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7873,6 +7874,22 @@
         394.934667965285,
         368.4613800309808,
         438.00346667665633,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        341.3500061035156,
+        360.0,
+        362.0,
+        338.0,
+        341.3500061035156,
+        378.59009263694475,
+        293725,
+        786614.4049171258,
+        13.469827586206897,
+        393.6431123588032,
+        367.26681610819725,
+        431.90312000899075,
         "DOWN"
       ]
     ]

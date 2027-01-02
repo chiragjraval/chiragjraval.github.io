@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284460",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "BONDADA",
     "companyName": "Bondada Engineer",
     "screenerCompanyLink": "https://www.screener.in/company/BONDADA/consolidated/",
-    "marketCap": 2747.0,
-    "peRatio": 12.4,
-    "description": "Incorporated in 2012, Bondada Engineering Limited provides engineering, procurement, and construction (EPC) services and operations and maintenance (O&M) services to companies operating in the telecom and solar energy industry. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284460: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2816,6 +2817,22 @@
         19.387755102040813,
         321.263986444177,
         289.6968794346395,
+        237.4881061485468,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        252.60000610351562,
+        260.0,
+        278.8999938964844,
+        244.14999389648438,
+        252.60000610351562,
+        301.63988922964046,
+        519813,
+        713213.2641690512,
+        26.013513513513516,
+        319.60265340309104,
+        287.91072706059424,
         237.4881061485468,
         "UP"
       ]

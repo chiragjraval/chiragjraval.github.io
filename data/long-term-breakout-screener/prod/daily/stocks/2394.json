@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2394",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "PANACEABIO",
     "companyName": "Panacea Biotec",
     "screenerCompanyLink": "https://www.screener.in/company/PANACEABIO/consolidated/",
-    "marketCap": 2235.0,
-    "peRatio": 207.0,
-    "description": "Incorporated in 1984, Panacea Biotec Ltd is a research-based biotechnology company [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PANACEABIO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PANACEABIO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2394: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79070,6 +79071,58 @@
         363.6338975261192,
         346.7044492139126,
         354.32873496488344,
+        322.8852927274314,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        370.0,
+        373.04998779296875,
+        356.3500061035156,
+        366.29998779296875,
+        128325,
+        364.00315596795645,
+        347.0827063468382,
+        354.79819586010245,
+        322.8852927274314,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        366.0,
+        372.5,
+        363.6000061035156,
+        369.04998779296875,
+        63264,
+        364.33636553784055,
+        347.7304435921981,
+        355.35708966139134,
+        322.8852927274314,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        370.04998779296875,
+        373.79998779296875,
+        353.6000061035156,
+        356.20001220703125,
+        88938,
+        364.7074879792181,
+        347.96062251421057,
+        355.3901454474949,
+        322.8852927274314,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        355.70001220703125,
+        364.0,
+        349.0,
+        357.5,
+        59313,
+        364.6797433525821,
+        348.0013824156141,
+        355.47288484171077,
         322.8852927274314,
         "UP"
       ]

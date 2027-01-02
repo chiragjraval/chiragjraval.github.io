@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274366",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "ADANIGREEN",
     "companyName": "Adani Green",
     "screenerCompanyLink": "https://www.screener.in/company/ADANIGREEN/consolidated/",
-    "marketCap": 175325.0,
-    "peRatio": 89.7,
-    "description": "Adani Green Energy Limited, incorporated in 2015, is a holding company of several subsidiaries carrying business of renewable power generation within the group and is primarily involved in renewable power generation and other ancillary activities. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274366: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -27381,6 +27383,58 @@
         1224.3017374344042,
         1239.9824708114807,
         1170.6919101473336,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1074.5999755859375,
+        1074.5999755859375,
+        1036.4000244140625,
+        1065.0,
+        2388445,
+        1257.5806309893828,
+        1216.9330428061555,
+        1233.120413132599,
+        1170.6919101473336,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1060.0,
+        1066.699951171875,
+        1052.0,
+        1066.0,
+        2125520,
+        1250.0951141337944,
+        1210.4650803431691,
+        1226.5666714411245,
+        1170.1623943186953,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1062.0,
+        1081.0,
+        1035.800048828125,
+        1036.0,
+        2177403,
+        1243.4639331873711,
+        1203.6154712641478,
+        1219.0934686395117,
+        1170.1623943186953,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1041.5,
+        1061.5,
+        1041.0,
+        1061.4000244140625,
+        1344650,
+        1236.3280926702196,
+        1197.2383939596714,
+        1212.9094120032196,
+        1160.86204598994,
         "DOWN"
       ]
     ]

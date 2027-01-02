@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1850",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "LTF",
     "companyName": "L&T Finance Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/LTF/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 66376.0,
+    "peRatio": 19.3,
+    "description": "L&T Finance Ltd. is a NBFC, offering a range of financial products and services. [1] Company has filed requisite application for necessary registration as Systemically Important Non- Deposit Accepting Core Investment Company (NBFC-CIC) [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1850: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -49261,6 +49260,58 @@
         273.77171862828266,
         266.0799726625495,
         270.01336421877926,
+        280.88356194675816,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        264.04998779296875,
+        269.95001220703125,
+        263.95001220703125,
+        266.3500061035156,
+        6574092,
+        273.6218477882336,
+        265.9964448015488,
+        269.8697031162199,
+        280.88356194675816,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        266.3500061035156,
+        270.1000061035156,
+        265.0,
+        270.1000061035156,
+        1276909,
+        273.48373634961723,
+        265.9573685348214,
+        269.8787346059178,
+        280.88356194675816,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        270.0,
+        270.8500061035156,
+        253.25,
+        255.1999969482422,
+        14788036,
+        273.3804528105544,
+        265.45904035698527,
+        269.3030978350286,
+        280.88356194675816,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        256.0,
+        261.75,
+        254.35000610351562,
+        261.75,
+        2252038,
+        272.9243566219052,
+        265.02339195488844,
+        269.00689791992943,
         280.88356194675816,
         "DOWN"
       ]

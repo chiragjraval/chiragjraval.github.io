@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1567",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "JAGRAN",
     "companyName": "Jagran Prakashan",
     "screenerCompanyLink": "https://www.screener.in/company/JAGRAN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1381.0,
+    "peRatio": 8.07,
+    "description": "Jagran Prakashan Ltd is a media conglomerate with interests spanning across printing and publication of newspapers & magazines, FM radio, digital, outdoor advertising and promotional marketing, event management and activation business. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JAGRAN.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1567: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for JAGRAN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17445,6 +17444,22 @@
         63.80000188798732,
         58.62780681310485,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        62.630001068115234,
+        63.29999923706055,
+        63.33000183105469,
+        62.04999923706055,
+        62.630001068115234,
+        65.29657326600491,
+        678041,
+        4401184.889917942,
+        47.445665028988884,
+        67.09631693114417,
+        63.73137433304902,
+        58.62780681310485,
+        "UP"
       ]
     ]
   },
@@ -19618,6 +19633,12 @@
       "peakPrice": 64.0,
       "status": "BROKEN",
       "breakoutDate": "2026-11-27"
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 72.30000305175781,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -21036,10 +21057,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 63.349998474121094,
-      "holdWeeks": 3,
-      "returnPct": -8.664939566528073,
+      "exitDate": "2027-01-01",
+      "exitPrice": 62.630001068115234,
+      "holdWeeks": 4,
+      "returnPct": -9.702998101231152,
       "momentumScore": 27.56492636483449,
       "fundamentalsScore": 69.51219512195122,
       "fundamentalsQuarter": "2026-09-30",

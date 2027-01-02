@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3503",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TVSSRICHAK",
     "companyName": "TVS Srichakra",
     "screenerCompanyLink": "https://www.screener.in/company/TVSSRICHAK/consolidated/",
-    "marketCap": 3249.0,
-    "peRatio": 24.1,
-    "description": "TVS Srichakra, part of the TVS Group, is a leading manufacturer of two-wheeler tyres in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3503: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80722,6 +80723,58 @@
         4412.656957231154,
         4115.117268188438,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        4295.7998046875,
+        4298.9501953125,
+        4233.4501953125,
+        4241.64990234375,
+        176,
+        4498.009739549597,
+        4346.631877449453,
+        4405.950798215962,
+        4115.117268188438,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        4255.0,
+        4259.9501953125,
+        4170.60009765625,
+        4177.4501953125,
+        180,
+        4488.6740711481425,
+        4339.728670398739,
+        4396.989990258964,
+        4115.117268188438,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        4180.0,
+        4180.0,
+        4050.0,
+        4050.0,
+        199,
+        4476.569205612921,
+        4328.366761755652,
+        4383.3825396605735,
+        4556.274179837754,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        4029.75,
+        4075.0,
+        4025.0,
+        4061.0,
+        104,
+        4460.821393628101,
+        4316.470026000528,
+        4370.740087124865,
+        4462.146761853979,
+        "DOWN"
       ]
     ]
   },

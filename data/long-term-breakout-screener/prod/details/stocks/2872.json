@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2872",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "SANDUMA",
     "companyName": "Sandur Manganese",
     "screenerCompanyLink": "https://www.screener.in/company/SANDUMA/consolidated/",
-    "marketCap": 7231.0,
-    "peRatio": 8.45,
-    "description": "The Sandur Manganese & Iron Ores Limited (SMIORE), the flagship company of the Karnataka based Sandur Group, incorporated in 1954. Company is involved in mining of low phosphorous manganese and iron ore in the Hosapete Ballari region of Karnataka. In addition, Company manufactures ferro-alloys (silico-Manganese and ferro manganese) and coke at its plant in Vyasankare, near Hospet. [1] It is the 3rd Largest Manganese ore miner in India. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SANDUMA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SANDUMA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2872: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22355,6 +22356,22 @@
         194.39609144601127,
         179.14917556033004,
         188.68657030879893,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        146.9499969482422,
+        153.85000610351562,
+        155.0,
+        144.4499969482422,
+        146.9499969482422,
+        184.14883710726147,
+        138765,
+        462970.052261058,
+        7.455421268227363,
+        192.8511466834226,
+        177.78842345789522,
+        186.94291404085848,
         "DOWN"
       ]
     ]

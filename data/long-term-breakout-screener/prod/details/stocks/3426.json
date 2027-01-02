@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3426",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TIMKEN",
     "companyName": "Timken India",
     "screenerCompanyLink": "https://www.screener.in/company/TIMKEN/",
-    "marketCap": 24459.0,
-    "peRatio": 56.1,
-    "description": "Timken India Ltd is engaged in the manufacturing, distribution and sale of anti-friction bearings, components, accessories and mechanical power transmission products for the customer base across different sectors. It also provided maintenance contracts and refurbishment services and industrial services. It was incorporated in 1987 and is a part of the global Timken Group. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3426: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22560,6 +22561,22 @@
         18.77308023199412,
         3260.2944985874165,
         3063.724593207656,
+        3394.4126617648953,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3192.25,
+        3149.449951171875,
+        3320.0,
+        3142.699951171875,
+        3192.25,
+        3162.5697730939332,
+        13426,
+        69810.57169122105,
+        30.29333451734602,
+        3262.6358907996746,
+        3066.821666068998,
         3394.4126617648953,
         "DOWN"
       ]

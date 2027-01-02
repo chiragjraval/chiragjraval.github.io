@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2320",
     "type": "stock",
@@ -8,19 +8,19 @@
     "companyCode": "ONGC",
     "companyName": "O N G C",
     "screenerCompanyLink": "https://www.screener.in/company/ONGC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 272552.0,
+    "peRatio": 5.48,
+    "description": "ONGC is the largest crude oil and natural gas Company in India, contributing around 71 per cent to Indian domestic production",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 26 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 1.5:1 on 2006-10-27 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.5:1 on 2016-12-15 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for ONGC.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2320: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ONGC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100732,6 +100732,58 @@
         222.04447844394127,
         223.76373010580275,
         224.8476915243504,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        216.42999267578125,
+        217.0,
+        213.0,
+        217.0,
+        6772468,
+        225.02924556014352,
+        221.6897930147671,
+        223.49848578792813,
+        224.36614422557565,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        216.42999267578125,
+        216.4499969482422,
+        214.07000732421875,
+        216.0,
+        6169087,
+        224.69280443810817,
+        221.39097788964756,
+        223.20442752173489,
+        224.36614422557565,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        215.11000061035156,
+        219.5500030517578,
+        212.89999389648438,
+        219.5500030517578,
+        9272268,
+        224.49112595236895,
+        221.0579981252098,
+        223.0611167582064,
+        224.36614422557565,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        215.5,
+        217.3300018310547,
+        214.2899932861328,
+        217.3300018310547,
+        5367072,
+        224.21029755545467,
+        220.7925861707362,
+        222.83636715322007,
+        224.36614422557565,
         "DOWN"
       ]
     ]

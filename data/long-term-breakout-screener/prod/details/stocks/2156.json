@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2156",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for MCX.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 2156: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12404,6 +12405,22 @@
         2899.6360095141713,
         3281.98413525695,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        3908.5,
+        3908.0,
+        3942.199951171875,
+        3780.0,
+        3908.5,
+        3066.739856644711,
+        6977000,
+        12192251.322927333,
+        80.45515394912985,
+        3164.333100986253,
+        2934.160087572439,
+        3281.98413525695,
+        "UP"
       ]
     ]
   },
@@ -14851,10 +14868,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 3940.0,
-      "holdWeeks": 5,
-      "returnPct": 4.437255420942932,
+      "exitDate": "2027-01-01",
+      "exitPrice": 3908.5,
+      "holdWeeks": 6,
+      "returnPct": 3.602287515927771,
       "momentumScore": 47.432432432432435,
       "fundamentalsScore": 70.45454545454545,
       "fundamentalsQuarter": "2026-09-30",

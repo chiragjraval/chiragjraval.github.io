@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1963",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MTNL",
     "companyName": "M T N L",
     "screenerCompanyLink": "https://www.screener.in/company/MTNL/consolidated/",
-    "marketCap": 1458.0,
+    "marketCap": 1438.0,
     "peRatio": null,
     "description": "Mahanagar Telephone Nigam Ltd is a Government of India-controlled telecom and infrastructure-asset company serving Delhi and Mumbai through landline, broadband/FTTH, mobile, leased-line and enterprise services. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 34 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25905,6 +25906,22 @@
         30.353127803553246,
         27.532767416165562,
         30.352174044019662,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        22.3700008392334,
+        23.549999237060547,
+        23.700000762939453,
+        22.0,
+        22.3700008392334,
+        28.32187972140317,
+        2688553,
+        15560322.78604829,
+        18.886317028973497,
+        30.092220860784078,
+        27.315796144943384,
+        30.154673067319884,
         "DOWN"
       ]
     ]

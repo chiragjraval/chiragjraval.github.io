@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1539",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "IONEXCHANG",
     "companyName": "ION Exchange",
     "screenerCompanyLink": "https://www.screener.in/company/IONEXCHANG/consolidated/",
-    "marketCap": 3669.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Ion Exchange (India) is engaged in a wide range of solutions across the water cycle from pre-treatment to process water treatment, waste water treatment, recycle, zero liquid discharge, sewage treatment, packaged drinking water, sea water desalination etc.(Source : 201903 Annual Report Page No: 63)",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for IONEXCHANG.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for IONEXCHANG.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1539: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87481,6 +87482,58 @@
         302.58256557237456,
         291.1979585844431,
         295.6797133978662,
+        274.0755410819802,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        253.0,
+        255.9499969482422,
+        250.0,
+        252.10000610351562,
+        10640,
+        300.75383739103603,
+        289.58235236544533,
+        293.97070526867594,
+        274.0755410819802,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        250.5500030517578,
+        259.0,
+        247.10000610351562,
+        257.6000061035156,
+        15526,
+        299.1164320031522,
+        287.9163780022324,
+        292.5444033406305,
+        274.0755410819802,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        257.6499938964844,
+        259.8999938964844,
+        244.9499969482422,
+        246.9499969482422,
+        15293,
+        297.57853246955744,
+        286.2314218824681,
+        290.75638740367407,
+        274.0755410819802,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        249.9499969482422,
+        249.9499969482422,
+        244.39999389648438,
+        248.25,
+        16943,
+        295.7107467628392,
+        284.590973726155,
+        289.0894702505888,
         274.0755410819802,
         "DOWN"
       ]

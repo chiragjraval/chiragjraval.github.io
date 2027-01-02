@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:982",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "EXIDEIND",
     "companyName": "Exide Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/EXIDEIND/consolidated/",
-    "marketCap": 35220.0,
-    "peRatio": 33.5,
+    "marketCap": 34646.0,
+    "peRatio": 32.9,
     "description": "Exide Industries Ltd is primarily engaged in the manufacturing of storage batteries and allied products in India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for EXIDEIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79070,6 +79071,58 @@
         384.16396096079893,
         390.3670270932784,
         372.80751099030914,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        413.0,
+        415.0,
+        407.1499938964844,
+        414.3500061035156,
+        1747872,
+        396.8481120701858,
+        385.06537401710034,
+        391.307536074072,
+        378.2842550084657,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        413.0,
+        416.20001220703125,
+        402.6000061035156,
+        409.20001220703125,
+        1358632,
+        397.607010114768,
+        385.7530066479402,
+        392.0092018047763,
+        378.2842550084657,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        408.0,
+        410.70001220703125,
+        392.3500061035156,
+        395.8999938964844,
+        1317098,
+        398.1204611772097,
+        386.01171250894316,
+        392.1617818868041,
+        378.2842550084657,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        395.0,
+        413.5,
+        387.04998779296875,
+        408.54998779296875,
+        1869850,
+        398.72358034673084,
+        386.0524291867481,
+        392.80445662822234,
+        378.2842550084657,
         "UP"
       ]
     ]

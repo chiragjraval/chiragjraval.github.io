@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:100068",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "TECHM",
     "companyName": "Tech Mahindra",
     "screenerCompanyLink": "https://www.screener.in/company/TECHM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 179362.0,
+    "peRatio": 31.4,
+    "description": "Tech Mahindra Ltd provides comprehensive range of IT services, including IT enabled service, application development and maintenance, consulting and enterprise business solutions, etc. to a diversified base of corporate customers in a wide range of industries. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for TECHM.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 100068: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TECHM.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -65212,6 +65212,58 @@
         912.3438781693554,
         886.6122774711337,
         899.9626712477302,
+        881.4941112245734,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        894.2999877929688,
+        904.2000122070312,
+        884.2000122070312,
+        904.2000122070312,
+        3933415,
+        912.0245108767153,
+        886.5176788333258,
+        900.1288414814284,
+        881.4941112245734,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        903.1500244140625,
+        905.9500122070312,
+        891.25,
+        905.2999877929688,
+        2074009,
+        911.7862952426101,
+        886.7032600555484,
+        900.3316315328614,
+        881.4941112245734,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        905.9000244140625,
+        918.5,
+        901.4000244140625,
+        906.3499755859375,
+        9210503,
+        912.0495777821155,
+        887.2796037558822,
+        900.5676450251389,
+        881.4941112245734,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        906.3499755859375,
+        920.5999755859375,
+        899.25,
+        918.0,
+        2360755,
+        912.3848874999125,
+        887.7490310595731,
+        901.251266788859,
         881.4941112245734,
         "UP"
       ]

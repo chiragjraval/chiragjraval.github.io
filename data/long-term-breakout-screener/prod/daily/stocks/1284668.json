@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284668",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "JSFB",
     "companyName": "Jana Small Finan",
     "screenerCompanyLink": "https://www.screener.in/company/JSFB/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3811.0,
+    "peRatio": 8.02,
+    "description": "Incorporated in 2006, Jana Small Finance Bank Ltd provides a wide range of banking and financial services [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284668: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9222,6 +9221,58 @@
         406.35428008365494,
         413.20258188480364,
         398.79585376290964,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        375.1000061035156,
+        375.8500061035156,
+        364.0,
+        366.95001220703125,
+        199761,
+        420.74422556784765,
+        404.6933279235116,
+        411.38875562293026,
+        398.79585376290964,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        366.95001220703125,
+        369.6499938964844,
+        356.0,
+        357.20001220703125,
+        114283,
+        418.7405302081864,
+        402.78378565200137,
+        409.2637068615225,
+        398.79585376290964,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        359.0,
+        363.0,
+        342.70001220703125,
+        346.95001220703125,
+        223250,
+        416.55462706276734,
+        400.42755924239475,
+        406.82003256134635,
+        396.8811351728355,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        347.54998779296875,
+        362.20001220703125,
+        344.25,
+        357.29998779296875,
+        157560,
+        414.423073539013,
+        398.2245177034773,
+        404.87807002141,
+        396.8811351728355,
         "DOWN"
       ]
     ]

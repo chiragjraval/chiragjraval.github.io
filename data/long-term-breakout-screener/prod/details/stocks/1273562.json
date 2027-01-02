@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273562",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "VBL",
     "companyName": "Varun Beverages",
     "screenerCompanyLink": "https://www.screener.in/company/VBL/consolidated/",
-    "marketCap": 140511.0,
-    "peRatio": 40.7,
+    "marketCap": 136655.0,
+    "peRatio": 39.5,
     "description": "Varun Beverages Ltd has been associated with PepsiCo since the 1990s and is a key player in beverage industry and one of the largest franchisee of PepsiCo in the world. The company produces and distributes a wide range of carbonated soft drinks, non-carbonated drinks and packaged water sold under trademarks owned by PepsiCo. PepsiCo brands produced and sold by the company include Pepsi, Seven-up, Mirinda Orange, Mountain Dew, Tropicana Juices and many more. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for VBL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8496,6 +8497,22 @@
         4.282868525896415,
         464.1497020653003,
         437.2336838475177,
+        479.0823928862129,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        415.0,
+        418.20001220703125,
+        422.75,
+        407.75,
+        415.0,
+        448.18511371681404,
+        8603120,
+        26365976.39652118,
+        3.3797216699801194,
+        462.5261843372493,
+        436.07746095153664,
         479.0823928862129,
         "DOWN"
       ]

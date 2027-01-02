@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1177",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "GOLDIAM",
     "companyName": "Goldiam Intl.",
     "screenerCompanyLink": "https://www.screener.in/company/GOLDIAM/consolidated/",
-    "marketCap": 4185.0,
-    "peRatio": 18.3,
-    "description": "Incorporated in 1986, Goldiam International Ltd is engaged in the business of manufacturing and exporting gold and diamond jewelry to global retailers, departmental stores and wholesalers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.33333:1 on 2026-07-10 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for GOLDIAM.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GOLDIAM.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1177: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22483,6 +22485,22 @@
         290.50955009953657,
         262.4559787710476,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        266.8500061035156,
+        282.0,
+        282.3999938964844,
+        261.25,
+        266.8500061035156,
+        302.16743217760995,
+        55880,
+        267704.65923858003,
+        11.283509177968975,
+        318.27590269290715,
+        289.3621167622999,
+        262.4559787710476,
+        "UP"
       ]
     ]
   },
@@ -26577,10 +26595,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 281.3999938964844,
-      "holdWeeks": 32,
-      "returnPct": -11.976541498655912,
+      "exitDate": "2027-01-01",
+      "exitPrice": 266.8500061035156,
+      "holdWeeks": 33,
+      "returnPct": -16.52785732832356,
       "momentumScore": 70.67025954791094,
       "fundamentalsScore": 58.641975308641975,
       "fundamentalsQuarter": "2026-03-31",
@@ -26616,10 +26634,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 281.3999938964844,
-      "holdWeeks": 27,
-      "returnPct": -21.719176822142817,
+      "exitDate": "2027-01-01",
+      "exitPrice": 266.8500061035156,
+      "holdWeeks": 28,
+      "returnPct": -25.766742729625935,
       "momentumScore": 74.9146225835338,
       "fundamentalsScore": 58.641975308641975,
       "fundamentalsQuarter": "2026-03-31",
@@ -26657,7 +26675,7 @@
       "boundaryDate": "2001-09-07",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9524617912302766,
-      "observedAdjCloseRatio": 1.952462778016579,
+      "observedAdjCloseRatio": 1.9524616441807572,
       "symbol": "GOLDIAM.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 411,

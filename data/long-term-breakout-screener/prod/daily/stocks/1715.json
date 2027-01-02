@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1715",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KANSAINER",
     "companyName": "Kansai Nerolac",
     "screenerCompanyLink": "https://www.screener.in/company/KANSAINER/consolidated/",
-    "marketCap": 14249.0,
-    "peRatio": 21.7,
+    "marketCap": 14044.0,
+    "peRatio": 21.4,
     "description": "Having started its operations in 1920 as Gahagan Paints & Varnish in Mumbai,  Kansai Nerolac Paints is principally engaged in the manufacturing of Paints and is a market leader in Industrial coatings. [1] The company is subsidiary of Kansai Paints Co. Ltd Japan, from whom it continuously gets support and guidance in improvement of quality standards and getting best technology upgrades.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "weekly supertrend set to null on 2 date(s) (2003-12-12, 2003-12-19): calculated value must be positive (received -1.2779956160759807); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 2 date(s) (2003-12-12, 2003-12-19): calculated value must be positive (received -1.2779956160759807); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79020,6 +79021,58 @@
         190.44223255487978,
         195.86781347171566,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        179.1999969482422,
+        179.52999877929688,
+        176.32000732421875,
+        177.32000732421875,
+        101627,
+        192.91607191380632,
+        187.462695525639,
+        189.92763548701072,
+        192.62903398611638,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        177.0500030517578,
+        179.83999633789062,
+        175.5399932861328,
+        175.9199981689453,
+        92749,
+        192.40328463631943,
+        186.99513857507011,
+        189.37831637649833,
+        192.21362356846177,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        176.60000610351562,
+        178.5500030517578,
+        168.0,
+        169.0800018310547,
+        469534,
+        191.8600186918268,
+        186.25023117996935,
+        188.5823040413829,
+        189.5112683222113,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        169.0800018310547,
+        172.5,
+        167.85000610351562,
+        171.7100067138672,
+        76003,
+        191.10080227253948,
+        185.52865372599078,
+        187.9206453226568,
+        186.1826413374023,
+        "DOWN"
       ]
     ]
   },
@@ -79035,7 +79088,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.4834373677584696,
-      "observedAdjCloseRatio": 1.4834375402786548,
+      "observedAdjCloseRatio": 1.483437234553311,
       "symbol": "KANSAINER.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -79048,7 +79101,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.6666070416720097,
       "observedCloseRatio": 0.6666666666666666,
-      "observedAdjCloseRatio": 0.6666664868619456,
+      "observedAdjCloseRatio": 0.6666666666666666,
       "symbol": "KANSAINER.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

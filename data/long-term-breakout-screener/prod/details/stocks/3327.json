@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3327",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SYMPHONY",
     "companyName": "Symphony",
     "screenerCompanyLink": "https://www.screener.in/company/SYMPHONY/consolidated/",
-    "marketCap": 3476.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Symphony was established in 1988, in Ahmedabad, India. The company is engaged in the manufacturing and trading of residential, commercial, and industrial air coolers in the domestic and international markets. It is the largest air cooler manufacturer in the world. [1] 97% of the revenue comes from the sale of Air coolers. [2]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for SYMPHONY.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SYMPHONY.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3327: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -13010,6 +13011,22 @@
         700.0753636833076,
         653.6324315336836,
         628.5635855281037,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        489.8500061035156,
+        511.3999938964844,
+        511.3999938964844,
+        483.5,
+        489.8500061035156,
+        664.6539047428105,
+        95140,
+        485001.0161670108,
+        6.9426751592356695,
+        692.6763295740204,
+        646.9605714735393,
+        605.6422138527347,
         "DOWN"
       ]
     ]

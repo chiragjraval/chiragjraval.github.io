@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273562",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "VBL",
     "companyName": "Varun Beverages",
     "screenerCompanyLink": "https://www.screener.in/company/VBL/consolidated/",
-    "marketCap": 140511.0,
-    "peRatio": 40.7,
+    "marketCap": 136655.0,
+    "peRatio": 39.5,
     "description": "Varun Beverages Ltd has been associated with PepsiCo since the 1990s and is a key player in beverage industry and one of the largest franchisee of PepsiCo in the world. The company produces and distributes a wide range of carbonated soft drinks, non-carbonated drinks and packaged water sold under trademarks owned by PepsiCo. PepsiCo brands produced and sold by the company include Pepsi, Seven-up, Mirinda Orange, Mountain Dew, Tropicana Juices and many more. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for VBL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -32581,6 +32582,58 @@
         432.5981152797002,
         421.47826202726986,
         427.19095400613486,
+        408.7554815195082,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        418.20001220703125,
+        422.75,
+        415.75,
+        422.75,
+        1566000,
+        432.21191468049625,
+        421.25362430071027,
+        427.01679894707075,
+        408.7554815195082,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        422.0,
+        422.6499938964844,
+        414.04998779296875,
+        417.8500061035156,
+        2460300,
+        431.83693739484875,
+        420.9711287513871,
+        426.65731687477444,
+        408.7554815195082,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        417.20001220703125,
+        421.0,
+        407.75,
+        410.04998779296875,
+        2217158,
+        431.41195945779583,
+        420.4526531140778,
+        426.0060490676448,
+        408.7554815195082,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        410.04998779296875,
+        415.6499938964844,
+        409.1499938964844,
+        415.0,
+        2359662,
+        430.79384316127386,
+        420.00941157613295,
+        425.5744393002862,
         408.7554815195082,
         "UP"
       ]

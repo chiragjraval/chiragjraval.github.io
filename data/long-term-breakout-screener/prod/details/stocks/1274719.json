@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274719",
     "type": "stock",
@@ -12,11 +12,12 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Failed to fetch Screener market cap for company 1274719: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5874,6 +5875,22 @@
         266.7114911361409,
         236.72946744130007,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        232.85000610351562,
+        242.85000610351562,
+        243.75,
+        222.5,
+        232.85000610351562,
+        274.79455125198217,
+        758499,
+        1550927.8531483496,
+        26.106194690265486,
+        288.7811613719041,
+        264.97770717001777,
+        306.3560829432115,
+        "DOWN"
       ]
     ]
   },
@@ -7012,10 +7029,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 242.85000610351562,
-      "holdWeeks": 16,
-      "returnPct": -17.397957107647745,
+      "exitDate": "2027-01-01",
+      "exitPrice": 232.85000610351562,
+      "holdWeeks": 17,
+      "returnPct": -20.799317651865433,
       "momentumScore": 74.7663551401869,
       "fundamentalsScore": 55.769230769230774,
       "fundamentalsQuarter": "2026-06-30",
@@ -7051,10 +7068,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 242.85000610351562,
-      "holdWeeks": 5,
-      "returnPct": -23.06351629990625,
+      "exitDate": "2027-01-01",
+      "exitPrice": 232.85000610351562,
+      "holdWeeks": 6,
+      "returnPct": -26.23158225693568,
       "momentumScore": 79.66867469879517,
       "fundamentalsScore": 57.407407407407405,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:100068",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "TECHM",
     "companyName": "Tech Mahindra",
     "screenerCompanyLink": "https://www.screener.in/company/TECHM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 179362.0,
+    "peRatio": 31.4,
+    "description": "Tech Mahindra Ltd provides comprehensive range of IT services, including IT enabled service, application development and maintenance, consulting and enterprise business solutions, etc. to a diversified base of corporate customers in a wide range of industries. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for TECHM.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 100068: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TECHM.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17011,6 +17011,22 @@
         786.7591966045422,
         785.1175986924211,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        918.0,
+        894.2999877929688,
+        920.5999755859375,
+        884.2000122070312,
+        918.0,
+        816.3448217374769,
+        17578682,
+        24000690.77525107,
+        84.34782608695653,
+        840.5975289432981,
+        790.5804050595418,
+        785.1175986924211,
+        "UP"
       ]
     ]
   },
@@ -20277,10 +20293,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 890.7000122070312,
-      "holdWeeks": 1,
-      "returnPct": -6.635218846223134,
+      "exitDate": "2027-01-01",
+      "exitPrice": 918.0,
+      "holdWeeks": 2,
+      "returnPct": -3.7735849056603765,
       "momentumScore": 84.15697674418604,
       "fundamentalsScore": 78.9156626506024,
       "fundamentalsQuarter": "2026-09-30",
@@ -20550,10 +20566,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 890.7000122070312,
-      "holdWeeks": 9,
-      "returnPct": 1.2159104780717245,
+      "exitDate": "2027-01-01",
+      "exitPrice": 918.0,
+      "holdWeeks": 10,
+      "returnPct": 4.318181818181821,
       "momentumScore": 77.44140625,
       "fundamentalsScore": 78.9156626506024,
       "fundamentalsQuarter": "2026-09-30",
@@ -20628,10 +20644,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 890.7000122070312,
-      "holdWeeks": 20,
-      "returnPct": 7.093903947823121,
+      "exitDate": "2027-01-01",
+      "exitPrice": 918.0,
+      "holdWeeks": 21,
+      "returnPct": 10.37633600172252,
       "momentumScore": 32.72458045409674,
       "fundamentalsScore": 78.65853658536585,
       "fundamentalsQuarter": "2026-06-30",

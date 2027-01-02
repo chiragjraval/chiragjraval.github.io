@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:292",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ASIANHOTNR",
     "companyName": "Asian Hotels (N)",
     "screenerCompanyLink": "https://www.screener.in/company/ASIANHOTNR/",
-    "marketCap": 1256.0,
-    "peRatio": 52.2,
-    "description": "Incorporated in 1982, Asian Hotels (North)  Ltd is in the business of Hospitality, Real estate and Power  Generation [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 292: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         302.4282124244028,
         281.06554484644573,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        309.79998779296875,
+        295.79998779296875,
+        333.79998779296875,
+        291.1000061035156,
+        309.79998779296875,
+        316.42545582606607,
+        523209,
+        188160.66403768552,
+        51.55084558857314,
+        336.19576416673027,
+        301.98396903926994,
+        281.06554484644573,
+        "UP"
       ]
     ]
   },
@@ -23587,10 +23604,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 300.0,
-      "holdWeeks": 15,
-      "returnPct": -22.680412371134018,
+      "exitDate": "2027-01-01",
+      "exitPrice": 309.79998779296875,
+      "holdWeeks": 16,
+      "returnPct": -20.154642321399805,
       "momentumScore": 82.6870595291648,
       "fundamentalsScore": 56.86274509803921,
       "fundamentalsQuarter": "2026-06-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284684",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "SIGNPOST",
     "companyName": "Signpost India",
     "screenerCompanyLink": "https://www.screener.in/company/SIGNPOST/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1108.0,
+    "peRatio": 15.0,
+    "description": "Incorporated in 2008, Signpost India Ltd is a Digital Out of Home (DOOH) and integrated advertising company [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284684: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9209,6 +9208,58 @@
         217.54640225962066,
         221.0011035954297,
         225.05085607401026,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        206.0399932861328,
+        208.9600067138672,
+        203.3000030517578,
+        204.33999633789062,
+        11856,
+        225.86766849636493,
+        216.9877199377437,
+        220.3477268402321,
+        225.05085607401026,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        203.61000061035156,
+        204.58999633789062,
+        200.5,
+        201.72000122070312,
+        17997,
+        225.03324998034634,
+        216.34114268528316,
+        219.61722779632902,
+        222.84542102466978,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        205.07000732421875,
+        206.3800048828125,
+        199.0,
+        200.64999389648438,
+        36329,
+        224.30175017259992,
+        215.6610978740956,
+        218.87341470221747,
+        222.84542102466978,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        202.07000732421875,
+        204.3000030517578,
+        195.0,
+        200.9199981689453,
+        39536,
+        223.5173679325669,
+        214.85085874177813,
+        218.16935915189308,
+        220.87594627290244,
         "DOWN"
       ]
     ]

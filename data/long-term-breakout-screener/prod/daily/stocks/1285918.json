@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285918",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "RSL",
     "companyName": "Rajputana Stain.",
     "screenerCompanyLink": "https://www.screener.in/company/RSL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1388.0,
+    "peRatio": 20.0,
+    "description": "Incorporated in 1991, Rajputana Stainless Ltd is a special steel manufacturer. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285918: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2488,6 +2487,58 @@
         161.37091856347496,
         163.67879683462562,
         173.53969958448917,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        156.3699951171875,
+        157.27000427246094,
+        153.63999938964844,
+        155.5800018310547,
+        159896,
+        167.31065674525206,
+        161.06774526254057,
+        163.36119703056403,
+        172.44673045001485,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        155.5,
+        166.86000061035156,
+        154.0,
+        161.97999572753906,
+        2125444,
+        167.29298395564814,
+        160.79057878165662,
+        163.30703227358265,
+        172.44673045001485,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        162.02000427246094,
+        169.75,
+        157.5,
+        163.9199981689453,
+        964143,
+        167.38933752601488,
+        160.66153647649364,
+        163.33107015183217,
+        172.44673045001485,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        165.0,
+        166.80999755859375,
+        163.0,
+        165.77000427246094,
+        153538,
+        167.36661831160623,
+        160.75324092839585,
+        163.42671462715094,
+        172.44673045001485,
         "DOWN"
       ]
     ]

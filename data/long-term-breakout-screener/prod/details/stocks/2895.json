@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2895",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "SARDAEN",
     "companyName": "Sarda Energy",
     "screenerCompanyLink": "https://www.screener.in/company/SARDAEN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 16051.0,
+    "peRatio": 14.5,
+    "description": "Incorporated in 1973, Sarda Energy & Minerals Limited (SEML) is the flagship company of Sarda Group and is engaged in the production of steel, ferro alloys and power. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SARDAEN.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2895: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SARDAEN.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20900,6 +20899,22 @@
         510.25989294650634,
         477.1065198754345,
         536.6563029196858,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        448.6000061035156,
+        449.8500061035156,
+        454.6499938964844,
+        438.3999938964844,
+        448.6000061035156,
+        490.2764814188839,
+        50009,
+        173058.14221968828,
+        28.410432768122533,
+        508.0791125916035,
+        475.58861689586786,
+        527.9068742210186,
         "DOWN"
       ]
     ]

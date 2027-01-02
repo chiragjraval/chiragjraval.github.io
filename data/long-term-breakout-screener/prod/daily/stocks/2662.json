@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2662",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "RKFORGE",
     "companyName": "Ramkrishna Forg.",
     "screenerCompanyLink": "https://www.screener.in/company/RKFORGE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 17428.0,
+    "peRatio": 89.4,
+    "description": "Ramkrishna Forgings Ltd is primarily engaged in manufacturing and sale of forged components of automobiles, railway wagons & coaches and engineering parts. [1] [2] It is the 2nd largest forging player in India. [3]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 2662: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -72792,6 +72792,58 @@
         793.5532458506934,
         826.7028193135632,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        875.0,
+        923.0,
+        864.5999755859375,
+        912.5,
+        1095463,
+        811.2554680205426,
+        781.8391609211449,
+        798.2178244447839,
+        826.7028193135632,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        913.5,
+        923.2999877929688,
+        902.5499877929688,
+        913.1500244140625,
+        752631,
+        815.6493707567162,
+        786.572918837687,
+        802.7249695416184,
+        826.7028193135632,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        909.0,
+        916.9000244140625,
+        872.2000122070312,
+        882.1500244140625,
+        661054,
+        819.6199846256317,
+        789.9308440678574,
+        805.8396775758318,
+        826.7028193135632,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        893.6500244140625,
+        919.9000244140625,
+        888.8499755859375,
+        915.1500244140625,
+        664833,
+        823.5525352055702,
+        793.8100256960174,
+        810.1263578439978,
+        826.7028193135632,
+        "UP"
       ]
     ]
   },
@@ -72807,7 +72859,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.596165176178733,
-      "observedAdjCloseRatio": 4.596163343044838,
+      "observedAdjCloseRatio": 4.596165065027803,
       "symbol": "RKFORGE.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 317,
@@ -72820,7 +72872,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.19999999206785732,
       "observedCloseRatio": 0.19999999999999998,
-      "observedAdjCloseRatio": 0.2000000492180671,
+      "observedAdjCloseRatio": 0.1999999617192979,
       "symbol": "RKFORGE.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 316,

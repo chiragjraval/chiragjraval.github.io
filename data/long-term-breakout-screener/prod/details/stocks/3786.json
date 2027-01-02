@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3786",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "YUKEN",
     "companyName": "Yuken India",
     "screenerCompanyLink": "https://www.screener.in/company/YUKEN/consolidated/",
-    "marketCap": 1364.0,
-    "peRatio": 77.9,
+    "marketCap": 1386.0,
+    "peRatio": 79.2,
     "description": "Yuken India Ltd was established in June 1976 with technical and financial collaboration of Yuken Kogyo Company Limited, Japan. It manufactures wide hydraulic equipment such as vane pumps, piston pumps, pressure controls, etc. It exports products to more than 19 countries. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21107,6 +21107,22 @@
         893.7169356089966,
         893.894964205652,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1059.449951171875,
+        982.4500122070312,
+        1070.5,
+        959.5999755859375,
+        1059.449951171875,
+        944.2412248326647,
+        2443,
+        5343.313767371675,
+        74.02041421063146,
+        991.8220506340111,
+        896.3005842355433,
+        893.894964205652,
+        "UP"
       ]
     ]
   },
@@ -25015,10 +25031,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1004.6500244140625,
-      "holdWeeks": 14,
-      "returnPct": -10.106474019262334,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1059.449951171875,
+      "holdWeeks": 15,
+      "returnPct": -5.203116113489125,
       "momentumScore": 81.88044370620692,
       "fundamentalsScore": 63.41463414634146,
       "fundamentalsQuarter": "2026-06-30",
@@ -25054,10 +25070,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1004.6500244140625,
-      "holdWeeks": 18,
-      "returnPct": 18.654778543738825,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1059.449951171875,
+      "holdWeeks": 19,
+      "returnPct": 25.1269559345209,
       "momentumScore": 58.75116229168157,
       "fundamentalsScore": 63.41463414634146,
       "fundamentalsQuarter": "2026-06-30",
@@ -25095,7 +25111,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 4.0,
       "observedCloseRatio": 4.228571483067104,
-      "observedAdjCloseRatio": 4.2285717161115475,
+      "observedAdjCloseRatio": 4.22857169756055,
       "symbol": "YUKEN.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 191,

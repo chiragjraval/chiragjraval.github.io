@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:854",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "DREDGECORP",
     "companyName": "Dredging Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/DREDGECORP/",
-    "marketCap": 1906.0,
-    "peRatio": 23.6,
-    "description": "Dredging Corporation of India Limited (DCI) is engaged in providing integrated dredging services to ports, Indian Navy and other maritime organizations in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 854: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22434,6 +22435,22 @@
         969.09237196669,
         871.4374292843152,
         982.5860880745009,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        684.9500122070312,
+        700.5,
+        705.25,
+        669.25,
+        684.9500122070312,
+        899.7568934595824,
+        17532,
+        62109.81971177726,
+        4.789537514252499,
+        958.7456122817218,
+        863.5085104888518,
+        929.9224957465431,
         "DOWN"
       ]
     ]

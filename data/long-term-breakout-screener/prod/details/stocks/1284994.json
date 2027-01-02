@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284994",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SANOFICONR",
     "companyName": "Sanofi Consumer",
     "screenerCompanyLink": "https://www.screener.in/company/SANOFICONR/",
-    "marketCap": 8442.0,
-    "peRatio": 30.2,
-    "description": "Incorporated in 2023, Sanofi Consumer Healthcare India Ltd manufactures and trading of drugs & pharmaceutical products. [1] It is a division of Sanofi, a global pharmaceutical company, focusing on over-the-counter (OTC) and consumer healthcare products. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284994: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1953,6 +1954,22 @@
         12.365591397849462,
         4269.517750776988,
         4009.663643312136,
+        4102.707103068206,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3765.800048828125,
+        3626.0,
+        3807.699951171875,
+        3568.800048828125,
+        3765.800048828125,
+        4109.810455049316,
+        15832,
+        70083.84743225414,
+        16.48936170212766,
+        4251.407248831689,
+        3992.3748749009987,
         4102.707103068206,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2322",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "OIL",
     "companyName": "Oil India",
     "screenerCompanyLink": "https://www.screener.in/company/OIL/consolidated/",
-    "marketCap": 68374.0,
-    "peRatio": 7.4,
-    "description": "Oil India Ltd is engaged in exploration, development and production of crude oil and natural gas, transportation of crude oil and production of LPG. It also provides various E&P related services for oil blocks. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for OIL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for OIL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2322: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14434,6 +14436,22 @@
         436.21182125912435,
         412.83226573225517,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        427.8999938964844,
+        416.45001220703125,
+        428.70001220703125,
+        412.25,
+        427.8999938964844,
+        446.7712468177632,
+        9780870,
+        14446905.65085298,
+        55.60640732265446,
+        460.1467165113753,
+        435.2721419940607,
+        412.83226573225517,
+        "UP"
       ]
     ]
   },
@@ -17062,10 +17080,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 416.29998779296875,
-      "holdWeeks": 46,
-      "returnPct": -15.040818817761481,
+      "exitDate": "2027-01-01",
+      "exitPrice": 427.8999938964844,
+      "holdWeeks": 47,
+      "returnPct": -12.673470633370531,
       "momentumScore": 77.96610169491525,
       "fundamentalsScore": 58.95522388059702,
       "fundamentalsQuarter": "2025-12-31",

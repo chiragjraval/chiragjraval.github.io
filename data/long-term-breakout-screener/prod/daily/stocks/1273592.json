@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273592",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SFL",
     "companyName": "Sheela Foam",
     "screenerCompanyLink": "https://www.screener.in/company/SFL/consolidated/",
-    "marketCap": 6454.0,
-    "peRatio": 27.4,
-    "description": "Sheela Foam Limited is a leading player in India’s mattress and foam products industry and a  leader in Polyurethane (PU) Foam. It has a nationwide presence in manufacturing PU Foam with a track record, since 1971. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SFL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SFL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273592: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -32259,6 +32260,58 @@
         574.6906490411651,
         577.8940360720346,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        557.1500244140625,
+        578.0,
+        553.2000122070312,
+        572.5,
+        3397,
+        585.4093373868818,
+        565.0079899544559,
+        574.6047412356293,
+        577.8940360720346,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        572.1500244140625,
+        596.9000244140625,
+        572.1500244140625,
+        579.9500122070312,
+        10730,
+        585.8599525644183,
+        565.2880697371855,
+        574.814359705096,
+        516.5151571431281,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        580.0,
+        582.1500244140625,
+        560.2999877929688,
+        565.7999877929688,
+        5459,
+        585.714465185973,
+        565.0924586805496,
+        574.4608549242282,
+        516.5151571431281,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        564.4500122070312,
+        575.0999755859375,
+        558.7000122070312,
+        571.9000244140625,
+        3870,
+        585.298210691854,
+        564.8417745051175,
+        574.3604301983394,
+        516.5151571431281,
+        "UP"
       ]
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286209",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RUNWALENTR",
     "companyName": "Runwal Enterpri.",
     "screenerCompanyLink": "https://www.screener.in/company/RUNWALENTR/consolidated/",
-    "marketCap": 4008.0,
-    "peRatio": 35.7,
-    "description": "Incorporated in February 2016, Runwal Enterprises Limited is a real estate developer with a presence across the full spectrum of real estate development, with a focus on residential projects. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286209: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -757,6 +758,58 @@
         259.23824502951913,
         246.5497239309036,
         253.0509317593824,
+        249.5196745055202,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        284.95001220703125,
+        284.95001220703125,
+        279.5,
+        280.0299987792969,
+        38666,
+        260.24654962471567,
+        247.8418916198878,
+        254.10893438761434,
+        249.5196745055202,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        274.4200134277344,
+        277.0,
+        255.41000366210938,
+        257.42999267578125,
+        230646,
+        260.9035476786484,
+        248.1386803274259,
+        254.23917196754246,
+        249.5196745055202,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        260.6000061035156,
+        262.5899963378906,
+        248.3000030517578,
+        250.33999633789062,
+        86172,
+        260.9696829201873,
+        248.14500670877226,
+        254.08626311932082,
+        249.5196745055202,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        249.97999572753906,
+        264.8399963378906,
+        244.02000427246094,
+        259.3900146484375,
+        64819,
+        261.12145991696,
+        247.9832419073483,
+        254.2942533753646,
         249.5196745055202,
         "UP"
       ]

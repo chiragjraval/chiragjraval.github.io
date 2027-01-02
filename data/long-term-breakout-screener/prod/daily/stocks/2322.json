@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2322",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "OIL",
     "companyName": "Oil India",
     "screenerCompanyLink": "https://www.screener.in/company/OIL/consolidated/",
-    "marketCap": 68374.0,
-    "peRatio": 7.4,
-    "description": "Oil India Ltd is engaged in exploration, development and production of crude oil and natural gas, transportation of crude oil and production of LPG. It also provides various E&P related services for oil blocks. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for OIL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for OIL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2322: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -55318,6 +55320,58 @@
         440.9605966750566,
         431.6855706263757,
         437.0830484436383,
+        442.4922907361175,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        416.45001220703125,
+        420.79998779296875,
+        413.3500061035156,
+        420.29998779296875,
+        1370620,
+        440.1699845620335,
+        430.9665288803812,
+        436.42488920243557,
+        442.4922907361175,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        420.29998779296875,
+        425.0,
+        417.79998779296875,
+        424.0,
+        1883501,
+        439.57508320665966,
+        430.45019393577684,
+        435.9376386454773,
+        442.4922907361175,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        423.95001220703125,
+        428.70001220703125,
+        412.25,
+        427.79998779296875,
+        4597081,
+        439.1486098341252,
+        429.7364608402562,
+        435.61851508263385,
+        442.4922907361175,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        421.0,
+        427.8999938964844,
+        417.8500061035156,
+        427.8999938964844,
+        1929668,
+        438.7074876404922,
+        429.270325360384,
+        435.31582797729465,
         442.4922907361175,
         "DOWN"
       ]

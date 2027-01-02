@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3458",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "TARIL",
     "companyName": "T R I L",
     "screenerCompanyLink": "https://www.screener.in/company/TARIL/consolidated/",
-    "marketCap": 8168.0,
-    "peRatio": 26.8,
+    "marketCap": 8184.0,
+    "peRatio": 26.9,
     "description": "Transformers and Rectifiers (India) Ltd. is a manufacturer of Power, Furnace and Rectifier Transformers. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 2 malformed or conflicting daily row(s).",
       "Yahoo split 1.11111:1 on 2013-06-13 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for TARIL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -60898,6 +60899,58 @@
         290.9830993989755,
         294.22081851304955,
         295.31504505015715,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        273.3999938964844,
+        273.3999938964844,
+        268.70001220703125,
+        270.6499938964844,
+        455333,
+        299.20323476526,
+        290.1092528424287,
+        293.29647244965486,
+        295.31504505015715,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        270.1000061035156,
+        273.3999938964844,
+        268.0,
+        268.6000061035156,
+        500641,
+        298.19134296648446,
+        289.2422233191962,
+        292.3279835733357,
+        294.49795579017297,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        268.6000061035156,
+        270.79998779296875,
+        253.10000610351562,
+        254.25,
+        1308921,
+        297.1171721753662,
+        287.8248814676009,
+        290.83472931555787,
+        288.67815441281584,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        255.6999969482422,
+        264.0,
+        255.0,
+        262.3500061035156,
+        741418,
+        295.8184595410381,
+        286.5376312139695,
+        289.71768134645816,
+        286.4803417181163,
         "DOWN"
       ]
     ]

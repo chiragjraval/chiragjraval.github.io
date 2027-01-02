@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1388",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for IDEA.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1388: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16578,6 +16579,22 @@
         12.550955332818386,
         11.594414665264772,
         13.555459820168629,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        10.1899995803833,
+        10.819999694824219,
+        10.970000267028809,
+        9.729999542236328,
+        10.1899995803833,
+        11.954215476726198,
+        2060264450,
+        1925284897.3095937,
+        20.039682539682538,
+        12.488957094944285,
+        11.521300346714638,
+        13.12541418338187,
         "DOWN"
       ]
     ]

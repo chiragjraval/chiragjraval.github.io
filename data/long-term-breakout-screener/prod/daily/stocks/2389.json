@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2389",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "PAGEIND",
     "companyName": "Page Industries",
     "screenerCompanyLink": "https://www.screener.in/company/PAGEIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 32062.0,
+    "peRatio": 40.6,
+    "description": "Incorporated in 1995, Page Industries Limited is the exclusive licensee of JOCKEY International Inc. for manufacturing, distribution, and marketing of the JOCKEY® brand in India, Sri Lanka, Bangladesh, Nepal, and the UAE. Page Industries is also the exclusive licensee of Speedo International Ltd. for the manufacturing, marketing, and distribution of the Speedo brand in India.",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 2389: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -63431,6 +63431,58 @@
         32113.0951340764,
         32472.431830057092,
         31323.83933783807,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        29450.0,
+        29945.0,
+        29110.0,
+        29525.0,
+        20876,
+        32778.82955234241,
+        31995.32669744595,
+        32356.84626809407,
+        31323.83933783807,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        29550.0,
+        29570.0,
+        29020.0,
+        29185.0,
+        20456,
+        32652.993099309377,
+        31878.64721911474,
+        32232.46013993352,
+        31323.83933783807,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        29185.0,
+        29515.0,
+        28700.0,
+        29510.0,
+        18689,
+        32529.934546395285,
+        31753.994386992592,
+        32125.69699719103,
+        31215.233877283954,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        29030.0,
+        29215.0,
+        28755.0,
+        29000.0,
+        36591,
+        32399.937113203316,
+        31636.386763973274,
+        32003.12064436001,
+        31108.46048955556,
         "DOWN"
       ]
     ]

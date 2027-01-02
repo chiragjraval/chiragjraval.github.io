@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3110",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SOBHA",
     "companyName": "Sobha",
     "screenerCompanyLink": "https://www.screener.in/company/SOBHA/consolidated/",
-    "marketCap": 13035.0,
-    "peRatio": 68.2,
+    "marketCap": 12849.0,
+    "peRatio": 67.2,
     "description": "Sobha Limited, incorporated in 1995, is a real estate developer engaged in construction to operations of townships, housing projects, commercial premises, and other related activities. The Co. is also engaged in manufacturing activities related to interiors, glazing and metal works, and concrete products. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16752,6 +16753,22 @@
         26.964636542239685,
         1377.075310691197,
         1282.4022541814015,
+        1408.9265221925357,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1212.199951171875,
+        1199.0,
+        1227.0999755859375,
+        1166.0,
+        1212.199951171875,
+        1320.894063042533,
+        283600,
+        812289.7592154115,
+        26.34936211972522,
+        1371.1939250007947,
+        1277.837459899778,
         1408.9265221925357,
         "DOWN"
       ]

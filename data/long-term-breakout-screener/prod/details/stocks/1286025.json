@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286025",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "CORDELIA",
     "companyName": "Waterways Leisur",
     "screenerCompanyLink": "https://www.screener.in/company/CORDELIA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6213.0,
+    "peRatio": 86.2,
+    "description": "Waterways Leisure Tourism Limited (WLTL) is the pioneer in delivering luxury cruise holidays for Indians in India. A multi-destination cruise operator, WLTL brings the international cruising experience to India through excellence in service and niche itineraries. India’s finest entertainment shows, exquisite cuisines, and unmatched hospitality have been curated for Indian and international travellers. WLTL operates Cordelia Cruises in India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 97 of 125 irregular observations); no inferred adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1286025: HTTP Error 429: Too Many Requests"
+      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 100 of 128 irregular observations); no inferred adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -445,6 +445,22 @@
         89.7300033569336,
         null,
         4533930,
+        null,
+        null,
+        null,
+        null,
+        77.36203631973267,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        84.94999694824219,
+        89.0,
+        89.69999694824219,
+        80.0,
+        84.94999694824219,
+        null,
+        3835339,
         null,
         null,
         null,

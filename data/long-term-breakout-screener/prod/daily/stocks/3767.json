@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3767",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "WOCKPHARMA",
     "companyName": "Wockhardt",
     "screenerCompanyLink": "https://www.screener.in/company/WOCKPHARMA/consolidated/",
-    "marketCap": 36872.0,
-    "peRatio": 92.3,
-    "description": "Wockhardt is a global pharmaceutical and biotechnology organization engaged in manufacturing finished dosage formulations, injectables, biopharmaceuticals, orals and topicals (creams and ointments). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3767: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79055,6 +79057,58 @@
         2238.8570348270828,
         2151.7296710379414,
         2193.3643652574315,
+        2197.1158085832712,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2284.800048828125,
+        2324.699951171875,
+        2247.89990234375,
+        2273.0,
+        550703,
+        2242.223423703349,
+        2155.501052657777,
+        2196.4873313257676,
+        2197.1158085832712,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2273.0,
+        2293.800048828125,
+        2228.39990234375,
+        2237.0,
+        480084,
+        2244.2460364533404,
+        2158.359831076835,
+        2198.0760634306394,
+        2197.1158085832712,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2252.0,
+        2358.0,
+        2234.0,
+        2313.10009765625,
+        3050907,
+        2248.7069762002684,
+        2161.3261122110766,
+        2202.5868098708593,
+        2197.1158085832712,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2275.0,
+        2287.800048828125,
+        2187.5,
+        2244.0,
+        1335087,
+        2250.2400378719494,
+        2162.3525391831913,
+        2204.21085654259,
         2197.1158085832712,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270979",
     "type": "stock",
@@ -13,11 +13,12 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for KIRLPNU.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1270979: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22563,6 +22564,22 @@
         649.613933572477,
         760.5677235496755,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        735.2000122070312,
+        744.7999877929688,
+        766.8499755859375,
+        700.3499755859375,
+        735.2000122070312,
+        683.5323566829364,
+        48959,
+        125572.65499924649,
+        13.0111431318708,
+        714.8218039748389,
+        651.6035822788872,
+        760.5677235496755,
+        "DOWN"
       ]
     ]
   },
@@ -26376,7 +26393,7 @@
       "boundaryDate": "2002-01-09",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.142857196920313,
-      "observedAdjCloseRatio": 2.1428572073586696,
+      "observedAdjCloseRatio": 2.1428576035823634,
       "symbol": "KIRLPNU.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 527,

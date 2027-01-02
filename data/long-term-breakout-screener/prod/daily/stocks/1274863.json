@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274863",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "VMARCIND",
     "companyName": "V-Marc India",
     "screenerCompanyLink": "https://www.screener.in/company/VMARCIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3041.0,
+    "peRatio": 21.7,
+    "description": "Incorporated in 2014, V -Marc India Ltd manufactures PVC Insulated Wires & Cables [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Failed to fetch Screener market cap for company 1274863: HTTP Error 429: Too Many Requests"
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18022,6 +18021,58 @@
         278.00460124378066,
         257.6458596573114,
         266.4657502368949,
+        251.20475298834617,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        220.1999969482422,
+        224.1999969482422,
+        210.0,
+        218.35000610351562,
+        145500,
+        275.8946167616027,
+        255.777394572711,
+        264.5788583100957,
+        251.20475298834617,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        217.9499969482422,
+        218.0,
+        208.0,
+        210.0500030517578,
+        99375,
+        273.62423963369673,
+        253.9037712561341,
+        262.4404718293766,
+        251.20475298834617,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        211.5,
+        213.9499969482422,
+        198.0,
+        199.9499969482422,
+        130500,
+        271.28407325387496,
+        251.71146650099158,
+        259.9898649712929,
+        251.20475298834617,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        201.89999389648438,
+        218.0,
+        192.3000030517578,
+        212.60000610351562,
+        162000,
+        269.19450175372305,
+        249.38160518925693,
+        258.13143913334085,
         251.20475298834617,
         "DOWN"
       ]

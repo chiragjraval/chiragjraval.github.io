@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3712",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "VSTTILLERS",
     "companyName": "VST Till. Tract.",
     "screenerCompanyLink": "https://www.screener.in/company/VSTTILLERS/",
-    "marketCap": 2805.0,
-    "peRatio": 26.1,
-    "description": "V.S.T. Tillers Tractors Ltd manufactures and trades agricultural machinery, including power tillers, compact and higher-HP tractors, power weeders, reapers, brush cutters and diesel engines. It also distributes spares, lubricants and electric pumps and manufactures precision components for agriculture, automotive, locomotive and other industrial applications. The company has over 70% domestic power -tiller market share. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VSTTILLERS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VSTTILLERS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3712: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80606,6 +80607,58 @@
         3559.405764685107,
         3599.0247928241583,
         3446.30085617016,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        3222.949951171875,
+        3247.35009765625,
+        3206.89990234375,
+        3222.0,
+        384,
+        3642.071204295929,
+        3545.582005377603,
+        3584.2395068310543,
+        3446.30085617016,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        3220.35009765625,
+        3249.75,
+        3133.199951171875,
+        3150.89990234375,
+        346,
+        3626.6860590294223,
+        3529.410160114633,
+        3567.2457968511603,
+        3446.30085617016,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        3159.050048828125,
+        3178.10009765625,
+        3066.0,
+        3076.300048828125,
+        923,
+        3609.094452701063,
+        3511.237212659157,
+        3547.9930224188847,
+        3397.717102606822,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3051.0,
+        3208.0,
+        3050.949951171875,
+        3200.0,
+        541,
+        3593.3652584774923,
+        3493.1867318165187,
+        3534.3462372259874,
+        3397.717102606822,
         "DOWN"
       ]
     ]

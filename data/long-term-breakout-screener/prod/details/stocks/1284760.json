@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284760",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "JNKINDIA",
     "companyName": "JNK",
     "screenerCompanyLink": "https://www.screener.in/company/JNKINDIA/consolidated/",
-    "marketCap": 1761.0,
-    "peRatio": 23.4,
-    "description": "JIncorporated in 2010, JNK India Ltd is in the business of Technology based EPC Contracts and Solutions in Renewable Energy [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284760: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2255,6 +2257,22 @@
         28.125,
         397.4685713359226,
         356.4494496967551,
+        427.56128092409733,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        334.20001220703125,
+        314.8999938964844,
+        335.0,
+        311.20001220703125,
+        334.20001220703125,
+        372.10853172630954,
+        358632,
+        1719391.2975949259,
+        30.530973451327434,
+        395.0188234403962,
+        354.6749619520601,
         427.56128092409733,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3366",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "TATAELXSI",
     "companyName": "Tata Elxsi",
     "screenerCompanyLink": "https://www.screener.in/company/TATAELXSI/",
-    "marketCap": 23203.0,
-    "peRatio": 32.2,
-    "description": "Tata Elxsi is amongst the world’s leading providers of design and technology services across industries including Automotive, Media, Communications and Healthcare. Tata Elxsi provides integrated services from research and strategy, to electronics and mechanical design, software development, validation and deployment, and is supported by a network of design studios, global development centers and offices worldwide. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3366: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20483,22 @@
         3989.5444625314035,
         3245.296802589417,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        3676.0,
+        3745.0,
+        3763.60009765625,
+        3648.89990234375,
+        3676.0,
+        4092.5998308657927,
+        1360138,
+        1933082.7366104547,
+        47.78770075262131,
+        4238.555618892408,
+        3976.1858523279666,
+        3245.296802589417,
+        "UP"
       ]
     ]
   },
@@ -23768,7 +23786,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.997525365046038,
-      "observedAdjCloseRatio": 1.997525407608899,
+      "observedAdjCloseRatio": 1.9975254073237618,
       "symbol": "TATAELXSI.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,

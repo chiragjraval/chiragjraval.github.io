@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3745",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "WENDT",
     "companyName": "Wendt India",
     "screenerCompanyLink": "https://www.screener.in/company/WENDT/consolidated/",
-    "marketCap": 1273.0,
-    "peRatio": 64.5,
-    "description": "Wendt India is a leading manufacturer of Super Abrasives, Machining Tools, and Precision Components. It is a preferred supplier for many of the automobile, auto component, engineering, aerospace, defense ceramics customers for their Super Abrasive Tooling solutions, Grinding & Honing Machines, and Precision components. [1] [2] The company is JV between 3M (via Wendt GmbH) and Carborundum Universal (Murugappa Group). Both the companies hold 37.5% shares in the company. [3] [4]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for WENDT.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for WENDT.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3745: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -84481,6 +84482,58 @@
         6994.237420716319,
         7045.745780451722,
         6808.034491756805,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        6480.0498046875,
+        6484.0498046875,
+        6405.0,
+        6409.4501953125,
+        1386,
+        7117.534588558437,
+        6971.130070884306,
+        7020.793012407046,
+        6748.845886331125,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        6410.0498046875,
+        6439.2998046875,
+        6340.0,
+        6350.5,
+        159,
+        7090.937146053694,
+        6946.379872026099,
+        6994.507011920496,
+        6693.3287293386375,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        6400.5,
+        6410.39990234375,
+        6165.10009765625,
+        6183.7998046875,
+        279,
+        7064.249411006245,
+        6915.741449501792,
+        6962.714572421162,
+        6634.650885701649,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        6200.0,
+        6346.5,
+        6167.75,
+        6303.14990234375,
+        302,
+        7036.10237528051,
+        6886.408451482113,
+        6936.849291241656,
+        6622.960797131484,
         "DOWN"
       ]
     ]

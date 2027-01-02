@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274195",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "5PAISA",
     "companyName": "5paisa Capital",
     "screenerCompanyLink": "https://www.screener.in/company/5PAISA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1516.0,
+    "peRatio": 36.4,
+    "description": "Incorporated in 2007, 5paisa Capital Ltd provides broking services in the Indian capital markets [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274195: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7651,6 +7650,22 @@
         327.03502444603225,
         293.39124703477444,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        322.95001220703125,
+        296.5,
+        335.0,
+        281.54998779296875,
+        322.95001220703125,
+        338.14707538049623,
+        139159,
+        395560.0163209837,
+        24.0,
+        357.0209838613446,
+        325.2512975184611,
+        293.39124703477444,
+        "UP"
       ]
     ]
   },
@@ -9347,10 +9362,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 300.54998779296875,
-      "holdWeeks": 24,
-      "returnPct": -21.73177401224772,
+      "exitDate": "2027-01-01",
+      "exitPrice": 322.95001220703125,
+      "holdWeeks": 25,
+      "returnPct": -15.898434321085608,
       "momentumScore": 65.33018867924528,
       "fundamentalsScore": 77.14285714285714,
       "fundamentalsQuarter": "2026-06-30",

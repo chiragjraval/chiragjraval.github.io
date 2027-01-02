@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:612",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CENTURYPLY",
     "companyName": "Century Plyboard",
     "screenerCompanyLink": "https://www.screener.in/company/CENTURYPLY/consolidated/",
-    "marketCap": 13364.0,
-    "peRatio": 40.7,
-    "description": "Century Plyboards India Ltd was incorporated in January 1982 by Mr. Sajjan Bhajanka and Mr. Sanjay Agarwal. The company has a diversified portfolio & manufactures plywood, veneer, laminates, medium density fibre (MDF), particle board and allied products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CENTURYPLY.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CENTURYPLY.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 612: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -71141,6 +71142,58 @@
         638.3741625272388,
         644.3141235953065,
         635.2208236739672,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        589.0,
+        611.7000122070312,
+        580.7000122070312,
+        602.7000122070312,
+        9800,
+        651.3892905966534,
+        636.1124311421326,
+        642.6821976585113,
+        635.2208236739672,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        595.9500122070312,
+        602.9500122070312,
+        591.0,
+        592.5499877929688,
+        2610,
+        649.4897110519623,
+        634.3433161953823,
+        640.7162286441763,
+        635.2208236739672,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        589.0499877929688,
+        596.5999755859375,
+        577.0,
+        580.4500122070312,
+        4925,
+        647.415603778785,
+        632.0945586975241,
+        638.3528476074255,
+        631.3024642229705,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        578.4000244140625,
+        580.4500122070312,
+        575.7000122070312,
+        577.75,
+        2146,
+        644.7895021485201,
+        629.8830078547597,
+        635.9762653483108,
+        619.5522409940329,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274307",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "HAL",
     "companyName": "Hind.Aeronautics",
     "screenerCompanyLink": "https://www.screener.in/company/HAL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 359834.0,
+    "peRatio": 37.5,
+    "description": "Hindustan Aeronautics Ltd (HAL), a 71.64% Government-owned Maha-Ratna CPSE, designs, manufactures, upgrades and provides lifecycle MRO for aircraft, helicopters, aero -engines, avionics /accessories and aerostructures, principally for India’s armed forces. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HAL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274307: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for HAL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28086,6 +28086,58 @@
         5211.1077617532,
         5349.0540672990865,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        5678.0,
+        5679.5,
+        5595.0,
+        5645.0,
+        544178,
+        5289.153740335279,
+        5160.54211108633,
+        5228.123143645231,
+        5349.0540672990865,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        5598.0,
+        5598.0,
+        5384.5,
+        5452.0,
+        1545837,
+        5301.265358361346,
+        5169.32477339667,
+        5236.902628208163,
+        5349.0540672990865,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        5450.0,
+        5485.0,
+        5247.5,
+        5247.5,
+        1250155,
+        5308.470638425608,
+        5172.390468557585,
+        5237.318211415686,
+        5770.340131059815,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        5325.0,
+        5442.5,
+        5290.5,
+        5433.0,
+        968019,
+        5313.7266918206815,
+        5177.0222148886605,
+        5244.992007046444,
+        5770.340131059815,
+        "DOWN"
       ]
     ]
   },

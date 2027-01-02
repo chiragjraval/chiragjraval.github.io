@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273371",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "SHRIPISTON",
     "companyName": "SPR Auto Technologies",
     "screenerCompanyLink": "https://www.screener.in/company/SHRIPISTON/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 21879.0,
+    "peRatio": 36.4,
+    "description": "Shriram Pistons & Rings Ltd is primarily engaged in the manufacturing of pistons, piston pins, piston rings and engine valves for various automotive companies in the domestic and export markets. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SHRIPISTON.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1273371: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SHRIPISTON.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -33896,6 +33896,58 @@
         4304.027224970367,
         4377.299725854825,
         4131.537168682872,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        4515.0,
+        4653.89990234375,
+        4479.10009765625,
+        4624.39990234375,
+        74277,
+        4457.541777924755,
+        4310.892827820794,
+        4386.98992885439,
+        4131.537168682872,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        4629.0,
+        4740.0,
+        4592.89990234375,
+        4697.60009765625,
+        87204,
+        4468.618570947314,
+        4321.951928782479,
+        4399.170719787796,
+        4195.828516707214,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        4697.60009765625,
+        4840.0,
+        4648.5,
+        4726.7998046875,
+        137681,
+        4483.1825485572235,
+        4334.757735496891,
+        4412.018919195628,
+        4263.240708981804,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        4750.0,
+        4828.0,
+        4577.7001953125,
+        4750.5,
+        54540,
+        4496.704801554979,
+        4344.284890783778,
+        4425.292687070309,
+        4263.240708981804,
         "UP"
       ]
     ]

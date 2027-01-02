@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285201",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "VENTIVE",
     "companyName": "Ventive Hospital",
     "screenerCompanyLink": "https://www.screener.in/company/VENTIVE/consolidated/",
-    "marketCap": 12565.0,
-    "peRatio": 27.6,
-    "description": "Incorporated in 2002, Ventive Hospitality Ltd is an owner, developer and asset manager of luxury & business hotels and resorts [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285201: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1696,6 +1697,22 @@
         27.272727272727273,
         625.4806891231756,
         585.4564369140614,
+        607.8952751457128,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        539.2000122070312,
+        555.5999755859375,
+        570.0,
+        533.0999755859375,
+        539.2000122070312,
+        600.2733401611247,
+        59126,
+        316515.249394696,
+        24.358974358974358,
+        623.3049758242275,
+        583.4032423521743,
         607.8952751457128,
         "DOWN"
       ]

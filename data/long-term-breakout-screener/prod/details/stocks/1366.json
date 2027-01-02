@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1366",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "HONAUT",
     "companyName": "Honeywell Auto",
     "screenerCompanyLink": "https://www.screener.in/company/HONAUT/",
-    "marketCap": 24649.0,
-    "peRatio": 43.0,
-    "description": "Honeywell Automation India Limited (HAIL)was started in the year 1987 as a JV between Tata and Honeywell. It was known as Tata Honeywell Limited each holding 39.54% stake. Later in 2004 Honeywell Asia Pacific Inc. bought Tata's stake and the name was changed to Honeywell Automation India Limited. [1] HAIL is engaged primarily in the business of Automation & Control systems on turnkey basis and others. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1366: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22162,6 +22163,22 @@
         34253.463363896524,
         32388.26986961309,
         33297.662408321165,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        28074.75,
+        27871.05078125,
+        28537.349609375,
+        27155.0,
+        28074.75,
+        32967.08210443813,
+        1097,
+        3047.1689262509194,
+        2.6750961422290302,
+        34029.302040189796,
+        32183.0436002165,
+        32676.96196089639,
         "DOWN"
       ]
     ]

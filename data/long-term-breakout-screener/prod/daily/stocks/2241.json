@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2241",
     "type": "stock",
@@ -13,13 +13,14 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for NETWORK18.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 2241: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 9 date(s) (2000-04-28, 2000-05-05, 2000-05-12, and 6 more): calculated value must be positive (received -317.21456298828116); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 9 date(s) (2000-04-28, 2000-05-05, 2000-05-12, and 6 more): calculated value must be positive (received -317.21456298828116); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87029,6 +87030,58 @@
         24.57887495223011,
         24.916518332161097,
         25.015105126631138,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        24.719999313354492,
+        24.81999969482422,
+        23.510000228881836,
+        23.760000228881836,
+        188756,
+        25.407411792958552,
+        24.53695829641253,
+        24.871164681052107,
+        25.015105126631138,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        23.56999969482422,
+        23.829999923706055,
+        23.219999313354492,
+        23.290000915527344,
+        136865,
+        25.34555250396826,
+        24.485312846096527,
+        24.809158258874664,
+        25.015105126631138,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        23.290000915527344,
+        23.59000015258789,
+        21.860000610351562,
+        21.979999542236328,
+        167515,
+        25.276707313718052,
+        24.38235942508692,
+        24.698210858222183,
+        25.015105126631138,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        22.309999465942383,
+        22.309999465942383,
+        21.969999313354492,
+        22.139999389648438,
+        112009,
+        25.160365829491557,
+        24.287757067764083,
+        24.597888839846743,
+        24.903739037717273,
         "DOWN"
       ]
     ]

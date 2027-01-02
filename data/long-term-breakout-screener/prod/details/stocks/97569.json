@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:97569",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "DELTACORP",
     "companyName": "Delta Corp",
     "screenerCompanyLink": "https://www.screener.in/company/DELTACORP/consolidated/",
-    "marketCap": 2035.0,
-    "peRatio": 14.9,
+    "marketCap": 1961.0,
+    "peRatio": 14.4,
     "description": "Delta Corp is currently operates in the Gaming, Hospitality and online skill gaming segment.(Source : 202003-01 Annual Report Page No:113)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for DELTACORP.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16387,6 +16388,22 @@
         68.66325285784441,
         56.02274034167088,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        72.80999755859375,
+        73.91000366210938,
+        77.69999694824219,
+        72.25,
+        72.80999755859375,
+        71.99094530907753,
+        404958,
+        1492323.1864694853,
+        65.11044176706827,
+        76.65742916602957,
+        68.80390960851717,
+        56.02274034167088,
+        "UP"
       ]
     ]
   },
@@ -19454,10 +19471,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 75.20999908447266,
-      "holdWeeks": 34,
-      "returnPct": -2.8671073381808188,
+      "exitDate": "2027-01-01",
+      "exitPrice": 72.80999755859375,
+      "holdWeeks": 35,
+      "returnPct": -5.966683105221692,
       "momentumScore": 55.364583333333336,
       "fundamentalsScore": 55.47945205479452,
       "fundamentalsQuarter": "2026-03-31",

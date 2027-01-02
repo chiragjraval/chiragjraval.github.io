@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1932",
     "type": "stock",
@@ -19,7 +19,7 @@
       "Failed to fetch Screener market cap for company 1932: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20901,6 +20901,22 @@
         514.8455458750592,
         532.4866000409077,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        702.8499755859375,
+        691.0499877929688,
+        739.0,
+        660.0499877929688,
+        702.8499755859375,
+        550.7161628789416,
+        250198,
+        65289.90328600547,
+        81.39669485968759,
+        576.753914439769,
+        520.5398377149772,
+        532.4866000409077,
+        "UP"
       ]
     ]
   },
@@ -25145,10 +25161,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 692.2999877929688,
-      "holdWeeks": 0,
-      "returnPct": -4.635308746914923,
+      "exitDate": "2027-01-01",
+      "exitPrice": 702.8499755859375,
+      "holdWeeks": 1,
+      "returnPct": -3.18204232146303,
       "momentumScore": 86.45619716995051,
       "fundamentalsScore": 69.87951807228916,
       "fundamentalsQuarter": "2026-09-30",

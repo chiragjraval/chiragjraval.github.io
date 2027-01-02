@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:458",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BHARATFORG",
     "companyName": "Bharat Forge",
     "screenerCompanyLink": "https://www.screener.in/company/BHARATFORG/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 89588.0,
+    "peRatio": 89.5,
+    "description": "Bharat Forge is engaged in the manufacturing and selling of forged and machined components for the auto and industrial sectors. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 39 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 458: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25908,6 +25907,22 @@
         1754.9753260657556,
         2083.424389796707,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1829.4000244140625,
+        1865.0,
+        1870.0,
+        1770.0,
+        1829.4000244140625,
+        1809.729701009559,
+        6436825,
+        5980655.706489168,
+        23.242917826966522,
+        1869.8284811008527,
+        1755.564528965138,
+        2083.424389796707,
+        "DOWN"
       ]
     ]
   },
@@ -30215,7 +30230,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.089059709551645,
-      "observedAdjCloseRatio": 2.0890594762693038,
+      "observedAdjCloseRatio": 2.0890599666529814,
       "symbol": "BHARATFORG.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2453,

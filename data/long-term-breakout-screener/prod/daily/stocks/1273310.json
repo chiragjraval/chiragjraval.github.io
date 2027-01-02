@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273310",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "CCAVENUE",
     "companyName": "AvenuesAI",
     "screenerCompanyLink": "https://www.screener.in/company/CCAVENUE/consolidated/",
-    "marketCap": 3825.0,
-    "peRatio": 13.0,
+    "marketCap": 3768.0,
+    "peRatio": 12.8,
     "description": "Incorporated in 2017, Infibeam Avenues Ltd is in the business of software development services, maintenance, web development, payment gateway services, e-commerce and other ancillary services [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for CCAVENUE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -34481,6 +34482,58 @@
         124.64007678655712,
         110.00158929611939,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        112.04000091552734,
+        112.04000091552734,
+        109.12000274658203,
+        110.05999755859375,
+        343980,
+        126.66880706702455,
+        121.955969581688,
+        124.06830897369582,
+        110.00158929611939,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        110.20999908447266,
+        110.33000183105469,
+        108.0,
+        108.08999633789062,
+        385706,
+        126.02806960679044,
+        121.40867665691592,
+        123.44170847817405,
+        120.8579340625714,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        108.69000244140625,
+        111.0,
+        106.0,
+        106.61000061035156,
+        794155,
+        125.43873354377907,
+        120.80441482723295,
+        122.78164150296533,
+        120.52363983233965,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        107.25,
+        109.45999908447266,
+        105.01000213623047,
+        108.72000122070312,
+        3354208,
+        124.8121165061592,
+        120.18502609425246,
+        122.23020462915113,
+        119.39127554392991,
+        "DOWN"
       ]
     ]
   },

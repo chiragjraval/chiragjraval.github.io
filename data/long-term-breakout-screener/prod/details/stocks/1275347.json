@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275347",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "DCXINDIA",
     "companyName": "DCX Systems",
     "screenerCompanyLink": "https://www.screener.in/company/DCXINDIA/consolidated/",
-    "marketCap": 1607.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2011, Dcx Systems Ltd is in the business of System Integration and Cable & Wire Harnessing [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275347: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3488,6 +3489,22 @@
         20.8994708994709,
         187.15452305494824,
         170.10448465897426,
+        179.82259399783692,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        139.75999450683594,
+        146.5,
+        149.9499969482422,
+        135.35000610351562,
+        139.75999450683594,
+        175.57057632625546,
+        1147219,
+        7131819.757886036,
+        10.0,
+        185.69552203115586,
+        168.7415639313092,
         179.82259399783692,
         "DOWN"
       ]

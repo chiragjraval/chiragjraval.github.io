@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:55705",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "RTNINDIA",
     "companyName": "RattanIndia Ent",
     "screenerCompanyLink": "https://www.screener.in/company/RTNINDIA/consolidated/",
-    "marketCap": 3178.0,
+    "marketCap": 3203.0,
     "peRatio": null,
     "description": "RattanIndia Enterprises Limited is the flagship company of Rattanindia Group. RattanIndia Enterprises Limited comprises of tech focussed new age businesses including e-commerce, electric vehicles,  and drones.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -46192,6 +46193,58 @@
         24.103730548522535,
         24.462111906207234,
         25.205483522401153,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        23.010000228881836,
+        23.149999618530273,
+        22.799999237060547,
+        22.969999313354492,
+        1218201,
+        24.88132856265178,
+        24.052603830425987,
+        24.403597686879678,
+        25.192017990641276,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        23.0,
+        23.110000610351562,
+        22.950000762939453,
+        23.010000228881836,
+        426205,
+        24.811864721385106,
+        24.009364494446125,
+        24.34894680617388,
+        25.073317347430418,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        23.100000381469727,
+        23.200000762939453,
+        22.010000228881836,
+        22.1299991607666,
+        1512594,
+        24.74865437007351,
+        23.93095805265929,
+        24.261929251452028,
+        24.80098565083435,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        22.200000762939453,
+        22.350000381469727,
+        21.979999542236328,
+        22.15999984741211,
+        950927,
+        24.654589507775324,
+        23.85444987577996,
+        24.179500647372034,
+        24.252386853054382,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:463",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "BHARATRAS",
     "companyName": "Bharat Rasayan",
     "screenerCompanyLink": "https://www.screener.in/company/BHARATRAS/",
-    "marketCap": 1538.0,
-    "peRatio": 11.1,
-    "description": "Bharat Rasayan Ltd is engaged in manufacturing Technical Grade Pesticides and Intermediates used in the agro-chemical industry. It was incorporated in 1989. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for BHARATRAS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BHARATRAS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 463: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79045,6 +79046,58 @@
         907.2619686763829,
         921.5884024664399,
         789.3550565654434,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        905.0499877929688,
+        945.9500122070312,
+        886.3499755859375,
+        925.3499755859375,
+        80856,
+        941.3009845406466,
+        906.4418905159733,
+        921.7359151377927,
+        794.6620283258912,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        925.0,
+        925.5999755859375,
+        892.2000122070312,
+        902.8499755859375,
+        31181,
+        940.6852586992854,
+        905.8833854842501,
+        920.9952900573279,
+        794.6620283258912,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        902.0,
+        936.8499755859375,
+        895.5999755859375,
+        911.4500122070312,
+        42712,
+        940.5348554399385,
+        905.4801145078457,
+        920.6209654357476,
+        796.4267333614524,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        919.9000244140625,
+        930.9000244140625,
+        907.0,
+        919.9000244140625,
+        18914,
+        940.1570189291199,
+        905.5397178604792,
+        920.5926932388188,
+        803.9615868807759,
         "UP"
       ]
     ]

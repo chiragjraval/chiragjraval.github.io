@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1320",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "HSCL",
     "companyName": "Himadri Special",
     "screenerCompanyLink": "https://www.screener.in/company/HSCL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 28455.0,
+    "peRatio": 33.3,
+    "description": "Himadri Speciality Chemical is primarily engaged in the manufacturing of carbon materials and chemicals. [1] It is the No.1 coal pitch manufacturer in India and is the only company to manufacture advanced carbon material in India. It is also the largest player of Naphthalene and SNF in India. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HSCL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1320: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for HSCL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -84844,6 +84844,58 @@
         580.9300296527217,
         546.7378771373917,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        551.0,
+        551.4000244140625,
+        543.7000122070312,
+        547.5,
+        38984,
+        590.8264676488968,
+        572.0874700075738,
+        579.6190480977131,
+        546.7378771373917,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        551.0,
+        589.0,
+        548.4500122070312,
+        554.3499755859375,
+        437030,
+        590.7548414665872,
+        571.1605108781407,
+        578.6281040776435,
+        546.7378771373917,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        556.8499755859375,
+        567.25,
+        532.0,
+        538.0,
+        188743,
+        589.8330829777015,
+        569.624804569194,
+        577.0348450942065,
+        599.2701567942286,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        536.4500122070312,
+        572.0,
+        525.7999877929688,
+        567.7000122070312,
+        166335,
+        589.1337463903405,
+        567.9061843034597,
+        576.668773216278,
+        599.2701567942286,
+        "DOWN"
       ]
     ]
   },

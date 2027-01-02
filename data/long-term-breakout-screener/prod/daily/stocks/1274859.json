@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274859",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "UFBL",
     "companyName": "United Foodbrands",
     "screenerCompanyLink": "https://www.screener.in/company/UFBL/consolidated/",
-    "marketCap": 2036.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2006, Barbeque Nation Hospitality Ltd is in the business of operating a casual dining restaurant chain. [1]",
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274859: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18398,6 +18400,58 @@
         570.579801427631,
         542.0642738239237,
         555.7390008728397,
+        576.6328006599614,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        517.9000244140625,
+        532.0999755859375,
+        505.5,
+        521.2999877929688,
+        16108,
+        569.0707886495253,
+        540.6303807327895,
+        554.3884513402958,
+        576.6328006599614,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        518.7000122070312,
+        528.8499755859375,
+        506.0,
+        510.25,
+        12065,
+        567.493501862718,
+        539.2723265864056,
+        552.657531679892,
+        576.6328006599614,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        506.6499938964844,
+        514.7999877929688,
+        505.20001220703125,
+        512.25,
+        9367,
+        565.4270895462572,
+        537.9361573950576,
+        551.0729225944061,
+        576.6328006599614,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        506.04998779296875,
+        521.0,
+        506.0,
+        514.1500244140625,
+        39056,
+        563.6848507405216,
+        536.6837590658397,
+        549.6249658030201,
         576.6328006599614,
         "DOWN"
       ]

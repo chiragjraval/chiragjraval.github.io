@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273372",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "UNITEDPOLY",
     "companyName": "United Polyfab",
     "screenerCompanyLink": "https://www.screener.in/company/UNITEDPOLY/",
-    "marketCap": 1470.0,
-    "peRatio": 47.6,
-    "description": "Incorporated in 2010, United Polyfab Gujarat Ltd is in the business of Fabrics Manufacturing and Spinning & Weaving of Yarn [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for UNITEDPOLY.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for UNITEDPOLY.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273372: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -31400,6 +31401,58 @@
         51.52494311063815,
         53.1815139897909,
         49.40256131260868,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        57.68000030517578,
+        58.95000076293945,
+        56.709999084472656,
+        58.0,
+        165926,
+        54.759475082882076,
+        51.72827863902382,
+        53.370474225485374,
+        49.40256131260868,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        58.0,
+        58.880001068115234,
+        57.209999084472656,
+        57.869998931884766,
+        462482,
+        54.921064337204946,
+        51.943248068257105,
+        53.54692617475594,
+        49.47367568726344,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        58.25,
+        58.45000076293945,
+        50.0,
+        51.599998474121094,
+        326932,
+        55.05945400095924,
+        51.86704226165879,
+        53.470576068848686,
+        49.47367568726344,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        51.599998474121094,
+        59.5,
+        49.380001068115234,
+        57.779998779296875,
+        1182415,
+        55.23359305974516,
+        51.76951123446101,
+        53.63957303788587,
+        49.47367568726344,
         "UP"
       ]
     ]

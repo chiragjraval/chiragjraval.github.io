@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274309",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SANDHAR",
     "companyName": "Sandhar Tech",
     "screenerCompanyLink": "https://www.screener.in/company/SANDHAR/consolidated/",
-    "marketCap": 2800.0,
-    "peRatio": 14.6,
-    "description": "Sandhar Technologies Ltd and its joint ventures are primarily engaged in the manufacturing and assembling of automotive components for the automotive industry in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274309: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7329,6 +7330,22 @@
         574.5956374364357,
         522.8671440524258,
         612.7061851422606,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        464.1499938964844,
+        465.0,
+        472.45001220703125,
+        456.0,
+        464.1499938964844,
+        541.5774265308137,
+        268405,
+        1120542.5261188748,
+        2.558139534883721,
+        570.5899266431256,
+        520.2449031091935,
+        597.9555709004954,
         "DOWN"
       ]
     ]

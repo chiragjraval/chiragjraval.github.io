@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2014",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for MARICO.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 2014: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25636,6 +25637,22 @@
         807.6893991503184,
         840.0387744176534,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        937.0499877929688,
+        952.0499877929688,
+        958.9000244140625,
+        924.0999755859375,
+        937.0499877929688,
+        832.181387455204,
+        6086326,
+        9173361.940169618,
+        60.95684182442154,
+        847.1973697323955,
+        812.2545197948525,
+        840.0387744176534,
+        "UP"
       ]
     ]
   },
@@ -30336,10 +30353,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 950.0,
-      "holdWeeks": 4,
-      "returnPct": 3.244033559086801,
+      "exitDate": "2027-01-01",
+      "exitPrice": 937.0499877929688,
+      "holdWeeks": 5,
+      "returnPct": 1.836653038146463,
       "momentumScore": 53.15833300533328,
       "fundamentalsScore": 88.55421686746988,
       "fundamentalsQuarter": "2026-09-30",

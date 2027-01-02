@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285887",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "AYE",
     "companyName": "Aye Finance",
     "screenerCompanyLink": "https://www.screener.in/company/AYE/",
-    "marketCap": 2712.0,
-    "peRatio": 9.35,
-    "description": "Incorporated in 1993, Aye Finance Limited is an NBFC offers secured and unsecured small business loans for working capital, including mortgage loans, Property Loans, secured and unsecured hypothecation loans, primarily to micro-scale MSMEs. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285887: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2773,6 +2774,58 @@
         133.71501522629399,
         136.39305836861485,
         129.6284093226296,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        115.16000366210938,
+        115.16000366210938,
+        109.5,
+        110.93000030517578,
+        703725,
+        139.03426723986144,
+        132.76540678604715,
+        135.3945070720094,
+        129.6284093226296,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        111.0,
+        112.08000183105469,
+        108.75,
+        110.20999908447266,
+        905969,
+        137.9772372238298,
+        131.82362612777078,
+        134.40687930779228,
+        127.28897848015083,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        110.0999984741211,
+        111.83000183105469,
+        105.9000015258789,
+        106.94999694824219,
+        601965,
+        136.951855443721,
+        130.80701339828482,
+        133.33013882310405,
+        125.83058157818067,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        106.41000366210938,
+        112.62999725341797,
+        105.0,
+        112.05000305175781,
+        805641,
+        135.99805708331695,
+        129.79497365717563,
+        132.49562369481598,
+        125.83058157818067,
         "DOWN"
       ]
     ]

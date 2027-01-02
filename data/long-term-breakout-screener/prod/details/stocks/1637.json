@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1637",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "JMFINANCIL",
     "companyName": "JM Financial",
     "screenerCompanyLink": "https://www.screener.in/company/JMFINANCIL/consolidated/",
-    "marketCap": 10230.0,
-    "peRatio": 9.98,
+    "marketCap": 10869.0,
+    "peRatio": 10.6,
     "description": "JM Financial Ltd is an integrated and diversified financial services group. Its primary businesses include mortgage lending, distressed credit, asset management. It is also engaged in investment banking and the management of private equity funds. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for JMFINANCIL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16912,6 +16913,22 @@
         27.626459143968873,
         128.5871756977459,
         119.49818173754551,
+        129.03402835061118,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        111.41000366210938,
+        106.75,
+        112.5,
+        105.80000305175781,
+        111.41000366210938,
+        123.0492085471933,
+        8910575,
+        14183234.897844255,
+        28.81438289601555,
+        127.95630606254016,
+        118.96099825967148,
         129.03402835061118,
         "DOWN"
       ]

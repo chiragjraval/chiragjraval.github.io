@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3384",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TCPLPACK",
     "companyName": "TCPL Packaging",
     "screenerCompanyLink": "https://www.screener.in/company/TCPLPACK/",
-    "marketCap": 4454.0,
-    "peRatio": 32.4,
-    "description": "Incorporated in 1987, TCPL Packaging Ltd manufactures paperboard-based packaging materials and flexible packaging products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3384: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -81956,6 +81957,58 @@
         4197.540412944823,
         4291.657471554988,
         4188.454167956093,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        4824.2998046875,
+        4894.60009765625,
+        4725.0498046875,
+        4792.75,
+        2839,
+        4412.810629675252,
+        4218.2270557582615,
+        4311.308158944988,
+        4221.866026551109,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        4880.0,
+        4946.2001953125,
+        4700.0,
+        4752.2998046875,
+        1100,
+        4433.727867543379,
+        4237.120112395192,
+        4328.601948974106,
+        4221.866026551109,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        4735.60009765625,
+        4914.0,
+        4638.7001953125,
+        4872.25,
+        912,
+        4452.562068816188,
+        4252.868350940969,
+        4349.921480386886,
+        4221.866026551109,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        4898.75,
+        4949.0,
+        4744.0,
+        4771.9501953125,
+        360,
+        4472.030222980259,
+        4272.128415609951,
+        4366.4716260702435,
+        4222.220349224899,
         "UP"
       ]
     ]

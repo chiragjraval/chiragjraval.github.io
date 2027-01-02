@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2251",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "NLCINDIA",
     "companyName": "NLC India",
     "screenerCompanyLink": "https://www.screener.in/company/NLCINDIA/consolidated/",
-    "marketCap": 30333.0,
-    "peRatio": 7.73,
-    "description": "NLC India is engaged in the business of mining of lignite and generation of power by using lignite as well as Renewable Energy Sources.(Source : 202003 Annual Report Page No:89)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2251: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -101377,6 +101379,58 @@
         231.69181261252132,
         234.89749294626253,
         235.87055782710686,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        220.0500030517578,
+        220.25,
+        216.89999389648438,
+        218.6999969482422,
+        35591,
+        238.16698404354773,
+        231.1117412903238,
+        234.26229702477153,
+        235.87055782710686,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        219.0,
+        219.75,
+        216.0,
+        218.0,
+        45013,
+        237.44474937517333,
+        230.5191239848209,
+        233.6245598865452,
+        235.87055782710686,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        219.0,
+        220.5500030517578,
+        205.10000610351562,
+        206.25,
+        188410,
+        236.78221030366686,
+        229.52229583261285,
+        232.55104773413169,
+        234.69756837542297,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        208.10000610351562,
+        213.0,
+        206.25,
+        208.75,
+        79358,
+        235.84957460548384,
+        228.60965678035353,
+        231.61767331318535,
+        231.33530741800763,
         "DOWN"
       ]
     ]

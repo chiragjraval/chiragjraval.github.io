@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1973",
     "type": "stock",
@@ -8,20 +8,20 @@
     "companyCode": "M&M",
     "companyName": "M & M",
     "screenerCompanyLink": "https://www.screener.in/company/M&M/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 431169.0,
+    "peRatio": 21.5,
+    "description": "Mahindra & Mahindra Ltd is one of the most diversified automobile company in India with presence across 2-wheelers, 3-wheelers, PVs, CVs, tractors & earthmovers. It also has presence across financial services, auto components, hospitality, infrastructure, retail, logistics, steel trading and processing, IT businesses, agri, aerospace, consulting services, defence, energy and industrial equipment through its subsidiaries and group companies. It was incorporated in 1945 by Ghulam Mohammad and two Mahindra Brothers (KC & JC Mahindra) and was later renamed as Mahindra & Mahindra in 1948. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 34 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 2:1 on 2005-09-01 matched multiple price boundaries; left unchanged.",
       "Yahoo split 2:1 on 2010-03-29 matched multiple price boundaries; left unchanged.",
       "Yahoo split 2:1 on 2017-12-21 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for M&M.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1973: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for M&M.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25895,6 +25895,22 @@
         3146.681247691694,
         2970.9671010466895,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        3480.300048828125,
+        3455.0,
+        3514.89990234375,
+        3350.0,
+        3480.300048828125,
+        3244.849138161934,
+        5635539,
+        11736590.573175471,
+        61.79338748288983,
+        3325.2876416260324,
+        3154.6545320959412,
+        2970.9671010466895,
+        "UP"
       ]
     ]
   },
@@ -30946,10 +30962,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 3442.0,
-      "holdWeeks": 4,
-      "returnPct": -3.0422535211267587,
+      "exitDate": "2027-01-01",
+      "exitPrice": 3480.300048828125,
+      "holdWeeks": 5,
+      "returnPct": -1.9633789062500018,
       "momentumScore": 62.87693107546049,
       "fundamentalsScore": 77.71084337349397,
       "fundamentalsQuarter": "2026-09-30",

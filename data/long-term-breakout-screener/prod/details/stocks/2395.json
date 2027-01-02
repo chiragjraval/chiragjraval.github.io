@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2395",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "PANAMAPET",
     "companyName": "Panama Petrochem",
     "screenerCompanyLink": "https://www.screener.in/company/PANAMAPET/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2509.0,
+    "peRatio": 3.75,
+    "description": "Panama Petrochem Ltd. was incorporated in 1982 by Amirali E Rayani and is engaged in the conversion and manufacturing of crude oil derivatives to 80+ specialty products across segments. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 3 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PANAMAPET.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2395: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for PANAMAPET.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20901,6 +20900,22 @@
         391.0436201871485,
         364.21633534533913,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        413.6499938964844,
+        428.6499938964844,
+        437.54998779296875,
+        401.8999938964844,
+        413.6499938964844,
+        407.8406371010449,
+        33100,
+        112287.7630354552,
+        39.4221781096722,
+        431.46998561924136,
+        391.46936033261267,
+        364.21633534533913,
+        "UP"
       ]
     ]
   },
@@ -25055,10 +25070,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 429.6499938964844,
-      "holdWeeks": 26,
-      "returnPct": -14.480493806492678,
+      "exitDate": "2027-01-01",
+      "exitPrice": 413.6499938964844,
+      "holdWeeks": 27,
+      "returnPct": -17.665207220979042,
       "momentumScore": 91.1184236453202,
       "fundamentalsScore": 64.19753086419753,
       "fundamentalsQuarter": "2026-03-31",
@@ -25211,10 +25226,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 429.6499938964844,
-      "holdWeeks": 30,
-      "returnPct": 23.729299898195656,
+      "exitDate": "2027-01-01",
+      "exitPrice": 413.6499938964844,
+      "holdWeeks": 31,
+      "returnPct": 19.1216685087068,
       "momentumScore": 64.31119642202228,
       "fundamentalsScore": 64.19753086419753,
       "fundamentalsQuarter": "2026-03-31",

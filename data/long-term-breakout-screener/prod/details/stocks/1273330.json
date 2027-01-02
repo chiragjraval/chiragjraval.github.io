@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273330",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "RPEL",
     "companyName": "Raghav Product.",
     "screenerCompanyLink": "https://www.screener.in/company/RPEL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9320.0,
+    "peRatio": 132.0,
+    "description": "Incorporated in 2009, Raghav Productivity Enhancers Ltd manufactures ramming mass for induction furnaces and quartz powder. It sells its products under the brand name of “Raghav” . [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for RPEL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1273330: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for RPEL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8979,6 +8979,22 @@
         1325.6876100163668,
         1540.2503087830273,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2023.1500244140625,
+        1991.75,
+        2027.0,
+        1922.5,
+        2023.1500244140625,
+        1440.820259449848,
+        30153,
+        42444.23132754097,
+        75.14071294559099,
+        1512.4462906253523,
+        1349.0920174667056,
+        1540.2503087830273,
+        "UP"
       ]
     ]
   },
@@ -10618,10 +10634,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2001.8499755859375,
-      "holdWeeks": 28,
-      "returnPct": 77.99759321828958,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2023.1500244140625,
+      "holdWeeks": 29,
+      "returnPct": 79.89152007248784,
       "momentumScore": 50.994035785288276,
       "fundamentalsScore": 80.64516129032259,
       "fundamentalsQuarter": "2026-03-31",
@@ -10657,10 +10673,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2001.8499755859375,
-      "holdWeeks": 2,
-      "returnPct": -3.2922717108242794,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2023.1500244140625,
+      "holdWeeks": 3,
+      "returnPct": -2.2632838447312786,
       "momentumScore": 82.04158790170132,
       "fundamentalsScore": 81.81818181818181,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2558",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "PRESTIGE",
     "companyName": "Prestige Estates",
     "screenerCompanyLink": "https://www.screener.in/company/PRESTIGE/consolidated/",
-    "marketCap": 71654.0,
-    "peRatio": 76.8,
-    "description": "Prestige Estate Projects has diversified business model across various segments, viz Residential, Office, Retail, Hospitality, Property Management and Warehouses with operations in more than 12 major locations in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2558: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -51847,6 +51849,58 @@
         1629.0570647497057,
         1660.3435817758234,
         1814.06047240668,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1655.5,
+        1674.9000244140625,
+        1639.300048828125,
+        1674.9000244140625,
+        217492,
+        1683.5917457607675,
+        1629.4587503998398,
+        1660.9144226635976,
+        1814.06047240668,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1658.199951171875,
+        1667.4000244140625,
+        1638.5,
+        1648.0,
+        255725,
+        1682.9567762961908,
+        1629.8133092076894,
+        1660.4079747160058,
+        1807.7281535461204,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1653.0,
+        1698.5999755859375,
+        1634.5999755859375,
+        1634.5999755859375,
+        1926942,
+        1683.570235091867,
+        1630.0010216146795,
+        1659.3958963187483,
+        1807.7281535461204,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1652.0,
+        1670.0,
+        1616.800048828125,
+        1670.0,
+        369187,
+        1683.0380690098332,
+        1629.4833364073636,
+        1659.8117435219347,
+        1802.0103042502872,
         "DOWN"
       ]
     ]

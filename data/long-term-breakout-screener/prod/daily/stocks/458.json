@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:458",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BHARATFORG",
     "companyName": "Bharat Forge",
     "screenerCompanyLink": "https://www.screener.in/company/BHARATFORG/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 89588.0,
+    "peRatio": 89.5,
+    "description": "Bharat Forge is engaged in the manufacturing and selling of forged and machined components for the auto and industrial sectors. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 39 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 458: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100549,6 +100548,58 @@
         1852.4424200434019,
         1789.1861571584905,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1865.0,
+        1868.4000244140625,
+        1841.9000244140625,
+        1863.199951171875,
+        1124558,
+        1877.5457794149463,
+        1827.902979876146,
+        1852.8642840092245,
+        1789.1861571584905,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1849.0,
+        1870.0,
+        1830.0,
+        1842.5,
+        753087,
+        1877.2498664967131,
+        1827.9852159594345,
+        1852.457841499059,
+        1789.1861571584905,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1840.0,
+        1858.4000244140625,
+        1770.0,
+        1770.0,
+        3942728,
+        1876.510657003276,
+        1825.7112859218098,
+        1849.2242006559588,
+        1971.190701910948,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1775.0,
+        1829.4000244140625,
+        1775.0,
+        1829.4000244140625,
+        616452,
+        1874.6631812154637,
+        1823.722608042523,
+        1848.446781979806,
+        1961.3116402647752,
+        "DOWN"
       ]
     ]
   },
@@ -100564,7 +100615,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.089059709551645,
-      "observedAdjCloseRatio": 2.0890594762693038,
+      "observedAdjCloseRatio": 2.0890599666529814,
       "symbol": "BHARATFORG.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2453,

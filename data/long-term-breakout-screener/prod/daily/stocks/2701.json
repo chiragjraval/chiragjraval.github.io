@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2701",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RAYMOND",
     "companyName": "Raymond",
     "screenerCompanyLink": "https://www.screener.in/company/RAYMOND/consolidated/",
-    "marketCap": 7127.0,
-    "peRatio": 134.0,
+    "marketCap": 7733.0,
+    "peRatio": 145.0,
     "description": "Raymond Limited incorporated in 1925 is a diversified group with interests in Textile & Apparel sectors as well as presence across diverse segments such as Real Estate, FMCG, Engineering in national and international markets 55+ Countries including the USA, Europe, Japan & Middle East. The Company has a retail network of 1,638 stores, including 1,589 stores in about 600 towns and cities in India and 49 overseas stores in nine countries. It is one of the largest vertically and horizontally integrated manufacturers of worsted suiting fabric in the world. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 28 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100702,6 +100703,58 @@
         1118.4187329740578,
         1152.4306143298738,
         1288.5656669196032,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1065.0,
+        1103.4000244140625,
+        1055.0,
+        1068.9000244140625,
+        89279,
+        1176.0129123624931,
+        1115.9317238378203,
+        1149.1549049214107,
+        1266.5791197588928,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1060.0,
+        1099.0,
+        1060.0,
+        1084.0999755859375,
+        80532,
+        1172.9927981521992,
+        1113.7383229030038,
+        1146.6037312219805,
+        1259.8411967966754,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1098.800048828125,
+        1123.0,
+        1030.699951171875,
+        1092.5999755859375,
+        142764,
+        1171.0322962638777,
+        1110.4819161684497,
+        1144.4859368833122,
+        1259.8411967966754,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1075.0,
+        1125.0,
+        1065.5999755859375,
+        1123.5999755859375,
+        131926,
+        1169.227108175098,
+        1108.7218400671748,
+        1143.6668795775329,
+        1259.8411967966754,
         "DOWN"
       ]
     ]

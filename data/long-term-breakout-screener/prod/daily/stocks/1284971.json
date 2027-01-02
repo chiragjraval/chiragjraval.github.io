@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284971",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "KROSS",
     "companyName": "Kross Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/KROSS/",
-    "marketCap": 1700.0,
-    "peRatio": 24.5,
-    "description": "Incorporated in 1991, Kross Ltd manufactures high performance and safety critical components for the commercial vehicle, tractor and trailer axle industry [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284971: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7361,6 +7363,58 @@
         260.0578965556125,
         265.7874950691714,
         281.63205227534723,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        256.45001220703125,
+        258.3999938964844,
+        251.3000030517578,
+        252.35000610351562,
+        288592,
+        273.2141112016433,
+        259.71444975153975,
+        265.2605347175771,
+        281.63205227534723,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        252.85000610351562,
+        261.70001220703125,
+        251.6999969482422,
+        254.64999389648438,
+        546285,
+        272.76257790773695,
+        259.4001574847438,
+        264.8444350775343,
+        281.63205227534723,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        255.0,
+        255.64999389648438,
+        241.10000610351562,
+        241.85000610351562,
+        415550,
+        272.0914961818055,
+        258.68250448940154,
+        263.9426927648277,
+        281.63205227534723,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        242.0,
+        244.39999389648438,
+        237.0500030517578,
+        243.8000030517578,
+        499784,
+        271.00555491571447,
+        257.83417109969,
+        263.15278336431516,
+        278.47090722404135,
         "DOWN"
       ]
     ]

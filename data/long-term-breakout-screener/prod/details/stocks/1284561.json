@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284561",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ASKAUTOLTD",
     "companyName": "ASK Automotive",
     "screenerCompanyLink": "https://www.screener.in/company/ASKAUTOLTD/consolidated/",
-    "marketCap": 12389.0,
-    "peRatio": 36.6,
-    "description": "Incorporated in 1988, ASK Automotive Limited is a manufacturer of Advance Braking Systems for two-wheelers in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284561: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2642,6 +2643,22 @@
         526.9037468851942,
         524.6451279647748,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        627.0,
+        608.0,
+        641.25,
+        603.5499877929688,
+        627.0,
+        550.7456578190704,
+        660914,
+        1633679.1629273053,
+        84.67153284671532,
+        572.9954010468638,
+        529.9094818227541,
+        524.6451279647748,
+        "UP"
       ]
     ]
   },
@@ -3161,10 +3178,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 609.75,
-      "holdWeeks": 19,
-      "returnPct": -6.040528772580633,
+      "exitDate": "2027-01-01",
+      "exitPrice": 627.0,
+      "holdWeeks": 20,
+      "returnPct": -3.3823887501567174,
       "momentumScore": 93.5344827586207,
       "fundamentalsScore": 95.83333333333334,
       "fundamentalsQuarter": "2026-06-30",
@@ -3200,10 +3217,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 609.75,
-      "holdWeeks": 20,
-      "returnPct": 13.971962616822431,
+      "exitDate": "2027-01-01",
+      "exitPrice": 627.0,
+      "holdWeeks": 21,
+      "returnPct": 17.196261682242998,
       "momentumScore": 68.26086956521739,
       "fundamentalsScore": 95.83333333333334,
       "fundamentalsQuarter": "2026-06-30",
@@ -3239,10 +3256,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 609.75,
-      "holdWeeks": 21,
-      "returnPct": 18.6284046692607,
+      "exitDate": "2027-01-01",
+      "exitPrice": 627.0,
+      "holdWeeks": 22,
+      "returnPct": 21.98443579766538,
       "momentumScore": 72.80701754385964,
       "fundamentalsScore": 95.83333333333334,
       "fundamentalsQuarter": "2026-06-30",

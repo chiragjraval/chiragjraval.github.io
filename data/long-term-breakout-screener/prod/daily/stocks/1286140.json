@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286140",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PERNIASPOP",
     "companyName": "Purple Style",
     "screenerCompanyLink": "https://www.screener.in/company/PERNIASPOP/consolidated/",
-    "marketCap": 3946.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in August 2015, Purple Style Labs Limited currently owns and operates a multi-brand luxury omni-channel fashion platform, Pernia’s Pop-Up Shop (PPUS). [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286140: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -993,6 +994,58 @@
         515.7105771890746,
         466.7959134184043,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        478.3500061035156,
+        483.20001220703125,
+        459.0,
+        477.04998779296875,
+        212990,
+        527.1317352002606,
+        498.18700615973034,
+        514.1944756441293,
+        466.7959134184043,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        475.29998779296875,
+        499.45001220703125,
+        475.29998779296875,
+        483.6000061035156,
+        39845,
+        526.0461774358201,
+        497.2894760277005,
+        512.9946925248895,
+        466.7959134184043,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        481.8999938964844,
+        487.3500061035156,
+        463.45001220703125,
+        476.1499938964844,
+        57364,
+        524.5286805208278,
+        495.96243823081153,
+        511.54980238259907,
+        466.7959134184043,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        475.75,
+        480.0,
+        458.04998779296875,
+        460.29998779296875,
+        91542,
+        522.7824577553052,
+        494.4756754685432,
+        509.54000573202535,
+        557.3317864657818,
+        "DOWN"
       ]
     ]
   },

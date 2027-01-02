@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286327",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MILEGEARS",
     "companyName": "Milestone Gears",
     "screenerCompanyLink": "https://www.screener.in/company/MILEGEARS/",
-    "marketCap": 3321.0,
-    "peRatio": 81.2,
-    "description": "Milestone Gears Limited is a leading manufacturer of high-precision transmission components used in tractors, construction equipment, electric vehicles (EVs), locomotives, windmills and other heavy industries. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE history quality issue: too_short."
+      "NSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286327: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -60,6 +61,22 @@
         259.3500061035156,
         null,
         474052,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        267.70001220703125,
+        259.25,
+        272.04998779296875,
+        228.5500030517578,
+        267.70001220703125,
+        null,
+        490567,
         null,
         null,
         null,
@@ -112,6 +129,26 @@
         0
       ],
       [
+        "2025-09-30",
+        173.41,
+        60.9,
+        15.88,
+        3.96,
+        105.60669,
+        27.537508000000003,
+        6.867036,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
         "2026-06-30",
         229.12,
         59.75,
@@ -124,6 +161,26 @@
         null,
         null,
         null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0
+      ],
+      [
+        "2026-09-30",
+        229.79,
+        62.14,
+        20.28,
+        6.11,
+        142.791506,
+        46.601412,
+        14.040169,
+        800.3499999999999,
+        481.763419,
+        153.58713,
+        46.877676,
         null,
         null,
         null,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2006",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "MARATHON",
     "companyName": "Marathon Nextgen",
     "screenerCompanyLink": "https://www.screener.in/company/MARATHON/consolidated/",
-    "marketCap": 2658.0,
-    "peRatio": 15.4,
+    "marketCap": 2597.0,
+    "peRatio": 15.0,
     "description": "Marathon Nextgen Realty Ltd was incorporated in 1978. It is primarily engaged in the business of construction, development and sale of commercial and residential real estate projects. The co. is entering into new areas like SEZs, townships, infrastructure development, entertainment and leisure, education, hospitality and the capital markets. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -23,7 +23,7 @@
       "weekly supertrend set to null on 6 date(s) (2002-09-20, 2002-09-27, 2002-10-04, and 3 more): calculated value must be positive (received -0.011853001266717914); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20457,6 +20457,22 @@
         420.4009744116772,
         460.0114874385671,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        379.1000061035156,
+        401.1499938964844,
+        413.1000061035156,
+        359.0,
+        379.1000061035156,
+        434.97815560662366,
+        349477,
+        80831.45361036145,
+        31.99286673058485,
+        456.1537497649559,
+        417.9930930621997,
+        460.0114874385671,
+        "DOWN"
       ]
     ]
   },
@@ -22606,6 +22622,12 @@
     {
       "peakDate": "2026-09-11",
       "peakPrice": 466.1000061035156,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 453.25,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

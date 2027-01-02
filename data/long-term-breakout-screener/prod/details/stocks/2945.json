@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2945",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SESHAPAPER",
     "companyName": "Seshasayee Paper",
     "screenerCompanyLink": "https://www.screener.in/company/SESHAPAPER/consolidated/",
-    "marketCap": 1261.0,
-    "peRatio": 10.6,
-    "description": "Seshasayee Paper & Boards is engaged in the business of manufacture and sale of printing and writing paper. SPBL is the flagship company of SPB-ESVIN Group headquarted at Chennai. The company was incorporated in the year 1960, Seshasayee Paper has six decades of experience in the Indian paper industry.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2945: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20484,22 @@
         225.2068220156413,
         248.71191877502758,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        204.08999633789062,
+        203.1999969482422,
+        208.0,
+        198.00999450683594,
+        204.08999633789062,
+        231.24268968408094,
+        93752,
+        373610.3333126828,
+        23.31881645168306,
+        240.96984619772104,
+        224.14027976039404,
+        248.71191877502758,
+        "DOWN"
       ]
     ]
   },
@@ -24318,7 +24335,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.926365829299812,
-      "observedAdjCloseRatio": 4.926366550017928,
+      "observedAdjCloseRatio": 4.926366211108748,
       "symbol": "SESHAPAPER.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -24331,7 +24348,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.2000000013460355,
       "observedCloseRatio": 0.20000000367858956,
-      "observedAdjCloseRatio": 0.19999999162121268,
+      "observedAdjCloseRatio": 0.20000001955050375,
       "symbol": "SESHAPAPER.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

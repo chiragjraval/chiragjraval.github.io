@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2082",
     "type": "stock",
@@ -8,22 +8,21 @@
     "companyCode": "526570",
     "companyName": "Midwest Energy",
     "screenerCompanyLink": "https://www.screener.in/company/526570/consolidated/",
-    "marketCap": null,
+    "marketCap": 3642.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1990, Midwest Gold Ltd processing and trading business of Granite, Marble and other natural stone [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 17 malformed or conflicting daily row(s).",
       "Yahoo split 10:1 on 2026-09-25 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for REMAGNET.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2082: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 133 date(s) (2001-11-16, 2001-11-23, 2001-11-30, and 130 more): calculated value must be positive (received -1.1812944635334404); supertrendDirection cleared where present.",
       "daily supertrend set to null on 18 date(s) (2007-03-06, 2007-03-07, 2007-03-08, and 15 more): calculated value must be positive (received -5.095229920680794); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 133 date(s) (2001-11-16, 2001-11-23, 2001-11-30, and 130 more): calculated value must be positive (received -1.1812944635334404); supertrendDirection cleared where present.",
       "daily supertrend set to null on 18 date(s) (2007-03-06, 2007-03-07, 2007-03-08, and 15 more): calculated value must be positive (received -5.095229920680794); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -23415,6 +23414,22 @@
         10.835026515364454,
         347.58029742008387,
         299.13007886030744,
+        369.191967840372,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        288.1499938964844,
+        249.5,
+        292.5,
+        241.0500030517578,
+        288.1499938964844,
+        322.4336461914198,
+        500799,
+        399847.620950706,
+        14.66898954703833,
+        345.4202857565512,
+        296.8524288285996,
         369.191967840372,
         "DOWN"
       ]

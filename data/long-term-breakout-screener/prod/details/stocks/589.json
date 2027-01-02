@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:589",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "CASTROLIND",
     "companyName": "Castrol India",
     "screenerCompanyLink": "https://www.screener.in/company/CASTROLIND/",
-    "marketCap": 18761.0,
+    "marketCap": 18814.0,
     "peRatio": 18.3,
     "description": "Castrol India Ltd is principally engaged in the business of manufacturing & marketing of automotive and industrial lubricants and related services. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -30081,6 +30082,22 @@
         187.80243616634914,
         180.44986587105825,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        191.25,
+        189.39999389648438,
+        191.85000610351562,
+        188.0500030517578,
+        191.25,
+        190.6520606095202,
+        196520,
+        827033.2090700791,
+        56.811868281601704,
+        193.88740493672998,
+        187.81214467165927,
+        180.44986587105825,
+        "UP"
       ]
     ]
   },
@@ -35042,10 +35059,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 189.3000030517578,
-      "holdWeeks": 13,
-      "returnPct": -3.8598227934542706,
+      "exitDate": "2027-01-01",
+      "exitPrice": 191.25,
+      "holdWeeks": 14,
+      "returnPct": -2.8694738809665665,
       "momentumScore": 53.169156910798144,
       "fundamentalsScore": 80.48780487804878,
       "fundamentalsQuarter": "2026-06-30",
@@ -35081,10 +35098,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 189.3000030517578,
-      "holdWeeks": 12,
-      "returnPct": -6.356661505172589,
+      "exitDate": "2027-01-01",
+      "exitPrice": 191.25,
+      "holdWeeks": 13,
+      "returnPct": -5.392032760617327,
       "momentumScore": 71.25160339279502,
       "fundamentalsScore": 80.48780487804878,
       "fundamentalsQuarter": "2026-06-30",
@@ -35122,7 +35139,7 @@
       "boundaryDate": "1995-05-05",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.7708333333333333,
-      "observedAdjCloseRatio": 1.7708335206471604,
+      "observedAdjCloseRatio": 1.7708328842058156,
       "symbol": "CASTROLIND.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1131,
@@ -35135,7 +35152,7 @@
       "boundaryDate": "2017-12-07",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.994910941475827,
-      "observedAdjCloseRatio": 1.9949107840058657,
+      "observedAdjCloseRatio": 1.9949114893276578,
       "symbol": "CASTROLIND.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 6843,
@@ -35148,7 +35165,7 @@
       "boundaryDate": "2017-12-06",
       "splitRatio": 0.49987580744497984,
       "observedCloseRatio": 0.5028698979591837,
-      "observedAdjCloseRatio": 0.5028698690349854,
+      "observedAdjCloseRatio": 0.5028697504044332,
       "symbol": "CASTROLIND.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 6842,

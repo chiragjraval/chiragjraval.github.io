@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285187",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "SAILIFE",
     "companyName": "Sai Life",
     "screenerCompanyLink": "https://www.screener.in/company/SAILIFE/consolidated/",
-    "marketCap": 47873.0,
-    "peRatio": 125.0,
-    "description": "Incorporated in 1999, Sai Life Sciences Ltd carries out contract research and manufacturing activities for customers engaged in pharmaceutical and bio technology industries [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285187: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6529,6 +6531,58 @@
         1812.64903511426,
         1854.1530093884674,
         2005.0505926151868,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2250.0,
+        2256.0,
+        2185.5,
+        2218.0,
+        501420,
+        1895.9395904320725,
+        1827.2706415803675,
+        1868.4215188242138,
+        2005.0505926151868,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2229.60009765625,
+        2264.0,
+        2209.89990234375,
+        2240.0,
+        556029,
+        1910.3733319837559,
+        1842.275710629912,
+        1882.9932239683621,
+        2019.0709018933012,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2244.800048828125,
+        2317.699951171875,
+        2138.0,
+        2230.0,
+        2093550,
+        1926.346924893094,
+        1853.8727415856017,
+        1896.6013328323481,
+        2019.0709018933012,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2243.199951171875,
+        2245.0,
+        2146.0,
+        2186.300048828125,
+        615078,
+        1938.8431239168942,
+        1865.3287125038134,
+        1907.9620667929669,
+        2019.0709018933012,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3708",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "VOLTAS",
     "companyName": "Voltas",
     "screenerCompanyLink": "https://www.screener.in/company/VOLTAS/consolidated/",
-    "marketCap": 37688.0,
-    "peRatio": 77.6,
-    "description": "Voltas is engaged in the business of air conditioning, refrigeration, electro - mechanical projects as an EPC contractor both in domestic and international geographies (Middle East and Singapore) and engineering product services for mining, water management and treatment, construction equipments and textile industry. Voltas was created 6 decades ago when Tata Sons joined hands with a swiss company Volkart Brothers. Voltas is also one of the most reputed engineering solution providers specializing in project management. [1] The company has 5,000+ Customer sites actively managed across India [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3708: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         1196.4377120420372,
         959.9411566871717,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1074.4000244140625,
+        1128.9000244140625,
+        1154.0,
+        1043.0999755859375,
+        1074.4000244140625,
+        1229.9653246273194,
+        2561280,
+        4872960.307435495,
+        18.325578403413598,
+        1279.4087971267131,
+        1190.4244674751312,
+        959.9411566871717,
+        "UP"
       ]
     ]
   },
@@ -22655,6 +22672,12 @@
     {
       "peakDate": "2026-06-25",
       "peakPrice": 1411.9000244140625,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1262.4000244140625,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

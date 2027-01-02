@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:385",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "BALMLAWRIE",
     "companyName": "Balmer Lawrie",
     "screenerCompanyLink": "https://www.screener.in/company/BALMLAWRIE/consolidated/",
-    "marketCap": 2727.0,
-    "peRatio": 9.03,
-    "description": "Balmer Lawrie & Company Ltd is engaged in the business of Industrial Packaging, Greases & Lubricants, Leather Chemicals, Logistic Services and Infrastructure, Refinery & Oil Field and Travel & Vacation Services in India. [1] It is a central public-sector undertaking under the administrative control of Ministry of Petroleum and Natural Gas, GoI, since 1972. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BALMLAWRIE.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BALMLAWRIE.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 385: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87470,6 +87471,58 @@
         163.5720958108293,
         165.2732676278135,
         171.8904636511639,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        160.0500030517578,
+        160.9499969482422,
+        159.0,
+        159.4499969482422,
+        6897,
+        167.28205779945088,
+        163.39279793589483,
+        165.0449040717519,
+        170.27141621793228,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        159.5,
+        160.10000610351562,
+        157.89999389648438,
+        158.0500030517578,
+        6325,
+        167.00040871333576,
+        163.17739385591796,
+        164.77059422783057,
+        168.92677963153946,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        159.5,
+        159.6999969482422,
+        155.14999389648438,
+        155.3000030517578,
+        7441,
+        166.7141180558811,
+        162.86259385750878,
+        164.39919849543557,
+        167.72409800627614,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        160.0,
+        160.0,
+        155.25,
+        157.10000610351562,
+        5059,
+        166.45081930859166,
+        162.56406076505746,
+        164.11295565653677,
+        167.72409800627614,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270979",
     "type": "stock",
@@ -13,11 +13,12 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for KIRLPNU.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1270979: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87522,6 +87523,58 @@
         668.5265264604004,
         659.8144443101338,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        744.7999877929688,
+        764.3499755859375,
+        726.5,
+        760.7999877929688,
+        7471,
+        684.4930782653144,
+        655.5645507436295,
+        672.1450935714815,
+        659.8144443101338,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        757.9000244140625,
+        766.8499755859375,
+        740.0,
+        746.8499755859375,
+        9985,
+        687.7227605131819,
+        658.8757448321146,
+        675.0746967877348,
+        659.8144443101338,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        746.5499877929688,
+        747.5499877929688,
+        702.0,
+        705.6500244140625,
+        25988,
+        690.0689262888599,
+        660.5668920936002,
+        676.2737292436692,
+        659.8144443101338,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        705.1500244140625,
+        749.8499755859375,
+        700.3499755859375,
+        735.2000122070312,
+        5515,
+        692.4132811632551,
+        662.1270130148683,
+        678.5845638696834,
+        659.8144443101338,
+        "UP"
       ]
     ]
   },
@@ -87537,7 +87590,7 @@
       "boundaryDate": "2002-01-09",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.142857196920313,
-      "observedAdjCloseRatio": 2.1428572073586696,
+      "observedAdjCloseRatio": 2.1428576035823634,
       "symbol": "KIRLPNU.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 527,

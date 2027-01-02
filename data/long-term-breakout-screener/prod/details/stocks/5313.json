@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:5313",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "VSSL",
     "companyName": "Vardhman Special",
     "screenerCompanyLink": "https://www.screener.in/company/VSSL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3970.0,
+    "peRatio": 24.6,
+    "description": "Vardhman Special Steels is engaged in manufacturing of Billets, Steel bars & Rods and Bright Bars of various categories of special and alloy steels.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VSSL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 5313: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for VSSL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12244,6 +12244,22 @@
         314.28140459581,
         308.08186557171285,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        418.25,
+        426.8999938964844,
+        430.0,
+        400.20001220703125,
+        418.25,
+        333.2506809920508,
+        541349,
+        1080213.7521970882,
+        83.31071913161466,
+        349.5720575962246,
+        317.6507617570344,
+        308.08186557171285,
+        "UP"
       ]
     ]
   },
@@ -14580,10 +14596,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 424.75,
-      "holdWeeks": 18,
-      "returnPct": 18.430226468258027,
+      "exitDate": "2027-01-01",
+      "exitPrice": 418.25,
+      "holdWeeks": 19,
+      "returnPct": 16.61787456232824,
       "momentumScore": 74.89539748953976,
       "fundamentalsScore": 60.37735849056604,
       "fundamentalsQuarter": "2025-03-31",
@@ -14619,10 +14635,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 424.75,
-      "holdWeeks": 19,
-      "returnPct": 22.406340057636886,
+      "exitDate": "2027-01-01",
+      "exitPrice": 418.25,
+      "holdWeeks": 20,
+      "returnPct": 20.533141210374637,
       "momentumScore": 70.94972067039106,
       "fundamentalsScore": 60.37735849056604,
       "fundamentalsQuarter": "2025-03-31",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286054",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "INDOMIM",
     "companyName": "Indo-MIM",
     "screenerCompanyLink": "https://www.screener.in/company/INDOMIM/consolidated/",
-    "marketCap": 76303.0,
-    "peRatio": 121.0,
-    "description": "Incorporated in 1996, Indo-MIM Ltd manufactures precision engineering components using metal injection molding (MIM) technology. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286054: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1341,6 +1343,58 @@
         1357.3311763266813,
         1298.8710369644914,
         1332.8149380358502,
+        1398.7915211342845,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1560.0,
+        1560.0,
+        1534.5999755859375,
+        1541.199951171875,
+        313399,
+        1365.2789733334782,
+        1308.115309067293,
+        1340.986899335302,
+        1398.7915211342845,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1541.0,
+        1552.9000244140625,
+        1521.0999755859375,
+        1524.199951171875,
+        305277,
+        1372.6366616111484,
+        1316.4676489307692,
+        1348.1717248975208,
+        1398.7915211342845,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1528.0,
+        1542.0,
+        1481.800048828125,
+        1502.199951171875,
+        459569,
+        1379.2783611558093,
+        1322.9512724561557,
+        1354.212047496515,
+        1398.7915211342845,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1515.5,
+        1520.0,
+        1459.699951171875,
+        1504.5,
+        483039,
+        1384.796856796758,
+        1328.313965739125,
+        1360.1056926927301,
         1398.7915211342845,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274694",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "IIFLCAPS",
     "companyName": "IIFL Capital",
     "screenerCompanyLink": "https://www.screener.in/company/IIFLCAPS/consolidated/",
-    "marketCap": 11953.0,
-    "peRatio": 19.5,
-    "description": "Incorporated in 1996 as a broking arm of the IIFL Group, IIFL Securities Limited provides retail and institutional equities, financial products distribution, commodity broking, currency broking, investment banking, financial planning and wealth management services to retail and institutional customers across India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 incomplete daily row(s)."
+      "BSE: Dropped 2 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274694: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -23377,6 +23378,58 @@
         340.7421630053008,
         330.3280298855189,
         335.9132158723185,
+        348.31175987592985,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        323.5,
+        325.5,
+        316.1499938964844,
+        321.1000061035156,
+        143665,
+        340.14443112274,
+        329.7720284741842,
+        335.33230568530666,
+        348.31175987592985,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        322.0,
+        322.75,
+        317.3999938964844,
+        320.6499938964844,
+        143412,
+        339.46229656890705,
+        329.28685064760776,
+        334.75652875241167,
+        348.31175987592985,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        318.6000061035156,
+        325.29998779296875,
+        309.0,
+        318.95001220703125,
+        271520,
+        338.9069119110271,
+        328.49128787711334,
+        334.1366653584752,
+        348.31175987592985,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        316.0,
+        323.3999938964844,
+        314.0,
+        321.3999938964844,
+        341913,
+        338.29879747908427,
+        327.9230020780109,
+        333.6371880462403,
         348.31175987592985,
         "DOWN"
       ]

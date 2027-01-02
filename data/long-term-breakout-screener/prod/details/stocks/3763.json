@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3763",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "WIPRO",
     "companyName": "Wipro",
     "screenerCompanyLink": "https://www.screener.in/company/WIPRO/consolidated/",
-    "marketCap": 180547.0,
-    "peRatio": 13.7,
+    "marketCap": 182281.0,
+    "peRatio": 13.8,
     "description": "Wipro Ltd is a global Information technology, consulting and business process services (BPS) company. [1] It is the 4th largest Indian player in the global IT services industry behind TCS, Infosys and HCL Technologies. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 4 malformed or conflicting daily row(s).",
       "Yahoo split 1.33333:1 on 2019-03-06 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for WIPRO.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -30036,6 +30037,22 @@
         191.78336041365142,
         167.54050969918927,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        185.4499969482422,
+        181.6999969482422,
+        186.10000610351562,
+        181.10000610351562,
+        185.4499969482422,
+        196.30261180504706,
+        889080,
+        3356303.1784156268,
+        57.5884609182129,
+        202.206161953386,
+        191.36440534266572,
+        167.54050969918927,
+        "UP"
       ]
     ]
   },
@@ -35075,10 +35092,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 181.60000610351562,
-      "holdWeeks": 7,
-      "returnPct": -8.605934125495128,
+      "exitDate": "2027-01-01",
+      "exitPrice": 185.4499969482422,
+      "holdWeeks": 8,
+      "returnPct": -6.668344339960608,
       "momentumScore": 49.677014128332345,
       "fundamentalsScore": 83.13253012048193,
       "fundamentalsQuarter": "2026-09-30",
@@ -35116,7 +35133,7 @@
       "boundaryDate": "1992-08-12",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.038467975097576,
-      "observedAdjCloseRatio": 2.038466885094774,
+      "observedAdjCloseRatio": 2.0384682545009705,
       "symbol": "WIPRO.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 403,

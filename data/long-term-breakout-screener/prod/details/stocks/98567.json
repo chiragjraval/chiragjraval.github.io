@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:98567",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "M&MFIN",
     "companyName": "M & M Fin. Serv.",
     "screenerCompanyLink": "https://www.screener.in/company/M&MFIN/consolidated/",
-    "marketCap": 36124.0,
-    "peRatio": 9.77,
+    "marketCap": 37354.0,
+    "peRatio": 10.1,
     "description": "Mahindra & Mahindra Financial Services Limited (MMFSL), a part of the Mahindra Group,is a NBFC primarily engaged in the business of financing purchase of new and pre-owned auto and utility vehicles, tractors, cars, commercial vehicles, construction equipment and SME Financing. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for M&MFIN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17392,6 +17393,22 @@
         6.246802535475982,
         326.78133952379153,
         302.2747084594119,
+        323.0199575446465,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        263.04998779296875,
+        255.4499969482422,
+        269.6499938964844,
+        253.0,
+        263.04998779296875,
+        310.9168264780269,
+        11799512,
+        14454437.813526673,
+        7.952879803935947,
+        324.5408945972305,
+        300.34236695119966,
         323.0199575446465,
         "DOWN"
       ]

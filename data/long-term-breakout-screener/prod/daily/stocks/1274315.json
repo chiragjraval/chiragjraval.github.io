@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274315",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TSFINV",
     "companyName": "Tsf Investments",
     "screenerCompanyLink": "https://www.screener.in/company/TSFINV/consolidated/",
-    "marketCap": 10011.0,
-    "peRatio": 18.7,
-    "description": "Incorporated in 1993, Tsf Investments Ltd is in the business of Investments in group companies. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1274315: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28111,6 +28112,58 @@
         435.0162360067216,
         424.3743017398669,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        448.0,
+        451.8999938964844,
+        447.20001220703125,
+        450.20001220703125,
+        40748,
+        440.44155266022483,
+        429.72884389359007,
+        435.6116782106553,
+        425.12188285738415,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        450.20001220703125,
+        451.20001220703125,
+        444.0,
+        448.75,
+        39705,
+        440.86345303460945,
+        430.28849707423365,
+        436.12690651611985,
+        425.12188285738415,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        448.8999938964844,
+        448.8999938964844,
+        415.1000061035156,
+        422.29998779296875,
+        109508,
+        441.178611499781,
+        429.69286997734275,
+        435.5846744093296,
+        456.29394060168033,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        424.0,
+        428.75,
+        407.0,
+        417.6499938964844,
+        48737,
+        440.69121497037787,
+        428.80295350764305,
+        434.8813536049043,
+        453.0836992921086,
+        "DOWN"
       ]
     ]
   },

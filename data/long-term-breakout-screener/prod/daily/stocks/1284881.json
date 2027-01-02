@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284881",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "OLAELEC",
     "companyName": "Ola Electric",
     "screenerCompanyLink": "https://www.screener.in/company/OLAELEC/consolidated/",
-    "marketCap": null,
+    "marketCap": 13536.0,
     "peRatio": null,
-    "description": null,
+    "description": "Founded in 2017, Ola Electric Mobility Limited is an electric vehicle company that primarily manufactures electric vehicles and core components for electric vehicles. These components include battery packs, motors, and vehicle frames, all produced at the Ola Futurefactory. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284881: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7688,6 +7688,58 @@
         32.673097194494645,
         28.176911410710037,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        28.84000015258789,
+        28.989999771118164,
+        27.799999237060547,
+        28.110000610351562,
+        65812301,
+        33.45905484361889,
+        31.817365355971877,
+        32.4941522304106,
+        33.205909033818386,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        28.75,
+        30.440000534057617,
+        28.25,
+        28.920000076293945,
+        217867440,
+        33.340660556969425,
+        31.67746867534553,
+        32.3539894008374,
+        33.205909033818386,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        28.600000381469727,
+        28.790000915527344,
+        27.020000457763672,
+        27.239999771118164,
+        58528852,
+        33.16220331612856,
+        31.49482286289134,
+        32.153440787907236,
+        33.00093727068574,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        27.739999771118164,
+        27.739999771118164,
+        26.09000015258789,
+        27.139999389648438,
+        59994510,
+        32.9495678829909,
+        31.282869031114735,
+        31.95683524287748,
+        31.996342773048315,
+        "DOWN"
       ]
     ]
   },

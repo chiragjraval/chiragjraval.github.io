@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275119",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "RATEGAIN",
     "companyName": "Rategain Travel",
     "screenerCompanyLink": "https://www.screener.in/company/RATEGAIN/consolidated/",
-    "marketCap": 5820.0,
-    "peRatio": 20.4,
+    "marketCap": 5596.0,
+    "peRatio": 19.6,
     "description": "RateGain Travel Technologies Ltd is the leading distribution technology company globally and the largest Software as a Service (SaaS) provider in the travel and hospitality industry in India. The firm offers travel and hospitality services across different verticals like hotels, airlines, online travel agents, meta-search companies, package providers, car rentals, cruises, and ferries. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -16149,6 +16150,58 @@
         668.1917476132143,
         679.7429776124691,
         587.7962805083995,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        503.1499938964844,
+        505.3999938964844,
+        486.95001220703125,
+        496.1000061035156,
+        325684,
+        690.6739804739259,
+        661.0842285776777,
+        672.5412924552553,
+        581.3566472695712,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        496.0,
+        522.0,
+        490.04998779296875,
+        496.54998779296875,
+        241568,
+        684.0593145729877,
+        654.3770034488655,
+        665.6396726645775,
+        581.3566472695712,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        494.04998779296875,
+        503.1499938964844,
+        470.3500061035156,
+        472.25,
+        451040,
+        676.9648314092033,
+        647.1602584549303,
+        658.0557639326332,
+        574.2136314502179,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        475.0,
+        478.6000061035156,
+        471.5,
+        473.0,
+        275964,
+        669.1858186521175,
+        640.2716208684625,
+        650.7986751509613,
+        555.8972731880086,
         "DOWN"
       ]
     ]

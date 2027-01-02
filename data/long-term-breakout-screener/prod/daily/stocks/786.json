@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:786",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "DEEPAKNTR",
     "companyName": "Deepak Nitrite",
     "screenerCompanyLink": "https://www.screener.in/company/DEEPAKNTR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 22142.0,
+    "peRatio": 20.7,
+    "description": "Incorporated in 1970, Deepak Nitrite Ltd manufactures Basic Intermediates, Fine & Speciality Chemicals, Performance Products, and Phenolics [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 4 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for DEEPAKNTR.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 786: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for DEEPAKNTR.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86169,6 +86169,58 @@
         1610.8693651068593,
         1568.4010301041067,
         1586.8837125873117,
+        1523.9556291043984,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1595.0,
+        1595.0,
+        1543.449951171875,
+        1556.199951171875,
+        6720,
+        1610.247037063453,
+        1567.4225564204899,
+        1585.6804278259222,
+        1523.9556291043984,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1560.0,
+        1586.0,
+        1539.699951171875,
+        1581.6500244140625,
+        9534,
+        1609.2961728648863,
+        1566.3353954303482,
+        1585.522372790163,
+        1523.9556291043984,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1580.949951171875,
+        1600.0,
+        1555.199951171875,
+        1561.8499755859375,
+        11444,
+        1608.9316170662635,
+        1565.8987113417804,
+        1584.5940434880365,
+        1523.9556291043984,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1556.0,
+        1599.949951171875,
+        1554.949951171875,
+        1596.0999755859375,
+        5808,
+        1608.5793948743267,
+        1565.4693481978625,
+        1585.0452565114836,
         1523.9556291043984,
         "UP"
       ]

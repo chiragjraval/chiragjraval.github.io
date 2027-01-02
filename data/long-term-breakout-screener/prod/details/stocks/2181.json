@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2181",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "NACLIND",
     "companyName": "NACL Industries",
     "screenerCompanyLink": "https://www.screener.in/company/NACLIND/consolidated/",
-    "marketCap": 2713.0,
-    "peRatio": 323.0,
-    "description": "NACL is an established player and they deal in both technicals and formulations and they cater to the Indian market and to the international market as well. They have over 50 products covering all major crops. They have a strong logistic presence and the products are sold in more than 55,000 counters. NACL has become one of the reliable contract manufacturers for major MNCs. NACL exports products to over 30 countries and has forayed into International Brand business by registering brands in South-East Asia and Africa and are in the process of expanding reach in these regions.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.21429:1 on 2013-05-30 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for NACLIND.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NACLIND.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2181: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20884,6 +20885,22 @@
         160.6085542004559,
         143.16717318517624,
         155.81161854446873,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        113.55000305175781,
+        115.5999984741211,
+        117.69999694824219,
+        112.0,
+        113.55000305175781,
+        148.2618575414214,
+        54692,
+        257113.93263058944,
+        2.464954490202423,
+        158.92586568076123,
+        141.94493109948306,
+        153.26561607476154,
         "DOWN"
       ]
     ]

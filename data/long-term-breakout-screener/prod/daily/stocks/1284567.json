@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284567",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "IREDA",
     "companyName": "Indian Renewable",
     "screenerCompanyLink": "https://www.screener.in/company/IREDA/",
-    "marketCap": 33121.0,
-    "peRatio": 16.8,
+    "marketCap": 31989.0,
+    "peRatio": 16.2,
     "description": "Indian Renewable Energy Development Agency Ltd was incorporated as a fully owned Govt. of India enterprise under the administrative control of the MNRE. Furthermore, the company was notified as a public financial institution and is also registered as a non-deposit taking NBFC with the RBI. The company was established for the promotion, development and commercialisation of new and renewable sources of energy and provides financial assistance to energy efficiency and conservation projects. The Ministry of New and Renewable Energy, Government of India has given IREDA the 'Navaratna Status. RBI classified company as “Infrastructure Finance Company”. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9895,6 +9896,58 @@
         119.12002723272145,
         114.95581706397664,
         116.82298420035818,
+        122.90547886223145,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        115.05000305175781,
+        115.05000305175781,
+        113.20999908447266,
+        113.91999816894531,
+        2559661,
+        118.96041844131112,
+        114.88735361380002,
+        116.70914161089101,
+        122.90547886223145,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        114.30000305175781,
+        119.9000015258789,
+        113.33999633789062,
+        117.8499984741211,
+        19987389,
+        118.99726483678437,
+        114.82667293631337,
+        116.75388109572356,
+        122.90547886223145,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        117.0,
+        118.0199966430664,
+        113.0,
+        113.91999816894531,
+        3430039,
+        118.95894059389347,
+        114.75503870351677,
+        116.64274843192833,
+        122.90547886223145,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        113.93000030517578,
+        115.0,
+        112.54000091552734,
+        114.16000366210938,
+        2647157,
+        118.80368802158394,
+        114.6681744765368,
+        116.54538589193542,
         122.90547886223145,
         "DOWN"
       ]

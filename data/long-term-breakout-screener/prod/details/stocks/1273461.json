@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273461",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SPAL",
     "companyName": "S P Apparels",
     "screenerCompanyLink": "https://www.screener.in/company/SPAL/consolidated/",
-    "marketCap": 2863.0,
-    "peRatio": 26.7,
-    "description": "The company was established in 1989, it is a leading manufacturer and exporter of knitted garments for infants and children in India. These are manufactured at the integrated facilities that allow providing end-to-end garment manufacturing services from greige fabric to finished products. [1] , Mr. P. Sundararajan is the Chairman and Managing Director of our Company. [2] . The company provides end-to-end garment manufacturing from greige fabric to finished products including bodysuits, sleepsuits, tops, and bottoms. [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SPAL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SPAL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273461: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8707,6 +8708,22 @@
         172.16810552194525,
         157.96400982371904,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        225.4499969482422,
+        230.0,
+        232.3000030517578,
+        209.0,
+        225.4499969482422,
+        183.6582141284474,
+        2042999,
+        3526079.6906170836,
+        47.77131782945736,
+        194.47605389453935,
+        173.6124935406925,
+        157.96400982371904,
+        "UP"
       ]
     ]
   },
@@ -10640,10 +10657,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 230.14999389648438,
-      "holdWeeks": 0,
-      "returnPct": -5.965273178147346,
+      "exitDate": "2027-01-01",
+      "exitPrice": 225.4499969482422,
+      "holdWeeks": 1,
+      "returnPct": -7.8855987954066675,
       "momentumScore": 66.34241245136187,
       "fundamentalsScore": 70.23809523809524,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3061",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SIEMENS",
     "companyName": "Siemens",
     "screenerCompanyLink": "https://www.screener.in/company/SIEMENS/consolidated/",
-    "marketCap": 134968.0,
-    "peRatio": 88.4,
+    "marketCap": 133178.0,
+    "peRatio": 87.2,
     "description": "Siemens Limited offers products, integrated solutions for industrial applications for manufacturing industries, drives for process industries, intelligent infrastructure and buildings, efficient and clean power generation from fossil fuels and oil & gas applications, transmission and distribution of electrical energy for passenger and freight transportation, including rail vehicles, rail automation and rail electrification systems. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SIEMENS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -90886,6 +90887,58 @@
         3729.7938828710394,
         3627.2739311788437,
         3675.2519888683028,
+        3593.6309518557405,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        3712.5,
+        3789.0,
+        3700.0,
+        3783.39990234375,
+        123353,
+        3732.1156913859004,
+        3630.1259338777127,
+        3679.4930835143987,
+        3593.6309518557405,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3786.800048828125,
+        3800.0,
+        3751.89990234375,
+        3791.0,
+        108411,
+        3734.777821135473,
+        3634.901383621479,
+        3683.8659037687357,
+        3593.6309518557405,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3786.800048828125,
+        3803.89990234375,
+        3704.0,
+        3745.39990234375,
+        93589,
+        3737.4884909867783,
+        3637.6111332833816,
+        3686.2790017520697,
+        3593.6309518557405,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3735.5,
+        3796.0,
+        3687.0,
+        3781.300048828125,
+        106246,
+        3739.783059967689,
+        3639.5479515859943,
+        3690.0053173236797,
         3593.6309518557405,
         "UP"
       ]

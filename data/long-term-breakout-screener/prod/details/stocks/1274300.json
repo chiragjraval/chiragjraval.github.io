@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274300",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "BDL",
     "companyName": "Bharat Dynamics",
     "screenerCompanyLink": "https://www.screener.in/company/BDL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 39112.0,
+    "peRatio": 80.1,
+    "description": "Bharat Dynamics (BDL), is a Government of India Enterprise. It is engaged in the manufacturing of guided missiles and allied defence equipments [1] [2] .",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BDL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274300: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BDL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7361,6 +7361,22 @@
         14.385150812064964,
         1281.8512027269753,
         1188.9166449566667,
+        1277.551707784377,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1070.699951171875,
+        1115.0999755859375,
+        1117.5999755859375,
+        1037.199951171875,
+        1070.699951171875,
+        1224.7001957572274,
+        2896784,
+        6502611.208412673,
+        9.606481481481481,
+        1275.409978133209,
+        1182.9669706905963,
         1277.551707784377,
         "DOWN"
       ]

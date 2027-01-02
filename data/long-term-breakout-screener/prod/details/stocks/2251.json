@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2251",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "NLCINDIA",
     "companyName": "NLC India",
     "screenerCompanyLink": "https://www.screener.in/company/NLCINDIA/consolidated/",
-    "marketCap": 30333.0,
-    "peRatio": 7.73,
-    "description": "NLC India is engaged in the business of mining of lignite and generation of power by using lignite as well as Renewable Energy Sources.(Source : 202003 Annual Report Page No:89)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2251: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25984,6 +25986,22 @@
         272.10811216638166,
         253.03482583549425,
         274.57580495148136,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        208.75,
+        220.0500030517578,
+        220.5500030517578,
+        205.10000610351562,
+        208.75,
+        259.3116819410681,
+        348372,
+        702360.1645829368,
+        4.22406687860591,
+        270.0862255344356,
+        251.1550289832598,
+        264.67690402486005,
         "DOWN"
       ]
     ]

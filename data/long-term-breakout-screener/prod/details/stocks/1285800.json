@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285800",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "AEQUS",
     "companyName": "Aequs",
     "screenerCompanyLink": "https://www.screener.in/company/AEQUS/consolidated/",
-    "marketCap": null,
+    "marketCap": 15620.0,
     "peRatio": null,
-    "description": null,
+    "description": "Founded in 2000, Aequs focuses on high-precision, high-complexity components and assemblies for global OEMs and Tier-1 suppliers, especially in civil aviation. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285800: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -915,6 +914,22 @@
         189.57232389718922,
         200.2457275467071,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        237.0399932861328,
+        235.0,
+        245.24000549316406,
+        226.69000244140625,
+        237.0399932861328,
+        202.21292289411457,
+        10513853,
+        22530354.57634719,
+        0.0,
+        213.3262962608264,
+        191.02791913421734,
+        200.2457275467071,
+        "UP"
       ]
     ]
   },
@@ -1160,10 +1175,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 235.11000061035156,
-      "holdWeeks": 35,
-      "returnPct": 36.61243014072664,
+      "exitDate": "2027-01-01",
+      "exitPrice": 237.0399932861328,
+      "holdWeeks": 36,
+      "returnPct": 37.733866867823785,
       "momentumScore": null,
       "fundamentalsScore": 66.66666666666667,
       "fundamentalsQuarter": "2026-03-31",

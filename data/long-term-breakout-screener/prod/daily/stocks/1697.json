@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1697",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "KICL",
     "companyName": "Kalyani Invest.",
     "screenerCompanyLink": "https://www.screener.in/company/KICL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1778.0,
+    "peRatio": 32.1,
+    "description": "Kalyani Investment Co. Ltd. is a part of the Kalyani Group and is a Core Investment Company holding more than 60% of its net assets in the form of investments in equity shares of Group Companies, while more than 90% of its net assets in the form of investments in equity/preference shares of or debentures/debts in Group Companies. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 11 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KICL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1697: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for KICL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87341,6 +87340,58 @@
         4494.544033408461,
         4527.911245170682,
         4546.670121382945,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        4215.0,
+        4300.0,
+        4215.0,
+        4299.0,
+        27,
+        4588.675801923399,
+        4483.581522294403,
+        4518.934333595362,
+        4546.670121382945,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        4254.0,
+        4262.0,
+        4229.9501953125,
+        4250.0,
+        43,
+        4575.864986161698,
+        4473.635195746093,
+        4508.387889140642,
+        4538.60999558581,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        4258.0,
+        4258.0,
+        4175.0,
+        4184.0,
+        28,
+        4563.3996925867295,
+        4461.924011599188,
+        4495.666795448852,
+        4504.771408136604,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        4100.35009765625,
+        4190.0,
+        4100.35009765625,
+        4186.60009765625,
+        41,
+        4548.75656738725,
+        4447.744642424956,
+        4483.546532790318,
+        4431.514286854193,
         "DOWN"
       ]
     ]

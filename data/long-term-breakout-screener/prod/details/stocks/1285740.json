@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285740",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MIDWESTLTD",
     "companyName": "Midwest",
     "screenerCompanyLink": "https://www.screener.in/company/MIDWESTLTD/consolidated/",
-    "marketCap": 3612.0,
-    "peRatio": 32.1,
-    "description": "Incorporated in 1981, Midwest Ltd is engaged in the business of exploration, mining, processing, marketing, distribution, and export of natural stones. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285740: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1024,6 +1025,22 @@
         41.42857142857143,
         1241.460298403292,
         1120.3859289860175,
+        1227.6608677463119,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1009.0999755859375,
+        1079.0,
+        1079.0,
+        1000.0,
+        1009.0999755859375,
+        1164.6466106538796,
+        30383,
+        342483.56867919327,
+        23.61111111111111,
+        1235.0893063090452,
+        1115.6649121630364,
         1227.6608677463119,
         "DOWN"
       ]

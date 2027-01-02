@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286044",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "LASERPOWER",
     "companyName": "Laser Power",
     "screenerCompanyLink": "https://www.screener.in/company/LASERPOWER/consolidated/",
-    "marketCap": 2680.0,
-    "peRatio": 21.6,
-    "description": "Incorporated in 1988, Laser Power & Infra Ltd. is a Kolkata-based integrated manufacturer of power cables, conductors and other specialised products and components. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286044: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -418,6 +419,22 @@
         null,
         184.35770599365236,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        182.8699951171875,
+        201.0,
+        201.0,
+        181.30999755859375,
+        182.8699951171875,
+        null,
+        969421,
+        null,
+        null,
+        null,
+        null,
+        264.9894909246078,
+        "DOWN"
       ]
     ]
   },

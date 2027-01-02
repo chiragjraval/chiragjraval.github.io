@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2462",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "PFIZER",
     "companyName": "Pfizer",
     "screenerCompanyLink": "https://www.screener.in/company/PFIZER/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 16331.0,
+    "peRatio": 20.5,
+    "description": "Pfizer Ltd is engaged in manufacturing, marketing, trading and export of pharmaceutical products. It manufactures products through its own facility and also has various independent contract/ third party manufacturers based across the country and sells its products through independent distributors primarily in India. [1] It is the 3rd largest multinational pharmaceutical company in India. [2]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 2462: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79031,6 +79031,58 @@
         3802.440514870642,
         3835.176844420196,
         3870.4234917623735,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        3702.5,
+        3707.300048828125,
+        3655.0,
+        3666.800048828125,
+        6079,
+        3873.1967261339128,
+        3796.6585338953228,
+        3828.5738328283505,
+        3870.4234917623735,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        3678.0,
+        3678.0,
+        3642.0,
+        3649.39990234375,
+        4682,
+        3865.5419525600337,
+        3790.5934933504086,
+        3821.5474041818957,
+        3858.4644149478954,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        3664.800048828125,
+        3665.10009765625,
+        3593.300048828125,
+        3597.10009765625,
+        21394,
+        3857.6814876618464,
+        3782.8564955260053,
+        3812.7455490240277,
+        3829.3580613437307,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3579.199951171875,
+        3606.39990234375,
+        3570.300048828125,
+        3579.60009765625,
+        15631,
+        3847.8273078454504,
+        3774.5209485966766,
+        3803.6025901468597,
+        3779.322120932014,
         "DOWN"
       ]
     ]

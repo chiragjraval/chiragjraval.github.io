@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285685",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "EPACKPEB",
     "companyName": "EPack PrefabTech",
     "screenerCompanyLink": "https://www.screener.in/company/EPACKPEB/consolidated/",
-    "marketCap": 2014.0,
-    "peRatio": 21.2,
-    "description": "Incorporated in February 1999, Epack Prefab Technologies Limited is one of India’s leading players in the pre-engineered building (PEB) and prefabricated construction industry. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285685: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1072,6 +1073,22 @@
         26.315789473684212,
         237.51801391034104,
         210.02507389741334,
+        178.9111972627952,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        191.5500030517578,
+        209.0,
+        209.0,
+        189.0500030517578,
+        191.5500030517578,
+        221.9297110298576,
+        39629,
+        757249.430255871,
+        14.102564102564102,
+        236.399660423661,
+        209.20252209954452,
         178.9111972627952,
         "UP"
       ]

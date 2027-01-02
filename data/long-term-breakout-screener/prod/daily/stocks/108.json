@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:108",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "AJMERA",
     "companyName": "Ajmera Realty",
     "screenerCompanyLink": "https://www.screener.in/company/AJMERA/consolidated/",
-    "marketCap": 2662.0,
-    "peRatio": 15.7,
-    "description": "Incorporated in 1985, Ajmera Realty and Infra Limited (ARIIL) is in the business of providing residential and rented commercial properties. The company has a presence in the cities like Mumbai, Bengaluru, Ahmedabad in India as well as in foreign countries such as Bahrain and UK [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for AJMERA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for AJMERA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 108: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79058,6 +79059,58 @@
         134.98306590281015,
         137.76638157580538,
         153.34316808757902,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        136.35000610351562,
+        136.39999389648438,
+        134.75,
+        135.39999389648438,
+        4196,
+        140.91462337261072,
+        134.97392606348427,
+        137.67358205896926,
+        151.40885051588168,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        136.25,
+        138.14999389648438,
+        134.60000610351562,
+        135.6999969482422,
+        10014,
+        140.8062065304097,
+        134.95926253564235,
+        137.59618656443095,
+        151.40885051588168,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        135.8000030517578,
+        136.60000610351562,
+        127.55000305175781,
+        128.4499969482422,
+        21564,
+        140.6412574940609,
+        134.6687033401959,
+        137.2375124618353,
+        148.5739235870536,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        127.05000305175781,
+        130.3000030517578,
+        124.30000305175781,
+        129.3000030517578,
+        46621,
+        140.2357181041667,
+        134.26208764261008,
+        136.92623758300874,
+        143.949030160233,
         "DOWN"
       ]
     ]

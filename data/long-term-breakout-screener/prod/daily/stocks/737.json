@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:737",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "CRISIL",
     "companyName": "CRISIL",
     "screenerCompanyLink": "https://www.screener.in/company/CRISIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 28083.0,
+    "peRatio": 31.4,
+    "description": "CRISIL Ltd is a globally diversified analytical Company providing ratings, research, risk and policy advisory services. CRISIL is India’s leading ratings agency and the foremost provider of high-end research to large banks and leading corporations. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for CRISIL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 737: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for CRISIL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79072,6 +79071,58 @@
         4091.525146280788,
         4135.980701794416,
         4100.087421227654,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        3874.89990234375,
+        3882.0,
+        3834.199951171875,
+        3843.39990234375,
+        19369,
+        4179.668801884066,
+        4081.4339621588697,
+        4124.506944953213,
+        4100.087421227654,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        3843.39990234375,
+        3890.60009765625,
+        3822.0,
+        3866.699951171875,
+        25081,
+        4168.332774267289,
+        4071.2600812898945,
+        4114.39686676571,
+        4100.087421227654,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        3870.0,
+        3890.60009765625,
+        3762.60009765625,
+        3791.89990234375,
+        42612,
+        4157.441296753131,
+        4059.1557682062225,
+        4101.749926984457,
+        4089.079048454907,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3798.0,
+        3948.39990234375,
+        3795.699951171875,
+        3926.10009765625,
+        33469,
+        4149.243595011587,
+        4048.8241675382087,
+        4094.8616983833504,
+        4089.079048454907,
         "DOWN"
       ]
     ]

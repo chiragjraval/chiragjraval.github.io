@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1818",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KOTAKBANK",
     "companyName": "Kotak Mah. Bank",
     "screenerCompanyLink": "https://www.screener.in/company/KOTAKBANK/consolidated/",
-    "marketCap": 511937.0,
-    "peRatio": 24.2,
+    "marketCap": 516514.0,
+    "peRatio": 24.4,
     "description": "Kotak Mahindra Bank is a diversified financial services group providing a wide range of banking and financial services including Retail Banking, Treasury and Corporate Banking, Investment Banking, Stock Broking, Vehicle Finance, Advisory services, Asset Management, Life Insurance and General Insurance. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 5:1 on 2026-01-14 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for KOTAKBANK.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -82437,6 +82438,58 @@
         495.32529555551804,
         485.1302694751335,
         490.4676908734223,
+        488.8852442226461,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        508.70001220703125,
+        517.75,
+        506.45001220703125,
+        516.75,
+        7214503,
+        496.2046957298115,
+        485.9663378175609,
+        491.4983696626999,
+        488.8852442226461,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        520.5999755859375,
+        520.5999755859375,
+        512.0999755859375,
+        516.0,
+        7963842,
+        497.1613733712282,
+        486.9911863574972,
+        492.45921791122146,
+        488.8852442226461,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        517.5999755859375,
+        525.2000122070312,
+        506.29998779296875,
+        506.29998779296875,
+        24344069,
+        498.26092783537734,
+        487.7483942569275,
+        493.00199320070175,
+        488.8852442226461,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        509.04998779296875,
+        521.7000122070312,
+        508.0,
+        521.7000122070312,
+        15217085,
+        499.1801076146579,
+        488.54257487430294,
+        494.1274057107539,
         488.8852442226461,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3409",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "THANGAMAYL",
     "companyName": "Thangamayil Jew.",
     "screenerCompanyLink": "https://www.screener.in/company/THANGAMAYL/",
-    "marketCap": 10879.0,
-    "peRatio": 27.6,
-    "description": "Thangamayil Jewellery Limited operates a chain of retail jewellery stores across several districts in Tamil Nadu, a state that have the largest share (40%) of India's total gold consumption. The company primarily deals with four product lines, i.e., Gold, Silver, Diamonds and Platinum; the sale of gold being a predominant source of its income. TMJL has also established four manufacturing units that employ in-house goldsmiths to craft designer jewellery, which are in vogue with the current trends in the marketplace. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for THANGAMAYL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for THANGAMAYL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3409: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -54099,6 +54100,58 @@
         3972.7186712558887,
         4031.837883621761,
         3806.311137906605,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        3425.10009765625,
+        3478.5,
+        3375.10009765625,
+        3463.0,
+        28197,
+        4099.114157552856,
+        3949.2826487617854,
+        4009.5305156365944,
+        3804.7350656198505,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        3470.0,
+        3513.5,
+        3448.89990234375,
+        3460.300048828125,
+        28516,
+        4076.1488964723526,
+        3929.659795961078,
+        3987.992065957831,
+        3804.7350656198505,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        3473.699951171875,
+        3579.89990234375,
+        3393.39990234375,
+        3427.60009765625,
+        76871,
+        4056.688151604564,
+        3908.6299962113794,
+        3966.015910338161,
+        3804.7350656198505,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3420.0,
+        3446.0,
+        3398.0,
+        3425.699951171875,
+        22916,
+        4032.7395966396793,
+        3888.6052904775997,
+        3944.827049194385,
+        3777.967450971637,
         "DOWN"
       ]
     ]

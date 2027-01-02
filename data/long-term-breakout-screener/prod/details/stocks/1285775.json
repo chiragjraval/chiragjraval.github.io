@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285775",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "SUDEEPPHRM",
     "companyName": "Sudeep Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/SUDEEPPHRM/consolidated/",
-    "marketCap": 17440.0,
-    "peRatio": 92.6,
-    "description": "Incorporated in 1989, Sudeep Pharma Limited is a manufacturer of pharmaceutical excipients, food-grade minerals, and specialty nutrition ingredients serving over 100 countries. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285775: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -945,6 +947,22 @@
         896.3002290389162,
         1104.279084869306,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1549.0,
+        1477.0,
+        1608.0,
+        1473.800048828125,
+        1549.0,
+        976.1379544988993,
+        1806968,
+        2098225.3762876177,
+        64.51612903225806,
+        1029.566626912588,
+        918.9472807953557,
+        1104.279084869306,
+        "UP"
       ]
     ]
   },
@@ -1178,10 +1196,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1490.5999755859375,
-      "holdWeeks": 33,
-      "returnPct": 109.94365853323065,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1549.0,
+      "holdWeeks": 34,
+      "returnPct": 118.16901408450704,
       "momentumScore": null,
       "fundamentalsScore": 83.33333333333334,
       "fundamentalsQuarter": "2026-03-31",
@@ -1217,10 +1235,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1490.5999755859375,
-      "holdWeeks": 2,
-      "returnPct": -1.9342121325041095,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1549.0,
+      "holdWeeks": 3,
+      "returnPct": 1.9078947368420973,
       "momentumScore": 90.74074074074073,
       "fundamentalsScore": 90.0,
       "fundamentalsQuarter": "2026-09-30",

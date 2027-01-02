@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:890",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "EIHAHOTELS",
     "companyName": "EIH Assoc.Hotels",
     "screenerCompanyLink": "https://www.screener.in/company/EIHAHOTELS/",
-    "marketCap": 1739.0,
-    "peRatio": 19.0,
-    "description": "EIH Associated Hotels Ltd is primarily engaged in owning premium luxury hotels under the luxury 'Oberoi' and five-star 'Trident' brands. [1] It is a Joint-Venture between the Oberoi Family and the Rajan Raheja Group. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for EIHAHOTELS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for EIHAHOTELS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 890: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21859,6 +21860,22 @@
         323.7941160495125,
         301.58235922089176,
         348.41883600447034,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        286.70001220703125,
+        266.6000061035156,
+        305.0,
+        251.25,
+        286.70001220703125,
+        309.80270079350294,
+        4769,
+        10441.597506981178,
+        24.03717859973315,
+        323.0570918907081,
+        299.60854121222934,
+        347.5469551506053,
         "DOWN"
       ]
     ]

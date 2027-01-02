@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274738",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SBICARD",
     "companyName": "SBI Cards",
     "screenerCompanyLink": "https://www.screener.in/company/SBICARD/",
-    "marketCap": 50728.0,
-    "peRatio": 19.5,
-    "description": "SBI Cards and Payment Services Limited is a non-deposit accepting systemically important nonbanking financial company registered with the RBI. The Company is engaged in issuing credit cards to consumers in India. It is headquartered in Gurgaon, Haryana. It is a subsidiary of India’s largest commercial bank, the State Bank of India. [1] [2] [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274738: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -21844,6 +21845,58 @@
         561.5729156374933,
         568.2205270216581,
         573.1275425574679,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        538.0,
+        538.9000244140625,
+        528.5,
+        529.6500244140625,
+        2456793,
+        574.2302468686581,
+        560.2759385536701,
+        566.7079582919486,
+        570.268337242545,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        529.6500244140625,
+        534.5999755859375,
+        527.0999755859375,
+        530.0,
+        873714,
+        572.6761185830612,
+        558.9749203980728,
+        565.2684305157937,
+        566.0114681179,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        531.0,
+        540.0,
+        518.5499877929688,
+        520.7000122070312,
+        1912107,
+        571.3947021680392,
+        557.3896289233628,
+        563.5206494056463,
+        566.0114681179,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        521.0,
+        523.9500122070312,
+        516.5999755859375,
+        522.0,
+        562823,
+        569.534126091137,
+        555.7900346748364,
+        561.8923886446406,
+        556.7523171296006,
         "DOWN"
       ]
     ]

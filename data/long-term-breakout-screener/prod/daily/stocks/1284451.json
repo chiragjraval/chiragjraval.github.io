@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284451",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NIITMTS",
     "companyName": "NIIT Learning",
     "screenerCompanyLink": "https://www.screener.in/company/NIITMTS/consolidated/",
-    "marketCap": 2510.0,
-    "peRatio": 11.5,
-    "description": "NIIT Learning Systems Limited offers Managed Training Services to companies across 30 countries. The NLSL has comprehensive suite of Managed Training Services includes Custom Content and Curriculum Design, Learning Delivery, Learning Administration, Strategic Sourcing, Learning Technology, and L&D consulting services. The company also offers specialized solutions including immersive learning, customer education, talent pipeline as a service, DE&I training, digital and IT training as well as leadership and professional development services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284451: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10833,6 +10834,58 @@
         180.18224654667864,
         184.63846582125868,
         205.1157284110795,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        184.0,
+        184.00999450683594,
+        179.02000427246094,
+        180.08999633789062,
+        75519,
+        188.92649494546737,
+        180.13666841827796,
+        184.46009446896974,
+        205.1157284110795,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        179.60000610351562,
+        183.2100067138672,
+        178.7899932861328,
+        179.8300018310547,
+        75722,
+        188.702318936385,
+        180.08385762878206,
+        184.27852220865935,
+        205.1157284110795,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        179.10000610351562,
+        180.14999389648438,
+        175.0,
+        179.19000244140625,
+        129070,
+        188.36693364070265,
+        179.88449066294748,
+        184.07897241386513,
+        201.0973094954288,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        177.64999389648438,
+        179.5,
+        176.6199951171875,
+        178.38999938964844,
+        52200,
+        188.01921075283195,
+        179.75647122978043,
+        183.8558754325233,
+        200.09408031590544,
         "DOWN"
       ]
     ]

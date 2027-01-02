@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:529",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "BOMDYEING",
     "companyName": "Bombay Dyeing",
     "screenerCompanyLink": "https://www.screener.in/company/BOMDYEING/consolidated/",
-    "marketCap": 1871.0,
-    "peRatio": 57.6,
+    "marketCap": 1847.0,
+    "peRatio": 56.9,
     "description": "Bombay Dyeing & Manufacturing Company is currently engaged in the business of Real Estate Development, Polyester Staple Fibre and Retail (Textiles). [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 57 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for BOMDYEING.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25889,6 +25890,22 @@
         14.68197263093557,
         120.39252214152084,
         111.32920398856649,
+        112.68031305311233,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        88.83000183105469,
+        91.94999694824219,
+        93.4000015258789,
+        86.22000122070312,
+        88.83000183105469,
+        114.07948503801359,
+        1760951,
+        4541845.151666387,
+        13.577096787809717,
+        119.3339919212996,
+        110.34452937021891,
         112.68031305311233,
         "DOWN"
       ]

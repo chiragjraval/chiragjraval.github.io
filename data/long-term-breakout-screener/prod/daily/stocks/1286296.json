@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286296",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MAHACOAL",
     "companyName": "Mahanadi Coalfld",
     "screenerCompanyLink": "https://www.screener.in/company/MAHACOAL/",
-    "marketCap": 86800.0,
-    "peRatio": 8.16,
-    "description": "Incorporated in April 1992, Mahanadi Coalfields Limited is India’s largest coal producer in terms of production, primarily engaged in the mining and production of non-coking coal. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE history quality issue: too_short."
+      "NSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286296: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -277,6 +278,58 @@
         null,
         null,
         141.0251067428589,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        131.1999969482422,
+        131.3000030517578,
+        129.39999389648438,
+        129.64999389648438,
+        127197,
+        null,
+        null,
+        null,
+        140.61030146439933,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        130.0,
+        131.6999969482422,
+        129.4499969482422,
+        131.0500030517578,
+        86411,
+        null,
+        null,
+        null,
+        140.4842696394926,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        131.0500030517578,
+        131.10000610351562,
+        125.4000015258789,
+        126.25,
+        436233,
+        null,
+        null,
+        null,
+        138.87835061011364,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        126.0999984741211,
+        128.8000030517578,
+        125.9000015258789,
+        128.35000610351562,
+        126780,
+        null,
+        null,
+        null,
+        137.78551486245678,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286019",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TURTLEMINT",
     "companyName": "Turtlemint Fintech",
     "screenerCompanyLink": "https://www.screener.in/company/TURTLEMINT/consolidated/",
-    "marketCap": 1622.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2015, Turtlemint Limited is a technology-enabled insurance distribution platform that connects customers, insurance advisors (Digital Partners), and insurers. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286019: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1642,6 +1643,58 @@
         66.68919876789117,
         67.88479551066627,
         62.146819377944894,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        53.619998931884766,
+        56.099998474121094,
+        53.11000061035156,
+        55.709999084472656,
+        331705,
+        69.2772045686279,
+        66.15668119308569,
+        67.40735251356062,
+        62.146819377944894,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        55.709999084472656,
+        55.90999984741211,
+        54.5099983215332,
+        54.939998626708984,
+        312937,
+        68.75300046191354,
+        65.69994853145619,
+        66.91843667486056,
+        62.146819377944894,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        54.4900016784668,
+        55.70000076293945,
+        52.20000076293945,
+        52.20000076293945,
+        164911,
+        68.2411181207773,
+        65.17053881504377,
+        66.34124310968718,
+        61.51093458272462,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        52.97999954223633,
+        54.810001373291016,
+        50.0,
+        52.61000061035156,
+        2421070,
+        67.71440766009157,
+        64.57561572425774,
+        65.80276301167402,
+        60.65284153643947,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285893",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "KWIL",
     "companyName": "Kwality Wall's",
     "screenerCompanyLink": "https://www.screener.in/company/KWIL/",
-    "marketCap": 9906.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Kwality Wall’s (India) Limited (KWIL) is an ice cream and frozen dessert company, offering brands including Kwality Wall’s, Magnum, and Cornetto, etc. [1] It operates nationally with presence in 400+ cities and reaching to more than 200,000 outlets and 15,000 plus push carts. [2]",
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285893: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2771,6 +2773,58 @@
         41.09809704166765,
         39.41782953260828,
         40.13084024093952,
+        37.99414845611729,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        40.56999969482422,
+        41.400001525878906,
+        39.86000061035156,
+        40.86000061035156,
+        4650755,
+        41.10993643320535,
+        39.435169574872724,
+        40.15943476523019,
+        37.99414845611729,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        40.970001220703125,
+        44.0,
+        40.88999938964844,
+        43.220001220703125,
+        24002778,
+        41.22327225935416,
+        39.49222172447177,
+        40.279456979170305,
+        37.99414845611729,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        43.400001525878906,
+        43.79999923706055,
+        42.29999923706055,
+        42.470001220703125,
+        11281271,
+        41.32432037612696,
+        39.60233064653407,
+        40.365360674916694,
+        37.99414845611729,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        42.369998931884766,
+        43.70000076293945,
+        42.13999938964844,
+        43.5099983215332,
+        8043221,
+        41.41748431286471,
+        39.701847067832674,
+        40.48867979831342,
         37.99414845611729,
         "UP"
       ]

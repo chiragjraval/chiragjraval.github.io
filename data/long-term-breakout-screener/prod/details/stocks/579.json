@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:579",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Failed to fetch Screener market cap for company 579: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20083,6 +20084,22 @@
         124.69848468163096,
         114.29610420488584,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        120.47000122070312,
+        122.5,
+        124.31999969482422,
+        119.3499984741211,
+        120.47000122070312,
+        128.0325420219712,
+        81416278,
+        113338789.0503965,
+        38.8622953817158,
+        132.00102258396814,
+        124.48874012447371,
+        114.29610420488584,
+        "UP"
       ]
     ]
   },
@@ -22114,6 +22131,12 @@
       "peakPrice": 133.11000061035156,
       "status": "BROKEN",
       "breakoutDate": "2026-11-20"
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 140.3000030517578,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -24156,10 +24179,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 123.73999786376953,
-      "holdWeeks": 4,
-      "returnPct": -11.380080543848003,
+      "exitDate": "2027-01-01",
+      "exitPrice": 120.47000122070312,
+      "holdWeeks": 5,
+      "returnPct": -13.721981660166682,
       "momentumScore": 55.18849260411459,
       "fundamentalsScore": 81.75675675675676,
       "fundamentalsQuarter": "2026-09-30",
@@ -24197,7 +24220,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.93148637106899,
-      "observedAdjCloseRatio": 4.931485588974377,
+      "observedAdjCloseRatio": 4.93148640854845,
       "symbol": "CANBK.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 672,
@@ -24210,7 +24233,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.20000534250003973,
       "observedCloseRatio": 0.19453095411795462,
-      "observedAdjCloseRatio": 0.19453095665899126,
+      "observedAdjCloseRatio": 0.19453093665850016,
       "symbol": "CANBK.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 671,

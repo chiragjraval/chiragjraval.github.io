@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274346",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "E2E",
     "companyName": "E2E Networks",
     "screenerCompanyLink": "https://www.screener.in/company/E2E/",
-    "marketCap": 9054.0,
-    "peRatio": 77.2,
-    "description": "E2E Networks is an Nse-listed AI-focused hyper scale cloud platform, offering advanced cloud GPUs and a comprehensive ecosystem of cloud technologies designed for the development and deployment of AI/ML applications. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for E2E.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for E2E.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274346: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7201,6 +7203,22 @@
         483.42464783694044,
         423.3258545953099,
         643.3266875318329,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        425.70001220703125,
+        439.3999938964844,
+        448.8999938964844,
+        402.20001220703125,
+        425.70001220703125,
+        450.9192599445475,
+        1824192,
+        6137897.843666191,
+        43.95734597156398,
+        482.07073983927546,
+        422.49739018792644,
+        621.0690218304076,
         "DOWN"
       ]
     ]

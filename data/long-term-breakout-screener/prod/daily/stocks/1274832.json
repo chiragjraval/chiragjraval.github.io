@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274832",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SMCGLOBAL",
     "companyName": "SMC Global Sec.",
     "screenerCompanyLink": "https://www.screener.in/company/SMCGLOBAL/consolidated/",
-    "marketCap": 1610.0,
-    "peRatio": 13.9,
-    "description": "Incorporated in 1994, SMC Global Securities Ltd offers financial services, with operations spanning across Broking, Distribution & Trading, Financing, and also Insurance Broking, supported by their subsidiary companies",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SMCGLOBAL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SMCGLOBAL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274832: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18751,6 +18752,58 @@
         85.61478065324006,
         87.52908206461662,
         92.98566909068491,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        78.43000030517578,
+        78.70999908447266,
+        75.33999633789062,
+        77.29000091552734,
+        1137869,
+        89.89853954034203,
+        85.21184793499107,
+        87.12754947053469,
+        90.05760007590354,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        77.08999633789062,
+        78.4800033569336,
+        75.66000366210938,
+        76.81999969482422,
+        712346,
+        89.45075380765935,
+        84.83726580664276,
+        86.72333183227153,
+        89.64534554621845,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        76.62000274658203,
+        77.9000015258789,
+        74.0,
+        74.27999877929688,
+        1344630,
+        88.99778312994248,
+        84.41227499069599,
+        86.23535798705684,
+        88.43780905373039,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        74.01000213623047,
+        76.83999633789062,
+        73.93000030517578,
+        76.22000122070312,
+        484623,
+        88.52100717731298,
+        84.0012053951854,
+        85.84259889818023,
+        87.4970245930595,
         "DOWN"
       ]
     ]

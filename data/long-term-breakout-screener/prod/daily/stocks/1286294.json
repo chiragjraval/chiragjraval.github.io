@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286294",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "CRYSTALCP",
     "companyName": "Crystal Crop",
     "screenerCompanyLink": "https://www.screener.in/company/CRYSTALCP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3285.0,
+    "peRatio": 20.3,
+    "description": "Incorporated in 1994, Crystal Crop Protection is a crop solutions company with agrochemicals and seeds as its core offerings. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1286294: HTTP Error 429: Too Many Requests"
+      "NSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -291,6 +290,58 @@
         null,
         null,
         235.27550297031715,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        198.5500030517578,
+        206.4499969482422,
+        193.5500030517578,
+        202.60000610351562,
+        32338,
+        null,
+        null,
+        null,
+        232.1754535888128,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        206.64999389648438,
+        206.64999389648438,
+        201.0,
+        201.4499969482422,
+        6547,
+        null,
+        null,
+        null,
+        232.1754535888128,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        202.0,
+        202.0,
+        195.0,
+        196.4499969482422,
+        8730,
+        null,
+        null,
+        null,
+        228.18761575898915,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        192.8000030517578,
+        196.0,
+        191.64999389648438,
+        193.0500030517578,
+        11612,
+        null,
+        null,
+        null,
+        221.98385204685977,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:904",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for ELECTCAST.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 904: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         79.43126730859052,
         72.8031104706633,
         73.67723369002871,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        54.31999969482422,
+        55.61000061035156,
+        55.72999954223633,
+        51.29999923706055,
+        54.31999969482422,
+        74.46027637681775,
+        5322591,
+        10065051.727934254,
+        13.80410710073853,
+        78.50180582755702,
+        71.95985120660045,
+        69.18301076353072,
         "DOWN"
       ]
     ]

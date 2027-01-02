@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1778",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "3BBLACKBIO",
     "companyName": "3B Blackbio",
     "screenerCompanyLink": "https://www.screener.in/company/3BBLACKBIO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1100.0,
+    "peRatio": 18.8,
+    "description": "Incorporated in 2011, 3B BlackBio Dx Ltd manufactures and exports PCR based Molecular Diagnostic kits, PCR  Enzymes & PCR Reagents, and agrochemical-based products [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1778: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22211,6 +22210,22 @@
         1283.085967656101,
         1118.8294876018222,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1267.0,
+        1277.0,
+        1309.0999755859375,
+        1250.0,
+        1267.0,
+        1338.5988836110173,
+        4446,
+        19575.273102440377,
+        60.29577435000846,
+        1417.1162313154166,
+        1281.7884787284108,
+        1118.8294876018222,
+        "UP"
       ]
     ]
   },
@@ -25795,10 +25810,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1279.449951171875,
-      "holdWeeks": 11,
-      "returnPct": -22.12247049979875,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1267.0,
+      "holdWeeks": 12,
+      "returnPct": -22.88027383456438,
       "momentumScore": 74.29253068667518,
       "fundamentalsScore": 64.45783132530121,
       "fundamentalsQuarter": "2026-09-30",

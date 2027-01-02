@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:49530",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "WAAREERTL",
     "companyName": "Waaree Renewab.",
     "screenerCompanyLink": "https://www.screener.in/company/WAAREERTL/consolidated/",
-    "marketCap": 6211.0,
-    "peRatio": 13.4,
-    "description": "Incorporated in 1999, Waaree Renewables Technologies Ltd is engaged in the business of generation of power through renewable energy sources and also provides consultancy services in this regard. [1] Waaree Energy is one of the largest vertically integrated new energy companies. It has India's largest Solar panel manufacturing capacity of 12GW at its plants in Chikhli, Surat and Umbergaon in Gujarat.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 2 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for WAAREERTL.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for WAAREERTL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 49530: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -46038,6 +46040,58 @@
         730.6711356491104,
         709.121582569374,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        624.1500244140625,
+        629.0999755859375,
+        601.2000122070312,
+        603.1500244140625,
+        42845,
+        741.6753564657682,
+        717.0356343226422,
+        725.67030775754,
+        694.0769017294289,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        603.4500122070312,
+        604.0,
+        580.0,
+        595.7999877929688,
+        50200,
+        736.2763228788754,
+        711.661687878617,
+        720.5773540334392,
+        670.2342170496499,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        596.2999877929688,
+        604.9500122070312,
+        561.4000244140625,
+        565.3499755859375,
+        34670,
+        731.1262714799796,
+        705.7690736251052,
+        714.4900058590274,
+        666.6508099931225,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        565.0,
+        569.6500244140625,
+        540.0499877929688,
+        544.9500122070312,
+        62423,
+        724.7938696342574,
+        699.2702859454135,
+        707.8413786569884,
+        638.8582296041618,
+        "DOWN"
       ]
     ]
   },
@@ -46053,7 +46107,7 @@
       "boundaryDate": "2024-03-06",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.7619349965460325,
-      "observedAdjCloseRatio": 4.761935344513518,
+      "observedAdjCloseRatio": 4.761934933895869,
       "symbol": "WAAREERTL.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2850,

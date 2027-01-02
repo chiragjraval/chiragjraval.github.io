@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1376",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "HUBTOWN",
     "companyName": "Hubtown",
     "screenerCompanyLink": "https://www.screener.in/company/HUBTOWN/consolidated/",
-    "marketCap": 2185.0,
-    "peRatio": 24.1,
+    "marketCap": 2086.0,
+    "peRatio": 23.0,
     "description": "Incorporated in 1985, Hubtown Ltd is in the business of real estate development",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for HUBTOWN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -63771,6 +63772,58 @@
         200.84440287787032,
         206.73087192306255,
         222.46457452997495,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        143.52999877929688,
+        143.52999877929688,
+        143.52999877929688,
+        143.52999877929688,
+        986407,
+        211.39719849436773,
+        198.5967791877302,
+        204.25240630958154,
+        205.0071154900634,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        129.17999267578125,
+        149.39999389648438,
+        129.17999267578125,
+        141.89999389648438,
+        45920331,
+        208.96593556896053,
+        195.87455226569298,
+        201.8072136659307,
+        200.68539869203363,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        139.0,
+        142.38999938964844,
+        127.70999908447266,
+        127.70999908447266,
+        10200384,
+        206.35511454232085,
+        193.20143253309612,
+        198.90144054508923,
+        194.709864193924,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        121.33000183105469,
+        121.33000183105469,
+        121.33000183105469,
+        121.33000183105469,
+        938466,
+        203.020796396781,
+        190.38294505458472,
+        195.8594233406173,
+        176.9378794682572,
         "DOWN"
       ]
     ]

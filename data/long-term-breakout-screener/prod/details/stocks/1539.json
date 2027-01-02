@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1539",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "IONEXCHANG",
     "companyName": "ION Exchange",
     "screenerCompanyLink": "https://www.screener.in/company/IONEXCHANG/consolidated/",
-    "marketCap": 3669.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Ion Exchange (India) is engaged in a wide range of solutions across the water cycle from pre-treatment to process water treatment, waste water treatment, recycle, zero liquid discharge, sewage treatment, packaged drinking water, sea water desalination etc.(Source : 201903 Annual Report Page No: 63)",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for IONEXCHANG.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for IONEXCHANG.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1539: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22562,6 +22563,22 @@
         385.5974403171306,
         352.0516206158466,
         340.72024555083186,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        248.25,
+        253.0,
+        259.8999938964844,
+        244.39999389648438,
+        248.25,
+        360.6774944782056,
+        58402,
+        146473.24687572257,
+        2.4357823433183525,
+        380.6681286927915,
+        347.8299881954795,
+        338.0657190121061,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284425",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "KHAZANCHI",
     "companyName": "Khazanchi Jewell",
     "screenerCompanyLink": "https://www.screener.in/company/KHAZANCHI/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1547.0,
+    "peRatio": 14.4,
+    "description": "Incorporated in 1996, Khazanchi Jewellers Ltd is in the business of buying and selling of Gold ornaments, Gold bullion and Silver bullion [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284425: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10821,6 +10820,58 @@
         722.61148332649,
         698.0887547879124,
         705.9374503770945,
+        738.10551028281,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        660.0499877929688,
+        773.0,
+        638.7000122070312,
+        675.4000244140625,
+        1550,
+        724.5875035881963,
+        695.759784490623,
+        704.7399042608971,
+        738.10551028281,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        652.0,
+        660.0499877929688,
+        649.0,
+        652.6500244140625,
+        723,
+        722.0566206158345,
+        693.9260674517751,
+        702.6971638747467,
+        738.10551028281,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        652.0,
+        773.0,
+        620.0,
+        635.2000122070312,
+        3870,
+        724.0544001995272,
+        691.027005983078,
+        700.0502167505226,
+        738.10551028281,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        625.0499877929688,
+        641.0999755859375,
+        610.9500122070312,
+        614.7000122070312,
+        3966,
+        720.8012855087983,
+        687.8867317173507,
+        696.7031499056799,
         738.10551028281,
         "DOWN"
       ]

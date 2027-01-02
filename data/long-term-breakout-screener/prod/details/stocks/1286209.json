@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286209",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RUNWALENTR",
     "companyName": "Runwal Enterpri.",
     "screenerCompanyLink": "https://www.screener.in/company/RUNWALENTR/consolidated/",
-    "marketCap": 4008.0,
-    "peRatio": 35.7,
-    "description": "Incorporated in February 2016, Runwal Enterprises Limited is a real estate developer with a presence across the full spectrum of real estate development, with a focus on residential projects. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286209: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -220,6 +221,22 @@
         285.0,
         null,
         1836548,
+        null,
+        null,
+        null,
+        null,
+        188.39935070800783,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        259.3900146484375,
+        284.95001220703125,
+        284.95001220703125,
+        244.02000427246094,
+        259.3900146484375,
+        null,
+        420303,
         null,
         null,
         null,

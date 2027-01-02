@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3467",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "TRENT",
     "companyName": "Trent",
     "screenerCompanyLink": "https://www.screener.in/company/TRENT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 182525.0,
+    "peRatio": 95.3,
+    "description": "Trent Ltd is engaged in retailing of apparels, footwear, accessories, toys, games, food, grocery & non food products through various of its retail formats/ concepts. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3467: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79033,6 +79032,58 @@
         3146.4870639958576,
         3148.985664407961,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        3200.0,
+        3217.5,
+        3183.199951171875,
+        3211.0,
+        658482,
+        3185.606852180069,
+        3105.861171320385,
+        3149.016983054844,
+        3148.985664407961,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3211.0,
+        3264.0,
+        3201.5,
+        3264.0,
+        853058,
+        3188.681093271047,
+        3109.611713621546,
+        3153.5261209742616,
+        3148.985664407961,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3275.0,
+        3362.0,
+        3275.0,
+        3309.5,
+        1840497,
+        3195.477913142771,
+        3116.0975287736424,
+        3159.6427436811537,
+        3148.985664407961,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3322.199951171875,
+        3378.0,
+        3272.699951171875,
+        3378.0,
+        977002,
+        3202.635642039133,
+        3122.2388002402395,
+        3168.2057733407164,
+        3148.985664407961,
+        "UP"
       ]
     ]
   },
@@ -79048,7 +79099,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 10.0,
       "observedCloseRatio": 10.457346799826043,
-      "observedAdjCloseRatio": 10.457347674220598,
+      "observedAdjCloseRatio": 10.457344835001678,
       "symbol": "TRENT.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -79074,7 +79125,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.10000004299549797,
       "observedCloseRatio": 0.09442393394228349,
-      "observedAdjCloseRatio": 0.09442393892001492,
+      "observedAdjCloseRatio": 0.094423942676785,
       "symbol": "TRENT.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

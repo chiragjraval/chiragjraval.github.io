@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2803",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PATANJALI",
     "companyName": "Patanjali Foods",
     "screenerCompanyLink": "https://www.screener.in/company/PATANJALI/",
-    "marketCap": 32099.0,
-    "peRatio": 15.5,
+    "marketCap": 29488.0,
+    "peRatio": 14.2,
     "description": "Ruchi Soya Industries Limited is engaged primarily in the business of processing of oil-seeds and refining of  oil for edible use.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for PATANJALI.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87507,6 +87508,58 @@
         359.1167850028205,
         365.4106699227228,
         347.5752808942206,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        296.3999938964844,
+        301.1000061035156,
+        292.1000061035156,
+        296.3999938964844,
+        695515,
+        370.8313780560167,
+        356.4886760263772,
+        362.704368902086,
+        343.1752616548962,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        297.0,
+        301.0,
+        291.1000061035156,
+        301.0,
+        1268377,
+        368.0928926420553,
+        353.9244144607748,
+        360.2845897294552,
+        340.9377312169457,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        294.95001220703125,
+        298.0,
+        219.35000610351562,
+        229.0,
+        4254102,
+        365.3441517541316,
+        348.6469866820588,
+        355.1361744459472,
+        323.5689565693722,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        229.0,
+        257.75,
+        224.85000610351562,
+        254.10000610351562,
+        2605274,
+        361.1247732539696,
+        343.7922031299591,
+        351.17397176585183,
+        309.5745593865561,
         "DOWN"
       ]
     ]

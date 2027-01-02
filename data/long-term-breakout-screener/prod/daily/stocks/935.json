@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:935",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ENGINERSIN",
     "companyName": "Engineers India",
     "screenerCompanyLink": "https://www.screener.in/company/ENGINERSIN/consolidated/",
-    "marketCap": 19174.0,
+    "marketCap": 19180.0,
     "peRatio": 21.4,
     "description": "EIL is a CPSU with majority ownership of the GoI operating under the administrative control of MoPNG. The Co. provides consultancy and engineering services and undertakes turnkey contracts. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for ENGINERSIN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -95308,6 +95309,58 @@
         299.35459130352535,
         292.5871768313484,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        333.95001220703125,
+        344.75,
+        330.29998779296875,
+        341.1499938964844,
+        7714373,
+        307.43366993760355,
+        294.8902859169174,
+        300.9936266993277,
+        297.7859603689167,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        340.20001220703125,
+        347.3999938964844,
+        336.25,
+        343.1499938964844,
+        4010729,
+        309.0009767595205,
+        296.51223548880296,
+        302.64681756980445,
+        302.71486860448596,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        341.0,
+        342.8999938964844,
+        327.0,
+        336.79998779296875,
+        3737899,
+        310.3303499805779,
+        297.7078340970852,
+        303.986157578556,
+        302.71486860448596,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        335.20001220703125,
+        344.79998779296875,
+        332.1499938964844,
+        338.79998779296875,
+        3639155,
+        311.6821004830246,
+        299.058507030395,
+        305.35140582225847,
+        302.71486860448596,
+        "UP"
       ]
     ]
   },
@@ -95323,7 +95376,7 @@
       "boundaryDate": "1999-11-04",
       "splitRatio": 3.0,
       "observedCloseRatio": 2.777432442764231,
-      "observedAdjCloseRatio": 2.7774320427803905,
+      "observedAdjCloseRatio": 2.7774328599329956,
       "symbol": "ENGINERSIN.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 557,

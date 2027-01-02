@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3435",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "TITAGARH",
     "companyName": "Titagarh Rail",
     "screenerCompanyLink": "https://www.screener.in/company/TITAGARH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9771.0,
+    "peRatio": 44.3,
+    "description": "Titagarh Rail Systems Ltd (Formerly Titagarh Wagons Limited), incorporated in 1997, is mainly engaged in the manufacturing and selling of Freight Wagons, Passenger Coaches, Metro Trains, Train Electricals, Steel Castings, Specialised Equipments & Bridges, Ships, etc. The company caters to both domestic and export markets. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TITAGARH.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3435: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TITAGARH.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17045,6 +17044,22 @@
         760.7476713575878,
         865.2725159611848,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        722.5,
+        712.0,
+        728.1500244140625,
+        687.2000122070312,
+        722.5,
+        782.49549143447,
+        118284,
+        367972.0459916941,
+        25.747348119575697,
+        816.4341805922306,
+        757.863449430115,
+        863.349677384211,
+        "DOWN"
       ]
     ]
   },
@@ -18932,6 +18947,12 @@
       "peakPrice": 904.5999755859375,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 786.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -20313,7 +20334,7 @@
       "boundaryDate": "2007-02-13",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.99999979880289,
-      "observedAdjCloseRatio": 4.999999919595566,
+      "observedAdjCloseRatio": 5.000000080404422,
       "symbol": "TITAGARH.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 122,

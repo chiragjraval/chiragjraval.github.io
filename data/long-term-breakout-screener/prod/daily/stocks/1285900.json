@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285900",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "CLEANMAX",
     "companyName": "Clean Max Enviro",
     "screenerCompanyLink": "https://www.screener.in/company/CLEANMAX/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 15406.0,
+    "peRatio": 86.2,
+    "description": "The company is India’s largest Commercial & Industrial (C&I) renewable energy provider, with over 15 years of operating history. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285900: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2643,6 +2642,58 @@
         1302.839029264833,
         1258.0673624890835,
         1280.5500303056015,
+        1217.211023517472,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1258.0,
+        1258.800048828125,
+        1237.5999755859375,
+        1254.5999755859375,
+        45563,
+        1301.112010424178,
+        1257.2647198654308,
+        1279.5323811009089,
+        1217.211023517472,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1244.5999755859375,
+        1271.199951171875,
+        1243.800048828125,
+        1267.0,
+        56011,
+        1299.9389884927152,
+        1256.7366935502425,
+        1279.0409151753831,
+        1217.211023517472,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1275.0,
+        1340.0,
+        1273.5999755859375,
+        1315.9000244140625,
+        809863,
+        1301.5100085518245,
+        1257.3979987281132,
+        1280.4863704396453,
+        1217.211023517472,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1301.0,
+        1310.0,
+        1281.5999755859375,
+        1290.4000244140625,
+        59155,
+        1301.8429493929293,
+        1258.3470958597927,
+        1280.8751411837402,
         1217.211023517472,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1158",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "GMMPFAUDLR",
     "companyName": "GMM Pfaudler",
     "screenerCompanyLink": "https://www.screener.in/company/GMMPFAUDLR/consolidated/",
-    "marketCap": 6478.0,
-    "peRatio": 55.0,
-    "description": "GMM Pfaudler manufactures corrosion resistant glass-lined equipments [1] . It is a leading supplier of process equipments to the pharmaceutical and chemical industries [2] . Over the years GMMP has diversified its product portfolio to include Mixing Systems, Filtration & Drying Equipment, Engineered Systems and Heavy Engineering Equipments.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GMMPFAUDLR.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for GMMPFAUDLR.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1158: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20485,22 @@
         1096.8272443371193,
         1172.0538030130328,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1445.5,
+        1608.9000244140625,
+        1610.0,
+        1423.0,
+        1445.5,
+        1167.6274781606503,
+        81163,
+        74093.21848700459,
+        94.7518294793527,
+        1223.2138250403952,
+        1109.618332794487,
+        1172.0538030130328,
+        "UP"
       ]
     ]
   },
@@ -24685,10 +24703,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1613.0999755859375,
-      "holdWeeks": 0,
-      "returnPct": -0.0031025526062378184,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1445.5,
+      "holdWeeks": 1,
+      "returnPct": -10.39271127153578,
       "momentumScore": 95.88710854947166,
       "fundamentalsScore": 73.49397590361446,
       "fundamentalsQuarter": "2026-09-30",

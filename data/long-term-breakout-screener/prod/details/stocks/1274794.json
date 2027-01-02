@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274794",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "MAZDOCK",
     "companyName": "Mazagon Dock",
     "screenerCompanyLink": "https://www.screener.in/company/MAZDOCK/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 74992.0,
+    "peRatio": 30.6,
+    "description": "Mazagon Dock Shipbuilders Limited (MDL), Mumbai, established in 1774, is a prominent shipyard in India. Initially a small dry dock, MDL has evolved into a renowned shipbuilding company. It has constructed 801 vessels since 1960, including warships, submarines, cargo/passenger ships, and offshore platforms. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MAZDOCK.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274794: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for MAZDOCK.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5219,6 +5218,22 @@
         2333.8251526961976,
         2180.1932130595546,
         2277.682681549349,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1866.0,
+        1873.300048828125,
+        1900.9000244140625,
+        1809.300048828125,
+        1866.0,
+        2229.3900373485126,
+        2206198,
+        5432789.325964357,
+        1.5100671140939599,
+        2316.8476966851335,
+        2165.6483830896946,
+        2239.1901476459257,
         "DOWN"
       ]
     ]

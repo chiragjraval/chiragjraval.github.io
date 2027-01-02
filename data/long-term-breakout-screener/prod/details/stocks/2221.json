@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2221",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for NCC.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 2221: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20386,6 +20387,22 @@
         151.29479237382975,
         141.2738924745642,
         140.0156999645396,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        106.27999877929688,
+        112.0999984741211,
+        114.01000213623047,
+        103.4000015258789,
+        106.27999877929688,
+        143.77989209247707,
+        11658521,
+        13012391.071906747,
+        18.744815624764346,
+        149.83264373706118,
+        139.78864184912558,
+        136.02213129560027,
         "DOWN"
       ]
     ]

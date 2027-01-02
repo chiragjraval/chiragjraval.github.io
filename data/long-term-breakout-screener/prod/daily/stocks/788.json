@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:788",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "FINCABLES",
     "companyName": "Finolex Cables",
     "screenerCompanyLink": "https://www.screener.in/company/FINCABLES/consolidated/",
-    "marketCap": 15216.0,
-    "peRatio": 16.7,
-    "description": "Finolex Cables Limited is a leading manufacturer of electrical and telecommunication cables in India. Operating for more than 50 years, Finolex has been able to maintain its leadership position as one of the most diversified wires and cables companies in the country. Besides manufacturing a wide variety of wires and cables, Finolex has also forayed into the manufacturing of Fast-Moving Electrical Goods (FMEG) and home appliances. Over the years, the Company has established itself as a preferred electrical solutions provider for retail and institutional markets in India and created a strong brand name. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for FINCABLES.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for FINCABLES.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 788: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79070,6 +79072,58 @@
         1162.020391293335,
         1177.3576830663492,
         1139.2469599087826,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1002.0,
+        1011.7000122070312,
+        987.0,
+        994.9000244140625,
+        301597,
+        1201.6535246514145,
+        1155.1568465367336,
+        1170.2024807662594,
+        1119.9323011493498,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        999.7999877929688,
+        1032.699951171875,
+        991.0999755859375,
+        998.2999877929688,
+        568563,
+        1195.0278943188837,
+        1148.7232437543494,
+        1163.4612065320127,
+        1119.9323011493498,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        998.5999755859375,
+        1008.2000122070312,
+        922.5999755859375,
+        935.4000244140625,
+        1300018,
+        1187.701310706654,
+        1139.85566461049,
+        1154.5176307626814,
+        1099.9836572781412,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        960.0999755859375,
+        992.0,
+        957.7999877929688,
+        969.5999755859375,
+        1044160,
+        1180.0267495024718,
+        1132.7162263039206,
+        1147.2659580106522,
+        1099.9836572781412,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274785",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ADVAIT",
     "companyName": "Advait Energy",
     "screenerCompanyLink": "https://www.screener.in/company/ADVAIT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1828.0,
+    "peRatio": 27.5,
+    "description": "Advait Energy Transitions Limited (formerly known as, Advait Infratech Limited)  established in 2009 and headquartered in Gujarat, is a global leader in end-to-end solutions for power transmission, substations, and telecommunication infrastructure. Advait's core capabilities include the manufacturing and supply of Stringing Tools, ACS Wires, OPGW Cables, ERS, Optical Fibre Cables, and a comprehensive range of insulators. The company has delivered complex EPC projects, including live-line OPGW installations, underground cabling, and integration of MVCC and HT AB cables, demonstrating its end-to-end project execution capabilities. In 2023, Advait expanded into the renewable energy domain, undertaking projects in Green Hydrogen and Solar Power integration.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ADVAIT.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274785: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ADVAIT.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -20065,6 +20064,58 @@
         1802.342174693014,
         1828.1232531429732,
         1835.6211291110228,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1674.800048828125,
+        1674.8499755859375,
+        1629.699951171875,
+        1642.4000244140625,
+        3815,
+        1859.8399799817612,
+        1795.5718914176753,
+        1820.8399892712514,
+        1822.4911248338349,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1644.6500244140625,
+        1675.25,
+        1623.449951171875,
+        1630.1500244140625,
+        1120,
+        1852.6011572373784,
+        1788.8220114080361,
+        1813.3619514337147,
+        1818.0845355438107,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1632.949951171875,
+        1648.800048828125,
+        1563.449951171875,
+        1581.800048828125,
+        6948,
+        1844.6089569076037,
+        1779.983891398775,
+        1804.2810925080055,
+        1783.5911332589608,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1585.050048828125,
+        1607.0,
+        1577.0999755859375,
+        1601.050048828125,
+        1165,
+        1835.2909585975017,
+        1772.0276594061147,
+        1796.3112476578142,
+        1760.7395150502523,
         "DOWN"
       ]
     ]

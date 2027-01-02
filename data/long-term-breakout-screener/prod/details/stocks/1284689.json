@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284689",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "GPTHEALTH",
     "companyName": "GPT Healthcare",
     "screenerCompanyLink": "https://www.screener.in/company/GPTHEALTH/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1093.0,
+    "peRatio": 21.0,
+    "description": "Incorporated in 1989, GPT Healthcare Ltd is engaged in running hospitals and providing medical services [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284689: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2402,6 +2401,22 @@
         150.11155808909464,
         139.57888165329166,
         161.62849751382933,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        126.91000366210938,
+        127.69999694824219,
+        130.89999389648438,
+        125.05000305175781,
+        126.91000366210938,
+        143.2625956613532,
+        167199,
+        616593.9543048383,
+        6.557377049180328,
+        149.35816341487464,
+        139.00912170813348,
+        157.01664568725107,
         "DOWN"
       ]
     ]

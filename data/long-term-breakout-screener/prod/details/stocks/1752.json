@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1752",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KERNEX",
     "companyName": "Kernex Microsys.",
     "screenerCompanyLink": "https://www.screener.in/company/KERNEX/consolidated/",
-    "marketCap": 2332.0,
-    "peRatio": 7.46,
+    "marketCap": 2198.0,
+    "peRatio": 7.02,
     "description": "Incorporated in 1991, Kernex Microsystems Ltd manufactures and sells Safety Systems and Software services for Railways [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 1.1:1 on 2007-10-16 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for KERNEX.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17586,6 +17587,22 @@
         1675.1800611252363,
         1493.1673616938738,
         1899.3479280008662,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1298.800048828125,
+        1391.9000244140625,
+        1442.0,
+        1276.5999755859375,
+        1298.800048828125,
+        1567.4018365253569,
+        352687,
+        954580.3394044806,
+        3.8595303893369426,
+        1666.035745002678,
+        1484.6745230229744,
+        1859.9531193316388,
         "DOWN"
       ]
     ]

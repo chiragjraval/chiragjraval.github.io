@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:423",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BEML",
     "companyName": "BEML Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/BEML/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 21060.0,
+    "peRatio": 129.0,
+    "description": "BEML Ltd manufactures a wide range of heavy earthmoving equipment catering to the mining and construction industry, vehicles for defense forces and coaches for the metro and Indian Railways. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for BEML.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 423: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BEML.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20483,22 @@
         1886.1936145216878,
         1879.1550604901017,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2382.0,
+        2399.0,
+        2453.699951171875,
+        2304.39990234375,
+        2382.0,
+        1987.4259433982406,
+        1560864,
+        2613877.3149127495,
+        72.39285790865009,
+        2072.9962303001003,
+        1902.593861102945,
+        1879.1550604901017,
+        "UP"
       ]
     ]
   },
@@ -24485,10 +24500,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2383.5,
-      "holdWeeks": 3,
-      "returnPct": 2.6043908738699884,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2382.0,
+      "holdWeeks": 4,
+      "returnPct": 2.539819199311233,
       "momentumScore": 76.37331522436119,
       "fundamentalsScore": 55.42168674698795,
       "fundamentalsQuarter": "2026-09-30",
@@ -24563,10 +24578,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2383.5,
-      "holdWeeks": 13,
-      "returnPct": 10.808926080892611,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2382.0,
+      "holdWeeks": 14,
+      "returnPct": 10.739191073919097,
       "momentumScore": 78.7325932892746,
       "fundamentalsScore": 55.48780487804878,
       "fundamentalsQuarter": "2026-06-30",

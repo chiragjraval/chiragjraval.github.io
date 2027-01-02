@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3388",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "TIIL",
     "companyName": "Technocraf.Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/TIIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6170.0,
+    "peRatio": 16.3,
+    "description": "Technocraft Industries was incorporated in 1992. It has presence in five main business industries viz., Drum Closures, Scaffolding systems, Cotton Yarn, Fabric, Garments and Engineering Services. Company has manufacturing facilities in India and China. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 3388: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16626,6 +16626,22 @@
         45.5940594059406,
         2805.0552942654467,
         2579.897266041684,
+        3264.788676352605,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        2658.699951171875,
+        2685.89990234375,
+        2704.60009765625,
+        2596.10009765625,
+        2658.699951171875,
+        2684.3608442819072,
+        18973,
+        120178.39396326333,
+        47.08209693372898,
+        2801.1158747905765,
+        2580.5326712030396,
         3264.788676352605,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1340",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ALGOQUANT",
     "companyName": "Algoquant Fin",
     "screenerCompanyLink": "https://www.screener.in/company/ALGOQUANT/",
-    "marketCap": 1951.0,
-    "peRatio": 44.0,
-    "description": "Incorporated in 1983, Algoquant Fintech Ltd is in the business of trading in financial instruments [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 5 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1340: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78954,6 +78955,58 @@
         72.79574798463267,
         74.20626145913657,
         78.33547696221493,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        70.19999694824219,
+        70.66999816894531,
+        68.0,
+        69.43000030517578,
+        318501,
+        75.49995585178073,
+        72.6076794362157,
+        74.01895710015772,
+        77.61102320426448,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        71.87999725341797,
+        72.0199966430664,
+        67.80000305175781,
+        67.97000122070312,
+        343026,
+        75.3634868632037,
+        72.41914310741345,
+        73.78174314410067,
+        77.61102320426448,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        68.0999984741211,
+        69.29000091552734,
+        63.959999084472656,
+        65.12999725341797,
+        708555,
+        75.12531094368698,
+        72.08741196925891,
+        73.44245899152487,
+        76.06697835600112,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        67.9000015258789,
+        68.30000305175781,
+        65.4000015258789,
+        67.70999908447266,
+        386809,
+        74.85765181067016,
+        71.82516057932243,
+        73.21765664222872,
+        76.06697835600112,
         "DOWN"
       ]
     ]

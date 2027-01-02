@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286149",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "ARCIL",
     "companyName": "A R C I",
     "screenerCompanyLink": "https://www.screener.in/company/ARCIL/consolidated/",
-    "marketCap": 3787.0,
-    "peRatio": 9.62,
-    "description": "ARCIL is India's first and one of the largest asset reconstruction companies, focused on acquiring and resolving non-performing assets (NPAs) and stressed loans from banks and financial institutions",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286149: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -900,6 +902,58 @@
         126.25445886602483,
         129.18405887206967,
         131.26098935317387,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        121.33000183105469,
+        122.31999969482422,
+        116.5,
+        118.08999633789062,
+        901337,
+        132.39824966779182,
+        125.8719310673572,
+        128.7489975962195,
+        131.26098935317387,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        118.9000015258789,
+        118.97000122070312,
+        116.0,
+        116.69000244140625,
+        158553,
+        131.87165168947462,
+        125.48479651569613,
+        128.27609582544252,
+        131.26098935317387,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        116.0999984741211,
+        117.25,
+        113.0,
+        113.2699966430664,
+        164251,
+        131.29825358400504,
+        124.99519665233551,
+        127.68762134770229,
+        131.26098935317387,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        114.0,
+        114.0,
+        111.69999694824219,
+        112.80999755859375,
+        202069,
+        130.61989069835778,
+        124.47381627178284,
+        127.10418512067844,
+        128.4060426308351,
         "DOWN"
       ]
     ]

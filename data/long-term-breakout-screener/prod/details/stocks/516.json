@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:516",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "MOREPENLAB",
     "companyName": "Morepen Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/MOREPENLAB/consolidated/",
-    "marketCap": 4263.0,
-    "peRatio": 22.6,
-    "description": "Morepen Laboratories Ltd is engaged in the business of manufacturing, producing, developing and marketing a wide range of Active Pharmaceutical Ingredients (APIs), branded and generic formulations and also the Home Health products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 12 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for MOREPENLAB.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for MOREPENLAB.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 516: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25906,6 +25908,22 @@
         83.02453621638338,
         72.8491411592538,
         113.10518999910104,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        69.7699966430664,
+        77.41000366210938,
+        78.98999786376953,
+        69.7699966430664,
+        69.7699966430664,
+        77.68123063114841,
+        5495830,
+        45549748.28144061,
+        70.75673747282924,
+        82.8663190260848,
+        72.72839039391312,
+        110.92766889347806,
         "DOWN"
       ]
     ]

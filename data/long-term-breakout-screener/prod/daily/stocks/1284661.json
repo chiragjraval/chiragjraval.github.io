@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284661",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RPTECH",
     "companyName": "Rashi Peripheral",
     "screenerCompanyLink": "https://www.screener.in/company/RPTECH/consolidated/",
-    "marketCap": 4096.0,
-    "peRatio": 10.6,
-    "description": "Incorporated in 1989, Rashi Peripherals Ltd operates in ICT product distribution business and after-sale services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284661: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9221,6 +9222,58 @@
         688.4707807582149,
         702.3683602186051,
         692.2580177429511,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        624.0,
+        628.4500122070312,
+        602.0,
+        616.0,
+        203674,
+        716.6775762143983,
+        685.0797697480889,
+        698.9813657002284,
+        692.2580177429511,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        610.0999755859375,
+        618.7000122070312,
+        603.1500244140625,
+        610.9000244140625,
+        54254,
+        712.8353188023447,
+        681.8668385585192,
+        695.527195453712,
+        690.4007158452558,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        615.0,
+        615.0999755859375,
+        572.0999755859375,
+        580.9500122070312,
+        161205,
+        709.0025602448385,
+        677.5622556968494,
+        691.0339725812933,
+        678.0281033671756,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        587.25,
+        623.0,
+        572.5499877929688,
+        618.9000244140625,
+        307835,
+        705.6299108234723,
+        673.444127543756,
+        688.2051903002255,
+        678.0281033671756,
         "DOWN"
       ]
     ]

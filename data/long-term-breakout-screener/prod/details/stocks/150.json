@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:150",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "GVT&D",
     "companyName": "GE Vernova T&D",
     "screenerCompanyLink": "https://www.screener.in/company/GVT&D/",
-    "marketCap": 105467.0,
-    "peRatio": 71.2,
-    "description": "GE T&D is the listed entity of GE’s Grid Solutions business in India. It has been in the power transmission and distribution business for more than 100 years and provides a versatile range of solutions for connecting and evacuating power from generation sources onto the grid. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GVT&D.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GVT&D.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 150: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22561,6 +22562,22 @@
         17.875756948218278,
         4195.923049914731,
         3821.9283557770614,
+        4946.943096759773,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3940.0,
+        4035.89990234375,
+        4169.0,
+        3872.0,
+        3940.0,
+        4005.6918987384843,
+        80165,
+        198590.33343138933,
+        30.17664451730439,
+        4194.867244035722,
+        3823.8919496681574,
         4946.943096759773,
         "DOWN"
       ]

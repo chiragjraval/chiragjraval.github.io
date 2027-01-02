@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1604",
     "type": "stock",
@@ -12,11 +12,12 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Failed to fetch Screener market cap for company 1604: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -70699,6 +70700,58 @@
         488.02467480843245,
         416.62161875287063,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        472.0,
+        475.1000061035156,
+        451.3500061035156,
+        455.54998779296875,
+        2029775,
+        497.46334866953583,
+        478.96443803082815,
+        486.7511576705711,
+        416.62161875287063,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        452.0,
+        456.95001220703125,
+        443.45001220703125,
+        445.29998779296875,
+        533636,
+        495.8745903768886,
+        477.5717154495028,
+        485.12562159693965,
+        416.62161875287063,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        444.0,
+        451.20001220703125,
+        424.0,
+        425.8999938964844,
+        460256,
+        494.12264613493346,
+        475.4708638632478,
+        482.80304796162767,
+        416.62161875287063,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        424.8999938964844,
+        433.29998779296875,
+        421.70001220703125,
+        432.3999938964844,
+        337884,
+        491.73744384701325,
+        473.3622030139844,
+        480.82645760613184,
+        416.62161875287063,
+        "UP"
       ]
     ]
   },
@@ -70714,7 +70767,7 @@
       "boundaryDate": "2006-12-18",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.5431628315273784,
-      "observedAdjCloseRatio": 1.5431627702658441,
+      "observedAdjCloseRatio": 1.543162665615467,
       "symbol": "JBMA.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 499,
@@ -70727,7 +70780,7 @@
       "boundaryDate": "2007-10-24",
       "splitRatio": 0.25041860603294785,
       "observedCloseRatio": 0.22956672695698324,
-      "observedAdjCloseRatio": 0.22956677497873507,
+      "observedAdjCloseRatio": 0.22956671136337517,
       "symbol": "JBMA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 710,

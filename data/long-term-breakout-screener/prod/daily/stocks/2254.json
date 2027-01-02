@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2254",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NHPC",
     "companyName": "NHPC Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/NHPC/consolidated/",
-    "marketCap": 77206.0,
-    "peRatio": 17.9,
-    "description": "NHPC, a Navratna Ratna  public sector utility, is Government of India’s flagship hydroelectric generation company. The company is primarily involved in the generation and sale of bulk power to various Power Utilities. Its other business includes providing project management / construction contracts/ consultancy assignment services and trading of power. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2254: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -55565,6 +55566,58 @@
         77.46990525509455,
         75.84448034883596,
         76.6372628096708,
+        73.53050807616432,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        76.16999816894531,
+        77.26000213623047,
+        75.8499984741211,
+        77.26000213623047,
+        4050118,
+        77.46167376023713,
+        75.84469674590596,
+        76.66168395973196,
+        73.53050807616432,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        77.0,
+        77.19000244140625,
+        75.75,
+        76.54000091552734,
+        4278721,
+        77.45101998302808,
+        75.8409831480273,
+        76.6569120756455,
+        73.53050807616432,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        76.25,
+        78.52999877929688,
+        75.95999908447266,
+        78.52999877929688,
+        10203706,
+        77.4933328769994,
+        75.84565043965262,
+        76.73036645618085,
+        73.53050807616432,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        77.05000305175781,
+        77.5,
+        76.06999969482422,
+        77.5,
+        6257021,
+        77.49359433280335,
+        75.85444844965934,
+        76.7605481637816,
         73.53050807616432,
         "UP"
       ]

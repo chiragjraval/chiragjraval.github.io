@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1260",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "GOCLCORP",
     "companyName": "GOCL Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/GOCLCORP/consolidated/",
-    "marketCap": 1447.0,
-    "peRatio": 5.21,
-    "description": "GOCL Corporation Ltd is engaged in the business of Energetics, Mining & Infrastructure Services and Realty. [1] It is a part of Hinduja Group which has presence across various industries such as Automotive, information technology, media, entertainment & communications, infrastructure project, development, oil & specialty chemicals, power, real estate and healthcare. The group employees 200,000 people around the world. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 11 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GOCLCORP.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GOCLCORP.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1260: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79021,6 +79022,58 @@
         324.3694605134586,
         328.7684966226719,
         334.8382024507782,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        302.0,
+        302.25,
+        290.0,
+        291.6000061035156,
+        10096,
+        335.47141251761275,
+        323.02163853253865,
+        327.31090875917556,
+        331.96437671253636,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        292.95001220703125,
+        296.79998779296875,
+        290.6499938964844,
+        293.3500061035156,
+        988,
+        333.9548860578228,
+        321.75216227230123,
+        325.979108655032,
+        327.8254280549546,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        290.8500061035156,
+        295.95001220703125,
+        283.6499938964844,
+        287.75,
+        1226,
+        332.46449884798784,
+        320.2579595908967,
+        324.4799279234622,
+        324.1804020341271,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        294.8999938964844,
+        294.8999938964844,
+        288.1000061035156,
+        294.5,
+        2120,
+        330.9913810067524,
+        318.9968633757053,
+        323.3042444754833,
+        324.1804020341271,
         "DOWN"
       ]
     ]

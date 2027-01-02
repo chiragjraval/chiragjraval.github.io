@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275229",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "EMUDHRA",
     "companyName": "eMudhra",
     "screenerCompanyLink": "https://www.screener.in/company/EMUDHRA/consolidated/",
-    "marketCap": 5141.0,
-    "peRatio": 42.0,
-    "description": "Emudhra is a licensed certifying authority involved in issuing digital signature certificates in India under its eMudhra brand. The company is licensed by the Controller of Certifying Authorities (CCA), Ministry of Information Technology, and operates under the guidelines set by the Information technology Act. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275229: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3855,6 +3857,22 @@
         76.88679245283019,
         545.4068654539946,
         484.12762184401106,
+        396.0781205072833,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        619.4500122070312,
+        578.75,
+        650.7000122070312,
+        550.4500122070312,
+        619.4500122070312,
+        514.8290133396739,
+        1861946,
+        2819100.998315479,
+        81.69014084507043,
+        549.5360084639175,
+        486.7284998974628,
         396.0781205072833,
         "UP"
       ]

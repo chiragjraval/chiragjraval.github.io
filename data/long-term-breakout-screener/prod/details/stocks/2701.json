@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2701",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RAYMOND",
     "companyName": "Raymond",
     "screenerCompanyLink": "https://www.screener.in/company/RAYMOND/consolidated/",
-    "marketCap": 7127.0,
-    "peRatio": 134.0,
+    "marketCap": 7733.0,
+    "peRatio": 145.0,
     "description": "Raymond Limited incorporated in 1925 is a diversified group with interests in Textile & Apparel sectors as well as presence across diverse segments such as Real Estate, FMCG, Engineering in national and international markets 55+ Countries including the USA, Europe, Japan & Middle East. The Company has a retail network of 1,638 stores, including 1,589 stores in about 600 towns and cities in India and 49 overseas stores in nine countries. It is one of the largest vertically and horizontally integrated manufacturers of worsted suiting fabric in the world. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 28 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25906,6 +25907,22 @@
         778.8958509818099,
         955.5287921095472,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1123.5999755859375,
+        1065.0,
+        1125.0,
+        1030.699951171875,
+        1123.5999755859375,
+        840.4583840004236,
+        444501,
+        5802157.171075495,
+        96.86958581136824,
+        886.9211171566861,
+        788.7705215774987,
+        955.5287921095472,
+        "UP"
       ]
     ]
   },
@@ -30765,10 +30782,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1084.800048828125,
-      "holdWeeks": 14,
-      "returnPct": 6.813713559048029,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1123.5999755859375,
+      "holdWeeks": 15,
+      "returnPct": 10.634108172136457,
       "momentumScore": 99.93650793650794,
       "fundamentalsScore": 60.97560975609756,
       "fundamentalsQuarter": "2026-06-30",

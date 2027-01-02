@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3458",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "TARIL",
     "companyName": "T R I L",
     "screenerCompanyLink": "https://www.screener.in/company/TARIL/consolidated/",
-    "marketCap": 8168.0,
-    "peRatio": 26.8,
+    "marketCap": 8184.0,
+    "peRatio": 26.9,
     "description": "Transformers and Rectifiers (India) Ltd. is a manufacturer of Power, Furnace and Rectifier Transformers. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 2 malformed or conflicting daily row(s).",
       "Yahoo split 1.11111:1 on 2013-06-13 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for TARIL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -15908,6 +15909,22 @@
         302.88380208475445,
         244.62904743064863,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        262.3500061035156,
+        273.3999938964844,
+        273.3999938964844,
+        253.10000610351562,
+        262.3500061035156,
+        312.46082544452935,
+        3006313,
+        15932445.7789584,
+        26.0351966873706,
+        328.7136585678786,
+        300.93149636,
+        244.62904743064863,
+        "UP"
       ]
     ]
   },
@@ -19213,10 +19230,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 272.79998779296875,
-      "holdWeeks": 26,
-      "returnPct": -24.358798721824126,
+      "exitDate": "2027-01-01",
+      "exitPrice": 262.3500061035156,
+      "holdWeeks": 27,
+      "returnPct": -27.256339791089346,
       "momentumScore": 66.63113006396588,
       "fundamentalsScore": 57.638888888888886,
       "fundamentalsQuarter": "2026-03-31",

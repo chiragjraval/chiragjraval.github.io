@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284497",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "JSWINFRA",
     "companyName": "JSW Infrast",
     "screenerCompanyLink": "https://www.screener.in/company/JSWINFRA/consolidated/",
-    "marketCap": 75632.0,
-    "peRatio": 50.2,
-    "description": "JSW Infrastructure Limited provides maritime-related services including, cargo handling, storage solutions, and logistics services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284497: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2738,6 +2740,22 @@
         305.7641556827741,
         292.268833594558,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        329.3999938964844,
+        322.5,
+        337.54998779296875,
+        318.0,
+        329.3999938964844,
+        317.5866402965029,
+        11310396,
+        13236927.695898946,
+        41.25874125874126,
+        328.28824327559687,
+        306.24399271482224,
+        292.268833594558,
+        "UP"
       ]
     ]
   },
@@ -3217,6 +3235,12 @@
       "peakPrice": 375.5,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 368.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -3309,10 +3333,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 322.79998779296875,
-      "holdWeeks": 13,
-      "returnPct": -7.507166821498923,
+      "exitDate": "2027-01-01",
+      "exitPrice": 329.3999938964844,
+      "holdWeeks": 14,
+      "returnPct": -5.6160475941305465,
       "momentumScore": 90.234375,
       "fundamentalsScore": 82.14285714285714,
       "fundamentalsQuarter": "2026-06-30",
@@ -3387,10 +3411,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 322.79998779296875,
-      "holdWeeks": 12,
-      "returnPct": -11.062136124453525,
+      "exitDate": "2027-01-01",
+      "exitPrice": 329.3999938964844,
+      "holdWeeks": 13,
+      "returnPct": -9.24370221302253,
       "momentumScore": 94.96124031007751,
       "fundamentalsScore": 82.14285714285714,
       "fundamentalsQuarter": "2026-06-30",
@@ -3426,10 +3450,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 322.79998779296875,
-      "holdWeeks": 26,
-      "returnPct": 4.1290283203125,
+      "exitDate": "2027-01-01",
+      "exitPrice": 329.3999938964844,
+      "holdWeeks": 27,
+      "returnPct": 6.258062547253029,
       "momentumScore": 73.47826086956522,
       "fundamentalsScore": 84.61538461538461,
       "fundamentalsQuarter": "2026-03-31",

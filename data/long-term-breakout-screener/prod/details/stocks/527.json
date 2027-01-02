@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:527",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "BBTC",
     "companyName": "The Bombay Burmah",
     "screenerCompanyLink": "https://www.screener.in/company/BBTC/consolidated/",
-    "marketCap": 8247.0,
-    "peRatio": 6.62,
-    "description": "Founded in the year 1863, Bombay Burmah Trading Corporation Limited (BBTCL) is a flagship Company of Wadia Group. Originally BBTCL was formed as a public company to carry out Teak business of William Wallace and was catering to domestic demands. Later in 1913 BBTCL turned to tea plantations by investing in Tea estates in South India. Currently BBTCL has its presence in diversified business of Tea, Coffee, other plantation products, Biscuits, Dairy products, Auto electric and White goods, weighing products, horticulture, Healthcare products, Dental, orthopedic and ophthalmic products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for BBTC.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BBTC.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 527: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         1525.0474015821637,
         1427.8698263853153,
         1463.236307981608,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1168.0,
+        1200.199951171875,
+        1203.9000244140625,
+        1154.300048828125,
+        1168.0,
+        1455.6748657846995,
+        85232,
+        643673.1328732087,
+        8.978998894194984,
+        1512.4533867912578,
+        1417.1415998144453,
+        1430.5159035370298,
         "DOWN"
       ]
     ]

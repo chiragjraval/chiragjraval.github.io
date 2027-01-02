@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274827",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HOMEFIRST",
     "companyName": "Home First Finan",
     "screenerCompanyLink": "https://www.screener.in/company/HOMEFIRST/",
-    "marketCap": 9898.0,
-    "peRatio": 16.0,
-    "description": "Home First Finance Company India (HFFC) is a Housing Finance Company which offers home loan with 48 hours sanctions and hassle-free process. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274827: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4960,6 +4961,22 @@
         5.338078291814947,
         1143.3216748289767,
         1058.9176330835783,
+        1142.1365884328293,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        924.7000122070312,
+        959.0,
+        963.0,
+        894.1500244140625,
+        924.7000122070312,
+        1092.3366741969078,
+        876905,
+        1331834.4587057605,
+        2.3049645390070923,
+        1136.2502366003894,
+        1052.4561582337933,
         1142.1365884328293,
         "DOWN"
       ]

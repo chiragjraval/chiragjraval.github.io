@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1206",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GREAVESCOT",
     "companyName": "Greaves Cotton",
     "screenerCompanyLink": "https://www.screener.in/company/GREAVESCOT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 8446.0,
+    "peRatio": 93.4,
+    "description": "Greaves Cotton is engaged in manufacturing of engines, engine applications and trading of power tillers, spares related to engines, electric vehicles and infrastructure equipment etc.(Source : 202003 Annual Report Page No:98)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for GREAVESCOT.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1206: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GREAVESCOT.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20388,6 +20387,22 @@
         212.22631491447515,
         263.25121385128335,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        361.95001220703125,
+        371.20001220703125,
+        376.70001220703125,
+        346.1000061035156,
+        361.95001220703125,
+        233.32386410793123,
+        5659403,
+        16105105.582911866,
+        91.23046096502095,
+        244.72694634252932,
+        217.47626358855518,
+        263.25121385128335,
+        "UP"
       ]
     ]
   },
@@ -24098,10 +24113,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 371.1499938964844,
-      "holdWeeks": 2,
-      "returnPct": 7.2997977581799045,
+      "exitDate": "2027-01-01",
+      "exitPrice": 361.95001220703125,
+      "holdWeeks": 3,
+      "returnPct": 4.640074759686197,
       "momentumScore": 94.65917773655147,
       "fundamentalsScore": 60.8433734939759,
       "fundamentalsQuarter": "2026-09-30",
@@ -24215,10 +24230,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 371.1499938964844,
-      "holdWeeks": 3,
-      "returnPct": 15.263973259777753,
+      "exitDate": "2027-01-01",
+      "exitPrice": 361.95001220703125,
+      "holdWeeks": 4,
+      "returnPct": 12.40683608914015,
       "momentumScore": 94.62224354465835,
       "fundamentalsScore": 60.8433734939759,
       "fundamentalsQuarter": "2026-09-30",
@@ -24254,10 +24269,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 371.1499938964844,
-      "holdWeeks": 4,
-      "returnPct": 37.462960702401624,
+      "exitDate": "2027-01-01",
+      "exitPrice": 361.95001220703125,
+      "holdWeeks": 5,
+      "returnPct": 34.05556007667825,
       "momentumScore": 90.59142377204716,
       "fundamentalsScore": 60.8433734939759,
       "fundamentalsQuarter": "2026-09-30",

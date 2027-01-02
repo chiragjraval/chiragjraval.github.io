@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1320",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "HSCL",
     "companyName": "Himadri Special",
     "screenerCompanyLink": "https://www.screener.in/company/HSCL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 28455.0,
+    "peRatio": 33.3,
+    "description": "Himadri Speciality Chemical is primarily engaged in the manufacturing of carbon materials and chemicals. [1] It is the No.1 coal pitch manufacturer in India and is the only company to manufacture advanced carbon material in India. It is also the largest player of Naphthalene and SNF in India. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HSCL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1320: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for HSCL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21921,6 +21921,22 @@
         24.002771014841244,
         611.8836792833732,
         562.3114202553594,
+        686.7632698205077,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        567.7000122070312,
+        551.0,
+        589.0,
+        525.7999877929688,
+        567.7000122070312,
+        584.8598393771797,
+        831092,
+        1149374.4898722798,
+        27.45933788952823,
+        610.98628009579,
+        560.8795993744814,
         686.7632698205077,
         "DOWN"
       ]

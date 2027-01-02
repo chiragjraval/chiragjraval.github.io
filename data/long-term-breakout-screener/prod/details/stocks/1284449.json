@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284449",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "TVSSCS",
     "companyName": "TVS Supply",
     "screenerCompanyLink": "https://www.screener.in/company/TVSSCS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4520.0,
+    "peRatio": 49.9,
+    "description": "TVS Supply Chain Solutions provides supply chain management services for international organizations, government departments, and large and medium-sized businesses. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284449: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2835,6 +2835,22 @@
         118.91430446761005,
         104.43069614383003,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        101.62000274658203,
+        107.37999725341797,
+        108.86000061035156,
+        99.05999755859375,
+        101.62000274658203,
+        122.56760017537796,
+        9439606,
+        8559951.289812688,
+        17.11409395973154,
+        129.17468732909398,
+        118.13570419666824,
+        139.17136265314915,
+        "DOWN"
       ]
     ]
   },
@@ -3361,10 +3377,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 107.37999725341797,
-      "holdWeeks": 23,
-      "returnPct": -22.80374367955974,
+      "exitDate": "2027-01-01",
+      "exitPrice": 101.62000274658203,
+      "holdWeeks": 24,
+      "returnPct": -26.944645371935984,
       "momentumScore": 99.19354838709677,
       "fundamentalsScore": 64.28571428571429,
       "fundamentalsQuarter": "2026-06-30",
@@ -3400,10 +3416,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 107.37999725341797,
-      "holdWeeks": 44,
-      "returnPct": -17.848678955024578,
+      "exitDate": "2027-01-01",
+      "exitPrice": 101.62000274658203,
+      "holdWeeks": 45,
+      "returnPct": -22.25537638519528,
       "momentumScore": 77.66990291262135,
       "fundamentalsScore": 62.5,
       "fundamentalsQuarter": "2025-12-31",
@@ -3439,10 +3455,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 107.37999725341797,
-      "holdWeeks": 26,
-      "returnPct": -23.81695666666197,
+      "exitDate": "2027-01-01",
+      "exitPrice": 101.62000274658203,
+      "holdWeeks": 27,
+      "returnPct": -27.903508374038775,
       "momentumScore": 99.58677685950414,
       "fundamentalsScore": 65.38461538461539,
       "fundamentalsQuarter": "2026-03-31",

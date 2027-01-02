@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286151",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "PRASOLCHEM",
     "companyName": "Prasol Chemicals",
     "screenerCompanyLink": "https://www.screener.in/company/PRASOLCHEM/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4362.0,
+    "peRatio": 41.6,
+    "description": "Incorporated in 1992, Prasol Chemicals operates in the specialty chemicals industry. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286151: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -913,6 +913,58 @@
         777.5475977569606,
         738.433192187607,
         758.0541067835461,
+        787.1898719510291,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        765.1500244140625,
+        775.0,
+        740.4000244140625,
+        751.2000122070312,
+        50731,
+        777.44769196257,
+        738.5103228631543,
+        757.7853187609377,
+        787.1898719510291,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        762.0,
+        762.0,
+        717.75,
+        725.0499877929688,
+        15481,
+        776.8419001209006,
+        737.6961925547953,
+        756.5015802916056,
+        787.1898719510291,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        726.4000244140625,
+        750.0,
+        703.5999755859375,
+        718.0999755859375,
+        66274,
+        775.7892765867476,
+        736.3590860069969,
+        754.9956350090304,
+        787.1898719510291,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        718.0,
+        725.0999755859375,
+        708.0999755859375,
+        717.1500244140625,
+        18830,
+        773.8014608612257,
+        735.250885598328,
+        753.5114934170708,
         787.1898719510291,
         "DOWN"
       ]

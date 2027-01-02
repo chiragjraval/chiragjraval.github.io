@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274865",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "LODHA",
     "companyName": "Lodha Developers",
     "screenerCompanyLink": "https://www.screener.in/company/LODHA/consolidated/",
-    "marketCap": 119613.0,
-    "peRatio": 27.5,
-    "description": "Lodha Developers Ltd is primarily engaged in the business of real estate development. It is among the largest real estate developers in terms of presales and development pipeline in India with a presence in MMR, Pune and entered in Bengaluru market in Nov'23. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for LODHA.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for LODHA.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274865: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18320,6 +18322,58 @@
         1214.1610520057698,
         1169.966501694706,
         1191.6743156250723,
+        1150.7376666510015,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1187.0,
+        1209.0,
+        1175.9000244140625,
+        1204.0,
+        800558,
+        1213.9586578094652,
+        1170.199188860171,
+        1192.1576757966382,
+        1150.7376666510015,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1198.0,
+        1204.0999755859375,
+        1181.0,
+        1200.0,
+        659618,
+        1213.5720428203074,
+        1170.6227500813409,
+        1192.46521792226,
+        1150.7376666510015,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1200.0,
+        1277.5999755859375,
+        1193.4000244140625,
+        1220.0999755859375,
+        3423592,
+        1216.0829421444498,
+        1171.5159765257613,
+        1193.548933909071,
+        1150.7376666510015,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1214.9000244140625,
+        1280.0,
+        1195.4000244140625,
+        1280.0,
+        1866780,
+        1218.5894934329028,
+        1172.4526058547144,
+        1196.9391717949898,
         1150.7376666510015,
         "UP"
       ]

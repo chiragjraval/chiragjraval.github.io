@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274127",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SERVOTECH",
     "companyName": "Servotech Renew",
     "screenerCompanyLink": "https://www.screener.in/company/SERVOTECH/",
-    "marketCap": 1295.0,
-    "peRatio": 28.2,
+    "marketCap": 1188.0,
+    "peRatio": 25.9,
     "description": "Incorporated in 2004, Servotech Renewable Power System Ltd. manufactures EV Chargers, Solar Products, and Power & Backup Products [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
       "Screener weekly closes did not confirm a stable price-scale change for SERVOTECH.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -30008,6 +30009,58 @@
         64.39126050549132,
         65.2329505745439,
         64.61078625275064,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        58.369998931884766,
+        58.619998931884766,
+        56.20000076293945,
+        57.18000030517578,
+        336381,
+        66.17491111547955,
+        64.07003463323439,
+        64.91714860319614,
+        63.44783626810937,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        57.18000030517578,
+        57.7599983215332,
+        54.880001068115234,
+        55.9900016784668,
+        397295,
+        65.84491453532479,
+        63.70964116009246,
+        64.56706441006949,
+        62.61805164947714,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        56.04999923706055,
+        57.0,
+        52.310001373291016,
+        53.47999954223633,
+        642348,
+        65.49805514178264,
+        63.26259646257084,
+        64.13227755250742,
+        61.730247033845835,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        53.47999954223633,
+        54.52000045776367,
+        52.13999938964844,
+        53.27000045776367,
+        396349,
+        65.06754319338975,
+        62.82641618520134,
+        63.70630590173316,
+        60.411721956620916,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1692",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KPIL",
     "companyName": "Kalpataru Proj.",
     "screenerCompanyLink": "https://www.screener.in/company/KPIL/consolidated/",
-    "marketCap": 22045.0,
-    "peRatio": 19.0,
-    "description": "Kalpataru Power Transmission Ltd is a global EPC player with diversified interest in power transmission and distribution, oil and gas pipeline, railways and biomass based power generation. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KPIL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KPIL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1692: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22243,6 +22244,22 @@
         1258.3546867890282,
         1179.2109675997654,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1276.699951171875,
+        1313.0,
+        1337.0,
+        1256.050048828125,
+        1276.699951171875,
+        1295.91061031715,
+        11358,
+        156852.8656840067,
+        30.212499806415188,
+        1339.3624821722576,
+        1258.2643088297773,
+        1179.2109675997654,
+        "UP"
       ]
     ]
   },
@@ -25685,10 +25702,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1312.050048828125,
-      "holdWeeks": 26,
-      "returnPct": -7.403218600416583,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1276.699951171875,
+      "holdWeeks": 27,
+      "returnPct": -9.898020737006807,
       "momentumScore": 68.80274148639965,
       "fundamentalsScore": 82.43243243243244,
       "fundamentalsQuarter": "2026-03-31",

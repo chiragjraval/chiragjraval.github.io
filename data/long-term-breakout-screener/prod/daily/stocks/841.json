@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:841",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "DLF",
     "companyName": "DLF",
     "screenerCompanyLink": "https://www.screener.in/company/DLF/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 193074.0,
+    "peRatio": 42.0,
+    "description": "DLF Ltd with its subsidiaries, associates and JVs is engaged in real estate development, from the identification and acquisition of land to planning, execution, construction and marketing of projects. It is also engaged in business of leasing, generation of power, provision of maintenance services, hospitality and recreational services which are related to the overall development of real estate business. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 841: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -62469,6 +62469,58 @@
         765.0761269966978,
         747.565895419505,
         758.3669518578906,
+        754.9116140487083,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        779.0,
+        786.7000122070312,
+        776.9000244140625,
+        780.0,
+        1288234,
+        765.9241224951422,
+        748.7162534192915,
+        759.215306686993,
+        754.9116140487083,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        782.0,
+        785.0,
+        776.2999877929688,
+        780.0,
+        929484,
+        766.6721961227837,
+        749.7979684927691,
+        760.0303926992678,
+        754.9116140487083,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        780.5,
+        791.75,
+        770.4000244140625,
+        773.2999877929688,
+        4555921,
+        767.6556394120863,
+        750.6058922543884,
+        760.5507689774522,
+        754.9116140487083,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        775.0,
+        788.1500244140625,
+        768.0499877929688,
+        788.1500244140625,
+        860315,
+        768.4593407847129,
+        751.289974432372,
+        761.6330927200644,
         754.9116140487083,
         "UP"
       ]

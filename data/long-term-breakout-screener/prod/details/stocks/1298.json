@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1298",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "HDFCBANK",
     "companyName": "HDFC Bank",
     "screenerCompanyLink": "https://www.screener.in/company/HDFCBANK/consolidated/",
-    "marketCap": 1328624.0,
-    "peRatio": 16.6,
-    "description": "HDFC Bank Limited (also known as HDFC) is an Indian banking and financial services company headquartered in Mumbai. It is India's largest private sector bank by assets and the world's tenth-largest bank by market capitalization as of May 2024. As of April 2024, HDFC Bank has a market capitalization of $145 billion, making it the third-largest company on the Indian stock exchanges. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 28 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HDFCBANK.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HDFCBANK.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1298: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25907,6 +25909,22 @@
         789.8513348578911,
         756.8450733477152,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        847.9000244140625,
+        860.0,
+        862.7999877929688,
+        830.9000244140625,
+        847.9000244140625,
+        811.1748730275658,
+        78066220,
+        149416562.35902485,
+        49.31843368709296,
+        827.2043540222705,
+        791.4610873895057,
+        756.8450733477152,
+        "UP"
       ]
     ]
   },
@@ -30802,10 +30820,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 859.7999877929688,
-      "holdWeeks": 2,
-      "returnPct": -0.8132881111524992,
+      "exitDate": "2027-01-01",
+      "exitPrice": 847.9000244140625,
+      "holdWeeks": 3,
+      "returnPct": -2.1860704511257545,
       "momentumScore": 67.59944399060461,
       "fundamentalsScore": 97.59036144578315,
       "fundamentalsQuarter": "2026-09-30",
@@ -30841,10 +30859,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 859.7999877929688,
-      "holdWeeks": 6,
-      "returnPct": 7.879546774525559,
+      "exitDate": "2027-01-01",
+      "exitPrice": 847.9000244140625,
+      "holdWeeks": 7,
+      "returnPct": 6.386452247686636,
       "momentumScore": 32.68617954657121,
       "fundamentalsScore": 97.59036144578315,
       "fundamentalsQuarter": "2026-09-30",

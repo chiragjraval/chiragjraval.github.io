@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274190",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "CSBBANK",
     "companyName": "CSB Bank",
     "screenerCompanyLink": "https://www.screener.in/company/CSBBANK/",
-    "marketCap": 4832.0,
-    "peRatio": 7.02,
-    "description": "CSB Bank (formerly The Catholic Syrian Bank Ltd) is engaged in the business of banking Services ,oldest private sector banks in India with a history of over 98 years, and a strong base in Kerala , Bank focus on SME, retail, and NRI customers.(Source : Company Web-site )",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274190: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5936,6 +5937,22 @@
         24.853801169590646,
         351.6295540324825,
         323.26825099709356,
+        344.6609375690593,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        271.0,
+        272.5,
+        290.5,
+        267.0,
+        271.0,
+        332.59779735036443,
+        1688279,
+        2777530.948958353,
+        12.82798833819242,
+        349.23231661944396,
+        321.0616529187762,
         344.6609375690593,
         "DOWN"
       ]

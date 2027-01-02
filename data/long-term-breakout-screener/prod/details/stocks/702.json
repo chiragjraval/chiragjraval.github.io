@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:702",
     "type": "stock",
@@ -8,20 +8,19 @@
     "companyCode": "CONCOR",
     "companyName": "Container Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/CONCOR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 29475.0,
+    "peRatio": 24.2,
+    "description": "Container Corporation Of India (CONCOR) is engaged in the business of providing inland transportation of containers by rail. It also covers the Management of Ports, Air cargo complexes and establishes cold chains. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.25:1 on 2017-04-05 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.25:1 on 2019-02-04 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.25:1 on 2025-07-04 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for CONCOR.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 702: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for CONCOR.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20486,6 +20485,22 @@
         490.5326192166632,
         464.243598176943,
         468.65858511990604,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        392.0,
+        398.20001220703125,
+        401.25,
+        384.8500061035156,
+        392.0,
+        472.4962786481551,
+        4732871,
+        7264371.657115098,
+        9.442303627714352,
+        487.03134003169606,
+        461.1301239779851,
+        459.1102223354545,
         "DOWN"
       ]
     ]

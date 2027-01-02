@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1245",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "GNRL",
     "companyName": "Guj.Nat.Resour.",
     "screenerCompanyLink": "https://www.screener.in/company/GNRL/consolidated/",
-    "marketCap": 1657.0,
-    "peRatio": 84.1,
+    "marketCap": 1651.0,
+    "peRatio": 83.7,
     "description": "Incorporated in 1991, Gujarat Natural Resources Ltd is in the business of Oil & Gas exploration and trading of goods [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for GNRL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -63717,6 +63718,58 @@
         11.13892178000593,
         10.49221267922307,
         10.795513417520976,
+        9.401956096201065,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        11.029999732971191,
+        11.029999732971191,
+        10.800000190734863,
+        10.850000381469727,
+        11622,
+        11.134650327181038,
+        10.504282777713728,
+        10.79765016120524,
+        9.401956096201065,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        10.800000190734863,
+        10.890000343322754,
+        10.680000305175781,
+        10.8100004196167,
+        43365,
+        11.125056210166989,
+        10.511173661143612,
+        10.798134485064514,
+        9.401956096201065,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        10.989999771118164,
+        11.0,
+        10.5,
+        10.670000076293945,
+        80843,
+        11.120152045062401,
+        10.510735478353666,
+        10.793109606289198,
+        9.401956096201065,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        10.380000114440918,
+        10.899999618530273,
+        10.380000114440918,
+        10.770000457763672,
+        66138,
+        11.111518616570944,
+        10.505608601337482,
+        10.79220336517055,
         9.401956096201065,
         "UP"
       ]

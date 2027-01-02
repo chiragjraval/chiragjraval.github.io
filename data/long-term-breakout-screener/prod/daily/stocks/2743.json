@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2743",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "RESPONIND",
     "companyName": "Responsive Ind",
     "screenerCompanyLink": "https://www.screener.in/company/RESPONIND/consolidated/",
-    "marketCap": 3486.0,
-    "peRatio": 63.3,
-    "description": "Responsive Industries Limited, incorporated in 1982 is a leading India-based manufacturer of polyvinyl chloride (PVC)-based products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 3 malformed or conflicting daily row(s).",
@@ -555,10 +555,11 @@
       "Ignored invalid Yahoo adjusted close on 2006-10-11.",
       "Ignored invalid Yahoo adjusted close on 2006-10-12.",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for RESPONIND.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for RESPONIND.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2743: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -72267,6 +72268,58 @@
         137.4027716387141,
         140.07439165371792,
         146.53041683963275,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        130.1999969482422,
+        131.39999389648438,
+        129.1999969482422,
+        130.64999389648438,
+        4432,
+        143.40174316333614,
+        137.0810941998721,
+        139.70480742794405,
+        145.31986554263239,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        130.64999389648438,
+        132.25,
+        128.0,
+        129.25,
+        6801,
+        142.96441990202885,
+        136.72497285870065,
+        139.29481497978938,
+        144.9178831082422,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        130.60000610351562,
+        130.60000610351562,
+        126.94999694824219,
+        127.8499984741211,
+        1502,
+        142.47954092953813,
+        136.34164047005524,
+        138.84599864623377,
+        143.1835990698789,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        127.0999984741211,
+        133.3000030517578,
+        124.8499984741211,
+        132.4499969482422,
+        7730,
+        142.11955905197814,
+        135.8909878427637,
+        138.5951750502341,
+        143.1835990698789,
         "DOWN"
       ]
     ]

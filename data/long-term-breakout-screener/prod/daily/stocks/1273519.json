@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273519",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "HPL",
     "companyName": "HPL Electric",
     "screenerCompanyLink": "https://www.screener.in/company/HPL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1749.0,
+    "peRatio": 18.2,
+    "description": "HPL Electric & Power Limited is a leading electrical equipment manufacturer in India operating for the past 40 years. The Company has significant presence across five key product verticals of electric equipment – metering solutions, modular switches, switchgears, LED lighting and wires and cables. It caters to a wide spectrum of customer segments, such as power utilities, government agencies, and retail and institutional customers, with a strong brand recall as a trusted electrical brand. [1] It exports its finest engineering goods to more than 42 countries in regions of Asia, Africa, Europe, UK and Indian Sub-continent through the overseas logistic partners. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1273519: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -32871,6 +32870,58 @@
         273.30739312100394,
         271.676937497294,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        293.0,
+        293.3699951171875,
+        280.0,
+        281.05999755859375,
+        297746,
+        280.8818027495794,
+        266.5754019754917,
+        273.61141682443883,
+        271.676937497294,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        282.4100036621094,
+        286.239990234375,
+        275.04998779296875,
+        277.760009765625,
+        191991,
+        281.09192774898315,
+        266.90773867421626,
+        273.77410674370105,
+        271.676937497294,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        277.1000061035156,
+        281.0,
+        263.1199951171875,
+        264.42999267578125,
+        227734,
+        281.0883227392191,
+        266.7591997111955,
+        273.4076708979003,
+        325.1862119570093,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        264.95001220703125,
+        267.8999938964844,
+        259.95001220703125,
+        266.9700012207031,
+        178269,
+        280.5711333728374,
+        266.4921727502479,
+        273.1552132635004,
+        314.1235905171677,
+        "DOWN"
       ]
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2113",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "MOLDTKPAC",
     "companyName": "Mold-Tek Pack.",
     "screenerCompanyLink": "https://www.screener.in/company/MOLDTKPAC/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2057.0,
+    "peRatio": 25.2,
+    "description": "Mold-Tek Packaging is engaged in the manufacturing of injection-molded containers for lubes, paints, food and other products.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MOLDTKPAC.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2113: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for MOLDTKPAC.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -56322,6 +56321,58 @@
         329.8156046421815,
         317.5858710906109,
         323.22155162527577,
+        335.22291637668036,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        310.0,
+        310.04998779296875,
+        304.0,
+        305.25,
+        5549,
+        329.0404824128006,
+        317.0530918321556,
+        322.51678489487284,
+        335.22291637668036,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        302.29998779296875,
+        312.29998779296875,
+        302.29998779296875,
+        306.6000061035156,
+        4225,
+        328.38399242770913,
+        316.4745387325796,
+        321.89259749129025,
+        335.22291637668036,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        306.29998779296875,
+        318.3500061035156,
+        303.04998779296875,
+        312.1499938964844,
+        8885,
+        327.99050276793685,
+        315.9480857545557,
+        321.51053460521945,
+        335.22291637668036,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        307.0,
+        312.8999938964844,
+        305.70001220703125,
+        309.1499938964844,
+        3568,
+        327.39871810631126,
+        315.54620051739784,
+        321.0258075186024,
         335.22291637668036,
         "DOWN"
       ]

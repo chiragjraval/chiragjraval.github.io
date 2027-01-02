@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:183",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ANANTRAJ",
     "companyName": "Anant Raj",
     "screenerCompanyLink": "https://www.screener.in/company/ANANTRAJ/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 13907.0,
+    "peRatio": 23.3,
+    "description": "Anant Raj Ltd was incorporated in 1985 as Anant Raj Clay Products by Ashok Sarin. It is primarily engaged in the development and construction of IT parks, hospitality projects, SEZs, office complexes, shopping malls and residential projects in the State of Delhi, Haryana, Andhra Pradesh, Rajasthan and NCR. The Company has successfully developed more than 20 msf of real estate projects in the Housing, Commercial, IT Parks, Shopping Malls, Hospitality, Residential and Affordable Housing sub-segments. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 183: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16947,6 +16946,22 @@
         503.91511038099304,
         524.8832317915886,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        386.8999938964844,
+        411.5,
+        414.1000061035156,
+        383.8999938964844,
+        386.8999938964844,
+        517.5411412929973,
+        4138939,
+        10661453.055275291,
+        13.288069835111543,
+        543.8803627344801,
+        499.20863522473786,
+        517.6424122745391,
+        "DOWN"
       ]
     ]
   },
@@ -20506,7 +20521,7 @@
       "boundaryDate": "2006-12-18",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.087892469012073,
-      "observedAdjCloseRatio": 5.087891847738719,
+      "observedAdjCloseRatio": 5.087893189562677,
       "symbol": "ANANTRAJ.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 55,

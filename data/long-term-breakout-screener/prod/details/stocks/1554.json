@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1554",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "ITI",
     "companyName": "ITI",
     "screenerCompanyLink": "https://www.screener.in/company/ITI/",
-    "marketCap": null,
+    "marketCap": 22591.0,
     "peRatio": null,
-    "description": null,
+    "description": "ITI Limited is engaged in manufacturing, trading and servicing of telecommunication equipment, and rendering other associated and ancillary services. The Company focuses on offering telephone communication services. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ITI.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1554: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ITI.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22563,6 +22563,22 @@
         262.175382749834,
         269.39498752784164,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        233.85000610351562,
+        245.89999389648438,
+        245.89999389648438,
+        230.0,
+        233.85000610351562,
+        268.2691157077367,
+        62112,
+        542294.6464471676,
+        17.103063216564706,
+        282.4319310680613,
+        260.9136030341542,
+        269.39498752784164,
+        "DOWN"
       ]
     ]
   },
@@ -24838,6 +24854,12 @@
     {
       "peakDate": "2026-06-19",
       "peakPrice": 325.5,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 284.3999938964844,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285142",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "SWIGGY",
     "companyName": "Swiggy",
     "screenerCompanyLink": "https://www.screener.in/company/SWIGGY/consolidated/",
-    "marketCap": 57801.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Founded in 2014, Swiggy Ltd is a new-age, consumer-first technology company offering users an easy-to-use convenience platform, accessible through a unified app. [1]",
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1285142: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1808,6 +1810,22 @@
         57.142857142857146,
         276.37256350337367,
         251.2073418760883,
+        243.997271121834,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        202.0,
+        206.32000732421875,
+        213.4499969482422,
+        193.5,
+        202.0,
+        258.95484228108836,
+        130312352,
+        116782844.37675343,
+        48.23529411764706,
+        273.9050118737607,
+        248.94430886133975,
         243.997271121834,
         "DOWN"
       ]

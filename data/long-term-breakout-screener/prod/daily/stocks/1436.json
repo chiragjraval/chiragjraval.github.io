@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1436",
     "type": "stock",
@@ -8,10 +8,11 @@
     "companyCode": "IBULLSLTD",
     "companyName": "Indiabulls",
     "screenerCompanyLink": "https://www.screener.in/company/IBULLSLTD/consolidated/",
-    "marketCap": 6092.0,
-    "peRatio": 9.61,
+    "marketCap": 5935.0,
+    "peRatio": 9.36,
     "description": "Incorporated in 2007, Indiabulls Ltd is in the business of Real Estate and Financial Services [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "weekly supertrend set to null on 14 date(s) (2011-10-21, 2011-10-28, 2011-11-04, and 11 more): calculated value must be positive (received -8.10843107700348); supertrendDirection cleared where present.",
       "daily supertrend set to null on 14 date(s) (2011-09-02, 2011-09-05, 2011-09-06, and 11 more): calculated value must be positive (received -6.426323056221008); supertrendDirection cleared where present.",
@@ -19,7 +20,7 @@
       "daily supertrend set to null on 14 date(s) (2011-09-02, 2011-09-05, 2011-09-06, and 11 more): calculated value must be positive (received -6.426323056221008); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -49225,6 +49226,58 @@
         28.08258827160843,
         28.674093086745764,
         29.34723158834572,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        25.6200008392334,
+        26.940000534057617,
+        25.200000762939453,
+        26.360000610351562,
+        18514270,
+        29.341251307737455,
+        27.969545624209644,
+        28.583344362181286,
+        29.34723158834572,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        26.149999618530273,
+        26.559999465942383,
+        25.8799991607666,
+        25.979999542236328,
+        2561600,
+        29.23218260805922,
+        27.88760262564325,
+        28.481252408457955,
+        29.34723158834572,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        25.979999542236328,
+        26.270000457763672,
+        24.450000762939453,
+        24.6299991607666,
+        8010612,
+        29.116018602165276,
+        27.75279470945879,
+        28.330222869332804,
+        28.90152259595518,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        24.5,
+        25.520000457763672,
+        24.420000076293945,
+        25.260000228881836,
+        3548282,
+        28.97499828277698,
+        27.62209688070723,
+        28.209821981471983,
+        28.48737016851298,
         "DOWN"
       ]
     ]

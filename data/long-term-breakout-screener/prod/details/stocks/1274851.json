@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274851",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "SURYODAY",
     "companyName": "Suryoday Small",
     "screenerCompanyLink": "https://www.screener.in/company/SURYODAY/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1324.0,
+    "peRatio": 5.56,
+    "description": "Incorporated in 2008, Suryoday Small Finance Bank Ltd is a leading Small Finance Bank(SFB) in India. The company started offering SFB services in 2017. They serve customers in the unbanked and underbanked segments. Before SBF, the company operated as an NBFC. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1274851: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4850,6 +4850,22 @@
         155.48811019502554,
         142.92963792283052,
         166.12518972970364,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        124.2300033569336,
+        131.52999877929688,
+        132.89999389648438,
+        123.12000274658203,
+        124.2300033569336,
+        147.2845120741336,
+        859890,
+        3217454.760005972,
+        14.363636363636363,
+        154.6023017127298,
+        142.15278948454628,
+        161.13916916981918,
         "DOWN"
       ]
     ]

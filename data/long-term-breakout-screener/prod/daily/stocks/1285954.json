@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285954",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "AGL",
     "companyName": "Allcargo Global",
     "screenerCompanyLink": "https://www.screener.in/company/AGL/consolidated/",
-    "marketCap": null,
+    "marketCap": 1097.0,
     "peRatio": null,
-    "description": null,
+    "description": "Allcargo Global Ltd is the international supply chain arm of the Mumbai-based Allcargo Group, promoted by Shashi Kiran Shetty. It is an asset-light, digital-first NVOCC offering LCL consolidation, neutral FCL and neutral air freight globally under the ECU Worldwide brand, and is the world's largest LCL consolidator with a ~14-15% global share. The company was demerged from Allcargo Logistics Ltd under an NCLT-approved Composite Scheme of Arrangement (effective 01-Nov-2025) and listed on NSE and BSE on 03-Jul-2026.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285954: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1592,6 +1591,58 @@
         12.462284848076825,
         10.944926350496527,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        11.369999885559082,
+        11.479999542236328,
+        11.260000228881836,
+        11.289999961853027,
+        866108,
+        12.865355895309017,
+        12.109122738468695,
+        12.416312891754323,
+        10.944926350496527,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        11.350000381469727,
+        11.539999961853027,
+        10.949999809265137,
+        11.100000381469727,
+        1282180,
+        12.813381152820547,
+        12.06366693732346,
+        12.36469279331179,
+        10.944926350496527,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        11.010000228881836,
+        11.270000457763672,
+        10.800000190734863,
+        10.829999923706055,
+        832270,
+        12.752856419681063,
+        12.01411137863371,
+        12.304508759209606,
+        13.020797626431328,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        10.770000457763672,
+        12.380000114440918,
+        10.479999542236328,
+        10.960000038146973,
+        616507,
+        12.738234603789293,
+        11.95395013014754,
+        12.251782927011071,
+        13.020797626431328,
+        "DOWN"
       ]
     ]
   },

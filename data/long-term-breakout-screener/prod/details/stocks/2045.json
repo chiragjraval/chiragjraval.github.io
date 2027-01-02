@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2045",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "MBECL",
     "companyName": "McNally Bharat",
     "screenerCompanyLink": "https://www.screener.in/company/MBECL/consolidated/",
-    "marketCap": 1108.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 1961, McNally Bharat Engineering Company Ltd is engaged in diversified construction activities, primarily execution of Turnkey Projects [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MBECL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for MBECL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2045: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20049,6 +20050,22 @@
         98.554031337423,
         212.13706465802449,
         195.06081156941883,
+        363.89417961706516,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        335.6000061035156,
+        337.45001220703125,
+        342.95001220703125,
+        325.29998779296875,
+        335.6000061035156,
+        210.75123760377312,
+        1695,
+        1202.16828635574,
+        98.60320504040541,
+        217.26698416975023,
+        200.16823024485217,
         363.89417961706516,
         "DOWN"
       ]

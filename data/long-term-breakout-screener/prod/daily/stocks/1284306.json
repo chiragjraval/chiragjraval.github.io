@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284306",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "NSLNISP",
     "companyName": "NMDC Steel",
     "screenerCompanyLink": "https://www.screener.in/company/NSLNISP/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9900.0,
+    "peRatio": 38.2,
+    "description": "National Mineral Development Corporation (NMDC), a Navratna Public Sector Enterprise under the Ministry of Steel, Government of India is the single largest producer of iron ore in India. It owns and operates iron ore mines in Chhattisgarh and Karnataka and has its registered office at Hyderabad, Telangana. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284306: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -12354,6 +12354,58 @@
         37.69380669434663,
         38.030239412769916,
         36.756017315060426,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        34.58000183105469,
+        34.75,
+        34.36000061035156,
+        34.5,
+        1307616,
+        38.40856415586971,
+        37.563069200856624,
+        37.89179865148482,
+        36.472697793257055,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        34.34000015258789,
+        34.65999984741211,
+        33.84000015258789,
+        33.970001220703125,
+        1889466,
+        38.26156163396942,
+        37.41706649308138,
+        37.73800267380711,
+        36.221927647720406,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        34.0,
+        34.34000015258789,
+        33.40999984741211,
+        33.54999923706055,
+        1909046,
+        38.10777490920936,
+        37.25992662462376,
+        37.57376724491509,
+        35.928734974501104,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        33.54999923706055,
+        34.209999084472656,
+        33.40999984741211,
+        33.529998779296875,
+        2544890,
+        37.95492095529812,
+        37.10894910394879,
+        37.41518808940065,
+        35.89836071411154,
         "DOWN"
       ]
     ]

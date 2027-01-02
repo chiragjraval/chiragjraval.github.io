@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2082",
     "type": "stock",
@@ -8,22 +8,21 @@
     "companyCode": "526570",
     "companyName": "Midwest Energy",
     "screenerCompanyLink": "https://www.screener.in/company/526570/consolidated/",
-    "marketCap": null,
+    "marketCap": 3642.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1990, Midwest Gold Ltd processing and trading business of Granite, Marble and other natural stone [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 17 malformed or conflicting daily row(s).",
       "Yahoo split 10:1 on 2026-09-25 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for REMAGNET.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2082: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 133 date(s) (2001-11-16, 2001-11-23, 2001-11-30, and 130 more): calculated value must be positive (received -1.1812944635334404); supertrendDirection cleared where present.",
       "daily supertrend set to null on 18 date(s) (2007-03-06, 2007-03-07, 2007-03-08, and 15 more): calculated value must be positive (received -5.095229920680794); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 133 date(s) (2001-11-16, 2001-11-23, 2001-11-30, and 130 more): calculated value must be positive (received -1.1812944635334404); supertrendDirection cleared where present.",
       "daily supertrend set to null on 18 date(s) (2007-03-06, 2007-03-07, 2007-03-08, and 15 more): calculated value must be positive (received -5.095229920680794); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -90698,6 +90697,58 @@
         288.42440674244284,
         273.5847512627106,
         280.8660868907919,
+        302.9716395948743,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        249.5,
+        262.95001220703125,
+        241.0500030517578,
+        258.75,
+        87062,
+        287.4254108783091,
+        272.3088787838497,
+        279.9987893656628,
+        302.9716395948743,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        263.95001220703125,
+        271.6499938964844,
+        258.0,
+        268.8500061035156,
+        57504,
+        286.80676707510025,
+        271.74774628252226,
+        279.5615821789119,
+        302.9716395948743,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        282.20001220703125,
+        282.25,
+        265.0,
+        279.20001220703125,
+        205405,
+        286.6280703270571,
+        271.4831287812469,
+        279.5474029643284,
+        302.9716395948743,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        284.95001220703125,
+        292.5,
+        270.1000061035156,
+        288.1499938964844,
+        150828,
+        286.85834207893726,
+        271.4288886762378,
+        279.8847594714718,
         302.9716395948743,
         "DOWN"
       ]

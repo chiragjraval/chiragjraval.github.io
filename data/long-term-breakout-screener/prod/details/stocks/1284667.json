@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284667",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CAPITALSFB",
     "companyName": "Capital Small",
     "screenerCompanyLink": "https://www.screener.in/company/CAPITALSFB/",
-    "marketCap": 1229.0,
-    "peRatio": 7.6,
-    "description": "Incorporated in 1999, Capital Small Finance Bank Ltd is India's first Small Finance Bank [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284667: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2435,6 +2436,22 @@
         269.51717417503187,
         242.98721317396976,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        280.04998779296875,
+        261.0,
+        283.8500061035156,
+        258.70001220703125,
+        280.04998779296875,
+        277.03999650448634,
+        207882,
+        185154.72493310508,
+        49.596774193548384,
+        287.0766403435496,
+        269.0929717449142,
+        242.98721317396976,
+        "UP"
       ]
     ]
   },
@@ -3036,10 +3053,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 262.1499938964844,
-      "holdWeeks": 22,
-      "returnPct": -14.049182329021514,
+      "exitDate": "2027-01-01",
+      "exitPrice": 280.04998779296875,
+      "holdWeeks": 23,
+      "returnPct": -8.180331871157787,
       "momentumScore": 100.0,
       "fundamentalsScore": 87.5,
       "fundamentalsQuarter": "2026-06-30",

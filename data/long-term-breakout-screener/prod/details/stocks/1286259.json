@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286259",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "ZETWERK",
     "companyName": "Zetwerk Manufacturing",
     "screenerCompanyLink": "https://www.screener.in/company/ZETWERK/consolidated/",
-    "marketCap": 40730.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Zetwerk Manufacturing Businesses Limited is a technology-led B2B manufacturing platform. It combines third-party suppliers with owned manufacturing plants to produce industrial and consumer products, while Terra91 supplies industrial raw materials. The group serves energy, electronics, capital goods, aerospace and defence customers in India and overseas. [1]",
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286259: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -192,6 +194,22 @@
         null,
         null,
         322.44299697875977,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        245.22000122070312,
+        246.11000061035156,
+        249.3000030517578,
+        224.9499969482422,
+        245.22000122070312,
+        null,
+        9835769,
+        null,
+        null,
+        null,
+        null,
+        312.59419746398925,
         "DOWN"
       ]
     ]

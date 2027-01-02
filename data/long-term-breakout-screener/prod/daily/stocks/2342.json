@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2342",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "OPTIEMUS",
     "companyName": "Optiemus Infra.",
     "screenerCompanyLink": "https://www.screener.in/company/OPTIEMUS/consolidated/",
-    "marketCap": 6389.0,
-    "peRatio": 83.1,
-    "description": "Optiemus Infracom Ltd is primarily engaged in the distribution of mobile handsets of reputed brands like Nokia and Samsung for last 25 years. The group first started distribution of Nokia handsets in Delhi General Trade market in 1995. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2342: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80110,6 +80111,58 @@
         724.5477574378992,
         740.1370680505577,
         805.9162568350147,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        724.8499755859375,
+        724.8499755859375,
+        706.3499755859375,
+        714.2999877929688,
+        2645,
+        758.6602944276884,
+        723.8341189339008,
+        739.1238492169268,
+        802.7759000425585,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        710.7999877929688,
+        712.4500122070312,
+        691.5999755859375,
+        695.5,
+        9676,
+        756.8481264974666,
+        722.5700348810394,
+        737.4131100319493,
+        787.2933295695527,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        703.2000122070312,
+        703.2999877929688,
+        669.3499755859375,
+        680.0999755859375,
+        9697,
+        754.7481994894471,
+        720.4829737322118,
+        735.1655361321057,
+        773.251487457324,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        680.3499755859375,
+        717.4000244140625,
+        664.0999755859375,
+        713.2999877929688,
+        9826,
+        753.2835651727654,
+        718.2718757656913,
+        734.308063648218,
+        773.251487457324,
         "DOWN"
       ]
     ]

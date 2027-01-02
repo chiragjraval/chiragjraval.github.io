@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286156",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "LCCPROJECT",
     "companyName": "LCC Projects",
     "screenerCompanyLink": "https://www.screener.in/company/LCCPROJECT/",
-    "marketCap": 3438.0,
-    "peRatio": 12.5,
-    "description": "Incorporated in 2004, Laxmi Construction Company Projects Ltd is a multidisciplinary engineering, procurement and construction (EPC) company. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286156: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -901,6 +902,58 @@
         126.07386974930851,
         127.98196782691168,
         131.4719026225973,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        120.0,
+        121.0,
+        118.25,
+        118.73999786376953,
+        97720,
+        130.93542930520056,
+        125.767051327767,
+        127.61953763227866,
+        131.4719026225973,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        118.25,
+        119.36000061035156,
+        118.25,
+        118.48999786376953,
+        59317,
+        130.4814909250104,
+        125.47226500118792,
+        127.26151646488616,
+        130.82289658224406,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        119.48999786376953,
+        119.48999786376953,
+        113.58000183105469,
+        115.0999984741211,
+        221147,
+        130.05045198143233,
+        125.00590173961407,
+        126.78459419073852,
+        129.124105306588,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        114.19999694824219,
+        116.0,
+        113.44999694824219,
+        115.4000015258789,
+        61875,
+        129.4994538645134,
+        124.55272900269753,
+        126.33813957643031,
+        126.82019430290674,
         "DOWN"
       ]
     ]

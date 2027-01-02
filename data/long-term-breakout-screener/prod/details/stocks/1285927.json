@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285927",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "GSPCROP",
     "companyName": "GSP Crop Science",
     "screenerCompanyLink": "https://www.screener.in/company/GSPCROP/consolidated/",
-    "marketCap": 2429.0,
-    "peRatio": 27.0,
-    "description": "Company mejorly focusing on fungiside and insecticide and related pesticide",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285927: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -670,6 +671,22 @@
         1227910,
         null,
         92.3076923076923,
+        null,
+        null,
+        551.5985294369184,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        525.4000244140625,
+        535.0,
+        543.9500122070312,
+        511.54998779296875,
+        525.4000244140625,
+        null,
+        720986,
+        null,
+        89.28571428571428,
         null,
         null,
         551.5985294369184,

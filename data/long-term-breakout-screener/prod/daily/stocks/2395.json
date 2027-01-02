@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2395",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "PANAMAPET",
     "companyName": "Panama Petrochem",
     "screenerCompanyLink": "https://www.screener.in/company/PANAMAPET/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2509.0,
+    "peRatio": 3.75,
+    "description": "Panama Petrochem Ltd. was incorporated in 1982 by Amirali E Rayani and is engaged in the conversion and manufacturing of crude oil derivatives to 80+ specialty products across segments. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 3 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PANAMAPET.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2395: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for PANAMAPET.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80725,6 +80724,58 @@
         449.39412590105445,
         414.66827719500264,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        428.6499938964844,
+        437.54998779296875,
+        428.6499938964844,
+        432.04998779296875,
+        6204,
+        458.00531161416006,
+        442.86811464463295,
+        448.71396362230604,
+        414.66827719500264,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        431.0,
+        436.45001220703125,
+        419.04998779296875,
+        420.45001220703125,
+        10129,
+        457.16000575505694,
+        441.9340704543716,
+        447.60557337072663,
+        414.66827719500264,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        422.95001220703125,
+        427.5,
+        408.3999938964844,
+        409.0,
+        9439,
+        455.99686827446646,
+        440.6190086285721,
+        446.09162931697267,
+        458.47204788695433,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        412.25,
+        416.45001220703125,
+        401.8999938964844,
+        413.6499938964844,
+        7328,
+        454.4460111737828,
+        439.10061589398043,
+        444.81940832009076,
+        450.0098543897628,
+        "DOWN"
       ]
     ]
   },

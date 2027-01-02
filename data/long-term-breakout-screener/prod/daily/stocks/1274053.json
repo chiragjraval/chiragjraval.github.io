@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274053",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CNL",
     "companyName": "Creative Newtech",
     "screenerCompanyLink": "https://www.screener.in/company/CNL/consolidated/",
-    "marketCap": 1854.0,
-    "peRatio": 23.0,
-    "description": "Incorporated in 1992, Creative Newtech Ltd is a Distributor of I.T., Imaging, Lifestyle and Security of branded products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CNL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CNL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274053: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -30231,6 +30232,58 @@
         1269.5587904243105,
         1186.9800330759726,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1263.0,
+        1275.0,
+        1208.4000244140625,
+        1225.300048828125,
+        20726,
+        1302.9917195297212,
+        1238.1214610120278,
+        1267.82315349897,
+        1186.9800330759726,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1247.5,
+        1247.5,
+        1165.300048828125,
+        1179.5,
+        48469,
+        1300.8155736658107,
+        1235.265719357757,
+        1264.359500420579,
+        1395.144500336527,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1185.0,
+        1189.9000244140625,
+        1118.5999755859375,
+        1130.4000244140625,
+        21537,
+        1296.4659442833893,
+        1230.690592151019,
+        1259.10618763601,
+        1345.5100429786555,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1133.300048828125,
+        1148.4000244140625,
+        1121.0999755859375,
+        1134.5,
+        7727,
+        1290.659437621847,
+        1226.3929209131727,
+        1254.2196704738135,
+        1315.0740533292274,
+        "DOWN"
       ]
     ]
   },

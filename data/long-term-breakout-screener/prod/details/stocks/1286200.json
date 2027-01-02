@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286200",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "MONEYVIEW",
     "companyName": "Moneyview",
     "screenerCompanyLink": "https://www.screener.in/company/MONEYVIEW/consolidated/",
-    "marketCap": 7456.0,
-    "peRatio": 14.1,
+    "marketCap": 7481.0,
+    "peRatio": 14.2,
     "description": "Incorporated in 2011, Moneyview Ltd offers financial products through its digital platforms. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -240,6 +241,22 @@
         null,
         null,
         69.43603426094054,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        41.220001220703125,
+        45.599998474121094,
+        45.9900016784668,
+        40.29999923706055,
+        41.220001220703125,
+        null,
+        192772814,
+        null,
+        null,
+        null,
+        null,
+        64.62593188770295,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:27",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "ABB",
     "companyName": "A B B",
     "screenerCompanyLink": "https://www.screener.in/company/ABB/",
-    "marketCap": 159991.0,
-    "peRatio": 102.0,
+    "marketCap": 159037.0,
+    "peRatio": 101.0,
     "description": "ABB India Limited is an integrated power equipment manufacturer supplying the complete range of engineering, products, solutions and services in areas of Automation and Power technology. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79071,6 +79071,58 @@
         7203.828102996456,
         7070.038045949595,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        7575.0,
+        7585.0,
+        7464.0,
+        7550.0,
+        78802,
+        7305.039461016749,
+        7126.637910603276,
+        7217.403471506399,
+        7070.038045949595,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        7550.0,
+        7665.0,
+        7505.5,
+        7633.0,
+        177360,
+        7319.15556058472,
+        7141.4952474423635,
+        7233.70137458458,
+        7094.900817219172,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        7640.0,
+        7661.5,
+        7421.0,
+        7421.0,
+        338728,
+        7332.580832718652,
+        7152.456218130898,
+        7241.046418718518,
+        7094.900817219172,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        7499.0,
+        7600.0,
+        7394.0,
+        7599.0,
+        110419,
+        7343.0678588865485,
+        7161.928523302236,
+        7255.08381406289,
+        7094.900817219172,
+        "UP"
       ]
     ]
   },
@@ -79086,7 +79138,7 @@
       "boundaryDate": "2007-06-28",
       "splitRatio": 0.19999990518961763,
       "observedCloseRatio": 0.18402856250933972,
-      "observedAdjCloseRatio": 0.1840285499562657,
+      "observedAdjCloseRatio": 0.18402857698977246,
       "symbol": "ABB.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1272,

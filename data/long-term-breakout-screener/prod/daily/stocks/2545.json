@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2545",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "PRECWIRE",
     "companyName": "Prec. Wires (I)",
     "screenerCompanyLink": "https://www.screener.in/company/PRECWIRE/",
-    "marketCap": 6675.0,
-    "peRatio": 36.6,
-    "description": "Precision Wires India Ltd is engaged in manufacturing Enamelled Round and Rectangular Copper Winding Wires, Continuously Transposed Conductor, and Paper / Mica / Nomex Insulated Copper Conductor. The Company primarily supplies to the OEM sector and to various industries like power, auto, consumer durables, transformers, construction etc. It is the largest producer of Winding Wires in South Asia. [1] [2] [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for PRECWIRE.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PRECWIRE.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2545: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79033,58 @@
         393.81706613848024,
         400.8732461236783,
         410.1566018174774,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        370.0,
+        371.1000061035156,
+        363.79998779296875,
+        364.54998779296875,
+        102537,
+        409.1599882314575,
+        392.63992581120533,
+        399.4488046205132,
+        407.14834908958835,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        362.75,
+        371.0,
+        362.5,
+        365.29998779296875,
+        117418,
+        407.66351810473367,
+        391.45796793625607,
+        398.10963533315856,
+        405.0285169272115,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        366.5,
+        369.20001220703125,
+        355.1000061035156,
+        360.45001220703125,
+        221423,
+        406.1551453244316,
+        390.0321655114427,
+        396.63278736742814,
+        400.8306762208185,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        361.5,
+        379.0,
+        358.54998779296875,
+        376.45001220703125,
+        353852,
+        405.09023766465,
+        388.7975703067967,
+        395.84130598858906,
+        400.8306762208185,
         "DOWN"
       ]
     ]

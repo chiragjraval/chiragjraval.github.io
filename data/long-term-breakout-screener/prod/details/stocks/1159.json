@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1159",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "GMRAIRPORT",
     "companyName": "GMR Airports",
     "screenerCompanyLink": "https://www.screener.in/company/GMRAIRPORT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 96482.0,
+    "peRatio": 162.0,
+    "description": "GMR Infrastructure is mainly engaged in development, maintenance and operation of airports, generation of power, coal mining and exploration activities, development of highways, development, maintenance and operation of special economic zones, and construction business including Engineering, Procurement and Construction (EPC) contracting activities.(Source : 201903 Annual Report Page No: 145)",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GMRAIRPORT.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1159: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GMRAIRPORT.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17025,6 +17025,22 @@
         24.492753623188406,
         99.9961518615989,
         94.10103104788455,
+        83.7054651255846,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        91.80000305175781,
+        92.25,
+        94.27999877929688,
+        90.25,
+        91.80000305175781,
+        96.88114821608978,
+        49597997,
+        87007231.94123718,
+        19.642857142857146,
+        99.77198899562627,
+        93.95001022247732,
         83.7054651255846,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:792",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "DEN",
     "companyName": "Den Networks",
     "screenerCompanyLink": "https://www.screener.in/company/DEN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1117.0,
+    "peRatio": 7.47,
+    "description": "Den network ltd is a mass media & entertainment company that provides visual entertainment to its customers through cable TV, over-the-top (OTT) entertainment, and broadband services. It has curated media content from Various broadcasters across a wide range of genres and entertains 13 million+ households in India across 13 key states and 433 cities and is the Largest Subscriber Base amongst all cable players in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 792: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -54838,6 +54837,58 @@
         25.184768303043178,
         24.435354593919033,
         24.748382763572707,
+        25.228774543000913,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        23.440000534057617,
+        24.950000762939453,
+        23.209999084472656,
+        23.420000076293945,
+        554518,
+        25.175561732843033,
+        24.387301436685846,
+        24.696289324855893,
+        25.228774543000913,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        23.110000610351562,
+        23.420000076293945,
+        23.079999923706055,
+        23.270000457763672,
+        142693,
+        25.10671617768425,
+        24.336034710686636,
+        24.64035642810718,
+        25.228774543000913,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        23.299999237060547,
+        24.399999618530273,
+        23.0,
+        23.059999465942383,
+        308681,
+        25.079001802815466,
+        24.283641192620493,
+        24.578381645277187,
+        25.228774543000913,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        23.030000686645508,
+        23.299999237060547,
+        22.760000228881836,
+        23.110000610351562,
+        152239,
+        25.009236996315273,
+        24.22389056659153,
+        24.520798075280105,
         25.228774543000913,
         "DOWN"
       ]

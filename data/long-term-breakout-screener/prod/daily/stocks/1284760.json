@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284760",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "JNKINDIA",
     "companyName": "JNK",
     "screenerCompanyLink": "https://www.screener.in/company/JNKINDIA/consolidated/",
-    "marketCap": 1761.0,
-    "peRatio": 23.4,
-    "description": "JIncorporated in 2010, JNK India Ltd is in the business of Technology based EPC Contracts and Solutions in Renewable Energy [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284760: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8570,6 +8572,58 @@
         349.0282186765378,
         355.16805550227235,
         354.85718520058316,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        314.8999938964844,
+        327.54998779296875,
+        311.20001220703125,
+        317.8999938964844,
+        132715,
+        362.7579229255887,
+        347.54475959930227,
+        353.7065628902807,
+        354.85718520058316,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        315.3500061035156,
+        318.20001220703125,
+        312.20001220703125,
+        316.25,
+        32705,
+        361.0105538778021,
+        346.15869107411515,
+        352.23767807105395,
+        352.2408231557829,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        316.0,
+        325.04998779296875,
+        313.0,
+        323.1499938964844,
+        120353,
+        359.6003355999655,
+        344.85835024767925,
+        351.096984574012,
+        352.2408231557829,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        321.0,
+        335.0,
+        317.25,
+        334.20001220703125,
+        72859,
+        358.6356165568296,
+        343.7756698458095,
+        350.43435820667946,
+        352.2408231557829,
         "DOWN"
       ]
     ]

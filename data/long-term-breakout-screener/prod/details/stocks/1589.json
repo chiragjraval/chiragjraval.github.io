@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1589",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "JAYBARMARU",
     "companyName": "Jay Bharat Maru.",
     "screenerCompanyLink": "https://www.screener.in/company/JAYBARMARU/",
-    "marketCap": 1231.0,
-    "peRatio": 8.24,
-    "description": "Incorporated in 1987, Jay Bharat Maruti manufactures automobile components and assemblies [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for JAYBARMARU.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for JAYBARMARU.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1589: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20484,22 @@
         126.2173893621038,
         112.9868749752283,
         149.36825086012448,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        115.0,
+        109.0,
+        116.04000091552734,
+        108.4800033569336,
+        115.0,
+        118.36088680454408,
+        1587223,
+        3584841.674598661,
+        6.773898100527172,
+        125.81827608968905,
+        112.81013491176577,
+        149.01892882586984,
         "DOWN"
       ]
     ]

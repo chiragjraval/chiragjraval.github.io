@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285204",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SENORES",
     "companyName": "Senores Pharma.",
     "screenerCompanyLink": "https://www.screener.in/company/SENORES/consolidated/",
-    "marketCap": 5280.0,
-    "peRatio": 39.6,
-    "description": "Incorporated in 2015, Senores Pharmaceuticals Ltd manufactures and develops affordable and high-quality complex generics certified by global food and drugs authorities [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285204: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1696,6 +1697,22 @@
         1.948051948051948,
         1180.2537846032196,
         1074.801319212086,
+        1445.8349330346286,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1170.5999755859375,
+        1130.0,
+        1184.0,
+        1105.0,
+        1170.5999755859375,
+        1123.462595991174,
+        512213,
+        1499338.9754950847,
+        0.0,
+        1180.4006950109365,
+        1075.9855812037688,
         1445.8349330346286,
         "DOWN"
       ]

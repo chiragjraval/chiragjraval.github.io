@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285728",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "TATACAP",
     "companyName": "Tata Capital",
     "screenerCompanyLink": "https://www.screener.in/company/TATACAP/consolidated/",
-    "marketCap": 144920.0,
-    "peRatio": 24.2,
-    "description": "Tata Capital Limited (\"TCL\"), the flagship financial services company of the Tata Group, is a subsidiary of Tata Sons Private Limited and is carrying on business as a NBFC. It is engaged in providing/supplying a wide array of services/products in the financial services sector and operates across various areas of business: Commercial Finance, Consumer Loans, Wealth Services and distribution and marketing of Tata Cards. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285728: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1041,6 +1043,22 @@
         327.40579265577867,
         306.28673630702406,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        343.8500061035156,
+        336.70001220703125,
+        346.6000061035156,
+        334.6499938964844,
+        343.8500061035156,
+        337.51326211165076,
+        4917265,
+        12749507.084304607,
+        22.972972972972975,
+        345.8104768897469,
+        327.6898789789436,
+        306.28673630702406,
+        "UP"
       ]
     ]
   },
@@ -1312,10 +1330,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 337.0,
-      "holdWeeks": 16,
-      "returnPct": -9.164420485175206,
+      "exitDate": "2027-01-01",
+      "exitPrice": 343.8500061035156,
+      "holdWeeks": 17,
+      "returnPct": -7.3180576540389115,
       "momentumScore": 94.73684210526316,
       "fundamentalsScore": 70.0,
       "fundamentalsQuarter": "2026-06-30",
@@ -1351,10 +1369,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 337.0,
-      "holdWeeks": 26,
-      "returnPct": -8.311791268559842,
+      "exitDate": "2027-01-01",
+      "exitPrice": 343.8500061035156,
+      "holdWeeks": 27,
+      "returnPct": -6.448097531376518,
       "momentumScore": 100.0,
       "fundamentalsScore": 62.5,
       "fundamentalsQuarter": "2026-03-31",

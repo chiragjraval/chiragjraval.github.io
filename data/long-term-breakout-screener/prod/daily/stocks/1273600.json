@@ -1,24 +1,22 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273600",
     "type": "stock",
     "screenerCompanyId": "1273600",
-    "companyCode": "TCIEXP",
+    "companyCode": "TCIEXG",
     "companyName": "TCI Express",
-    "screenerCompanyLink": "https://www.screener.in/company/TCIEXP/",
+    "screenerCompanyLink": "https://www.screener.in/company/TCIEXG/",
     "marketCap": null,
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Failed to fetch Screener market cap for company 1273600: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -32233,6 +32231,58 @@
         416.96530942460515,
         423.2987311672981,
         389.3587385358379,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        345.79998779296875,
+        358.0,
+        336.75,
+        344.5,
+        115585,
+        432.7267378401246,
+        413.8196110157971,
+        420.20858484701193,
+        389.3587385358379,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        346.8500061035156,
+        346.8500061035156,
+        335.0,
+        336.6000061035156,
+        29511,
+        429.3590228700615,
+        410.7286458779227,
+        416.9298170531493,
+        389.3587385358379,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        338.0,
+        342.95001220703125,
+        326.0,
+        332.54998779296875,
+        27591,
+        425.97043421660936,
+        407.4059538827101,
+        413.62080414098534,
+        384.25206125566297,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        339.3999938964844,
+        339.3999938964844,
+        316.5,
+        320.70001220703125,
+        38907,
+        422.5755149883692,
+        403.84101451476073,
+        409.97685151612444,
+        379.6193447541201,
         "DOWN"
       ]
     ]

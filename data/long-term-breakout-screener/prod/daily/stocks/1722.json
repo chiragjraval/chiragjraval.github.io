@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1722",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "KTKBANK",
     "companyName": "Karnataka Bank",
     "screenerCompanyLink": "https://www.screener.in/company/KTKBANK/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9863.0,
+    "peRatio": 6.35,
+    "description": "Karnataka Bank is engaged in providing a wide range of banking & financial services involving retail, corporate banking and para-banking activities in addition to treasury and foreign exchange business. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.1:1 on 2020-03-17 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for KTKBANK.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1722: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for KTKBANK.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86301,6 +86300,58 @@
         311.2465927331281,
         315.7780754424458,
         305.4783556709297,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        271.8999938964844,
+        271.8999938964844,
+        266.70001220703125,
+        269.8999938964844,
+        742655,
+        320.0772900175482,
+        309.4996680066145,
+        313.978934989663,
+        300.07551216926646,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        270.5,
+        270.6000061035156,
+        263.3999938964844,
+        264.04998779296875,
+        2314919,
+        318.13700437386063,
+        307.6918376493545,
+        312.0209370603809,
+        296.8579618678671,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        264.25,
+        270.79998779296875,
+        261.8999938964844,
+        267.1000061035156,
+        1857489,
+        316.2806507824531,
+        305.8960790708106,
+        310.25933192481756,
+        295.8921546947523,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        269.0,
+        269.3999938964844,
+        261.70001220703125,
+        265.04998779296875,
+        924221,
+        314.44219364967006,
+        304.1628999781134,
+        308.4864164686666,
+        294.4479450236169,
         "DOWN"
       ]
     ]

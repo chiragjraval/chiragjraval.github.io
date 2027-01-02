@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284416",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "UTKARSHBNK",
     "companyName": "Utkarsh Small F.",
     "screenerCompanyLink": "https://www.screener.in/company/UTKARSHBNK/",
-    "marketCap": 1731.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2016, Utkarsh Small Finance Bank is engaged in providing banking and financial services. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284416: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11028,6 +11029,58 @@
         11.283849446568393,
         11.429520915360639,
         10.881141984704973,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        10.25,
+        10.25,
+        9.649999618530273,
+        9.720000267028809,
+        6318701,
+        11.598008824164417,
+        11.219776904292388,
+        11.362480889935862,
+        10.881141984704973,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        9.75,
+        9.979999542236328,
+        9.550000190734863,
+        9.59000015258789,
+        6995546,
+        11.53455747977508,
+        11.154295464545035,
+        11.292971841412411,
+        10.822282337401074,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        9.630000114440918,
+        9.75,
+        9.020000457763672,
+        9.069999694824219,
+        11185247,
+        11.46457483350939,
+        11.070597621141843,
+        11.205796463114837,
+        10.555554315376664,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        9.1899995803833,
+        9.369999885559082,
+        9.020000457763672,
+        9.270000457763672,
+        4851533,
+        11.382434639472123,
+        10.990182046107407,
+        11.129882894277538,
+        10.353498677845344,
         "DOWN"
       ]
     ]

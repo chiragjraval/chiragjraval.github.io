@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2203",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NATIONALUM",
     "companyName": "Natl. Aluminium",
     "screenerCompanyLink": "https://www.screener.in/company/NATIONALUM/consolidated/",
-    "marketCap": 53556.0,
-    "peRatio": 7.51,
+    "marketCap": 51481.0,
+    "peRatio": 7.19,
     "description": "Incorporated in 1981, National Aluminium Company Limited (NALCO) manufactures and sells Alumina and Aluminium [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for NATIONALUM.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -23169,6 +23170,22 @@
         342.0897955814939,
         317.48808933394287,
         367.15123138412173,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        284.0,
+        289.95001220703125,
+        293.5,
+        268.1499938964844,
+        284.0,
+        326.98336124646613,
+        2160208,
+        1936836.380002277,
+        21.04921475159683,
+        340.18431340182747,
+        315.5532620618857,
+        350.46350114428316,
         "DOWN"
       ]
     ]

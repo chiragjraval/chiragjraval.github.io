@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2479",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "PILANIINVS",
     "companyName": "Pilani Invest.",
     "screenerCompanyLink": "https://www.screener.in/company/PILANIINVS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4287.0,
+    "peRatio": 12.7,
+    "description": "Pilani Investment and Industries Corporation Limited is registered as a non-deposit-taking NBFC with the Reserve Bank of India. It functions as a core investment company with main activity being investment in shares and securities of the Birla group companies and providing finance to them. [1]",
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 2479: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -48625,6 +48625,58 @@
         4047.7029954427317,
         4316.633008701234,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        3981.699951171875,
+        3981.699951171875,
+        3901.0,
+        3922.89990234375,
+        1057,
+        4115.6076560796255,
+        3998.7876618925866,
+        4042.8087564976736,
+        4278.474712713923,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        3902.0,
+        3965.89990234375,
+        3902.0,
+        3930.10009765625,
+        528,
+        4109.736763776258,
+        3994.9920673085635,
+        4038.3888090921278,
+        4256.532185290187,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        3987.89990234375,
+        4080.0,
+        3900.10009765625,
+        3942.0,
+        3645,
+        4108.57061617719,
+        3991.270813596708,
+        4034.608855794397,
+        4256.532185290187,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3987.199951171875,
+        4028.60009765625,
+        3925.0,
+        3981.800048828125,
+        1538,
+        4105.4345174116625,
+        3988.6719581615434,
+        4032.537922187877,
+        4256.532185290187,
+        "DOWN"
       ]
     ]
   },
@@ -48640,7 +48692,7 @@
       "boundaryDate": "2020-03-23",
       "splitRatio": 1.4,
       "observedCloseRatio": 1.2450906129374275,
-      "observedAdjCloseRatio": 1.2450906939057955,
+      "observedAdjCloseRatio": 1.2450905977160909,
       "symbol": "PILANIINVS.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2066,

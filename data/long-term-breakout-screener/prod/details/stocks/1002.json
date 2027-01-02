@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1002",
     "type": "stock",
@@ -12,13 +12,14 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 37 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for FEDERALBNK.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1002: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25908,6 +25909,22 @@
         307.09549367568894,
         314.88294152827206,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        343.25,
+        340.20001220703125,
+        345.0,
+        334.29998779296875,
+        343.25,
+        317.38916736850655,
+        23945065,
+        38636141.38872231,
+        48.22172057227465,
+        324.80211357823003,
+        308.16233658224894,
+        314.88294152827206,
+        "UP"
       ]
     ]
   },
@@ -30596,10 +30613,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 341.1000061035156,
-      "holdWeeks": 60,
-      "returnPct": 48.368862618195884,
+      "exitDate": "2027-01-01",
+      "exitPrice": 343.25,
+      "holdWeeks": 61,
+      "returnPct": 49.30404920086819,
       "momentumScore": 61.44705586656613,
       "fundamentalsScore": 86.07594936708861,
       "fundamentalsQuarter": "2025-09-30",
@@ -30635,10 +30652,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 341.1000061035156,
-      "holdWeeks": 76,
-      "returnPct": 58.2757249305651,
+      "exitDate": "2027-01-01",
+      "exitPrice": 343.25,
+      "holdWeeks": 77,
+      "returnPct": 59.27335564435374,
       "momentumScore": 47.718152522696215,
       "fundamentalsScore": 86.53846153846155,
       "fundamentalsQuarter": "2025-06-30",
@@ -30674,10 +30691,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 341.1000061035156,
-      "holdWeeks": 27,
-      "returnPct": 6.36108298097442,
+      "exitDate": "2027-01-01",
+      "exitPrice": 343.25,
+      "holdWeeks": 28,
+      "returnPct": 7.031489533717683,
       "momentumScore": 78.24117918917486,
       "fundamentalsScore": 86.41975308641975,
       "fundamentalsQuarter": "2026-03-31",

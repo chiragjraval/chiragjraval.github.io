@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:214589",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "516038",
     "companyName": "KS Smart Technlogies",
     "screenerCompanyLink": "https://www.screener.in/company/516038/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1327.0,
+    "peRatio": 16.7,
+    "description": "Incorporated in 1991, Soma Paper and Industries Ltd is in the business of Coated Papers [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for KSSMART.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 214589: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 2 date(s) (2003-05-30, 2004-11-26): calculated value must be positive (received -2.4874660106907953); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 2 date(s) (2003-05-30, 2004-11-26): calculated value must be positive (received -2.4874660106907953); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -90876,6 +90875,58 @@
         92.42517385093242,
         86.71209446546891,
         89.6115943895933,
+        96.11752843864167,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        84.26000213623047,
+        86.9000015258789,
+        73.25,
+        77.36000061035156,
+        8807,
+        92.20850042642051,
+        86.18416919231326,
+        89.13113973158381,
+        96.11752843864167,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        80.0,
+        83.0,
+        77.41000366210938,
+        82.80000305175781,
+        9759,
+        91.84738276263931,
+        85.84008426956018,
+        88.88285986178671,
+        96.11752843864167,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        80.52999877929688,
+        85.98999786376953,
+        77.98999786376953,
+        78.19000244140625,
+        4656,
+        91.61768139405619,
+        85.53223774384291,
+        88.463532119811,
+        96.11752843864167,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        76.0,
+        79.94000244140625,
+        72.9000015258789,
+        78.1500015258789,
+        1504,
+        91.15973319983462,
+        85.03685593137374,
+        88.0590799396568,
         96.11752843864167,
         "DOWN"
       ]

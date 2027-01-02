@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:472222",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "BALUFORGE",
     "companyName": "Balu Forge",
     "screenerCompanyLink": "https://www.screener.in/company/BALUFORGE/consolidated/",
-    "marketCap": 5583.0,
-    "peRatio": 20.0,
-    "description": "Balu Forge Industries Ltd is engaged in the manufacturing of fully finished and semi-finished forged crankshafts and Forged Components. It has the capability to manufacture components conforming to the New Emission Regulations & the New Energy Vehicles [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BALUFORGE.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for BALUFORGE.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 472222: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12656,6 +12658,22 @@
         53.1496062992126,
         535.3366000661786,
         485.3031173473489,
+        590.5914364990861,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        432.25,
+        479.8999938964844,
+        485.25,
+        429.3500061035156,
+        432.25,
+        505.5863080392761,
+        170686,
+        306095.2682185208,
+        34.07601572739188,
+        533.3724196714264,
+        483.10887769072804,
         590.5914364990861,
         "DOWN"
       ]

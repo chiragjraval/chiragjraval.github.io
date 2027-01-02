@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1552",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "ITC",
     "companyName": "ITC",
     "screenerCompanyLink": "https://www.screener.in/company/ITC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 372543.0,
+    "peRatio": 19.7,
+    "description": "Established in 1910, ITC is the largest cigarette manufacturer and seller in the country. ITC operates in four business segments at present — FMCG Cigarettes, FMCG Others, Paperboards, Paper and Packaging, and Agri Business. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 17 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for ITC.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1552: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ITC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25908,6 +25908,22 @@
         297.36871284863315,
         266.37073256246464,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        296.29998779296875,
+        295.6499938964844,
+        301.6000061035156,
+        293.1000061035156,
+        296.29998779296875,
+        303.36506330003976,
+        60330421,
+        82954788.82587151,
+        48.4448717709214,
+        309.4497155993346,
+        297.20131258411874,
+        266.37073256246464,
+        "UP"
       ]
     ]
   },
@@ -28317,6 +28333,12 @@
       "peakPrice": 292.54998779296875,
       "status": "BROKEN",
       "breakoutDate": "2026-11-20"
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 313.04998779296875,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -31061,10 +31083,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 296.5,
-      "holdWeeks": 4,
-      "returnPct": -1.1666666666666714,
+      "exitDate": "2027-01-01",
+      "exitPrice": 296.29998779296875,
+      "holdWeeks": 5,
+      "returnPct": -1.2333374023437482,
       "momentumScore": 36.54910275637379,
       "fundamentalsScore": 83.13253012048193,
       "fundamentalsQuarter": "2026-09-30",

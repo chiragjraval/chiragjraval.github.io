@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285913",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SEDEMAC",
     "companyName": "Sedemac Mechatro",
     "screenerCompanyLink": "https://www.screener.in/company/SEDEMAC/",
-    "marketCap": 16872.0,
-    "peRatio": 131.0,
-    "description": "Incorporated in 2007, SEDEMAC Mechatronics Ltd is a Pune-based technology company specializing in control electronics. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285913: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -706,6 +707,22 @@
         null,
         2904.674481060788,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        3754.699951171875,
+        3646.5,
+        3869.199951171875,
+        3434.10009765625,
+        3754.699951171875,
+        null,
+        857554,
+        null,
+        6.25,
+        null,
+        null,
+        2904.674481060788,
+        "UP"
       ]
     ]
   },
@@ -883,8 +900,8 @@
     {
       "peakDate": "2026-10-09",
       "peakPrice": 3650.0,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "status": "BROKEN",
+      "breakoutDate": "2027-01-01"
     }
   ],
   "breakouts": [
@@ -899,10 +916,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 3665.89990234375,
-      "holdWeeks": 18,
-      "returnPct": 15.690976073262997,
+      "exitDate": "2027-01-01",
+      "exitPrice": 3754.699951171875,
+      "holdWeeks": 19,
+      "returnPct": 18.49338874080775,
       "momentumScore": null,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30",
@@ -921,6 +938,45 @@
       "followUpCase1CandleStrength": "Non-Strong",
       "followUpCase1VolumePct": null,
       "followUpCase1VolumeStrength": "Non-Strong",
+      "followUpCase2Date": null,
+      "followUpCase2BodyPct": null,
+      "followUpCase2CandleStrength": null,
+      "followUpCase2VolumePct": null,
+      "followUpCase2VolumeStrength": null
+    },
+    {
+      "eventId": "stock:1285913:2026-10-09:2027-01-01",
+      "peakDate": "2026-10-09",
+      "peakPrice": 3650.0,
+      "breakoutDate": "2027-01-01",
+      "entryDate": null,
+      "entryPrice": null,
+      "weeksToBreak": 12,
+      "isLongTerm": false,
+      "isAth": true,
+      "status": "PENDING_ENTRY",
+      "exitDate": null,
+      "exitPrice": null,
+      "holdWeeks": null,
+      "returnPct": null,
+      "momentumScore": 6.25,
+      "fundamentalsScore": 100.0,
+      "fundamentalsQuarter": "2026-09-30",
+      "breakoutBodyPct": 24.8678436220134,
+      "breakoutCandleStrength": "Non-Strong",
+      "breakoutVolumePct": null,
+      "breakoutVolumeStrength": "Non-Strong",
+      "followUpDate": null,
+      "followUpType": null,
+      "followUpBodyPct": null,
+      "followUpCandleStrength": null,
+      "followUpVolumePct": null,
+      "followUpVolumeStrength": null,
+      "followUpCase1Date": null,
+      "followUpCase1BodyPct": null,
+      "followUpCase1CandleStrength": null,
+      "followUpCase1VolumePct": null,
+      "followUpCase1VolumeStrength": null,
       "followUpCase2Date": null,
       "followUpCase2BodyPct": null,
       "followUpCase2CandleStrength": null,

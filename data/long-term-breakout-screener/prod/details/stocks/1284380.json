@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284380",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "HMAAGRO",
     "companyName": "HMA Agro Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/HMAAGRO/consolidated/",
-    "marketCap": 1908.0,
-    "peRatio": 8.35,
+    "marketCap": 1777.0,
+    "peRatio": 7.75,
     "description": "Incorporated in 2008, HMA Agro Industries Limited is a food trade organization for handled food and agro products including frozen fresh buffalo meat, prepared/frozen natural products, vegetables, and cereals in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for HMAAGRO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2947,6 +2947,22 @@
         26.608628181561766,
         27.303303686336434,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        33.189998626708984,
+        38.5,
+        38.75,
+        31.450000762939453,
+        33.189998626708984,
+        28.542805832504666,
+        9505848,
+        29460792.633403033,
+        96.7948717948718,
+        30.587732001862843,
+        26.798485929851086,
+        27.303303686336434,
+        "UP"
       ]
     ]
   },
@@ -3414,6 +3430,12 @@
       "peakPrice": 26.5,
       "status": "BROKEN",
       "breakoutDate": "2026-11-08"
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 48.97999954223633,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -3428,10 +3450,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 38.34000015258789,
-      "holdWeeks": 3,
-      "returnPct": -6.487804505883199,
+      "exitDate": "2027-01-01",
+      "exitPrice": 33.189998626708984,
+      "holdWeeks": 4,
+      "returnPct": -19.048783837295158,
       "momentumScore": 100.0,
       "fundamentalsScore": 66.66666666666667,
       "fundamentalsQuarter": "2026-09-30",
@@ -3467,10 +3489,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 38.34000015258789,
-      "holdWeeks": 4,
-      "returnPct": 16.146628603667025,
+      "exitDate": "2027-01-01",
+      "exitPrice": 33.189998626708984,
+      "holdWeeks": 5,
+      "returnPct": 0.5452902584922592,
       "momentumScore": 100.0,
       "fundamentalsScore": 66.66666666666667,
       "fundamentalsQuarter": "2026-09-30",
@@ -3506,10 +3528,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 38.34000015258789,
-      "holdWeeks": 6,
-      "returnPct": 39.064202310403175,
+      "exitDate": "2027-01-01",
+      "exitPrice": 33.189998626708984,
+      "holdWeeks": 7,
+      "returnPct": 20.384472231023707,
       "momentumScore": 97.29729729729729,
       "fundamentalsScore": 66.66666666666667,
       "fundamentalsQuarter": "2026-09-30",

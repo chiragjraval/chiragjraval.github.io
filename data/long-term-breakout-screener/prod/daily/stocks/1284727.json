@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284727",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SCILAL",
     "companyName": "Shipping Land",
     "screenerCompanyLink": "https://www.screener.in/company/SCILAL/",
-    "marketCap": 1583.0,
-    "peRatio": 43.9,
-    "description": "Incorporated in 2021, Shipping Corporation of India Land & Assets Ltd was formed as a wholly owned subsidiary of The Shipping Corporation of India Limited (SCI) with the object of holding and disposing the Non-Core Assets of SCI distinct from the disinvestment transaction [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284727: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8896,6 +8897,58 @@
         35.513639953322766,
         35.89724503825561,
         36.60426794569415,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        34.25,
+        34.43000030517578,
+        33.79999923706055,
+        33.83000183105469,
+        152543,
+        36.389274955360676,
+        35.4464383566066,
+        35.816176677188906,
+        36.56330566501006,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        33.83000183105469,
+        34.189998626708984,
+        33.63999938964844,
+        33.83000183105469,
+        97929,
+        36.30302882482532,
+        35.37559761280432,
+        35.73828746753659,
+        36.28347408379958,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        33.9900016784668,
+        34.689998626708984,
+        33.0,
+        33.15999984741211,
+        142624,
+        36.23977273862468,
+        35.282436922106115,
+        35.637178149100336,
+        36.28347408379958,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        33.060001373291016,
+        33.189998626708984,
+        32.0,
+        32.9900016784668,
+        205482,
+        36.12017375384367,
+        35.15371390555294,
+        35.53336730711471,
+        35.32676334183152,
         "DOWN"
       ]
     ]

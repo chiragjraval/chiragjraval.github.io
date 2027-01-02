@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3767",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "WOCKPHARMA",
     "companyName": "Wockhardt",
     "screenerCompanyLink": "https://www.screener.in/company/WOCKPHARMA/consolidated/",
-    "marketCap": 36872.0,
-    "peRatio": 92.3,
-    "description": "Wockhardt is a global pharmaceutical and biotechnology organization engaged in manufacturing finished dosage formulations, injectables, biopharmaceuticals, orals and topicals (creams and ointments). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3767: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20483,22 @@
         1785.0921165649263,
         1838.7564978073783,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2244.0,
+        2284.800048828125,
+        2358.0,
+        2187.5,
+        2244.0,
+        1891.323849655673,
+        5416781,
+        5276178.032594223,
+        62.0149467467584,
+        1981.2262984796778,
+        1800.8728178761057,
+        1838.7564978073783,
+        "UP"
       ]
     ]
   },
@@ -23261,10 +23279,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2284.800048828125,
-      "holdWeeks": 15,
-      "returnPct": 8.156215329142015,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2244.0,
+      "holdWeeks": 16,
+      "returnPct": 6.224852071005915,
       "momentumScore": 84.08382066276803,
       "fundamentalsScore": 62.19512195121952,
       "fundamentalsQuarter": "2026-06-30",
@@ -23417,10 +23435,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2284.800048828125,
-      "holdWeeks": 29,
-      "returnPct": -3.8788368183371946,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2244.0,
+      "holdWeeks": 30,
+      "returnPct": -5.5952881783761015,
       "momentumScore": 87.15860128903607,
       "fundamentalsScore": 61.7283950617284,
       "fundamentalsQuarter": "2026-03-31",
@@ -24236,10 +24254,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2284.800048828125,
-      "holdWeeks": 32,
-      "returnPct": 41.57011055611313,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2244.0,
+      "holdWeeks": 33,
+      "returnPct": 39.042069896163454,
       "momentumScore": 68.58617272136973,
       "fundamentalsScore": 61.7283950617284,
       "fundamentalsQuarter": "2026-03-31",

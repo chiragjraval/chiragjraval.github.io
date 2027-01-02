@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2474",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "PIIND",
     "companyName": "P I Industries",
     "screenerCompanyLink": "https://www.screener.in/company/PIIND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 19208.0,
+    "peRatio": 24.2,
+    "description": "PI Industries Ltd is a leading player in the agro-chemicals space having strong presence in both Domestic and Export markets. It has state-of-art facilities in Gujarat having integrated process development teams with in-house engineering capabilities. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PIIND.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2474: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for PIIND.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86913,6 +86912,58 @@
         1677.3083521234187,
         1696.5089566143085,
         1450.887836843404,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1287.0,
+        1295.0,
+        1272.6500244140625,
+        1288.699951171875,
+        18174,
+        1716.1196256497315,
+        1661.4393980956008,
+        1680.5164465969583,
+        1436.274047055548,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1294.449951171875,
+        1294.449951171875,
+        1272.0,
+        1272.0,
+        16375,
+        1699.5835599839334,
+        1646.16726483695,
+        1664.4961937892347,
+        1427.164092301165,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1273.449951171875,
+        1286.050048828125,
+        1236.300048828125,
+        1270.949951171875,
+        41347,
+        1683.3665595464506,
+        1630.094040679741,
+        1649.0630078042402,
+        1405.64525387183,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1245.0999755859375,
+        1259.6500244140625,
+        1230.0,
+        1259.6500244140625,
+        21058,
+        1666.7502248353767,
+        1614.4040783001435,
+        1633.7919104163902,
+        1387.133182097928,
         "DOWN"
       ]
     ]

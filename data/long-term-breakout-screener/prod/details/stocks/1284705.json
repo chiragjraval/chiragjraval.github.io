@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284705",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "JGCHEM",
     "companyName": "J.G.Chemicals",
     "screenerCompanyLink": "https://www.screener.in/company/JGCHEM/consolidated/",
-    "marketCap": 1928.0,
-    "peRatio": 22.0,
-    "description": "Incorporated in 2001, J.G Chemicals is a leading Zinc Oxide Manufacturer having the capability to produce up to 80 grades of Zinc oxide [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284705: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2370,6 +2371,22 @@
         473.4796480371052,
         475.8873273325174,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        475.3999938964844,
+        486.1499938964844,
+        497.20001220703125,
+        463.1000061035156,
+        475.3999938964844,
+        494.07828415007566,
+        223954,
+        1538775.993359222,
+        42.08333333333333,
+        521.6858319473508,
+        473.07260325539585,
+        626.7733328680513,
+        "DOWN"
       ]
     ]
   },
@@ -2845,10 +2862,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 489.20001220703125,
-      "holdWeeks": 18,
-      "returnPct": -21.058576315858158,
+      "exitDate": "2027-01-01",
+      "exitPrice": 475.3999938964844,
+      "holdWeeks": 19,
+      "returnPct": -23.285463202853496,
       "momentumScore": 84.5,
       "fundamentalsScore": 81.81818181818181,
       "fundamentalsQuarter": "2026-06-30",
@@ -2884,10 +2901,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 489.20001220703125,
-      "holdWeeks": 29,
-      "returnPct": 11.25767537543143,
+      "exitDate": "2027-01-01",
+      "exitPrice": 475.3999938964844,
+      "holdWeeks": 30,
+      "returnPct": 8.11916777310524,
       "momentumScore": 55.61797752808988,
       "fundamentalsScore": 80.0,
       "fundamentalsQuarter": "2026-03-31",

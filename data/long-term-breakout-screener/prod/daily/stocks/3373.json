@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3373",
     "type": "stock",
@@ -8,18 +8,20 @@
     "companyCode": "TATASTEEL",
     "companyName": "Tata Steel",
     "screenerCompanyLink": "https://www.screener.in/company/TATASTEEL/consolidated/",
-    "marketCap": 197801.0,
-    "peRatio": 16.6,
-    "description": "Tata Steel Ltd is Asia's first integrated private steel company setup in 1907. [1] The company has presence across the entire value chain of steel manufacturing from mining and processing iron ore and coal to producing and distributing finished products. [2] The company has a target to increase domestic steelmaking capacity to 30 MnTPA by 2025. [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 10:1 on 2022-07-28 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for TATASTEEL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3373: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 1 date(s) (2003-12-19): calculated value must be positive (received -8.570335802184822); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 1 date(s) (2003-12-19): calculated value must be positive (received -8.570335802184822); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -101108,6 +101110,58 @@
         167.47487085810582,
         169.2056994464034,
         167.9119903333055,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        158.41000366210938,
+        158.58999633789062,
+        156.8000030517578,
+        158.55999755859375,
+        10813236,
+        170.62649275600185,
+        167.0562485911902,
+        168.7882209409991,
+        166.31578870598082,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        158.9499969482422,
+        159.05999755859375,
+        156.85000610351562,
+        157.9499969482422,
+        16667386,
+        170.17290470904467,
+        166.65600378775198,
+        168.3631925491263,
+        166.31578870598082,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        157.9499969482422,
+        159.97999572753906,
+        152.22000122070312,
+        155.07000732421875,
+        37506533,
+        169.77318278820132,
+        166.0898860400246,
+        167.84189116775738,
+        166.00753361807983,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        155.3699951171875,
+        157.58999633789062,
+        154.25,
+        156.8000030517578,
+        17954594,
+        169.29541077054208,
+        165.62557678355307,
+        167.40887594752212,
+        165.83877869987535,
         "DOWN"
       ]
     ]

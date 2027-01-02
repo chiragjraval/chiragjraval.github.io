@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274216",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "DYCL",
     "companyName": "Dynamic Cables",
     "screenerCompanyLink": "https://www.screener.in/company/DYCL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1571.0,
+    "peRatio": 16.8,
+    "description": "Established in 1986 , Dynamic Cables Ltd. manufactures a wide range of conductors and cables. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for DYCL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274216: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for DYCL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28956,6 +28956,58 @@
         349.2697603570864,
         354.46638652398747,
         357.9118050684238,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        324.1000061035156,
+        329.8999938964844,
+        317.29998779296875,
+        322.8999938964844,
+        32252,
+        361.52893410997484,
+        348.0160437859446,
+        353.2284887738893,
+        357.9118050684238,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        323.25,
+        327.3999938964844,
+        316.1499938964844,
+        318.0,
+        26948,
+        360.1905442976811,
+        346.76639477067164,
+        351.8469794102074,
+        356.2635601217807,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        320.95001220703125,
+        322.79998779296875,
+        306.8999938964844,
+        314.29998779296875,
+        20877,
+        358.72424796416294,
+        345.2030065010957,
+        350.37454836639415,
+        350.65969861643856,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        311.54998779296875,
+        326.0,
+        310.5,
+        325.04998779296875,
+        17858,
+        357.4409441224311,
+        343.8421042853665,
+        349.38142834390686,
+        350.65969861643856,
         "DOWN"
       ]
     ]

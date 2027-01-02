@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3560",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "UNIVCABLES",
     "companyName": "Universal Cables",
     "screenerCompanyLink": "https://www.screener.in/company/UNIVCABLES/consolidated/",
-    "marketCap": 3466.0,
-    "peRatio": 16.0,
-    "description": "Universal Cables Ltd is predominantly engaged in the business of manufacturing a large range of power cables from 1.1kV to 400kV & capacitors, Turnkey Projects relating thereto and other types of wires and cables, conductors, etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 5 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for UNIVCABLES.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for UNIVCABLES.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3560: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87458,6 +87459,58 @@
         1146.976596166287,
         1169.2255877572072,
         1153.0330019709868,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1010.3499755859375,
+        1010.3499755859375,
+        985.0,
+        988.4000244140625,
+        1862,
+        1194.410773351742,
+        1140.624572787217,
+        1162.1343891947308,
+        1136.957176749474,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        993.3499755859375,
+        1000.25,
+        977.9000244140625,
+        983.5499877929688,
+        1197,
+        1186.7966253771638,
+        1134.243217949054,
+        1155.1310793358382,
+        1121.1339749436672,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        986.0,
+        986.0,
+        928.2999877929688,
+        942.0,
+        5277,
+        1178.9222479113928,
+        1126.167012844894,
+        1146.7729977932563,
+        1093.313064021566,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        950.9500122070312,
+        1102.5999755859375,
+        947.9000244140625,
+        1034.9000244140625,
+        114959,
+        1175.9292176241202,
+        1119.176150553489,
+        1142.3858223666214,
+        1093.313064021566,
         "DOWN"
       ]
     ]

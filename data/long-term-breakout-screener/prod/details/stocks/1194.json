@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1194",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "GPTINFRA",
     "companyName": "GPT Infraproject",
     "screenerCompanyLink": "https://www.screener.in/company/GPTINFRA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1386.0,
+    "peRatio": 14.6,
+    "description": "GPT Infraprojects Ltd (GPT) is a construction company engaged in executing civil and infrastructure projects. It also manufactures concrete sleepers for railways. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GPTINFRA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1194: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GPTINFRA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12614,6 +12613,22 @@
         110.83271497686376,
         101.16153315238353,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        109.44999694824219,
+        107.75,
+        110.0,
+        102.55000305175781,
+        109.44999694824219,
+        114.68963566832704,
+        5326,
+        75696.28867153465,
+        26.315789473684212,
+        120.27625274605583,
+        110.50790274450667,
+        101.16153315238353,
+        "UP"
       ]
     ]
   },
@@ -15628,10 +15643,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 104.3499984741211,
-      "holdWeeks": 44,
-      "returnPct": -16.083635098847438,
+      "exitDate": "2027-01-01",
+      "exitPrice": 109.44999694824219,
+      "holdWeeks": 45,
+      "returnPct": -11.98230937572532,
       "momentumScore": 49.85994397759104,
       "fundamentalsScore": 69.375,
       "fundamentalsQuarter": "2025-12-31",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284793",
     "type": "stock",
@@ -8,15 +8,14 @@
     "companyCode": "AIMTRON",
     "companyName": "Aimtron",
     "screenerCompanyLink": "https://www.screener.in/company/AIMTRON/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4383.0,
+    "peRatio": 72.5,
+    "description": "Incorporated in 2011, Aimtron Electronics Ltd  is in the business of manufacturing Printed Circuit Boards (PCB) and also also provides services related to the designing of PCBs [1]",
     "dataQualityWarnings": [
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Failed to fetch Screener market cap for company 1284793: HTTP Error 429: Too Many Requests"
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2178,6 +2177,22 @@
         1356.022626099236,
         1367.5091100397315,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2094.050048828125,
+        1910.0,
+        2105.0,
+        1865.050048828125,
+        2094.050048828125,
+        1465.692339834561,
+        365900,
+        219734.2277430717,
+        72.22222222222223,
+        1533.4725633258663,
+        1375.9844858140946,
+        1425.894981535293,
+        "UP"
       ]
     ]
   },
@@ -2391,14 +2406,14 @@
     {
       "peakDate": "2026-10-01",
       "peakPrice": 2010.0,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "status": "BROKEN",
+      "breakoutDate": "2027-01-01"
     },
     {
       "peakDate": "2026-11-13",
       "peakPrice": 2020.949951171875,
-      "status": "UNBROKEN",
-      "breakoutDate": null
+      "status": "BROKEN",
+      "breakoutDate": "2027-01-01"
     }
   ],
   "breakouts": [
@@ -2569,10 +2584,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1937.0999755859375,
-      "holdWeeks": 33,
-      "returnPct": 58.25980192695568,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2094.050048828125,
+      "holdWeeks": 34,
+      "returnPct": 71.08252032909519,
       "momentumScore": 82.1917808219178,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-03-31",
@@ -2608,10 +2623,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1937.0999755859375,
-      "holdWeeks": 34,
-      "returnPct": 91.79207679068688,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2094.050048828125,
+      "holdWeeks": 35,
+      "returnPct": 107.33168800278467,
       "momentumScore": 75.69444444444446,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-03-31",
@@ -2630,6 +2645,45 @@
       "followUpCase1CandleStrength": "Non-Strong",
       "followUpCase1VolumePct": 222.19949839962783,
       "followUpCase1VolumeStrength": "Strong",
+      "followUpCase2Date": null,
+      "followUpCase2BodyPct": null,
+      "followUpCase2CandleStrength": null,
+      "followUpCase2VolumePct": null,
+      "followUpCase2VolumeStrength": null
+    },
+    {
+      "eventId": "stock:1284793:2026-10-01:2027-01-01",
+      "peakDate": "2026-10-01",
+      "peakPrice": 2010.0,
+      "breakoutDate": "2027-01-01",
+      "entryDate": null,
+      "entryPrice": null,
+      "weeksToBreak": 13,
+      "isLongTerm": false,
+      "isAth": true,
+      "status": "PENDING_ENTRY",
+      "exitDate": null,
+      "exitPrice": null,
+      "holdWeeks": null,
+      "returnPct": null,
+      "momentumScore": 72.22222222222223,
+      "fundamentalsScore": 100.0,
+      "fundamentalsQuarter": "2026-09-30",
+      "breakoutBodyPct": 76.70351584955766,
+      "breakoutCandleStrength": "Non-Strong",
+      "breakoutVolumePct": 166.51934646605687,
+      "breakoutVolumeStrength": "Non-Strong",
+      "followUpDate": null,
+      "followUpType": null,
+      "followUpBodyPct": null,
+      "followUpCandleStrength": null,
+      "followUpVolumePct": null,
+      "followUpVolumeStrength": null,
+      "followUpCase1Date": null,
+      "followUpCase1BodyPct": null,
+      "followUpCase1CandleStrength": null,
+      "followUpCase1VolumePct": null,
+      "followUpCase1VolumeStrength": null,
       "followUpCase2Date": null,
       "followUpCase2BodyPct": null,
       "followUpCase2CandleStrength": null,

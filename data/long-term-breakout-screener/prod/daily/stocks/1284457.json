@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284457",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "REDTAPE",
     "companyName": "Redtape",
     "screenerCompanyLink": "https://www.screener.in/company/REDTAPE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5740.0,
+    "peRatio": 22.6,
+    "description": "India's trusted leading Fashion & Lifestyle brand with over 435+ opulent stores across PAN India. RedTape is known for emerging as one of the Finest Brands of Footwear and Clothing for Men, Women and Kids. It has emerged as a complete Family Fashion Destination by providing the Best International Styles and World-Class Quality through Shoes, Apparels and Accessories for all age groups. It was demerged from Mirza International in 2023. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284457: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10835,6 +10834,58 @@
         108.8708413557777,
         99.42307756152653,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        105.37999725341797,
+        106.08000183105469,
+        104.33000183105469,
+        104.87999725341797,
+        114338,
+        110.9813639345849,
+        107.26462267945806,
+        108.71433766548908,
+        99.42307756152653,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        104.69999694824219,
+        105.33000183105469,
+        103.77999877929688,
+        104.06999969482422,
+        90911,
+        110.75974189130922,
+        107.12797076180469,
+        108.5322067646787,
+        99.42307756152653,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        104.5999984741211,
+        104.80000305175781,
+        101.48999786376953,
+        101.97000122070312,
+        176745,
+        110.52602664269935,
+        106.90687378541116,
+        108.27486537079731,
+        99.42307756152653,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        101.94999694824219,
+        104.0,
+        101.05999755859375,
+        103.19000244140625,
+        158535,
+        110.27010402926017,
+        106.6775845216144,
+        108.07545898140944,
+        99.42307756152653,
+        "UP"
       ]
     ]
   },
@@ -10850,7 +10901,7 @@
       "boundaryDate": "2025-01-01",
       "splitRatio": 4.0,
       "observedCloseRatio": 3.971584450617334,
-      "observedAdjCloseRatio": 3.9715842726325596,
+      "observedAdjCloseRatio": 3.9715842746422503,
       "symbol": "REDTAPE.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 340,

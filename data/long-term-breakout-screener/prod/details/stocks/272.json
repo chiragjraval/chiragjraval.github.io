@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:272",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ASHIANA",
     "companyName": "Ashiana Housing",
     "screenerCompanyLink": "https://www.screener.in/company/ASHIANA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3425.0,
+    "peRatio": 24.2,
+    "description": "Ashiana Housing is principal business activity of the company is Real Estate Development.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ASHIANA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 272: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ASHIANA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20756,6 +20755,22 @@
         338.1713038057012,
         303.3023105936494,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        339.3999938964844,
+        348.70001220703125,
+        348.70001220703125,
+        336.1000061035156,
+        339.3999938964844,
+        348.5803980393961,
+        3677,
+        32798.42983426556,
+        23.830603210868812,
+        365.0285897772284,
+        338.0900764448312,
+        303.3023105936494,
+        "UP"
       ]
     ]
   },
@@ -24505,10 +24520,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 344.29998779296875,
-      "holdWeeks": 26,
-      "returnPct": -11.649993069526355,
+      "exitDate": "2027-01-01",
+      "exitPrice": 339.3999938964844,
+      "holdWeeks": 27,
+      "returnPct": -12.907368933779917,
       "momentumScore": 71.56099284305125,
       "fundamentalsScore": 62.96296296296296,
       "fundamentalsQuarter": "2026-03-31",
@@ -24544,10 +24559,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 344.29998779296875,
-      "holdWeeks": 44,
-      "returnPct": -1.628574916294645,
+      "exitDate": "2027-01-01",
+      "exitPrice": 339.3999938964844,
+      "holdWeeks": 45,
+      "returnPct": -3.0285731724330356,
       "momentumScore": 52.350264202255175,
       "fundamentalsScore": 62.5,
       "fundamentalsQuarter": "2025-12-31",
@@ -24583,10 +24598,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 344.29998779296875,
-      "holdWeeks": 32,
-      "returnPct": -11.491005708748393,
+      "exitDate": "2027-01-01",
+      "exitPrice": 339.3999938964844,
+      "holdWeeks": 33,
+      "returnPct": -12.750644242549003,
       "momentumScore": 75.44624693547546,
       "fundamentalsScore": 62.96296296296296,
       "fundamentalsQuarter": "2026-03-31",

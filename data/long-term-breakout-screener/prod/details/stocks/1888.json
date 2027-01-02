@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1888",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "LICHSGFIN",
     "companyName": "LIC Housing Fin.",
     "screenerCompanyLink": "https://www.screener.in/company/LICHSGFIN/consolidated/",
-    "marketCap": 30716.0,
-    "peRatio": 5.2,
-    "description": "LIC Housing Finance Limited is a housing finance company registered with National Housing Bank (NHB) and is mainly engaged in financing purchase / construction of residential flats / houses to individuals and project finance to developers, Loan against Property (LAP), Lease Rental Discounting (LRD)for commercial properties as well as purchase of commercial shops/showrooms. etc.(Source : 201903 Annual Report Page No: 36 and 50)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for LICHSGFIN.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for LICHSGFIN.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1888: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20484,22 @@
         532.3158369456878,
         485.6706693884803,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        558.0,
+        572.25,
+        580.8499755859375,
+        544.9500122070312,
+        558.0,
+        550.9341555827012,
+        5177292,
+        11224407.893197669,
+        44.8235076992823,
+        568.796310217197,
+        532.8112947990738,
+        485.6706693884803,
+        "UP"
       ]
     ]
   },
@@ -24126,10 +24144,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 572.0,
-      "holdWeeks": 4,
-      "returnPct": -6.976747879452738,
+      "exitDate": "2027-01-01",
+      "exitPrice": 558.0,
+      "holdWeeks": 5,
+      "returnPct": -9.253540763522084,
       "momentumScore": 62.21378033622732,
       "fundamentalsScore": 86.74698795180723,
       "fundamentalsQuarter": "2026-09-30",
@@ -24165,10 +24183,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 572.0,
-      "holdWeeks": 32,
-      "returnPct": -1.183376673550629,
+      "exitDate": "2027-01-01",
+      "exitPrice": 558.0,
+      "holdWeeks": 33,
+      "returnPct": -3.6019653563658216,
       "momentumScore": 49.5890434366563,
       "fundamentalsScore": 87.03703703703704,
       "fundamentalsQuarter": "2026-03-31",

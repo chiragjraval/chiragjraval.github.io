@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2363",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "ORISSAMINE",
     "companyName": "Orissa Minerals",
     "screenerCompanyLink": "https://www.screener.in/company/ORISSAMINE/",
-    "marketCap": 1904.0,
-    "peRatio": 573.0,
-    "description": "Orissa Minerals Development Company Limited was incorporated in 1918. It operates various Iron Ore and Manganese Ore in various districts through leases. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for ORISSAMINE.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ORISSAMINE.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2363: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -13603,6 +13604,22 @@
         4124.401584551321,
         3809.4511090159535,
         3931.9609357741515,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3110.699951171875,
+        3241.5,
+        3241.5,
+        3091.89990234375,
+        3110.699951171875,
+        3903.2049308340406,
+        11203,
+        68651.8894061402,
+        26.703163017031628,
+        4089.777993000289,
+        3781.3118460092005,
+        3917.277476280919,
         "DOWN"
       ]
     ]

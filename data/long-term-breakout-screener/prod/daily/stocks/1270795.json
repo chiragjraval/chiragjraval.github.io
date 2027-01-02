@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270795",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "INOXWIND",
     "companyName": "Inox Wind",
     "screenerCompanyLink": "https://www.screener.in/company/INOXWIND/consolidated/",
-    "marketCap": 8913.0,
-    "peRatio": 28.6,
+    "marketCap": 8137.0,
+    "peRatio": 26.1,
     "description": "Inox Wind Limited is a part of the Inox Group. The company is engaged in the business of manufacturing Wind Turbine Generators (WTGs) and is a wind energy solutions provider servicing IPPs, Utilities, PSUs, Corporates and Retail Investors. [1] Inox Wind Ltd is a fully integrated player in the wind energy market and provides end-to-end turnkey solutions.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for INOXWIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -37639,6 +37640,58 @@
         56.0577641363854,
         56.92256476825442,
         54.52668404083637,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        52.790000915527344,
+        56.2400016784668,
+        52.63999938964844,
+        53.900001525878906,
+        107225189,
+        58.22982043302129,
+        55.92373414631729,
+        56.804032876396555,
+        54.52668404083637,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        53.849998474121094,
+        53.93000030517578,
+        49.5,
+        49.5,
+        74521922,
+        58.06120003585088,
+        55.67182300332445,
+        56.51760021457708,
+        54.52668404083637,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        49.79999923706055,
+        51.52000045776367,
+        45.61000061035156,
+        46.459999084472656,
+        48366748,
+        57.80468240533766,
+        55.27724173301179,
+        56.123184483984744,
+        54.52668404083637,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        46.29999923706055,
+        46.880001068115234,
+        45.099998474121094,
+        46.529998779296875,
+        24521218,
+        57.37626352936815,
+        54.878134154231766,
+        55.746981123016596,
+        54.221023740548716,
         "DOWN"
       ]
     ]

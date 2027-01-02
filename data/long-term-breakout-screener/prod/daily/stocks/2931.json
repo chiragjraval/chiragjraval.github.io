@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2931",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SEAMECLTD",
     "companyName": "SEAMEC Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/SEAMECLTD/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3439.0,
+    "peRatio": 11.8,
+    "description": "SEAMEC Ltd owns and operates 4 multi-support vessels for the provision of diving services, manned and unmanned subsea operations and related activities. It has also diversified into main fleet shipping vertical by acquiring 3 bulk carriers of various sizes. [1] It owns the largest fleet of multi-functional vessels in India. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SEAMECLTD.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2931: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SEAMECLTD.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85714,6 +85713,58 @@
         1502.0474342612858,
         1450.8173699974398,
         1476.7736455288466,
+        1493.052293518585,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1381.050048828125,
+        1397.199951171875,
+        1348.9000244140625,
+        1381.699951171875,
+        922,
+        1497.9357682577797,
+        1446.8206113471113,
+        1473.045265357985,
+        1493.052293518585,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1380.0,
+        1414.949951171875,
+        1357.4000244140625,
+        1370.449951171875,
+        1074,
+        1494.681422489705,
+        1443.3139216634622,
+        1469.0219197036276,
+        1493.052293518585,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1371.800048828125,
+        1371.8499755859375,
+        1323.449951171875,
+        1340.5,
+        1331,
+        1489.8645030032828,
+        1438.6133738010471,
+        1463.9818444211323,
+        1493.052293518585,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1340.0,
+        1370.0999755859375,
+        1330.5999755859375,
+        1364.050048828125,
+        272,
+        1485.1678548692694,
+        1434.3775542631997,
+        1460.0629504763085,
         1493.052293518585,
         "DOWN"
       ]

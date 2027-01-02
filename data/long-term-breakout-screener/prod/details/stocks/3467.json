@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3467",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "TRENT",
     "companyName": "Trent",
     "screenerCompanyLink": "https://www.screener.in/company/TRENT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 182525.0,
+    "peRatio": 95.3,
+    "description": "Trent Ltd is engaged in retailing of apparels, footwear, accessories, toys, games, food, grocery & non food products through various of its retail formats/ concepts. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3467: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20482,22 @@
         2909.156576042192,
         2819.242717222941,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        3378.0,
+        3200.0,
+        3378.0,
+        3183.199951171875,
+        3378.0,
+        3014.4553601067446,
+        4329039,
+        6091809.824130596,
+        34.83033091444867,
+        3104.17496901262,
+        2919.903375066885,
+        2819.242717222941,
+        "UP"
       ]
     ]
   },
@@ -24049,7 +24064,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 10.0,
       "observedCloseRatio": 10.457346799826043,
-      "observedAdjCloseRatio": 10.457347674220598,
+      "observedAdjCloseRatio": 10.457344835001678,
       "symbol": "TRENT.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -24075,7 +24090,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.10000004299549797,
       "observedCloseRatio": 0.09442393394228349,
-      "observedAdjCloseRatio": 0.09442393892001492,
+      "observedAdjCloseRatio": 0.094423942676785,
       "symbol": "TRENT.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

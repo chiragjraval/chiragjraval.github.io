@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274867",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "DEEPINDS",
     "companyName": "Deep Industries",
     "screenerCompanyLink": "https://www.screener.in/company/DEEPINDS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3683.0,
+    "peRatio": 8.69,
+    "description": "Incorporated in 1991, Deep Industries Ltd is in the business of Oil and Gas field services. The company specializes in providing Air & Gas Compression Services, Drilling and Workover Services, Gas Dehydration Services, etc.. The company also provides integrated project management services. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for DEEPINDS.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274867: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for DEEPINDS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4773,6 +4772,22 @@
         555.1106124668318,
         770.6193832840313,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        572.7999877929688,
+        597.7999877929688,
+        599.0,
+        559.4000244140625,
+        572.7999877929688,
+        580.8288632498999,
+        315465,
+        1690810.6369793,
+        48.14814814814815,
+        609.8103370055516,
+        555.2788247000565,
+        744.1424608247687,
+        "DOWN"
       ]
     ]
   },
@@ -5728,10 +5743,10 @@
       "weeksToBreak": 82,
       "isLongTerm": true,
       "isAth": true,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
       "exitPrice": 597.7999877929688,
-      "holdWeeks": 19,
+      "holdWeeks": 20,
       "returnPct": -6.928226817021765,
       "momentumScore": 80.32128514056225,
       "fundamentalsScore": 88.63636363636363,
@@ -5767,10 +5782,10 @@
       "weeksToBreak": 62,
       "isLongTerm": true,
       "isAth": false,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
       "exitPrice": 597.7999877929688,
-      "holdWeeks": 28,
+      "holdWeeks": 29,
       "returnPct": 12.305091396221378,
       "momentumScore": 55.0,
       "fundamentalsScore": 88.0952380952381,
@@ -5806,10 +5821,10 @@
       "weeksToBreak": 47,
       "isLongTerm": false,
       "isAth": false,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
       "exitPrice": 597.7999877929688,
-      "holdWeeks": 20,
+      "holdWeeks": 21,
       "returnPct": -2.4796104742302205,
       "momentumScore": 80.04032258064515,
       "fundamentalsScore": 88.63636363636363,

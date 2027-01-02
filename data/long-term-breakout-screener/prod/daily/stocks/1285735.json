@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285735",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "CRAMC",
     "companyName": "Canara Robeco",
     "screenerCompanyLink": "https://www.screener.in/company/CRAMC/",
-    "marketCap": 4271.0,
-    "peRatio": 18.6,
-    "description": "Incorporated in 1993, Canara Robeco Asset Management Company Ltd is primarily engaged in managing mutual funds and providing investment advisory services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285735: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3851,6 +3853,58 @@
         219.24654174414135,
         221.40901010817944,
         223.52125813414776,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        209.14999389648438,
+        213.8800048828125,
+        208.67999267578125,
+        212.22999572753906,
+        127013,
+        224.31584998380745,
+        218.83216727087233,
+        221.04904875991903,
+        223.52125813414776,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        212.0,
+        214.8000030517578,
+        209.1199951171875,
+        209.64999389648438,
+        188190,
+        223.94267951588395,
+        218.45129777464942,
+        220.60202700056868,
+        223.52125813414776,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        210.99000549316406,
+        212.3800048828125,
+        207.0,
+        207.64999389648438,
+        113970,
+        223.4892412949792,
+        218.0022272736828,
+        220.09410413374184,
+        223.52125813414776,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        207.0,
+        209.0399932861328,
+        204.5,
+        208.1199951171875,
+        166239,
+        222.92260411816167,
+        217.47272816491093,
+        219.62453123113187,
+        221.6622850091166,
         "DOWN"
       ]
     ]

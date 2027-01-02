@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284574",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "544037",
     "companyName": "Amic Forging",
     "screenerCompanyLink": "https://www.screener.in/company/544037/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2444.0,
+    "peRatio": 69.8,
+    "description": "Incorporated in 2007, AMIC Forging Ltd is in the business of manufacturing forged components [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284574: HTTP Error 429: Too Many Requests"
+      "Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9782,6 +9781,58 @@
         2224.7053141338597,
         2118.508349614276,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        2250.60009765625,
+        2289.0,
+        2220.0,
+        2227.800048828125,
+        12750,
+        2267.4988807420173,
+        2193.4412238662862,
+        2224.826676278733,
+        2118.508349614276,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2222.050048828125,
+        2250.0,
+        2161.0,
+        2172.35009765625,
+        12950,
+        2266.812650124683,
+        2192.1690190087847,
+        2222.768771234714,
+        2118.508349614276,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2207.949951171875,
+        2207.949951171875,
+        2015.5,
+        2072.199951171875,
+        19750,
+        2264.504308989279,
+        2185.240822184911,
+        2216.8641116244066,
+        2361.3194554354855,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2052.10009765625,
+        2090.0,
+        2052.10009765625,
+        2083.199951171875,
+        5000,
+        2257.661002754405,
+        2180.0196173014338,
+        2211.6223798419546,
+        2307.055051395843,
+        "DOWN"
       ]
     ]
   },

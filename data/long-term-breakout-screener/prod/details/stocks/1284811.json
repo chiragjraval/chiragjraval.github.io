@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284811",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "DEEDEV",
     "companyName": "DEE Development",
     "screenerCompanyLink": "https://www.screener.in/company/DEEDEV/consolidated/",
-    "marketCap": 3847.0,
-    "peRatio": 43.9,
-    "description": "DEE Development Engineers Ltd is a design -led engineering and manufacturing company supplying specialised high-pressure process piping systems, pipe spools, fittings and bends, modular skids, pressure vessels and heavy-fabrication products. It serves power -including nuclear - oil & gas, refining, petrochemical, chemical and fertiliser industries, with manufacturing operations in India and Thailand. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284811: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2128,6 +2129,22 @@
         18.75,
         539.8479014796959,
         478.89011536361494,
+        690.6569204548856,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        497.6000061035156,
+        535.0,
+        540.25,
+        488.3500061035156,
+        497.6000061035156,
+        506.2025579489488,
+        406638,
+        3323340.71593475,
+        10.0,
+        539.8636700491197,
+        479.26109147106206,
         690.6569204548856,
         "DOWN"
       ]

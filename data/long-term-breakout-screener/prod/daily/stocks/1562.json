@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1562",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "JKIL",
     "companyName": "J Kumar Infra",
     "screenerCompanyLink": "https://www.screener.in/company/JKIL/",
-    "marketCap": 3079.0,
-    "peRatio": 7.5,
-    "description": "J Kumar Infraprojects Limited is engaged in the business of execution of contracts of various infrastructure projects including Transportation Engineering, Irrigation Projects, Civil Construction and Piling Work etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JKIL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for JKIL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1562: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -60481,6 +60482,58 @@
         443.60813449117376,
         428.58525270907126,
         434.6578530911167,
+        399.57118159918235,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        416.79998779296875,
+        416.79998779296875,
+        404.04998779296875,
+        408.95001220703125,
+        27846,
+        442.55683462065593,
+        427.6230854574594,
+        433.6497024682114,
+        399.57118159918235,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        411.20001220703125,
+        420.0,
+        403.95001220703125,
+        406.3500061035156,
+        62085,
+        441.67225287082636,
+        426.69472964371715,
+        432.5791261401841,
+        399.57118159918235,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        409.04998779296875,
+        412.0,
+        399.0,
+        404.25,
+        112019,
+        440.5086351111861,
+        425.6086618145518,
+        431.46818001703963,
+        399.57118159918235,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        401.54998779296875,
+        410.0,
+        401.54998779296875,
+        408.1000061035156,
+        35804,
+        439.3122180480023,
+        424.6651844019407,
+        430.5517810400387,
         399.57118159918235,
         "UP"
       ]

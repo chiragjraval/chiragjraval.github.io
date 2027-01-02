@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:98066",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for GODREJPROP.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 98066: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14211,6 +14212,22 @@
         1791.4841711438958,
         1548.7562350824603,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1767.9000244140625,
+        1780.0,
+        1785.0,
+        1722.5999755859375,
+        1767.9000244140625,
+        1851.4593855843016,
+        1522585,
+        3633032.361207062,
+        24.186046511627907,
+        1924.164443712691,
+        1788.782830141623,
+        1548.7562350824603,
+        "UP"
       ]
     ]
   },
@@ -15976,6 +15993,12 @@
     {
       "peakDate": "2026-07-31",
       "peakPrice": 2180.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 2045.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

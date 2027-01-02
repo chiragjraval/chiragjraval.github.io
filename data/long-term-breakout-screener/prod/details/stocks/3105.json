@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3105",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "SMLMAH",
     "companyName": "SML Mahindra",
     "screenerCompanyLink": "https://www.screener.in/company/SMLMAH/",
-    "marketCap": 7778.0,
-    "peRatio": 52.9,
-    "description": "SML MAHINDRA LIMITED was incorporated as Swaraj Vehicles Ltd in 1983 and was promoted by Punjab Tractors Ltd with technical collaboration Mazda Motor Corporation, Japan, and Sumitomo Corporation, Japan. In 2004, the technical collaboration agreement with Mazda expired 2004 and sold its entire stake to Sumitomo Corporation and in the same time, it signed a technical assistance agreement with Isuzu Motors. In 2011, it was renamed as SML ISUZU and Sumitomo Corporation (Japan) and Isuzu Motors (Japan) own 44% and 15% stake, respectively [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3105: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22128,6 +22130,22 @@
         4845.802198609845,
         4318.841849397624,
         5885.144290460432,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        4087.39990234375,
+        4232.35009765625,
+        4232.35009765625,
+        3910.0,
+        4087.39990234375,
+        4541.30077774053,
+        12865,
+        29426.866146541786,
+        46.754501102058,
+        4821.74525347441,
+        4302.808835695756,
+        5605.9849395393885,
         "DOWN"
       ]
     ]

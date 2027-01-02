@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1827",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "KPRMILL",
     "companyName": "K P R Mill Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/KPRMILL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 42587.0,
+    "peRatio": 41.0,
+    "description": "K.P.R. Mill is engaged in one of the largest vertically integrated apparel manufacturing Companies in India. The Company produces Yarn, Knitted Fabric, Readymade Garments and Wind power. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KPRMILL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1827: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for KPRMILL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -61989,6 +61988,58 @@
         1207.367833614944,
         1168.9560306156272,
         1188.6161522811706,
+        1135.82687561217,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1230.300048828125,
+        1241.300048828125,
+        1218.0999755859375,
+        1235.0,
+        147858,
+        1208.6985087213432,
+        1170.8832441438747,
+        1190.435126701517,
+        1135.82687561217,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1230.0,
+        1249.5,
+        1216.4000244140625,
+        1220.199951171875,
+        225669,
+        1210.2985672028592,
+        1172.6682159191762,
+        1191.6023747199624,
+        1135.82687561217,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1220.9000244140625,
+        1257.0,
+        1210.0999755859375,
+        1225.800048828125,
+        688058,
+        1212.129995940002,
+        1174.1361280629708,
+        1192.9434599791061,
+        1135.82687561217,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1217.4000244140625,
+        1249.0,
+        1206.199951171875,
+        1243.4000244140625,
+        233348,
+        1213.5758784521588,
+        1175.393532890771,
+        1194.9221487804768,
         1135.82687561217,
         "UP"
       ]

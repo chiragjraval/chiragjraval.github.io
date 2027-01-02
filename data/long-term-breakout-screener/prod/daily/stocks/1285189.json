@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285189",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ROSSTECH",
     "companyName": "Rossell Techsys",
     "screenerCompanyLink": "https://www.screener.in/company/ROSSTECH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6143.0,
+    "peRatio": 202.0,
+    "description": "Incorporated in 2020, Rossell Techsys Inc Ltd is in the business of aerospace and defence [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1285189: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6596,6 +6595,58 @@
         1585.686276957495,
         1502.985398348167,
         1541.1287525946225,
+        1487.6521739594807,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1689.949951171875,
+        1689.949951171875,
+        1565.5,
+        1594.300048828125,
+        17903,
+        1589.775048495314,
+        1505.4369513541214,
+        1543.2139014665247,
+        1487.6521739594807,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1589.800048828125,
+        1604.75,
+        1564.699951171875,
+        1569.6500244140625,
+        7845,
+        1590.3623014954978,
+        1507.760990562661,
+        1544.2506121703495,
+        1487.6521739594807,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1566.949951171875,
+        1581.550048828125,
+        1466.25,
+        1524.25,
+        13414,
+        1590.0167229595227,
+        1506.1331085798115,
+        1543.466274438179,
+        1487.6521739594807,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1524.25,
+        1542.8499755859375,
+        1483.4000244140625,
+        1534.5999755859375,
+        5039,
+        1588.1670465919312,
+        1505.2416150831154,
+        1543.1185764439733,
         1487.6521739594807,
         "UP"
       ]

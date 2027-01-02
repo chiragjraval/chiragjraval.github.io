@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2497",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "PNBGILTS",
     "companyName": "PNB Gilts",
     "screenerCompanyLink": "https://www.screener.in/company/PNBGILTS/",
-    "marketCap": 1559.0,
-    "peRatio": 8.15,
+    "marketCap": 1451.0,
+    "peRatio": 7.57,
     "description": "The Co’s primary activities include supporting government borrowing program via underwriting of government securities issuances and trading in a gamut of fixed income instruments such as Government securities, Treasury Bills, State Development Loans, Corporate Bonds, Interest Rate Swaps and various money market instruments such as Certificates of Deposits, Commercial Papers etc. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21953,6 +21954,22 @@
         78.42854918556927,
         67.80779087650208,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        80.05999755859375,
+        86.69000244140625,
+        89.41999816894531,
+        78.41000366210938,
+        80.05999755859375,
+        81.69261543940902,
+        247317,
+        302922.2832177546,
+        22.79407358581016,
+        85.52272874168256,
+        78.42782191013947,
+        67.80779087650208,
+        "UP"
       ]
     ]
   },
@@ -25993,10 +26010,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 86.04000091552734,
-      "holdWeeks": 28,
-      "returnPct": -8.321787624479649,
+      "exitDate": "2027-01-01",
+      "exitPrice": 80.05999755859375,
+      "holdWeeks": 29,
+      "returnPct": -14.693661310319472,
       "momentumScore": 75.38664034221785,
       "fundamentalsScore": 60.093896713615024,
       "fundamentalsQuarter": "2026-03-31",
@@ -26034,7 +26051,7 @@
       "boundaryDate": "2001-09-25",
       "splitRatio": 1.3333333333333333,
       "observedCloseRatio": 1.2500000227064756,
-      "observedAdjCloseRatio": 1.2499999803682615,
+      "observedAdjCloseRatio": 1.2500002748443164,
       "symbol": "PNBGILTS.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 261,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285191",
     "type": "stock",
@@ -8,15 +8,14 @@
     "companyCode": "544310",
     "companyName": "Yash Highvoltage",
     "screenerCompanyLink": "https://www.screener.in/company/544310/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3306.0,
+    "peRatio": 53.8,
+    "description": "Incorporated in 2002, Yash Highvoltage Ltd is in the business of power engineering and specialized high voltage and high current Transformer Bushing [1]",
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285191: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6491,6 +6490,58 @@
         1226.2134180688497,
         1247.068607851305,
         1400.7304318100319,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1262.0,
+        1296.0,
+        1262.0,
+        1281.949951171875,
+        47000,
+        1274.6869329039257,
+        1227.6168134386987,
+        1248.436503667798,
+        1400.7304318100319,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1286.0,
+        1290.949951171875,
+        1170.0,
+        1209.1500244140625,
+        92375,
+        1275.3246983261984,
+        1225.35733055875,
+        1246.8958574225535,
+        1392.1594950874173,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1189.0,
+        1189.0,
+        985.0499877929688,
+        1056.699951171875,
+        912875,
+        1271.9394160388965,
+        1215.933513195386,
+        1239.4371944323307,
+        1299.7710724341443,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1079.0,
+        1146.9000244140625,
+        1032.050048828125,
+        1128.050048828125,
+        165750,
+        1267.0359104849815,
+        1208.7223969456895,
+        1235.0690710753029,
+        1299.7710724341443,
         "DOWN"
       ]
     ]

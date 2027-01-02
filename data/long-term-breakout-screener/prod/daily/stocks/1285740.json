@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285740",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MIDWESTLTD",
     "companyName": "Midwest",
     "screenerCompanyLink": "https://www.screener.in/company/MIDWESTLTD/consolidated/",
-    "marketCap": 3612.0,
-    "peRatio": 32.1,
-    "description": "Incorporated in 1981, Midwest Ltd is engaged in the business of exploration, mining, processing, marketing, distribution, and export of natural stones. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285740: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3786,6 +3787,58 @@
         1035.1647419956405,
         996.1410429718877,
         1013.9620272524942,
+        964.9273185555842,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1079.0,
+        1079.0,
+        1005.5999755859375,
+        1009.1500244140625,
+        7390,
+        1036.8837717213016,
+        996.511981505772,
+        1013.7733212588303,
+        964.9273185555842,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1009.1500244140625,
+        1021.0,
+        1000.0499877929688,
+        1009.7000122070312,
+        3442,
+        1036.2608787126233,
+        996.6507268503681,
+        1013.6135836489558,
+        964.9273185555842,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1029.6500244140625,
+        1054.0,
+        1000.0,
+        1008.9000244140625,
+        11764,
+        1036.9565305278145,
+        996.7820708954517,
+        1013.4287381887639,
+        964.9273185555842,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1001.0,
+        1027.5,
+        1001.0,
+        1009.0999755859375,
+        7787,
+        1036.5856861933905,
+        996.9474798799439,
+        1013.2589827925747,
         964.9273185555842,
         "UP"
       ]

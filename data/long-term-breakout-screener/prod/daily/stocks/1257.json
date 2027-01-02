@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1257",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GUJTHEM",
     "companyName": "Guj. Themis Bio.",
     "screenerCompanyLink": "https://www.screener.in/company/GUJTHEM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4398.0,
+    "peRatio": 226.0,
+    "description": "Incorporated in 1981, Gujarat Themis Biosyn Ltd manufactures and sells finished Active Pharmaceutical Ingredients products by fermentation process [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1257: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80672,6 +80671,58 @@
         355.83547442107704,
         371.492309420828,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        322.20001220703125,
+        337.70001220703125,
+        319.3999938964844,
+        332.04998779296875,
+        5394,
+        363.52261311170986,
+        348.3555371893171,
+        354.90271023958263,
+        371.492309420828,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        330.25,
+        333.29998779296875,
+        325.20001220703125,
+        327.8999938964844,
+        4600,
+        362.33741211881807,
+        347.4474773860902,
+        353.8437801869121,
+        371.20176577857575,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        328.79998779296875,
+        329.45001220703125,
+        314.6000061035156,
+        318.1499938964844,
+        100937,
+        361.0477101614931,
+        346.1593412573618,
+        352.4440238617973,
+        364.2366001870463,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        318.54998779296875,
+        327.75,
+        313.8999938964844,
+        317.54998779296875,
+        7076,
+        359.7419176061405,
+        344.8942688118372,
+        351.0756302904707,
+        362.97043070789243,
+        "DOWN"
       ]
     ]
   },
@@ -80687,7 +80738,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.51020423389219,
-      "observedAdjCloseRatio": 5.51020444279717,
+      "observedAdjCloseRatio": 5.510204316730292,
       "symbol": "GUJTHEM.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 128,

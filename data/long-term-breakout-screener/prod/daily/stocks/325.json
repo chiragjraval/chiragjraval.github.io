@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:325",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "AUROPHARMA",
     "companyName": "Aurobindo Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/AUROPHARMA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 110081.0,
+    "peRatio": 27.1,
+    "description": "Aurobindo Pharma is principally engaged in manufacturing and marketing of active pharmaceutical ingredients, generic pharmaceuticals and related services.(Source : 202003 Annual Report Page No:159)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 7 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 2:1 on 2015-07-20 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for AUROPHARMA.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 325: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for AUROPHARMA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100849,6 +100848,58 @@
         1797.081151063095,
         1820.0394368276225,
         1820.8730068599173,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1921.0,
+        1940.800048828125,
+        1906.9000244140625,
+        1931.0999755859375,
+        879565,
+        1842.6088188513063,
+        1801.3877735474466,
+        1824.3947520730467,
+        1820.8730068599173,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1935.0999755859375,
+        1955.300048828125,
+        1925.9000244140625,
+        1950.0999755859375,
+        953091,
+        1847.028082771966,
+        1806.2706069147648,
+        1829.3243686813955,
+        1821.707160297275,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1950.0999755859375,
+        1952.0,
+        1925.0,
+        1948.0,
+        3783373,
+        1851.1446285456143,
+        1810.9266615455583,
+        1833.9783150076155,
+        1823.3964113085633,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1948.0,
+        1948.0,
+        1900.0999755859375,
+        1922.5999755859375,
+        1052108,
+        1854.9428784065708,
+        1814.4236542530243,
+        1837.4536742459811,
+        1823.3964113085633,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284497",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "JSWINFRA",
     "companyName": "JSW Infrast",
     "screenerCompanyLink": "https://www.screener.in/company/JSWINFRA/consolidated/",
-    "marketCap": 75632.0,
-    "peRatio": 50.2,
-    "description": "JSW Infrastructure Limited provides maritime-related services including, cargo handling, storage solutions, and logistics services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284497: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10391,6 +10393,58 @@
         331.17977162353395,
         336.64178501239127,
         354.60079510712023,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        322.5,
+        326.0,
+        318.0,
+        324.54998779296875,
+        1859530,
+        341.3882049299953,
+        330.6629178343758,
+        336.1675968861394,
+        352.5707128498262,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        324.54998779296875,
+        326.04998779296875,
+        319.3500061035156,
+        324.8999938964844,
+        1812588,
+        340.78670621873937,
+        330.2192742370872,
+        335.7257301022314,
+        352.2236330199217,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        325.79998779296875,
+        337.54998779296875,
+        325.3999938964844,
+        333.1499938964844,
+        5463890,
+        340.6597760843954,
+        330.0302828511812,
+        335.624720839261,
+        352.2236330199217,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        330.0,
+        332.29998779296875,
+        324.3999938964844,
+        329.3999938964844,
+        2174388,
+        340.3319412494375,
+        329.80948720589896,
+        335.38061390032857,
+        352.2236330199217,
         "DOWN"
       ]
     ]

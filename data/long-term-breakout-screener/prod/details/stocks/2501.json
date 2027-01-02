@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2501",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "POKARNA",
     "companyName": "Pokarna",
     "screenerCompanyLink": "https://www.screener.in/company/POKARNA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1992.0,
+    "peRatio": 16.2,
+    "description": "Incorporated in 1991, Pokarna Ltd is in the Granite and Quartz business [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for POKARNA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2501: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for POKARNA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20036,6 +20035,22 @@
         861.7222232611131,
         777.5511578762843,
         893.6562681010805,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        645.6500244140625,
+        666.0,
+        678.6500244140625,
+        632.0,
+        645.6500244140625,
+        803.123101355309,
+        13204,
+        38294.7580270153,
+        6.479862638567731,
+        854.5429213455425,
+        771.8432693321163,
+        869.6587102824512,
         "DOWN"
       ]
     ]

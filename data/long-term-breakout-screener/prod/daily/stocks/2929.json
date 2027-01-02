@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2929",
     "type": "stock",
@@ -8,17 +8,19 @@
     "companyCode": "PAISALO",
     "companyName": "Paisalo Digital",
     "screenerCompanyLink": "https://www.screener.in/company/PAISALO/consolidated/",
-    "marketCap": 6720.0,
-    "peRatio": 25.3,
-    "description": "Paisalo Digital Ltd was incorporated in 1992. It is a Non-Deposit Taking Non-Banking Financial Company registered office of the company is in Delhi and the head office is in Agra. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PAISALO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PAISALO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2929: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -61547,6 +61549,58 @@
         76.31287369382372,
         73.68615637375397,
         74.93023754078828,
+        77.2287403854556,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        75.62999725341797,
+        75.62999725341797,
+        67.0,
+        70.77999877929688,
+        810865,
+        76.28609422557251,
+        73.42395416301852,
+        74.76748307955333,
+        77.2287403854556,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        70.62999725341797,
+        72.81999969482422,
+        69.88999938964844,
+        71.54000091552734,
+        373681,
+        76.15016894985689,
+        73.28536770131774,
+        74.64091515155232,
+        77.2287403854556,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        72.80000305175781,
+        72.80000305175781,
+        68.55999755859375,
+        70.75,
+        394394,
+        76.01878989502947,
+        73.10005906826973,
+        74.48833024364832,
+        77.2287403854556,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        71.80999755859375,
+        71.83999633789062,
+        69.87000274658203,
+        70.62999725341797,
+        113573,
+        75.85491563788678,
+        72.97339019290942,
+        74.33702306756085,
         77.2287403854556,
         "DOWN"
       ]

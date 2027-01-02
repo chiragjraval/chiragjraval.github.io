@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1692",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KPIL",
     "companyName": "Kalpataru Proj.",
     "screenerCompanyLink": "https://www.screener.in/company/KPIL/consolidated/",
-    "marketCap": 22045.0,
-    "peRatio": 19.0,
-    "description": "Kalpataru Power Transmission Ltd is a global EPC player with diversified interest in power transmission and distribution, oil and gas pipeline, railways and biomass based power generation. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KPIL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KPIL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1692: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86143,6 +86144,58 @@
         1314.6471115987167,
         1330.3008089381633,
         1393.8226214279807,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1313.0,
+        1313.0,
+        1291.0,
+        1298.8499755859375,
+        2865,
+        1349.8469984615656,
+        1313.7197738889631,
+        1329.0674429243504,
+        1393.8226214279807,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1296.0,
+        1307.0,
+        1284.4000244140625,
+        1290.0999755859375,
+        3110,
+        1348.1667240120926,
+        1312.5699797919083,
+        1327.539306950295,
+        1393.8226214279807,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1337.0,
+        1337.0,
+        1262.1500244140625,
+        1267.3499755859375,
+        2740,
+        1347.7288132665203,
+        1310.592726639836,
+        1325.178941014438,
+        1393.8226214279807,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1256.050048828125,
+        1280.8499755859375,
+        1256.050048828125,
+        1276.699951171875,
+        2643,
+        1345.106113749635,
+        1308.4537980982004,
+        1323.277804157867,
+        1378.1720079825177,
         "DOWN"
       ]
     ]

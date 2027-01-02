@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:309",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "ASTRAL",
     "companyName": "Astral",
     "screenerCompanyLink": "https://www.screener.in/company/ASTRAL/consolidated/",
-    "marketCap": 30384.0,
-    "peRatio": 51.4,
-    "description": "Astral Poly Technik Ltd was established in 1996, with the aim to manufacture pro-India plumbing and drainage systems in the country. The company is into manufacturing of Pipes, water tanks, bathware, specialised valves, paints, adhesives and sealants, infrastructure solutions, specialised fittings and construction chemicals. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
@@ -18,10 +18,11 @@
       "Yahoo split 1.25:1 on 2019-09-16 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.33333:1 on 2021-03-18 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.33333:1 on 2023-03-14 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for ASTRAL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ASTRAL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 309: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -63423,6 +63424,58 @@
         1264.3055574326045,
         1276.6997111956546,
         1232.7187913115936,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1133.0,
+        1136.9000244140625,
+        1118.5,
+        1131.0,
+        314791,
+        1288.1289285121775,
+        1258.5876924352474,
+        1270.985997031119,
+        1211.3119756569968,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1126.4000244140625,
+        1132.300048828125,
+        1119.300048828125,
+        1130.0,
+        329755,
+        1282.0179920539792,
+        1253.1254319016348,
+        1265.4571344024478,
+        1204.950815933094,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1127.4000244140625,
+        1154.4000244140625,
+        1107.0,
+        1125.0,
+        714333,
+        1277.0133658720217,
+        1247.3950228074532,
+        1259.9490114847047,
+        1204.950815933094,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1125.0,
+        1127.800048828125,
+        1087.0,
+        1105.0,
+        1394023,
+        1271.1618632428492,
+        1241.1050219130434,
+        1253.872579661775,
+        1196.5501670093217,
         "DOWN"
       ]
     ]

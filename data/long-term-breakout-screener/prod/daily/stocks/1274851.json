@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274851",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "SURYODAY",
     "companyName": "Suryoday Small",
     "screenerCompanyLink": "https://www.screener.in/company/SURYODAY/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1324.0,
+    "peRatio": 5.56,
+    "description": "Incorporated in 2008, Suryoday Small Finance Bank Ltd is a leading Small Finance Bank(SFB) in India. The company started offering SFB services in 2017. They serve customers in the unbanked and underbanked segments. Before SBF, the company operated as an NBFC. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1274851: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18491,6 +18491,58 @@
         140.61132683768943,
         142.56964418792484,
         144.74644710382984,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        131.52999877929688,
+        131.52999877929688,
+        125.83000183105469,
+        127.31999969482422,
+        253245,
+        144.86551451235647,
+        140.0316670335077,
+        141.9716189136856,
+        142.07780672694295,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        128.3000030517578,
+        132.89999389648438,
+        126.05000305175781,
+        131.02000427246094,
+        323463,
+        144.39627840977326,
+        139.48336648520376,
+        141.54214382971603,
+        142.07780672694295,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        130.7899932861328,
+        131.49000549316406,
+        126.0,
+        127.36000061035156,
+        120355,
+        143.89015006010231,
+        138.95460701519576,
+        140.98598135052526,
+        142.07780672694295,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        127.36000061035156,
+        127.36000061035156,
+        123.12000274658203,
+        124.2300033569336,
+        162827,
+        143.24190890521012,
+        138.3336421419168,
+        140.32888417430598,
+        139.42585117748877,
         "DOWN"
       ]
     ]

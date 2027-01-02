@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1985",
     "type": "stock",
@@ -13,10 +13,11 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Failed to fetch Screener market cap for company 1985: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         592.1541150249764,
         907.4839298705508,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        619.7999877929688,
+        648.2999877929688,
+        648.2999877929688,
+        608.0999755859375,
+        619.7999877929688,
+        628.2874392969946,
+        68123,
+        237225.83223491476,
+        53.93931550363139,
+        670.1955074230166,
+        592.7794428901121,
+        882.2555167418942,
+        "DOWN"
       ]
     ]
   },
@@ -24325,7 +24342,7 @@
       "boundaryDate": "2007-10-09",
       "splitRatio": 4.0,
       "observedCloseRatio": 3.9193492092989777,
-      "observedAdjCloseRatio": 3.9193496412200073,
+      "observedAdjCloseRatio": 3.9193481618704817,
       "symbol": "MANINDS.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 1343,
@@ -24341,8 +24358,8 @@
           "2007-10-19",
           "2007-10-26"
         ],
-        "preScreenerToYfinanceMedian": 0.21145052265306027,
-        "postScreenerToYfinanceMedian": 0.8427304677486971
+        "preScreenerToYfinanceMedian": 0.21053948297617373,
+        "postScreenerToYfinanceMedian": 0.8420362910866306
       }
     }
   ],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2282",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NITINSPIN",
     "companyName": "Nitin Spinners",
     "screenerCompanyLink": "https://www.screener.in/company/NITINSPIN/",
-    "marketCap": 4042.0,
-    "peRatio": 15.2,
-    "description": "Founded in 1992 in Bhilwara of Rajasthan, Nitin Spinners is India’s leading manufacturer of cotton yarn, knitted fabrics and finished woven fabrics.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 2282: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -67018,6 +67019,58 @@
         711.22537702982,
         685.6651526309129,
         698.4536108368644,
+        690.9296425456077,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        734.0999755859375,
+        736.4500122070312,
+        701.2000122070312,
+        711.2000122070312,
+        169731,
+        712.2145784093185,
+        686.2743628103685,
+        698.9534697141258,
+        690.9296425456077,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        711.2000122070312,
+        743.9500122070312,
+        711.2000122070312,
+        736.5999755859375,
+        144521,
+        713.4591052249151,
+        687.2518392572964,
+        700.4298032777264,
+        690.9296425456077,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        739.9500122070312,
+        742.2000122070312,
+        720.0999755859375,
+        722.2000122070312,
+        51683,
+        714.5861996163707,
+        688.5400014662627,
+        701.2835369612286,
+        690.9296425456077,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        723.8499755859375,
+        730.0,
+        705.9500122070312,
+        725.5,
+        48053,
+        715.190662376513,
+        689.2227469855085,
+        702.2332021784354,
         690.9296425456077,
         "UP"
       ]

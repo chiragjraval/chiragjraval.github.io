@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:681",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "COALINDIA",
     "companyName": "Coal India",
     "screenerCompanyLink": "https://www.screener.in/company/COALINDIA/consolidated/",
-    "marketCap": 237111.0,
-    "peRatio": 7.11,
+    "marketCap": 240346.0,
+    "peRatio": 7.2,
     "description": "Coal India Ltd is mainly engaged in mining and production of Coal and also operates Coal washeries. The major consumers of the company are power and steel sectors. Consumers from other sectors include cement, fertilizers, brick kilns",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -51769,6 +51770,58 @@
         391.8817428650005,
         394.91035086850576,
         399.4621459816644,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        384.25,
+        384.75,
+        380.29998779296875,
+        384.75,
+        5453832,
+        397.89410792679433,
+        391.4275563915875,
+        394.51190573640747,
+        399.1034207023456,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        382.0,
+        383.6499938964844,
+        379.95001220703125,
+        382.20001220703125,
+        6044687,
+        397.33551521972333,
+        390.9774566196441,
+        394.0290863823143,
+        398.16058351492353,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        383.0,
+        387.5,
+        376.0,
+        385.0,
+        10760476,
+        396.9498087405185,
+        390.39010537965805,
+        393.6750045634,
+        398.16058351492353,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        381.0,
+        387.0,
+        380.0,
+        387.0,
+        4434817,
+        396.559620162459,
+        389.9826502667303,
+        393.41323967856084,
+        398.16058351492353,
         "DOWN"
       ]
     ]

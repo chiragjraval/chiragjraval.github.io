@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:327304",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "NIBE",
     "companyName": "NIBE",
     "screenerCompanyLink": "https://www.screener.in/company/NIBE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1692.0,
+    "peRatio": 1282.0,
+    "description": "Incorporated in 2005. Nibe Ltd is in the business of manufacturing critical components for Defence, E-Vehicles and Software Development.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NIBE.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 327304: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NIBE.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -44180,6 +44179,58 @@
         1150.6599378806159,
         1166.967149332559,
         1205.894483646412,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1093.550048828125,
+        1093.550048828125,
+        1055.199951171875,
+        1059.6500244140625,
+        2426,
+        1191.1053338062711,
+        1146.9164089900771,
+        1162.7586346298729,
+        1189.8255742340625,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1056.3499755859375,
+        1088.0,
+        1048.0,
+        1060.300048828125,
+        2257,
+        1187.061987382496,
+        1143.0373341277211,
+        1158.7406508729416,
+        1183.9055168106563,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1072.4000244140625,
+        1078.25,
+        1023.5999755859375,
+        1044.699951171875,
+        3388,
+        1182.7948506223981,
+        1138.3535161456903,
+        1154.268466570939,
+        1171.634960246778,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1045.0999755859375,
+        1066.800048828125,
+        1045.0999755859375,
+        1064.0,
+        3425,
+        1178.24603486576,
+        1134.696514555112,
+        1150.728526705412,
+        1171.2190167123347,
         "DOWN"
       ]
     ]

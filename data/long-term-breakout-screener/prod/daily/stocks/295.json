@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:295",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ASIANPAINT",
     "companyName": "Asian Paints",
     "screenerCompanyLink": "https://www.screener.in/company/ASIANPAINT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 235099.0,
+    "peRatio": 47.5,
+    "description": "Asian Paints is the largest home decor company in India. The 80+yr old company has major brands like Asian Paints, Apco, etc under its umbrella. The co. is into wall paints, wall coverings, waterproofing, texture painting, wall stickers, mechanized tools, adhesives, modular kitchens, sanitaryware, lightings, soft furnishings, and uPVC windows.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ASIANPAINT.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 295: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ASIANPAINT.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79034,6 +79033,58 @@
         2526.460918860265,
         2458.652392660979,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        2465.0,
+        2491.199951171875,
+        2455.39990234375,
+        2477.89990234375,
+        269527,
+        2551.566442444814,
+        2498.6442947771284,
+        2524.556565271382,
+        2458.652392660979,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2475.0,
+        2477.800048828125,
+        2436.800048828125,
+        2450.0,
+        690598,
+        2548.67364269514,
+        2496.2190302301087,
+        2521.6327783979946,
+        2617.787163990827,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        2449.10009765625,
+        2480.5,
+        2411.89990234375,
+        2419.89990234375,
+        1409264,
+        2546.000166511017,
+        2492.9123977639774,
+        2517.6432538468475,
+        2611.218384115182,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2420.0,
+        2471.0,
+        2402.0,
+        2451.10009765625,
+        528801,
+        2543.058983510585,
+        2489.3472056948017,
+        2515.0337183099614,
+        2605.7165896489764,
+        "DOWN"
       ]
     ]
   },

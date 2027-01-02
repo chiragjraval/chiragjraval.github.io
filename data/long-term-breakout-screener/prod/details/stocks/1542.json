@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1542",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "IRB",
     "companyName": "IRB Infra.Devl.",
     "screenerCompanyLink": "https://www.screener.in/company/IRB/consolidated/",
-    "marketCap": 18685.0,
-    "peRatio": 16.9,
+    "marketCap": 17924.0,
+    "peRatio": 16.2,
     "description": "IRB Infrastructure Developers Ltd is an infrastructure development and construction company in India with extensive experience in the roads and highways sector. It is also in other business segments in the infrastructure sector, including maintenance of roads, construction, airport development and real estate. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for IRB.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -15762,6 +15763,22 @@
         19.96003815924086,
         18.743039307391104,
         19.207235091247,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        14.630000114440918,
+        15.600000381469727,
+        15.699999809265137,
+        14.149999618530273,
+        14.630000114440918,
+        19.0571050324747,
+        56094959,
+        73475875.51508527,
+        7.68025078369906,
+        19.79297783179083,
+        18.562920103906368,
+        18.438511198745225,
         "DOWN"
       ]
     ]

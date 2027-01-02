@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273408",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "TAALTECH",
     "companyName": "TAAL Tech",
     "screenerCompanyLink": "https://www.screener.in/company/TAALTECH/consolidated/",
-    "marketCap": 1239.0,
-    "peRatio": 17.9,
-    "description": "Incorporated in 2013, TAAL Enterprises Ltd is in the business of providing Aircraft Charter Services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TAALTECH.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TAALTECH.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273408: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -33650,6 +33651,58 @@
         868.3087075210317,
         886.0458338526183,
         956.4562511454861,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        826.5499877929688,
+        826.5499877929688,
+        798.7000122070312,
+        799.9500122070312,
+        1134,
+        913.8103410836451,
+        865.57895476362,
+        882.6695271214188,
+        951.8971431053526,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        797.6500244140625,
+        804.2999877929688,
+        785.1500244140625,
+        795.4500122070312,
+        1808,
+        909.5158174251872,
+        862.4248790636374,
+        879.2491539875213,
+        925.8149239120048,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        787.2000122070312,
+        791.8499755859375,
+        750.0499877929688,
+        762.2000122070312,
+        1818,
+        904.901470686393,
+        858.0180205824347,
+        874.6589915647569,
+        902.5509150413121,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        760.0,
+        782.6500244140625,
+        760.0,
+        770.4500122070312,
+        1165,
+        900.1072963227723,
+        854.1741766380255,
+        870.5723649232775,
+        896.5608595479231,
         "DOWN"
       ]
     ]

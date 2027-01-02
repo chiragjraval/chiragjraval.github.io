@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2458",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "PERSISTENT",
     "companyName": "Persistent Systems",
     "screenerCompanyLink": "https://www.screener.in/company/PERSISTENT/consolidated/",
-    "marketCap": 101291.0,
-    "peRatio": 54.2,
-    "description": "Persistent Systems provides software engineering and strategy services to help companies implement and modernize their businesses. It has its own software and frameworks with pre-built integration and acceleration [1] . It also has partnership with providers such as Salesforce and AWS [2] .",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for PERSISTENT.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PERSISTENT.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2458: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14003,6 +14004,22 @@
         5439.001586977634,
         5265.1621205455795,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        6136.0,
+        6030.0,
+        6287.5,
+        5982.0,
+        6136.0,
+        5656.680033194612,
+        1431601,
+        2804334.098619546,
+        78.86658795749705,
+        5826.931782306192,
+        5460.295642390277,
+        5265.1621205455795,
+        "UP"
       ]
     ]
   },
@@ -16961,10 +16978,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 6035.0,
-      "holdWeeks": 16,
-      "returnPct": 3.0654939800187853,
+      "exitDate": "2027-01-01",
+      "exitPrice": 6136.0,
+      "holdWeeks": 17,
+      "returnPct": 4.790368030057213,
       "momentumScore": 71.47165259348613,
       "fundamentalsScore": 89.39393939393939,
       "fundamentalsQuarter": "2026-06-30",
@@ -17000,10 +17017,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 6035.0,
-      "holdWeeks": 7,
-      "returnPct": 0.5833333333333357,
+      "exitDate": "2027-01-01",
+      "exitPrice": 6136.0,
+      "holdWeeks": 8,
+      "returnPct": 2.2666666666666613,
       "momentumScore": 76.73031026252983,
       "fundamentalsScore": 88.80597014925374,
       "fundamentalsQuarter": "2026-09-30",

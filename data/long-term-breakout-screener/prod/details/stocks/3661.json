@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3661",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "VIMTALABS",
     "companyName": "Vimta Labs",
     "screenerCompanyLink": "https://www.screener.in/company/VIMTALABS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1910.0,
+    "peRatio": 23.4,
+    "description": "Incorporated in 1990, Vimta Labs Ltd is a contract research and testing services provider [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 7 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VIMTALABS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3661: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for VIMTALABS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20483,22 @@
         557.0010465914382,
         508.144598858964,
         569.5963724143539,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        422.54998779296875,
+        441.04998779296875,
+        441.04998779296875,
+        409.3999938964844,
+        422.54998779296875,
+        523.6426289388447,
+        33236,
+        144769.93707830587,
+        16.616405122848505,
+        552.4539462464003,
+        504.27226140945504,
+        546.4067241865904,
         "DOWN"
       ]
     ]

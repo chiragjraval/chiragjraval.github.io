@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:575",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "CAMLINFINE",
     "companyName": "Camlin Fine",
     "screenerCompanyLink": "https://www.screener.in/company/CAMLINFINE/consolidated/",
-    "marketCap": 1634.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Camlin Fine Sciences is engaged in the Business of Speciality Chemicals.",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CAMLINFINE.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CAMLINFINE.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 575: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87471,6 +87472,58 @@
         79.05426625703569,
         67.4623232254313,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        74.26000213623047,
+        74.26000213623047,
+        72.11000061035156,
+        72.4000015258789,
+        14631,
+        80.83563077448088,
+        77.51279192913461,
+        78.79331469895112,
+        67.4623232254313,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        72.0199966430664,
+        75.61000061035156,
+        71.5199966430664,
+        74.45999908447266,
+        40937,
+        80.63070410137777,
+        77.2777803492888,
+        78.6233807532853,
+        67.4623232254313,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        74.4800033569336,
+        74.62000274658203,
+        73.0,
+        73.51000213623047,
+        14423,
+        80.39499032275833,
+        77.11002425715984,
+        78.4228561016361,
+        67.4623232254313,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        73.97000122070312,
+        74.9000015258789,
+        72.7300033569336,
+        74.12999725341797,
+        24200,
+        80.17950056601796,
+        76.93825873166077,
+        78.25450869582363,
+        67.4623232254313,
+        "UP"
       ]
     ]
   },
@@ -87486,7 +87539,7 @@
       "boundaryDate": "2002-09-26",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.8448979867406161,
-      "observedAdjCloseRatio": 1.8448981407469487,
+      "observedAdjCloseRatio": 1.8448981513288443,
       "symbol": "CAMLINFINE.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 713,

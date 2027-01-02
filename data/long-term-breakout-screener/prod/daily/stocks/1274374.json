@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274374",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "RITES",
     "companyName": "Rites",
     "screenerCompanyLink": "https://www.screener.in/company/RITES/consolidated/",
-    "marketCap": 8591.0,
-    "peRatio": 21.2,
-    "description": "Established in 1974, RITES Limited is a public sector enterprise and a leading player in the transport consultancy and engineering sector in India, having diversified services and geographical reach. The company is the only export arm of Indian Railways for providing rolling stock overseas (other than Thailand, Malaysia and Indonesia). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for RITES.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for RITES.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274374: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -27239,6 +27241,58 @@
         186.77448956607273,
         188.6571937761868,
         189.33817849587683,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        178.1999969482422,
+        178.44000244140625,
+        176.5,
+        177.02000427246094,
+        162152,
+        190.99451682976294,
+        186.3715684066189,
+        188.20083340349166,
+        189.02510854143603,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        176.5,
+        180.39999389648438,
+        175.5399932861328,
+        179.25,
+        441134,
+        190.5790453421834,
+        185.94680075483512,
+        187.84982032884494,
+        189.02510854143603,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        179.9499969482422,
+        181.05999755859375,
+        173.3000030517578,
+        175.36000061035156,
+        593677,
+        190.2057493506701,
+        185.45084790373406,
+        187.36002347713935,
+        189.02510854143603,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        175.36000061035156,
+        176.5,
+        173.11000061035156,
+        176.0,
+        255988,
+        189.66826898397716,
+        184.96689310791515,
+        186.9145323603888,
+        187.52185202404573,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274257",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "AMBER",
     "companyName": "Amber Enterp.",
     "screenerCompanyLink": "https://www.screener.in/company/AMBER/consolidated/",
-    "marketCap": 22350.0,
-    "peRatio": 133.0,
-    "description": "Amber Enterprises India Ltd incorporated in 1956, has a 23.6% share in the total Room Air Conditioner market [1] and is a prominent solution provider for the Air conditioner OEM/ODM Industry in India. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274257: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7471,6 +7473,22 @@
         14.954337899543379,
         7253.915280922891,
         6717.184498336684,
+        7604.743837708236,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        6100.0,
+        6340.0,
+        6410.0,
+        5893.0,
+        6100.0,
+        6937.53175163213,
+        489360,
+        1403572.371191628,
+        14.123006833712985,
+        7220.820564023954,
+        6684.863537617598,
         7604.743837708236,
         "DOWN"
       ]

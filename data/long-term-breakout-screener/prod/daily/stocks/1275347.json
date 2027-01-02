@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275347",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "DCXINDIA",
     "companyName": "DCX Systems",
     "screenerCompanyLink": "https://www.screener.in/company/DCXINDIA/consolidated/",
-    "marketCap": 1607.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2011, Dcx Systems Ltd is in the business of System Integration and Cable & Wire Harnessing [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275347: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -13263,6 +13264,58 @@
         155.29931391815262,
         149.31537429306542,
         151.7316952481435,
+        138.47717033837415,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        146.5,
+        149.9499969482422,
+        142.89999389648438,
+        147.02000427246094,
+        318603,
+        155.08953678207772,
+        149.06379074810147,
+        151.5469230530187,
+        138.47717033837415,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        146.80999755859375,
+        146.99000549316406,
+        141.97000122070312,
+        142.1199951171875,
+        289952,
+        154.7719081040811,
+        148.7856029234976,
+        151.17723960455476,
+        138.47717033837415,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        142.02000427246094,
+        143.50999450683594,
+        138.0,
+        138.49000549316406,
+        271486,
+        154.3302644336009,
+        148.36263810296828,
+        150.6797010119512,
+        138.47717033837415,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        138.0,
+        140.8000030517578,
+        135.35000610351562,
+        139.75999450683594,
+        267178,
+        153.7996659480384,
+        147.85233880887208,
+        150.25147722743688,
         138.47717033837415,
         "UP"
       ]

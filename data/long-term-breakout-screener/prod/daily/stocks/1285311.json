@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285311",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "AGARWALEYE",
     "companyName": "Dr Agarwal's Hea",
     "screenerCompanyLink": "https://www.screener.in/company/AGARWALEYE/consolidated/",
-    "marketCap": 19886.0,
-    "peRatio": 111.0,
-    "description": "Incorporated in 2010, [1] Dr. Agarwal’s Health Care offers a wide array of eye care services, which include cataract and refractive surgeries, consultations, diagnoses, and non-surgical treatments. Additionally, they provide optical products, contact lenses, accessories, and pharmaceutical items related to eye care. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285311: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6075,6 +6076,58 @@
         535.3579796382664,
         545.7220046465206,
         536.161589188751,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        582.0,
+        584.0499877929688,
+        575.9000244140625,
+        581.7999877929688,
+        81919,
+        555.0723992176286,
+        536.9478637471212,
+        547.1368275150088,
+        536.161589188751,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        581.7999877929688,
+        608.5,
+        580.0,
+        592.7000122070312,
+        708998,
+        557.1675992483098,
+        538.6361828158616,
+        548.9236190715587,
+        540.5758063647895,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        592.75,
+        593.8499755859375,
+        569.5499877929688,
+        575.75,
+        213070,
+        558.6061238105698,
+        539.8484888933951,
+        549.9756340099291,
+        540.5758063647895,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        575.0,
+        588.4000244140625,
+        566.6500244140625,
+        583.1500244140625,
+        176658,
+        559.7745120695303,
+        540.8995295020487,
+        551.2765904963657,
+        540.5758063647895,
         "UP"
       ]
     ]

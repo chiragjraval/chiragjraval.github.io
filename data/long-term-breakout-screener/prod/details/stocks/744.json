@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:744",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "CUMMINSIND",
     "companyName": "Cummins India",
     "screenerCompanyLink": "https://www.screener.in/company/CUMMINSIND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 116199.0,
+    "peRatio": 50.0,
+    "description": "Cummins India Ltd is a part of the Cummins Inc. Group USA. It designs, manufactures, distributes and services diesel and alternative fuel engines from 2.8 to 100 liters, diesel and alternative-fueled power generator sets of up to 3000 kW (3750 kVA), as well as related components and technology. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for CUMMINSIND.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 744: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for CUMMINSIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20482,22 @@
         4817.578094385455,
         4526.834443708718,
         5147.810485487324,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        4212.7998046875,
+        4219.7001953125,
+        4378.0,
+        4100.0,
+        4212.7998046875,
+        4648.7968836060345,
+        3019026,
+        2803953.9262209935,
+        6.42247571670562,
+        4800.339737742889,
+        4510.095838073083,
+        5116.659392993279,
         "DOWN"
       ]
     ]

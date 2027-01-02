@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2019",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "MARSONS",
     "companyName": "Marsons",
     "screenerCompanyLink": "https://www.screener.in/company/MARSONS/",
-    "marketCap": 1654.0,
-    "peRatio": 34.2,
-    "description": "Incorporated in 1976, Marsons Ltd is engaged in manufacturing of transformers in the capacity range of 100 MVA 132KV class [1]",
+    "marketCap": 1542.0,
+    "peRatio": 31.9,
+    "description": "Marsons Ltd is a Kolkata-based maker of power, distribution, and special-application transformers. It undertakes design, manufacturing, supply, erection, testing, commissioning, and repairs, and is the only Extra High Voltage transformer maker in Eastern and North-Eastern India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.25:1 on 2011-03-04 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for MARSONS.BO; no automatic adjustment was applied.",
       "daily supertrend set to null on 4 date(s) (2004-10-14, 2004-10-15, 2004-10-18, and 1 more): calculated value must be positive (received -1.236436488990993); supertrendDirection cleared where present.",
       "daily supertrend set to null on 4 date(s) (2004-10-14, 2004-10-15, 2004-10-18, and 1 more): calculated value must be positive (received -1.236436488990993); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79021,6 +79022,58 @@
         153.40088463628797,
         157.5270972427138,
         175.0798289520059,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        106.75,
+        111.0999984741211,
+        106.75,
+        106.75,
+        295022,
+        164.05482751866256,
+        151.57143817996297,
+        155.53583852731327,
+        159.7793468960387,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        96.0999984741211,
+        105.0,
+        96.0999984741211,
+        100.80000305175781,
+        924052,
+        161.73895192969542,
+        149.39608760326328,
+        153.38933517533073,
+        149.51391258790457,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        103.0,
+        105.1500015258789,
+        95.80000305175781,
+        95.80000305175781,
+        323798,
+        159.51977740405556,
+        147.29428036594933,
+        151.13092999401414,
+        147.34752384681428,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        93.9000015258789,
+        96.25,
+        91.05000305175781,
+        91.05000305175781,
+        132132,
+        157.03860966272006,
+        145.08862243205948,
+        148.7748152119649,
+        137.3952700125479,
         "DOWN"
       ]
     ]

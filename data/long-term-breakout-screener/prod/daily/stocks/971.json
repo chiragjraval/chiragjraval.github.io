@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:971",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "EVEREADY",
     "companyName": "Eveready Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/EVEREADY/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2174.0,
+    "peRatio": 12.4,
+    "description": "Incorporated in 1934, Eveready Industries India Limited is one of the leading manufacturers of dry cell batteries in India and offers products such as batteries, flashlights, lighting solutions, and home appliances. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 971: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79058,6 +79057,58 @@
         310.8836891552221,
         315.01662340785026,
         327.40603207443064,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        307.0,
+        310.5,
+        300.95001220703125,
+        302.5,
+        24856,
+        320.0764865307065,
+        310.49413319646953,
+        314.52577543107185,
+        327.40603207443064,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        305.54998779296875,
+        305.54998779296875,
+        300.0,
+        300.5,
+        20712,
+        319.5068199135403,
+        310.0825985613139,
+        313.97574502201024,
+        327.40603207443064,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        300.5,
+        305.5,
+        294.3999938964844,
+        296.3999938964844,
+        80370,
+        318.9575328581074,
+        309.46759445681073,
+        313.2864998798328,
+        325.98049347541775,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        298.3500061035156,
+        300.0,
+        295.0,
+        299.29998779296875,
+        27599,
+        318.21410019700517,
+        308.9002378114456,
+        312.7380092097597,
+        322.427446874458,
         "DOWN"
       ]
     ]

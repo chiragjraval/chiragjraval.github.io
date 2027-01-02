@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1553",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "CEMPRO",
     "companyName": "Cemindia Project",
     "screenerCompanyLink": "https://www.screener.in/company/CEMPRO/consolidated/",
-    "marketCap": 25550.0,
-    "peRatio": 40.9,
-    "description": "Cemindia Projects Ltd. is engaged in the business of providing design, engineering, procurement and construction (EPC) services for infrastructure projects in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CEMPRO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CEMPRO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1553: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85779,6 +85780,58 @@
         1331.8316735245487,
         1277.9247844563329,
         1306.2631026906606,
+        1237.1519771744152,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1389.949951171875,
+        1401.1500244140625,
+        1363.0,
+        1384.5999755859375,
+        8368,
+        1334.5500402260982,
+        1281.2610674188297,
+        1309.335136921848,
+        1237.1519771744152,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1383.4000244140625,
+        1395.9000244140625,
+        1327.9000244140625,
+        1342.0999755859375,
+        7658,
+        1336.9559219589596,
+        1283.0900461245253,
+        1310.6200325557338,
+        1237.1519771744152,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1335.3499755859375,
+        1335.4000244140625,
+        1278.25,
+        1300.199951171875,
+        108777,
+        1336.8949063689638,
+        1282.9002403941518,
+        1310.2114019132296,
+        1237.1519771744152,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1296.8499755859375,
+        1372.5,
+        1278.050048828125,
+        1354.9000244140625,
+        15530,
+        1338.291184550573,
+        1282.7100368033273,
+        1311.9638969132623,
         1237.1519771744152,
         "UP"
       ]

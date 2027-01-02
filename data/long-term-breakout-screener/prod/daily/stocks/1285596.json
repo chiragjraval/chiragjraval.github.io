@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285596",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "BLUESTONE",
     "companyName": "Bluestone Jewel",
     "screenerCompanyLink": "https://www.screener.in/company/BLUESTONE/consolidated/",
-    "marketCap": 11881.0,
-    "peRatio": 113.0,
-    "description": "Incorporated in 2011, BlueStone Jewellery and Lifestyle Limited manufactures and provides diamond, gold, platinum and studded jewellery. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285596: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4371,6 +4373,58 @@
         709.6660400791385,
         727.7566724853992,
         676.2272169370693,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        775.0,
+        792.4000244140625,
+        766.4000244140625,
+        790.4000244140625,
+        445753,
+        744.7682656498225,
+        711.8909022099199,
+        730.2132745218174,
+        690.332025150589,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        788.0,
+        794.5999755859375,
+        772.7000122070312,
+        785.5,
+        841897,
+        746.7224503531996,
+        714.2755731901988,
+        732.3813814033148,
+        696.9188055456863,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        782.9000244140625,
+        786.0,
+        763.0499877929688,
+        772.6500244140625,
+        262535,
+        748.2627464177801,
+        716.1882953314839,
+        733.9605438743246,
+        696.9188055456863,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        769.9500122070312,
+        786.0,
+        755.7000122070312,
+        779.25,
+        192560,
+        749.7426387151222,
+        717.7377744246426,
+        735.7366009772923,
+        696.9188055456863,
         "UP"
       ]
     ]

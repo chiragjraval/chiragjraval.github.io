@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274917",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "MOL",
     "companyName": "Meghmani Organi.",
     "screenerCompanyLink": "https://www.screener.in/company/MOL/consolidated/",
-    "marketCap": 1242.0,
-    "peRatio": 14.4,
-    "description": "Founded in 1986 as M/s Gujarat Industries, the company was incorporated in 1995 as Meghmani Organics Limited. The company manufactures Pigments and Agrochemicals through its 6 manufacturing facilities located in Gujarat. The company is amongst the top 3 Phthalocyanine based pigment players in the world and amongst the top 10 producers of pesticides in India. [1] Meghmani Organics Ltd (MOL) manufactures green and blue pigment products, which are used to manufacture printing ink, plastic, paints, textiles, leather, and rubber. It also manufactures a wide variety of commonly used pesticides for crop and non-crop applications, this include insect control in wood preservation and food grain storage.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274917: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4513,6 +4515,22 @@
         54.83557357660156,
         45.589003508827595,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        47.189998626708984,
+        50.209999084472656,
+        50.33000183105469,
+        46.189998626708984,
+        47.189998626708984,
+        56.75956442040143,
+        1356313,
+        6312994.022650809,
+        59.44881889763779,
+        60.174265021481666,
+        54.496531421703814,
+        45.589003508827595,
+        "UP"
       ]
     ]
   },
@@ -5379,10 +5397,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 50.130001068115234,
-      "holdWeeks": 18,
-      "returnPct": -21.659634703550225,
+      "exitDate": "2027-01-01",
+      "exitPrice": 47.189998626708984,
+      "holdWeeks": 19,
+      "returnPct": -26.254106283937105,
       "momentumScore": 85.47008547008546,
       "fundamentalsScore": 56.81818181818182,
       "fundamentalsQuarter": "2026-06-30",

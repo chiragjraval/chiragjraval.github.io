@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1991",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MANGLMCEM",
     "companyName": "Mangalam Cement",
     "screenerCompanyLink": "https://www.screener.in/company/MANGLMCEM/",
-    "marketCap": 2545.0,
-    "peRatio": 21.7,
+    "marketCap": 2428.0,
+    "peRatio": 20.7,
     "description": "Mangalam Cement Limited, part of the B.K. Birla Group is a North and Central India-focused cement manufacturer selling under the Birla Uttam and Mangalam ProMaxX brands. It operates an integrated cement complex at Morak, Rajasthan, a grinding unit at Aligarh, Uttar Pradesh, and a small MDF-board division at Nabarangpur, Odisha.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20480,6 +20481,22 @@
         56.449811360124954,
         938.042151154762,
         871.5028911672273,
+        1091.7392158943985,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        885.1500244140625,
+        1020.5,
+        1029.0,
+        849.25,
+        885.1500244140625,
+        904.369709313565,
+        1413610,
+        497698.44631647284,
+        41.67648157961643,
+        941.6091256192811,
+        870.6302287685124,
         1091.7392158943985,
         "DOWN"
       ]

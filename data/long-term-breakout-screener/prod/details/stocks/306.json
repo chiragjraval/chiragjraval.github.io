@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:306",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ASTEC",
     "companyName": "Astec Lifescienc",
     "screenerCompanyLink": "https://www.screener.in/company/ASTEC/consolidated/",
-    "marketCap": 1086.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "The Company is into manufacturing of agrochemical active ingredients (technical), bulk and formulations, intermediate products and it sells its products in India as well as exports them to approximately 24 countries. Astec also has undertaken a number of custom synthesis projects, for its clients in Europe, Japan and the US. It is present only in business to business sale (B2B). [1] [2] [3]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 306: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14306,6 +14307,22 @@
         695.5331234405453,
         622.6224282693508,
         680.0000436429843,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        434.3999938964844,
+        486.0,
+        497.79998779296875,
+        422.8500061035156,
+        434.3999938964844,
+        643.162668026354,
+        172895,
+        977802.5381170106,
+        2.7136258660508084,
+        687.7788828269149,
+        614.7882156353966,
+        653.7650417200922,
         "DOWN"
       ]
     ]

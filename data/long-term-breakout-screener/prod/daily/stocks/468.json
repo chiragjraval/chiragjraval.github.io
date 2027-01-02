@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:468",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "BIL",
     "companyName": "Bhartiya Intl.",
     "screenerCompanyLink": "https://www.screener.in/company/BIL/consolidated/",
-    "marketCap": 1478.0,
-    "peRatio": 38.9,
-    "description": "Incorporated in 1983, Bhartiya International Ltd is in the business of manufacturing and trading of leather products and textile products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BIL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BIL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 468: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87457,6 +87458,58 @@
         1094.5528372734534,
         1039.4756656206744,
         1065.6277091683667,
+        1014.9795954536681,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1108.699951171875,
+        1113.800048828125,
+        1108.699951171875,
+        1113.800048828125,
+        4,
+        1095.3076298834405,
+        1042.1903434854273,
+        1067.516820527573,
+        1014.9795954536681,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1100.0,
+        1127.300048828125,
+        1093.5999755859375,
+        1108.9000244140625,
+        221,
+        1096.562234547938,
+        1044.206407489369,
+        1069.1396912682196,
+        1014.9795954536681,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1115.0,
+        1115.0,
+        1056.5999755859375,
+        1066.0,
+        1070,
+        1097.2852841735091,
+        1044.6924297676658,
+        1069.0165661204462,
+        1014.9795954536681,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1100.050048828125,
+        1112.4000244140625,
+        1060.6500244140625,
+        1109.6500244140625,
+        253,
+        1097.8780190849034,
+        1045.3182177930148,
+        1070.610035073137,
         1014.9795954536681,
         "UP"
       ]

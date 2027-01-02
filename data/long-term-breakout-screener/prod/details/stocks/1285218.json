@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285218",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "QUADFUTURE",
     "companyName": "Quadrant Future",
     "screenerCompanyLink": "https://www.screener.in/company/QUADFUTURE/",
-    "marketCap": 1897.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2015, Quadrant Future- Tek Ltd manufactures specialty cables and develops train control & signalling systems [1]",
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285218: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1665,6 +1667,22 @@
         385.07123639931064,
         374.9099300224666,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        462.54998779296875,
+        454.79998779296875,
+        497.8999938964844,
+        442.0,
+        462.54998779296875,
+        409.6243134587271,
+        2647483,
+        5098696.4334109705,
+        57.23684210526316,
+        439.02708820375614,
+        387.303736932671,
+        374.9099300224666,
+        "UP"
       ]
     ]
   },
@@ -2002,10 +2020,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 454.8999938964844,
-      "holdWeeks": 12,
-      "returnPct": -15.288641732498254,
+      "exitDate": "2027-01-01",
+      "exitPrice": 462.54998779296875,
+      "holdWeeks": 13,
+      "returnPct": -13.864061863506748,
       "momentumScore": 100.0,
       "fundamentalsScore": 37.5,
       "fundamentalsQuarter": "2026-06-30",
@@ -2041,10 +2059,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 454.8999938964844,
-      "holdWeeks": 13,
-      "returnPct": -13.926207398962276,
+      "exitDate": "2027-01-01",
+      "exitPrice": 462.54998779296875,
+      "holdWeeks": 14,
+      "returnPct": -12.47871564939097,
       "momentumScore": 100.0,
       "fundamentalsScore": 37.5,
       "fundamentalsQuarter": "2026-06-30",
@@ -2080,10 +2098,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 454.8999938964844,
-      "holdWeeks": 26,
-      "returnPct": 11.222492395228457,
+      "exitDate": "2027-01-01",
+      "exitPrice": 462.54998779296875,
+      "holdWeeks": 27,
+      "returnPct": 13.092906550848117,
       "momentumScore": 100.0,
       "fundamentalsScore": 28.57142857142857,
       "fundamentalsQuarter": "2026-03-31",

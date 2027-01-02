@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284374",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "IKIO",
     "companyName": "IKIO Tech",
     "screenerCompanyLink": "https://www.screener.in/company/IKIO/consolidated/",
-    "marketCap": 1263.0,
-    "peRatio": 26.1,
-    "description": "Incorporated in 2016, IKIO Lighting Ltd manufactures and sells LED Lighting [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284374: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11341,6 +11342,58 @@
         180.22182760738755,
         183.06531372957738,
         182.9222068019452,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        166.7100067138672,
+        167.0,
+        161.0,
+        162.80999755859375,
+        52167,
+        186.91435164726371,
+        179.46803044631355,
+        182.27098760522512,
+        182.9222068019452,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        162.80999755859375,
+        166.4600067138672,
+        160.0,
+        161.08999633789062,
+        69314,
+        186.11222047340505,
+        178.70457827194832,
+        181.4403604967022,
+        182.7449926465575,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        161.08999633789062,
+        162.88999938964844,
+        153.55999755859375,
+        156.5,
+        94993,
+        185.20154513678713,
+        177.71851628318933,
+        180.46230714389034,
+        178.58748938409903,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        157.0500030517578,
+        182.5,
+        155.0,
+        173.1300048828125,
+        26005396,
+        185.09560219024647,
+        176.82759407600543,
+        180.17476587875004,
+        178.58748938409903,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2484",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "SWANDEF",
     "companyName": "Swan Defence",
     "screenerCompanyLink": "https://www.screener.in/company/SWANDEF/consolidated/",
-    "marketCap": 12896.0,
-    "peRatio": 36.9,
-    "description": "Incorporated in 1997, Swan Defence and Heavy Industries Ltd is engaged in the construction of vessels, repairs, and refits of ships and rigs and heavy engineering [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SWANDEF.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SWANDEF.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2484: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14420,6 +14421,22 @@
         2098.346547696607,
         2217.91726767393,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2360.5,
+        2524.89990234375,
+        2549.89990234375,
+        2311.699951171875,
+        2360.5,
+        2218.594718875977,
+        16715,
+        64353.25410004226,
+        60.42382588774341,
+        2301.204166141736,
+        2106.7133478328924,
+        2217.91726767393,
+        "UP"
       ]
     ]
   },
@@ -16197,10 +16214,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2566.39990234375,
-      "holdWeeks": 19,
-      "returnPct": -4.771803252551021,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2360.5,
+      "holdWeeks": 20,
+      "returnPct": -12.411873840445264,
       "momentumScore": 88.32159624413146,
       "fundamentalsScore": 46.41509433962264,
       "fundamentalsQuarter": "2026-06-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2347",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ORCHPHARMA",
     "companyName": "Orchid Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/ORCHPHARMA/consolidated/",
-    "marketCap": 6377.0,
-    "peRatio": 122.0,
-    "description": "Orchid Pharma is a pharmaceutical company engaged in the development and manufacture of active pharmaceutical ingredients (APIs) and finished dosage forms. It is also engaged in research of new drugs. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ORCHPHARMA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ORCHPHARMA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2347: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80578,6 +80579,58 @@
         1045.4294521486622,
         996.647594706403,
         1018.8937754194209,
+        1004.9608032613833,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1070.5999755859375,
+        1091.6500244140625,
+        1045.25,
+        1054.9000244140625,
+        4940,
+        1047.2420236100506,
+        998.5535713845833,
+        1020.3057851839166,
+        1004.9608032613833,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1058.25,
+        1080.0,
+        1054.4000244140625,
+        1066.8499755859375,
+        6081,
+        1048.5266501351466,
+        1000.7436283661315,
+        1022.1310475526233,
+        1004.9608032613833,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1060.0,
+        1070.0,
+        1005.0499877929688,
+        1015.25,
+        11327,
+        1049.3687422867094,
+        1000.9125052063996,
+        1021.8612025505597,
+        1004.9608032613833,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1014.0,
+        1016.2000122070312,
+        984.0,
+        1013.7000122070312,
+        2559,
+        1048.068007773781,
+        1000.2492697081095,
+        1021.5411558704213,
         1004.9608032613833,
         "UP"
       ]

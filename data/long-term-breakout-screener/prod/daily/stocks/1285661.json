@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285661",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "IVALUE",
     "companyName": "Ivalue Infosolut",
     "screenerCompanyLink": "https://www.screener.in/company/IVALUE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1928.0,
+    "peRatio": 19.0,
+    "description": "Incorporated in 2008, iValue Infosolutions Limited is a Strategic Technology Advisor, secures and manages enterprises’ digital assets in hybrid-cloud environments. With 500+ experts, the company offers custom solutions and services, partnering with top OEMs across India, SAARC and SEA. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285661: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4034,6 +4034,58 @@
         249.08997827253958,
         257.8193130435574,
         244.78937503502942,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        317.0,
+        325.0,
+        306.1199951171875,
+        317.3900146484375,
+        2888246,
+        269.7171753258013,
+        251.32644952134933,
+        260.1554189888468,
+        245.18273673551454,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        317.5,
+        343.2200012207031,
+        317.5,
+        333.0799865722656,
+        6405584,
+        272.5996390863857,
+        253.92149071659054,
+        263.0152059529025,
+        259.2714698979006,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        333.0,
+        337.6499938964844,
+        310.95001220703125,
+        315.1099853515625,
+        2219053,
+        275.15063339266413,
+        256.1579033240588,
+        265.05813847834014,
+        259.2714698979006,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        317.4100036621094,
+        339.0,
+        313.7300109863281,
+        336.94000244140625,
+        4137057,
+        277.6545301223636,
+        258.41563303630465,
+        267.8770351043427,
+        259.2714698979006,
         "UP"
       ]
     ]

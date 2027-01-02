@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2099",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "MMTC",
     "companyName": "MMTC",
     "screenerCompanyLink": "https://www.screener.in/company/MMTC/consolidated/",
-    "marketCap": 7494.0,
-    "peRatio": 35.5,
+    "marketCap": 7442.0,
+    "peRatio": 35.3,
     "description": "MMTC Limited is a Government of India enterprise incorporated in 1963 under the Ministry of Commerce & Industry. It focuses on statutory compliance, legacy matters and management of its assets and investments [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for MMTC.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87559,6 +87560,58 @@
         53.785718047624705,
         52.11816047870534,
         52.70639391860601,
+        52.447320987754836,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        51.310001373291016,
+        51.36000061035156,
+        49.2400016784668,
+        50.36000061035156,
+        259625,
+        53.690591873614,
+        52.00529150614697,
+        52.6143784947529,
+        52.447320987754836,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        50.68000030517578,
+        51.040000915527344,
+        49.779998779296875,
+        50.650001525878906,
+        115651,
+        53.58664713015962,
+        51.91802512470186,
+        52.537344103816665,
+        52.447320987754836,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        50.459999084472656,
+        50.970001220703125,
+        49.09000015258789,
+        49.5099983215332,
+        114959,
+        53.48403356508289,
+        51.80712218461896,
+        52.41862466137418,
+        52.447320987754836,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        49.5099983215332,
+        49.790000915527344,
+        49.04999923706055,
+        49.470001220703125,
+        57723,
+        53.339169539610126,
+        51.69899971608726,
+        52.30299236958316,
         52.447320987754836,
         "DOWN"
       ]

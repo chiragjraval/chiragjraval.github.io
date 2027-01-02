@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3445",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "TORNTPHARM",
     "companyName": "Torrent Pharma.",
     "screenerCompanyLink": "https://www.screener.in/company/TORNTPHARM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 195129.0,
+    "peRatio": 89.9,
+    "description": "Torrent Pharmaceuticals Ltd is one of the leading Indian Pharmaceutical Company engaged in research, development, manufacturing and marketing of generic pharmaceutical formulations. [1] It is the flagship company of Torrent Group which also has presence in power and city gas distribution businesses. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TORNTPHARM.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3445: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TORNTPHARM.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79058,6 +79058,58 @@
         4979.166464898576,
         4869.744009538681,
         4931.32833248781,
+        4886.865564258468,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        5115.0,
+        5184.5,
+        5080.0,
+        5180.0,
+        220601,
+        4987.21876039275,
+        4877.989342497948,
+        4941.080162586328,
+        4886.865564258468,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        5170.0,
+        5194.5,
+        5075.0,
+        5150.0,
+        484337,
+        4995.34743645578,
+        4885.715250635284,
+        4949.273097386864,
+        4886.865564258468,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        5128.5,
+        5187.5,
+        5067.5,
+        5187.5,
+        452432,
+        5002.882831104573,
+        4892.844064335862,
+        4958.615328861889,
+        4886.865564258468,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        5180.0,
+        5185.0,
+        5080.0,
+        5185.0,
+        258423,
+        5010.024680865177,
+        4900.183512793279,
+        4967.493159102599,
         4886.865564258468,
         "UP"
       ]

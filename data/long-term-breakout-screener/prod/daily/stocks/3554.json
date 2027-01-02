@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3554",
     "type": "stock",
@@ -8,17 +8,19 @@
     "companyCode": "UPL",
     "companyName": "UPL",
     "screenerCompanyLink": "https://www.screener.in/company/UPL/consolidated/",
-    "marketCap": 41267.0,
-    "peRatio": 21.6,
-    "description": "UPL is principally engaged in the business of agrochemicals, industrial chemicals, chemical intermediates, speciality chemicals and production and sale of field crops and vegetable seeds.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.5:1 on 2019-07-02 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for UPL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for UPL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3554: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -99716,6 +99718,58 @@
         529.086159402124,
         535.4141460331532,
         526.886826883589,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        481.8500061035156,
+        492.0,
+        481.8500061035156,
+        488.3999938964844,
+        36183,
+        542.4815953012195,
+        527.2337612335511,
+        533.5704537924995,
+        526.886826883589,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        490.0,
+        490.5,
+        477.75,
+        478.25,
+        27880,
+        540.4431013678384,
+        525.2932215773335,
+        531.4010242320094,
+        526.0363281277579,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        477.1499938964844,
+        480.29998779296875,
+        463.25,
+        465.6499938964844,
+        71148,
+        538.084547894314,
+        522.8601540644969,
+        528.8225524541457,
+        514.6101855493571,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        465.6499938964844,
+        473.20001220703125,
+        465.6000061035156,
+        472.04998779296875,
+        43649,
+        535.5400562987344,
+        520.6146580660271,
+        526.5961773693937,
+        510.23168347391356,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285312",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "ITCHOTELS",
     "companyName": "ITC Hotels",
     "screenerCompanyLink": "https://www.screener.in/company/ITCHOTELS/consolidated/",
-    "marketCap": 41114.0,
-    "peRatio": 41.6,
+    "marketCap": 42435.0,
+    "peRatio": 42.9,
     "description": "ITC Hotels is an Indian hospitality company that operates and manages hotels, with over 200 hotels. It has a franchise agreement to operate most of its hotels as part of The Luxury Collection of Marriott International. It operates hotels across 90+ destinations under brands like ITC Hotels, Mementos, Epiq Collection Storii, Welcomhotel, Fortune, and Welcome Heritage. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6138,6 +6139,58 @@
         188.72437443494974,
         183.5205798031605,
         185.93750243386458,
+        187.30664124819282,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        196.0,
+        198.38999938964844,
+        193.91000366210938,
+        196.74000549316406,
+        1818768,
+        189.10341855082027,
+        183.92800818978594,
+        186.3611300048175,
+        187.30664124819282,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        196.35000610351562,
+        198.27000427246094,
+        195.3000030517578,
+        197.47999572753906,
+        1244055,
+        189.46289250068853,
+        184.37396877260835,
+        186.79716395472818,
+        187.30664124819282,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        197.47999572753906,
+        203.89999389648438,
+        196.99000549316406,
+        199.8300018310547,
+        13441126,
+        190.02905333973933,
+        184.86871531066936,
+        187.30825563615275,
+        187.30664124819282,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        201.0,
+        201.64999389648438,
+        198.5500030517578,
+        201.0500030517578,
+        2306217,
+        190.4847764988274,
+        185.40523639855516,
+        187.8471476916667,
         187.30664124819282,
         "UP"
       ]

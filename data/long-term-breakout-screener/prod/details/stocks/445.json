@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:445",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "BHAGCHEM",
     "companyName": "Bhagiradha Chem.",
     "screenerCompanyLink": "https://www.screener.in/company/BHAGCHEM/consolidated/",
-    "marketCap": 2022.0,
-    "peRatio": 73.7,
-    "description": "Bhagiradha Chemicals & Industries is an Agro Chemical Company in India involved in the manufacturing of insecticides, fungicides, herbicides etc. It was Promoted by late Sri S. Koteswara Rao, a former scientist of Indian Institute of Chemical Technology, Hyderabad in the year 1993. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BHAGCHEM.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BHAGCHEM.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 445: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20467,6 +20468,22 @@
         241.38509897450282,
         220.22220897025397,
         219.5841874632137,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        164.8000030517578,
+        157.0,
+        167.10000610351562,
+        145.0,
+        164.8000030517578,
+        225.92090497749388,
+        21279,
+        43965.55802475395,
+        2.1977815638189355,
+        238.47195807760136,
+        217.27231842240087,
+        212.7732777195779,
         "DOWN"
       ]
     ]

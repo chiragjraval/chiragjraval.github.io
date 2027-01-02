@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284805",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "IXIGO",
     "companyName": "Le Travenues",
     "screenerCompanyLink": "https://www.screener.in/company/IXIGO/consolidated/",
-    "marketCap": 6680.0,
-    "peRatio": 56.3,
+    "marketCap": 6785.0,
+    "peRatio": 57.2,
     "description": "Incorporated in 2007, Le Travenues  Technology Ltd is running online platforms to provide information and booking services for the travel industry. It also provides software development & maintenance  services to its customer [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8167,6 +8168,58 @@
         156.93305209442053,
         160.20044277514506,
         176.0965928383923,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        152.3000030517578,
+        153.6300048828125,
+        149.39999389648438,
+        150.60000610351562,
+        880619,
+        163.87194286300402,
+        156.63763804744264,
+        159.82395506253215,
+        173.78400411325526,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        149.83999633789062,
+        152.99000549316406,
+        149.83999633789062,
+        151.27999877929688,
+        537046,
+        163.4452002210495,
+        156.3710638627543,
+        159.48889795338567,
+        172.40210791335554,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        152.0,
+        153.52999877929688,
+        146.0,
+        146.72000122070312,
+        604383,
+        163.05636879196118,
+        155.96435547597963,
+        158.98815690504517,
+        170.91239532148288,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        146.72000122070312,
+        155.0,
+        145.69000244140625,
+        152.58999633789062,
+        901789,
+        162.7404327609039,
+        155.56143967070227,
+        158.73724864750972,
+        170.91239532148288,
         "DOWN"
       ]
     ]

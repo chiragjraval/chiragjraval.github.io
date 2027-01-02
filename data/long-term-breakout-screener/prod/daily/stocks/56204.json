@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:56204",
     "type": "stock",
@@ -13,11 +13,11 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 98 of 157 irregular observations); no inferred adjustment was applied.",
+      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 101 of 160 irregular observations); no inferred adjustment was applied.",
       "Failed to fetch Screener market cap for company 56204: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -38628,6 +38628,58 @@
         193.9566399722389,
         195.37373795288354,
         62.93538083694158,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        57.400001525878906,
+        58.09000015258789,
+        56.5,
+        56.90999984741211,
+        686144,
+        191.9667755633732,
+        188.56618350273934,
+        189.9437874389435,
+        62.93538083694158,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        56.0099983215332,
+        59.400001525878906,
+        55.099998474121094,
+        56.20000076293945,
+        279221,
+        186.768078542295,
+        183.33221546240136,
+        184.6989330594924,
+        62.93538083694158,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        57.0,
+        57.0,
+        53.38999938964844,
+        53.38999938964844,
+        143042,
+        181.67913428573442,
+        178.23644228307774,
+        179.5495631116554,
+        62.93538083694158,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        50.72999954223633,
+        53.25,
+        50.72999954223633,
+        50.88999938964844,
+        398715,
+        176.64269764707817,
+        173.23618962657417,
+        174.50409002451786,
+        62.27785130459844,
         "DOWN"
       ]
     ]

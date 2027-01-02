@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275227",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ETHOSLTD",
     "companyName": "Ethos",
     "screenerCompanyLink": "https://www.screener.in/company/ETHOSLTD/consolidated/",
-    "marketCap": 7186.0,
-    "peRatio": 65.0,
-    "description": "Ethos Limited (“Ethos”) was incorporated on November 5, 2007 and promoted by KDDL Limited. Ethos is India’s largest luxury and premium watch retail player",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275227: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3856,6 +3857,22 @@
         47.16981132075472,
         2733.3579459055823,
         2528.6888129531308,
+        2204.246852221182,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        2623.60009765625,
+        2626.0,
+        2740.0,
+        2576.39990234375,
+        2623.60009765625,
+        2619.8744358343038,
+        49748,
+        218586.80369615054,
+        41.07981220657277,
+        2733.6184186151672,
+        2530.5598360664885,
         2204.246852221182,
         "UP"
       ]

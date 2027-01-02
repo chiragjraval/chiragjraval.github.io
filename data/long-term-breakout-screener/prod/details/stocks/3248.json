@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3248",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SUNTV",
     "companyName": "Sun TV Network",
     "screenerCompanyLink": "https://www.screener.in/company/SUNTV/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 22094.0,
+    "peRatio": 13.9,
+    "description": "Sun TV Network was established in 1985 as Sumangali Publications Private Limited and was later renamed as Sun TV Network Limited. Sun TV, the flagship channel of the company, was started in 1993. STNL is primarily involved in television broadcasting. Besides, it produces/distributes movies under the banner Sun Pictures [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for SUNTV.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3248: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SUNTV.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17300,6 +17299,22 @@
         547.0330548402076,
         509.4804617495144,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        555.7999877929688,
+        555.5,
+        579.5999755859375,
+        526.9500122070312,
+        555.7999877929688,
+        568.5479421477362,
+        7803468,
+        3949791.8711645915,
+        65.33845225120393,
+        596.3973245066343,
+        546.2454845408674,
+        509.4804617495144,
+        "UP"
       ]
     ]
   },
@@ -21026,10 +21041,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 553.4000244140625,
-      "holdWeeks": 4,
-      "returnPct": -19.80871699869403,
+      "exitDate": "2027-01-01",
+      "exitPrice": 555.7999877929688,
+      "holdWeeks": 5,
+      "returnPct": -19.4609466083432,
       "momentumScore": 92.72044202151714,
       "fundamentalsScore": 74.39024390243902,
       "fundamentalsQuarter": "2026-09-30",

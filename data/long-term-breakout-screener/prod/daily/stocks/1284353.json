@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284353",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "MANKIND",
     "companyName": "Mankind Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/MANKIND/consolidated/",
-    "marketCap": 117274.0,
-    "peRatio": 50.3,
+    "marketCap": 117109.0,
+    "peRatio": 50.2,
     "description": "Incorporated in 1995, Mankind Pharma Limited develops, manufactures, and markets pharmaceutical formulations in various acute and chronic therapeutic areas and several consumer healthcare products. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11702,6 +11703,58 @@
         2684.779817409333,
         2626.906399828406,
         2656.5686324342905,
+        2667.859764657735,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2810.0,
+        2854.39990234375,
+        2798.10009765625,
+        2840.800048828125,
+        181517,
+        2691.431585445977,
+        2633.619878174596,
+        2663.7933938614997,
+        2667.859764657735,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2840.0,
+        2852.800048828125,
+        2810.0,
+        2828.0,
+        149611,
+        2697.759760480571,
+        2640.5367456971608,
+        2670.232868612029,
+        2667.859764657735,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2824.89990234375,
+        2858.699951171875,
+        2775.0,
+        2775.0,
+        738346,
+        2704.071140507681,
+        2645.8098144933506,
+        2674.3413835684205,
+        2667.859764657735,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2790.0,
+        2850.0,
+        2750.0,
+        2846.5,
+        388353,
+        2709.793840879929,
+        2649.8957041210624,
+        2681.092701859855,
         2667.859764657735,
         "UP"
       ]

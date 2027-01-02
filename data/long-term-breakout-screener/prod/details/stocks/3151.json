@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3151",
     "type": "stock",
@@ -12,12 +12,11 @@
     "peRatio": null,
     "description": "SpiceJet Ltd is principally engaged in the business of providing air transport services for the carriage of passengers and cargo. [1]",
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s).",
       "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
       "Screener weekly closes did not confirm a stable price-scale change for SPICEJET.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -26466,6 +26465,22 @@
         15.254353487195337,
         13.662237928774038,
         10.83484235988053,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        7.610000133514404,
+        14.02070935455753,
+        1797518,
+        36655970.70207548,
+        18.44635176936621,
+        14.954574924305888,
+        13.424895270136405,
+        10.449776105758225,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274119",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SIS",
     "companyName": "SIS",
     "screenerCompanyLink": "https://www.screener.in/company/SIS/consolidated/",
-    "marketCap": 4882.0,
-    "peRatio": 11.3,
+    "marketCap": 4926.0,
+    "peRatio": 11.4,
     "description": "Security & Intelligence Serv.(India)is directly and indirectly engaged in rendering security and related services consisting of manned guarding, training, and indirectly engaged in paramedic and emergency response services; loss prevention, asset protection and mobile patrols; facility management services consisting of cleaning, housekeeping and pest control management services in the areas of facility management; cash logistics services consisting of cash-in-transit, ATM cash replenishment activities and secure transportation of precious items and bullion; and alarm monitoring and response services consisting of trading and installation of electronic security devices and systems through its subsidiaries, joint ventures and associates.(Source : 202003-01 Annual Report Page No:101)",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SIS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -30125,6 +30126,58 @@
         368.690466102064,
         374.74057756650944,
         391.0304855977745,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        360.0,
+        362.0,
+        347.95001220703125,
+        354.5,
+        60536,
+        380.8740902399199,
+        367.8771149689255,
+        373.94682942664633,
+        391.0304855977745,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        354.0,
+        359.75,
+        348.70001220703125,
+        351.5,
+        90765,
+        380.04569454423677,
+        367.12507172336103,
+        373.06656160599357,
+        391.0304855977745,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        350.0,
+        354.75,
+        340.0,
+        345.5,
+        121309,
+        379.0537065228942,
+        366.0613434204841,
+        371.985519974386,
+        386.119423494553,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        342.04998779296875,
+        344.8500061035156,
+        338.0,
+        341.3500061035156,
+        21115,
+        377.71238493782056,
+        364.96089858046514,
+        370.78412727356755,
+        378.5449841968555,
         "DOWN"
       ]
     ]

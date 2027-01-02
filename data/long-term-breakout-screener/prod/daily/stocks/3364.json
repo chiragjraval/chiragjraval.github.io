@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3364",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "TATACOMM",
     "companyName": "Tata Comm",
     "screenerCompanyLink": "https://www.screener.in/company/TATACOMM/consolidated/",
-    "marketCap": 48992.0,
-    "peRatio": 40.5,
-    "description": "Tata Communications was incorporated on March 19, 1986 as VSNL. In February 2002, the Government of India, as per their disinvestments plan, sold 25% of their holding in the company to the strategic partner. Consequently, the company was taken over under the administrative control of TATA. [1] It is the leading global digital ecosystem enabler. It has a leadership position in emerging markets, and an infrastructure that spans the globe. It delivers managed solutions to multinational companies and service providers. It partners with 300 of the Fortune 500 companies with their state-of the-art solutions, including a wide range of communication, collaboration, cloud, mobility, connected solutions, network and data center services. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for TATACOMM.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TATACOMM.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3364: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79034,58 @@
         1745.4873366737534,
         1681.3652048478093,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1716.5999755859375,
+        1728.0,
+        1690.199951171875,
+        1723.199951171875,
+        254135,
+        1770.9806446059765,
+        1716.8874074724006,
+        1744.6133215560328,
+        1681.3652048478093,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1723.0999755859375,
+        1723.0999755859375,
+        1685.300048828125,
+        1689.4000244140625,
+        145681,
+        1769.1029713110731,
+        1715.6486875255664,
+        1742.448094217132,
+        1681.3652048478093,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1689.4000244140625,
+        1693.0999755859375,
+        1631.0999755859375,
+        1645.9000244140625,
+        891781,
+        1766.1224616747934,
+        1712.3330517632282,
+        1738.6618954013252,
+        1822.9633754683152,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1645.9000244140625,
+        1666.9000244140625,
+        1631.0,
+        1661.9000244140625,
+        263391,
+        1762.2313857037846,
+        1709.143520321533,
+        1735.6516259508444,
+        1804.49707942539,
+        "DOWN"
       ]
     ]
   },

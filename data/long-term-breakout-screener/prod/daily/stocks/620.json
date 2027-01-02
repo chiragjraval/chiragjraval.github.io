@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:620",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "CHAMBLFERT",
     "companyName": "Chambal Fert.",
     "screenerCompanyLink": "https://www.screener.in/company/CHAMBLFERT/consolidated/",
-    "marketCap": 13416.0,
-    "peRatio": 7.02,
-    "description": "Chambal Fertilisers & Chemicals Ltd is engaged in production of Urea from its own manufacturing plants. It also markets/ deals in other fertilisers and agri-inputs. It also has a Joint Venture for manufacture of Phospohric Acid in Morocco. The company was also engaged in Software business, However, in FY21, it sold assets and transferred certain liabilities of the business to cease the operations of the software business. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 620: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79030,6 +79032,58 @@
         362.35997310086543,
         365.67806260793094,
         357.8692440199471,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        334.0,
+        336.75,
+        331.75,
+        334.8500061035156,
+        314310,
+        369.4882176224749,
+        361.1595819988707,
+        364.4691192156009,
+        356.1073196179523,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        334.1499938964844,
+        336.5,
+        332.5,
+        333.25,
+        187788,
+        368.19456202943667,
+        360.03567682244443,
+        363.2448400306754,
+        355.3715876561571,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        333.25,
+        335.70001220703125,
+        314.20001220703125,
+        315.79998779296875,
+        880364,
+        366.9202659579698,
+        358.2381997787028,
+        361.384257589981,
+        350.18444109757263,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        315.0,
+        321.3999938964844,
+        315.0,
+        318.70001220703125,
+        614880,
+        365.13515724967624,
+        356.5425841011066,
+        359.71036561417907,
+        342.83098111867474,
         "DOWN"
       ]
     ]

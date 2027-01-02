@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285729",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "WEWORK",
     "companyName": "Wework India",
     "screenerCompanyLink": "https://www.screener.in/company/WEWORK/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 8694.0,
+    "peRatio": 88.2,
+    "description": "Incorporated in 2016, WeWork India Management Limited is a flexible workspace operator in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285729: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1059,6 +1058,22 @@
         607.8577499318538,
         560.6131512207396,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        637.25,
+        656.6500244140625,
+        665.9500122070312,
+        618.5499877929688,
+        637.25,
+        632.5374351624915,
+        617877,
+        1148990.0970754775,
+        10.526315789473685,
+        658.0009004565584,
+        608.2770533773878,
+        560.6131512207396,
+        "UP"
       ]
     ]
   },
@@ -1292,10 +1307,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 648.1500244140625,
-      "holdWeeks": 28,
-      "returnPct": 1.1075636465633476,
+      "exitDate": "2027-01-01",
+      "exitPrice": 637.25,
+      "holdWeeks": 29,
+      "returnPct": -0.5927755815192337,
       "momentumScore": 100.0,
       "fundamentalsScore": 83.33333333333334,
       "fundamentalsQuarter": "2026-03-31",

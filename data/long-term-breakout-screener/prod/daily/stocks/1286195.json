@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286195",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "ELEVATE",
     "companyName": "Elevate Campuses",
     "screenerCompanyLink": "https://www.screener.in/company/ELEVATE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4806.0,
+    "peRatio": 81.0,
+    "description": "Incorporated in 2005, Elevate Campuses Ltd. is an education infrastructure company engaged in owning, operating, and managing on-campus student accommodation for higher education institutions (HEIs) and owning K-12 school assets. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286195: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -784,6 +784,58 @@
         298.2905983400489,
         305.50130982002526,
         328.5370381285425,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        288.0,
+        288.0,
+        273.04998779296875,
+        279.75,
+        649477,
+        312.6169523572302,
+        297.30077047545757,
+        304.49145453296546,
+        318.1333373674461,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        279.0,
+        283.25,
+        272.6000061035156,
+        275.6499938964844,
+        507654,
+        311.4653071667506,
+        296.3321130491069,
+        303.3604168609466,
+        314.96751034456867,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        272.0,
+        276.8500061035156,
+        260.20001220703125,
+        266.0,
+        951147,
+        310.1078443799571,
+        294.91516791804514,
+        301.89530247424284,
+        306.85826388774854,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        266.0,
+        300.8999938964844,
+        262.0,
+        289.54998779296875,
+        1095542,
+        309.7467522041347,
+        293.62437701929827,
+        301.4111724867419,
+        306.85826388774854,
         "DOWN"
       ]
     ]

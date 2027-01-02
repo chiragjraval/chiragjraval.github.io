@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1924",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "LUPIN",
     "companyName": "Lupin",
     "screenerCompanyLink": "https://www.screener.in/company/LUPIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 96554.0,
+    "peRatio": 17.1,
+    "description": "Lupin is an innovation-led transnational pharmaceutical company headquartered in Mumbai. Lupin develops and commercializes a wide range of branded and generic formulations, biotechnology products, and APIs in over 100 markets in the U.S., India, South Africa, and across the Asia Pacific (APAC), Latin America (LATAM), Europe, and Middle East regions.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 2:1 on 2006-08-11 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for LUPIN.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1924: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for LUPIN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21154,6 +21154,22 @@
         24.07270508704036,
         2194.3858396132023,
         2093.6752107593848,
+        1884.7393742794748,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        2114.199951171875,
+        2119.0,
+        2157.10009765625,
+        2082.300048828125,
+        2114.199951171875,
+        2141.193254664039,
+        3593016,
+        4287071.863286,
+        16.898518273734812,
+        2192.923653654106,
+        2093.2291259777667,
         1884.7393742794748,
         "UP"
       ]

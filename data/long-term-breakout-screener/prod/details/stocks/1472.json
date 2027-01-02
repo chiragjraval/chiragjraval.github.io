@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1472",
     "type": "stock",
@@ -13,11 +13,12 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for INDRAMEDCO.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1472: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -26241,6 +26242,22 @@
         17.004852674332298,
         388.35886740952634,
         360.3807881888896,
+        378.641808275182,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        316.1499938964844,
+        322.1499938964844,
+        323.5,
+        304.8500061035156,
+        316.1499938964844,
+        369.7761114940335,
+        21411,
+        77291.99773256399,
+        12.889367614416326,
+        385.81538241307436,
+        358.20311046005145,
         378.641808275182,
         "DOWN"
       ]

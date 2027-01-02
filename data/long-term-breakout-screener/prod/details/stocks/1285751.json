@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285751",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "STUDDS",
     "companyName": "Studds Accessor.",
     "screenerCompanyLink": "https://www.screener.in/company/STUDDS/consolidated/",
-    "marketCap": 1777.0,
-    "peRatio": 25.8,
-    "description": "Incorporated in 1975,Studds Accessories Limited is a manufacturer of two-wheeler helmets and motorcycle accessories. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285751: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -992,6 +993,22 @@
         87.87878787878788,
         483.17649275711227,
         449.21810582812685,
+        486.2210555552976,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        427.6000061035156,
+        451.0,
+        453.70001220703125,
+        422.04998779296875,
+        427.6000061035156,
+        462.03546175235255,
+        84449,
+        922892.6255742708,
+        79.41176470588235,
+        482.0205523433836,
+        448.15268943459125,
         486.2210555552976,
         "DOWN"
       ]

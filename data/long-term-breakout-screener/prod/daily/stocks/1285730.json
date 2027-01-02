@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285730",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "LGEINDIA",
     "companyName": "LG Electronics",
     "screenerCompanyLink": "https://www.screener.in/company/LGEINDIA/",
-    "marketCap": 109554.0,
-    "peRatio": 56.9,
-    "description": "Incorporated in 1997, LG Electronics India Limited is a manufacturer and distributor of home appliances and consumer electronics. [1] LG Corporation, formerly known as Lucky-Goldstar, is a South Korean multinational conglomerate founded by Koo In-hwoi in 1947 and managed by successive generations of his family. It is the fourth-largest company in South Korea.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285730: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3878,6 +3879,58 @@
         1702.085016665692,
         1721.535977877779,
         1799.1108041164382,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1658.5999755859375,
+        1660.9000244140625,
+        1624.199951171875,
+        1627.699951171875,
+        302108,
+        1741.8749316021895,
+        1699.0307003718167,
+        1717.856133693234,
+        1775.1597334704195,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1627.0,
+        1637.800048828125,
+        1612.0,
+        1621.699951171875,
+        158959,
+        1737.7935636502652,
+        1695.6177317297847,
+        1714.0853030061219,
+        1751.9888101722056,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1621.699951171875,
+        1671.0,
+        1620.800048828125,
+        1650.800048828125,
+        959737,
+        1735.174208213,
+        1692.6837049493276,
+        1711.603528332475,
+        1751.9888101722056,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1643.4000244140625,
+        1673.300048828125,
+        1630.199951171875,
+        1668.4000244140625,
+        381426,
+        1732.7477705900637,
+        1690.2333616639373,
+        1709.909273276851,
+        1751.9888101722056,
         "DOWN"
       ]
     ]

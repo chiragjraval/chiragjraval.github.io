@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3583",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "VGUARD",
     "companyName": "V-Guard Industri",
     "screenerCompanyLink": "https://www.screener.in/company/VGUARD/consolidated/",
-    "marketCap": 12380.0,
-    "peRatio": 29.0,
-    "description": "Founded in 1977, V-Guard Industries Ltd. (‘V-Guard’) is a reputed Indian company manufacturing innovative and experiential products in the categories of Electronics, Electricals and Consumer Durables. It has grown from being a brand synonymous with voltage stabilizers across South India, to a brand offering a wide array of thoughtfully engineered products to consumers across the length and breadth of the country. Underpinned by its continuous quest to enrich consumer lives and power a stronger tomorrow. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VGUARD.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VGUARD.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3583: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -60208,6 +60209,58 @@
         300.21810798133447,
         291.79853214670567,
         295.47638234097025,
+        298.89746205012466,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        272.20001220703125,
+        288.5,
+        270.8500061035156,
+        284.3999938964844,
+        762288,
+        299.7585743350076,
+        290.97702132148254,
+        295.04201416667667,
+        298.89746205012466,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        283.25,
+        285.0,
+        277.0,
+        278.3999938964844,
+        161076,
+        299.17980671402694,
+        290.4289028382872,
+        294.38938592078676,
+        298.89746205012466,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        277.5,
+        281.3999938964844,
+        268.5,
+        269.54998779296875,
+        286292,
+        298.4825591525547,
+        289.5689458642367,
+        293.4152918765586,
+        298.89746205012466,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        271.0,
+        279.29998779296875,
+        271.0,
+        277.1499938964844,
+        1261765,
+        297.7303014521788,
+        288.84075190877644,
+        292.7774370538107,
         298.89746205012466,
         "DOWN"
       ]

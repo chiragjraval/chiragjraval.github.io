@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285728",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "TATACAP",
     "companyName": "Tata Capital",
     "screenerCompanyLink": "https://www.screener.in/company/TATACAP/consolidated/",
-    "marketCap": 144920.0,
-    "peRatio": 24.2,
-    "description": "Tata Capital Limited (\"TCL\"), the flagship financial services company of the Tata Group, is a subsidiary of Tata Sons Private Limited and is carrying on business as a NBFC. It is engaged in providing/supplying a wide array of services/products in the financial services sector and operates across various areas of business: Commercial Finance, Consumer Loans, Wealth Services and distribution and marketing of Tata Cards. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285728: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3889,6 +3891,58 @@
         342.28789136189374,
         334.6079689020569,
         338.975919375556,
+        326.3347991290779,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        336.70001220703125,
+        343.5,
+        334.6499938964844,
+        340.8500061035156,
+        1231027,
+        342.3354250339764,
+        334.60961694105407,
+        339.04941297273086,
+        326.3347991290779,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        339.0,
+        346.6000061035156,
+        337.95001220703125,
+        343.0,
+        1803416,
+        342.5026635072917,
+        334.74061283383753,
+        339.2043379541924,
+        326.3347991290779,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        343.0,
+        343.6499938964844,
+        338.29998779296875,
+        342.0,
+        1371729,
+        342.54765685588745,
+        334.8801961655682,
+        339.3139717599104,
+        326.3347991290779,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        338.3500061035156,
+        344.6000061035156,
+        337.0,
+        343.8500061035156,
+        511093,
+        342.62814114010814,
+        334.96332572770274,
+        339.49185545965963,
         326.3347991290779,
         "UP"
       ]

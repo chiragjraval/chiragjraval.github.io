@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3332",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BELDING",
     "companyName": "Belding India",
     "screenerCompanyLink": "https://www.screener.in/company/BELDING/consolidated/",
-    "marketCap": null,
+    "marketCap": 1160.0,
     "peRatio": null,
-    "description": null,
+    "description": "Belding India Ltd (formerly Synthiko Foils Ltd) is a Pune-based engineering and technology group focused on data-centre EPC/modular infrastructure, battery energy storage systems, precision/OEM manufacturing, defence solutions and X-ray security screening. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BELDING.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3332: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BELDING.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -13522,6 +13521,22 @@
         7.352941176470589,
         1106.7835142936392,
         984.789702972176,
+        1067.7350193154289,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        775.6500244140625,
+        765.0,
+        807.9000244140625,
+        714.9500122070312,
+        775.6500244140625,
+        1029.8961111115325,
+        5244,
+        61545.7761579893,
+        9.179926560587514,
+        1095.062593121891,
+        974.2077543147194,
         1067.7350193154289,
         "DOWN"
       ]

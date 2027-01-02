@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274374",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "RITES",
     "companyName": "Rites",
     "screenerCompanyLink": "https://www.screener.in/company/RITES/consolidated/",
-    "marketCap": 8591.0,
-    "peRatio": 21.2,
-    "description": "Established in 1974, RITES Limited is a public sector enterprise and a leading player in the transport consultancy and engineering sector in India, having diversified services and geographical reach. The company is the only export arm of Indian Railways for providing rolling stock overseas (other than Thailand, Malaysia and Indonesia). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for RITES.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for RITES.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274374: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7121,6 +7123,22 @@
         217.43595177427594,
         203.7783658923884,
         212.04550852088406,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        176.0,
+        178.1999969482422,
+        181.05999755859375,
+        173.11000061035156,
+        176.0,
+        208.03731519556942,
+        1452951,
+        8748516.700031552,
+        11.870503597122301,
+        216.0094437658178,
+        202.57568490093598,
+        210.4079574856902,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2282",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NITINSPIN",
     "companyName": "Nitin Spinners",
     "screenerCompanyLink": "https://www.screener.in/company/NITINSPIN/",
-    "marketCap": 4042.0,
-    "peRatio": 15.2,
-    "description": "Founded in 1992 in Bhilwara of Rajasthan, Nitin Spinners is India’s leading manufacturer of cotton yarn, knitted fabrics and finished woven fabrics.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 2282: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17490,6 +17491,22 @@
         539.1850467111223,
         607.1944288993898,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        725.5,
+        734.0999755859375,
+        743.9500122070312,
+        701.2000122070312,
+        725.5,
+        569.200926067049,
+        413988,
+        953875.6598894506,
+        71.25081585711135,
+        591.0463794023701,
+        545.5385747697853,
+        607.1944288993898,
+        "UP"
       ]
     ]
   },
@@ -21012,10 +21029,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 736.4500122070312,
-      "holdWeeks": 31,
-      "returnPct": 49.68496183069742,
+      "exitDate": "2027-01-01",
+      "exitPrice": 725.5,
+      "holdWeeks": 32,
+      "returnPct": 47.459349593495936,
       "momentumScore": 87.28077749635429,
       "fundamentalsScore": 74.375,
       "fundamentalsQuarter": "2026-03-31",
@@ -21051,10 +21068,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 736.4500122070312,
-      "holdWeeks": 28,
-      "returnPct": 40.209426407811755,
+      "exitDate": "2027-01-01",
+      "exitPrice": 725.5,
+      "holdWeeks": 29,
+      "returnPct": 38.12470252260829,
       "momentumScore": 91.93661149024041,
       "fundamentalsScore": 74.375,
       "fundamentalsQuarter": "2026-03-31",
@@ -21090,10 +21107,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 736.4500122070312,
-      "holdWeeks": 33,
-      "returnPct": 59.75054494729528,
+      "exitDate": "2027-01-01",
+      "exitPrice": 725.5,
+      "holdWeeks": 34,
+      "returnPct": 57.375271149674624,
       "momentumScore": 82.69899059947603,
       "fundamentalsScore": 74.375,
       "fundamentalsQuarter": "2026-03-31",

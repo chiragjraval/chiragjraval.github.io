@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1688",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "ACCELYA",
     "companyName": "Accelya Solution",
     "screenerCompanyLink": "https://www.screener.in/company/ACCELYA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1391.0,
+    "peRatio": 13.9,
+    "description": "Accelya Kale Solutions Is a Software solutions provider to the global Airline and Travel Industry.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ACCELYA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1688: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ACCELYA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87471,6 +87470,58 @@
         978.5124221736413,
         986.7631222076369,
         997.9249740150802,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        962.8499755859375,
+        962.8499755859375,
+        933.2999877929688,
+        936.0499877929688,
+        763,
+        996.103826788152,
+        976.7393855312621,
+        984.7743718384343,
+        997.8449491477519,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        940.75,
+        942.2000122070312,
+        930.5,
+        936.6500244140625,
+        827,
+        993.9899517065395,
+        974.9260762947421,
+        982.8871425276745,
+        984.6529804780939,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        936.6500244140625,
+        938.75,
+        925.0,
+        928.7000122070312,
+        952,
+        991.8236790905969,
+        972.9681909498503,
+        980.7621570249042,
+        979.4726769371205,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        930.0,
+        934.6500244140625,
+        927.7999877929688,
+        933.75,
+        173,
+        989.5815749856348,
+        971.1968888652667,
+        978.9185430239277,
+        976.1179263332522,
         "DOWN"
       ]
     ]

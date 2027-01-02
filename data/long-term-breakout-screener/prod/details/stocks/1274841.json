@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274841",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "MTARTECH",
     "companyName": "MTAR Technologie",
     "screenerCompanyLink": "https://www.screener.in/company/MTARTECH/",
-    "marketCap": 22309.0,
-    "peRatio": 116.0,
-    "description": "MTAR develop and manufactures components and equipment for the defense, aerospace, nuclear and clean energy sectors. The co. was incorporated in 1970 by the promoters, Mr PR Reddy, Mr KSN Reddy and Mr PJ Reddy, to cater to the technical and engineering needs of the Indian govt in the post embargo regime. MTAR has manufacturing footprints in Hyderabad with seven units spread across a 4 km radius and a dedicated export facility as well. [1] In addition, the company also supplies specialised products such as Ball Screws, Water Lubricated Bearings, Roller Screws, Electro-Mechanical Actuation Systems, ASP assemblies etc. that find applications across diverse sectors. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s)."
+      "BSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274841: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4865,6 +4866,22 @@
         32.36363636363637,
         6157.7846060184875,
         5463.203246643138,
+        8000.315495379198,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        7188.0,
+        7390.0,
+        7391.0,
+        6862.5,
+        7188.0,
+        5909.689612691173,
+        682665,
+        2177456.0332091483,
+        44.38405797101449,
+        6206.145994017763,
+        5518.077629127722,
         8000.315495379198,
         "DOWN"
       ]

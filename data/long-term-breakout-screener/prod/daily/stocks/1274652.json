@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274652",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "METROPOLIS",
     "companyName": "Metropolis Healt",
     "screenerCompanyLink": "https://www.screener.in/company/METROPOLIS/consolidated/",
-    "marketCap": 14098.0,
-    "peRatio": 61.1,
+    "marketCap": 13718.0,
+    "peRatio": 59.4,
     "description": "Metropolis Healthcare Limited is one of the leading Indian diagnostics companies. The Company owns a chain of diagnostic centres across India, South Asia, Africa and the Middle East.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for METROPOLIS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -24755,6 +24756,58 @@
         607.5102361016179,
         587.5878871526776,
         597.1965495660619,
+        603.1881599130335,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        632.0999755859375,
+        664.3499755859375,
+        629.0,
+        662.0499877929688,
+        485458,
+        609.7392454931598,
+        589.2118915780627,
+        599.7398216533916,
+        603.1881599130335,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        661.5,
+        680.1500244140625,
+        654.1500244140625,
+        667.0999755859375,
+        428844,
+        612.5004525096658,
+        591.7584850226118,
+        602.3813963174131,
+        603.1881599130335,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        670.0,
+        677.0,
+        646.0499877929688,
+        652.4000244140625,
+        159831,
+        615.0298465288946,
+        593.8875635626258,
+        604.3429111447326,
+        603.1881599130335,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        652.4000244140625,
+        670.0,
+        645.1500244140625,
+        666.6500244140625,
+        150053,
+        617.1855388218792,
+        595.8978561450351,
+        606.7863273513731,
         603.1881599130335,
         "UP"
       ]

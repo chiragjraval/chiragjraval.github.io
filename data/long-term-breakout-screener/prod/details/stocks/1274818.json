@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274818",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "RBA",
     "companyName": "Restaurant Brand",
     "screenerCompanyLink": "https://www.screener.in/company/RBA/consolidated/",
-    "marketCap": 6275.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Burger King India Ltd is an international QSR chain in India. It started operations in 2014 and has established ~681 restaurants across major cities in India & Indonesia. The company is an Exclusive National Master Franchisee of Burger King in India and its subsidiaries are Exclusive National Master Franchisee of the brands Burger King and Popeyes in Indonesia [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274818: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5075,6 +5076,22 @@
         79.85560645210799,
         80.21348646685468,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        87.68000030517578,
+        89.1500015258789,
+        91.29000091552734,
+        85.12000274658203,
+        87.68000030517578,
+        82.97114130416114,
+        17816211,
+        25159676.021390155,
+        83.39100346020761,
+        86.69675263404919,
+        80.06205336561679,
+        80.21348646685468,
+        "UP"
       ]
     ]
   },
@@ -5811,10 +5828,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 89.1500015258789,
-      "holdWeeks": 19,
-      "returnPct": -6.207260743238652,
+      "exitDate": "2027-01-01",
+      "exitPrice": 87.68000030517578,
+      "holdWeeks": 20,
+      "returnPct": -7.753816422887249,
       "momentumScore": 100.0,
       "fundamentalsScore": 76.08695652173913,
       "fundamentalsQuarter": "2026-06-30",

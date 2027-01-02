@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284340",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "AVALON",
     "companyName": "Avalon Tech",
     "screenerCompanyLink": "https://www.screener.in/company/AVALON/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 13801.0,
+    "peRatio": 93.0,
+    "description": "Incorporated in 1999, Avalon Technologies Limited is a leading fully integrated Electronic Manufacturing Services (\"EMS\") company with end-to-end capabilities in delivering box-build solutions, focusing on high-value precision-engineered products. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284340: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11886,6 +11886,58 @@
         2145.170946683041,
         2032.2885698904402,
         2093.540714143112,
+        2066.349329410847,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2370.0,
+        2384.0,
+        2200.0,
+        2210.60009765625,
+        336897,
+        2154.5367919111573,
+        2038.865488718266,
+        2098.1312782024506,
+        2066.349329410847,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2212.0,
+        2216.39990234375,
+        2120.10009765625,
+        2196.0,
+        221192,
+        2156.962796241847,
+        2042.0511596570107,
+        2101.9692672925507,
+        2066.349329410847,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2196.0,
+        2217.5,
+        2131.0,
+        2142.699951171875,
+        137176,
+        2159.336804232363,
+        2045.5393494743828,
+        2103.5665490133088,
+        2066.349329410847,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2142.699951171875,
+        2189.89990234375,
+        2083.60009765625,
+        2098.0,
+        236633,
+        2160.535357099476,
+        2047.0319278344562,
+        2103.348252973571,
         2066.349329410847,
         "UP"
       ]

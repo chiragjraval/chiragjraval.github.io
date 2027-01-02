@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3366",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "TATAELXSI",
     "companyName": "Tata Elxsi",
     "screenerCompanyLink": "https://www.screener.in/company/TATAELXSI/",
-    "marketCap": 23203.0,
-    "peRatio": 32.2,
-    "description": "Tata Elxsi is amongst the world’s leading providers of design and technology services across industries including Automotive, Media, Communications and Healthcare. Tata Elxsi provides integrated services from research and strategy, to electronics and mechanical design, software development, validation and deployment, and is supported by a network of design studios, global development centers and offices worldwide. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3366: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79031,6 +79033,58 @@
         3765.8015077792847,
         3598.251077689554,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        3745.0,
+        3761.800048828125,
+        3655.10009765625,
+        3721.89990234375,
+        408581,
+        3837.724094620794,
+        3704.0613470322587,
+        3764.0798761935775,
+        3598.251077689554,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3705.0,
+        3737.89990234375,
+        3658.60009765625,
+        3682.300048828125,
+        303599,
+        3833.8094204138515,
+        3702.2785529390817,
+        3760.8728241400304,
+        3598.251077689554,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3690.0,
+        3763.60009765625,
+        3648.89990234375,
+        3648.89990234375,
+        423622,
+        3831.056113639044,
+        3700.1852725235785,
+        3756.4817291676277,
+        3598.251077689554,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3689.89990234375,
+        3728.0,
+        3650.0,
+        3676.0,
+        224336,
+        3827.0146974179047,
+        3698.217222620693,
+        3753.32558292576,
+        3598.251077689554,
+        "UP"
       ]
     ]
   },
@@ -79046,7 +79100,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.997525365046038,
-      "observedAdjCloseRatio": 1.997525407608899,
+      "observedAdjCloseRatio": 1.9975254073237618,
       "symbol": "TATAELXSI.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,

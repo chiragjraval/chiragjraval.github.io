@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285221",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "SETL",
     "companyName": "Standard Engineering Technology",
     "screenerCompanyLink": "https://www.screener.in/company/SETL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10518.0,
+    "peRatio": 115.0,
+    "description": "Incorporated in September 2012, Standard Engineering Technology is a manufacturer of engineering equipment for the pharmaceutical and chemical sectors in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285221: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6309,6 +6308,58 @@
         428.14350443993646,
         406.21166315605836,
         419.8221652064066,
+        480.9510583445599,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        569.0,
+        575.0,
+        554.4000244140625,
+        556.9500122070312,
+        299751,
+        433.9025826971939,
+        412.022971440686,
+        425.1997278338821,
+        480.9510583445599,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        556.0,
+        562.0,
+        552.0999755859375,
+        557.25,
+        163212,
+        438.92601082671575,
+        417.51618728951934,
+        430.37816987961224,
+        480.9510583445599,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        562.0,
+        566.5,
+        529.4000244140625,
+        529.4000244140625,
+        270002,
+        443.928912362923,
+        421.9037887453838,
+        434.2613798613554,
+        480.9510583445599,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        502.95001220703125,
+        524.25,
+        502.95001220703125,
+        502.95001220703125,
+        482457,
+        447.078758936926,
+        425.08207201838957,
+        436.9550517180486,
         480.9510583445599,
         "UP"
       ]

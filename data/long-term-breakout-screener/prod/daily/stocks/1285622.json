@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285622",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "AHCL",
     "companyName": "Anlon Healthcare",
     "screenerCompanyLink": "https://www.screener.in/company/AHCL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1440.0,
+    "peRatio": 40.4,
+    "description": "Incorporated in 2013, Anlon Healthcare Limited is a chemical manufacturing company engaged in the manufacturing of Pharma Intermediates and active pharmaceutical ingredients (APIs). [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for AHCL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1285622: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for AHCL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4243,6 +4242,58 @@
         26.39008141143051,
         25.134052423905263,
         25.776197755987756,
+        24.520264281129958,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        26.299999237060547,
+        27.100000381469727,
+        25.920000076293945,
+        26.510000228881836,
+        1407438,
+        26.417921371039892,
+        25.164873900469527,
+        25.80497432355223,
+        24.520264281129958,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        26.510000228881836,
+        27.100000381469727,
+        26.40999984741211,
+        26.579999923706055,
+        1601426,
+        26.444669567527335,
+        25.213702368977078,
+        25.835367484342576,
+        24.520264281129958,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        26.399999618530273,
+        26.799999237060547,
+        25.600000381469727,
+        25.809999465942383,
+        2188044,
+        26.458604064371777,
+        25.228851310643456,
+        25.83437266009159,
+        24.520264281129958,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        25.950000762939453,
+        26.920000076293945,
+        25.399999618530273,
+        26.389999389648438,
+        2067605,
+        26.476698025623627,
+        25.23556300899196,
+        25.85616194360362,
         24.520264281129958,
         "UP"
       ]

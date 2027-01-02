@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285799",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MEESHO",
     "companyName": "Meesho",
     "screenerCompanyLink": "https://www.screener.in/company/MEESHO/consolidated/",
-    "marketCap": 124289.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "The Company is an app-based marketplace that is operated under the brand of Meesho that connects sellers and end consumers. Its offerings span categories including fashion, accessories, electronics, home and kitchen items, health, and fitness equipment, and office supplies. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285799: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3371,6 +3372,58 @@
         245.70985287250085,
         250.8126128509534,
         243.54441563461842,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        264.75,
+        269.79998779296875,
+        262.6499938964844,
+        268.3999938964844,
+        2870856,
+        255.9156968365718,
+        246.37417212834333,
+        251.5023140684252,
+        243.54441563461842,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        270.0,
+        272.20001220703125,
+        264.0,
+        264.95001220703125,
+        3662802,
+        256.55429743933496,
+        247.06538106448673,
+        252.02967477974306,
+        243.54441563461842,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        265.0,
+        276.5,
+        264.3500061035156,
+        274.3500061035156,
+        11579942,
+        257.3364818534787,
+        247.7432094973898,
+        252.90498189047926,
+        243.54441563461842,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        272.0,
+        285.0,
+        265.8999938964844,
+        277.95001220703125,
+        10386971,
+        258.42132570236186,
+        248.45524025813862,
+        253.88713994210877,
+        243.56350279615611,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2064",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PGHL",
     "companyName": "P & G Health Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/PGHL/",
-    "marketCap": 9461.0,
-    "peRatio": 26.6,
-    "description": "Procter & Gamble Health Ltd, formerly Merck Ltd, manufactures and markets vitamins, minerals, supplements and other healthcare products under brands including Neurobion, Livogen, Seven Seas, Evion, Polybion and Nasivion. It is part of the US-based P&G Group and operates a plant at Usgaon, Goa [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2064: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22560,6 +22561,22 @@
         29.305171222833604,
         5846.623887087724,
         5525.696600960119,
+        5961.00296841757,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        5802.75,
+        5716.60009765625,
+        5831.89990234375,
+        5676.0,
+        5802.75,
+        5683.841960206515,
+        1494,
+        3975.1792992712335,
+        27.232546103650137,
+        5846.046475921294,
+        5531.59085190286,
         5961.00296841757,
         "DOWN"
       ]

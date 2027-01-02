@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1752",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KERNEX",
     "companyName": "Kernex Microsys.",
     "screenerCompanyLink": "https://www.screener.in/company/KERNEX/consolidated/",
-    "marketCap": 2332.0,
-    "peRatio": 7.46,
+    "marketCap": 2198.0,
+    "peRatio": 7.02,
     "description": "Incorporated in 1991, Kernex Microsystems Ltd manufactures and sells Safety Systems and Software services for Railways [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 1.1:1 on 2007-10-16 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for KERNEX.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -67423,6 +67424,58 @@
         1562.7384694743675,
         1587.2503148043156,
         1541.8442386951729,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1391.9000244140625,
+        1442.0,
+        1374.4000244140625,
+        1406.699951171875,
+        128072,
+        1620.123214849506,
+        1555.3526480994537,
+        1580.1699083873573,
+        1541.8442386951729,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1406.4000244140625,
+        1412.5999755859375,
+        1363.5,
+        1372.0999755859375,
+        68951,
+        1611.9850486038758,
+        1547.8290148406518,
+        1572.0103031794586,
+        1541.8442386951729,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1377.699951171875,
+        1387.0999755859375,
+        1297.0,
+        1302.699951171875,
+        80745,
+        1603.1660261325842,
+        1537.9925828861165,
+        1561.4491129046514,
+        1532.4243341799643,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1301.0999755859375,
+        1315.0,
+        1276.5999755859375,
+        1298.800048828125,
+        74919,
+        1591.8653976567966,
+        1527.7418924037565,
+        1551.1491496075328,
+        1478.6569068654835,
         "DOWN"
       ]
     ]

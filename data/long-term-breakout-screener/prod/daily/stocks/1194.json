@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1194",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "GPTINFRA",
     "companyName": "GPT Infraproject",
     "screenerCompanyLink": "https://www.screener.in/company/GPTINFRA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1386.0,
+    "peRatio": 14.6,
+    "description": "GPT Infraprojects Ltd (GPT) is a construction company engaged in executing civil and infrastructure projects. It also manufactures concrete sleepers for railways. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GPTINFRA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1194: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GPTINFRA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -48276,6 +48275,58 @@
         115.40922901648479,
         111.65447527024014,
         113.15832012070047,
+        115.42639814763555,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        107.75,
+        107.75,
+        102.55000305175781,
+        104.69999694824219,
+        2198,
+        115.1088670942697,
+        111.29743714402515,
+        112.82662117276092,
+        115.42639814763555,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        104.9000015258789,
+        109.5,
+        103.3499984741211,
+        108.30000305175781,
+        1475,
+        114.8889115219454,
+        110.9857728824603,
+        112.64910673664315,
+        115.42639814763555,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        106.1500015258789,
+        108.05000305175781,
+        104.5999984741211,
+        105.5,
+        551,
+        114.62071903291844,
+        110.73535035664307,
+        112.36874960971598,
+        115.42639814763555,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        106.4000015258789,
+        110.0,
+        106.4000015258789,
+        109.44999694824219,
+        1102,
+        114.43951436496086,
+        110.56533667700526,
+        112.25428872103073,
         115.42639814763555,
         "DOWN"
       ]

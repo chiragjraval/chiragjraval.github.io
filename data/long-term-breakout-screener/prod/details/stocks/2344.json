@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2344",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "OFSS",
     "companyName": "Oracle Fin.Serv.",
     "screenerCompanyLink": "https://www.screener.in/company/OFSS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 78966.0,
+    "peRatio": 22.1,
+    "description": "Oracle Financial Services Software Ltd provides financial software, custom application development, consulting, IT infrastructure management, and outsourced business processing services to the financial services industry. The company was incorporated in 1989 and is based in Mumbai, India. Oracle Financial Services Software Limited is a subsidiary of Oracle Global (Mauritius) Limited. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for OFSS.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2344: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for OFSS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20499,6 +20498,22 @@
         10123.188347143601,
         9455.544649948872,
         11374.24140449823,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        9164.0,
+        9323.0,
+        9379.0,
+        8955.0,
+        9164.0,
+        9744.947111651776,
+        491567,
+        1033648.5356345716,
+        11.498845723284251,
+        10094.004490392872,
+        9435.915447990094,
+        10975.010537643568,
         "DOWN"
       ]
     ]

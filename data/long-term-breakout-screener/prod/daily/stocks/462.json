@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:462",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "BPCL",
     "companyName": "B P C L",
     "screenerCompanyLink": "https://www.screener.in/company/BPCL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 125296.0,
+    "peRatio": 8.92,
+    "description": "Bharat Petroleum Corporation is a public sector company which is engaged in the business of refining of crude oil and marketing of petroleum products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 40 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BPCL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 462: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BPCL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100536,6 +100535,58 @@
         296.4762640744291,
         300.26932321686803,
         313.26701646350136,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        291.79998779296875,
+        293.0,
+        289.95001220703125,
+        292.79998779296875,
+        3060101,
+        302.6717014808661,
+        296.22033262864875,
+        299.9764081022053,
+        309.8653117653934,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        292.70001220703125,
+        293.29998779296875,
+        289.0,
+        293.29998779296875,
+        8797720,
+        302.304183297027,
+        295.93718232948606,
+        299.71458769792156,
+        308.991265330065,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        292.8999938964844,
+        298.8999938964844,
+        291.8500061035156,
+        296.0,
+        3906651,
+        302.1706856734763,
+        295.7769009088598,
+        299.5689175921207,
+        308.991265330065,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        294.25,
+        295.20001220703125,
+        291.0,
+        295.0,
+        3262818,
+        301.8973259296942,
+        295.58957146145354,
+        299.38974435321404,
+        308.991265330065,
         "DOWN"
       ]
     ]

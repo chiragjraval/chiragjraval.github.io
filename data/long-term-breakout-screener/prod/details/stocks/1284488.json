@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284488",
     "type": "stock",
@@ -12,11 +12,12 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Failed to fetch Screener market cap for company 1284488: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2769,6 +2770,22 @@
         2072.6362777084255,
         1892.6504815313695,
         2148.5886647075345,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1573.5,
+        1553.0999755859375,
+        1606.0,
+        1470.9000244140625,
+        1573.5,
+        1950.8385299140346,
+        3258678,
+        2391417.905807411,
+        6.551724137931035,
+        2054.336815837507,
+        1876.1112479189262,
+        2079.0098031195935,
         "DOWN"
       ]
     ]

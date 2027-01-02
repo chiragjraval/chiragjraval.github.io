@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2872",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "SANDUMA",
     "companyName": "Sandur Manganese",
     "screenerCompanyLink": "https://www.screener.in/company/SANDUMA/consolidated/",
-    "marketCap": 7231.0,
-    "peRatio": 8.45,
-    "description": "The Sandur Manganese & Iron Ores Limited (SMIORE), the flagship company of the Karnataka based Sandur Group, incorporated in 1954. Company is involved in mining of low phosphorous manganese and iron ore in the Hosapete Ballari region of Karnataka. In addition, Company manufactures ferro-alloys (silico-Manganese and ferro manganese) and coke at its plant in Vyasankare, near Hospet. [1] It is the 3rd Largest Manganese ore miner in India. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SANDUMA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SANDUMA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2872: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86638,6 +86639,58 @@
         164.12279943045746,
         166.0093421982755,
         161.83255687565338,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        153.85000610351562,
+        153.85000610351562,
+        148.4499969482422,
+        149.10000610351562,
+        44920,
+        168.38837738799572,
+        163.50817972527256,
+        165.34623097887317,
+        161.83255687565338,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        149.0500030517578,
+        150.10000610351562,
+        147.89999389648438,
+        148.5,
+        19941,
+        167.6711863572318,
+        162.89609400649655,
+        164.68559446989775,
+        161.82159083796168,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        148.9499969482422,
+        150.0,
+        144.4499969482422,
+        145.3000030517578,
+        46102,
+        166.9781986569482,
+        162.1727176512709,
+        163.92537519859818,
+        160.42943114381396,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        155.0,
+        155.0,
+        145.14999389648438,
+        146.9499969482422,
+        27802,
+        166.50846537628354,
+        161.50515985696555,
+        163.25967409074107,
+        160.42943114381396,
         "DOWN"
       ]
     ]

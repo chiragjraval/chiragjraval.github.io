@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285206",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "CARRARO",
     "companyName": "Carraro India",
     "screenerCompanyLink": "https://www.screener.in/company/CARRARO/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3535.0,
+    "peRatio": 24.0,
+    "description": "Incorporated in 1997, Carraro India Ltd manufactures axles and transmission systems for agricultural tractors and  construction vehicles [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285206: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -6426,6 +6426,58 @@
         542.4771092630009,
         556.635702824107,
         553.5164412605673,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        642.2999877929688,
+        656.6500244140625,
+        634.3499755859375,
+        650.9500122070312,
+        315566,
+        571.4561019656237,
+        546.0799667658612,
+        560.3343031920648,
+        557.6933647132008,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        653.9500122070312,
+        656.0,
+        620.0499877929688,
+        628.5499877929688,
+        196962,
+        574.771548947364,
+        548.9807519041791,
+        563.0094280783748,
+        557.6933647132008,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        628.0,
+        630.9000244140625,
+        607.0999755859375,
+        609.5999755859375,
+        68709,
+        576.9726656323325,
+        551.259937146601,
+        564.836508372789,
+        557.6933647132008,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        606.2999877929688,
+        627.0,
+        602.25,
+        623.4000244140625,
+        83453,
+        578.9345218820449,
+        553.2595474545775,
+        567.1331168449958,
+        557.6933647132008,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3473",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "TRIDENT",
     "companyName": "Trident",
     "screenerCompanyLink": "https://www.screener.in/company/TRIDENT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 12195.0,
+    "peRatio": 25.4,
+    "description": "Incorporated in 1990, Trident Ltd manufactures, trades, and sells Yarn, Terry Towels & Bed sheets, and Paper & Chemicals [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TRIDENT.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3473: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for TRIDENT.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -84597,6 +84597,58 @@
         24.204062914491356,
         23.760795887127365,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        24.43000030517578,
+        25.010000228881836,
+        24.1299991607666,
+        24.34000015258789,
+        434732,
+        24.723050774623726,
+        23.858381588427903,
+        24.20939378657357,
+        23.760795887127365,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        24.18000030517578,
+        24.59000015258789,
+        24.18000030517578,
+        24.34000015258789,
+        580683,
+        24.71783310317134,
+        23.8709940871239,
+        24.214515604848643,
+        23.760795887127365,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        24.350000381469727,
+        24.709999084472656,
+        23.700000762939453,
+        23.790000915527344,
+        419944,
+        24.717525886751787,
+        23.864288466567647,
+        24.1978679699733,
+        23.760795887127365,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        23.600000381469727,
+        23.860000610351562,
+        23.200000762939453,
+        23.549999237060547,
+        556297,
+        24.683897444540012,
+        23.83823796838615,
+        24.17246135299633,
+        26.25074593430785,
+        "DOWN"
       ]
     ]
   },

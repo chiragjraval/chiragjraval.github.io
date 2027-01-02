@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:463",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "BHARATRAS",
     "companyName": "Bharat Rasayan",
     "screenerCompanyLink": "https://www.screener.in/company/BHARATRAS/",
-    "marketCap": 1538.0,
-    "peRatio": 11.1,
-    "description": "Bharat Rasayan Ltd is engaged in manufacturing Technical Grade Pesticides and Intermediates used in the agro-chemical industry. It was incorporated in 1989. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for BHARATRAS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BHARATRAS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 463: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20482,22 @@
         4.557505626976345,
         1408.3219166625054,
         1295.723638114692,
+        1064.0312686642303,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        919.9000244140625,
+        905.0499877929688,
+        945.9500122070312,
+        886.3499755859375,
+        919.9000244140625,
+        1321.2134789393476,
+        173663,
+        119737.53059947424,
+        5.631985946167819,
+        1390.189685115232,
+        1279.6697689959174,
         1064.0312686642303,
         "DOWN"
       ]

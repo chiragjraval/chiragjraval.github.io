@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3332",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BELDING",
     "companyName": "Belding India",
     "screenerCompanyLink": "https://www.screener.in/company/BELDING/consolidated/",
-    "marketCap": null,
+    "marketCap": 1160.0,
     "peRatio": null,
-    "description": null,
+    "description": "Belding India Ltd (formerly Synthiko Foils Ltd) is a Pune-based engineering and technology group focused on data-centre EPC/modular infrastructure, battery energy storage systems, precision/OEM manufacturing, defence solutions and X-ray security screening. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BELDING.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3332: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BELDING.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -51758,6 +51757,58 @@
         832.1152635294811,
         789.7460559744726,
         805.9113332917024,
+        858.0741523988307,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        765.0,
+        780.0,
+        723.4500122070312,
+        741.0499877929688,
+        882,
+        830.0715277047957,
+        787.1462111208474,
+        803.3677511152814,
+        858.0741523988307,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        742.0499877929688,
+        760.0,
+        737.2999877929688,
+        751.9500122070312,
+        226,
+        827.3236246575487,
+        785.1914572648521,
+        801.3513691973109,
+        858.0741523988307,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        716.7999877929688,
+        750.0,
+        714.9500122070312,
+        749.1500244140625,
+        1790,
+        824.2913256513704,
+        782.4368907919965,
+        799.3042576371836,
+        858.0741523988307,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        735.0,
+        807.9000244140625,
+        719.2000122070312,
+        775.6500244140625,
+        2346,
+        823.6485295244171,
+        779.9570132004293,
+        798.3766406480416,
         858.0741523988307,
         "DOWN"
       ]

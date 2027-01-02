@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285170",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "EIEL",
     "companyName": "Enviro Infra",
     "screenerCompanyLink": "https://www.screener.in/company/EIEL/consolidated/",
-    "marketCap": 2633.0,
-    "peRatio": 15.2,
-    "description": "Established in 2009, Enviro Infra Engineers is engaged in the design, construction, operation, and maintenance of water and Waste-Water Treatment Plants (WWTPs) and water supply projects (WSSPs) for government agencies/entities. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285170: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1776,6 +1778,22 @@
         201.9345192520257,
         183.60808151730149,
         205.70244833781499,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        148.0500030517578,
+        149.00999450683594,
+        155.14999389648438,
+        142.1199951171875,
+        148.0500030517578,
+        188.87297319499393,
+        3208530,
+        10618032.778858569,
+        6.024096385542169,
+        200.09983198318093,
+        181.98109773690487,
+        195.72819654602569,
         "DOWN"
       ]
     ]

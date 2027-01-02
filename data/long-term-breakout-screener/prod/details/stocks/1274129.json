@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274129",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "APEX",
     "companyName": "Apex Frozen Food",
     "screenerCompanyLink": "https://www.screener.in/company/APEX/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1020.0,
+    "peRatio": 21.4,
+    "description": "Incorporated in 1995, Apex Frozen Foods Ltd is in the business of processing and exporting of Shrimps [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274129: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7809,6 +7808,22 @@
         33.22440087145969,
         367.71741551936526,
         328.7078861152945,
+        386.3756179318599,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        320.6499938964844,
+        352.0,
+        360.5,
+        315.3999938964844,
+        320.6499938964844,
+        343.17241301390624,
+        485582,
+        2957717.3456983874,
+        26.52173913043478,
+        367.43437961664506,
+        328.1860079890667,
         386.3756179318599,
         "DOWN"
       ]

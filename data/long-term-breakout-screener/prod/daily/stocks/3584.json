@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3584",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "V2RETAIL",
     "companyName": "V2 Retail",
     "screenerCompanyLink": "https://www.screener.in/company/V2RETAIL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4298.0,
+    "peRatio": 26.2,
+    "description": "Company primarily operates in Tier-II and Tier-III cities, with a chain of “V2 Retail” stores offering apparel and general merchandise, catering to the entire family. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for V2RETAIL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3584: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for V2RETAIL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -62483,6 +62483,58 @@
         149.75891555066767,
         153.2344593793064,
         143.18049649624172,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        122.29000091552734,
+        127.66999816894531,
+        120.27999877929688,
+        121.63999938964844,
+        3941650,
+        156.7614673877723,
+        148.6028795988492,
+        151.99546094833943,
+        143.18049649624172,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        121.0999984741211,
+        121.2699966430664,
+        115.30000305175781,
+        115.80999755859375,
+        4124483,
+        155.369645005627,
+        147.29688444013973,
+        150.5764231683494,
+        137.74279975717064,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        116.7699966430664,
+        117.0,
+        104.6500015258789,
+        108.7300033569336,
+        12308546,
+        153.86495304462204,
+        145.62445765918832,
+        148.9353870973135,
+        132.04202022395845,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        108.0,
+        113.41000366210938,
+        106.5999984741211,
+        112.0,
+        4006483,
+        152.27848444138624,
+        144.09408671075434,
+        147.4869405444777,
+        131.14332013942882,
         "DOWN"
       ]
     ]

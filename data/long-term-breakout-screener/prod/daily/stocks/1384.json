@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1384",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "ICICIBANK",
     "companyName": "ICICI Bank",
     "screenerCompanyLink": "https://www.screener.in/company/ICICIBANK/consolidated/",
-    "marketCap": 1187012.0,
-    "peRatio": 20.1,
-    "description": "ICICI Bank is the second-largest private sector bank in India offering a diversified portfolio of financial products and services to retail, SME and corporate customers. The Bank has an extensive network of branches, ATMs and other touch-points.The ICICI group has presence in businesses like life and general insurance, housing finance, primary dealership, etc, through its subsidiaries and associates. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 1.1:1 on 2017-06-20 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for ICICIBANK.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ICICIBANK.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1384: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79031,6 +79033,58 @@
         1581.9697394065988,
         1553.6114813623162,
         1568.8174809503719,
+        1574.147531118091,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1633.5,
+        1652.5999755859375,
+        1621.300048828125,
+        1646.0,
+        5451873,
+        1584.7395525901024,
+        1556.2659349884264,
+        1571.8442464032985,
+        1574.147531118091,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1650.0,
+        1658.800048828125,
+        1637.199951171875,
+        1642.0999755859375,
+        9577197,
+        1587.6438857759074,
+        1559.4398179760126,
+        1574.5993730379118,
+        1574.147531118091,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1647.0,
+        1659.0,
+        1612.0,
+        1612.0,
+        9000305,
+        1590.4421647650875,
+        1561.5010015847965,
+        1576.0660642913272,
+        1574.147531118091,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1621.9000244140625,
+        1641.0,
+        1618.4000244140625,
+        1623.800048828125,
+        10380805,
+        1592.424824970378,
+        1563.7323358133951,
+        1577.9379852535544,
         1574.147531118091,
         "UP"
       ]

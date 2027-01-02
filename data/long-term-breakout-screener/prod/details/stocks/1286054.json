@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286054",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "INDOMIM",
     "companyName": "Indo-MIM",
     "screenerCompanyLink": "https://www.screener.in/company/INDOMIM/consolidated/",
-    "marketCap": 76303.0,
-    "peRatio": 121.0,
-    "description": "Incorporated in 1996, Indo-MIM Ltd manufactures precision engineering components using metal injection molding (MIM) technology. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286054: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -385,6 +387,22 @@
         null,
         1156.2704468487348,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1504.5,
+        1560.0,
+        1560.0,
+        1459.699951171875,
+        1504.5,
+        null,
+        1561284,
+        null,
+        null,
+        null,
+        null,
+        1156.2704468487348,
+        "UP"
       ]
     ]
   },
@@ -532,10 +550,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1559.9000244140625,
-      "holdWeeks": 1,
-      "returnPct": 7.660984065818388,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1504.5,
+      "holdWeeks": 2,
+      "returnPct": 3.8373921353491713,
       "momentumScore": null,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-09-30",

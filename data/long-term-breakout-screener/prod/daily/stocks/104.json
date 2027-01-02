@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:104",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "AJANTPHARM",
     "companyName": "Ajanta Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/AJANTPHARM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 40804.0,
+    "peRatio": 32.3,
+    "description": "Ajanta Pharma is primarily engaged in development, manufacturing and marketing of speciality pharmaceutical quality finished dosages.(Source : 202003-01 Annual Report Page No:70).",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 104: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79020,6 +79019,58 @@
         3347.861140407326,
         3485.4109667731373,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        3312.800048828125,
+        3328.0,
+        3260.0,
+        3269.10009765625,
+        39568,
+        3393.9625211087873,
+        3310.509118312093,
+        3344.7724720641463,
+        3485.4109667731373,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        3272.0,
+        3318.0,
+        3263.5,
+        3291.199951171875,
+        63461,
+        3390.9835987123643,
+        3308.665623476325,
+        3342.6715888919007,
+        3485.4109667731373,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        3291.199951171875,
+        3353.5,
+        3291.199951171875,
+        3326.800048828125,
+        172417,
+        3389.5136536648206,
+        3307.9806951506603,
+        3342.0491755560665,
+        3485.4109667731373,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3326.800048828125,
+        3355.39990234375,
+        3286.199951171875,
+        3324.60009765625,
+        103552,
+        3388.175859495367,
+        3307.126548327963,
+        3341.364897991368,
+        3485.4109667731373,
+        "DOWN"
       ]
     ]
   },
@@ -79035,7 +79086,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.5277778112259508,
-      "observedAdjCloseRatio": 1.5277779720926927,
+      "observedAdjCloseRatio": 1.5277778891267566,
       "symbol": "AJANTPHARM.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -79048,7 +79099,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.6664906556115071,
       "observedCloseRatio": 0.6666665615785909,
-      "observedAdjCloseRatio": 0.6666665980709301,
+      "observedAdjCloseRatio": 0.6666664265816135,
       "symbol": "AJANTPHARM.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

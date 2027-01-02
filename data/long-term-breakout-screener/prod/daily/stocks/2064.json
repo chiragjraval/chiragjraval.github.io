@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2064",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PGHL",
     "companyName": "P & G Health Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/PGHL/",
-    "marketCap": 9461.0,
-    "peRatio": 26.6,
-    "description": "Procter & Gamble Health Ltd, formerly Merck Ltd, manufactures and markets vitamins, minerals, supplements and other healthcare products under brands including Neurobion, Livogen, Seven Seas, Evion, Polybion and Nasivion. It is part of the US-based P&G Group and operates a plant at Usgaon, Goa [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2064: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87480,6 +87481,58 @@
         5750.598056635139,
         5611.014359908682,
         5678.088645068031,
+        5441.228955092595,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        5716.60009765625,
+        5747.2998046875,
+        5681.0,
+        5687.5,
+        131,
+        5750.468713421506,
+        5613.758894814225,
+        5678.457717810461,
+        5441.228955092595,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        5733.5,
+        5763.60009765625,
+        5676.0,
+        5727.75,
+        321,
+        5750.983669666006,
+        5616.199722468569,
+        5680.39074848456,
+        5441.228955092595,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        5759.4501953125,
+        5761.2001953125,
+        5677.9501953125,
+        5742.2998046875,
+        315,
+        5751.384317730574,
+        5618.62130963892,
+        5682.818554610167,
+        5441.228955092595,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        5725.4501953125,
+        5831.89990234375,
+        5719.5498046875,
+        5802.75,
+        727,
+        5754.541791636973,
+        5622.579289836904,
+        5687.521748547023,
         5441.228955092595,
         "UP"
       ]

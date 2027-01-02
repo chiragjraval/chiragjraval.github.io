@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:28",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "ABBOTINDIA",
     "companyName": "Abbott India",
     "screenerCompanyLink": "https://www.screener.in/company/ABBOTINDIA/",
-    "marketCap": 56822.0,
-    "peRatio": 34.4,
+    "marketCap": 58140.0,
+    "peRatio": 35.2,
     "description": "Abbott India Ltd is one of the leading multinational pharmaceutical companies in India and sells its products through independent distributors primarily within India. [1] It was established in 1944. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20386,6 +20386,22 @@
         26503.625965084015,
         28651.01296191149,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        27390.0,
+        26770.0,
+        27495.0,
+        26600.0,
+        27390.0,
+        27112.37662730251,
+        41969,
+        41933.75832989913,
+        57.63974921089769,
+        27739.19998882142,
+        26507.40533900229,
+        28651.01296191149,
+        "DOWN"
       ]
     ]
   },
@@ -23729,7 +23745,7 @@
       "boundaryDate": "2010-01-08",
       "splitRatio": 0.35914861662202285,
       "observedCloseRatio": 0.3470879877366984,
-      "observedAdjCloseRatio": 0.3470880606195453,
+      "observedAdjCloseRatio": 0.34708799952993014,
       "symbol": "ABBOTINDIA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1863,

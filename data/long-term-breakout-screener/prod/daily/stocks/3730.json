@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3730",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "WEBELSOLAR",
     "companyName": "Websol Energy",
     "screenerCompanyLink": "https://www.screener.in/company/WEBELSOLAR/",
-    "marketCap": 2783.0,
-    "peRatio": 8.01,
-    "description": "Websol Energy System Limited is engaged in the business of manufacturing photovoltaic crystalline solar cells and related modules in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 2 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for WEBELSOLAR.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for WEBELSOLAR.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3730: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80306,6 +80308,58 @@
         67.52300896273064,
         69.0100393429451,
         73.23528290804717,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        64.5,
+        64.5,
+        62.29999923706055,
+        63.709999084472656,
+        93121,
+        70.56684462169197,
+        67.31818505192005,
+        68.80219462692659,
+        73.23528290804717,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        63.90999984741211,
+        64.4000015258789,
+        62.9900016784668,
+        63.31999969482422,
+        59111,
+        70.32500763754244,
+        67.14845237060817,
+        68.58720659037355,
+        73.0800135594817,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        63.060001373291016,
+        63.720001220703125,
+        59.61000061035156,
+        60.130001068115234,
+        157674,
+        70.06598777805856,
+        66.85282681138241,
+        68.25555147185364,
+        71.34451186021079,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        60.13999938964844,
+        62.38999938964844,
+        59.709999084472656,
+        62.08000183105469,
+        151490,
+        69.7649686255719,
+        66.57271592013106,
+        68.01337305456741,
+        70.56555917882838,
         "DOWN"
       ]
     ]

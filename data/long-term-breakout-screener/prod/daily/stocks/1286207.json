@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286207",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "ORIENTCABL",
     "companyName": "Orient Cables",
     "screenerCompanyLink": "https://www.screener.in/company/ORIENTCABL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3704.0,
+    "peRatio": 68.8,
+    "description": "Incorporated in September 2005, Orient Cables (India) Limited is a manufacturer of networking cables and passive networking equipment. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286207: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -758,6 +758,58 @@
         357.2446516631938,
         365.6113962792373,
         379.90112910203163,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        340.04998779296875,
+        350.0,
+        338.0,
+        339.3999938964844,
+        87632,
+        373.54531856617587,
+        356.48995944110777,
+        364.5834981465803,
+        379.90112910203163,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        334.75,
+        341.3999938964844,
+        328.70001220703125,
+        329.70001220703125,
+        295791,
+        372.284717598737,
+        355.40015758879105,
+        363.2155183058137,
+        372.1519096593155,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        329.70001220703125,
+        334.1000061035156,
+        312.1499938964844,
+        316.8999938964844,
+        333089,
+        370.7872779322578,
+        353.70407273811236,
+        361.39922323093805,
+        363.1017196089113,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        316.04998779296875,
+        328.3999938964844,
+        316.04998779296875,
+        319.8999938964844,
+        268214,
+        369.12503149948236,
+        352.22744195594987,
+        359.7718024727242,
+        361.90904032380143,
         "DOWN"
       ]
     ]

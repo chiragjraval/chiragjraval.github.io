@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1633",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "JKLAKSHMI",
     "companyName": "JK Lakshmi Cem.",
     "screenerCompanyLink": "https://www.screener.in/company/JKLAKSHMI/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6076.0,
+    "peRatio": 18.8,
+    "description": "JK Lakshmi Cement Ltd, a part of the JK group , is a manufacturer and supplier of Cement and related products like RMC & AAC Blocks in different states in India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for JKLAKSHMI.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1633: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for JKLAKSHMI.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -65851,6 +65851,58 @@
         522.4873054343774,
         517.6538403005029,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        518.3499755859375,
+        518.5,
+        506.1000061035156,
+        507.8999938964844,
+        38064,
+        527.8585310983701,
+        515.1060260536951,
+        521.9152540015189,
+        549.0876934173721,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        510.0,
+        511.70001220703125,
+        498.0,
+        500.1499938964844,
+        42654,
+        527.2248636908666,
+        514.4352015025698,
+        521.0617143895568,
+        542.0689310946779,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        500.29998779296875,
+        509.79998779296875,
+        487.8500061035156,
+        490.04998779296875,
+        54441,
+        526.5415352242825,
+        513.392644820254,
+        519.8455682485142,
+        538.9070239471241,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        490.20001220703125,
+        494.29998779296875,
+        480.0,
+        484.20001220703125,
+        72760,
+        525.2771608152113,
+        512.0831293371068,
+        518.4477033057109,
+        527.5138145333688,
+        "DOWN"
       ]
     ]
   },

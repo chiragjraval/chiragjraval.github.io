@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:756",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "DLINKINDIA",
     "companyName": "D-Link India",
     "screenerCompanyLink": "https://www.screener.in/company/DLINKINDIA/consolidated/",
-    "marketCap": 1423.0,
-    "peRatio": 12.9,
+    "marketCap": 1473.0,
+    "peRatio": 13.4,
     "description": "D-Link (India) Ltd is primarily engaged in marketing and distribution of networking products. It operates through a distribution network with a wide range of product portfolio and solutions with a nationwide reach across India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -54617,6 +54618,58 @@
         403.3216748970752,
         408.0534844005276,
         425.15836388886964,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        405.5,
+        405.5,
+        398.0,
+        400.75,
+        29872,
+        413.2322485025923,
+        403.11298176385657,
+        407.76707324756575,
+        425.15836388886964,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        398.0,
+        403.6000061035156,
+        397.0,
+        397.5,
+        27478,
+        412.8545135065501,
+        402.87325698880335,
+        407.36444292413177,
+        425.15836388886964,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        398.95001220703125,
+        402.5,
+        388.04998779296875,
+        391.8999938964844,
+        52573,
+        412.4484541533521,
+        402.2919523144569,
+        406.75799394265545,
+        425.15836388886964,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        393.8999938964844,
+        398.04998779296875,
+        388.25,
+        396.20001220703125,
+        30716,
+        411.8838084137292,
+        401.7412875178116,
+        406.3439554432192,
+        423.13777582728267,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:678",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "COCKERILL",
     "companyName": "John Cockerill",
     "screenerCompanyLink": "https://www.screener.in/company/COCKERILL/consolidated/",
-    "marketCap": null,
+    "marketCap": 3723.0,
     "peRatio": null,
-    "description": null,
+    "description": "John Cockerill India Limited, incorporated in 1986 as Flat Products Equipment India Ltd., became part of the Belgium-based John Cockerill Group in 2008 and is engaged in designing, manufacturing, and installing equipment such as cold-rolling mills, galvanising lines, pickling lines, and processing systems for ferrous and non-ferrous industries globally. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 678: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85870,6 +85870,58 @@
         7502.283797075723,
         7405.516891044387,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        7400.0498046875,
+        7400.10009765625,
+        7070.0,
+        7092.5498046875,
+        653,
+        7629.307416932464,
+        7387.856042069877,
+        7486.215797374224,
+        8003.249254622819,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        7104.10009765625,
+        7182.25,
+        7027.25,
+        7126.14990234375,
+        205,
+        7611.775753523348,
+        7373.714628655372,
+        7472.095566196559,
+        7842.629285215224,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        7126.2001953125,
+        7144.5498046875,
+        6970.0,
+        7047.7001953125,
+        294,
+        7593.453167294491,
+        7357.882682433592,
+        7455.452610475616,
+        7773.731200443702,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        7009.4501953125,
+        7430.0,
+        6952.64990234375,
+        7396.85009765625,
+        429,
+        7587.043239165296,
+        7341.991200861442,
+        7453.154472717994,
+        7773.731200443702,
+        "DOWN"
       ]
     ]
   },

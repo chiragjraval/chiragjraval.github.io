@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1622",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "JINDALPHOT",
     "companyName": "Jindal Photo",
     "screenerCompanyLink": "https://www.screener.in/company/JINDALPHOT/consolidated/",
-    "marketCap": 1141.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 1986, Jindal Photo Ltd  holds Investments in the Securities of Group Companies and provides Management Consultancy [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1622: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -18176,6 +18177,22 @@
         56.92990167265717,
         1149.1915015701222,
         1066.5386193173686,
+        1259.0461669626231,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1120.4000244140625,
+        1116.5999755859375,
+        1129.0,
+        1082.0,
+        1120.4000244140625,
+        1103.5662884655862,
+        5947,
+        53104.27249203657,
+        46.49031189535878,
+        1148.399677979137,
+        1067.1449479715895,
         1259.0461669626231,
         "DOWN"
       ]

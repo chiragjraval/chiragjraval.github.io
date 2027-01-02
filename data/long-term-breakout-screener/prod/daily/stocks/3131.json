@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3131",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "SOUTHBANK",
     "companyName": "South Ind.Bank",
     "screenerCompanyLink": "https://www.screener.in/company/SOUTHBANK/",
-    "marketCap": 12504.0,
-    "peRatio": 7.88,
+    "marketCap": 12094.0,
+    "peRatio": 7.63,
     "description": "Established in 1929, South Indian Bank was the first ‘scheduled bank’ amongst the private banks in Kerala. It has strong presence in south India and particularly in Kerala. South Indian Bank provides retail and corporate banking, para banking activities such as debit card, third party financial product distribution, in addition to Treasury and Foreign Exchange Business. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Yahoo split 1.25:1 on 2008-10-16 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for SOUTHBANK.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -91058,6 +91059,58 @@
         53.38396976529345,
         54.10897391312384,
         53.05195953254145,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        47.0,
+        47.869998931884766,
+        46.02000045776367,
+        47.0099983215332,
+        12810964,
+        54.994048171620456,
+        53.09518665519424,
+        53.83058271345362,
+        53.00076405230977,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        47.22999954223633,
+        48.08000183105469,
+        46.79999923706055,
+        47.720001220703125,
+        12054446,
+        54.72290909944141,
+        52.84831656036547,
+        53.590952066679094,
+        53.00076405230977,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        48.099998474121094,
+        49.2400016784668,
+        46.279998779296875,
+        46.54999923706055,
+        12624036,
+        54.50789312214829,
+        52.5907354709118,
+        53.31483626943915,
+        53.00076405230977,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        47.0,
+        47.15999984741211,
+        44.959999084472656,
+        45.900001525878906,
+        17315065,
+        54.219740444707654,
+        52.29149090673772,
+        53.02405843635836,
+        52.24489332454764,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285737",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "CANHLIFE",
     "companyName": "Canara HSBC",
     "screenerCompanyLink": "https://www.screener.in/company/CANHLIFE/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 11250.0,
+    "peRatio": 84.2,
+    "description": "Canara HSBC Life Insurance is an Indian life insurance company, headquartered in Gurugram. In 2008, Canara HSBC Life Insurance  was a JV between Canara Bank (51%), HSBC Insurance (Asia Pacific) Holdings Limited (26%) and PNB (23%). In 2022, the company renamed itself as Canara HSBC Life Insurance after the exit of its third partner, PNB. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285737: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3840,6 +3840,58 @@
         129.94607778588045,
         118.70821447991551,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        120.48999786376953,
+        123.12999725341797,
+        119.63999938964844,
+        120.72000122070312,
+        360182,
+        132.22517336135598,
+        127.60481748183068,
+        129.58427086175584,
+        118.70821447991551,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        121.88999938964844,
+        123.3499984741211,
+        119.80000305175781,
+        121.06999969482422,
+        663156,
+        131.87712728734678,
+        127.29874632771018,
+        129.25037787481736,
+        118.70821447991551,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        121.06999969482422,
+        123.88999938964844,
+        116.6500015258789,
+        117.58000183105469,
+        242422,
+        131.56390658547627,
+        126.88114849234425,
+        128.79271606917962,
+        133.3297313834749,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        118.01000213623047,
+        120.94999694824219,
+        115.75,
+        120.16999816894531,
+        532325,
+        131.1476748349965,
+        126.44463286519351,
+        128.45457026917043,
+        131.66375539173384,
+        "DOWN"
       ]
     ]
   },

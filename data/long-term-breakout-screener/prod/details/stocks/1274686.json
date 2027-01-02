@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274686",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "SWSOLAR",
     "companyName": "Sterling & Wils.",
     "screenerCompanyLink": "https://www.screener.in/company/SWSOLAR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3401.0,
+    "peRatio": 14.8,
+    "description": "Sterling and Wilson Solar Ltd is one of the leading end-to-end solar engineering, procurement and construction (EPC) solutions provider globally and is also engaged in the operation and maintenance (O&M) of solar power projects. The company is backed by strong parentage of the Reliance Industries",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274686: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -6179,6 +6178,22 @@
         187.1014928473242,
         190.73260950596128,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        142.35000610351562,
+        150.5,
+        150.99000549316406,
+        138.22999572753906,
+        142.35000610351562,
+        191.5743133919531,
+        2656208,
+        9231053.158618925,
+        8.938547486033519,
+        203.47307514820062,
+        185.1849635485091,
+        190.73260950596128,
+        "DOWN"
       ]
     ]
   },
@@ -6998,6 +7013,12 @@
     {
       "peakDate": "2026-06-25",
       "peakPrice": 260.79998779296875,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 178.75,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

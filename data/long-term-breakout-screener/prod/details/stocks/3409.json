@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3409",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "THANGAMAYL",
     "companyName": "Thangamayil Jew.",
     "screenerCompanyLink": "https://www.screener.in/company/THANGAMAYL/",
-    "marketCap": 10879.0,
-    "peRatio": 27.6,
-    "description": "Thangamayil Jewellery Limited operates a chain of retail jewellery stores across several districts in Tamil Nadu, a state that have the largest share (40%) of India's total gold consumption. The company primarily deals with four product lines, i.e., Gold, Silver, Diamonds and Platinum; the sale of gold being a predominant source of its income. TMJL has also established four manufacturing units that employ in-house goldsmiths to craft designer jewellery, which are in vogue with the current trends in the marketplace. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for THANGAMAYL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for THANGAMAYL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3409: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14115,6 +14116,22 @@
         4499.710426573952,
         4056.131686439414,
         4655.967061421072,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        3425.699951171875,
+        3425.10009765625,
+        3579.89990234375,
+        3375.10009765625,
+        3425.699951171875,
+        4215.195083092061,
+        156500,
+        596229.5844012931,
+        0.0585480093676815,
+        4463.639425623748,
+        4029.4245653106623,
+        4619.630340630527,
         "DOWN"
       ]
     ]

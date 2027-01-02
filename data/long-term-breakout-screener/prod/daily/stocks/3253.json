@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3253",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SUNDARMFIN",
     "companyName": "Sundaram Finance",
     "screenerCompanyLink": "https://www.screener.in/company/SUNDARMFIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 44929.0,
+    "peRatio": 19.5,
+    "description": "Sundaram Finance is a registered deposit taking NBFC established in 1954. The Co. is engaged in retail finance across multiple domains like Vehicle finance, Home Finance, Mutual Funds, General insurance and Financial service distribution [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SUNDARMFIN.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3253: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SUNDARMFIN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79031,58 @@
         4285.274492198434,
         4163.007906270462,
         4224.090146337026,
+        3976.783393347565,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        4051.699951171875,
+        4090.0,
+        4016.300048828125,
+        4065.199951171875,
+        37254,
+        4277.616668974966,
+        4157.254656958998,
+        4217.859158291334,
+        3976.783393347565,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        4065.199951171875,
+        4135.0,
+        4042.300048828125,
+        4081.0,
+        38566,
+        4272.023858426928,
+        4152.746633110728,
+        4212.492132475988,
+        3976.783393347565,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        4069.89990234375,
+        4134.7998046875,
+        4015.300048828125,
+        4027.5,
+        35047,
+        4266.642522986167,
+        4147.356570981999,
+        4205.237539045557,
+        3976.783393347565,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        4010.0,
+        4060.0,
+        3982.5,
+        4050.89990234375,
+        29433,
+        4258.538894633768,
+        4140.891607414077,
+        4199.18508270431,
         3976.783393347565,
         "UP"
       ]

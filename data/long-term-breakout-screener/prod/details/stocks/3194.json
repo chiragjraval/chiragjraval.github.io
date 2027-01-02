@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3194",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "STEELXIND",
     "companyName": "Steel Exchange",
     "screenerCompanyLink": "https://www.screener.in/company/STEELXIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1178.0,
+    "peRatio": 24.9,
+    "description": "Incorporated in 1999, Steel Exchange India Ltd manufactures steel products, trading of related products and generation and sale of power [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for STEELXIND.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3194: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for STEELXIND.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -18388,6 +18387,22 @@
         9.857189707362457,
         8.942848922146776,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        8.529999732971191,
+        8.960000038146973,
+        9.039999961853027,
+        8.300000190734863,
+        8.529999732971191,
+        10.26978719629681,
+        1047718,
+        1487187.0028353832,
+        15.376500060297484,
+        10.87224544417403,
+        9.796123451808434,
+        11.941720059084915,
+        "DOWN"
       ]
     ]
   },
@@ -21937,10 +21952,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 8.960000038146973,
-      "holdWeeks": 29,
-      "returnPct": -31.18279782544684,
+      "exitDate": "2027-01-01",
+      "exitPrice": 8.529999732971191,
+      "holdWeeks": 30,
+      "returnPct": -34.48541142035941,
       "momentumScore": 83.5312035391812,
       "fundamentalsScore": 51.875,
       "fundamentalsQuarter": "2026-03-31",
@@ -22015,10 +22030,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 8.960000038146973,
-      "holdWeeks": 34,
-      "returnPct": -10.130393197901377,
+      "exitDate": "2027-01-01",
+      "exitPrice": 8.529999732971191,
+      "holdWeeks": 35,
+      "returnPct": -14.443334959776855,
       "momentumScore": 53.750703600144604,
       "fundamentalsScore": 51.875,
       "fundamentalsQuarter": "2026-03-31",

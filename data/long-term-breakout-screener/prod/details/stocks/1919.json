@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1919",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "LTFOODS",
     "companyName": "L T Foods",
     "screenerCompanyLink": "https://www.screener.in/company/LTFOODS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 14316.0,
+    "peRatio": 21.8,
+    "description": "LT Foods Ltd. is a leading Indian-origin global FMCG company in the food and consumer goods space. It is a leading player globally in the specialty Rice and rice-based foods business for over the last 70 years. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for LTFOODS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1919: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for LTFOODS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16756,6 +16755,22 @@
         46.218074656188605,
         424.0632826872938,
         394.8272147772923,
+        372.1720892188621,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        410.29998779296875,
+        410.1499938964844,
+        415.0,
+        400.75,
+        410.29998779296875,
+        408.8679441474576,
+        77613,
+        383612.99780713604,
+        50.0,
+        423.7078598368117,
+        395.05948086445727,
         372.1720892188621,
         "UP"
       ]

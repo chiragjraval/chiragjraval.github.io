@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285507",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "KALPATARU",
     "companyName": "Kalpat.",
     "screenerCompanyLink": "https://www.screener.in/company/KALPATARU/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4932.0,
+    "peRatio": 93.4,
+    "description": "Founded in 1988, Kalpataru Limited is a real estate development company based in Mumbai, Maharashtra. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285507: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4815,6 +4814,58 @@
         245.74179809233488,
         248.47815512512392,
         258.01057111049147,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        240.1999969482422,
+        241.52000427246094,
+        234.75,
+        235.63999938964844,
+        11444,
+        252.97181461865998,
+        245.31074718675313,
+        247.9746980374582,
+        257.98651824138574,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        235.89999389648438,
+        239.60000610351562,
+        231.0,
+        231.57000732421875,
+        10037,
+        252.44742997100727,
+        244.7495414147236,
+        247.33137683301746,
+        255.74636937745223,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        233.4499969482422,
+        233.4499969482422,
+        225.0,
+        226.0,
+        14637,
+        251.70243259756552,
+        243.97504959453838,
+        246.4948522513305,
+        250.16172725171873,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        226.60000610351562,
+        232.0,
+        225.00999450683594,
+        231.19000244140625,
+        17065,
+        250.92978818197471,
+        243.23132194404025,
+        245.89466206270603,
+        249.44505480120506,
         "DOWN"
       ]
     ]

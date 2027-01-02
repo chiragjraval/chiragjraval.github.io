@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1212",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "GRMOVER",
     "companyName": "GRM Overseas",
     "screenerCompanyLink": "https://www.screener.in/company/GRMOVER/consolidated/",
-    "marketCap": 1618.0,
-    "peRatio": 20.2,
-    "description": "Incorporated in 1995, GRM Overseas Ltd is in the business of milling, processing and marketing of branded /nonbranded basmati rice in the domestic and overseas market [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GRMOVER.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GRMOVER.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1212: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -71375,6 +71376,58 @@
         84.62542584938224,
         80.27643935847632,
         82.21443409758201,
+        71.13201929816387,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        79.45999908447266,
+        81.0,
+        77.68000030517578,
+        78.62000274658203,
+        346839,
+        84.48325228666137,
+        80.1746182191312,
+        82.07347600538593,
+        71.13201929816387,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        78.0999984741211,
+        81.86000061035156,
+        77.22000122070312,
+        78.54000091552734,
+        446556,
+        84.38037967190412,
+        80.05875088585952,
+        81.93490835480323,
+        71.13201929816387,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        78.69000244140625,
+        79.11000061035156,
+        72.80000305175781,
+        73.62999725341797,
+        1265910,
+        84.17369814007853,
+        79.77409410805161,
+        81.60922556651362,
+        71.13201929816387,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        73.87000274658203,
+        77.87999725341797,
+        73.12999725341797,
+        77.44000244140625,
+        285227,
+        83.92688634060164,
+        79.51354129022283,
+        81.44572662043097,
         71.13201929816387,
         "UP"
       ]

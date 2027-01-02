@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:523",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "LINDEINDIA",
     "companyName": "Linde India",
     "screenerCompanyLink": "https://www.screener.in/company/LINDEINDIA/",
-    "marketCap": 52874.0,
-    "peRatio": 107.0,
-    "description": "Linde India Limited, a subsidiary of BOC Group,UK (owns 75% stake in the co), is primarily engaged in manufacture of industrial and medical gases and construction of cryogenic and non cryogenic air separation plants. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 523: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -114404,6 +114406,58 @@
         6336.460926848403,
         6407.421816831859,
         6589.134522634123,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        6100.0498046875,
+        6220.0,
+        6100.0498046875,
+        6201.35009765625,
+        982,
+        6497.298028882756,
+        6327.189902449936,
+        6399.34057294262,
+        6589.134522634123,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        6144.85009765625,
+        6190.0,
+        6086.2001953125,
+        6098.89990234375,
+        400,
+        6485.247125789315,
+        6317.739325699448,
+        6387.558585860312,
+        6589.134522634123,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        6064.0,
+        6064.0,
+        5755.0,
+        5780.25,
+        2280,
+        6468.727630660323,
+        6295.67111684849,
+        6363.742562885398,
+        6429.499493454545,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        5802.0,
+        5927.4501953125,
+        5794.2998046875,
+        5851.5498046875,
+        1272,
+        6447.5010645682505,
+        6276.009496763746,
+        6343.656572367833,
+        6373.034602702841,
         "DOWN"
       ]
     ]

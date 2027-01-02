@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1533",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "INVPRECQ",
     "companyName": "Inv.& Prec.Cast.",
     "screenerCompanyLink": "https://www.screener.in/company/INVPRECQ/consolidated/",
-    "marketCap": 1474.0,
-    "peRatio": 83.3,
-    "description": "Incorporated in 1975, Investment & Precision Castings Ltd is engaged in the production of investment castings [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for INVPRECQ.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for INVPRECQ.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1533: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79034,6 +79035,58 @@
         1421.9788060938943,
         1380.7964156769162,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1492.800048828125,
+        1492.800048828125,
+        1448.550048828125,
+        1468.300048828125,
+        850,
+        1453.606136936546,
+        1391.093839011393,
+        1423.7953254168053,
+        1380.7964156769162,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1494.949951171875,
+        1494.949951171875,
+        1375.0,
+        1395.9000244140625,
+        50118,
+        1455.2274629849903,
+        1390.4627080697699,
+        1422.7013920441486,
+        1380.7964156769162,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1405.050048828125,
+        1448.949951171875,
+        1287.1500244140625,
+        1332.6500244140625,
+        3492,
+        1454.9812860511427,
+        1386.4112302793499,
+        1419.1699658625766,
+        1604.9779557296806,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1336.25,
+        1401.4000244140625,
+        1301.550048828125,
+        1374.800048828125,
+        573,
+        1452.8800601045905,
+        1383.0833408106746,
+        1417.4299691161275,
+        1594.6652004399157,
+        "DOWN"
       ]
     ]
   },

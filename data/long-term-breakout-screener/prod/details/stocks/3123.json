@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3123",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SOMANYCERA",
     "companyName": "Somany Ceramics",
     "screenerCompanyLink": "https://www.screener.in/company/SOMANYCERA/consolidated/",
-    "marketCap": 1991.0,
-    "peRatio": 14.4,
-    "description": "Somany Ceramics Ltd is engaged in manufacturing and trading of complete decor solutions, its products include ceramic wall and floor tiles, polished vitrified tiles, glazed vitrified tiles, sanitary-ware, bath fittings and allied products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SOMANYCERA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SOMANYCERA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3123: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22562,6 +22563,22 @@
         536.1957412288873,
         494.83971774723346,
         621.854149218462,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        454.20001220703125,
+        491.1000061035156,
+        492.20001220703125,
+        446.70001220703125,
+        454.20001220703125,
+        510.7779901320388,
+        29236,
+        36938.938578514106,
+        26.25476437916341,
+        534.470418522148,
+        492.95188615742165,
+        598.033751996811,
         "DOWN"
       ]
     ]

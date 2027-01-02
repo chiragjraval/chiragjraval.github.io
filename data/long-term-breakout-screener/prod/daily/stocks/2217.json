@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2217",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "NAVINFLUOR",
     "companyName": "Navin Fluo.Intl.",
     "screenerCompanyLink": "https://www.screener.in/company/NAVINFLUOR/consolidated/",
-    "marketCap": 60851.0,
-    "peRatio": 66.4,
-    "description": "Navin Fluorine International Ltd is primary engaged in producing refrigeration gases, inorganic fluorides, specialty organofluorines and offers contract research and manufacturing services. [1] Its portfolio includes 50+ fluorinated compounds developed over the years. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NAVINFLUOR.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for NAVINFLUOR.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2217: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -74780,6 +74782,58 @@
         10459.193354088566,
         10154.205248915654,
         10330.457612508508,
+        11029.163689831548,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        12000.0,
+        12088.0498046875,
+        11811.0,
+        11859.650390625,
+        8820,
+        10523.070077641465,
+        10219.177592095433,
+        10390.42595674837,
+        11029.163689831548,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        11900.0,
+        11971.0,
+        11615.2001953125,
+        11648.0498046875,
+        8178,
+        10579.851643224154,
+        10273.923576535319,
+        10439.744539020492,
+        11029.163689831548,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        11776.599609375,
+        11790.0,
+        11461.5,
+        11669.2001953125,
+        22049,
+        10627.308441529089,
+        10320.495200984913,
+        10487.95848632606,
+        11029.163689831548,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        11562.0498046875,
+        11607.0,
+        10904.25,
+        11145.0,
+        16739,
+        10665.727718331871,
+        10343.387546044329,
+        10513.724820195628,
         11029.163689831548,
         "UP"
       ]

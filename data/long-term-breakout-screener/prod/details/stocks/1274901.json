@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274901",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "WINDLAS",
     "companyName": "Windlas Biotech",
     "screenerCompanyLink": "https://www.screener.in/company/WINDLAS/",
-    "marketCap": 1899.0,
-    "peRatio": 28.5,
-    "description": "Windlas Biotech Ltd is a leading domestic pharmaceutical formulations contract development and manufacturing organization (CDMO). The company manufactures both solid and liquid pharmaceutical dosage forms and provides a comprehensive range of CDMO services ranging from product discovery, product development, and commercial manufacturing of generic products, including complex generics. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274901: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4513,6 +4514,22 @@
         957.1397079700047,
         878.1965772533815,
         1142.1882769501349,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        898.0,
+        924.3499755859375,
+        928.9500122070312,
+        875.5999755859375,
+        898.0,
+        913.704238724866,
+        71962,
+        404957.2540066085,
+        38.976377952755904,
+        956.03422970479,
+        878.0947497370112,
+        1133.6844486447699,
         "DOWN"
       ]
     ]

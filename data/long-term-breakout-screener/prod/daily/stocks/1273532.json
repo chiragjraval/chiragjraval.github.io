@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273532",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SAKAR",
     "companyName": "Sakar Healthcare",
     "screenerCompanyLink": "https://www.screener.in/company/SAKAR/",
-    "marketCap": 2213.0,
-    "peRatio": 51.7,
-    "description": "Incorporated in 2004, Sakar Healthcare Ltd is in the business of manufacturing Research & Development of Pharmaceutical products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1273532: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -31412,6 +31413,58 @@
         979.7940979075036,
         1001.9586378659843,
         1109.6664693876223,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        980.4000244140625,
+        998.0,
+        972.0499877929688,
+        980.75,
+        37138,
+        1028.2664294677281,
+        979.4904073147768,
+        1001.1269265771223,
+        1109.6664693876223,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        975.5,
+        1028.9000244140625,
+        972.4000244140625,
+        1009.5,
+        104062,
+        1028.2912763283687,
+        979.2123530833763,
+        1001.4552823976273,
+        1109.6664693876223,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1010.0,
+        1020.0,
+        950.0,
+        974.0,
+        99384,
+        1027.9661282370603,
+        978.0667706095185,
+        1000.378604656544,
+        1109.6664693876223,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        980.5499877929688,
+        988.8499755859375,
+        951.0499877929688,
+        984.5999755859375,
+        37760,
+        1026.432161466428,
+        977.0072889304381,
+        999.7598348890692,
+        1106.8227103054214,
         "DOWN"
       ]
     ]

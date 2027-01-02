@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:163",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "AMBUJACEM",
     "companyName": "Ambuja Cements",
     "screenerCompanyLink": "https://www.screener.in/company/AMBUJACEM/consolidated/",
-    "marketCap": 82421.0,
-    "peRatio": 27.3,
+    "marketCap": 79974.0,
+    "peRatio": 26.5,
     "description": "Ambuja Cements Ltd. is among the leading cement companies in India. It is a member of the Adani Group. Currently, Ambuja Cement has a cement capacity of 31 million tonnes with six integrated cement manufacturing plants and eight cement grinding units across the country. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for AMBUJACEM.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20483,22 @@
         411.1739688779448,
         401.69479262348733,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        320.0,
+        328.8500061035156,
+        340.25,
+        316.04998779296875,
+        320.0,
+        417.55581259408785,
+        32501384,
+        14443806.36959688,
+        1.5975206687516657,
+        432.42434974266655,
+        407.443616678534,
+        400.90280817315033,
+        "DOWN"
       ]
     ]
   },
@@ -21994,6 +22010,12 @@
     {
       "peakDate": "2026-08-07",
       "peakPrice": 450.5,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 405.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

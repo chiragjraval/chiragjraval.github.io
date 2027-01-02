@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3630",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "VENKEYS",
     "companyName": "Venky's (India)",
     "screenerCompanyLink": "https://www.screener.in/company/VENKEYS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1929.0,
+    "peRatio": 8.99,
+    "description": "Venky’s India Ltd, a part of the VH group, is majorly engaged in poultry breeding and chicken meat processing. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VENKEYS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3630: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for VENKEYS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87471,6 +87470,58 @@
         1422.2534220436278,
         1437.6047176650475,
         1397.4246893965442,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1306.0,
+        1325.0,
+        1291.75,
+        1296.550048828125,
+        8216,
+        1457.4164705374212,
+        1417.135640787015,
+        1432.073162024384,
+        1397.4246893965442,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1293.300048828125,
+        1298.050048828125,
+        1281.0,
+        1284.3499755859375,
+        996,
+        1451.1668069409782,
+        1411.7969882071322,
+        1426.280095889543,
+        1379.7328440475453,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1284.550048828125,
+        1290.6500244140625,
+        1256.8499755859375,
+        1264.449951171875,
+        1581,
+        1444.872031155609,
+        1405.720634771007,
+        1419.9338157045365,
+        1365.077052318572,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1279.699951171875,
+        1335.0,
+        1257.8499755859375,
+        1325.0,
+        3927,
+        1440.5633240514674,
+        1399.9217853912005,
+        1416.2109209710254,
+        1365.077052318572,
         "DOWN"
       ]
     ]

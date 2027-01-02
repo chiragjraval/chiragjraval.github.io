@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3783",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "YESBANK",
     "companyName": "Yes Bank",
     "screenerCompanyLink": "https://www.screener.in/company/YESBANK/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 66240.0,
+    "peRatio": 15.8,
+    "description": "Incorporated in 2003, Yes Bank Ltd is engaged in providing a wide range of banking and financial services [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for YESBANK.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3783: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for YESBANK.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17955,6 +17955,22 @@
         19.73208368856831,
         20.160424767587877,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        21.020000457763672,
+        20.600000381469727,
+        22.049999237060547,
+        19.75,
+        21.020000457763672,
+        20.39570518629231,
+        2068611739,
+        587642503.2069229,
+        26.02590439265163,
+        21.11648606673799,
+        19.73278628901661,
+        16.332130385020175,
+        "UP"
       ]
     ]
   },

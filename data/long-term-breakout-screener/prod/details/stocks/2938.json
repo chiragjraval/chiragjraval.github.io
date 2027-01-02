@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2938",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "VIYASH",
     "companyName": "Viyash Scientific",
     "screenerCompanyLink": "https://www.screener.in/company/VIYASH/consolidated/",
-    "marketCap": 9907.0,
-    "peRatio": 41.0,
-    "description": "Sequent Scientific is India's leading animal health company, with presence in 5+ continents across 100 countries. Sequent Scientific Limited provides a wide-ranging portfolio of animal health products, including Finished Dose Formulations, APIs, as well as analytical services to the pharmaceutical and life sciences industries.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VIYASH.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VIYASH.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2938: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22435,6 +22436,22 @@
         241.3665116961828,
         221.36156334553536,
         279.3994801930024,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        221.89999389648438,
+        222.0500030517578,
+        226.60000610351562,
+        215.14999389648438,
+        221.89999389648438,
+        230.2090219257463,
+        231325,
+        807678.1533069548,
+        18.415484947825732,
+        240.78743304549,
+        221.11797238674905,
+        276.98203583581153,
         "DOWN"
       ]
     ]

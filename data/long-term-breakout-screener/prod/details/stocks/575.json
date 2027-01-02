@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:575",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "CAMLINFINE",
     "companyName": "Camlin Fine",
     "screenerCompanyLink": "https://www.screener.in/company/CAMLINFINE/consolidated/",
-    "marketCap": 1634.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Camlin Fine Sciences is engaged in the Business of Speciality Chemicals.",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CAMLINFINE.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CAMLINFINE.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 575: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22564,6 +22565,22 @@
         107.31937525343595,
         100.154191785708,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        74.12999725341797,
+        74.26000213623047,
+        75.61000061035156,
+        71.5199966430664,
+        74.12999725341797,
+        110.66233491700571,
+        94191,
+        315058.32760422066,
+        4.086508776725271,
+        117.78522335422363,
+        105.91547805302932,
+        99.11827242403172,
+        "DOWN"
       ]
     ]
   },
@@ -26496,7 +26513,7 @@
       "boundaryDate": "2002-09-26",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.8448979867406161,
-      "observedAdjCloseRatio": 1.8448981407469487,
+      "observedAdjCloseRatio": 1.8448981513288443,
       "symbol": "CAMLINFINE.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 713,

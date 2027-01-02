@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1633",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "JKLAKSHMI",
     "companyName": "JK Lakshmi Cem.",
     "screenerCompanyLink": "https://www.screener.in/company/JKLAKSHMI/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6076.0,
+    "peRatio": 18.8,
+    "description": "JK Lakshmi Cement Ltd, a part of the JK group , is a manufacturer and supplier of Cement and related products like RMC & AAC Blocks in different states in India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for JKLAKSHMI.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1633: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for JKLAKSHMI.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17169,6 +17169,22 @@
         34.37281679058104,
         609.1553538628561,
         574.1621402533112,
+        561.0160267760791,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        484.20001220703125,
+        518.3499755859375,
+        518.5,
+        480.0,
+        484.20001220703125,
+        584.2691329767686,
+        207919,
+        735033.8918020201,
+        28.114291219201146,
+        605.6002419466657,
+        570.469507302201,
         561.0160267760791,
         "DOWN"
       ]

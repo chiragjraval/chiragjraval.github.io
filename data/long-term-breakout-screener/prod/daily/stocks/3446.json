@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3446",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TORNTPOWER",
     "companyName": "Torrent Power",
     "screenerCompanyLink": "https://www.screener.in/company/TORNTPOWER/consolidated/",
-    "marketCap": 59196.0,
-    "peRatio": 24.5,
-    "description": "Torrent Power Ltd is a leading integrated power utility company in India with presence across generation, transmission and distribution of power. Its operations are spread across the states of Gujarat, Maharashtra, Uttar Pradesh and Karnataka. [1] It is a part of Torrent Group which has presence across pharmaceutical, power and city gas distribution business. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3446: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -64394,6 +64395,58 @@
         1194.4440304364525,
         1224.628432595348,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1152.0,
+        1174.5999755859375,
+        1140.0,
+        1170.4000244140625,
+        134006,
+        1209.2415125646507,
+        1180.1430694944763,
+        1193.5011282394962,
+        1224.628432595348,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1169.5,
+        1221.800048828125,
+        1157.4000244140625,
+        1204.0,
+        387597,
+        1209.7340041828263,
+        1179.2511853736758,
+        1193.9128487006924,
+        1224.628432595348,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1200.0,
+        1222.5999755859375,
+        1198.0,
+        1212.0,
+        456682,
+        1210.2385520809876,
+        1179.9864330060807,
+        1194.6221487516457,
+        1224.628432595348,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1221.0,
+        1260.0,
+        1206.199951171875,
+        1254.5,
+        508406,
+        1212.189981411145,
+        1181.0144141106218,
+        1196.970299780993,
+        1135.7605185821724,
+        "UP"
       ]
     ]
   },

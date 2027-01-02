@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274614",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "KPIGREEN",
     "companyName": "KPI Green Energy",
     "screenerCompanyLink": "https://www.screener.in/company/KPIGREEN/consolidated/",
-    "marketCap": 5430.0,
-    "peRatio": 12.6,
-    "description": "Incorporated in 2008, KPI Green Energy Ltd is part of KP Group. They develop, build, own, manage, and maintain renewable power facilities (solar and wind solar hybrid power project) as an Independent Power Producer (IPP) and as a service provider to Captive Power Producers (CPPs) under the ‘Solarism’ brand. [1] Group Companies: [2] KP Energy Limited KP Green Engineering Private Limited KPF Green Hydrogen & Ammonia Technology Private Limited KP Human Development Foundation",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274614: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -6656,6 +6658,22 @@
         379.98941384656445,
         346.85550145534336,
         359.7403340392343,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        254.89999389648438,
+        279.1000061035156,
+        281.0,
+        250.0,
+        254.89999389648438,
+        355.5477551242841,
+        394402,
+        604083.0860254917,
+        6.572164948453608,
+        376.10747604866,
+        343.0572464963103,
+        354.54312019105146,
         "DOWN"
       ]
     ]

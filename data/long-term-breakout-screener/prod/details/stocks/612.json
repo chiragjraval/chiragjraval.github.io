@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:612",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CENTURYPLY",
     "companyName": "Century Plyboard",
     "screenerCompanyLink": "https://www.screener.in/company/CENTURYPLY/consolidated/",
-    "marketCap": 13364.0,
-    "peRatio": 40.7,
-    "description": "Century Plyboards India Ltd was incorporated in January 1982 by Mr. Sajjan Bhajanka and Mr. Sanjay Agarwal. The company has a diversified portfolio & manufactures plywood, veneer, laminates, medium density fibre (MDF), particle board and allied products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CENTURYPLY.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CENTURYPLY.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 612: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -18546,6 +18547,22 @@
         733.6218036643015,
         691.0896339207417,
         711.0174479674048,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        577.75,
+        589.0,
+        611.7000122070312,
+        575.7000122070312,
+        577.75,
+        703.9623087492239,
+        19481,
+        80988.32871942331,
+        9.239187103107492,
+        728.840556940487,
+        686.5645507162825,
+        702.2782153776956,
         "DOWN"
       ]
     ]

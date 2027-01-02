@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286053",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "XTRANET",
     "companyName": "Xtranet Techno.",
     "screenerCompanyLink": "https://www.screener.in/company/XTRANET/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1096.0,
+    "peRatio": 22.8,
+    "description": "XtraNet Technologies delivers AI-driven, compliance-safe and secure cloud transformation. It combines predictive intelligence, zero-trust data controls, and automation with real time practical solutions",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286053: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1344,6 +1343,58 @@
         237.14628174783792,
         242.47923565721572,
         246.71418994983662,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        208.89999389648438,
+        221.89999389648438,
+        206.0,
+        214.35000610351562,
+        120904,
+        249.76579001113583,
+        235.92485893419723,
+        241.37612861589417,
+        246.71418994983662,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        212.3000030517578,
+        216.3000030517578,
+        206.0500030517578,
+        208.0500030517578,
+        37716,
+        248.4534062088073,
+        234.7532959584153,
+        240.0692217310261,
+        246.71418994983662,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        209.0500030517578,
+        209.85000610351562,
+        200.0,
+        203.75,
+        150113,
+        246.93954738114883,
+        233.39042160710488,
+        238.64493852588782,
+        242.0407905899921,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        202.0,
+        208.5,
+        202.0,
+        206.89999389648438,
+        62838,
+        245.43211415051556,
+        232.15942468133608,
+        237.40003873649945,
+        240.60420878441087,
         "DOWN"
       ]
     ]

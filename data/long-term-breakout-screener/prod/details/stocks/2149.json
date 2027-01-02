@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2149",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "MUKANDLTD",
     "companyName": "Mukand",
     "screenerCompanyLink": "https://www.screener.in/company/MUKANDLTD/consolidated/",
-    "marketCap": 1874.0,
-    "peRatio": 2.98,
+    "marketCap": 1882.0,
+    "peRatio": 3.0,
     "description": "Mukand Ltd is engaged in manufacturing of special alloy steel, billets, bars, rods, EOT cranes, material handling equipment and other industrial machinery and comprehensive engineering services. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "weekly supertrend set to null on 5 date(s) (2002-09-06, 2002-09-13, 2002-09-20, and 2 more): calculated value must be positive (received -1.3477001190185547); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 5 date(s) (2002-09-06, 2002-09-13, 2002-09-20, and 2 more): calculated value must be positive (received -1.3477001190185547); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20482,22 @@
         51.61218434081909,
         146.4655368777826,
         133.86918704319845,
+        167.83839988404435,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        129.17999267578125,
+        133.30999755859375,
+        133.72999572753906,
+        125.2300033569336,
+        129.17999267578125,
+        138.64101607906287,
+        932177,
+        1836526.5814903947,
+        46.150243981633224,
+        145.96610389149856,
+        133.53039552609005,
         167.83839988404435,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3345",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "TALBROAUTO",
     "companyName": "Talbros Auto.",
     "screenerCompanyLink": "https://www.screener.in/company/TALBROAUTO/consolidated/",
-    "marketCap": 2733.0,
-    "peRatio": 22.4,
-    "description": "Talbros Automotive Components is engaged in the business of manufacturing Gaskets and forging.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TALBROAUTO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TALBROAUTO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3345: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22082,6 +22083,22 @@
         53.133173550267024,
         387.6919818438551,
         349.98774004344546,
+        468.8311090991442,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        439.3999938964844,
+        429.75,
+        452.3999938964844,
+        426.3999938964844,
+        439.3999938964844,
+        369.7845472958998,
+        54345,
+        96989.39409537466,
+        54.95484123517164,
+        390.22955094395826,
+        352.9842990180744,
         468.8311090991442,
         "DOWN"
       ]

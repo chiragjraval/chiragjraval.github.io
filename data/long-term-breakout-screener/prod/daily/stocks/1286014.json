@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286014",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "VOGL",
     "companyName": "Vedanta Oil and Gas",
     "screenerCompanyLink": "https://www.screener.in/company/VOGL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9991.0,
+    "peRatio": 17.6,
+    "description": "Vedanta Oil and Gas Limited is a private sector oil and gas exploration & production company. It operates under the brand ‘Cairn’. The company holds interests in 44 blocks spanning over 47,000 sq km of acreage across India, with gross 2P (proved plus probable) and 2C (contingent) resources of 1.4 bnboe. Its producing assets span key hydrocarbon basins in Rajasthan, AP, Gujarat, and Assam.",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286014: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1759,6 +1759,58 @@
         28.866928756802984,
         29.276657585866648,
         27.49060302210855,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        23.549999237060547,
+        23.559999465942383,
+        22.959999084472656,
+        23.149999618530273,
+        8777784,
+        29.824757664662418,
+        28.635284455927287,
+        29.03639648910836,
+        26.986541937884756,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        23.139999389648438,
+        23.8700008392334,
+        22.850000381469727,
+        23.610000610351562,
+        14143648,
+        29.5912377891554,
+        28.408410570654443,
+        28.82359665072574,
+        26.986541937884756,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        23.610000610351562,
+        24.1200008392334,
+        22.950000762939453,
+        23.0,
+        15660828,
+        29.376679477393754,
+        28.194355284077385,
+        28.595220311481594,
+        26.986541937884756,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        23.0,
+        23.719999313354492,
+        23.0,
+        23.549999237060547,
+        11457997,
+        29.15484888272555,
+        27.990655076858665,
+        28.397368504641555,
+        26.856409183611238,
         "DOWN"
       ]
     ]

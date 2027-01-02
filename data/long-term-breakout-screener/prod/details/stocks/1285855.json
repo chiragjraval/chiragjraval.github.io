@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285855",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "BHARATCOAL",
     "companyName": "Bharat Coking",
     "screenerCompanyLink": "https://www.screener.in/company/BHARATCOAL/",
-    "marketCap": 13198.0,
-    "peRatio": 220.0,
-    "description": "Incorporated in 1972, Bharat Coking Coal Limited (BCCL) is engaged in the production of coking coal, non-coking coal, and washed coal. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285855: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -816,6 +818,22 @@
         null,
         null,
         35.17542359044434,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        27.190000534057617,
+        28.5,
+        28.600000381469727,
+        26.420000076293945,
+        27.190000534057617,
+        34.051400108337404,
+        20772542,
+        108434002.76,
+        6.521739130434782,
+        35.75160003662109,
+        32.81220008850098,
+        33.924793027006864,
         "DOWN"
       ]
     ]

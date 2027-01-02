@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3365",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "TCS",
     "companyName": "TCS",
     "screenerCompanyLink": "https://www.screener.in/company/TCS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 906693.0,
+    "peRatio": 16.6,
+    "description": "Tata Consultancy Services is the flagship company and a part of Tata group. It is an IT services, consulting and business solutions organization that has been partnering with many of the world's largest businesses in their transformation journeys for over 50 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology and engineering services and solutions. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 3365: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20866,6 +20866,22 @@
         2452.2329312591705,
         2162.1926556711082,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2506.0,
+        2472.0,
+        2519.89990234375,
+        2446.0,
+        2506.0,
+        2521.8490265945493,
+        381046,
+        1199786.196278887,
+        79.56886032273674,
+        2599.0296150322956,
+        2451.9885025823405,
+        2162.1926556711082,
+        "UP"
       ]
     ]
   },
@@ -25032,10 +25048,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2472.0,
-      "holdWeeks": 3,
-      "returnPct": -4.371373307543525,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2506.0,
+      "holdWeeks": 4,
+      "returnPct": -3.0560928433268852,
       "momentumScore": 68.62448817477173,
       "fundamentalsScore": 95.78313253012048,
       "fundamentalsQuarter": "2026-09-30",
@@ -25073,7 +25089,7 @@
       "boundaryDate": "2017-12-07",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.009436019419703,
-      "observedAdjCloseRatio": 2.009436157082187,
+      "observedAdjCloseRatio": 2.009435467621523,
       "symbol": "TCS.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 3966,
@@ -25086,7 +25102,7 @@
       "boundaryDate": "2017-12-06",
       "splitRatio": 0.5002244868998666,
       "observedCloseRatio": 0.5007224427429895,
-      "observedAdjCloseRatio": 0.5007223795016608,
+      "observedAdjCloseRatio": 0.5007223795840207,
       "symbol": "TCS.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 3965,

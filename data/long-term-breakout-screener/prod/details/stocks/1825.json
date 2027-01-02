@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1825",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "KOVAI",
     "companyName": "Kovai Medical",
     "screenerCompanyLink": "https://www.screener.in/company/KOVAI/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7985.0,
+    "peRatio": 29.1,
+    "description": "Kovai Medical Center & Hospital Ltd is a Coimbatore-based company which is in the business of advanced healthcare services. It also forayed into education services in 2019 with the commencement of its new Medical College in Coimbatore. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1825: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21540,6 +21539,22 @@
         5899.676245941964,
         6213.265232795684,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        7367.75,
+        7424.4501953125,
+        7564.75,
+        7251.5,
+        7367.75,
+        6137.758986483519,
+        2570,
+        9709.777195775212,
+        68.47365266237668,
+        6293.9807264495175,
+        5952.688942179534,
+        6293.833753461428,
+        "UP"
       ]
     ]
   },
@@ -25916,10 +25931,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 7398.10009765625,
-      "holdWeeks": 1,
-      "returnPct": 0.3976263943296532,
+      "exitDate": "2027-01-01",
+      "exitPrice": 7367.75,
+      "holdWeeks": 2,
+      "returnPct": -0.014246617024826769,
       "momentumScore": 68.46793653114946,
       "fundamentalsScore": 86.14457831325302,
       "fundamentalsQuarter": "2026-09-30",
@@ -25955,10 +25970,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 7398.10009765625,
-      "holdWeeks": 14,
-      "returnPct": 22.27456394725975,
+      "exitDate": "2027-01-01",
+      "exitPrice": 7367.75,
+      "holdWeeks": 15,
+      "returnPct": 21.77294259749585,
       "momentumScore": 63.14377401555842,
       "fundamentalsScore": 85.97560975609755,
       "fundamentalsQuarter": "2026-06-30",
@@ -25994,10 +26009,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 7398.10009765625,
-      "holdWeeks": 5,
-      "returnPct": 13.39822344660102,
+      "exitDate": "2027-01-01",
+      "exitPrice": 7367.75,
+      "holdWeeks": 6,
+      "returnPct": 12.93301655426118,
       "momentumScore": 64.62561368167775,
       "fundamentalsScore": 86.14457831325302,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:487",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "BIOCON",
     "companyName": "Biocon",
     "screenerCompanyLink": "https://www.screener.in/company/BIOCON/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 69661.0,
+    "peRatio": 102.0,
+    "description": "Biocon is engaged in the business of manufacture of biotechnology products and research services.(Source : 202003-01 Annual Report Page No:195)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BIOCON.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 487: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BIOCON.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -73040,6 +73039,58 @@
         392.9713007082263,
         383.0981219982026,
         388.51423425232514,
+        401.7511797939917,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        417.70001220703125,
+        430.0,
+        416.3999938964844,
+        430.0,
+        3867533,
+        394.42340656280567,
+        384.4040777589195,
+        390.1411270267438,
+        401.7511797939917,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        428.79998779296875,
+        433.75,
+        428.5,
+        432.0,
+        2996454,
+        395.9656259132839,
+        386.13332961151093,
+        391.7826514570676,
+        401.7511797939917,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        431.6000061035156,
+        448.3999938964844,
+        423.70001220703125,
+        448.3999938964844,
+        9074083,
+        398.02187563811526,
+        387.60653285055093,
+        394.0029393958682,
+        401.7511797939917,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        444.1000061035156,
+        444.1000061035156,
+        424.3999938964844,
+        431.1000061035156,
+        5785040,
+        399.82886114656236,
+        389.0494136758817,
+        395.4577263255799,
         401.7511797939917,
         "UP"
       ]

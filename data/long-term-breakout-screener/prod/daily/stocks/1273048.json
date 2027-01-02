@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273048",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "GUJENERGY",
     "companyName": "Gujarat Energy",
     "screenerCompanyLink": "https://www.screener.in/company/GUJENERGY/consolidated/",
-    "marketCap": 21833.0,
-    "peRatio": 10.1,
+    "marketCap": 20730.0,
+    "peRatio": 9.54,
     "description": "Gujarat Gas Limited (GGL) is a government company u/s 2(45) of Companies Act 2013. Formerly Known as GSPC Distribution Networks Limited(GDNL), GGL is engaged in the business of Natural gas in India. The business of natural gas involves distribution of gas from sources of supply to centres of demand and to end customers. [1] GGL caters to its customers by providing CNG and PNG connections in domestic, Industrial,  Commercial and Non commercial segments in the areas of South & Central Gujarat and Saurashtra. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for GUJENERGY.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -36183,6 +36184,58 @@
         230.5653014655532,
         233.19452074101486,
         244.09554130068048,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        229.0,
+        235.7899932861328,
+        227.0,
+        232.66000366210938,
+        1708994,
+        237.00556278989322,
+        230.42548572180604,
+        233.17355928694013,
+        244.09554130068048,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        231.5,
+        233.47000122070312,
+        222.9600067138672,
+        223.97999572753906,
+        788570,
+        236.86691331659165,
+        230.1327218391418,
+        232.8130273826499,
+        244.09554130068048,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        224.2100067138672,
+        229.0,
+        220.0,
+        222.05999755859375,
+        517412,
+        236.55840691201942,
+        229.73536019839113,
+        232.39133993856927,
+        244.09554130068048,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        222.0,
+        225.3800048828125,
+        221.60000610351562,
+        224.57000732421875,
+        467945,
+        236.1200382049917,
+        229.41632670447447,
+        232.08462101251632,
+        243.5952437019419,
         "DOWN"
       ]
     ]

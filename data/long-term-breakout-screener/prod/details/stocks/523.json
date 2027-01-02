@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:523",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "LINDEINDIA",
     "companyName": "Linde India",
     "screenerCompanyLink": "https://www.screener.in/company/LINDEINDIA/",
-    "marketCap": 52874.0,
-    "peRatio": 107.0,
-    "description": "Linde India Limited, a subsidiary of BOC Group,UK (owns 75% stake in the co), is primarily engaged in manufacture of industrial and medical gases and construction of cryogenic and non cryogenic air separation plants. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Dropped 1 malformed or conflicting daily row(s)."
+      "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 523: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -29202,6 +29204,22 @@
         6374.466287250405,
         5434.703974083914,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        5851.5498046875,
+        6100.0498046875,
+        6220.0,
+        5755.0,
+        5851.5498046875,
+        6534.598857075559,
+        4934,
+        11515.478570119272,
+        16.437457550162172,
+        6775.716889104925,
+        6350.173491671958,
+        5434.703974083914,
+        "UP"
       ]
     ]
   },
@@ -31567,6 +31585,12 @@
     {
       "peakDate": "2026-05-08",
       "peakPrice": 8042.7001953125,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 7100.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

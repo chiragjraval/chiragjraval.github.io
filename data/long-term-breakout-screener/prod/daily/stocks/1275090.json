@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275090",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SIGACHI",
     "companyName": "Sigachi Indust.",
     "screenerCompanyLink": "https://www.screener.in/company/SIGACHI/",
-    "marketCap": 1045.0,
+    "marketCap": 1044.0,
     "peRatio": 41.7,
     "description": "Incorporated in 1989, Sigachi Industries Ltd is a manufacturing and selling of MCC. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SIGACHI.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -16463,6 +16464,58 @@
         28.878531689156073,
         27.10885447037577,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        28.5,
+        28.5,
+        27.25,
+        27.610000610351562,
+        1208969,
+        29.625390581202765,
+        28.244931926016026,
+        28.82878537234021,
+        27.10885447037577,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        27.600000381469727,
+        27.639999389648438,
+        26.65999984741211,
+        26.979999542236328,
+        1387064,
+        29.547532103102597,
+        28.18277772685509,
+        28.756283967238097,
+        30.964518557758637,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        27.0,
+        27.260000228881836,
+        26.5,
+        26.600000381469727,
+        787945,
+        29.457824970780216,
+        28.11678644344901,
+        28.67172382661973,
+        30.935822646022686,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        26.780000686645508,
+        26.920000076293945,
+        26.25,
+        26.670000076293945,
+        731721,
+        29.358302425898405,
+        28.043579131941208,
+        28.59322485601872,
+        30.436240339458745,
+        "DOWN"
       ]
     ]
   },

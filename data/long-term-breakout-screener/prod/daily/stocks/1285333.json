@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285333",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JUBLCPL",
     "companyName": "Jubilant Agri",
     "screenerCompanyLink": "https://www.screener.in/company/JUBLCPL/consolidated/",
-    "marketCap": 2621.0,
-    "peRatio": 24.3,
-    "description": "Incorporated in 2008, Jubilant Agri and Consumer Products Ltd manufactures and sells Performance Polymers and Chemicals, P&K Fertilizers, and Agri Nutrients [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1285333: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -5972,6 +5973,58 @@
         1823.3544471564853,
         1857.8711912023443,
         1967.3621977083983,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1770.0999755859375,
+        1770.0999755859375,
+        1720.0999755859375,
+        1726.800048828125,
+        2542,
+        1895.2448836678918,
+        1819.3052521929346,
+        1852.7311464033553,
+        1952.0827928349365,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1740.0,
+        1777.0,
+        1696.0999755859375,
+        1746.300048828125,
+        7166,
+        1890.607829406406,
+        1814.4736727181505,
+        1848.5573778709934,
+        1947.1045306412866,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1733.9000244140625,
+        1765.0,
+        1710.0,
+        1738.699951171875,
+        2646,
+        1885.6820321747823,
+        1810.3766659448897,
+        1844.2492434906358,
+        1943.499088563486,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1744.300048828125,
+        1752.0,
+        1715.0,
+        1728.199951171875,
+        1387,
+        1880.4395995404773,
+        1806.6364045352864,
+        1839.6982908506845,
+        1929.9991797071375,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273561",
     "type": "stock",
@@ -12,11 +12,12 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Failed to fetch Screener market cap for company 1273561: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8498,6 +8499,22 @@
         1022.165035811129,
         983.0052650118841,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1109.9000244140625,
+        1087.0999755859375,
+        1121.300048828125,
+        1074.800048828125,
+        1109.9000244140625,
+        1057.9420572262666,
+        1645082,
+        4630891.801054514,
+        51.98807157057654,
+        1093.1036828012468,
+        1024.2291539686582,
+        983.0052650118841,
+        "UP"
       ]
     ]
   },
@@ -10325,6 +10342,12 @@
       "peakPrice": 1224.800048828125,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1226.300048828125,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -10885,10 +10908,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1087.0,
-      "holdWeeks": 17,
-      "returnPct": -7.339525818584425,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1109.9000244140625,
+      "holdWeeks": 18,
+      "returnPct": -5.3874309510839495,
       "momentumScore": 82.74793388429752,
       "fundamentalsScore": 83.55263157894737,
       "fundamentalsQuarter": "2026-06-30",
@@ -10963,10 +10986,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1087.0,
-      "holdWeeks": 33,
-      "returnPct": 3.523809523809529,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1109.9000244140625,
+      "holdWeeks": 34,
+      "returnPct": 5.704764229910708,
       "momentumScore": 66.77350427350427,
       "fundamentalsScore": 83.33333333333334,
       "fundamentalsQuarter": "2026-03-31",
@@ -11002,10 +11025,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1087.0,
-      "holdWeeks": 19,
-      "returnPct": -4.907705081279645,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1109.9000244140625,
+      "holdWeeks": 20,
+      "returnPct": -2.9043786091288437,
       "momentumScore": 81.01659751037344,
       "fundamentalsScore": 83.55263157894737,
       "fundamentalsQuarter": "2026-06-30",

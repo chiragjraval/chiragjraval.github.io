@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273647",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "KRISHANA",
     "companyName": "Krishana Phosch.",
     "screenerCompanyLink": "https://www.screener.in/company/KRISHANA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7968.0,
+    "peRatio": 33.0,
+    "description": "Incorporated in 2004, Krishana Phoschem Ltd is in the business of manufacturing fertilisers & chemicals. [1] It manufactures and markets fertilisers under the brands ‘Annadata’ (SSP) and ‘Bharat’ (NPK/DAP complex). [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Screener weekly closes did not confirm a stable price-scale change for KRISHANA.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1273647: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for KRISHANA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -31569,6 +31569,58 @@
         229.48713143955746,
         233.09904593737218,
         227.8743856722702,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        247.22000122070312,
+        251.0,
+        245.66000366210938,
+        250.36000061035156,
+        915873,
+        237.41396465483857,
+        230.1213617227948,
+        233.7759461206263,
+        230.0616378473568,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        249.10000610351562,
+        259.8900146484375,
+        249.10000610351562,
+        258.4800109863281,
+        3271541,
+        238.29537838007775,
+        230.86562228674464,
+        234.7447329781048,
+        234.8164802271719,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        260.8999938964844,
+        262.9800109863281,
+        246.61000061035156,
+        250.02999877929688,
+        2332618,
+        239.263403188166,
+        231.4830488876704,
+        235.34415516638686,
+        234.8164802271719,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        249.97000122070312,
+        256.4599914550781,
+        247.25,
+        256.0400085449219,
+        920061,
+        239.93777919863317,
+        232.10136069599704,
+        236.15575725966275,
+        234.8164802271719,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274257",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "AMBER",
     "companyName": "Amber Enterp.",
     "screenerCompanyLink": "https://www.screener.in/company/AMBER/consolidated/",
-    "marketCap": 22350.0,
-    "peRatio": 133.0,
-    "description": "Amber Enterprises India Ltd incorporated in 1956, has a 23.6% share in the total Room Air Conditioner market [1] and is a prominent solution provider for the Air conditioner OEM/ODM Industry in India. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274257: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28604,6 +28606,58 @@
         6650.792902463406,
         6320.663926977154,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        6340.0,
+        6410.0,
+        6228.0,
+        6388.0,
+        120195,
+        6757.147880437211,
+        6544.145426931625,
+        6640.487298445234,
+        6320.663926977154,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        6388.0,
+        6400.5,
+        6285.0,
+        6320.0,
+        96861,
+        6743.161689047516,
+        6533.9828611696,
+        6627.919169094441,
+        6912.824464774427,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        6248.0,
+        6317.5,
+        6088.0,
+        6090.0,
+        135047,
+        6726.469073790751,
+        6516.493337202165,
+        6606.824299718189,
+        6785.417018296984,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        6035.0,
+        6123.5,
+        5893.0,
+        6100.0,
+        137257,
+        6702.823227759742,
+        6492.042618096198,
+        6586.948836984142,
+        6601.8003164672855,
+        "DOWN"
       ]
     ]
   },

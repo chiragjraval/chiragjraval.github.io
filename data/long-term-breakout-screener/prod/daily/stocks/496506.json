@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:496506",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "SAMMAANCAP",
     "companyName": "Sammaan Capital",
     "screenerCompanyLink": "https://www.screener.in/company/SAMMAANCAP/consolidated/",
-    "marketCap": null,
+    "marketCap": 15089.0,
     "peRatio": null,
-    "description": null,
+    "description": "Sammaan Capital Ltd, incorporated in 2005, is registered with and regulated by National Housing Bank (NHB) and is engaged in the business of providing home loans and loan against property. It also provides corporate mortgage loan - lease rental discounting and residential construction finance. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SAMMAANCAP.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 496506: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SAMMAANCAP.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -43062,6 +43062,58 @@
         127.69742718844242,
         116.90085634745292,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        118.5199966430664,
+        118.5199966430664,
+        116.5,
+        116.9000015258789,
+        2755104,
+        129.80140608670257,
+        125.39226180563976,
+        127.27399873108699,
+        129.9928797438506,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        117.0,
+        122.9000015258789,
+        117.0,
+        121.2300033569336,
+        20278843,
+        129.53076277059185,
+        125.06315349953626,
+        127.0369793046496,
+        129.9928797438506,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        121.30000305175781,
+        122.0,
+        116.36000061035156,
+        118.91000366210938,
+        15299940,
+        129.23543874037256,
+        124.7218533862349,
+        126.71827437749117,
+        129.9928797438506,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        119.5,
+        119.5,
+        116.58999633789062,
+        117.80000305175781,
+        5243861,
+        128.8536568289854,
+        124.40295703139786,
+        126.36853824707026,
+        129.9928797438506,
+        "DOWN"
       ]
     ]
   },

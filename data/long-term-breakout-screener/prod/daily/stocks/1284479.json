@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284479",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "EMSLIMITED",
     "companyName": "EMS",
     "screenerCompanyLink": "https://www.screener.in/company/EMSLIMITED/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1258.0,
+    "peRatio": 19.9,
+    "description": "EMS Limited is a multi-disciplinary EPC company, headquartered in Delhi that specializes in providing turnkey services in water and wastewater collection, treatment and disposal. EMS provides complete, single-source services from engineering and design to construction and installation of water, wastewater and domestic waste treatment facilities. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1284479: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10484,6 +10483,58 @@
         295.15996172470017,
         299.08721169911564,
         289.58888767961895,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        261.1499938964844,
+        262.1499938964844,
+        255.85000610351562,
+        256.45001220703125,
+        83586,
+        304.2862651640073,
+        293.6183948375949,
+        297.41516466021034,
+        287.3850007427117,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        256.0,
+        258.95001220703125,
+        251.0,
+        252.35000610351562,
+        106665,
+        302.50837289118476,
+        291.94708523612064,
+        295.64790354034,
+        282.9065104340656,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        252.35000610351562,
+        255.60000610351562,
+        231.75,
+        235.14999389648438,
+        267281,
+        300.6688290955899,
+        289.586415226861,
+        293.2754364954829,
+        275.9683587803074,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        240.0,
+        242.0,
+        232.0500030517578,
+        236.1999969482422,
+        159436,
+        298.36809069968444,
+        287.33008533764126,
+        291.03718396421857,
+        269.0740207660462,
         "DOWN"
       ]
     ]

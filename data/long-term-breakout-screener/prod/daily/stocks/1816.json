@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1816",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "KOPRAN",
     "companyName": "Kopran",
     "screenerCompanyLink": "https://www.screener.in/company/KOPRAN/consolidated/",
-    "marketCap": 1303.0,
-    "peRatio": 33.2,
-    "description": "Kopran Ltd. is a fully integrated pharmaceutical company that manufactures and supplies high-quality formulations and active pharmaceutical ingredients globally.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KOPRAN.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KOPRAN.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1816: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87483,6 +87485,58 @@
         275.8150131172799,
         257.3570705588039,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        276.0,
+        278.3999938964844,
+        265.1499938964844,
+        267.45001220703125,
+        29531,
+        284.6153683894823,
+        268.61121019472694,
+        275.48697386589754,
+        257.3570705588039,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        266.0,
+        276.20001220703125,
+        264.79998779296875,
+        275.1499938964844,
+        39904,
+        284.28535442154305,
+        268.4617504926972,
+        275.4737589651362,
+        257.3570705588039,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        270.0,
+        273.5,
+        246.25,
+        250.5500030517578,
+        35471,
+        283.86239934618845,
+        267.5907014537679,
+        274.4963567724547,
+        310.56329374727255,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        246.89999389648438,
+        256.75,
+        243.0,
+        253.1999969482422,
+        41558,
+        282.7991679992791,
+        266.6263602202868,
+        273.66120540679935,
+        299.6194643725453,
+        "DOWN"
       ]
     ]
   },

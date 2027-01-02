@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:648",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "CHOLAFIN",
     "companyName": "Cholaman.Inv.&Fn",
     "screenerCompanyLink": "https://www.screener.in/company/CHOLAFIN/consolidated/",
-    "marketCap": 153402.0,
-    "peRatio": 24.7,
-    "description": "Cholamandalam Investment & Finance Company is one of the premier diversified non-banking finance companies in India, engaged in providing vehicle finance, home loans and Loan against property. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for CHOLAFIN.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for CHOLAFIN.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 648: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87482,6 +87483,58 @@
         1724.794943167564,
         1748.3455435119229,
         1847.629680939999,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1754.0,
+        1758.949951171875,
+        1735.0,
+        1755.0,
+        120890,
+        1765.672002872121,
+        1725.1951414747184,
+        1748.6065025898868,
+        1847.629680939999,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1757.300048828125,
+        1765.0999755859375,
+        1735.0,
+        1740.449951171875,
+        261888,
+        1765.6495704295257,
+        1725.579645730612,
+        1748.2866378283961,
+        1847.629680939999,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1740.050048828125,
+        1763.949951171875,
+        1688.300048828125,
+        1698.75,
+        405023,
+        1765.5829186939316,
+        1724.1177007540437,
+        1746.3440245802237,
+        1847.629680939999,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1709.9000244140625,
+        1739.0,
+        1675.25,
+        1739.0,
+        62978,
+        1764.5404512941695,
+        1722.2013203323165,
+        1746.0560236162935,
+        1838.8763888592543,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286071",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MVELECTRO",
     "companyName": "MV Electrosystems",
     "screenerCompanyLink": "https://www.screener.in/company/MVELECTRO/",
-    "marketCap": 1889.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2009, MV Electrosystems Ltd. is engaged in engaged in the design, development, assembly and manufacturing of electrical & power electronics equipment. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286071: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1278,6 +1279,58 @@
         723.2912354450006,
         739.5002722644106,
         769.8490605198919,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        691.8499755859375,
+        708.0,
+        684.4500122070312,
+        696.4000244140625,
+        320125,
+        760.8783371298806,
+        721.7680502199821,
+        737.8100664663577,
+        769.8490605198919,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        697.0,
+        700.0,
+        682.25,
+        687.25,
+        107875,
+        758.4909513600815,
+        720.218322760375,
+        735.8273187617948,
+        769.8490605198919,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        689.0,
+        691.2000122070312,
+        651.5999755859375,
+        655.7000122070312,
+        200194,
+        755.8520910011383,
+        717.5274071849069,
+        732.6850714459217,
+        766.0272344571425,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        658.0,
+        669.9000244140625,
+        651.1500244140625,
+        664.5999755859375,
+        201815,
+        752.4814217232139,
+        714.9243725664425,
+        730.0150676867066,
+        751.3145409186549,
         "DOWN"
       ]
     ]

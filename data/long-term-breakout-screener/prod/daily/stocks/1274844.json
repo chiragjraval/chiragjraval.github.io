@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274844",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "JUBLINGREA",
     "companyName": "Jubilant Ingrev.",
     "screenerCompanyLink": "https://www.screener.in/company/JUBLINGREA/consolidated/",
-    "marketCap": 10231.0,
-    "peRatio": 28.4,
-    "description": "Jubilant Ingrevia, a global integrated Life Science products and Innovative Solutions provider serving, Pharmaceutical, Nutrition, Agrochemical, Consumer and Industrial customers with our customised products and solutions that are innovative, cost-effective and conforming to excellent quality standards. Jubilant Ingrevia’s portfolio also extends to custom research and manufacturing for pharmaceutical and agrochemical customers on an exclusive basis. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274844: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18555,6 +18556,58 @@
         608.9281428273468,
         588.0521824068485,
         597.268096731899,
+        572.25898846153,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        649.2000122070312,
+        657.8499755859375,
+        638.25,
+        641.6500244140625,
+        1860328,
+        610.8466460727818,
+        590.0207242732466,
+        599.0085644841408,
+        572.25898846153,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        638.7000122070312,
+        672.5,
+        633.0,
+        643.2999877929688,
+        1696604,
+        613.264424658163,
+        591.7061860664527,
+        600.7454830452714,
+        572.25898846153,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        643.2999877929688,
+        654.7999877929688,
+        606.0999755859375,
+        610.5,
+        741803,
+        614.8932702712926,
+        592.2706484005502,
+        601.1280131219274,
+        572.25898846153,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        616.6500244140625,
+        626.7999877929688,
+        612.25,
+        625.0499877929688,
+        256976,
+        615.3602003701818,
+        593.0541523848423,
+        602.0661297756938,
         572.25898846153,
         "UP"
       ]

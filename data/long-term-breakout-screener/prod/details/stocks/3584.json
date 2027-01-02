@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3584",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "V2RETAIL",
     "companyName": "V2 Retail",
     "screenerCompanyLink": "https://www.screener.in/company/V2RETAIL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4298.0,
+    "peRatio": 26.2,
+    "description": "Company primarily operates in Tier-II and Tier-III cities, with a chain of “V2 Retail” stores offering apparel and general merchandise, catering to the entire family. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for V2RETAIL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3584: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for V2RETAIL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16306,6 +16306,22 @@
         197.85024958612175,
         178.81702399161142,
         188.1193235702287,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        112.0,
+        122.29000091552734,
+        127.66999816894531,
+        104.6500015258789,
+        112.0,
+        184.16821347306643,
+        24381162,
+        29602963.87190979,
+        6.306760847628658,
+        195.09808286387954,
+        175.90851330668073,
+        175.26089005353782,
         "DOWN"
       ]
     ]

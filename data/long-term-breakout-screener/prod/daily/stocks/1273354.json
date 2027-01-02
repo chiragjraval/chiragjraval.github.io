@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273354",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "CROMPTON",
     "companyName": "Crompton Gr. Con",
     "screenerCompanyLink": "https://www.screener.in/company/CROMPTON/",
-    "marketCap": 14073.0,
-    "peRatio": 29.4,
-    "description": "Crompton Greaves Consumer Electricals Limited is one of the leading consumer companies in India with a 75+ years old brand legacy. It is an independent company under professional management and have 2 business segments – Lighting and Electrical Consumer Durables. We market our products under the “Crompton” brand name in India and select export markets. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1273354: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -34140,6 +34142,58 @@
         215.89430916553633,
         208.10360341820018,
         212.05158686893415,
+        196.21435642909825,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        216.0,
+        216.6999969482422,
+        212.50999450683594,
+        214.41000366210938,
+        7999474,
+        215.92590476485813,
+        208.27640306873494,
+        212.14407380199987,
+        196.21435642909825,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        214.5500030517578,
+        221.1999969482422,
+        211.9499969482422,
+        218.69000244140625,
+        6048675,
+        216.13273190930457,
+        208.42046557381366,
+        212.40077688589815,
+        196.21435642909825,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        218.75,
+        220.50999450683594,
+        210.38999938964844,
+        210.38999938964844,
+        3947201,
+        216.30438926607053,
+        208.4977021940425,
+        212.3219228664374,
+        196.21435642909825,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        211.5,
+        213.92999267578125,
+        207.5399932861328,
+        213.1699981689453,
+        2751685,
+        216.21127567429448,
+        208.46014498196763,
+        212.3551807214377,
         196.21435642909825,
         "UP"
       ]

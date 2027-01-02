@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3555",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "UNITDSPR",
     "companyName": "United Spirits",
     "screenerCompanyLink": "https://www.screener.in/company/UNITDSPR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 97952.0,
+    "peRatio": 54.0,
+    "description": "Diageo India incorporated in India as United Spirits Ltd.(USL) is the country’s leading beverage alcohol company and a subsidiary of global leader Diageo PLC. The company manufactures, sells, and distributes a wide portfolio of premium brands such as Johnnie Walker, Black Dog, Black & White, VAT 69, Antiquity, Signature, Royal Challenge, McDowell’s No.1, Smirnoff and Captain Morgan. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 3555: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87471,6 +87470,58 @@
         1416.473565607047,
         1444.1022309098514,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1335.800048828125,
+        1338.8499755859375,
+        1316.449951171875,
+        1323.3499755859375,
+        21461,
+        1430.9284373248902,
+        1395.1723519452808,
+        1412.8216601160232,
+        1444.1022309098514,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1328.6500244140625,
+        1328.75,
+        1305.5,
+        1310.5,
+        59373,
+        1426.9214397827375,
+        1391.6557891238972,
+        1408.8090459938264,
+        1430.6708136287766,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1314.6500244140625,
+        1349.0,
+        1314.6500244140625,
+        1349.0,
+        55427,
+        1423.8656970461598,
+        1388.6359552137076,
+        1406.463593209755,
+        1430.6708136287766,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1325.9000244140625,
+        1345.300048828125,
+        1319.699951171875,
+        1339.75,
+        8444,
+        1420.784691233688,
+        1385.9325825061846,
+        1403.847373868196,
+        1430.6708136287766,
+        "DOWN"
       ]
     ]
   },
@@ -87499,7 +87550,7 @@
       "boundaryDate": "2017-12-06",
       "splitRatio": 0.20001886554781656,
       "observedCloseRatio": 0.2022083282470703,
-      "observedAdjCloseRatio": 0.2022083194963702,
+      "observedAdjCloseRatio": 0.202208356885147,
       "symbol": "UNITDSPR.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 4494,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274825",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "IRFC",
     "companyName": "I R F C",
     "screenerCompanyLink": "https://www.screener.in/company/IRFC/",
-    "marketCap": 99830.0,
-    "peRatio": 13.6,
-    "description": "Incorporated in 1986, Indian Railway Finance Corporation borrows funds from the financial markets to finance the acquisition / creation of assets which are then leased out to the Indian Railways as finance lease [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1274825: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18996,6 +18998,58 @@
         78.7144977065679,
         79.6059414681796,
         81.86250005931338,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        77.04000091552734,
+        77.48999786376953,
+        76.25,
+        76.79000091552734,
+        10110911,
+        80.67843311902124,
+        78.61785073768287,
+        79.49551242689911,
+        81.86250005931338,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        76.4000015258789,
+        76.75,
+        75.0999984741211,
+        75.41999816894531,
+        12765977,
+        80.52437691827531,
+        78.47989574695495,
+        79.33568833835191,
+        81.7912523587092,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        76.0,
+        77.80000305175781,
+        73.86000061035156,
+        74.5999984741211,
+        18292330,
+        80.41753872743149,
+        78.29872338865678,
+        79.14997501034287,
+        81.7912523587092,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        74.5999984741211,
+        74.83000183105469,
+        74.0199966430664,
+        74.69999694824219,
+        8486801,
+        80.19841963345593,
+        78.13093018294737,
+        78.97546606673109,
+        80.48346648117213,
         "DOWN"
       ]
     ]

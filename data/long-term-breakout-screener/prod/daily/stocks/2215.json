@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2215",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "NAVA",
     "companyName": "Nava",
     "screenerCompanyLink": "https://www.screener.in/company/NAVA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 14556.0,
+    "peRatio": 15.4,
+    "description": "Nava Bharat Ventures Ltd was established in 1972 as an Indian ferro alloys manufacturer, Nava Bharat is now a multinational company, operating in India, South East Asia and Africa with businesses in metals manufacturing, power, mining, agribusiness and healthcare. [1] It owns Ferro Alloy facilities which are situated in Paloncha (Telangana) and Kharagprasad (Odisha). It also owns power generation capacity of 434 MW from its 8 thermal power plants located in different states of India. [2] Its 65% owned subsidiary Maamba Collieries Ltd is Zambia’s largest coal mine concessionaire, which also led to the development of a 300 MW power plant in Zambia which represents 10% of Zambia’s total installed power generation capacity. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NAVA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2215: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NAVA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87495,6 +87494,58 @@
         543.881963628846,
         528.9008846559765,
         535.5044973603331,
+        550.3322198496727,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        527.8499755859375,
+        527.8499755859375,
+        513.4000244140625,
+        523.5499877929688,
+        4246,
+        543.2532582153987,
+        528.2930077837445,
+        535.0356930635737,
+        550.3322198496727,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        520.7000122070312,
+        527.7000122070312,
+        517.5499877929688,
+        526.9000244140625,
+        6365,
+        542.6433269993843,
+        527.8717128821455,
+        534.7166472341812,
+        550.3322198496727,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        525.5,
+        527.75,
+        495.0,
+        499.75,
+        12552,
+        542.0592749601929,
+        526.5826261024536,
+        533.3454061661741,
+        550.3322198496727,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        499.75,
+        515.0,
+        497.04998779296875,
+        509.20001220703125,
+        10289,
+        540.9981269225383,
+        525.4244834236503,
+        532.398527971698,
         550.3322198496727,
         "DOWN"
       ]

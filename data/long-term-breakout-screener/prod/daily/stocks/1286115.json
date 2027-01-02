@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286115",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "GAJA",
     "companyName": "Gaja Alternative Asset",
     "screenerCompanyLink": "https://www.screener.in/company/GAJA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1647.0,
+    "peRatio": 16.2,
+    "description": "Incorporated in 1999, Gaja Alternative Asset Management Ltd is an alternative asset management company and fund manager. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286115: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1096,6 +1096,58 @@
         127.96804435207964,
         130.10998424357842,
         134.10145060028572,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        120.0,
+        120.0,
+        115.3499984741211,
+        116.98999786376953,
+        90991,
+        133.05646295186673,
+        127.47321902353225,
+        129.595474973782,
+        131.1747518487228,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        117.5,
+        118.0,
+        116.37000274658203,
+        116.83999633789062,
+        61149,
+        132.46601342434255,
+        127.03779877737735,
+        129.09526012531566,
+        129.82377789981243,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        116.9000015258789,
+        119.0,
+        113.55000305175781,
+        114.31999969482422,
+        112416,
+        131.9379344665252,
+        126.50886561166678,
+        128.51583814764933,
+        129.28489948422083,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        112.19999694824219,
+        117.80000305175781,
+        112.19999694824219,
+        115.43000030517578,
+        91621,
+        131.38350578359317,
+        125.94773350721876,
+        128.00266803617978,
+        128.3889099935624,
         "DOWN"
       ]
     ]

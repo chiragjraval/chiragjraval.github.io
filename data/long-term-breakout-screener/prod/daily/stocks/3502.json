@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3502",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "TVSMOTOR",
     "companyName": "TVS Motor Co.",
     "screenerCompanyLink": "https://www.screener.in/company/TVSMOTOR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 208991.0,
+    "peRatio": 54.2,
+    "description": "TVS Motor Company Ltd (TVSM) is engaged in manufacturing two-wheelers and its accessories; it currently manufactures a wide range of two-wheelers and three-wheelers. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TVSMOTOR.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3502: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TVSMOTOR.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85727,6 +85726,58 @@
         4370.139080124847,
         4262.343217674302,
         4322.719893228028,
+        4237.739702336289,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        4240.0,
+        4259.64990234375,
+        4210.39990234375,
+        4249.0,
+        5424,
+        4365.806171192255,
+        4260.306224916241,
+        4319.828917023008,
+        4237.739702336289,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        4249.7998046875,
+        4356.89990234375,
+        4244.0,
+        4286.89990234375,
+        14053,
+        4365.456905747215,
+        4259.666765115604,
+        4318.537583114018,
+        4237.739702336289,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        4311.4501953125,
+        4361.7998046875,
+        4272.2001953125,
+        4340.14990234375,
+        13846,
+        4365.313490019384,
+        4260.15827218215,
+        4319.385125044596,
+        4237.739702336289,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        4330.60009765625,
+        4351.2001953125,
+        4230.7998046875,
+        4346.0,
+        47354,
+        4364.760027481859,
+        4259.006959731379,
+        4320.428845631082,
         4237.739702336289,
         "UP"
       ]

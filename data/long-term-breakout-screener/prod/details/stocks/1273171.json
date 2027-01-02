@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273171",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ALKEM",
     "companyName": "Alkem Lab",
     "screenerCompanyLink": "https://www.screener.in/company/ALKEM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 63071.0,
+    "peRatio": 29.2,
+    "description": "Alkem Laboratories is engaged in pharmaceutical business with global operations. The Company is engaged in the development, manufacture and sale of pharmaceutical and nutraceutical products.(Source : 202003-01 Annual Report Page No:107)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1273171: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9233,6 +9232,22 @@
         33.667883211678834,
         5451.233511466491,
         5202.739142440667,
+        5754.422595430633,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        5300.0,
+        5260.4501953125,
+        5335.0,
+        5220.2001953125,
+        5300.0,
+        5318.340296795962,
+        20056,
+        95527.2341191897,
+        30.51001821493625,
+        5446.675334546237,
+        5203.423889612111,
         5754.422595430633,
         "DOWN"
       ]

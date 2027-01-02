@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:383",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BALKRISIND",
     "companyName": "Balkrishna Inds",
     "screenerCompanyLink": "https://www.screener.in/company/BALKRISIND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 42406.0,
+    "peRatio": 29.8,
+    "description": "Balkrishna Industries Limited (BKT) started its Off-Highway tyre business in 1987. For over 30 years, BKT has successfully focused on specialist segments such as agricultural, construction and industrial as well as earthmoving, port and mining, ATV, and gardening applications. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for BALKRISIND.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 383: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BALKRISIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -17506,6 +17505,22 @@
         41.674551467474075,
         2361.669851825619,
         2210.2895332056264,
+        2474.8166007901414,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        2224.0,
+        2274.300048828125,
+        2302.699951171875,
+        2185.5,
+        2224.0,
+        2284.0182994973375,
+        243135,
+        1228425.4784569573,
+        40.786607401437976,
+        2359.3573067019424,
+        2209.317394648543,
         2474.8166007901414,
         "DOWN"
       ]

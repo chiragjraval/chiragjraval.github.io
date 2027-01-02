@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3229",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "SUDARSCHEM",
     "companyName": "Sudarshan Chem.",
     "screenerCompanyLink": "https://www.screener.in/company/SUDARSCHEM/consolidated/",
-    "marketCap": 9310.0,
-    "peRatio": 61.8,
-    "description": "Sudarshan Chemical Industries manufactures and sells a wide range of Organic and Inorganic Pigments, Effect Pigments. The Group also manufactures Pollution Control Equipment, Size Reduction Equipment and Grinding Equipments for industrial applications.(Source : 202003 Annual Report Page No:203)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 3 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for SUDARSCHEM.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SUDARSCHEM.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3229: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -69984,6 +69985,58 @@
         1145.8234452416652,
         1101.843893800443,
         1123.5336815680896,
+        1034.544976113281,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1159.9000244140625,
+        1169.0,
+        1137.199951171875,
+        1147.800048828125,
+        142050,
+        1146.732329741992,
+        1103.2304058542247,
+        1124.4853038135814,
+        1034.544976113281,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1142.0,
+        1184.4000244140625,
+        1132.5999755859375,
+        1140.9000244140625,
+        157444,
+        1148.209494238936,
+        1104.3821536868409,
+        1125.1290183469337,
+        1034.544976113281,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1145.0,
+        1150.300048828125,
+        1117.0,
+        1126.5,
+        139480,
+        1148.2914767718455,
+        1104.8769711893176,
+        1125.1827823333285,
+        1034.544976113281,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1125.0,
+        1139.800048828125,
+        1097.0999755859375,
+        1134.4000244140625,
+        82915,
+        1147.958479597582,
+        1104.5719909695772,
+        1125.5442428070828,
         1034.544976113281,
         "UP"
       ]

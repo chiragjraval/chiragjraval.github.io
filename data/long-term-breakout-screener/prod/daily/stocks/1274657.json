@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274657",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NEOGEN",
     "companyName": "Neogen Chemicals",
     "screenerCompanyLink": "https://www.screener.in/company/NEOGEN/consolidated/",
-    "marketCap": 7790.0,
-    "peRatio": 193.0,
-    "description": "Neogen Chemicals Ltd, incorporated in 1991, manufactures bromine and lithium-based organic and organo-metallic compounds, used in the pharmaceutical, agricultural chemicals, and engineering industries. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274657: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -24587,6 +24588,58 @@
         2581.9451275911047,
         2645.4395538393546,
         2903.8443789624807,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        2596.60009765625,
+        2632.39990234375,
+        2555.10009765625,
+        2608.5,
+        55234,
+        2708.807694472721,
+        2580.8923813191495,
+        2643.9909438848704,
+        2903.8443789624807,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        2600.0,
+        2606.89990234375,
+        2488.10009765625,
+        2509.199951171875,
+        79263,
+        2704.811310467663,
+        2577.2534682343303,
+        2638.7050226020083,
+        2903.8443789624807,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        2488.800048828125,
+        2536.199951171875,
+        2441.699951171875,
+        2495.5,
+        114614,
+        2698.1991002992013,
+        2571.937644035803,
+        2633.089139362714,
+        2852.602839041678,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2497.800048828125,
+        2527.39990234375,
+        2425.199951171875,
+        2456.199951171875,
+        102693,
+        2691.5010925362426,
+        2566.183224707806,
+        2626.152308453269,
+        2834.2475111921976,
         "DOWN"
       ]
     ]

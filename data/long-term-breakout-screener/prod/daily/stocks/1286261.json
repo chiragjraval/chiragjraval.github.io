@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286261",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "BONFIG",
     "companyName": "Bonfiglioli Tran",
     "screenerCompanyLink": "https://www.screener.in/company/BONFIG/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 13980.0,
+    "peRatio": 53.4,
+    "description": "Bonfiglioli Transmissions Ltd is one of India’s leading technology-driven companies providing mechanical and electro-mechanical power transmission and industrial drive solutions. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286261: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -590,6 +589,58 @@
         null,
         null,
         803.084985998682,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        694.2000122070312,
+        729.4000244140625,
+        690.1500244140625,
+        716.2000122070312,
+        532808,
+        null,
+        null,
+        null,
+        803.084985998682,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        716.4500122070312,
+        723.25,
+        709.2000122070312,
+        710.6500244140625,
+        112489,
+        null,
+        null,
+        null,
+        803.084985998682,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        711.9000244140625,
+        720.0,
+        696.5999755859375,
+        712.0,
+        219962,
+        null,
+        null,
+        null,
+        802.627614483413,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        711.1500244140625,
+        732.0,
+        703.5499877929688,
+        727.2999877929688,
+        207717,
+        null,
+        null,
+        null,
+        802.627614483413,
         "DOWN"
       ]
     ]

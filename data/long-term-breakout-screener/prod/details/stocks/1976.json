@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1976",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "MHRIL",
     "companyName": "Mahindra Holiday",
     "screenerCompanyLink": "https://www.screener.in/company/MHRIL/consolidated/",
-    "marketCap": 3598.0,
-    "peRatio": 73.6,
+    "marketCap": 3775.0,
+    "peRatio": 77.2,
     "description": "Mahindra Holidays & Resorts India Ltd. (MHRIL), a part of the Leisure and Hospitality sector of the Mahindra Group offers family holidays primarily through vacation ownership memberships. Started in 1996, the company's flagship brand ‘Club Mahindra’ has over 250,000 members. [1] The Company is the largest Vacation Ownership company outside the US and is 6th largest globally [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -18,7 +18,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for MHRIL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14612,6 +14612,22 @@
         223.5845046128266,
         221.450486301662,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        180.8000030517578,
+        178.63999938964844,
+        182.35000610351562,
+        172.97999572753906,
+        180.8000030517578,
+        227.67221090468806,
+        585291,
+        984108.3939048231,
+        9.096045197740112,
+        237.02564311379987,
+        221.60001406830554,
+        217.13344060118334,
+        "DOWN"
       ]
     ]
   },
@@ -15717,6 +15733,12 @@
     {
       "peakDate": "2026-06-19",
       "peakPrice": 248.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 217.9499969482422,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

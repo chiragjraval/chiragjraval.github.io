@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3415",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "TIRUMALCHM",
     "companyName": "Thirumalai Chem.",
     "screenerCompanyLink": "https://www.screener.in/company/TIRUMALCHM/consolidated/",
-    "marketCap": 1162.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Thirumalai Chemicals Ltd is a part of the Thirumalai Group, which has business interests in chemicals, surfactants, pigments and education. The Company’s principal activities are manufacturing and selling chemicals such as PAN, DEP etc. [1] [2]",
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3415: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20483,22 @@
         159.5112138705097,
         140.01662769701724,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        104.4000015258789,
+        97.4800033569336,
+        112.44999694824219,
+        92.12999725341797,
+        104.4000015258789,
+        162.88053745022322,
+        38078127,
+        3538892.9542350974,
+        3.0115190575233033,
+        173.17235695927158,
+        156.86881321885906,
+        140.01662769701724,
+        "DOWN"
       ]
     ]
   },
@@ -24358,7 +24376,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 10.0,
       "observedCloseRatio": 10.247903863510885,
-      "observedAdjCloseRatio": 10.247905801698229,
+      "observedAdjCloseRatio": 10.247901423841931,
       "symbol": "TIRUMALCHM.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 798,
@@ -24371,7 +24389,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.10000233465384245,
       "observedCloseRatio": 0.1,
-      "observedAdjCloseRatio": 0.0999999911790528,
+      "observedAdjCloseRatio": 0.09999998897381501,
       "symbol": "TIRUMALCHM.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 797,

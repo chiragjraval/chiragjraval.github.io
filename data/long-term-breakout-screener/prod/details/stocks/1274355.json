@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274355",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "SIRCA",
     "companyName": "Sirca Paints",
     "screenerCompanyLink": "https://www.screener.in/company/SIRCA/",
-    "marketCap": 2278.0,
-    "peRatio": 32.9,
+    "marketCap": 2258.0,
+    "peRatio": 32.6,
     "description": "Sirca Paints India Ltd is engaged in the business of manufacturing, selling and export of wood coatings and other decorative paints under the brand ‘Sirca’. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for SIRCA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7169,6 +7170,22 @@
         28.758949880668258,
         430.8334388784921,
         407.985351088705,
+        447.86037742323686,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        397.3500061035156,
+        392.54998779296875,
+        402.79998779296875,
+        390.0,
+        397.3500061035156,
+        416.69034667487443,
+        539593,
+        1613852.3485388716,
+        34.04761904761905,
+        429.7340878555304,
+        407.28004320287346,
         447.86037742323686,
         "DOWN"
       ]

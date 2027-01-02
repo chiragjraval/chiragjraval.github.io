@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1302",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HEIDELBERG",
     "companyName": "Heidelberg Cem.",
     "screenerCompanyLink": "https://www.screener.in/company/HEIDELBERG/",
-    "marketCap": 2544.0,
-    "peRatio": 22.4,
+    "marketCap": 2532.0,
+    "peRatio": 22.3,
     "description": "Heidelberg Cement India is the Indian subsidiary of HeidelbergCement Group, Germany. The Company has its operations in Central India at Damoh (Madhya Pradesh), Jhansi (Uttar Pradesh), and in Southern India at Ammasandra (Karnataka). [1] The company sells under the MyCem and MyCem Power brand. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 31 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100663,6 +100664,58 @@
         120.34509098966797,
         121.32818891567358,
         117.56347707421375,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        112.44999694824219,
+        113.30000305175781,
+        112.0,
+        113.04000091552734,
+        51330,
+        122.04875789484763,
+        120.01783251948491,
+        121.00316193527568,
+        117.41052186504372,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        112.30999755859375,
+        113.55000305175781,
+        112.30999755859375,
+        112.70999908447266,
+        38271,
+        121.71547339119704,
+        119.7155644818029,
+        120.67793986269518,
+        117.41052186504372,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        112.5,
+        112.98999786376953,
+        109.1500015258789,
+        109.68000030517578,
+        131838,
+        121.37329788031752,
+        119.3012286796098,
+        120.24664811534149,
+        116.4128215540692,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        109.20999908447266,
+        112.4800033569336,
+        108.56999969482422,
+        111.7699966430664,
+        100325,
+        121.02454123234168,
+        118.88039617040253,
+        119.9142304105464,
+        116.4128215540692,
         "DOWN"
       ]
     ]

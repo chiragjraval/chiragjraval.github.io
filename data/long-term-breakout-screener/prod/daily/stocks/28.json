@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:28",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "ABBOTINDIA",
     "companyName": "Abbott India",
     "screenerCompanyLink": "https://www.screener.in/company/ABBOTINDIA/",
-    "marketCap": 56822.0,
-    "peRatio": 34.4,
+    "marketCap": 58140.0,
+    "peRatio": 35.2,
     "description": "Abbott India Ltd is one of the leading multinational pharmaceutical companies in India and sells its products through independent distributors primarily within India. [1] It was established in 1944. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78681,6 +78681,58 @@
         26810.752784006854,
         25773.018055598535,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        26770.0,
+        26820.0,
+        26610.0,
+        26740.0,
+        2091,
+        27127.898591434594,
+        26511.16699748533,
+        26807.978165026194,
+        25773.018055598535,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        26740.0,
+        26850.0,
+        26600.0,
+        26740.0,
+        3069,
+        27117.00060745677,
+        26514.650644642767,
+        26805.31235463301,
+        25773.018055598535,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        26800.0,
+        27280.0,
+        26750.0,
+        27100.0,
+        8931,
+        27123.39274049768,
+        26523.880031127363,
+        26816.868732882696,
+        25773.018055598535,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        27005.0,
+        27495.0,
+        26900.0,
+        27390.0,
+        27878,
+        27137.965574203652,
+        26538.62983382825,
+        26839.34446884808,
+        25773.018055598535,
+        "UP"
       ]
     ]
   },
@@ -78696,7 +78748,7 @@
       "boundaryDate": "2010-01-08",
       "splitRatio": 0.35914861662202285,
       "observedCloseRatio": 0.3470879877366984,
-      "observedAdjCloseRatio": 0.3470880606195453,
+      "observedAdjCloseRatio": 0.34708799952993014,
       "symbol": "ABBOTINDIA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1863,

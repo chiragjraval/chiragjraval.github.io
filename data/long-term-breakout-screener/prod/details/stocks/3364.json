@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3364",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "TATACOMM",
     "companyName": "Tata Comm",
     "screenerCompanyLink": "https://www.screener.in/company/TATACOMM/consolidated/",
-    "marketCap": 48992.0,
-    "peRatio": 40.5,
-    "description": "Tata Communications was incorporated on March 19, 1986 as VSNL. In February 2002, the Government of India, as per their disinvestments plan, sold 25% of their holding in the company to the strategic partner. Consequently, the company was taken over under the administrative control of TATA. [1] It is the leading global digital ecosystem enabler. It has a leadership position in emerging markets, and an infrastructure that spans the globe. It delivers managed solutions to multinational companies and service providers. It partners with 300 of the Fortune 500 companies with their state-of the-art solutions, including a wide range of communication, collaboration, cloud, mobility, connected solutions, network and data center services. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for TATACOMM.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TATACOMM.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3364: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20480,6 +20482,22 @@
         16.126944893221697,
         1787.8020836636513,
         1674.5037551584219,
+        1621.314235735355,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        1661.9000244140625,
+        1716.5999755859375,
+        1728.0,
+        1631.0,
+        1661.9000244140625,
+        1723.6082246179974,
+        1554988,
+        2033777.9366921275,
+        18.95678324077449,
+        1785.4569039121357,
+        1672.7977255443661,
         1621.314235735355,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3003",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "LLOYDSENT",
     "companyName": "Lloyds Enterpris",
     "screenerCompanyLink": "https://www.screener.in/company/LLOYDSENT/consolidated/",
-    "marketCap": 8055.0,
-    "peRatio": 77.2,
+    "marketCap": 7808.0,
+    "peRatio": 74.9,
     "description": "Company core business  is trading in Iron & Steel products [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for LLOYDSENT.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -63848,6 +63849,58 @@
         60.68768004361911,
         61.49645077539061,
         59.935593484384434,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        55.36000061035156,
+        55.36000061035156,
+        52.720001220703125,
+        53.04999923706055,
+        95517,
+        62.65574894940722,
+        60.37522205056358,
+        61.16521738173061,
+        59.935593484384434,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        53.0,
+        53.029998779296875,
+        52.16999816894531,
+        52.54999923706055,
+        38098,
+        62.27826855057937,
+        60.05344856500992,
+        60.827365689782766,
+        58.64191501244685,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        52.95000076293945,
+        53.279998779296875,
+        49.119998931884766,
+        49.279998779296875,
+        170184,
+        61.92539522621535,
+        59.62468583429913,
+        60.3745277717245,
+        57.885723694307636,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        49.060001373291016,
+        50.25,
+        48.619998931884766,
+        49.56999969482422,
+        246880,
+        61.46753658989318,
+        59.19312948518484,
+        59.95082078831665,
+        55.941152141222084,
         "DOWN"
       ]
     ]

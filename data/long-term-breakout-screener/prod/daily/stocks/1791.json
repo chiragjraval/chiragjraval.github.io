@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1791",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "KIRLOSIND",
     "companyName": "Kirloskar Indus.",
     "screenerCompanyLink": "https://www.screener.in/company/KIRLOSIND/consolidated/",
-    "marketCap": 3302.0,
-    "peRatio": 13.4,
+    "marketCap": 3198.0,
+    "peRatio": 13.0,
     "description": "Kirloskar Industries Limited is the listed core investment company of the Kirloskar Group. Its consolidated operations are dominated by 46%-owned subsidiary Kirloskar Ferrous Industries Limited, an integrated ferrous manufacturer spanning iron ore, pig iron, castings, alloy steel and seamless tubes. KIL also owns Avante Spaces, which is developing Grade-A commercial real estate in Pune, and holds strategic listed stakes in Kirloskar Brothers, Kirloskar Oil Engines and Kirloskar Pneumatic. The parent’s standalone income is mainly dividends, interest and investment returns; consolidated analysis is necessary to capture KFIL and the real-estate investment cycle.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79045,6 +79045,58 @@
         3342.98296663423,
         3063.8540770493273,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        3156.89990234375,
+        3196.699951171875,
+        3134.0,
+        3161.60009765625,
+        696,
+        3401.475241170747,
+        3286.8141663990527,
+        3335.8699129488186,
+        3063.8540770493273,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3140.0,
+        3250.10009765625,
+        3125.300048828125,
+        3233.39990234375,
+        1082,
+        3395.5389610329235,
+        3280.480279435487,
+        3331.8514811603845,
+        3063.8540770493273,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3201.10009765625,
+        3227.800048828125,
+        3063.0,
+        3089.699951171875,
+        2953,
+        3388.9609644758725,
+        3271.951641026252,
+        3322.355342729463,
+        3063.8540770493273,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3096.89990234375,
+        3191.699951171875,
+        3053.0,
+        3094.89990234375,
+        1451,
+        3381.225238463951,
+        3263.3653021624773,
+        3313.4355215378664,
+        3063.8540770493273,
+        "UP"
       ]
     ]
   },
@@ -79060,7 +79112,7 @@
       "boundaryDate": "2005-08-18",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.131804069421272,
-      "observedAdjCloseRatio": 5.131804319130907,
+      "observedAdjCloseRatio": 5.131802046539514,
       "symbol": "KIRLOSIND.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 811,
@@ -79073,7 +79125,7 @@
       "boundaryDate": "2005-08-17",
       "splitRatio": 0.19991140034731417,
       "observedCloseRatio": 0.21180787191460973,
-      "observedAdjCloseRatio": 0.21180787919077956,
+      "observedAdjCloseRatio": 0.21180788832768452,
       "symbol": "KIRLOSIND.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 810,

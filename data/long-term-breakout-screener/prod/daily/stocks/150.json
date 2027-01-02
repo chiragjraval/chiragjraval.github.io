@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:150",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "GVT&D",
     "companyName": "GE Vernova T&D",
     "screenerCompanyLink": "https://www.screener.in/company/GVT&D/",
-    "marketCap": 105467.0,
-    "peRatio": 71.2,
-    "description": "GE T&D is the listed entity of GE’s Grid Solutions business in India. It has been in the power transmission and distribution business for more than 100 years and provides a versatile range of solutions for connecting and evacuating power from generation sources onto the grid. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GVT&D.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GVT&D.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 150: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87483,6 +87484,58 @@
         4207.701142915579,
         3951.898886096601,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        4035.89990234375,
+        4115.0,
+        4014.0,
+        4115.0,
+        25871,
+        4275.616072385903,
+        4141.023496989643,
+        4204.065803977714,
+        3951.898886096601,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        4115.0,
+        4169.0,
+        4077.699951171875,
+        4087.10009765625,
+        9071,
+        4271.435049939397,
+        4138.540220683064,
+        4199.478913533735,
+        3951.898886096601,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        4096.0498046875,
+        4135.0,
+        3900.0,
+        3900.0,
+        23946,
+        4266.0846558241265,
+        4129.185702224904,
+        4187.734642414765,
+        4439.126310842479,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3940.699951171875,
+        3985.449951171875,
+        3872.0,
+        3940.0,
+        21277,
+        4255.079373288744,
+        4119.099988412163,
+        4178.0195583985005,
+        4342.223640695732,
+        "DOWN"
       ]
     ]
   },

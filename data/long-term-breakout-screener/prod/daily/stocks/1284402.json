@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284402",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "CYIENTDLM",
     "companyName": "Cyient DLM",
     "screenerCompanyLink": "https://www.screener.in/company/CYIENTDLM/consolidated/",
-    "marketCap": 5104.0,
-    "peRatio": 60.8,
-    "description": "Cyient DLM is a leading electronics system design and manufacturing player, which provides system design, integration, testing, and manufacturing of electronic components and subsystems for original equipment manufacturers (OEMs) in the aerospace and defense sectors and other high-tech engineering segments. It has customers in India, Europe, North America, China and Japan. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284402: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11145,6 +11147,58 @@
         845.4267210814662,
         811.7678548277781,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        760.0,
+        760.0,
+        745.0,
+        745.0,
+        311546,
+        861.6751819917755,
+        819.1096054519855,
+        841.4884182939578,
+        929.3939343171091,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        631.0,
+        672.0,
+        602.0999755859375,
+        620.4000244140625,
+        7725010,
+        854.2369395607255,
+        810.5994238886111,
+        832.8182852006286,
+        839.1245360025857,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        628.0,
+        645.0,
+        613.2999877929688,
+        640.4000244140625,
+        1901197,
+        846.0315693818735,
+        802.8621911005467,
+        825.2724710521358,
+        820.527090947249,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        630.0,
+        664.5,
+        618.7000122070312,
+        652.25,
+        755197,
+        838.9126843080745,
+        795.6401448694285,
+        818.4872761089148,
+        820.527090947249,
+        "DOWN"
       ]
     ]
   },

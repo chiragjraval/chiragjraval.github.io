@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1851",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "LAOPALA",
     "companyName": "La Opala RG",
     "screenerCompanyLink": "https://www.screener.in/company/LAOPALA/",
-    "marketCap": 1665.0,
-    "peRatio": 17.9,
-    "description": "La Opala RG is a leading manufacturer and marketer of tablewares (opal and glass) in India.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 2:1 on 2018-03-22 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for LAOPALA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for LAOPALA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1851: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80580,6 +80581,58 @@
         155.87446068024872,
         151.10026397556643,
         153.08168683011186,
+        139.79979654648957,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        145.60000610351562,
+        146.10000610351562,
+        144.5,
+        145.3000030517578,
+        1744,
+        155.4911487360631,
+        150.84143009417167,
+        152.7765227603725,
+        139.79979654648957,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        150.0,
+        154.64999389648438,
+        144.3000030517578,
+        151.39999389648438,
+        11181,
+        155.45816227176593,
+        150.58490354348876,
+        152.72254123629847,
+        139.79979654648957,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        149.0500030517578,
+        150.4499969482422,
+        144.9499969482422,
+        146.14999389648438,
+        3944,
+        155.26176363162776,
+        150.36392681426344,
+        152.46479428179597,
+        139.79979654648957,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        145.60000610351562,
+        146.85000610351562,
+        144.0,
+        145.39999389648438,
+        6135,
+        154.93189078738808,
+        150.11436105684135,
+        152.18774328629357,
         139.79979654648957,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:582",
     "type": "stock",
@@ -13,11 +13,12 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for CAPLIPOINT.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 582: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20770,6 +20771,22 @@
         2310.752026412266,
         2136.598389369829,
         2515.1757229927757,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        2013.699951171875,
+        1962.4000244140625,
+        2084.85009765625,
+        1913.550048828125,
+        2013.699951171875,
+        2202.8739604483794,
+        33972,
+        49962.419902736656,
+        13.32210990404723,
+        2301.8931272453633,
+        2127.8513956230954,
+        2512.268227597795,
         "DOWN"
       ]
     ]

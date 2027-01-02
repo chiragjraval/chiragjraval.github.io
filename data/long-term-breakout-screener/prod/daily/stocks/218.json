@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:218",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "APOLLOHOSP",
     "companyName": "Apollo Hospitals",
     "screenerCompanyLink": "https://www.screener.in/company/APOLLOHOSP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 138443.0,
+    "peRatio": 61.2,
+    "description": "Apollo Hospitals was established in 1983 by Dr. Prathap C Reddy, renowned architect of modern healthcare in India. As the nation’s first corporate hospital, Apollo Hospitals is acclaimed for pioneering the private healthcare revolution in the country. Apollo Hospitals has emerged as Asia’s foremost integrated healthcare services provider and has a robust presence across the healthcare ecosystem, including Hospitals, Pharmacies, Primary Care & Diagnostic Clinics and several Retail Health models. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 218: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85650,6 +85649,58 @@
         9027.661140751728,
         9113.493807165221,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        9484.5498046875,
+        9543.75,
+        9430.0,
+        9509.75,
+        5088,
+        9126.615239014654,
+        8950.54985910659,
+        9046.566586212444,
+        9113.493807165221,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        9474.0,
+        9574.900390625,
+        9389.5,
+        9462.0,
+        47707,
+        9144.195048881727,
+        8967.763590122018,
+        9062.858092635486,
+        9113.493807165221,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        9433.2001953125,
+        9558.900390625,
+        9433.0,
+        9433.0,
+        12332,
+        9160.458003459895,
+        8986.008155215273,
+        9077.373461551742,
+        9113.493807165221,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        9405.0498046875,
+        9620.0,
+        9405.0498046875,
+        9620.0,
+        5811,
+        9178.479258226174,
+        9002.44116107693,
+        9098.652933647754,
+        9113.493807165221,
+        "UP"
       ]
     ]
   },
@@ -85665,7 +85716,7 @@
       "boundaryDate": "2001-07-02",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9681144145817322,
-      "observedAdjCloseRatio": 1.9681147820365639,
+      "observedAdjCloseRatio": 1.9681137289506925,
       "symbol": "APOLLOHOSP.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 249,

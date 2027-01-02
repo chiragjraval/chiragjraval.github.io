@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284477",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "JLHL",
     "companyName": "Jupiter Life Lin",
     "screenerCompanyLink": "https://www.screener.in/company/JLHL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10161.0,
+    "peRatio": 53.5,
+    "description": "Incorporated in 2007, Jupiter Life Line Hospitals Limited is a multi-specialty tertiary and quaternary healthcare provider in the Mumbai Metropolitan Area (MMR) and western region of India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JLHL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1284477: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for JLHL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2772,6 +2771,22 @@
         273.83703684485977,
         249.34921700303863,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        314.5,
+        309.75,
+        319.75,
+        303.54998779296875,
+        314.5,
+        286.90609337241597,
+        315822,
+        2387693.0964825824,
+        61.37931034482759,
+        297.28429245809235,
+        275.0022506075307,
+        249.34921700303863,
+        "UP"
       ]
     ]
   },
@@ -3213,6 +3228,12 @@
       "peakPrice": 340.0,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 357.6000061035156,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -3266,10 +3287,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 311.04998779296875,
-      "holdWeeks": 3,
-      "returnPct": -9.840583248414859,
+      "exitDate": "2027-01-01",
+      "exitPrice": 314.5,
+      "holdWeeks": 4,
+      "returnPct": -8.840579710144924,
       "momentumScore": 93.92857142857143,
       "fundamentalsScore": 82.14285714285714,
       "fundamentalsQuarter": "2026-09-30",

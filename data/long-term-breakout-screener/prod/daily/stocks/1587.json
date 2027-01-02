@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1587",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SGMART",
     "companyName": "SG Mart",
     "screenerCompanyLink": "https://www.screener.in/company/SGMART/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10009.0,
+    "peRatio": 65.9,
+    "description": "SG Mart offers a wide range of products with  27+ product categories, and 2500+ SKUs. These categories include steel construction products like TMT Rebars, HR Sheet, Welding rod, Binding wire, mesh net, tapping screw and barbed wire, tiles, cement, bath fittings, laminates and paints. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1587: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -68490,6 +68489,58 @@
         808.6421136321037,
         829.1376055749071,
         908.5703634693693,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        800.1500244140625,
+        805.7999877929688,
+        783.0499877929688,
+        802.4000244140625,
+        16740,
+        852.0803921256385,
+        807.6385008540984,
+        828.0890729803641,
+        906.8158204085653,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        804.5,
+        804.5,
+        789.7000122070312,
+        801.8499755859375,
+        11380,
+        850.2144943952212,
+        806.9350307110763,
+        827.060088768818,
+        902.6917517954431,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        796.9500122070312,
+        804.0999755859375,
+        785.4500122070312,
+        801.7000122070312,
+        7786,
+        848.4060818928964,
+        806.0924809658196,
+        826.0655759624734,
+        895.402554032891,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        795.6500244140625,
+        795.8499755859375,
+        786.7000122070312,
+        791.7000122070312,
+        3953,
+        846.3450581161529,
+        805.3319919948867,
+        824.7179067955934,
+        886.3397980192503,
         "DOWN"
       ]
     ]

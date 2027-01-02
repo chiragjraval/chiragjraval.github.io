@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1881",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "LGBBROSLTD",
     "companyName": "L G Balakrishnan",
     "screenerCompanyLink": "https://www.screener.in/company/LGBBROSLTD/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4652.0,
+    "peRatio": 14.6,
+    "description": "L.G. Balakrishnan & Bros Ltd is a major manufacturer of chains, sprockets and metal formed parts for automotive applications. Its business segments include transmission, metal forming and others. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for LGBBROSLTD.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1881: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for LGBBROSLTD.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -15892,6 +15891,22 @@
         1672.6868035987563,
         1571.137661367918,
         1759.697881427058,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1440.5999755859375,
+        1483.5,
+        1492.800048828125,
+        1385.0,
+        1440.5999755859375,
+        1610.156422903708,
+        67123,
+        154833.88599937083,
+        25.647668393782382,
+        1665.6324210587318,
+        1563.8381452358428,
+        1727.5581653058366,
         "DOWN"
       ]
     ]

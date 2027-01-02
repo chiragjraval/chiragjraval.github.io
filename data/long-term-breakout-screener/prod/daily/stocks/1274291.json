@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274291",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HGINFRA",
     "companyName": "H.G. Infra Engg.",
     "screenerCompanyLink": "https://www.screener.in/company/HGINFRA/consolidated/",
-    "marketCap": 2335.0,
-    "peRatio": 8.14,
-    "description": "H.G. Infra Engineering Limited (HGIEL) is an Indian Road Infrastructure Company engaged in the business of Engineering, Procurement and Construction (EPC) Services, Maintenance of roads, bridges, flyovers and other infrastructure contract works. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274291: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -28266,6 +28267,58 @@
         390.8164458065549,
         395.6969163572212,
         400.7669686918983,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        361.0,
+        361.0,
+        355.5,
+        356.8999938964844,
+        47552,
+        402.9838822364501,
+        389.43148714747434,
+        394.1754684175845,
+        399.025018674929,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        356.0,
+        358.75,
+        353.75,
+        355.3500061035156,
+        59439,
+        401.24922018796184,
+        388.03221314169105,
+        392.6529012680132,
+        394.4475168074361,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        355.04998779296875,
+        358.3999938964844,
+        343.25,
+        345.29998779296875,
+        118880,
+        399.56885837260984,
+        386.27604792044826,
+        390.7959242689918,
+        389.74776024388,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        343.1000061035156,
+        350.3500061035156,
+        337.04998779296875,
+        341.04998779296875,
+        124938,
+        397.6387073032336,
+        384.3456141899589,
+        388.8451032307164,
+        382.7204894074803,
         "DOWN"
       ]
     ]

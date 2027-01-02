@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274184",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "GICRE",
     "companyName": "General Insuranc",
     "screenerCompanyLink": "https://www.screener.in/company/GICRE/consolidated/",
-    "marketCap": 55834.0,
-    "peRatio": 6.22,
+    "marketCap": 54360.0,
+    "peRatio": 6.06,
     "description": "General Insurance Corporation of India is engaged in the business of Reinsurance.(Source : 201903 Annual Report Page No:87)",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for GICRE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -29476,6 +29477,58 @@
         332.81712801329735,
         317.3941546835277,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        320.5,
+        320.8999938964844,
+        315.6000061035156,
+        318.54998779296875,
+        150797,
+        335.6972419018916,
+        328.40972168042777,
+        332.2576323183825,
+        317.3941546835277,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        318.3999938964844,
+        320.20001220703125,
+        316.0,
+        316.54998779296875,
+        114413,
+        335.0895074040539,
+        327.9230659282541,
+        331.64164625856233,
+        337.47886233539083,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        316.54998779296875,
+        321.04998779296875,
+        311.20001220703125,
+        313.29998779296875,
+        293054,
+        334.53893800754076,
+        327.2672598999709,
+        330.92236553442143,
+        336.5209632844689,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        314.0,
+        316.70001220703125,
+        310.8500061035156,
+        313.6499938964844,
+        143900,
+        333.8393722898737,
+        326.6234460256001,
+        330.24501762705137,
+        333.8863779423501,
+        "DOWN"
       ]
     ]
   },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284316",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "DIVGIITTS",
     "companyName": "Divgi Torq",
     "screenerCompanyLink": "https://www.screener.in/company/DIVGIITTS/",
-    "marketCap": 2272.0,
-    "peRatio": 28.8,
-    "description": "Incorporated in 1964, Divgi Torqtransfer System Ltd manufactures Auto Components and Parts [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 3 malformed or conflicting daily row(s)."
+      "BSE: Dropped 3 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284316: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -12146,6 +12148,58 @@
         814.8859215628341,
         828.084687586799,
         799.0132126967367,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        719.0,
+        747.9000244140625,
+        718.0,
+        737.5,
+        161238,
+        847.9530039405663,
+        811.0864736584093,
+        824.5323468971205,
+        799.0132126967367,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        741.2999877929688,
+        750.0,
+        720.0,
+        721.5,
+        47818,
+        844.1117096683872,
+        807.5144550835698,
+        820.4918627050765,
+        799.0132126967367,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        721.5,
+        727.0499877929688,
+        704.7999877929688,
+        711.4000244140625,
+        48266,
+        839.521053908567,
+        803.4864367584482,
+        816.2137513995466,
+        799.0132126967367,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        711.9000244140625,
+        721.5,
+        705.9000244140625,
+        718.0,
+        23625,
+        834.8927772847015,
+        799.6595186272958,
+        812.3622317368192,
+        796.0605267421746,
         "DOWN"
       ]
     ]

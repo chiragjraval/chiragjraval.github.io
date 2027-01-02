@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1899",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "GYFTR",
     "companyName": "Gyftr",
     "screenerCompanyLink": "https://www.screener.in/company/GYFTR/consolidated/",
-    "marketCap": 1475.0,
-    "peRatio": 74.4,
-    "description": "The Company is engaged in the business of finance and trading in shares and securities, derivatives etc. It is a Non-Banking Financial Institution (NBFI). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GYFTR.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GYFTR.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1899: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87053,6 +87054,58 @@
         197.18714215748392,
         200.40030289154643,
         223.31188981164735,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        205.0,
+        205.0,
+        190.5,
+        191.64999389648438,
+        8698,
+        205.28689529574098,
+        196.92490128856298,
+        200.05715351919108,
+        223.31188981164735,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        193.39999389648438,
+        193.39999389648438,
+        188.64999389648438,
+        190.39999389648438,
+        2747,
+        204.8207422996917,
+        196.6003951163246,
+        199.67844137712413,
+        216.68846082759813,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        193.75,
+        193.8000030517578,
+        161.89999389648438,
+        179.89999389648438,
+        101413,
+        204.38855644683153,
+        195.23959506848774,
+        198.9028159857265,
+        210.5171214587055,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        194.5500030517578,
+        203.0,
+        176.5,
+        201.4499969482422,
+        64811,
+        204.33410325283816,
+        194.50470898737058,
+        199.00270543523695,
+        210.5171214587055,
         "DOWN"
       ]
     ]

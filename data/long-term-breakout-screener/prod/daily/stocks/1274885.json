@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274885",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KIMS",
     "companyName": "Krishna Institu.",
     "screenerCompanyLink": "https://www.screener.in/company/KIMS/consolidated/",
-    "marketCap": 31981.0,
-    "peRatio": 157.0,
-    "description": "Krishna Medical Institution Ltd (KIMS) was Incorporated in the year 1973 and is one of the largest corporate healthcare groups in Andhra Pradesh and Telangana in terms of patients treated and treatments offered. The company offers multidisciplinary healthcare services with primary, secondary, and tertiary care across 2-3 tier cities and an additional quaternary healthcare facility in tier-1 cities.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KIMS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KIMS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274885: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -17697,6 +17698,58 @@
         764.684897206895,
         743.7707786468719,
         753.9882712153035,
+        728.1591049807087,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        742.5999755859375,
+        766.75,
+        739.0999755859375,
+        762.4000244140625,
+        296702,
+        764.7658816301541,
+        743.5876098993842,
+        754.3181438897647,
+        728.1591049807087,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        760.0,
+        766.5499877929688,
+        749.9500122070312,
+        752.9500122070312,
+        1771286,
+        764.8358465777155,
+        743.8371158722332,
+        754.2644916669124,
+        728.1591049807087,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        754.0,
+        782.5999755859375,
+        750.0,
+        770.0499877929688,
+        532880,
+        765.5324790878419,
+        744.0787976027339,
+        754.8835307306792,
+        728.1591049807087,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        770.8499755859375,
+        800.0,
+        763.5499877929688,
+        792.0999755859375,
+        489904,
+        766.8841465745933,
+        744.8423736886255,
+        756.3429991563756,
         728.1591049807087,
         "UP"
       ]

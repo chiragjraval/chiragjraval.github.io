@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1922",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "LUMAXIND",
     "companyName": "Lumax Industries",
     "screenerCompanyLink": "https://www.screener.in/company/LUMAXIND/consolidated/",
-    "marketCap": 5667.0,
-    "peRatio": 26.1,
-    "description": "Lumax Industries Limited is the flagship company of the DK Jain Group. It was founded as a trading company in 1945 and today it has evolved as market leader of automobile lighting in the Indian automotive industry. In 1984, company entered into a technical collaboration with Stanley Electric Co. Ltd., Japan (SECL), which currently holds around 37.5% equity stake in the company. Other 37.5% is held by Indian promoters (D.K. Jain and family). Company has 29 manufacturing facilities across 7 states in India. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for LUMAXIND.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for LUMAXIND.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1922: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86403,6 +86404,58 @@
         5404.125339381575,
         5477.728445886493,
         5223.577343047169,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        5695.2001953125,
+        6210.7998046875,
+        5627.85009765625,
+        6055.85009765625,
+        6584,
+        5580.2585231501835,
+        5412.898859313915,
+        5500.399883210797,
+        5331.859647804952,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        6119.9501953125,
+        6174.2001953125,
+        5842.64990234375,
+        6060.9501953125,
+        2644,
+        5603.550353431059,
+        5429.751841393516,
+        5522.382248391256,
+        5380.24118790727,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        5900.0,
+        6269.14990234375,
+        5900.0,
+        5969.60009765625,
+        3143,
+        5629.6522965256745,
+        5448.192945652593,
+        5539.920203264393,
+        5408.46450563998,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        5991.85009765625,
+        6100.0,
+        5816.75,
+        6076.7998046875,
+        1401,
+        5648.09730450506,
+        5462.646163470139,
+        5560.974305280986,
+        5408.46450563998,
         "UP"
       ]
     ]

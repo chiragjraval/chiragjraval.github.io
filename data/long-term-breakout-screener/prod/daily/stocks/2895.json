@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2895",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "SARDAEN",
     "companyName": "Sarda Energy",
     "screenerCompanyLink": "https://www.screener.in/company/SARDAEN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 16051.0,
+    "peRatio": 14.5,
+    "description": "Incorporated in 1973, Sarda Energy & Minerals Limited (SEML) is the flagship company of Sarda Group and is engaged in the production of steel, ferro alloys and power. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SARDAEN.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2895: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SARDAEN.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80684,6 +80683,58 @@
         469.6804045798742,
         457.69761686733045,
         463.12868144179856,
+        434.4912051117274,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        449.8500061035156,
+        454.6499938964844,
+        440.0,
+        446.1499938964844,
+        11989,
+        469.09097670993737,
+        457.00359267645473,
+        462.4628505576686,
+        434.4912051117274,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        442.95001220703125,
+        451.3999938964844,
+        442.95001220703125,
+        450.20001220703125,
+        7753,
+        468.39721267803725,
+        456.45247187373224,
+        461.981954936075,
+        434.4912051117274,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        449.8500061035156,
+        451.6000061035156,
+        438.3999938964844,
+        443.04998779296875,
+        17090,
+        467.7384986947227,
+        455.744531560899,
+        461.23952485203165,
+        434.4912051117274,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        442.3500061035156,
+        452.54998779296875,
+        442.3500061035156,
+        448.6000061035156,
+        13177,
+        467.1428708162225,
+        455.21925605276635,
+        460.7438574501291,
         434.4912051117274,
         "UP"
       ]

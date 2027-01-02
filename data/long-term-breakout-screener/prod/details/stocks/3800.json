@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3800",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ZENSARTECH",
     "companyName": "Zensar Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/ZENSARTECH/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 12813.0,
+    "peRatio": 16.0,
+    "description": "Zensar Technologies is a leading digital solutions and technology services company. It is a part of the Mumbai-based RPG group and is headquartered in Pune, India. It operates in two segments: Application Management Service and Infrastructure management service. It is focused on industry verticals, such as Hitech & manufacturing, consumer services, and banking, financial services, and insurance. They have offices located in India, the USA, UK, Europe, and Africa. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3800: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20482,22 @@
         528.8616979929647,
         457.93384259727804,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        557.4500122070312,
+        544.5999755859375,
+        566.0499877929688,
+        536.5,
+        557.4500122070312,
+        549.7135880906698,
+        1696391,
+        8704275.485098941,
+        53.26779166756009,
+        572.7616252092826,
+        529.1612392481425,
+        457.93384259727804,
+        "UP"
       ]
     ]
   },
@@ -24475,10 +24490,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 548.8499755859375,
-      "holdWeeks": 1,
-      "returnPct": -6.626405752963372,
+      "exitDate": "2027-01-01",
+      "exitPrice": 557.4500122070312,
+      "holdWeeks": 2,
+      "returnPct": -5.1633168111985706,
       "momentumScore": 70.73270154585207,
       "fundamentalsScore": 75.3012048192771,
       "fundamentalsQuarter": "2026-09-30",
@@ -24516,7 +24531,7 @@
       "boundaryDate": "2009-02-19",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9602940514425937,
-      "observedAdjCloseRatio": 1.9602937620938954,
+      "observedAdjCloseRatio": 1.960293774215131,
       "symbol": "ZENSARTECH.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1675,
@@ -24529,7 +24544,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.110125817361107,
-      "observedAdjCloseRatio": 5.110126843448371,
+      "observedAdjCloseRatio": 5.110127511704931,
       "symbol": "ZENSARTECH.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -24542,7 +24557,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.1999999951823553,
       "observedCloseRatio": 0.200000004270582,
-      "observedAdjCloseRatio": 0.20000002288493057,
+      "observedAdjCloseRatio": 0.19999993134521724,
       "symbol": "ZENSARTECH.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,
@@ -24567,7 +24582,7 @@
       "boundaryDate": "2009-02-24",
       "splitRatio": 0.5050504977156773,
       "observedCloseRatio": 0.5259203440507169,
-      "observedAdjCloseRatio": 0.52592032977459,
+      "observedAdjCloseRatio": 0.5259204911268461,
       "symbol": "ZENSARTECH.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1677,

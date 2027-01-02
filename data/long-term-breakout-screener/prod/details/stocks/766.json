@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:766",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "DATAMATICS",
     "companyName": "Datamatics Glob.",
     "screenerCompanyLink": "https://www.screener.in/company/DATAMATICS/consolidated/",
-    "marketCap": 3843.0,
-    "peRatio": 14.6,
-    "description": "Datamatics is a Digital Technologies, Digital Operations, and Digital Experiences company that enables enterprises to go Deep in Digital to boost their productivity, customer experience and competitive advantage. Datamatics enables enterprises to combine various relevant Digital Technologies to improve productivity and customer experience to build sustainable competitive advantage [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 766: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -18946,6 +18947,22 @@
         791.766725213003,
         729.5740662129864,
         825.6352472027256,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        639.5499877929688,
+        657.0499877929688,
+        661.6500244140625,
+        631.0999755859375,
+        639.5499877929688,
+        750.0546007659816,
+        109773,
+        603307.864600699,
+        15.266051150029693,
+        786.6641094953975,
+        725.7123371687885,
+        801.7167298066719,
         "DOWN"
       ]
     ]

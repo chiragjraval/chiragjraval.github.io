@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2023",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 2 malformed or conflicting daily row(s).",
       "Failed to fetch Screener market cap for company 2023: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -19635,6 +19636,22 @@
         12974.699335190362,
         11829.923216783716,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        12878.0,
+        13264.0,
+        13313.0,
+        12699.0,
+        12878.0,
+        13274.497468866375,
+        1143516,
+        2165893.6912216325,
+        20.44648904448178,
+        13612.408764247806,
+        12963.887596555447,
+        11829.923216783716,
+        "UP"
       ]
     ]
   },
@@ -21784,6 +21801,12 @@
     {
       "peakDate": "2026-07-10",
       "peakPrice": 14598.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 14333.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

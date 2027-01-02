@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1268248",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "512065",
     "companyName": "Mrugesh Trading",
     "screenerCompanyLink": "https://www.screener.in/company/512065/",
-    "marketCap": 9406.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 1984, Mrugesh Trading Ltd trades in commodities and deals in commission income [1]",
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1268248: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -14001,6 +14002,22 @@
         70.17024352623402,
         228.08153137711386,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        117.55000305175781,
+        137.0500030517578,
+        137.0500030517578,
+        117.55000305175781,
+        117.55000305175781,
+        78.43827312031118,
+        6920,
+        329176.6690867207,
+        92.14876033057851,
+        83.58006472938959,
+        72.02827331154867,
+        200.00338312221498,
+        "DOWN"
       ]
     ]
   },
@@ -15787,11 +15804,11 @@
       "weeksToBreak": 12,
       "isLongTerm": false,
       "isAth": true,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 144.25,
-      "holdWeeks": 3,
-      "returnPct": -2.243153709242507,
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
+      "exitPrice": 137.0500030517578,
+      "holdWeeks": 4,
+      "returnPct": -7.122522825105482,
       "momentumScore": 94.12114014251782,
       "fundamentalsScore": 59.63855421686747,
       "fundamentalsQuarter": "2026-09-30",

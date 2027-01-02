@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3742",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "WELENT",
     "companyName": "Welspun Enterp",
     "screenerCompanyLink": "https://www.screener.in/company/WELENT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 8647.0,
+    "peRatio": 15.4,
+    "description": "Welspun Enterprises Limited (WEL) , formerly known as Welspun Projects Ltd., is a part of the USD 2.7 billion Welspun Group. The Company operates in the infrastructure space with investments in oil & gas. In the infrastructure space, WEL is focused on the road and water sectors. While the Company’s main focus is on Hybrid Annuity Model (HAM) projects as a developer, it also takes up value accretive projects in the BOT-Toll and EPC space. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 3742: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -71103,6 +71102,58 @@
         681.5834195059116,
         646.9419224596496,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        656.9500122070312,
+        662.6500244140625,
+        643.1500244140625,
+        657.25,
+        160869,
+        692.6830964469757,
+        671.6119098491827,
+        680.6291677605817,
+        646.9419224596496,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        655.2999877929688,
+        668.2000122070312,
+        655.0,
+        655.6500244140625,
+        127749,
+        691.7229754963897,
+        670.9604624041167,
+        679.6495935116986,
+        646.9419224596496,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        655.0,
+        663.7000122070312,
+        612.3499755859375,
+        632.2999877929688,
+        324050,
+        690.6240357595522,
+        668.6620119406588,
+        677.7927462286112,
+        697.7008865735671,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        633.0,
+        636.7999877929688,
+        626.7000122070312,
+        631.5499877929688,
+        88116,
+        688.5132887804705,
+        667.0164433236538,
+        675.9793047213311,
+        688.4882960851558,
+        "DOWN"
       ]
     ]
   },

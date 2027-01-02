@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:212090",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "534733",
     "companyName": "Aerpace Indus",
     "screenerCompanyLink": "https://www.screener.in/company/534733/consolidated/",
-    "marketCap": 1112.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2011, Aaerpace Industries Ltd is in the business of renewable energy and infrastructure [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for AERPACE.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for AERPACE.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 212090: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -45258,6 +45259,58 @@
         63.19589986001321,
         65.03329472685941,
         82.53513601139649,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        73.87999725341797,
+        73.87999725341797,
+        71.58000183105469,
+        72.19999694824219,
+        846168,
+        67.0068982479105,
+        63.52468817260308,
+        65.31434187279599,
+        82.53513601139649,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        72.29000091552734,
+        73.1500015258789,
+        71.6500015258789,
+        71.81999969482422,
+        285278,
+        67.24780425881123,
+        63.84332791194723,
+        65.56946570895397,
+        82.1716625662273,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        72.69999694824219,
+        72.9000015258789,
+        68.2300033569336,
+        69.95999908447266,
+        651182,
+        67.4694590535982,
+        64.01535439998591,
+        65.74164348838607,
+        80.76049682840339,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        69.69999694824219,
+        72.0,
+        67.5,
+        68.2300033569336,
+        295978,
+        67.64712732600611,
+        64.1520071686139,
+        65.83922622832911,
+        80.27594494829742,
         "DOWN"
       ]
     ]

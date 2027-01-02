@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1977",
     "type": "stock",
@@ -13,11 +13,12 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for MAHLIFE.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 1977: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86534,6 +86535,58 @@
         309.6226312397873,
         311.5686210311523,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        284.8500061035156,
+        286.8999938964844,
+        279.8500061035156,
+        284.29998779296875,
+        14151,
+        313.82236135926735,
+        304.2039133336248,
+        308.6295863987356,
+        310.44666011167794,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        282.3500061035156,
+        283.8999938964844,
+        277.3999938964844,
+        278.95001220703125,
+        6783,
+        312.6489351842563,
+        303.1527792380507,
+        307.46568152847277,
+        307.08448616593984,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        280.45001220703125,
+        280.70001220703125,
+        269.20001220703125,
+        270.6499938964844,
+        8070,
+        311.39603624397296,
+        301.8212981780107,
+        306.0219290723164,
+        302.1910552495412,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        273.04998779296875,
+        279.3999938964844,
+        269.54998779296875,
+        277.6000061035156,
+        14566,
+        310.1412894852479,
+        300.5557565942836,
+        304.9073438578536,
+        301.9469314140402,
+        "DOWN"
       ]
     ]
   },
@@ -86549,7 +86602,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 3.0,
       "observedCloseRatio": 3.165123371154999,
-      "observedAdjCloseRatio": 3.165122756589013,
+      "observedAdjCloseRatio": 3.1651228368281745,
       "symbol": "MAHLIFE.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 577,

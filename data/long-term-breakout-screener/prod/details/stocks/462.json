@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:462",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "BPCL",
     "companyName": "B P C L",
     "screenerCompanyLink": "https://www.screener.in/company/BPCL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 125296.0,
+    "peRatio": 8.92,
+    "description": "Bharat Petroleum Corporation is a public sector company which is engaged in the business of refining of crude oil and marketing of petroleum products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 40 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BPCL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 462: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BPCL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25907,6 +25906,22 @@
         33.92460073153949,
         319.6460413342111,
         301.3944658688891,
+        338.10406950052294,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        295.0,
+        291.79998779296875,
+        298.8999938964844,
+        289.0,
+        295.0,
+        309.61912124188314,
+        19027290,
+        32365901.680108074,
+        37.381140198371355,
+        318.83247084645706,
+        300.9084083838346,
         338.10406950052294,
         "DOWN"
       ]

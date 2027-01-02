@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275221",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "LICI",
     "companyName": "Life Insurance",
     "screenerCompanyLink": "https://www.screener.in/company/LICI/consolidated/",
-    "marketCap": 507455.0,
-    "peRatio": 8.17,
+    "marketCap": 494488.0,
+    "peRatio": 7.96,
     "description": "Life Insurance Corporation (LIC) is the largest insurance provider company in India. It has a market share of above 66.2% in new business premium. The company offers participating insurance products and non-participating products like unit-linked insurance products, saving insurance products, term insurance products, health insurance, and annuity & pension products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -17,7 +17,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for LICI.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3891,6 +3891,22 @@
         402.2654468577242,
         370.7533203350919,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        390.25,
+        401.5,
+        405.3500061035156,
+        386.5,
+        390.25,
+        410.6416246068923,
+        15580885,
+        34938718.46455014,
+        26.046511627906977,
+        421.40536346999266,
+        401.64719403977426,
+        370.7533203350919,
+        "UP"
       ]
     ]
   },
@@ -4536,10 +4552,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 401.5,
-      "holdWeeks": 26,
-      "returnPct": -9.997759581551403,
+      "exitDate": "2027-01-01",
+      "exitPrice": 390.25,
+      "holdWeeks": 27,
+      "returnPct": -12.519615633126858,
       "momentumScore": 68.71657754010695,
       "fundamentalsScore": 82.3529411764706,
       "fundamentalsQuarter": "2026-03-31",

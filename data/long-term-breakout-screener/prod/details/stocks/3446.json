@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3446",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TORNTPOWER",
     "companyName": "Torrent Power",
     "screenerCompanyLink": "https://www.screener.in/company/TORNTPOWER/consolidated/",
-    "marketCap": 59196.0,
-    "peRatio": 24.5,
-    "description": "Torrent Power Ltd is a leading integrated power utility company in India with presence across generation, transmission and distribution of power. Its operations are spread across the states of Gujarat, Maharashtra, Uttar Pradesh and Karnataka. [1] It is a part of Torrent Group which has presence across pharmaceutical, power and city gas distribution business. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3446: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16800,6 +16801,22 @@
         14.054848188050931,
         1351.1576234012514,
         1270.7396378170927,
+        1349.2929625565084,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1254.5,
+        1152.0,
+        1260.0,
+        1140.0,
+        1254.5,
+        1304.7201535322972,
+        1486691,
+        1777663.5153437587,
+        28.864970645792564,
+        1347.582814640418,
+        1265.6125931968147,
         1349.2929625565084,
         "DOWN"
       ]

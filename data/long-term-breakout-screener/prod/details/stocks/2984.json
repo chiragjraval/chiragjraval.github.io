@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2984",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "SCI",
     "companyName": "S C I",
     "screenerCompanyLink": "https://www.screener.in/company/SCI/consolidated/",
-    "marketCap": 10136.0,
-    "peRatio": 5.06,
-    "description": "Shipping Corporation of India is engaged involved in business of transporting goods and passengers.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SCI.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for SCI.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2984: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22562,6 +22564,22 @@
         251.3921479016761,
         292.24487299682454,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        212.89999389648438,
+        217.4499969482422,
+        219.75,
+        208.8000030517578,
+        212.89999389648438,
+        259.0195494698818,
+        638481,
+        1518881.2723473413,
+        10.177352149884907,
+        273.1433574685103,
+        249.72186771148324,
+        283.3228835609116,
+        "DOWN"
       ]
     ]
   },
@@ -26652,7 +26670,7 @@
       "boundaryDate": "2008-10-29",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.382084062255857,
-      "observedAdjCloseRatio": 1.3820842913112614,
+      "observedAdjCloseRatio": 1.382084335942063,
       "symbol": "SCI.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2254,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2754",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RICOAUTO",
     "companyName": "Rico Auto Inds",
     "screenerCompanyLink": "https://www.screener.in/company/RICOAUTO/consolidated/",
-    "marketCap": 1222.0,
+    "marketCap": 1180.0,
     "peRatio": null,
     "description": "Incorporated in 1983, Rico Auto Industries Ltd  is in the business of manufacturing and sale of auto components for two and four wheeler vehicles. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for RICOAUTO.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79019,6 +79020,58 @@
         100.31634776464269,
         86.98476053571471,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        90.94999694824219,
+        90.94999694824219,
+        88.4000015258789,
+        88.79000091552734,
+        609902,
+        102.54188180663165,
+        98.09159713297448,
+        99.86433416271659,
+        86.98476053571471,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        88.5,
+        90.45999908447266,
+        88.0,
+        88.31999969482422,
+        585812,
+        102.06808248419405,
+        97.69584822579903,
+        99.41161516397571,
+        86.98476053571471,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        88.30000305175781,
+        89.38999938964844,
+        85.25,
+        86.81999969482422,
+        737290,
+        101.57090275499618,
+        97.20777574635594,
+        98.9178263220482,
+        99.82169107790753,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        87.4000015258789,
+        87.4000015258789,
+        84.55000305175781,
+        86.66000366210938,
+        615287,
+        101.01518113816806,
+        96.71139250343053,
+        98.43712739420747,
+        98.08152407582966,
+        "DOWN"
       ]
     ]
   },

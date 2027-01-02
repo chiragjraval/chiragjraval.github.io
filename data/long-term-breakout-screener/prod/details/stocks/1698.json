@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1698",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KSL",
     "companyName": "Kalyani Steels",
     "screenerCompanyLink": "https://www.screener.in/company/KSL/",
-    "marketCap": 3277.0,
-    "peRatio": 11.5,
-    "description": "Kalyani Steels Ltd, a Kalyani Group specialty-steel company, manufactures forging and engineering-quality carbon /alloy-steel long products through the blast-furnace route. Its integrated Ginigera, Karnataka plant supplies critical grades for automotive, bearings, energy, oil & gas, engineering, seamless tube, defence and railway applications, with group forging companies as key customers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for KSL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KSL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1698: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -15219,6 +15220,22 @@
         808.1379557796373,
         752.7448769847762,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        733.3499755859375,
+        767.7999877929688,
+        781.0,
+        716.25,
+        733.3499755859375,
+        833.0895589948859,
+        97528,
+        312171.73609165614,
+        20.530877573131093,
+        872.7874433803353,
+        804.5345065333771,
+        949.437812595737,
+        "DOWN"
       ]
     ]
   },
@@ -18748,10 +18765,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 767.6500244140625,
-      "holdWeeks": 23,
-      "returnPct": -19.95307357517596,
+      "exitDate": "2027-01-01",
+      "exitPrice": 733.3499755859375,
+      "holdWeeks": 24,
+      "returnPct": -23.52972100250912,
       "momentumScore": 77.00445434298442,
       "fundamentalsScore": 60.13513513513514,
       "fundamentalsQuarter": "2026-06-30",
@@ -18787,10 +18804,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 767.6500244140625,
-      "holdWeeks": 33,
-      "returnPct": -10.738369254178782,
+      "exitDate": "2027-01-01",
+      "exitPrice": 733.3499755859375,
+      "holdWeeks": 34,
+      "returnPct": -14.726747024890985,
       "momentumScore": 45.60810810810811,
       "fundamentalsScore": 59.58904109589041,
       "fundamentalsQuarter": "2026-03-31",

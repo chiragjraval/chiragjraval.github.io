@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1183",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "GOODLUCK",
     "companyName": "Goodluck India",
     "screenerCompanyLink": "https://www.screener.in/company/GOODLUCK/consolidated/",
-    "marketCap": 4938.0,
-    "peRatio": 23.4,
-    "description": "Goodluck India Ltd is an engineering conglomerate engaged in the business of manufacturing and selling engineering products such as sheets, pipes, engineering structures, fabricated structures, forgings, and automobile tubes. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GOODLUCK.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GOODLUCK.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1183: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -60573,6 +60574,58 @@
         510.842740653175,
         519.9738348356354,
         550.1393519518613,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        528.0,
+        533.2999877929688,
+        490.0,
+        495.1499938964844,
+        54856,
+        529.7341881297774,
+        510.0253782746191,
+        519.0003508772373,
+        550.1393519518613,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        495.20001220703125,
+        513.5499877929688,
+        491.75,
+        509.95001220703125,
+        17236,
+        529.0995136067653,
+        509.30869677365365,
+        518.6454356352685,
+        550.1393519518613,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        513.25,
+        514.9500122070312,
+        445.25,
+        456.20001220703125,
+        61843,
+        528.5446311989326,
+        506.7965910178241,
+        516.1965955008278,
+        550.1393519518613,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        451.6499938964844,
+        474.95001220703125,
+        437.70001220703125,
+        469.3999938964844,
+        26945,
+        526.4428814345443,
+        504.0869212605381,
+        514.3614346535987,
+        535.4286989708454,
         "DOWN"
       ]
     ]

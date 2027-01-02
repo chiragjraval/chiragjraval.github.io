@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3196",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "SSWL",
     "companyName": "Steel Str. Wheel",
     "screenerCompanyLink": "https://www.screener.in/company/SSWL/",
-    "marketCap": 7622.0,
-    "peRatio": 25.1,
-    "description": "**Company Overview ** Steel Strips Wheels Ltd was incorporated in 1985 and started its operations in 1991. It designs, manufactures, and supplies Steel Wheel Rims and Alloy Wheels for a wide range of domestic and global automobile makers. It is Headquarter in Chandigarh. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SSWL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SSWL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3196: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80709,6 +80710,58 @@
         471.1408987431486,
         445.95630664376654,
         458.75685129934396,
+        503.7744222619994,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        476.20001220703125,
+        492.1000061035156,
+        472.04998779296875,
+        485.8500061035156,
+        62702,
+        471.96282452198653,
+        446.97958825746076,
+        459.8193279583311,
+        503.7744222619994,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        490.70001220703125,
+        490.70001220703125,
+        471.6499938964844,
+        474.20001220703125,
+        28715,
+        472.69761619590986,
+        447.94705514526567,
+        460.3832763602409,
+        503.7744222619994,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        474.29998779296875,
+        488.75,
+        463.8500061035156,
+        467.79998779296875,
+        56915,
+        473.3271214431291,
+        448.57070028088333,
+        460.67412778897534,
+        503.7744222619994,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        463.79998779296875,
+        479.0,
+        461.3999938964844,
+        471.6499938964844,
+        31274,
+        473.5495872688888,
+        449.0738098344363,
+        461.1045539108385,
         503.7744222619994,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3121",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "SDBL",
     "companyName": "Som Distilleries",
     "screenerCompanyLink": "https://www.screener.in/company/SDBL/consolidated/",
-    "marketCap": null,
+    "marketCap": 1246.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1993, Som Distilleries & Breweries Ltd. is one of the leading alcoholic beverages manufacturers in India engaged in the manufacturing and sale of Beer and Indian Made Foreign Liquor (IMFL). [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SDBL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3121: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for SDBL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80684,6 +80684,58 @@
         70.60215752477875,
         71.39892920679942,
         70.44434161320731,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        63.689998626708984,
+        67.0,
+        62.810001373291016,
+        64.25,
+        51751,
+        72.6073763439687,
+        70.29658277374001,
+        71.11857904182689,
+        70.44434161320731,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        64.25,
+        66.31999969482422,
+        63.88999938964844,
+        65.7300033569336,
+        31832,
+        72.36081255380617,
+        70.04534420965798,
+        70.90726234830167,
+        70.44434161320731,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        65.5999984741211,
+        66.0,
+        63.54999923706055,
+        63.70000076293945,
+        30766,
+        72.11136892424516,
+        69.79062479896788,
+        70.62462463907178,
+        70.44434161320731,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        63.209999084472656,
+        64.16999816894531,
+        59.209999084472656,
+        60.540000915527344,
+        90262,
+        71.79994262011574,
+        69.37569830036023,
+        70.22914919893279,
+        69.2956318648533,
         "DOWN"
       ]
     ]

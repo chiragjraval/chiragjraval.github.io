@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1154",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "GLOBUSSPR",
     "companyName": "Globus Spirits",
     "screenerCompanyLink": "https://www.screener.in/company/GLOBUSSPR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1981.0,
+    "peRatio": 21.4,
+    "description": "Globus Spirits Limited, established in 1992 is primarily engaged in the business of manufacture and sale of Indian Made Indian Liquor (IMIL), Indian Made Foreign Liquor (IMFL), Bulk Alcohol hand sanitizer, and Franchise Bottling. It has a unique 360⁰ model straddling across the entire alcohol value chain. It is the 1st to set up a grain distillery and launch branded DDGS in India. [1] [2] [3]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1154: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -55372,6 +55371,58 @@
         720.8501296533598,
         729.880532202567,
         720.0588927630128,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        655.4000244140625,
+        655.75,
+        647.2999877929688,
+        651.7000122070312,
+        38348,
+        740.6610697559173,
+        717.9658103647171,
+        726.8146294576441,
+        707.9780065384692,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        654.7999877929688,
+        655.0,
+        648.0,
+        652.6500244140625,
+        30227,
+        737.3018121184305,
+        715.2220530955125,
+        723.906213573582,
+        704.4077113777864,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        652.6500244140625,
+        655.25,
+        610.0,
+        613.5499877929688,
+        133782,
+        734.0840939961391,
+        711.095698072159,
+        719.5785184449305,
+        693.8169402400077,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        613.5499877929688,
+        634.9000244140625,
+        589.0499877929688,
+        627.75,
+        115324,
+        730.1945226399794,
+        706.3095917867007,
+        715.9774000745412,
+        680.8027633058507,
         "DOWN"
       ]
     ]

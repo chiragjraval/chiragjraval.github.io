@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285886",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "FRACTAL",
     "companyName": "Fractal Analyt.",
     "screenerCompanyLink": "https://www.screener.in/company/FRACTAL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 14658.0,
+    "peRatio": 39.0,
+    "description": "Incorporated in 2000, Fractal Analytics Ltd is in the business of offering Analytics and AI based solutions [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285886: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2773,6 +2772,58 @@
         827.3237883677742,
         799.8218948303045,
         813.0643980459905,
+        777.4173515275426,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        820.3499755859375,
+        821.0,
+        793.25,
+        802.1500244140625,
+        205572,
+        827.0757966670773,
+        799.5641734644103,
+        812.636383393758,
+        777.4173515275426,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        802.0,
+        856.7999877929688,
+        798.0,
+        851.5,
+        2923764,
+        828.2414512210339,
+        799.502833328551,
+        814.1604467900812,
+        777.4173515275426,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        840.5499877929688,
+        871.0,
+        831.2999877929688,
+        861.4000244140625,
+        809258,
+        829.9182570555032,
+        800.7497805624498,
+        816.0129792459237,
+        777.4173515275426,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        855.0,
+        863.2000122070312,
+        839.75,
+        849.9000244140625,
+        438408,
+        831.2234239241906,
+        802.2792009325498,
+        817.3418829780076,
         777.4173515275426,
         "UP"
       ]

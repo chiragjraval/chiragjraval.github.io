@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274863",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "VMARCIND",
     "companyName": "V-Marc India",
     "screenerCompanyLink": "https://www.screener.in/company/VMARCIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3041.0,
+    "peRatio": 21.7,
+    "description": "Incorporated in 2014, V -Marc India Ltd manufactures PVC Insulated Wires & Cables [1]",
     "dataQualityWarnings": [
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Failed to fetch Screener market cap for company 1274863: HTTP Error 429: Too Many Requests"
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -4722,6 +4721,22 @@
         255.9667991107237,
         219.1259385377811,
         347.29067773976755,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        212.60000610351562,
+        220.1999969482422,
+        224.1999969482422,
+        192.3000030517578,
+        212.60000610351562,
+        236.1641842030905,
+        537375,
+        1411613.247471795,
+        13.108614232209739,
+        254.7210421631754,
+        218.073941067741,
+        345.04845029672634,
         "DOWN"
       ]
     ]

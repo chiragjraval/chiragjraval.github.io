@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274088",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "CDSL",
     "companyName": "C D S L",
     "screenerCompanyLink": "https://www.screener.in/company/CDSL/consolidated/",
-    "marketCap": 28006.0,
+    "marketCap": 28033.0,
     "peRatio": 55.5,
     "description": "Central Depository Services Limited is a Market Infrastructure Institution (MII), part of the capital market structure, providing services to all market participants - exchanges, clearing corporations, depository participants (DPs), issuers and investors. It is a facilitator for holding of securities in the dematerialised form and an enabler for securities transactions. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7969,6 +7970,22 @@
         1313.8701513525689,
         1173.079898126799,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1340.0,
+        1371.0999755859375,
+        1373.800048828125,
+        1294.0,
+        1340.0,
+        1358.4824710985392,
+        3788673,
+        8256631.122845094,
+        44.57446808510638,
+        1402.6031013878496,
+        1313.0909297308995,
+        1173.079898126799,
+        "UP"
       ]
     ]
   },
@@ -9822,10 +9839,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1368.0,
-      "holdWeeks": 23,
-      "returnPct": -3.797468354430378,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1340.0,
+      "holdWeeks": 24,
+      "returnPct": -5.766526019690577,
       "momentumScore": 49.8876404494382,
       "fundamentalsScore": 71.73913043478261,
       "fundamentalsQuarter": "2026-06-30",
@@ -9863,7 +9880,7 @@
       "boundaryDate": "2017-07-03",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9969483585291075,
-      "observedAdjCloseRatio": 1.9969481607777464,
+      "observedAdjCloseRatio": 1.9969482895518897,
       "symbol": "CDSL.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1,

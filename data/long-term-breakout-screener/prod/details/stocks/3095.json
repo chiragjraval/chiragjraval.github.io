@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3095",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "SJVN",
     "companyName": "SJVN",
     "screenerCompanyLink": "https://www.screener.in/company/SJVN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 22482.0,
+    "peRatio": 22.7,
+    "description": "SJVN(Satluj Jal Vidyut Nigam) is engaged in the business of Electricity generation. The company is also engaged in the business of providing consultancy for hydro-power projects. SJVN was declared Navaratna status in Aug,24. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 3095: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -13905,6 +13905,22 @@
         14.761904761904763,
         69.71416543885069,
         64.81582449409674,
+        44.952214453918444,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        57.52000045776367,
+        61.20000076293945,
+        61.95000076293945,
+        56.849998474121094,
+        57.52000045776367,
+        66.50524889862206,
+        21729684,
+        43447704.35960105,
+        6.361474435196195,
+        69.40968839273653,
+        64.50343915998005,
         44.952214453918444,
         "UP"
       ]

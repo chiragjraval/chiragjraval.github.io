@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284727",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SCILAL",
     "companyName": "Shipping Land",
     "screenerCompanyLink": "https://www.screener.in/company/SCILAL/",
-    "marketCap": 1583.0,
-    "peRatio": 43.9,
-    "description": "Incorporated in 2021, Shipping Corporation of India Land & Assets Ltd was formed as a wholly owned subsidiary of The Shipping Corporation of India Limited (SCI) with the object of holding and disposing the Non-Core Assets of SCI distinct from the disinvestment transaction [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284727: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2353,6 +2354,22 @@
         42.72671491059116,
         40.06586913241968,
         40.348761033093695,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        32.9900016784668,
+        34.25,
+        34.689998626708984,
+        32.0,
+        32.9900016784668,
+        40.74821718226785,
+        598578,
+        2086016.7266193505,
+        15.546218487394958,
+        42.411549566125196,
+        39.74956053899146,
+        39.51488266385415,
         "DOWN"
       ]
     ]

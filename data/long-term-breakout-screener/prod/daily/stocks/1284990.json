@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284990",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "NORTHARC",
     "companyName": "Northern Arc",
     "screenerCompanyLink": "https://www.screener.in/company/NORTHARC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3674.0,
+    "peRatio": 7.7,
+    "description": "Founded in 2009, Northern Arc Capital Limited offers retail loans to underserved households and businesses in India. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284990: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7284,6 +7284,58 @@
         256.30383608166994,
         260.08067193363297,
         253.105849168722,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        236.85000610351562,
+        238.0,
+        231.75,
+        233.89999389648438,
+        379447,
+        264.4304314934605,
+        255.34094054905546,
+        259.05397867727424,
+        253.105849168722,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        233.89999389648438,
+        233.89999389648438,
+        226.9499969482422,
+        228.60000610351562,
+        556748,
+        263.233159430834,
+        254.2275702117687,
+        257.8597052430092,
+        253.105849168722,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        228.60000610351562,
+        231.4499969482422,
+        220.60000610351562,
+        224.0,
+        804930,
+        261.98676090210495,
+        252.90884220752346,
+        256.531873664852,
+        251.63877341229025,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        225.0,
+        232.3000030517578,
+        221.9499969482422,
+        226.89999389648438,
+        409935,
+        260.8225743197384,
+        251.6947698444144,
+        255.36983916413172,
+        251.63877341229025,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1287",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "HATSUN",
     "companyName": "Hatsun Agro",
     "screenerCompanyLink": "https://www.screener.in/company/HATSUN/",
-    "marketCap": 22709.0,
-    "peRatio": 62.9,
+    "marketCap": 23199.0,
+    "peRatio": 64.3,
     "description": "Hatsun Agro Product Limited has been in business for over 5 decades and achieved the position of the largest private-sector industry in the Dairy sector manufacturing and marketing Milk and Milk products, Ice-Cream, etc. [1] It was incorporated by Mr. R G Chandramogan, who has been in the dairy business for more than 30 years. [2] Its journey began with Arun Icecreams. [3]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -18,7 +18,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for HATSUN.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85781,6 +85781,58 @@
         1072.0197436572741,
         1130.9134271928217,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1019.9500122070312,
+        1028.800048828125,
+        1010.0499877929688,
+        1020.4000244140625,
+        736,
+        1093.090823761374,
+        1054.4377765112708,
+        1069.995440941854,
+        1124.488409351381,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1018.75,
+        1019.4000244140625,
+        1007.4000244140625,
+        1012.5999755859375,
+        709,
+        1090.2009884928518,
+        1052.5931587819687,
+        1067.744638378877,
+        1111.8570763508133,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1003.7000122070312,
+        1021.1500244140625,
+        999.0499877929688,
+        1011.0999755859375,
+        1887,
+        1087.4931075485856,
+        1050.4934265863217,
+        1065.5232790536636,
+        1105.3413638329193,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1020.7999877929688,
+        1028.5,
+        1003.9000244140625,
+        1026.550048828125,
+        1161,
+        1085.1796523506018,
+        1048.6662343442724,
+        1063.9949170840348,
+        1105.3413638329193,
+        "DOWN"
       ]
     ]
   },
@@ -85796,7 +85848,7 @@
       "boundaryDate": "2001-12-31",
       "splitRatio": 1.4,
       "observedCloseRatio": 1.2828735508873264,
-      "observedAdjCloseRatio": 1.2828732526351017,
+      "observedAdjCloseRatio": 1.2828736052789371,
       "symbol": "HATSUN.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 389,

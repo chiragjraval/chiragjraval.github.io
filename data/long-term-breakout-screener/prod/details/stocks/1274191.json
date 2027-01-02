@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274191",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "MAHLOG",
     "companyName": "Mahindra Logis.",
     "screenerCompanyLink": "https://www.screener.in/company/MAHLOG/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3316.0,
+    "peRatio": 43.6,
+    "description": "Mahindra Logistics Ltd is an integrated logistics & mobility solutions provider. The company offers Supply Chain expertise to diverse industry verticals such as Automotive, Engineering, Consumer Goods, Pharmaceuticals, Telecommunications, Commodities, and E-commerce. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1274191: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7667,6 +7666,22 @@
         365.36501541906654,
         428.8664011274974,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        330.8500061035156,
+        333.0,
+        339.70001220703125,
+        323.0,
+        330.8500061035156,
+        376.04274259120615,
+        340008,
+        1521051.650576869,
+        26.607538802660756,
+        392.6401019940349,
+        363.7036422653777,
+        416.09227627353675,
+        "DOWN"
       ]
     ]
   },
@@ -9194,11 +9209,11 @@
       "weeksToBreak": 31,
       "isLongTerm": false,
       "isAth": false,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 333.5,
-      "holdWeeks": 44,
-      "returnPct": -17.11196845012649,
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
+      "exitPrice": 333.0,
+      "holdWeeks": 45,
+      "returnPct": -17.236238362495126,
       "momentumScore": 86.79012345679013,
       "fundamentalsScore": 68.18181818181819,
       "fundamentalsQuarter": "2025-12-31",

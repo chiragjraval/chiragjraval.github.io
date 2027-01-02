@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284477",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "JLHL",
     "companyName": "Jupiter Life Lin",
     "screenerCompanyLink": "https://www.screener.in/company/JLHL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10161.0,
+    "peRatio": 53.5,
+    "description": "Incorporated in 2007, Jupiter Life Line Hospitals Limited is a multi-specialty tertiary and quaternary healthcare provider in the Mumbai Metropolitan Area (MMR) and western region of India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JLHL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1284477: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for JLHL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10510,6 +10509,58 @@
         291.1615786735585,
         298.105824495448,
         271.23983150126975,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        309.75,
+        319.75,
+        308.5,
+        313.75,
+        136443,
+        305.82791648483595,
+        291.84151676479155,
+        298.7193215740579,
+        272.6074506535419,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        312.5,
+        316.75,
+        309.3999938964844,
+        310.70001220703125,
+        61129,
+        306.25623348543064,
+        292.5300844954462,
+        299.18915257927256,
+        273.5042007053752,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        309.3999938964844,
+        314.54998779296875,
+        303.54998779296875,
+        307.54998779296875,
+        78478,
+        306.5814787523929,
+        292.9622375659373,
+        299.5170284700057,
+        273.5042007053752,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        306.25,
+        316.0,
+        306.04998779296875,
+        314.5,
+        39772,
+        306.9508325268089,
+        293.47548267287976,
+        300.10459598098583,
+        273.5042007053752,
         "UP"
       ]
     ]

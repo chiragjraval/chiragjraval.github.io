@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2464",
     "type": "stock",
@@ -8,19 +8,21 @@
     "companyCode": "PGEL",
     "companyName": "PG Electroplast",
     "screenerCompanyLink": "https://www.screener.in/company/PGEL/consolidated/",
-    "marketCap": 15740.0,
-    "peRatio": 72.6,
-    "description": "PG Electroplast Limited (PGEL) is the flagship company of PG Group. While the PG Group had started its journey in 1977, PG Electroplast was formally set up in 2003 and is a leading, diversified Indian Electronic Manufacturing Service provider. It specializes in Original Design Manufacturing (ODM), Original Equipment Manufacturing (OEM) and Plastic Injection Molding, catering to 50+ leading Indian and Global brands. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for PGEL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2464: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 1 date(s) (2011-12-02): calculated value must be positive (received -3.028500556945801); supertrendDirection cleared where present.",
       "daily supertrend set to null on 3 date(s) (2011-10-10, 2011-10-11, 2011-10-12): calculated value must be positive (received -6.6485010147094705); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 1 date(s) (2011-12-02): calculated value must be positive (received -3.028500556945801); supertrendDirection cleared where present.",
       "daily supertrend set to null on 3 date(s) (2011-10-10, 2011-10-11, 2011-10-12): calculated value must be positive (received -6.6485010147094705); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12774,6 +12776,22 @@
         536.0874500047983,
         469.31626166678774,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        517.9500122070312,
+        550.0,
+        557.8499755859375,
+        496.25,
+        517.9500122070312,
+        557.6032244903904,
+        5313782,
+        9990196.361722602,
+        35.90909090909091,
+        581.9897350521267,
+        534.5251970634337,
+        469.31626166678774,
+        "UP"
       ]
     ]
   },
@@ -14311,6 +14329,12 @@
       "peakPrice": 643.9500122070312,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 600.5499877929688,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -15495,10 +15519,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 539.2999877929688,
-      "holdWeeks": 22,
-      "returnPct": -11.835871010177213,
+      "exitDate": "2027-01-01",
+      "exitPrice": 517.9500122070312,
+      "holdWeeks": 23,
+      "returnPct": -15.326139958988605,
       "momentumScore": 44.50402144772118,
       "fundamentalsScore": 78.0701754385965,
       "fundamentalsQuarter": "2026-06-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2236",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "NESTLEIND",
     "companyName": "Nestle India",
     "screenerCompanyLink": "https://www.screener.in/company/NESTLEIND/",
-    "marketCap": 248637.0,
-    "peRatio": 61.7,
+    "marketCap": 252609.0,
+    "peRatio": 62.7,
     "description": "Nestle India Limited is a subsidiary of Nestle which is a Swiss MNC. The company operates in the Food segment.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20386,6 +20386,22 @@
         1293.9220376679223,
         1381.9513955716807,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1283.800048828125,
+        1286.0,
+        1300.5999755859375,
+        1274.0,
+        1283.800048828125,
+        1322.1630499217645,
+        3399778,
+        7514542.449557217,
+        10.706744804852036,
+        1355.0916755596656,
+        1293.140781288788,
+        1381.9513955716807,
+        "DOWN"
       ]
     ]
   },
@@ -22511,6 +22527,12 @@
       "peakPrice": 1553.0,
       "status": "UNBROKEN",
       "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1365.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -24048,7 +24070,7 @@
       "boundaryDate": "2010-01-08",
       "splitRatio": 4.17366170821072,
       "observedCloseRatio": 4.225442410999418,
-      "observedAdjCloseRatio": 4.2254430310633895,
+      "observedAdjCloseRatio": 4.225442155202701,
       "symbol": "NESTLEIND.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1863,

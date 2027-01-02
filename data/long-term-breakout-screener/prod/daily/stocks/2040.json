@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2040",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "MAYURUNIQ",
     "companyName": "Mayur Uniquoters",
     "screenerCompanyLink": "https://www.screener.in/company/MAYURUNIQ/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2922.0,
+    "peRatio": 13.0,
+    "description": "Mayur Uniquoters is primarily engaged in the business of manufacturing of Coated Textile Fabrics, artificial leather and PVC Vinyl which are widely used in different segments such as Footwear, Furnishings, Automotive OEM, Automotive replacement market, and Automotive Exports.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MAYURUNIQ.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2040: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for MAYURUNIQ.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80451,6 +80450,58 @@
         685.2429300547966,
         697.0823008009569,
         729.4673675822925,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        682.4000244140625,
+        682.4000244140625,
+        665.7999877929688,
+        670.1500244140625,
+        2671,
+        711.170984618582,
+        684.4804617308034,
+        696.02613309951,
+        729.4673675822925,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        672.2999877929688,
+        674.0499877929688,
+        661.0,
+        663.25,
+        869,
+        709.7152592528716,
+        683.5596593099876,
+        694.7407945465881,
+        729.4673675822925,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        660.0,
+        665.3499755859375,
+        654.2999877929688,
+        660.4500122070312,
+        3154,
+        707.9754442071095,
+        682.412221211281,
+        693.3960579842525,
+        725.7755090763025,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        656.7000122070312,
+        689.7000122070312,
+        649.7999877929688,
+        682.5999755859375,
+        5287,
+        707.2587605992634,
+        681.1333100968375,
+        692.9726822039264,
+        725.7755090763025,
         "DOWN"
       ]
     ]

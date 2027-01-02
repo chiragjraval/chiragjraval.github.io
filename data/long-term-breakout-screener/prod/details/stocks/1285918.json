@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285918",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "RSL",
     "companyName": "Rajputana Stain.",
     "screenerCompanyLink": "https://www.screener.in/company/RSL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1388.0,
+    "peRatio": 20.0,
+    "description": "Incorporated in 1991, Rajputana Stainless Ltd is a special steel manufacturer. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285918: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -691,6 +690,22 @@
         null,
         152.08832705609518,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        165.77000427246094,
+        156.3699951171875,
+        169.75,
+        153.63999938964844,
+        165.77000427246094,
+        null,
+        3403021,
+        null,
+        56.66666666666667,
+        null,
+        null,
+        152.08832705609518,
+        "UP"
       ]
     ]
   },
@@ -904,10 +919,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 155.7100067138672,
-      "holdWeeks": 18,
-      "returnPct": -7.149666340229876,
+      "exitDate": "2027-01-01",
+      "exitPrice": 165.77000427246094,
+      "holdWeeks": 19,
+      "returnPct": -1.1508602927267297,
       "momentumScore": null,
       "fundamentalsScore": 100.0,
       "fundamentalsQuarter": "2026-06-30",

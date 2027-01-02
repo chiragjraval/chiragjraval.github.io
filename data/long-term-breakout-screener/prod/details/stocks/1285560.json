@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285560",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "BRIGHOTEL",
     "companyName": "Brigade Hotel",
     "screenerCompanyLink": "https://www.screener.in/company/BRIGHOTEL/consolidated/",
-    "marketCap": 1945.0,
-    "peRatio": 24.6,
-    "description": "Brigade Hotel Ventures Limited is the owner and developer of hotels in key cities in India, primarily across South India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285560: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1218,6 +1219,22 @@
         59.84334343742,
         62.32224606505014,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        49.90999984741211,
+        50.959999084472656,
+        52.75,
+        49.849998474121094,
+        49.90999984741211,
+        60.883591690591224,
+        1427950,
+        1522877.3961815664,
+        18.75,
+        63.247732908207716,
+        59.451447556506324,
+        61.7750214966921,
+        "DOWN"
       ]
     ]
   },
@@ -1461,6 +1478,12 @@
     {
       "peakDate": "2026-06-25",
       "peakPrice": 67.19999694824219,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 58.4900016784668,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

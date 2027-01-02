@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3749",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "WESTLIFE",
     "companyName": "Westlife Food",
     "screenerCompanyLink": "https://www.screener.in/company/WESTLIFE/consolidated/",
-    "marketCap": 9127.0,
-    "peRatio": 2593.0,
-    "description": "Westlife Development Limited focuses on establishing and operating McDonald’s restaurants across West and South India, through its wholly owned subsidiary Hardcastle Restaurants Pvt Ltd [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for WESTLIFE.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for WESTLIFE.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3749: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -71322,6 +71323,58 @@
         619.7443389117499,
         596.115961216743,
         606.4981829861304,
+        624.9325859265683,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        567.3499755859375,
+        580.25,
+        565.0999755859375,
+        579.0999755859375,
+        2872,
+        618.1955413073675,
+        594.8996480547507,
+        605.4237434802404,
+        624.9325859265683,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        578.2999877929688,
+        588.0499877929688,
+        576.0499877929688,
+        579.9500122070312,
+        2021,
+        617.0133627381754,
+        594.1604456915436,
+        604.4247736263891,
+        624.9325859265683,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        582.0,
+        589.5,
+        572.9500122070312,
+        575.6500244140625,
+        5461,
+        615.9344073366783,
+        593.3286639862687,
+        603.2963520886508,
+        624.9325859265683,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        574.3499755859375,
+        596.2999877929688,
+        570.1500244140625,
+        594.2000122070312,
+        69705,
+        615.1644300996701,
+        592.4196977285351,
+        602.939632877607,
         624.9325859265683,
         "DOWN"
       ]

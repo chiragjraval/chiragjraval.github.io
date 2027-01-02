@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284371",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "543920",
     "companyName": "CFF Fluid",
     "screenerCompanyLink": "https://www.screener.in/company/543920/",
-    "marketCap": 2799.0,
-    "peRatio": 60.5,
-    "description": "Incorporated in 2012, CFF Fluid Control Ltd is in the business of manufacturing, overhaul, repairs, and maintenance of shipboard machinery, combat system, reference system, test facilities (pneumatic, hydraulic, electrical, electrical systems) for submarines and surface ships for Indian Navy [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284371: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -11352,6 +11353,58 @@
         1110.7164062781208,
         1146.6472110693073,
         1095.6231315240911,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1350.0999755859375,
+        1380.0,
+        1312.050048828125,
+        1325.0,
+        34529,
+        1193.1277153291937,
+        1118.611843240866,
+        1153.6414380861972,
+        1102.698280299818,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1320.0,
+        1350.0,
+        1318.4000244140625,
+        1321.199951171875,
+        18657,
+        1199.2795696300097,
+        1126.446673875109,
+        1160.2123601679887,
+        1105.7259498284297,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1334.9000244140625,
+        1345.0,
+        1220.0,
+        1284.4000244140625,
+        45941,
+        1204.9940963111858,
+        1130.1154317623595,
+        1165.082464648227,
+        1105.7259498284297,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1284.4000244140625,
+        1320.0,
+        1250.0,
+        1302.25,
+        13262,
+        1209.5041317499629,
+        1134.8167873795219,
+        1170.4615836816297,
+        1105.7259498284297,
         "UP"
       ]
     ]

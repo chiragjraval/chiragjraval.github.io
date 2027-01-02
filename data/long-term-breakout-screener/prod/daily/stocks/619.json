@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:619",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "CLSEL",
     "companyName": "Chamanlal Setia",
     "screenerCompanyLink": "https://www.screener.in/company/CLSEL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1280.0,
+    "peRatio": 7.88,
+    "description": "Chaman Lal Setia Exports Limited (CLSE) was incorporated in Amritsar, Punjab in 1994 by Mr. Chaman Lal Setia and his sons. [1] It’s one of the oldest Rice Millers cum Exporters of Basmati rice of all varieties from India. [2] The company is engaged in the business of milling and processing basmati rice. The company has been involved in export operations since 1982 and was recognized as an export house by the Ministry of Commerce in 1989, at present the company is a ‘Star Export House’. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.1:1 on 2016-10-14 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for CLSEL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 619: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for CLSEL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -81868,6 +81867,58 @@
         268.04117446919287,
         271.6822280773755,
         277.11726773301257,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        259.8500061035156,
+        259.8500061035156,
+        250.14999389648438,
+        257.25,
+        2043,
+        275.1851632943198,
+        267.33955954477295,
+        271.116258348851,
+        275.49803363549256,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        256.29998779296875,
+        256.75,
+        252.25,
+        253.3000030517578,
+        1237,
+        274.46221571415043,
+        266.7478121116446,
+        270.4175816705336,
+        274.4482302719433,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        253.25,
+        255.0500030517578,
+        248.9499969482422,
+        252.1999969482422,
+        2127,
+        273.700952472488,
+        266.0498585758249,
+        269.7031665833849,
+        271.78340907580366,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        253.6999969482422,
+        256.8500061035156,
+        250.60000610351562,
+        255.5500030517578,
+        1628,
+        273.04013104625375,
+        265.44398200828334,
+        269.1481405625368,
+        271.78340907580366,
         "DOWN"
       ]
     ]

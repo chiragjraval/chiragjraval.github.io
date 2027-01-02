@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3421",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "TI",
     "companyName": "Tilaknagar Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/TI/consolidated/",
-    "marketCap": 12879.0,
-    "peRatio": 62.3,
-    "description": "Tilaknagar Industries Ltd. is primarily involved in manufacturing and sale of Indian Made Foreign Liquor (IMFL). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TI.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TI.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3421: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79033,6 +79034,58 @@
         537.4179373686912,
         520.4051329399465,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        523.5499877929688,
+        523.5499877929688,
+        516.25,
+        519.9500122070312,
+        17441,
+        546.5871065737284,
+        528.4930606975744,
+        536.7329206956849,
+        568.0922977057695,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        521.0,
+        521.0,
+        509.3500061035156,
+        510.1000061035156,
+        12417,
+        545.5836906296606,
+        527.742352674278,
+        535.6884926724626,
+        562.0430746490597,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        512.9500122070312,
+        527.5,
+        510.25,
+        520.5499877929688,
+        21463,
+        544.8745262912425,
+        527.0563780596004,
+        535.0948258144433,
+        562.0430746490597,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        511.79998779296875,
+        518.5499877929688,
+        511.0,
+        516.5,
+        9984,
+        543.8421914481729,
+        526.4267161749102,
+        534.365616958975,
+        560.3011265802403,
+        "DOWN"
       ]
     ]
   },

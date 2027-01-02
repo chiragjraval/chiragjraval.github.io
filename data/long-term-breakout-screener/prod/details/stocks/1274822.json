@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274822",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BECTORFOOD",
     "companyName": "Mrs Bectors",
     "screenerCompanyLink": "https://www.screener.in/company/BECTORFOOD/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6707.0,
+    "peRatio": 48.1,
+    "description": "Incorporated in 1995, Mrs. Bectors Food Specialities Ltd  manufactures biscuits and bakery products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BECTORFOOD.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1274822: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BECTORFOOD.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5058,6 +5057,22 @@
         70.55749128919861,
         228.94367772037663,
         209.31235722790035,
+        240.1950001314628,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        221.7899932861328,
+        226.8699951171875,
+        228.25999450683594,
+        216.00999450683594,
+        221.7899932861328,
+        218.54101112784835,
+        2529663,
+        8908153.573858012,
+        71.52777777777777,
+        228.91686661396326,
+        209.57500967021156,
         240.1950001314628,
         "DOWN"
       ]

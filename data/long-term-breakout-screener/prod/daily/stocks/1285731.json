@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285731",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ANANTAM",
     "companyName": "Anantam Highways",
     "screenerCompanyLink": "https://www.screener.in/company/ANANTAM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2296.0,
+    "peRatio": 7.39,
+    "description": "Anantam Highways Trust is an Indian infrastructure investment trust which proposes to invest in road infrastructure assets. The Trust is sponsored by Alpha Alternatives Fund Advisors LLP [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Failed to fetch Screener market cap for company 1285731: HTTP Error 429: Too Many Requests"
+      "NSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3853,6 +3852,58 @@
         103.46616164996989,
         104.19676835373002,
         101.78879328431593,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        105.04000091552734,
+        105.76000213623047,
+        104.9800033569336,
+        105.0,
+        324,
+        104.91043683197123,
+        103.52552799141945,
+        104.22826763397592,
+        101.78879328431593,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        107.0,
+        107.0,
+        105.05000305175781,
+        105.4800033569336,
+        29,
+        104.99238048561942,
+        103.585311327119,
+        104.27735530938602,
+        102.03846068222651,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        105.3499984741211,
+        105.9800033569336,
+        104.69999694824219,
+        105.58999633789062,
+        1710,
+        105.03111079429841,
+        103.62902448873167,
+        104.32883142815092,
+        102.03846068222651,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        105.4800033569336,
+        105.4800033569336,
+        104.01000213623047,
+        104.80000305175781,
+        194,
+        105.04871442420568,
+        103.64396478863358,
+        104.34730874672374,
+        102.03846068222651,
         "UP"
       ]
     ]

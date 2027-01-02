@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3642",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "VESUVIUS",
     "companyName": "Vesuvius India",
     "screenerCompanyLink": "https://www.screener.in/company/VESUVIUS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7080.0,
+    "peRatio": 28.1,
+    "description": "Incorporated in 1991, Vesuvius India Ltd manufactures and   trades refractory goods [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VESUVIUS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3642: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for VESUVIUS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87509,6 +87508,58 @@
         368.48366480137514,
         372.9645629937449,
         376.8329942667693,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        355.3999938964844,
+        355.3999938964844,
+        352.5,
+        353.6000061035156,
+        3665,
+        378.27716052535686,
+        367.85685441700747,
+        372.20516860589277,
+        376.8329942667693,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        352.20001220703125,
+        354.29998779296875,
+        351.8999938964844,
+        352.04998779296875,
+        5800,
+        377.3368792417338,
+        367.23109518090854,
+        371.4147693583271,
+        375.2037176656534,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        352.8500061035156,
+        353.45001220703125,
+        349.04998779296875,
+        350.1499938964844,
+        4761,
+        376.40013935802,
+        366.5181105774599,
+        370.58085659511755,
+        372.46336146305293,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        348.20001220703125,
+        349.25,
+        347.25,
+        348.8500061035156,
+        5416,
+        375.3354280106467,
+        365.7624983979517,
+        369.7286663797606,
+        368.21202348569295,
         "DOWN"
       ]
     ]

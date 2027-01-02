@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2445",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "PGIL",
     "companyName": "Pearl Global Ind",
     "screenerCompanyLink": "https://www.screener.in/company/PGIL/consolidated/",
-    "marketCap": 16523.0,
-    "peRatio": 44.9,
-    "description": "Pearl Global Industries Ltd. incorporated in 1987. [1] Pearl Global Industries Limited (PGIL) is a garment exporter, manufacturing from multiple sourcing regions within India and countries within South Asia. The product range includes knits, woven, and bottoms across men, women, and kids' wear segments. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PGIL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PGIL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2445: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -63705,6 +63706,58 @@
         1427.6585250673245,
         1462.5854449864933,
         1533.9404991154238,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1735.0,
+        1744.0,
+        1680.0999755859375,
+        1703.4000244140625,
+        88245,
+        1500.9862571704346,
+        1437.5581897935447,
+        1472.0291539836528,
+        1533.9404991154238,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1703.0,
+        1817.0,
+        1703.0,
+        1776.9000244140625,
+        505380,
+        1513.3789529676724,
+        1447.967672546739,
+        1483.9848743926884,
+        1548.766787804001,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1772.800048828125,
+        1774.5,
+        1690.0999755859375,
+        1698.300048828125,
+        140070,
+        1523.6189940277636,
+        1457.4630569796489,
+        1492.3893910372153,
+        1548.766787804001,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1700.9000244140625,
+        1704.0,
+        1619.9000244140625,
+        1666.0999755859375,
+        190202,
+        1530.6927589678512,
+        1463.8331341339394,
+        1499.2015708234396,
+        1548.766787804001,
         "UP"
       ]
     ]

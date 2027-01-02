@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:383",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BALKRISIND",
     "companyName": "Balkrishna Inds",
     "screenerCompanyLink": "https://www.screener.in/company/BALKRISIND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 42406.0,
+    "peRatio": 29.8,
+    "description": "Balkrishna Industries Limited (BKT) started its Off-Highway tyre business in 1987. For over 30 years, BKT has successfully focused on specialist segments such as agricultural, construction and industrial as well as earthmoving, port and mining, ATV, and gardening applications. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for BALKRISIND.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 383: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BALKRISIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -67085,6 +67084,58 @@
         2330.2451200950354,
         2266.877502007087,
         2298.535930602171,
+        2219.004366101836,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2274.300048828125,
+        2283.39990234375,
+        2225.0,
+        2256.699951171875,
+        76822,
+        2328.4080527322403,
+        2265.235247026417,
+        2296.895303957846,
+        2219.004366101836,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2255.89990234375,
+        2293.60009765625,
+        2242.5,
+        2262.0,
+        48262,
+        2327.0430348861228,
+        2264.3436687116555,
+        2295.5268606653813,
+        2219.004366101836,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2270.0,
+        2302.699951171875,
+        2215.199951171875,
+        2225.39990234375,
+        80405,
+        2326.0884041522304,
+        2262.4164641022526,
+        2292.7767838684545,
+        2219.004366101836,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2229.800048828125,
+        2254.5,
+        2185.5,
+        2224.0,
+        37646,
+        2323.281015754104,
+        2259.400132176674,
+        2290.079655089299,
         2219.004366101836,
         "UP"
       ]

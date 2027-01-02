@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3371",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "TATAPOWER",
     "companyName": "Tata Power Co.",
     "screenerCompanyLink": "https://www.screener.in/company/TATAPOWER/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 103777.0,
+    "peRatio": 24.2,
+    "description": "Tata Power Company Ltd is primarily involved in the business of the generation, transmission and distribution of electricity. It aims to produce electricity completely through renewable sources. It also manufactures solar roofs and plans to build 1 lakh ev charging stations by 2025 [1] The company is India's largest vertically-integrated power company. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 32 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for TATAPOWER.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3371: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TATAPOWER.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25907,6 +25907,22 @@
         375.77952324716836,
         358.0994497009705,
         365.97926815267937,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        321.0,
+        315.04998779296875,
+        326.0,
+        313.5,
+        321.0,
+        364.0197733354666,
+        16911260,
+        26256793.90444299,
+        16.857467068174106,
+        373.82738508061277,
+        356.35045167348153,
+        365.2413358442474,
         "DOWN"
       ]
     ]

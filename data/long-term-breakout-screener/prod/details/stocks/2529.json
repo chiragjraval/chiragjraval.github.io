@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2529",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PRAJIND",
     "companyName": "Praj Industries",
     "screenerCompanyLink": "https://www.screener.in/company/PRAJIND/consolidated/",
-    "marketCap": 4311.0,
-    "peRatio": 79.2,
+    "marketCap": 4164.0,
+    "peRatio": 76.5,
     "description": "Praj Industries Ltd., founded in 1983  is a leading biotechnology and engineering company globally. It offers sustainable solutions in bioenergy, water purification, process equipment, breweries, and wastewater treatment. Company is focused on the environment , energy and farm-to-fuel technology solution. Company has global offices in Thailand, Philippines, and the USA. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for PRAJIND.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20480,6 +20481,22 @@
         7.8756572477143045,
         332.6909324037774,
         306.5375969222823,
+        295.8930375237226,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        225.74000549316406,
+        230.0,
+        239.8300018310547,
+        220.1999969482422,
+        225.74000549316406,
+        312.93532527529123,
+        1966159,
+        7165933.128753105,
+        7.045907755644659,
+        329.0493272832785,
+        303.15180868800627,
         295.8930375237226,
         "DOWN"
       ]

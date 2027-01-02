@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284401",
     "type": "stock",
@@ -8,12 +8,14 @@
     "companyCode": "543925",
     "companyName": "Maple Inf. Trust",
     "screenerCompanyLink": "https://www.screener.in/company/543925/consolidated/",
-    "marketCap": 9981.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2019, Maple Infrastructure Trust invests in infrastructure assets in the Indian road sector and will hold road projects through special purpose vehicles [1]",
-    "dataQualityWarnings": []
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1284401: HTTP Error 429: Too Many Requests"
+    ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7554,6 +7556,58 @@
         144.89802951661633,
         144.89802951661633,
         144.99967084789333,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        145.0,
+        145.0,
+        145.0,
+        145.0,
+        0,
+        144.90202835910196,
+        144.90202835910196,
+        144.90202835910196,
+        144.99970376310398,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        145.0,
+        145.0,
+        145.0,
+        145.0,
+        0,
+        144.90587038423521,
+        144.90587038423521,
+        144.90587038423521,
+        144.9997333867936,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        145.0,
+        145.0,
+        145.0,
+        145.0,
+        0,
+        144.9095617417162,
+        144.9095617417162,
+        144.9095617417162,
+        144.99976004811424,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        145.0,
+        145.0,
+        145.0,
+        145.0,
+        0,
+        144.91310834008027,
+        144.91310834008027,
+        144.91310834008027,
+        144.9997840433028,
         "UP"
       ]
     ]

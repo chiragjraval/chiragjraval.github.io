@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1288",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "HAVELLS",
     "companyName": "Havells India",
     "screenerCompanyLink": "https://www.screener.in/company/HAVELLS/consolidated/",
-    "marketCap": 64645.0,
-    "peRatio": 38.1,
-    "description": "Havells India Limited is a leading Fast Moving Electrical Goods (FMEG) Company and a major power distribution equipment manufacturer with a strong global presence. It enjoys enviable market dominance across a wide spectrum of products, including Industrial & Domestic Circuit Protection Devices, Cables & Wires, Motors, Fans, Modular Switches, Home Appliances, Air Conditioners, Electric Water Heaters, Power Capacitors, Luminaires for Domestic, Commercial and Industrial Applications. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HAVELLS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HAVELLS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1288: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20482,22 @@
         8.85847943526177,
         1247.308348081889,
         1178.8506726026844,
+        1226.6594434335648,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1037.800048828125,
+        1018.2000122070312,
+        1058.800048828125,
+        1010.4000244140625,
+        1037.800048828125,
+        1203.6426161931256,
+        1617723,
+        4279814.599950583,
+        11.647021524908181,
+        1239.9158657582122,
+        1172.2447648305817,
         1226.6594434335648,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286089",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MOLBIO",
     "companyName": "Molbio Diagnosti",
     "screenerCompanyLink": "https://www.screener.in/company/MOLBIO/consolidated/",
-    "marketCap": 17897.0,
-    "peRatio": 247.0,
-    "description": "Molbio Diagnostics is an innovative point- of-care (POC) diagnostics company that develops affordable, rapid, and accurate diagnostic solutions for infectious and non-communicable diseases. Its flagship product, Truenat, is a portable, battery-powered PCR testing platform that delivers results within an hour. Designed for use in resource-limited settings, it enables quick and decentralised disease diagnosis at the point of care. Through its wholly owned subsidiary, Bigtec Labs, Molbio has strong research and development capabilities focused on creating diagnostic platforms for point-of- care (POC) testing. From product development to large-scale deployment, the company aims to improve access to reliable and affordable healthcare for everyone. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286089: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1186,6 +1187,58 @@
         1446.554821116121,
         1374.7062443621037,
         1408.5824543039435,
+        1320.686231926248,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1501.300048828125,
+        1512.0,
+        1461.699951171875,
+        1472.5,
+        108945,
+        1449.1212987194103,
+        1378.1177622762125,
+        1411.0890247233967,
+        1320.686231926248,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1471.0999755859375,
+        1575.0,
+        1441.5,
+        1453.800048828125,
+        1467442,
+        1454.0577183774726,
+        1380.6033402261648,
+        1412.763966845151,
+        1320.686231926248,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1460.0,
+        1478.4000244140625,
+        1415.5,
+        1448.199951171875,
+        200337,
+        1455.0123186142016,
+        1381.971836687884,
+        1414.1536132893364,
+        1320.686231926248,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1443.0999755859375,
+        1471.199951171875,
+        1420.0,
+        1463.5999755859375,
+        99166,
+        1455.6471277341104,
+        1383.463137209928,
+        1416.0926863205757,
         1320.686231926248,
         "UP"
       ]

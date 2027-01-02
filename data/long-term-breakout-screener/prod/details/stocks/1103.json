@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1103",
     "type": "stock",
@@ -13,11 +13,12 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
       "Failed to fetch Screener market cap for company 1103: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22563,6 +22564,22 @@
         704.7988423922677,
         636.505597779204,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        695.25,
+        706.4000244140625,
+        707.7999877929688,
+        687.2000122070312,
+        695.25,
+        728.4305326124918,
+        10213,
+        42540.17196002023,
+        30.510445905651764,
+        757.258739948928,
+        704.1086921889251,
+        636.505597779204,
+        "UP"
       ]
     ]
   },
@@ -26762,10 +26779,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 709.0999755859375,
-      "holdWeeks": 26,
-      "returnPct": -11.012110521240325,
+      "exitDate": "2027-01-01",
+      "exitPrice": 695.25,
+      "holdWeeks": 27,
+      "returnPct": -12.750201254788173,
       "momentumScore": 65.18274625084588,
       "fundamentalsScore": 77.33333333333334,
       "fundamentalsQuarter": "2026-03-31",
@@ -26803,7 +26820,7 @@
       "boundaryDate": "2025-01-02",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.9994620823921085,
-      "observedAdjCloseRatio": 4.999461535341563,
+      "observedAdjCloseRatio": 4.99946173517877,
       "symbol": "GARFIBRES.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 6240,
@@ -26816,7 +26833,7 @@
       "boundaryDate": "2025-01-01",
       "splitRatio": 0.2002265029285544,
       "observedCloseRatio": 0.20479188803656043,
-      "observedAdjCloseRatio": 0.20479189912728024,
+      "observedAdjCloseRatio": 0.20479189062368283,
       "symbol": "GARFIBRES.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 6239,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286036",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "KNACK",
     "companyName": "Knack Packaging",
     "screenerCompanyLink": "https://www.screener.in/company/KNACK/",
-    "marketCap": 2121.0,
-    "peRatio": 22.2,
-    "description": "Incorporated in 2013, Knack Packaging Ltd. is an integrated packaging solutions provider focusing on innovation, exports, and sustainability. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286036: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -433,6 +434,22 @@
         null,
         null,
         230.86750076134362,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        172.02000427246094,
+        178.8699951171875,
+        179.88999938964844,
+        171.11000061035156,
+        172.02000427246094,
+        null,
+        982657,
+        null,
+        null,
+        null,
+        null,
+        221.40375636147877,
         "DOWN"
       ]
     ]

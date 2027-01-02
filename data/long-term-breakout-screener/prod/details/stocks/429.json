@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:429",
     "type": "stock",
@@ -17,7 +17,7 @@
       "Failed to fetch Screener market cap for company 429: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20483,22 @@
         472.6434818798626,
         508.95694481440484,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        419.3500061035156,
+        426.5,
+        427.8500061035156,
+        412.54998779296875,
+        419.3500061035156,
+        481.83112960269506,
+        658105,
+        2401389.4253200423,
+        5.056875442245428,
+        497.3892518102705,
+        470.2868742686118,
+        492.7012527743706,
+        "DOWN"
       ]
     ]
   },
@@ -24231,7 +24247,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 1.6,
       "observedCloseRatio": 1.6982000207299808,
-      "observedAdjCloseRatio": 1.6982001734629266,
+      "observedAdjCloseRatio": 1.698199057294926,
       "symbol": "BERGEPAINT.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 799,
@@ -24244,7 +24260,7 @@
       "boundaryDate": "2023-09-25",
       "splitRatio": 1.2,
       "observedCloseRatio": 1.094700623269348,
-      "observedAdjCloseRatio": 1.094700539090068,
+      "observedAdjCloseRatio": 1.09470065064604,
       "symbol": "BERGEPAINT.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 5277,
@@ -24257,7 +24273,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.622948522253723,
       "observedCloseRatio": 0.5986731168364849,
-      "observedAdjCloseRatio": 0.5986729239024096,
+      "observedAdjCloseRatio": 0.5986733163656528,
       "symbol": "BERGEPAINT.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 798,

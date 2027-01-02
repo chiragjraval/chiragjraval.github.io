@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284603",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HAPPYFORGE",
     "companyName": "Happy Forgings",
     "screenerCompanyLink": "https://www.screener.in/company/HAPPYFORGE/consolidated/",
-    "marketCap": 16735.0,
-    "peRatio": 47.6,
-    "description": "Incorporated in July 1979, Happy Forgings Limited is an Indian manufacturer specializing in designing and manufacturing heavy forgings and high-precision machined components. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284603: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2545,6 +2546,22 @@
         1715.233462663548,
         1577.369482739917,
         2214.3419029577312,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1734.300048828125,
+        1775.0,
+        1801.699951171875,
+        1720.9000244140625,
+        1734.300048828125,
+        1645.178318678553,
+        756981,
+        671317.7470589107,
+        49.23664122137404,
+        1718.624305350149,
+        1582.9981314330207,
+        2207.387165354667,
         "DOWN"
       ]
     ]

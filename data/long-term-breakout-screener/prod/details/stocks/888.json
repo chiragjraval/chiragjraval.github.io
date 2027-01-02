@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:888",
     "type": "stock",
@@ -20,7 +20,7 @@
       "Failed to fetch Screener market cap for company 888: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -28694,6 +28694,22 @@
         7231.744389874953,
         7310.0424405212925,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        8474.2001953125,
+        8374.0,
+        8526.7001953125,
+        8250.0,
+        8474.2001953125,
+        7474.216903316729,
+        37637,
+        111964.49449422599,
+        56.762743122231306,
+        7627.349266116047,
+        7271.6759824288765,
+        7320.328235531663,
+        "UP"
       ]
     ]
   },
@@ -33541,10 +33557,10 @@
       "isLongTerm": false,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 8375.150390625,
-      "holdWeeks": 0,
-      "returnPct": -0.5757598873521341,
+      "exitDate": "2027-01-01",
+      "exitPrice": 8474.2001953125,
+      "holdWeeks": 1,
+      "returnPct": 0.6000938113927212,
       "momentumScore": 46.329312700003214,
       "fundamentalsScore": 81.32530120481928,
       "fundamentalsQuarter": "2026-09-30",
@@ -33619,10 +33635,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 8375.150390625,
-      "holdWeeks": 1,
-      "returnPct": 0.917585138269672,
+      "exitDate": "2027-01-01",
+      "exitPrice": 8474.2001953125,
+      "holdWeeks": 2,
+      "returnPct": 2.111100076063388,
       "momentumScore": 48.634364358683314,
       "fundamentalsScore": 81.32530120481928,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275376",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SULA",
     "companyName": "Sula Vineyards",
     "screenerCompanyLink": "https://www.screener.in/company/SULA/consolidated/",
-    "marketCap": 1064.0,
-    "peRatio": 38.0,
-    "description": "Incorporated in 2003, Sula Vineyards Limited is India's largest wine producer and seller as of March 31, 2022. The company also distributes wines under a bouquet of popular brands including \"RASA,\" \"Dindori\", \"The source,\" \"Satori\", \"Madera\" & \"Dia\" with its flagship brand \"Sula\" being the \"category creator\" of wine in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275376: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3393,6 +3394,22 @@
         171.74143835138264,
         160.0220955869665,
         156.52644921572062,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        123.04000091552734,
+        128.02000427246094,
+        128.02000427246094,
+        120.26000213623047,
+        123.04000091552734,
+        162.4315503397218,
+        742633,
+        2365017.813762733,
+        46.19565217391305,
+        170.026872309072,
+        158.46279780458468,
+        154.08477409984494,
         "DOWN"
       ]
     ]

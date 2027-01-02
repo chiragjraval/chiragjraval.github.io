@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1571",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "JAIBALAJI",
     "companyName": "Jai Balaji Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/JAIBALAJI/",
-    "marketCap": 5701.0,
-    "peRatio": 28.9,
-    "description": "Incorporated in 1999, Jai Balaji Industries Limited is engaged in the manufacturing of Iron and Steel products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s)."
+      "BSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1571: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -19282,6 +19284,22 @@
         67.80809502706654,
         54.340251836485564,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        63.09000015258789,
+        62.09000015258789,
+        64.55000305175781,
+        59.29999923706055,
+        63.09000015258789,
+        70.85171831660202,
+        6310498,
+        14141929.34914849,
+        43.27820457783451,
+        75.34413284834844,
+        67.4744442117722,
+        54.340251836485564,
+        "UP"
       ]
     ]
   },
@@ -22918,10 +22936,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 62.09000015258789,
-      "holdWeeks": 32,
-      "returnPct": -25.41741723412866,
+      "exitDate": "2027-01-01",
+      "exitPrice": 63.09000015258789,
+      "holdWeeks": 33,
+      "returnPct": -24.216216032927463,
       "momentumScore": 49.55587811186635,
       "fundamentalsScore": 58.860759493670884,
       "fundamentalsQuarter": "2025-09-30",
@@ -22959,7 +22977,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.1057827903891155,
-      "observedAdjCloseRatio": 5.105781945631092,
+      "observedAdjCloseRatio": 5.105781208193761,
       "symbol": "JAIBALAJI.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 422,
@@ -22972,7 +22990,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.1999999949255409,
       "observedCloseRatio": 0.19999998946216246,
-      "observedAdjCloseRatio": 0.20000002545910692,
+      "observedAdjCloseRatio": 0.20000001131515863,
       "symbol": "JAIBALAJI.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 421,

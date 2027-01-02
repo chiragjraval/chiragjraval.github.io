@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1309",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "HESTERBIO",
     "companyName": "Hester Bios",
     "screenerCompanyLink": "https://www.screener.in/company/HESTERBIO/consolidated/",
-    "marketCap": 1724.0,
-    "peRatio": 29.4,
-    "description": "Incorporated in 1987, Hester Biosciences Ltd is one of India’s leading animal healthcare companies and a major manufacturer of poultry and animal vaccines, including a leading position in PPR and Goat Pox vaccines. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 5 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.5:1 on 2012-09-27 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for HESTERBIO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HESTERBIO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1309: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22565,6 +22566,22 @@
         1998.444850601207,
         1865.7820486050077,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        2097.75,
+        2095.0,
+        2127.5,
+        2007.5,
+        2097.75,
+        2075.9449615774015,
+        209,
+        3117.97116973113,
+        37.733709534863394,
+        2167.1006380544695,
+        1998.799954499199,
+        1865.7820486050077,
+        "UP"
       ]
     ]
   },
@@ -26845,10 +26862,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2070.0,
-      "holdWeeks": 22,
-      "returnPct": -17.226489140145283,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2097.75,
+      "holdWeeks": 23,
+      "returnPct": -16.11684424818347,
       "momentumScore": 89.1521330363737,
       "fundamentalsScore": 71.34146341463415,
       "fundamentalsQuarter": "2026-06-30",
@@ -26884,10 +26901,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 2070.0,
-      "holdWeeks": 33,
-      "returnPct": 28.173374613003087,
+      "exitDate": "2027-01-01",
+      "exitPrice": 2097.75,
+      "holdWeeks": 34,
+      "returnPct": 29.89164086687306,
       "momentumScore": 54.77030084491109,
       "fundamentalsScore": 72.22222222222223,
       "fundamentalsQuarter": "2026-03-31",

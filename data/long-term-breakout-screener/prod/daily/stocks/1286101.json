@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286101",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "BLEL",
     "companyName": "Behari Lal Engg.",
     "screenerCompanyLink": "https://www.screener.in/company/BLEL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1602.0,
+    "peRatio": 23.4,
+    "description": "Incorporated in 1995, Behari Lal Engineering Ltd. is an integrated iron and steel manufacturing company specialising in customised engineering solutions. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286101: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1162,6 +1161,58 @@
         405.3552440807023,
         412.4923886427661,
         411.725915006441,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        387.79998779296875,
+        387.79998779296875,
+        375.25,
+        378.25,
+        62604,
+        421.941646001923,
+        404.1746462736159,
+        411.14954987246153,
+        411.725915006441,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        377.0,
+        382.3999938964844,
+        373.0,
+        374.5,
+        50732,
+        420.39099297818035,
+        402.95211112563095,
+        409.7123126225611,
+        411.725915006441,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        372.5,
+        377.0,
+        361.29998779296875,
+        365.95001220703125,
+        75297,
+        418.6893854104086,
+        401.31869452435006,
+        407.99614397881487,
+        411.725915006441,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        367.8999938964844,
+        374.0,
+        361.6499938964844,
+        370.25,
+        131924,
+        416.9368604923534,
+        399.76305920561026,
+        406.51590303846916,
+        411.0250723529866,
         "DOWN"
       ]
     ]

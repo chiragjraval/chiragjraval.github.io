@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285927",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "GSPCROP",
     "companyName": "GSP Crop Science",
     "screenerCompanyLink": "https://www.screener.in/company/GSPCROP/consolidated/",
-    "marketCap": 2429.0,
-    "peRatio": 27.0,
-    "description": "Company mejorly focusing on fungiside and insecticide and related pesticide",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285927: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2447,6 +2448,58 @@
         496.2481076049109,
         474.3457001011321,
         485.1254989159085,
+        478.6778152359892,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        535.0,
+        543.9500122070312,
+        533.5999755859375,
+        536.9500122070312,
+        148776,
+        498.11877053048426,
+        476.6693971789676,
+        487.15783277046233,
+        478.6778152359892,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        535.0999755859375,
+        543.7000122070312,
+        511.54998779296875,
+        531.7000122070312,
+        159445,
+        499.90627020407436,
+        478.0372634775558,
+        488.90458490522974,
+        478.6778152359892,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        542.75,
+        543.0,
+        526.0,
+        531.3499755859375,
+        220203,
+        501.5962203921499,
+        479.91815510588697,
+        490.5691100299634,
+        478.6778152359892,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        536.0499877929688,
+        536.0499877929688,
+        520.0,
+        525.4000244140625,
+        192562,
+        502.9473485255154,
+        481.4899921605581,
+        491.93502824110453,
         478.6778152359892,
         "UP"
       ]

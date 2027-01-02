@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1074",
     "type": "stock",
@@ -12,6 +12,7 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.33333:1 on 2017-03-09 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.33333:1 on 2018-03-27 matched multiple price boundaries; left unchanged.",
@@ -19,7 +20,7 @@
       "Failed to fetch Screener market cap for company 1074: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -24869,6 +24870,22 @@
         170.79079927905738,
         172.63213373598532,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        182.25999450683594,
+        179.4199981689453,
+        183.75,
+        177.0500030517578,
+        182.25999450683594,
+        175.5608716712517,
+        21522332,
+        47855320.09627838,
+        57.64423372945016,
+        179.66135679388043,
+        171.0362582505358,
+        172.63213373598532,
+        "UP"
       ]
     ]
   },
@@ -29308,10 +29325,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 180.61000061035156,
-      "holdWeeks": 5,
-      "returnPct": -3.5923966366480986,
+      "exitDate": "2027-01-01",
+      "exitPrice": 182.25999450683594,
+      "holdWeeks": 6,
+      "returnPct": -2.7116483027427196,
       "momentumScore": 74.30453000729499,
       "fundamentalsScore": 65.66265060240964,
       "fundamentalsQuarter": "2026-09-30",
@@ -29347,10 +29364,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 180.61000061035156,
-      "holdWeeks": 4,
-      "returnPct": -5.5732751733117425,
+      "exitDate": "2027-01-01",
+      "exitPrice": 182.25999450683594,
+      "holdWeeks": 5,
+      "returnPct": -4.710623497864508,
       "momentumScore": 78.2231449525453,
       "fundamentalsScore": 65.66265060240964,
       "fundamentalsQuarter": "2026-09-30",

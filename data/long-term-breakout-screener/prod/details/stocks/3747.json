@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3747",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "WSTCSTPAPR",
     "companyName": "West Coast Paper",
     "screenerCompanyLink": "https://www.screener.in/company/WSTCSTPAPR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4412.0,
+    "peRatio": 13.7,
+    "description": "West Coast Paper Mills Ltd is one of the oldest and the largest producers of paper for printing, writing, and packaging in India. Established in 1955, the Mill is located at Dandeli in Uttara Kannada district in Karnataka. The global quality paper produced by the Company serves the needs of innumerable industries in printing, writing, publishing, stationary, notebooks and packaging sectors in India, in the process contributing to the development of the nation. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3747: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20482,22 @@
         573.781604100732,
         868.0949416000246,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        671.5999755859375,
+        678.5499877929688,
+        689.0,
+        653.3499755859375,
+        671.5999755859375,
+        603.8801428117824,
+        568233,
+        1516377.4381343825,
+        74.47753776125026,
+        638.3379308188073,
+        576.9019323942695,
+        868.0949416000246,
+        "DOWN"
       ]
     ]
   },
@@ -24594,7 +24609,7 @@
       "boundaryDate": "2006-12-18",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.08751307004648,
-      "observedAdjCloseRatio": 5.087512568681114,
+      "observedAdjCloseRatio": 5.0875130917884235,
       "symbol": "WSTCSTPAPR.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1143,
@@ -24607,7 +24622,7 @@
       "boundaryDate": "2007-10-26",
       "splitRatio": 0.20000000879190805,
       "observedCloseRatio": 0.18810463358010535,
-      "observedAdjCloseRatio": 0.1881046731973772,
+      "observedAdjCloseRatio": 0.18810464482648603,
       "symbol": "WSTCSTPAPR.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1356,

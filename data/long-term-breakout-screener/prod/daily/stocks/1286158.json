@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286158",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "MPIMANIPAL",
     "companyName": "Manipal Payment",
     "screenerCompanyLink": "https://www.screener.in/company/MPIMANIPAL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7400.0,
+    "peRatio": 28.9,
+    "description": "Incorporated in 2008, Manipal Payment & Identity Solutions Limited provides the payment solutions, identification solutions, secure solutions, and smart tagging and Internet of Things (IoT) solutions to banks, fintechs, & NBFC's. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286158: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -903,6 +902,58 @@
         317.1792299218478,
         321.69434538609926,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        280.20001220703125,
+        280.20001220703125,
+        272.79998779296875,
+        276.3500061035156,
+        127184,
+        325.3528284675589,
+        308.586513525985,
+        315.5780838897564,
+        313.47742091829014,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        276.3500061035156,
+        284.3500061035156,
+        270.1000061035156,
+        270.75,
+        117845,
+        323.7448746493611,
+        307.0772387251039,
+        313.8201198156483,
+        313.47742091829014,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        271.3500061035156,
+        314.70001220703125,
+        261.0,
+        299.29998779296875,
+        26809188,
+        323.3901741614266,
+        305.27028818686455,
+        313.25070287358244,
+        313.47742091829014,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        296.29998779296875,
+        334.0,
+        287.5,
+        321.25,
+        22477687,
+        323.80624576293934,
+        304.57341414032084,
+        313.5644008001087,
+        251.88170685466807,
+        "UP"
       ]
     ]
   },

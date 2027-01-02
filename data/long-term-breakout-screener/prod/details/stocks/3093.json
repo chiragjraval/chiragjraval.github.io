@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3093",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "SIYSIL",
     "companyName": "Siyaram Silk",
     "screenerCompanyLink": "https://www.screener.in/company/SIYSIL/consolidated/",
-    "marketCap": 2211.0,
-    "peRatio": 9.84,
-    "description": "Siyaram Silk Mills Ltd is a Textile manufacturing company. It is engaged in manufacturing fabrics and readymade garments, especially in the men’s wear section. [1] [2] The Company exports to countries like UAE, Australia, Bahrain, Bangladesh, Cambodia, Canada, etc. [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.5:1 on 2006-10-19 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for SIYSIL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SIYSIL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3093: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22370,6 +22371,22 @@
         17.27590925469226,
         588.5687855909206,
         545.872350304745,
+        590.1335795990589,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        490.29998779296875,
+        493.6499938964844,
+        496.0,
+        475.3999938964844,
+        490.29998779296875,
+        559.954946310062,
+        8193,
+        30370.08351630731,
+        18.138126264075414,
+        584.9386371363747,
+        543.1087284848132,
         590.1335795990589,
         "DOWN"
       ]

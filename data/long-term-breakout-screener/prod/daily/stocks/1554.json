@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1554",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "ITI",
     "companyName": "ITI",
     "screenerCompanyLink": "https://www.screener.in/company/ITI/",
-    "marketCap": null,
+    "marketCap": 22591.0,
     "peRatio": null,
-    "description": null,
+    "description": "ITI Limited is engaged in manufacturing, trading and servicing of telecommunication equipment, and rendering other associated and ancillary services. The Company focuses on offering telephone communication services. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ITI.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1554: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ITI.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87483,6 +87483,58 @@
         253.0360975040592,
         237.441995671171,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        245.89999389648438,
+        245.89999389648438,
+        239.64999389648438,
+        241.39999389648438,
+        18941,
+        257.35841967443355,
+        249.42672280596588,
+        252.57977971552685,
+        237.441995671171,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        240.64999389648438,
+        242.35000610351562,
+        239.0,
+        239.85000610351562,
+        15996,
+        256.76985443635834,
+        249.01783171553586,
+        252.08057290721268,
+        237.441995671171,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        242.0500030517578,
+        242.5500030517578,
+        230.4499969482422,
+        232.0,
+        21453,
+        256.2122132055897,
+        248.28968133250476,
+        251.293099459871,
+        260.05165245610306,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        233.5,
+        235.60000610351562,
+        230.0,
+        233.85000610351562,
+        5722,
+        255.40389135844956,
+        247.5724389273085,
+        250.6090565831512,
+        255.67649209330528,
+        "DOWN"
       ]
     ]
   },

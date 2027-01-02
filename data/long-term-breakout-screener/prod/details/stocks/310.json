@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:310",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ASTRAZEN",
     "companyName": "Astrazeneca Phar",
     "screenerCompanyLink": "https://www.screener.in/company/ASTRAZEN/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 15391.0,
+    "peRatio": 81.8,
+    "description": "AstraZeneca Pharma India Ltd is engaged in the business of manufacture, distribution and marketing of pharmaceutical products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 310: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20481,22 @@
         7.524652063378088,
         7518.864869895741,
         7098.419634051582,
+        7076.039444744178,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        6193.5,
+        6115.0,
+        6373.5,
+        6049.5,
+        6193.5,
+        7229.140078965461,
+        27446,
+        68172.87467679795,
+        9.115578066464701,
+        7473.9486004880655,
+        7057.285530755441,
         7076.039444744178,
         "DOWN"
       ]

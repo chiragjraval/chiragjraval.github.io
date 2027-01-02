@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1307",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "HERITGFOOD",
     "companyName": "Heritage Foods",
     "screenerCompanyLink": "https://www.screener.in/company/HERITGFOOD/consolidated/",
-    "marketCap": 3198.0,
-    "peRatio": 28.1,
-    "description": "Incorporated in 1992, Heritage Foods Ltd is in the business of Dairy, Renewable  energy, and Animal feed [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HERITGFOOD.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HERITGFOOD.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1307: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20485,22 @@
         362.84748900489853,
         334.77757187450663,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        338.6000061035156,
+        345.0,
+        350.29998779296875,
+        331.25,
+        338.6000061035156,
+        374.14174257258395,
+        287518,
+        1563794.2370081523,
+        46.206185156482135,
+        388.6428482205675,
+        361.60837178902017,
+        334.77757187450663,
+        "UP"
       ]
     ]
   },
@@ -24662,10 +24679,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 347.75,
-      "holdWeeks": 14,
-      "returnPct": -17.103694874851016,
+      "exitDate": "2027-01-01",
+      "exitPrice": 338.6000061035156,
+      "holdWeeks": 15,
+      "returnPct": -19.284861477111892,
       "momentumScore": 77.26029091550782,
       "fundamentalsScore": 71.95121951219512,
       "fundamentalsQuarter": "2026-06-30",

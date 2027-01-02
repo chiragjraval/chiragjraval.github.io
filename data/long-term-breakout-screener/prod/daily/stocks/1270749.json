@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270749",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "GREENLAM",
     "companyName": "Greenlam Industr",
     "screenerCompanyLink": "https://www.screener.in/company/GREENLAM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5834.0,
+    "peRatio": 69.2,
+    "description": "Greenlam Industries is engaged in the business of manufacturing laminates, decorative veneers and allied products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GREENLAM.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1270749: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GREENLAM.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -37954,6 +37953,58 @@
         220.0842227769131,
         224.31068130855715,
         207.25083881717933,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        226.0500030517578,
+        233.9499969482422,
+        223.7899932861328,
+        231.89999389648438,
+        24122,
+        228.57385957940008,
+        220.229547110608,
+        224.60830141004448,
+        207.25083881717933,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        231.89999389648438,
+        236.08999633789062,
+        229.10000610351562,
+        230.27000427246094,
+        41230,
+        228.86861004051738,
+        220.57740824758477,
+        224.8303289732765,
+        209.74467383966734,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        231.36000061035156,
+        236.3699951171875,
+        227.1699981689453,
+        230.32000732421875,
+        59534,
+        229.16278200430838,
+        220.83594118567734,
+        225.04561047723502,
+        209.74467383966734,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        227.38999938964844,
+        233.0,
+        224.0,
+        231.1699981689453,
+        23460,
+        229.31326114139432,
+        220.9600219234939,
+        225.2857825435766,
+        209.74467383966734,
         "UP"
       ]
     ]

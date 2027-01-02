@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:576",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "OAL",
     "companyName": "Oriental Aromat.",
     "screenerCompanyLink": "https://www.screener.in/company/OAL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1261.0,
+    "peRatio": 122.0,
+    "description": "Incorporated in 1973, Oriental Aromatics Ltd is a manufacturer of specialty-based aroma chemicals, camphor, and flavour and fragrance products [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for OAL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 576: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for OAL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -82790,6 +82789,58 @@
         463.498665826032,
         475.90602370042194,
         483.9348271515778,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        394.25,
+        407.79998779296875,
+        394.0,
+        399.8500061035156,
+        697,
+        489.435760035712,
+        460.77322795050134,
+        472.92343477505307,
+        478.803829177631,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        401.79998779296875,
+        438.04998779296875,
+        391.3500061035156,
+        397.1000061035156,
+        15869,
+        487.4206317124672,
+        458.05074866238425,
+        469.94996698401235,
+        478.803829177631,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        398.8999938964844,
+        403.0,
+        383.79998779296875,
+        388.6000061035156,
+        1516,
+        484.11001870413514,
+        455.1389541184856,
+        466.7597724396791,
+        474.87109919247484,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        380.3500061035156,
+        389.0,
+        373.0,
+        375.75,
+        447,
+        480.380214049071,
+        451.9178186628587,
+        463.19076175577015,
+        459.1239947663914,
         "DOWN"
       ]
     ]

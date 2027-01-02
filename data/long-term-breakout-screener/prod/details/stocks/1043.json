@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1043",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "FOSECOIND",
     "companyName": "Foseco India",
     "screenerCompanyLink": "https://www.screener.in/company/FOSECOIND/consolidated/",
-    "marketCap": 4561.0,
-    "peRatio": 37.5,
-    "description": "Incorporated in 1958, Foseco India Limited is engaged in the manufacture of products used in the metallurgical industry which are in the nature of additives and consumables that improve the physical properties and performance of castings. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1043: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20483,22 @@
         5392.454419770006,
         5083.421011715696,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        6000.5,
+        6125.0,
+        6134.5,
+        5880.0,
+        6000.5,
+        5597.033806740807,
+        97706,
+        52228.92566031068,
+        66.28956469265665,
+        5823.8037373217485,
+        5411.57385428883,
+        5083.421011715696,
+        "UP"
       ]
     ]
   },
@@ -24768,10 +24785,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 6072.0,
-      "holdWeeks": 18,
-      "returnPct": 7.2791519434628915,
+      "exitDate": "2027-01-01",
+      "exitPrice": 6000.5,
+      "holdWeeks": 19,
+      "returnPct": 6.015901060070661,
       "momentumScore": 72.15036307778243,
       "fundamentalsScore": 74.39024390243902,
       "fundamentalsQuarter": "2026-06-30",
@@ -24807,10 +24824,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 6072.0,
-      "holdWeeks": 16,
-      "returnPct": -5.317324185248717,
+      "exitDate": "2027-01-01",
+      "exitPrice": 6000.5,
+      "holdWeeks": 17,
+      "returnPct": -6.43224699828473,
       "momentumScore": 73.44870933312251,
       "fundamentalsScore": 74.39024390243902,
       "fundamentalsQuarter": "2026-06-30",

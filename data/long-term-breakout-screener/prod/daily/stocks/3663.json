@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3663",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "VINATIORGA",
     "companyName": "Vinati Organics",
     "screenerCompanyLink": "https://www.screener.in/company/VINATIORGA/",
-    "marketCap": 12777.0,
-    "peRatio": 28.0,
-    "description": "Vinati Organics Ltd is an integrated B2B manufacturer of the specialty monomers, aromatics, butyl phenols, antioxidants, polymers and inorganic /specialty intermediates, with four manufacturing sites in Maharashtra and exports to global chemical customers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.5:1 on 2007-11-22 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for VINATIORGA.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VINATIORGA.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3663: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -114263,6 +114264,58 @@
         1120.093783551187,
         1134.8801890020372,
         1041.7060355315084,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1191.5999755859375,
+        1269.0999755859375,
+        1172.0,
+        1232.300048828125,
+        29710,
+        1157.4575930831509,
+        1122.1293214511406,
+        1138.700575661884,
+        1094.922938081873,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1226.0,
+        1235.0,
+        1186.550048828125,
+        1193.75,
+        9351,
+        1160.4984717857726,
+        1124.6556244855324,
+        1140.8593766163199,
+        1094.922938081873,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1184.949951171875,
+        1185.0,
+        1129.5999755859375,
+        1149.449951171875,
+        10456,
+        1161.4593160294678,
+        1124.849520607117,
+        1141.1962618930083,
+        1094.922938081873,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1159.6500244140625,
+        1159.6500244140625,
+        1114.0,
+        1136.050048828125,
+        3190,
+        1161.388363417099,
+        1124.4240492107597,
+        1140.9944496159542,
+        1094.922938081873,
         "UP"
       ]
     ]

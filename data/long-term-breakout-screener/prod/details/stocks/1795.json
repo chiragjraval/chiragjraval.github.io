@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1795",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "KITEX",
     "companyName": "Kitex Garments",
     "screenerCompanyLink": "https://www.screener.in/company/KITEX/consolidated/",
-    "marketCap": 3255.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Kitex Garments Limited was incorporated in 1992 and is promoted by Mr. Sabu M Jacob. The company exports cotton and organic cotton garments especially infant wear to US and European markets [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KITEX.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KITEX.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1795: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20387,6 +20388,22 @@
         145.40433179806885,
         126.53968837375757,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        175.39999389648438,
+        168.0500030517578,
+        179.10000610351562,
+        160.35000610351562,
+        175.39999389648438,
+        154.56583822715268,
+        568868,
+        649866.9118922733,
+        56.863304857422946,
+        163.39307345398478,
+        145.99043667279227,
+        126.53968837375757,
+        "UP"
       ]
     ]
   },
@@ -24457,10 +24474,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 167.89999389648438,
-      "holdWeeks": 2,
-      "returnPct": -7.493116310476933,
+      "exitDate": "2027-01-01",
+      "exitPrice": 175.39999389648438,
+      "holdWeeks": 3,
+      "returnPct": -3.3608849055182466,
       "momentumScore": 56.48279886364165,
       "fundamentalsScore": 62.048192771084345,
       "fundamentalsQuarter": "2026-09-30",

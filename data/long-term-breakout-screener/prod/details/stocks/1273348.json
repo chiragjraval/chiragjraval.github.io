@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273348",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "BAJAJHCARE",
     "companyName": "Bajaj Healthcare",
     "screenerCompanyLink": "https://www.screener.in/company/BAJAJHCARE/",
-    "marketCap": 1678.0,
-    "peRatio": 28.8,
+    "marketCap": 1722.0,
+    "peRatio": 29.6,
     "description": "Incorporated in 1993, Bajaj Healthcare Ltd manufactures a wide range of Active Pharmaceutical Ingredients and Formulations [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for BAJAJHCARE.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8915,6 +8916,22 @@
         339.8676975865218,
         356.3319072786769,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        489.5,
+        474.0,
+        569.3499755859375,
+        463.0,
+        489.5,
+        363.0910310383418,
+        961765,
+        176866.1059631995,
+        83.45935727788279,
+        382.63738191726327,
+        344.69641532822686,
+        380.0337171611608,
+        "UP"
       ]
     ]
   },
@@ -10484,10 +10501,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 471.79998779296875,
-      "holdWeeks": 0,
-      "returnPct": -2.711624720703909,
+      "exitDate": "2027-01-01",
+      "exitPrice": 489.5,
+      "holdWeeks": 1,
+      "returnPct": 0.9382385149886874,
       "momentumScore": 87.2865275142315,
       "fundamentalsScore": 64.28571428571429,
       "fundamentalsQuarter": "2026-09-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2938",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "VIYASH",
     "companyName": "Viyash Scientific",
     "screenerCompanyLink": "https://www.screener.in/company/VIYASH/consolidated/",
-    "marketCap": 9907.0,
-    "peRatio": 41.0,
-    "description": "Sequent Scientific is India's leading animal health company, with presence in 5+ continents across 100 countries. Sequent Scientific Limited provides a wide-ranging portfolio of animal health products, including Finished Dose Formulations, APIs, as well as analytical services to the pharmaceutical and life sciences industries.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VIYASH.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VIYASH.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2938: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -86910,6 +86911,58 @@
         235.94906645910382,
         228.09572438322152,
         231.84120546370428,
+        237.354195147724,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        222.0500030517578,
+        226.60000610351562,
+        220.14999389648438,
+        224.5500030517578,
+        65799,
+        235.58243664123762,
+        227.78412710923183,
+        231.55527595735344,
+        237.354195147724,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        226.1999969482422,
+        226.25,
+        217.9499969482422,
+        218.75,
+        45029,
+        235.2164587337381,
+        227.39847494605576,
+        231.05310827275133,
+        237.354195147724,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        218.75,
+        222.85000610351562,
+        215.60000610351562,
+        219.39999389648438,
+        64947,
+        234.73149980706273,
+        226.93578989340713,
+        230.5961233952507,
+        237.354195147724,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        221.10000610351562,
+        223.0,
+        215.14999389648438,
+        221.89999389648438,
+        55550,
+        234.2714409910995,
+        226.47360181509646,
+        230.25509870902457,
         237.354195147724,
         "DOWN"
       ]

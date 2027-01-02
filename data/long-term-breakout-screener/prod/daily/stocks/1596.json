@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1596",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "JAYNECOIND",
     "companyName": "Jayaswal Neco",
     "screenerCompanyLink": "https://www.screener.in/company/JAYNECOIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 8334.0,
+    "peRatio": 12.0,
+    "description": "Jayaswal Neco Industries Limited (JNIL) is the flagship company of NECO Group of Industries. Started in 1976 as a small-scale Iron Foundry unit, Jayaswal Neco Industries Limited (Foundry Division) is now a producer of Iron & steel castings. The Company is engaged in the manufacturing and supply of billets, rolled products, pig iron & skull, sponge iron, pellet, steel, and Iron & steel castings. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JAYNECOIND.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1596: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for JAYNECOIND.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -84832,6 +84832,58 @@
         92.92225600455163,
         89.5263531612447,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        95.5999984741211,
+        95.5999984741211,
+        91.76000213623047,
+        94.4800033569336,
+        122589,
+        94.67901872949605,
+        91.60210884566418,
+        92.98334413601759,
+        89.5263531612447,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        93.87000274658203,
+        94.58999633789062,
+        88.80000305175781,
+        89.83999633789062,
+        174813,
+        94.67552765531545,
+        91.49222234394236,
+        92.86007559491458,
+        89.5263531612447,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        90.43000030517578,
+        90.72000122070312,
+        84.54000091552734,
+        85.0199966430664,
+        304008,
+        94.52040897160518,
+        91.21958620949472,
+        92.55262151837151,
+        98.5232986789955,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        85.12000274658203,
+        88.4800033569336,
+        84.61000061035156,
+        85.51000213623047,
+        198830,
+        94.28353032004944,
+        90.96038677423421,
+        92.27644036613069,
+        97.50997065740943,
+        "DOWN"
       ]
     ]
   },

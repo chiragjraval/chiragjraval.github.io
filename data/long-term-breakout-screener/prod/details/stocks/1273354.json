@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273354",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "CROMPTON",
     "companyName": "Crompton Gr. Con",
     "screenerCompanyLink": "https://www.screener.in/company/CROMPTON/",
-    "marketCap": 14073.0,
-    "peRatio": 29.4,
-    "description": "Crompton Greaves Consumer Electricals Limited is one of the leading consumer companies in India with a 75+ years old brand legacy. It is an independent company under professional management and have 2 business segments – Lighting and Electrical Consumer Durables. We market our products under the “Crompton” brand name in India and select export markets. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1273354: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -8911,6 +8913,22 @@
         8.901515151515152,
         252.0905523483395,
         234.60190997515818,
+        248.65365002889558,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        213.1699981689453,
+        216.0,
+        221.1999969482422,
+        207.5399932861328,
+        213.1699981689453,
+        241.03943856328615,
+        20747035,
+        22211684.751587164,
+        10.01890359168242,
+        250.8791580189239,
+        233.54065834029444,
         248.65365002889558,
         "DOWN"
       ]

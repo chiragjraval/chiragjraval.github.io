@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274795",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "UTIAMC",
     "companyName": "UTI AMC",
     "screenerCompanyLink": "https://www.screener.in/company/UTIAMC/",
-    "marketCap": 10371.0,
-    "peRatio": 17.2,
-    "description": "UTI Asset Management Company Ltd is primarily engaged in the activities of raising funds for and to render investment management services to schemes of UTI Mutual Fund. It is registered with SEBI under the SEBI (Mutual Funds) Regulations, 1996. [1] It was the first to introduce Mutual Funds in India and is focused solely on Investment management and related services. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274795: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5217,6 +5218,22 @@
         961.6343156358092,
         912.7071720216348,
         933.1226582217798,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        808.5,
+        811.25,
+        814.3499755859375,
+        794.0,
+        808.5,
+        927.3996652327219,
+        440269,
+        110504.51307599762,
+        17.95302013422819,
+        955.8584591632653,
+        908.0519888051001,
+        916.2528728683518,
         "DOWN"
       ]
     ]

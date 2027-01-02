@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1268240",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "512014",
     "companyName": "Sobhagya Mercant",
     "screenerCompanyLink": "https://www.screener.in/company/512014/consolidated/",
-    "marketCap": 2854.0,
-    "peRatio": 136.0,
-    "description": "Incorporated in 1983, Sobhagya Mercantile Ltd is in the business of Engineering Consultancy and Metal (Aggregate) Sales [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SOBME.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SOBME.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1268240: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -64042,6 +64043,58 @@
         152.6442291158582,
         156.27258173343958,
         195.9677916344263,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        237.64999389648438,
+        237.64999389648438,
+        232.0,
+        237.64999389648438,
+        74763,
+        162.59322986181937,
+        155.75622013092257,
+        159.46385279865703,
+        204.09100758817118,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        249.5,
+        249.5,
+        249.5,
+        249.5,
+        15249,
+        166.0013384946892,
+        159.432446792455,
+        162.99468210067047,
+        218.2844077448814,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        261.95001220703125,
+        261.95001220703125,
+        261.95001220703125,
+        261.95001220703125,
+        22576,
+        169.76403158144774,
+        163.45274347537958,
+        166.87528328131208,
+        230.12097551531514,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        261.95001220703125,
+        275.0,
+        251.0500030517578,
+        271.29998779296875,
+        239317,
+        173.8909323037439,
+        166.88793012543363,
+        170.9703697327496,
+        230.12097551531514,
         "UP"
       ]
     ]

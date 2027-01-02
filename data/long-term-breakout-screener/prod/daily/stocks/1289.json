@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1289",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "HAWKINCOOK",
     "companyName": "Hawkins Cookers",
     "screenerCompanyLink": "https://www.screener.in/company/HAWKINCOOK/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4547.0,
+    "peRatio": 31.3,
+    "description": "Hawkins Cookers Ltd is engaged in the business of manufacture, trading and sale of kitchenware. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1289: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -84934,6 +84933,58 @@
         8121.003678020876,
         8197.839616812387,
         8039.152955613713,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        8357.349609375,
+        8399.150390625,
+        8347.7998046875,
+        8347.7998046875,
+        56,
+        8266.939110137933,
+        8129.897643772509,
+        8203.720408493764,
+        8057.112757708592,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        8393.7001953125,
+        8399.9501953125,
+        8320.0,
+        8390.5498046875,
+        61,
+        8272.15523112517,
+        8137.352638134371,
+        8211.047051481753,
+        8057.112757708592,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        8340.5498046875,
+        8398.2001953125,
+        8340.5498046875,
+        8383.5,
+        58,
+        8277.098170897223,
+        8145.321154469788,
+        8217.809912207958,
+        8074.239834720522,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        8440.0,
+        8596.099609375,
+        8399.099609375,
+        8569.0,
+        342,
+        8289.608031229685,
+        8155.273250740581,
+        8231.582072513529,
+        8168.19807781097,
         "UP"
       ]
     ]

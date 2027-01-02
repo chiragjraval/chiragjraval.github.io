@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3415",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "TIRUMALCHM",
     "companyName": "Thirumalai Chem.",
     "screenerCompanyLink": "https://www.screener.in/company/TIRUMALCHM/consolidated/",
-    "marketCap": 1162.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Thirumalai Chemicals Ltd is a part of the Thirumalai Group, which has business interests in chemicals, surfactants, pigments and education. The Company’s principal activities are manufacturing and selling chemicals such as PAN, DEP etc. [1] [2]",
+    "description": null,
     "dataQualityWarnings": [
-      "BSE history quality issue: too_short."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 3415: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79031,6 +79033,58 @@
         120.6863138266469,
         112.76963393272598,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        97.4800033569336,
+        97.81999969482422,
+        92.12999725341797,
+        92.70999908447266,
+        447177,
+        123.13946430353317,
+        117.84594090004849,
+        119.58920344460084,
+        110.11866960866725,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        93.0,
+        98.0,
+        92.36000061035156,
+        96.75,
+        519644,
+        122.15360295829659,
+        116.84649226123685,
+        118.69354840755767,
+        110.11866960866725,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        96.44999694824219,
+        99.19000244140625,
+        93.19999694824219,
+        96.30000305175781,
+        629703,
+        121.25306960469305,
+        115.91917871955079,
+        117.81537015831061,
+        110.11866960866725,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        96.0,
+        112.44999694824219,
+        95.27999877929688,
+        104.4000015258789,
+        36481603,
+        120.90785106914596,
+        115.10979911405063,
+        117.28927727076427,
+        110.11866960866725,
+        "DOWN"
       ]
     ]
   },
@@ -79046,7 +79100,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 10.0,
       "observedCloseRatio": 10.247903863510885,
-      "observedAdjCloseRatio": 10.247905801698229,
+      "observedAdjCloseRatio": 10.247901423841931,
       "symbol": "TIRUMALCHM.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 798,
@@ -79059,7 +79113,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.10000233465384245,
       "observedCloseRatio": 0.1,
-      "observedAdjCloseRatio": 0.0999999911790528,
+      "observedAdjCloseRatio": 0.09999998897381501,
       "symbol": "TIRUMALCHM.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 797,

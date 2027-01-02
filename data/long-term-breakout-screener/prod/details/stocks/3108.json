@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3108",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SRF",
     "companyName": "SRF",
     "screenerCompanyLink": "https://www.screener.in/company/SRF/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 73899.0,
+    "peRatio": 31.3,
+    "description": "Incorporated in 1970, SRF Ltd manufactures and sells technical textiles, chemicals, packaging films, aluminum foils, and other polymers [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SRF.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3108: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for SRF.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22530,6 +22529,22 @@
         20.94141767310313,
         2694.625087544809,
         2549.7746190990833,
+        2726.7960030847144,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        2476.449951171875,
+        2432.60009765625,
+        2496.0,
+        2396.89990234375,
+        2476.449951171875,
+        2613.873318883286,
+        61569,
+        143678.311089011,
+        21.678060777856516,
+        2686.835868425405,
+        2543.779532167502,
         2726.7960030847144,
         "DOWN"
       ]

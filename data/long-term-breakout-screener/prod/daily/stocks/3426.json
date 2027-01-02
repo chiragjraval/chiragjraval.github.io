@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3426",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TIMKEN",
     "companyName": "Timken India",
     "screenerCompanyLink": "https://www.screener.in/company/TIMKEN/",
-    "marketCap": 24459.0,
-    "peRatio": 56.1,
-    "description": "Timken India Ltd is engaged in the manufacturing, distribution and sale of anti-friction bearings, components, accessories and mechanical power transmission products for the customer base across different sectors. It also provided maintenance contracts and refurbishment services and industrial services. It was incorporated in 1987 and is a part of the global Timken Group. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3426: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87481,6 +87482,58 @@
         3020.271119573385,
         3058.896229304974,
         2949.214556050169,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        3149.449951171875,
+        3204.949951171875,
+        3145.0,
+        3194.10009765625,
+        1509,
+        3097.7357390030506,
+        3025.162448217566,
+        3064.198341789338,
+        2973.583090679527,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3223.949951171875,
+        3307.0,
+        3209.89990234375,
+        3294.35009765625,
+        7246,
+        3105.942180610774,
+        3032.40705426173,
+        3073.2239008429424,
+        3043.3272840529803,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3310.699951171875,
+        3320.0,
+        3142.699951171875,
+        3164.25,
+        1797,
+        3114.336604900547,
+        3036.732265905265,
+        3076.793551790278,
+        3043.3272840529803,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3180.5,
+        3225.60009765625,
+        3143.64990234375,
+        3192.25,
+        2874,
+        3118.6998791262613,
+        3040.925114393049,
+        3081.3212556416393,
+        3043.3272840529803,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284424",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "YATHARTH",
     "companyName": "Yatharth Hospit.",
     "screenerCompanyLink": "https://www.screener.in/company/YATHARTH/consolidated/",
-    "marketCap": 10475.0,
-    "peRatio": 55.0,
-    "description": "Incorporated in 2008, Yatharth Hospital and Trauma Care Services Limited is a multi-care hospitals at Noida, Greater Noida, and Noida Extension, Uttar Pradesh. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284424: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10887,6 +10888,58 @@
         1062.2306492487123,
         1036.825852607812,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1078.0,
+        1089.0,
+        1066.0,
+        1078.4000244140625,
+        158612,
+        1082.1528763044735,
+        1046.16996628504,
+        1062.8647423924515,
+        1036.825852607812,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1073.0,
+        1096.300048828125,
+        1059.9000244140625,
+        1064.800048828125,
+        171723,
+        1082.7076673838324,
+        1046.7083999371584,
+        1062.9406367624779,
+        1036.825852607812,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1065.800048828125,
+        1075.0,
+        1015.5,
+        1031.4000244140625,
+        382692,
+        1082.4054059177997,
+        1045.4845411160934,
+        1061.7037500037166,
+        1157.667449218018,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1032.0,
+        1068.0,
+        1027.0,
+        1062.5,
+        181760,
+        1081.8404880386704,
+        1044.7596571507565,
+        1061.734975493767,
+        1157.667449218018,
+        "DOWN"
       ]
     ]
   },

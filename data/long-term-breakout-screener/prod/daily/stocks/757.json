@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:757",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "DABUR",
     "companyName": "Dabur India",
     "screenerCompanyLink": "https://www.screener.in/company/DABUR/consolidated/",
-    "marketCap": 67237.0,
-    "peRatio": 33.0,
-    "description": "Dabur is India’s leading FMCG, Ayurvedic and natural health care company with wide network distribution across world. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 757: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79032,6 +79033,58 @@
         392.9989093887119,
         409.19277944648115,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        378.1000061035156,
+        383.95001220703125,
+        377.0,
+        379.0,
+        1525058,
+        396.99271049378694,
+        387.85876034837185,
+        392.4499325499389,
+        409.10866523714776,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        378.3500061035156,
+        382.04998779296875,
+        374.0,
+        375.70001220703125,
+        2920305,
+        396.40672136826464,
+        387.3152795503965,
+        391.7930729286484,
+        406.21028345464396,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        375.70001220703125,
+        378.3500061035156,
+        363.6000061035156,
+        365.0,
+        1779168,
+        395.6986148872941,
+        386.3852688269894,
+        390.7423641863485,
+        400.76676670585925,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        366.25,
+        376.95001220703125,
+        364.3999938964844,
+        376.95001220703125,
+        1853003,
+        394.9633755664995,
+        385.5231011826558,
+        390.20148763813995,
+        400.76676670585925,
+        "DOWN"
       ]
     ]
   },
@@ -79047,7 +79100,7 @@
       "boundaryDate": "2007-01-25",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.1265822822424387,
-      "observedAdjCloseRatio": 2.1265829955948865,
+      "observedAdjCloseRatio": 2.1265821885459815,
       "symbol": "DABUR.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1166,
@@ -79060,7 +79113,7 @@
       "boundaryDate": "2007-01-29",
       "splitRatio": 0.49995569758531855,
       "observedCloseRatio": 0.5031846833760245,
-      "observedAdjCloseRatio": 0.5031844853653007,
+      "observedAdjCloseRatio": 0.5031847679065637,
       "symbol": "DABUR.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1167,

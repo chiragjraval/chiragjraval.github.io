@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1311",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "HEXT",
     "companyName": "Hexaware Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/HEXT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 27977.0,
+    "peRatio": 18.4,
+    "description": "Incoprorated in 1992, Hexaware Technologies Ltd provides AI based digital & technology solutions [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1311: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -5933,6 +5932,58 @@
         494.4299920422059,
         501.8034526297311,
         523.3454392774428,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        469.0,
+        470.95001220703125,
+        451.0,
+        456.54998779296875,
+        408066,
+        509.7406757998875,
+        492.72685509937435,
+        500.0288069498581,
+        511.52090511532356,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        458.0,
+        463.75,
+        453.0,
+        461.75,
+        228456,
+        507.93711988616644,
+        491.16893921312436,
+        498.52767726555,
+        507.0913091106271,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        460.0,
+        471.04998779296875,
+        450.6499938964844,
+        452.54998779296875,
+        219405,
+        506.49056568643323,
+        489.57996096541297,
+        496.72463061956637,
+        507.0913091106271,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        454.0,
+        456.0,
+        450.0,
+        453.54998779296875,
+        151205,
+        504.51054350265156,
+        488.027805633436,
+        495.0315073714645,
+        499.7682087316588,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3370",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "TMPV",
     "companyName": "Tata Motors PVeh",
     "screenerCompanyLink": "https://www.screener.in/company/TMPV/consolidated/",
-    "marketCap": 92095.0,
-    "peRatio": 19.4,
-    "description": "Tata Motors Group is a global automobile manufacturer. Part of the multi-national conglomerate, the Tata group, it offers a wide and diverse portfolio of cars, sports utility vehicles, etc. It has operations in India, the UK, South Korea, South Africa, China, Brazil, Austria and Slovakia through a strong global network of subsidiaries, associate companies and Joint Ventures (JVs), including Jaguar Land Rover in the UK and TMCV 40% stack [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
-      "NSE: Dropped 29 malformed or conflicting daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 29 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 3370: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -117980,6 +117982,58 @@
         266.10316573979577,
         269.0913478814363,
         270.08530432058626,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        248.5,
+        250.25,
+        246.89999389648438,
+        249.8000030517578,
+        260737,
+        272.08942311690373,
+        265.350100177313,
+        268.3348245547823,
+        267.7551322919071,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        248.0,
+        250.5500030517578,
+        244.64999389648438,
+        247.0,
+        496749,
+        271.24473997709407,
+        264.538331303555,
+        267.49816476832024,
+        266.63212303000154,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        247.0,
+        250.4499969482422,
+        240.9499969482422,
+        246.0,
+        395928,
+        270.42925985831556,
+        263.61329858373887,
+        266.65509948328804,
+        265.6789090485346,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        246.0,
+        246.0,
+        241.85000610351562,
+        245.5,
+        369964,
+        269.47124966779336,
+        262.759836133534,
+        265.82548773884537,
+        263.15102211096627,
         "DOWN"
       ]
     ]

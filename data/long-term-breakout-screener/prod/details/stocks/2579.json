@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2579",
     "type": "stock",
@@ -17,7 +17,7 @@
       "Failed to fetch Screener market cap for company 2579: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20387,6 +20387,22 @@
         8686.006270201475,
         7713.3461393512625,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        6796.5,
+        6650.0,
+        6918.5,
+        6530.0,
+        6796.5,
+        8743.968639019424,
+        45949,
+        63873.88871576139,
+        4.945220679328212,
+        9014.701022410936,
+        8601.457004703378,
+        7713.3461393512625,
+        "DOWN"
       ]
     ]
   },
@@ -22644,6 +22660,12 @@
     {
       "peakDate": "2026-01-02",
       "peakPrice": 13156.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 7312.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

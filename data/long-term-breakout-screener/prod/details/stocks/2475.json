@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2475",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "PICCADIL",
     "companyName": "Piccadily Agro",
     "screenerCompanyLink": "https://www.screener.in/company/PICCADIL/consolidated/",
-    "marketCap": 4230.0,
-    "peRatio": 30.9,
-    "description": "Piccadily Agro Industries Ltd (PAIL),  was incorporated in the year 1994 and started its commercial operations in 1997 as a sugar processing company. Later in 2007, PAIL has set up a distillery unit. At present the company is engaged in manufacturing sugar and distillery products at a manufacturing plant in Haryana. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 2:1 on 2015-04-06 matched multiple price boundaries; left unchanged.",
       "Yahoo split 2:1 on 2016-10-10 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for PICCADIL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PICCADIL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2475: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -21411,6 +21412,22 @@
         13.816791766436115,
         614.4935177289714,
         561.8896941821412,
+        568.4978354070594,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        437.1499938964844,
+        429.0,
+        450.25,
+        423.54998779296875,
+        437.1499938964844,
+        575.554479316485,
+        93091,
+        137785.376781605,
+        9.014330359430005,
+        608.0525954650901,
+        556.4646076570756,
         568.4978354070594,
         "DOWN"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:295",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ASIANPAINT",
     "companyName": "Asian Paints",
     "screenerCompanyLink": "https://www.screener.in/company/ASIANPAINT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 235099.0,
+    "peRatio": 47.5,
+    "description": "Asian Paints is the largest home decor company in India. The 80+yr old company has major brands like Asian Paints, Apco, etc under its umbrella. The co. is into wall paints, wall coverings, waterproofing, texture painting, wall stickers, mechanized tools, adhesives, modular kitchens, sanitaryware, lightings, soft furnishings, and uPVC windows.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ASIANPAINT.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 295: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ASIANPAINT.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20481,22 @@
         15.51162141304231,
         2596.1847511014107,
         2476.348609145979,
+        2255.7497657029203,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        2451.10009765625,
+        2465.0,
+        2491.199951171875,
+        2402.0,
+        2451.10009765625,
+        2530.24860486505,
+        2898190,
+        4638798.353344179,
+        10.712868997331977,
+        2592.067700123782,
+        2473.432977414764,
         2255.7497657029203,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274346",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "E2E",
     "companyName": "E2E Networks",
     "screenerCompanyLink": "https://www.screener.in/company/E2E/",
-    "marketCap": 9054.0,
-    "peRatio": 77.2,
-    "description": "E2E Networks is an Nse-listed AI-focused hyper scale cloud platform, offering advanced cloud GPUs and a comprehensive ecosystem of cloud technologies designed for the development and deployment of AI/ML applications. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for E2E.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for E2E.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274346: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -27551,6 +27553,58 @@
         496.08335979743765,
         507.89673502384557,
         511.1074311815213,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        439.3999938964844,
+        448.8999938964844,
+        425.20001220703125,
+        437.20001220703125,
+        432917,
+        518.192103853192,
+        493.30362067624526,
+        505.1243145212254,
+        509.66127752729597,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        437.0,
+        444.75,
+        433.04998779296875,
+        438.0,
+        306618,
+        515.3120213491452,
+        490.9407331121952,
+        502.4919884615695,
+        507.76014458657806,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        432.45001220703125,
+        438.0,
+        416.1000061035156,
+        416.1000061035156,
+        560640,
+        512.2801773746689,
+        488.00580264126654,
+        499.1040675847831,
+        495.5941368417874,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        416.0,
+        427.75,
+        402.20001220703125,
+        425.70001220703125,
+        524017,
+        508.96526845801526,
+        484.6408696830613,
+        496.2254771778125,
+        484.32972285243295,
         "DOWN"
       ]
     ]

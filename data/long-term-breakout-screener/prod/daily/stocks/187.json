@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:187",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "ANDHRAPAP",
     "companyName": "Andhra Paper",
     "screenerCompanyLink": "https://www.screener.in/company/ANDHRAPAP/",
-    "marketCap": 1226.0,
-    "peRatio": 23.5,
-    "description": "Andhra Paper is engaged in the Business of Manufacture and sale of paper, pulp and paper & paper board. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 8 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ANDHRAPAP.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ANDHRAPAP.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 187: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -118019,6 +118020,58 @@
         64.17963616821245,
         61.80648746742945,
         62.813488664068885,
+        64.98110817053401,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        63.95000076293945,
+        63.95000076293945,
+        60.380001068115234,
+        61.5,
+        3817,
+        64.17063085820175,
+        61.75054682431909,
+        62.76197930469364,
+        64.98110817053401,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        60.79999923706055,
+        62.0,
+        60.2599983215332,
+        60.959999084472656,
+        18904,
+        64.08550807944874,
+        61.692093941856896,
+        62.691313413704584,
+        64.98110817053401,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        60.95000076293945,
+        62.75,
+        58.97999954223633,
+        60.09000015258789,
+        17502,
+        64.03313521358801,
+        61.58573729873452,
+        62.58930112895491,
+        64.98110817053401,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        59.290000915527344,
+        61.15999984741211,
+        59.290000915527344,
+        60.70000076293945,
+        1441,
+        63.920463238443865,
+        61.49570842096169,
+        62.51521091852293,
         64.98110817053401,
         "DOWN"
       ]

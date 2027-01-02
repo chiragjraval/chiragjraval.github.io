@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1384",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "ICICIBANK",
     "companyName": "ICICI Bank",
     "screenerCompanyLink": "https://www.screener.in/company/ICICIBANK/consolidated/",
-    "marketCap": 1187012.0,
-    "peRatio": 20.1,
-    "description": "ICICI Bank is the second-largest private sector bank in India offering a diversified portfolio of financial products and services to retail, SME and corporate customers. The Bank has an extensive network of branches, ATMs and other touch-points.The ICICI group has presence in businesses like life and general insurance, housing finance, primary dealership, etc, through its subsidiaries and associates. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 1.1:1 on 2017-06-20 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for ICICIBANK.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ICICIBANK.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1384: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20485,22 @@
         1401.6172955149966,
         1470.989813367242,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1623.800048828125,
+        1633.5,
+        1659.0,
+        1612.0,
+        1623.800048828125,
+        1441.2556688582067,
+        34410180,
+        61718221.60817856,
+        71.42715471161769,
+        1466.2249640867064,
+        1409.8675976516636,
+        1470.989813367242,
+        "UP"
       ]
     ]
   },
@@ -24321,10 +24339,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1630.0,
-      "holdWeeks": 6,
-      "returnPct": 3.360811667723529,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1623.800048828125,
+      "holdWeeks": 7,
+      "returnPct": 2.967663210407423,
       "momentumScore": 85.00376687326218,
       "fundamentalsScore": 90.19607843137254,
       "fundamentalsQuarter": "2026-09-30",
@@ -24360,10 +24378,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1630.0,
-      "holdWeeks": 22,
-      "returnPct": 12.841813776393218,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1623.800048828125,
+      "holdWeeks": 23,
+      "returnPct": 12.41260289568189,
       "momentumScore": 45.08523717127029,
       "fundamentalsScore": 90.0,
       "fundamentalsQuarter": "2026-06-30",

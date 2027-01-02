@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285999",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "CMRGREEN",
     "companyName": "CMR Green Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/CMRGREEN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3887.0,
+    "peRatio": 16.4,
+    "description": "CMR Green Technologies Limited is a non-ferrous metal recycling company engaged in processing, manufacturing and selling recycled aluminium alloys in ingot and liquid form, zinc alloy ingots, aluminium billets, dross, and segregated furnace-ready scrap of metals such as stainless steel, copper, brass, zinc, lead and magnesium.",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1285999: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1798,6 +1798,58 @@
         200.17778516913654,
         202.4899484708394,
         208.269729544075,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        189.72000122070312,
+        189.72999572753906,
+        183.99000549316406,
+        184.8000030517578,
+        132007,
+        206.0181860682139,
+        199.54297027988272,
+        201.7962251210715,
+        205.18675454498978,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        187.0,
+        187.0,
+        181.6199951171875,
+        182.25,
+        85714,
+        205.27237484985258,
+        198.84010850879665,
+        201.02970648887262,
+        202.4180775646119,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        182.5,
+        183.4499969482422,
+        175.39999389648438,
+        175.9600067138672,
+        138367,
+        204.41659532429924,
+        197.92088832792166,
+        200.04658100749987,
+        198.13726834330694,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        176.5,
+        180.8000030517578,
+        173.60000610351562,
+        177.35000610351562,
+        143461,
+        203.49045445086625,
+        196.96712824069004,
+        199.1565192465593,
+        196.20104929095868,
         "DOWN"
       ]
     ]

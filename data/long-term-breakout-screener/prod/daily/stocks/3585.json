@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3585",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "WABAG",
     "companyName": "Va Tech Wabag",
     "screenerCompanyLink": "https://www.screener.in/company/WABAG/consolidated/",
-    "marketCap": 11413.0,
-    "peRatio": 27.3,
-    "description": "Va Tech Wabag Ltd is engaged in the business of water treatment field. Its principal activities include design, supply, installation, construction and operational management of drinking water, waste water treatment, industrial water treatment and desalination plants. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for WABAG.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for WABAG.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3585: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -51980,6 +51981,58 @@
         1849.7242044060336,
         1877.608976107377,
         1967.4313438787754,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1844.699951171875,
+        1844.699951171875,
+        1796.9000244140625,
+        1812.5,
+        334567,
+        1903.9071760734391,
+        1847.6526679357603,
+        1875.0556829266955,
+        1965.8586343292611,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1803.5,
+        1840.0,
+        1801.0,
+        1830.5,
+        439293,
+        1901.4010123058533,
+        1845.8231515461225,
+        1873.3084012432957,
+        1962.7527818826632,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1825.300048828125,
+        1844.0999755859375,
+        1791.800048828125,
+        1801.0999755859375,
+        123964,
+        1899.153912826641,
+        1843.704598498358,
+        1870.4766982763406,
+        1961.6674939287718,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1793.9000244140625,
+        1816.9000244140625,
+        1758.4000244140625,
+        1810.199951171875,
+        184351,
+        1895.9282701437949,
+        1840.3593210832878,
+        1868.112904272244,
+        1934.545757963629,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:536",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "BORORENEW",
     "companyName": "Borosil Renew.",
     "screenerCompanyLink": "https://www.screener.in/company/BORORENEW/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4976.0,
+    "peRatio": 12.3,
+    "description": "Borosil Renewables is engaged in manufacturing extra clear patterned glass and Low Iron Solar Glass for application in Photovoltaic panels, Flat plate collectors and Greenhouses. (Source: 202003-01 Annual Report Page No:188)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BORORENEW.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 536: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for BORORENEW.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80671,6 +80671,58 @@
         396.1208460603705,
         402.3390961603913,
         396.1425100371539,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        349.6000061035156,
+        349.8999938964844,
+        342.5,
+        343.0,
+        17807,
+        408.48426233353496,
+        394.0180677834933,
+        400.01207278155243,
+        388.0882596437901,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        343.20001220703125,
+        345.0,
+        333.5,
+        334.8500061035156,
+        14852,
+        405.99468341849433,
+        391.6448102233563,
+        397.45669761770785,
+        380.3994364259931,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        334.6000061035156,
+        348.0,
+        332.45001220703125,
+        335.3999938964844,
+        35882,
+        403.7203821079651,
+        389.3234455952651,
+        395.02310139334617,
+        380.3994364259931,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        333.6000061035156,
+        337.45001220703125,
+        330.0,
+        333.5,
+        31813,
+        401.1215440726344,
+        386.9970359640783,
+        392.61043075046985,
+        373.48954997478097,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285527",
     "type": "stock",
@@ -12,11 +12,12 @@
     "peRatio": 11.9,
     "description": "Incorporated in 2017, Raymond Realty Ltd is in the business of real estate development. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1282,6 +1283,22 @@
         565.6344697171558,
         497.73351157420484,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        527.0999755859375,
+        550.9000244140625,
+        550.9000244140625,
+        508.0,
+        527.0999755859375,
+        590.0954124281448,
+        943137,
+        3469131.320022393,
+        33.65384615384615,
+        628.376406601648,
+        563.37429443413,
+        497.73351157420484,
+        "UP"
       ]
     ]
   },
@@ -1547,10 +1564,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 550.5499877929688,
-      "holdWeeks": 23,
-      "returnPct": -20.58420659315272,
+      "exitDate": "2027-01-01",
+      "exitPrice": 527.0999755859375,
+      "holdWeeks": 24,
+      "returnPct": -23.966826457131262,
       "momentumScore": 100.0,
       "fundamentalsScore": 90.0,
       "fundamentalsQuarter": "2026-06-30",

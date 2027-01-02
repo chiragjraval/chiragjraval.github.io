@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3427",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "TINNARUBR",
     "companyName": "Tinna Rubber",
     "screenerCompanyLink": "https://www.screener.in/company/TINNARUBR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1748.0,
+    "peRatio": 26.1,
+    "description": "Tina Rubber & Infrastructure Ltd is primarily engaged in conversion of End of life tyres (ELT) into crumb rubber and steel wires obtained in the process. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for TINNARUBR.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3427: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for TINNARUBR.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -90877,6 +90876,58 @@
         899.5486734299471,
         917.7435125064648,
         833.9370464211229,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        969.9500122070312,
+        969.9500122070312,
+        930.5,
+        932.4000244140625,
+        1090,
+        942.990646319138,
+        900.7624509424983,
+        918.3182776793118,
+        839.1083442204168,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        986.0,
+        986.0,
+        921.0999755859375,
+        949.7999877929688,
+        2978,
+        944.6772876399561,
+        901.5600009285155,
+        919.552854546514,
+        839.1083442204168,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        955.8499755859375,
+        955.8499755859375,
+        923.5,
+        945.5999755859375,
+        2232,
+        945.1154322652887,
+        902.4203930489659,
+        920.5743102735503,
+        839.1083442204168,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        957.7999877929688,
+        995.0,
+        937.75,
+        989.25,
+        7345,
+        947.0716898235128,
+        903.8058678313595,
+        923.2674745765484,
+        843.6907541464006,
         "UP"
       ]
     ]

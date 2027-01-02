@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1331",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "HGS",
     "companyName": "Hinduja Global",
     "screenerCompanyLink": "https://www.screener.in/company/HGS/consolidated/",
-    "marketCap": 1416.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Hinduja Global Solutions Ltd is engaged in the business of business process management (BPM). It offers voice and non-voice based services such as contact center solutions and back office transaction processing across the globe. [1] The company is a part of Hinduja Group which has presence in Automotive, information Technology, media, entertainment & communications, infrastructure project, development, oil & specialty chemicals, power, real estate and healthcare. It employs ~200,000 people globally. [2]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 2:1 on 2022-02-22 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for HGS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HGS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1331: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -22178,6 +22180,22 @@
         410.8289060884111,
         386.9468387827478,
         374.7510422735253,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        306.8500061035156,
+        309.6000061035156,
+        312.95001220703125,
+        300.3999938964844,
+        306.8500061035156,
+        391.8598694124019,
+        2365,
+        16730.158605680837,
+        12.589823170671437,
+        406.99051809306286,
+        383.55284486563943,
+        362.9784465910946,
         "DOWN"
       ]
     ]

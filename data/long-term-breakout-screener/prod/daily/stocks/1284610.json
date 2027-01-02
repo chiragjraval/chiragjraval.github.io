@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284610",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "AZAD",
     "companyName": "Azad Engineering",
     "screenerCompanyLink": "https://www.screener.in/company/AZAD/consolidated/",
-    "marketCap": 17136.0,
-    "peRatio": 125.0,
-    "description": "Incorporated in 1983, Azad Engineering Limited is a manufacturer of aerospace components and turbines and supplies its products to original equipment manufacturers (OEMs) in the aerospace, defense, energy, and oil and gas industries. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284610: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9637,6 +9639,58 @@
         2628.8923168722927,
         2580.189019682962,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        2784.0,
+        2791.0,
+        2664.5,
+        2671.39990234375,
+        302224,
+        2686.76371786042,
+        2586.9433279403697,
+        2630.559281008428,
+        2580.189019682962,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2663.0,
+        2668.5,
+        2592.0,
+        2599.699951171875,
+        259687,
+        2686.0474936305995,
+        2587.1416288054534,
+        2629.3491112109164,
+        2580.189019682962,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2599.699951171875,
+        2627.89990234375,
+        2526.89990234375,
+        2538.5,
+        269038,
+        2683.7671959330764,
+        2584.7792081598964,
+        2625.7864009673513,
+        2867.8150717439703,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2535.0,
+        2590.39990234375,
+        2506.60009765625,
+        2552.0,
+        255853,
+        2680.1057334393777,
+        2581.7133606891653,
+        2622.89281661569,
+        2835.013593866448,
+        "DOWN"
       ]
     ]
   },

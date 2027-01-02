@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1786",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "KIRIINDUS",
     "companyName": "Kiri Industries",
     "screenerCompanyLink": "https://www.screener.in/company/KIRIINDUS/consolidated/",
-    "marketCap": 3043.0,
-    "peRatio": 4.01,
-    "description": "Kiri Industries Limited (KIL) is engaged in the business of manufacturing and exporting a wide range of Dyes, Dye Intermediates, and Basic Chemicals from India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1786: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -15634,6 +15635,22 @@
         459.811593174042,
         413.7473256401479,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        468.20001220703125,
+        474.1499938964844,
+        479.0,
+        460.1000061035156,
+        468.20001220703125,
+        479.2177097660486,
+        1045985,
+        3066365.3192769676,
+        72.28661749209695,
+        502.8648171829538,
+        459.82290348500175,
+        413.7473256401479,
+        "UP"
       ]
     ]
   },
@@ -18375,10 +18392,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 474.1499938964844,
-      "holdWeeks": 16,
-      "returnPct": -5.36872458873291,
+      "exitDate": "2027-01-01",
+      "exitPrice": 468.20001220703125,
+      "holdWeeks": 17,
+      "returnPct": -6.556227200131359,
       "momentumScore": 64.44683136412459,
       "fundamentalsScore": 54.285714285714285,
       "fundamentalsQuarter": "2026-06-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284492",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "ZAGGLE",
     "companyName": "Zaggle Prepaid",
     "screenerCompanyLink": "https://www.screener.in/company/ZAGGLE/",
-    "marketCap": 2155.0,
-    "peRatio": 18.6,
-    "description": "Zaggle builds world-class financial solutions and products to manage the business expenses of corporates, SMEs, & Startups through automated and innovative workflows. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284492: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -2769,6 +2771,22 @@
         225.79433685861787,
         205.17265533217713,
         207.32455233955494,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        153.30999755859375,
+        161.60000610351562,
+        164.39999389648438,
+        151.0,
+        153.30999755859375,
+        211.4946706165078,
+        2789554,
+        8387551.099903984,
+        19.655172413793103,
+        223.38671556598518,
+        203.0482374760133,
+        206.38654702495842,
         "DOWN"
       ]
     ]

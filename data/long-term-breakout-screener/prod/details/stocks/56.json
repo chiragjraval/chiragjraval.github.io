@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:56",
     "type": "stock",
@@ -112,7 +112,7 @@
       "Failed to fetch Screener market cap for company 56: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20578,6 +20578,22 @@
         2561.3211237389773,
         2772.0686276965544,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        2248.5,
+        2290.699951171875,
+        2290.699951171875,
+        2206.10009765625,
+        2248.5,
+        2626.894328405534,
+        4792150,
+        10981309.712057592,
+        10.496877096358194,
+        2715.3828396522395,
+        2547.390887422008,
+        2747.0167453956487,
+        "DOWN"
       ]
     ]
   },
@@ -24419,7 +24435,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.8736661507124217,
-      "observedAdjCloseRatio": 1.8736662383886458,
+      "observedAdjCloseRatio": 1.873666734132355,
       "symbol": "ADANIENT.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 799,
@@ -24432,7 +24448,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.49999058420534914,
       "observedCloseRatio": 0.5449011601800962,
-      "observedAdjCloseRatio": 0.5449011942587387,
+      "observedAdjCloseRatio": 0.544901085669744,
       "symbol": "ADANIENT.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 798,

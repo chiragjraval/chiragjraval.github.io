@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2647",
     "type": "stock",
@@ -14,11 +14,12 @@
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 3 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for RAJRATAN.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 2647: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20963,6 +20964,22 @@
         457.7622566481995,
         418.41399089103703,
         498.52360754760446,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        395.8500061035156,
+        389.8500061035156,
+        400.0,
+        383.1000061035156,
+        395.8500061035156,
+        433.64527442958814,
+        7601,
+        34895.29981341459,
+        33.10469619168276,
+        455.497070112976,
+        417.0291287425068,
+        488.1487507601292,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3105",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "SMLMAH",
     "companyName": "SML Mahindra",
     "screenerCompanyLink": "https://www.screener.in/company/SMLMAH/",
-    "marketCap": 7778.0,
-    "peRatio": 52.9,
-    "description": "SML MAHINDRA LIMITED was incorporated as Swaraj Vehicles Ltd in 1983 and was promoted by Punjab Tractors Ltd with technical collaboration Mazda Motor Corporation, Japan, and Sumitomo Corporation, Japan. In 2004, the technical collaboration agreement with Mazda expired 2004 and sold its entire stake to Sumitomo Corporation and in the same time, it signed a technical assistance agreement with Isuzu Motors. In 2011, it was renamed as SML ISUZU and Sumitomo Corporation (Japan) and Isuzu Motors (Japan) own 44% and 15% stake, respectively [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3105: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85712,6 +85714,58 @@
         4691.778858920414,
         4770.326627270472,
         4657.48297542245,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        4232.35009765625,
+        4232.35009765625,
+        4037.0,
+        4068.60009765625,
+        3462,
+        4846.920809313046,
+        4666.101256609809,
+        4742.807939834621,
+        4619.448040309058,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        4060.0,
+        4219.7998046875,
+        4056.949951171875,
+        4134.64990234375,
+        2950,
+        4822.327828739496,
+        4642.2129701220465,
+        4718.958605031057,
+        4619.448040309058,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        4141.0498046875,
+        4157.89990234375,
+        3931.0,
+        3945.699951171875,
+        4165,
+        4796.271831625938,
+        4614.322265411378,
+        4688.6347362522665,
+        4549.155505423774,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        3945.800048828125,
+        4111.2998046875,
+        3910.0,
+        4087.39990234375,
+        2288,
+        4769.410183510706,
+        4586.701784414853,
+        4665.056899628403,
+        4525.2748425767095,
         "DOWN"
       ]
     ]

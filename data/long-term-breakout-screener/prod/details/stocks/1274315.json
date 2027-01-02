@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274315",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "TSFINV",
     "companyName": "Tsf Investments",
     "screenerCompanyLink": "https://www.screener.in/company/TSFINV/consolidated/",
-    "marketCap": 10011.0,
-    "peRatio": 18.7,
-    "description": "Incorporated in 1993, Tsf Investments Ltd is in the business of Investments in group companies. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1274315: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7346,6 +7347,22 @@
         412.1126764184694,
         368.70960923355335,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        417.6499938964844,
+        448.0,
+        451.8999938964844,
+        407.0,
+        417.6499938964844,
+        427.04612183173367,
+        238698,
+        479562.6720162493,
+        32.48259860788863,
+        444.779545684318,
+        411.9121793040196,
+        368.70960923355335,
+        "UP"
       ]
     ]
   },
@@ -8926,10 +8943,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 450.1000061035156,
-      "holdWeeks": 23,
-      "returnPct": -4.437366007746146,
+      "exitDate": "2027-01-01",
+      "exitPrice": 417.6499938964844,
+      "holdWeeks": 24,
+      "returnPct": -11.326965202444928,
       "momentumScore": 57.758620689655174,
       "fundamentalsScore": 73.52941176470588,
       "fundamentalsQuarter": "2026-06-30",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:616",
     "type": "stock",
@@ -8,17 +8,19 @@
     "companyCode": "CESC",
     "companyName": "CESC",
     "screenerCompanyLink": "https://www.screener.in/company/CESC/consolidated/",
-    "marketCap": 16611.0,
-    "peRatio": 10.7,
-    "description": "Incorporated in 1978, CESC Ltd is in the business of generation and distribution of Electricity [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for CESC.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 616: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 10 date(s) (2005-09-02, 2005-09-09, 2005-09-16, and 7 more): calculated value must be positive (received -19.584310936997383); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 10 date(s) (2005-09-02, 2005-09-09, 2005-09-16, and 7 more): calculated value must be positive (received -19.584310936997383); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20485,22 @@
         153.6786637545318,
         144.68374622343802,
         147.97037925763203,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        122.94999694824219,
+        127.26000213623047,
+        127.26000213623047,
+        120.5,
+        122.94999694824219,
+        147.25784630046974,
+        5286073,
+        10803788.603680559,
+        3.634415041398767,
+        152.64263780871607,
+        143.73536401859732,
+        147.1505279158865,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274706",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "GREENPANEL",
     "companyName": "Greenpanel Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/GREENPANEL/",
-    "marketCap": 1880.0,
-    "peRatio": 154.0,
-    "description": "Greenpanel Industries Limited is engaged in the manufacturing of plywood, medium density fibre boards (MDF) and allied products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274706: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -23130,6 +23131,58 @@
         155.9531628233984,
         149.99926637945086,
         152.95625873048215,
+        140.56115049663015,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        154.8000030517578,
+        155.97999572753906,
+        152.0,
+        154.3300018310547,
+        33359,
+        155.95421509414902,
+        150.0777265214332,
+        153.01013100893599,
+        140.56115049663015,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        153.1199951171875,
+        156.99000549316406,
+        152.9600067138672,
+        155.9499969482422,
+        31958,
+        155.99483432548294,
+        150.19075711721493,
+        153.1254198693009,
+        140.56115049663015,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        155.17999267578125,
+        156.58999633789062,
+        148.60000610351562,
+        151.02999877929688,
+        139081,
+        156.01817401224403,
+        150.12837472452085,
+        153.04324649322234,
+        140.56115049663015,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        149.9600067138672,
+        152.47999572753906,
+        148.10000610351562,
+        150.22000122070312,
+        51410,
+        155.87942192264777,
+        150.04883085703045,
+        152.93253099233922,
         140.56115049663015,
         "UP"
       ]

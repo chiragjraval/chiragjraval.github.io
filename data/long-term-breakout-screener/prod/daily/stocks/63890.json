@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:63890",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "JTLIND",
     "companyName": "JTL Industries",
     "screenerCompanyLink": "https://www.screener.in/company/JTLIND/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2460.0,
+    "peRatio": 22.3,
+    "description": "JTL Infra Ltd is an integrated manufacturer and supplier of steel tubes, pipes and allied products with manufacturing facilities in India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JTLIND.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 63890: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for JTLIND.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -46156,6 +46155,58 @@
         73.12238392759473,
         74.0866431786891,
         72.2874147782107,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        66.7300033569336,
+        67.31999969482422,
+        65.05000305175781,
+        66.66000366210938,
+        124793,
+        75.3742047439095,
+        72.80581997167955,
+        73.79540241333304,
+        72.25156089196184,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        66.0,
+        66.23999786376953,
+        63.310001373291016,
+        64.70999908447266,
+        62352,
+        75.01600055253147,
+        72.4334349286055,
+        73.43911208671106,
+        71.23990387197952,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        64.70999908447266,
+        65.76000213623047,
+        61.79999923706055,
+        62.29999923706055,
+        80683,
+        74.65302022248045,
+        72.01643745050569,
+        73.0022841318228,
+        70.78641538450081,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        62.25,
+        64.23999786376953,
+        61.72999954223633,
+        62.59000015258789,
+        199757,
+        74.24466640449178,
+        71.61304772861277,
+        72.59395926989203,
+        70.04377142753266,
         "DOWN"
       ]
     ]

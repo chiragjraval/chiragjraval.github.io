@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285590",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "JSWCEMENT",
     "companyName": "JSW Cement",
     "screenerCompanyLink": "https://www.screener.in/company/JSWCEMENT/consolidated/",
-    "marketCap": 16633.0,
-    "peRatio": 21.1,
-    "description": "JSW Cement is a leading Indian manufacturer of green cement, known for its sustainability and use in major infrastructure projects",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285590: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1183,6 +1185,22 @@
         23.333333333333336,
         129.0000895543311,
         121.65807994737817,
+        133.11153148436867,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        127.44000244140625,
+        122.19999694824219,
+        128.2899932861328,
+        120.0,
+        127.44000244140625,
+        124.890054766663,
+        7853128,
+        15579006.910496708,
+        32.608695652173914,
+        128.97224264185274,
+        121.59305720434374,
         133.11153148436867,
         "DOWN"
       ]

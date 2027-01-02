@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286195",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "ELEVATE",
     "companyName": "Elevate Campuses",
     "screenerCompanyLink": "https://www.screener.in/company/ELEVATE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4806.0,
+    "peRatio": 81.0,
+    "description": "Incorporated in 2005, Elevate Campuses Ltd. is an education infrastructure company engaged in owning, operating, and managing on-campus student accommodation for higher education institutions (HEIs) and owning K-12 school assets. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286195: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -241,6 +241,22 @@
         null,
         null,
         396.6456076202393,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        289.54998779296875,
+        288.0,
+        300.8999938964844,
+        260.20001220703125,
+        289.54998779296875,
+        null,
+        3203820,
+        null,
+        null,
+        null,
+        null,
+        382.688538923645,
         "DOWN"
       ]
     ]

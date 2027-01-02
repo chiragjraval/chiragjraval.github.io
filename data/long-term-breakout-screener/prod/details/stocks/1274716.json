@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274716",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "UJJIVANSFB",
     "companyName": "Ujjivan Small",
     "screenerCompanyLink": "https://www.screener.in/company/UJJIVANSFB/",
-    "marketCap": 10586.0,
-    "peRatio": 9.2,
-    "description": "Ujjivan Small Finance Bank Limited is a mass market focused bank in India, catering to financially unserved and underserved segments and committed to building financial inclusion in the country. It started its operations as Ujjivan Financial Services Limited, a Non-Banking Financial Company in 2005 with the mission to provide financial services to the ‘economically active poor’ who were not adequately served by financial institutions. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274716: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5919,6 +5921,22 @@
         42.96187683284458,
         60.82139564210357,
         56.03111844099187,
+        66.49720943764791,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        52.400001525878906,
+        53.0,
+        54.189998626708984,
+        51.0,
+        52.400001525878906,
+        58.03580949452436,
+        48705360,
+        78091981.59809582,
+        36.69590643274854,
+        60.56134085718613,
+        55.83381967860003,
         66.49720943764791,
         "DOWN"
       ]

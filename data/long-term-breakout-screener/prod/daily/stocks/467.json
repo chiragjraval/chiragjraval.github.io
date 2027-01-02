@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:467",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "BHARTIARTL",
     "companyName": "Bharti Airtel",
     "screenerCompanyLink": "https://www.screener.in/company/BHARTIARTL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1225329.0,
+    "peRatio": 36.7,
+    "description": "Bharti Airtel Ltd is one of the world’s leading providers of telecommunication services with presence in 18 countries representing India, Sri Lanka, 14 countries in Africa. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BHARTIARTL.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 467: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for BHARTIARTL.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80242,6 +80241,58 @@
         1986.0759852827098,
         2006.1050855190956,
         2084.729404538523,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1938.0,
+        1959.4000244140625,
+        1932.0,
+        1943.0,
+        469869,
+        2024.4274505729177,
+        1983.955358408878,
+        2003.6303762830528,
+        2067.7064946022488,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1943.0,
+        1953.6500244140625,
+        1928.5999755859375,
+        1953.6500244140625,
+        49332,
+        2021.6518652333548,
+        1981.7845590824882,
+        2001.670362484269,
+        2058.445848804133,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1959.949951171875,
+        1974.9000244140625,
+        1934.0999755859375,
+        1957.550048828125,
+        144246,
+        2019.8184597110296,
+        1979.9145754159567,
+        1999.9401541055968,
+        2058.445848804133,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1940.9000244140625,
+        1961.3499755859375,
+        1934.0,
+        1960.050048828125,
+        225990,
+        2017.525577980634,
+        1978.1140038310173,
+        1998.3758362515784,
+        2058.445848804133,
         "DOWN"
       ]
     ]

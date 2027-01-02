@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285509",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "HDBFS",
     "companyName": "HDB FINANC SER",
     "screenerCompanyLink": "https://www.screener.in/company/HDBFS/",
-    "marketCap": 40567.0,
-    "peRatio": 13.7,
-    "description": "Incorporated in 2007, HDB Financial Services Limited (HDBFS) is a non-deposit-taking NBFC and a subsidiary of HDFC Bank engaged in providing lending solutions. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1285509: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1282,6 +1284,22 @@
         624.6610793235196,
         612.6047410392707,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        476.1499938964844,
+        497.1000061035156,
+        497.8500061035156,
+        473.79998779296875,
+        476.1499938964844,
+        632.7196218682795,
+        1342305,
+        4857443.288445482,
+        0.0,
+        655.670681944995,
+        618.7449580870274,
+        588.1067776164961,
+        "DOWN"
       ]
     ]
   },
@@ -1425,6 +1443,12 @@
     {
       "peakDate": "2026-07-17",
       "peakPrice": 786.5499877929688,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 581.1500244140625,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

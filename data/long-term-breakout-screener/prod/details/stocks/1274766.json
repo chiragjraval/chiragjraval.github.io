@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274766",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ROSSARI",
     "companyName": "Rossari Biotech",
     "screenerCompanyLink": "https://www.screener.in/company/ROSSARI/consolidated/",
-    "marketCap": 2519.0,
-    "peRatio": 16.5,
-    "description": "Rossari Biotech was started in 2003. They are among the largest manufacturers of textile specialty chemicals in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274766: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -5409,6 +5410,22 @@
         37.055016181229774,
         510.71407810396494,
         473.1711162024992,
+        506.90714093672534,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        429.6499938964844,
+        458.75,
+        463.20001220703125,
+        424.20001220703125,
+        429.6499938964844,
+        487.38324344824514,
+        167027,
+        570999.4112641943,
+        29.677419354838708,
+        508.8507814021244,
+        471.25068075169656,
         506.90714093672534,
         "DOWN"
       ]

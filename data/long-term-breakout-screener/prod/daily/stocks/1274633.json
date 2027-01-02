@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274633",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ANUP",
     "companyName": "The Anup Enginee",
     "screenerCompanyLink": "https://www.screener.in/company/ANUP/consolidated/",
-    "marketCap": 3309.0,
-    "peRatio": 54.8,
+    "marketCap": 3240.0,
+    "peRatio": 53.7,
     "description": "The Anup Engineering Limited demerged from its holding company Arvind Limited in 2018. [1] . It manufactures Heat Exchangers, Reactors, Pressure Vessels, Columns & Towers, Industrial Centrifuges and Formed Components. [2] The company's products are used in wide range of process industries including Oil & Gas, Petrochemicals, LNG, Fertilizers, Chemicals, Pharmaceuticals, Power, Water, Paper & Pulp and Aerospace. [2] [3]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for ANUP.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -25120,6 +25121,58 @@
         1698.6499965696144,
         1634.4169513688662,
         1662.843314824861,
+        1557.4838356412452,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1660.0,
+        1661.0,
+        1611.199951171875,
+        1619.0,
+        22754,
+        1697.1735261159042,
+        1633.5064807729057,
+        1661.1239691454548,
+        1557.4838356412452,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1621.0,
+        1662.699951171875,
+        1587.0,
+        1596.5,
+        13258,
+        1695.8216212161383,
+        1631.682697213184,
+        1658.589695845633,
+        1557.4838356412452,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1596.5,
+        1616.699951171875,
+        1579.9000244140625,
+        1590.0,
+        13609,
+        1692.7188106261672,
+        1629.652004162238,
+        1655.8999038516865,
+        1557.4838356412452,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1580.0,
+        1614.0999755859375,
+        1567.800048828125,
+        1586.0,
+        30556,
+        1689.6357190559622,
+        1627.2264372863904,
+        1653.1587311516205,
         1557.4838356412452,
         "UP"
       ]

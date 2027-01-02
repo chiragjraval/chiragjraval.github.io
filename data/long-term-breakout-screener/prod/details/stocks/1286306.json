@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286306",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HEGRAPHITE",
     "companyName": "HEG",
     "screenerCompanyLink": "https://www.screener.in/company/HEGRAPHITE/",
-    "marketCap": 11320.0,
-    "peRatio": 66.8,
-    "description": "* The pros and cons are machine generated. Pros / cons are based on a checklist to highlight important points. Please exercise caution and do your own analysis.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286306: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -108,6 +109,22 @@
         573.6500244140625,
         null,
         3272977,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2027-01-01",
+        581.6500244140625,
+        577.5,
+        594.5,
+        562.25,
+        581.6500244140625,
+        null,
+        1026652,
         null,
         null,
         null,

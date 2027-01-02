@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1552",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "ITC",
     "companyName": "ITC",
     "screenerCompanyLink": "https://www.screener.in/company/ITC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 372543.0,
+    "peRatio": 19.7,
+    "description": "Established in 1910, ITC is the largest cigarette manufacturer and seller in the country. ITC operates in four business segments at present — FMCG Cigarettes, FMCG Others, Paperboards, Paper and Packaging, and Agri Business. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 17 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for ITC.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1552: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ITC.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100846,6 +100846,58 @@
         294.30575034266474,
         288.24267695707397,
         291.6314794856028,
+        289.5801071309396,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        295.6499938964844,
+        298.1499938964844,
+        293.95001220703125,
+        297.20001220703125,
+        30423744,
+        294.45650499183415,
+        288.4664940256998,
+        291.8498533178157,
+        289.5801071309396,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        297.20001220703125,
+        298.8999938964844,
+        294.54998779296875,
+        298.04998779296875,
+        13212842,
+        294.63075945868314,
+        288.70506240872993,
+        292.0929958462531,
+        289.5801071309396,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        297.79998779296875,
+        301.6000061035156,
+        293.1000061035156,
+        293.1000061035156,
+        10667683,
+        294.9040632486766,
+        288.87741314185877,
+        292.13248644457707,
+        289.5801071309396,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        294.0,
+        296.6499938964844,
+        293.8500061035156,
+        296.29998779296875,
+        6026152,
+        294.9725311172181,
+        289.07241678741394,
+        292.2959178700042,
         289.5801071309396,
         "UP"
       ]

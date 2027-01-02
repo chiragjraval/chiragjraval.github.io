@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1545",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "ISGEC",
     "companyName": "ISGEC Heavy",
     "screenerCompanyLink": "https://www.screener.in/company/ISGEC/consolidated/",
-    "marketCap": 7174.0,
-    "peRatio": 29.7,
-    "description": "ISGEC Heavy Engineering Ltd is a diversified heavy engineering company engaged in manufacturing and project business with an extensive global presence. It manufactures process plant equipment, presses, Iron & Steel castings & Boiler pressure parts. It also undertakes turnkey projects for setting-up boilers, power plants, sugar plants, distilleries, factories and others. It also has strengths in the business of construction. [1] It is also engaged in the business of manufacture of sugar and its by-products through a subsidiary. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ISGEC.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ISGEC.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1545: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -15124,6 +15125,22 @@
         896.2239221434426,
         834.2927627416004,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1020.25,
+        978.0,
+        1022.0,
+        965.7000122070312,
+        1020.25,
+        934.0319119773685,
+        4633,
+        27347.541927788527,
+        66.08505997818975,
+        965.8387021347809,
+        898.9484746949558,
+        834.2927627416004,
+        "UP"
       ]
     ]
   },
@@ -17213,6 +17230,12 @@
     {
       "peakDate": "2026-04-24",
       "peakPrice": 1124.0,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1043.0,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

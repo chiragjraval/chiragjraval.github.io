@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285242",
     "type": "stock",
@@ -12,12 +12,13 @@
     "peRatio": null,
     "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 2 malformed or conflicting daily row(s).",
       "Failed to fetch Screener market cap for company 1285242: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1299,6 +1300,22 @@
         139.26668146333915,
         157.10944436921335,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        180.7899932861328,
+        208.9199981689453,
+        208.9199981689453,
+        170.2100067138672,
+        180.7899932861328,
+        149.12282689600056,
+        8836322,
+        7672169.931983918,
+        93.39622641509433,
+        157.74828915376264,
+        140.480145198654,
+        157.10944436921335,
+        "UP"
       ]
     ]
   },
@@ -1578,10 +1595,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 208.92999267578125,
-      "holdWeeks": 3,
-      "returnPct": 11.310599932184973,
+      "exitDate": "2027-01-01",
+      "exitPrice": 180.7899932861328,
+      "holdWeeks": 4,
+      "returnPct": -3.6814085106324224,
       "momentumScore": 97.91666666666667,
       "fundamentalsScore": 92.85714285714286,
       "fundamentalsQuarter": "2026-09-30",
@@ -1617,10 +1634,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 208.92999267578125,
-      "holdWeeks": 4,
-      "returnPct": 25.408154274594818,
+      "exitDate": "2027-01-01",
+      "exitPrice": 180.7899932861328,
+      "holdWeeks": 5,
+      "returnPct": 8.517398957236733,
       "momentumScore": 94.68085106382979,
       "fundamentalsScore": 92.85714285714286,
       "fundamentalsQuarter": "2026-09-30",

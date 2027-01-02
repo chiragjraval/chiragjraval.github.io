@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274645",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "EMBASSY",
     "companyName": "Embassy Off.REIT",
     "screenerCompanyLink": "https://www.screener.in/company/EMBASSY/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 40191.0,
+    "peRatio": 47.6,
+    "description": "Embassy Office Parks REIT owns, operates and invests in rent or income generating real estate and related assets in India. [1] It is India's first publicly listed REIT and is Asia's largest official REIT by area. [2] It is a Real Estate Investment Trust (REIT) that owns, operates or finances income producing real estate. It gives all investors access to the benefits of real estate investment with the advantage of investing in publicly traded units. As per Indian regulations, it is compulsory for the REIT to distribute at least 90% of its cash flows to the unitholders of the trust. [3]",
     "dataQualityWarnings": [
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1274645: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -24873,6 +24872,58 @@
         427.9947922318841,
         422.3486582371786,
         425.219380014579,
+        413.4695823551906,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        426.0199890136719,
+        428.989990234375,
+        423.1099853515625,
+        426.0400085449219,
+        735192,
+        428.03381960453083,
+        422.37851420244857,
+        425.2515615255728,
+        413.4695823551906,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        427.20001220703125,
+        427.30999755859375,
+        423.95001220703125,
+        424.2900085449219,
+        159465,
+        428.0054344262588,
+        422.44014157517734,
+        425.21385356554725,
+        413.4695823551906,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        425.9800109863281,
+        429.0,
+        423.1199951171875,
+        424.6099853515625,
+        480961,
+        428.04443699777806,
+        422.46680249839346,
+        425.19017245911647,
+        413.4695823551906,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        422.75,
+        424.6700134277344,
+        421.4100036621094,
+        422.0400085449219,
+        818395,
+        427.9121066616979,
+        422.42535940677453,
+        425.06663661934414,
         413.4695823551906,
         "UP"
       ]

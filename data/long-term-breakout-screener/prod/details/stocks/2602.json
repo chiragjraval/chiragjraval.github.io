@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2602",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "PURVA",
     "companyName": "Puravankara",
     "screenerCompanyLink": "https://www.screener.in/company/PURVA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4089.0,
+    "peRatio": 23.4,
+    "description": "The company is in the business of developing and selling real estate. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PURVA.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2602: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for PURVA.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16179,6 +16178,22 @@
         227.0841629808777,
         208.2554791602441,
         233.7920517361402,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        169.08999633789062,
+        181.0,
+        181.47000122070312,
+        166.5399932861328,
+        169.08999633789062,
+        213.42553280691442,
+        328593,
+        2524944.6097842027,
+        21.312309257375382,
+        225.29537232361596,
+        206.61957775341622,
+        220.46784381594415,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274848",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "LXCHEM",
     "companyName": "Laxmi Organic",
     "screenerCompanyLink": "https://www.screener.in/company/LXCHEM/consolidated/",
-    "marketCap": 3799.0,
-    "peRatio": 22.1,
-    "description": "Laxmi Organic Industries Limited was established in 1989 and is in the business of specialty chemicals. The Company primarily manufactures Ethyl Acetate, Acetic Acid and Diketene Derivative Products (DDP). DDP is a specialty chemical group, the technology and business of which has been acquired by the company from Clariant Chemicals India Limited. The company’s business operations are carried in over 30 countries including 11 offices located in India",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274848: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -18503,6 +18505,58 @@
         153.19644367723902,
         155.37569610783015,
         154.34579294837658,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        141.3000030517578,
+        141.3000030517578,
+        138.0500030517578,
+        138.32000732421875,
+        242511,
+        158.24033211177664,
+        152.60246561349464,
+        154.70684556729637,
+        154.34579294837658,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        138.39999389648438,
+        138.5,
+        133.24000549316406,
+        134.19000244140625,
+        413358,
+        157.4662014407266,
+        151.84315345191305,
+        153.90226348392812,
+        151.43133695798713,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        135.0,
+        136.8800048828125,
+        130.4499969482422,
+        131.50999450683594,
+        476362,
+        156.65889961492604,
+        151.0042061380436,
+        153.02413528874806,
+        149.599204086163,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        131.0,
+        133.0,
+        130.0,
+        132.10000610351562,
+        338547,
+        155.731099630027,
+        150.18051177968894,
+        152.20358120305266,
+        146.7407828535721,
         "DOWN"
       ]
     ]

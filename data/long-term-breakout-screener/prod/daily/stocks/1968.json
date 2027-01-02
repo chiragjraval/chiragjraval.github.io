@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1968",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "MAHSEAMLES",
     "companyName": "Mah. Seamless",
     "screenerCompanyLink": "https://www.screener.in/company/MAHSEAMLES/consolidated/",
-    "marketCap": 6860.0,
-    "peRatio": 10.0,
+    "marketCap": 6761.0,
+    "peRatio": 9.85,
     "description": "Incorporated in 1988, Maharashtra Seamless Ltd manufactures seamless pipes & tubes, ERW pipes. It is also in the business of  renewable power generation and rig operations [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79071,6 +79071,58 @@
         531.831343841317,
         478.20736665334397,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        534.0,
+        539.7999877929688,
+        510.8500061035156,
+        512.1500244140625,
+        116377,
+        540.1902275433289,
+        521.4749365664067,
+        531.0595273931893,
+        478.20736665334397,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        509.0,
+        517.9000244140625,
+        508.3500061035156,
+        510.3500061035156,
+        82300,
+        539.3161019304165,
+        520.9602334109992,
+        530.2473893033982,
+        478.20736665334397,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        510.5,
+        513.7000122070312,
+        494.1499938964844,
+        495.20001220703125,
+        67831,
+        538.3115493922445,
+        519.9088514692535,
+        528.8729823584426,
+        478.20736665334397,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        496.0,
+        510.0,
+        494.20001220703125,
+        505.70001220703125,
+        74205,
+        537.201292553333,
+        518.9006616942644,
+        527.9642384309363,
+        478.20736665334397,
+        "UP"
       ]
     ]
   },
@@ -79086,7 +79138,7 @@
       "boundaryDate": "2006-04-18",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9691228035674975,
-      "observedAdjCloseRatio": 1.9691226907051307,
+      "observedAdjCloseRatio": 1.9691230624279938,
       "symbol": "MAHSEAMLES.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 974,

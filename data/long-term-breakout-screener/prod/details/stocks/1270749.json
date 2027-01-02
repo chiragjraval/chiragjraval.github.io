@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270749",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "GREENLAM",
     "companyName": "Greenlam Industr",
     "screenerCompanyLink": "https://www.screener.in/company/GREENLAM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 5834.0,
+    "peRatio": 69.2,
+    "description": "Greenlam Industries is engaged in the business of manufacturing laminates, decorative veneers and allied products. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GREENLAM.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1270749: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GREENLAM.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9907,6 +9906,22 @@
         15.677966101694915,
         243.44216408905342,
         224.42110622710769,
+        199.81429537667458,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        231.1699981689453,
+        226.0500030517578,
+        236.3699951171875,
+        223.7899932861328,
+        231.1699981689453,
+        233.2945420386002,
+        148346,
+        763638.022070367,
+        16.582064297800336,
+        243.16482412937242,
+        224.39635670001064,
         199.81429537667458,
         "UP"
       ]

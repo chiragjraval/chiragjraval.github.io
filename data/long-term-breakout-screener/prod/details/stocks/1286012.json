@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286012",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "VAML",
     "companyName": "Vedanta Aluminium Metal",
     "screenerCompanyLink": "https://www.screener.in/company/VAML/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 134889.0,
+    "peRatio": 9.01,
+    "description": "⁠Vedanta Aluminium Metal Limited was incorporated on 06.10.2023 for the demerger of Vedanta Ltd.’s aluminium undertaking. It is a part of Vedanta group and is the primary aluminium undertaking of the group.",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286012: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -481,6 +481,22 @@
         null,
         null,
         463.9938211385013,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        346.25,
+        351.20001220703125,
+        352.20001220703125,
+        335.0,
+        346.25,
+        null,
+        20178492,
+        null,
+        25.0,
+        null,
+        null,
+        453.7394432971121,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1786",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "KIRIINDUS",
     "companyName": "Kiri Industries",
     "screenerCompanyLink": "https://www.screener.in/company/KIRIINDUS/consolidated/",
-    "marketCap": 3043.0,
-    "peRatio": 4.01,
-    "description": "Kiri Industries Limited (KIL) is engaged in the business of manufacturing and exporting a wide range of Dyes, Dye Intermediates, and Basic Chemicals from India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1786: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -59895,6 +59896,58 @@
         481.07618762648025,
         488.28903710654635,
         512.2827627766343,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        474.1499938964844,
+        479.0,
+        465.1000061035156,
+        468.6000061035156,
+        118991,
+        497.75837466847224,
+        480.44967070401106,
+        487.51691824368237,
+        512.2827627766343,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        469.0,
+        477.29998779296875,
+        464.3500061035156,
+        470.75,
+        196131,
+        496.95608498708,
+        479.81831130791323,
+        486.85939203804776,
+        512.2827627766343,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        472.5,
+        473.5,
+        460.1000061035156,
+        464.5,
+        561492,
+        496.0362385169984,
+        479.04504443715257,
+        485.98255313459487,
+        510.36491294561245,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        466.04998779296875,
+        473.5,
+        460.1499938964844,
+        468.20001220703125,
+        169371,
+        495.1524644575083,
+        478.3040620630087,
+        485.2851985884159,
+        510.03841768376606,
         "DOWN"
       ]
     ]

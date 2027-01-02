@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2287",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "NMDC",
     "companyName": "NMDC",
     "screenerCompanyLink": "https://www.screener.in/company/NMDC/consolidated/",
-    "marketCap": 57226.0,
-    "peRatio": 7.71,
-    "description": "NMDC is engaged in exploration and production of Iron Ore along with Diamond, production and sale of Sponge Iron and generation and sale of Wind Power.(Source : 202003 Annual Report Page No:119)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NMDC.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for NMDC.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2287: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -95451,6 +95453,58 @@
         69.21668333467711,
         68.61552095732259,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        65.19000244140625,
+        65.19000244140625,
+        64.58999633789062,
+        65.0,
+        195949,
+        69.7301037809512,
+        68.46458332796173,
+        69.05132320390547,
+        68.12952645083412,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        65.0199966430664,
+        65.16999816894531,
+        64.31999969482422,
+        64.98999786376953,
+        433568,
+        69.55127610989214,
+        68.30205063646615,
+        68.89205554350798,
+        67.9155728291882,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        64.91999816894531,
+        65.26000213623047,
+        61.849998474121094,
+        63.0,
+        1562156,
+        69.38299085602306,
+        68.04902898304086,
+        68.66099454180178,
+        67.43151791138169,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        62.5,
+        63.900001525878906,
+        62.400001525878906,
+        63.689998626708984,
+        604814,
+        69.16797166660565,
+        67.8274984945247,
+        68.46605352552363,
+        67.08886737146423,
+        "DOWN"
       ]
     ]
   },
@@ -95466,7 +95520,7 @@
       "boundaryDate": "2002-05-20",
       "splitRatio": 10.0,
       "observedCloseRatio": 9.757486051497986,
-      "observedAdjCloseRatio": 9.757487494961167,
+      "observedAdjCloseRatio": 9.757486141975237,
       "symbol": "NMDC.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1232,
@@ -95479,7 +95533,7 @@
       "boundaryDate": "1997-08-29",
       "splitRatio": 3.0,
       "observedCloseRatio": 3.3684209582831137,
-      "observedAdjCloseRatio": 3.368421262919876,
+      "observedAdjCloseRatio": 3.3684209965546996,
       "symbol": "NMDC.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1,

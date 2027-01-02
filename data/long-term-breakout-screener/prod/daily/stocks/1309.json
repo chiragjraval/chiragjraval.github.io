@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1309",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "HESTERBIO",
     "companyName": "Hester Bios",
     "screenerCompanyLink": "https://www.screener.in/company/HESTERBIO/consolidated/",
-    "marketCap": 1724.0,
-    "peRatio": 29.4,
-    "description": "Incorporated in 1987, Hester Biosciences Ltd is one of India’s leading animal healthcare companies and a major manufacturer of poultry and animal vaccines, including a leading position in PPR and Goat Pox vaccines. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 5 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.5:1 on 2012-09-27 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for HESTERBIO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HESTERBIO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1309: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87457,6 +87458,58 @@
         2265.69282876054,
         2196.2246778000967,
         2223.972054591179,
+        2246.639580094872,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        2095.0,
+        2100.0,
+        2007.5,
+        2013.25,
+        21,
+        2259.1950707699307,
+        2188.82371004323,
+        2215.7084446072113,
+        2246.639580094872,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        2038.0,
+        2127.0,
+        2038.0,
+        2103.800048828125,
+        36,
+        2254.0109503475805,
+        2182.9090547474175,
+        2211.3198800668547,
+        2246.639580094872,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        2093.300048828125,
+        2127.5,
+        2075.89990234375,
+        2117.5,
+        92,
+        2249.04973660846,
+        2178.7126173982538,
+        2207.6406690838407,
+        2246.639580094872,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2105.89990234375,
+        2118.199951171875,
+        2086.550048828125,
+        2097.75,
+        60,
+        2243.918372473692,
+        2175.0983990229547,
+        2203.331231080553,
         2246.639580094872,
         "DOWN"
       ]

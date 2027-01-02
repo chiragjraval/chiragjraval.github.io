@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2740",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "RGL",
     "companyName": "Renaiss. Global",
     "screenerCompanyLink": "https://www.screener.in/company/RGL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1418.0,
+    "peRatio": 12.2,
+    "description": "Incorporated in 1989, Renaissance Global Ltd is a manufacturer of diamond studded Jewellery and trader of cut and polished diamonds [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for RGL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2740: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for RGL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -61029,6 +61028,58 @@
         141.6785316546312,
         144.75154144525192,
         157.10592640312228,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        138.5,
+        140.6999969482422,
+        137.60000610351562,
+        138.72000122070312,
+        70992,
+        148.52859706846746,
+        141.51858947615608,
+        144.51501045605394,
+        157.10592640312228,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        139.2899932861328,
+        139.2899932861328,
+        136.0,
+        136.44000244140625,
+        58782,
+        148.16629888092493,
+        141.30217420258134,
+        144.19834347508737,
+        156.10954131637413,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        135.60000610351562,
+        137.0,
+        126.0999984741211,
+        130.13999938964844,
+        411910,
+        147.72840480716317,
+        140.70601044852407,
+        143.6470358638937,
+        151.43808990080117,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        128.25,
+        133.92999267578125,
+        126.51000213623047,
+        128.1699981689453,
+        142898,
+        147.18729060593253,
+        140.14930424019883,
+        143.04009320918988,
+        150.34527616523766,
         "DOWN"
       ]
     ]

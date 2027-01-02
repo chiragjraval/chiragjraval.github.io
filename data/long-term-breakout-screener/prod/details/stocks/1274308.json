@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274308",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "BANDHANBNK",
     "companyName": "Bandhan Bank",
     "screenerCompanyLink": "https://www.screener.in/company/BANDHANBNK/",
-    "marketCap": 23773.0,
+    "marketCap": 23853.0,
     "peRatio": 12.8,
     "description": "Incorporated in 2014, Bandhan Bank is a commercial bank focused on serving underbanked and underpenetrated markets in India. The company has a PAN-India presence and offers a wide range of banking products & services and asset & liability products and services designed for micro banking and general banking. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7344,6 +7345,22 @@
         178.2473111461662,
         164.51574562633957,
         190.78035497333968,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        148.5,
+        152.10000610351562,
+        152.74000549316406,
+        143.16000366210938,
+        148.5,
+        170.06878410942147,
+        82559734,
+        52905085.133705884,
+        14.153132250580047,
+        177.24702464997006,
+        163.67826554931094,
+        187.57132277190414,
         "DOWN"
       ]
     ]

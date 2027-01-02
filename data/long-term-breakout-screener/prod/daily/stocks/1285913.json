@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285913",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SEDEMAC",
     "companyName": "Sedemac Mechatro",
     "screenerCompanyLink": "https://www.screener.in/company/SEDEMAC/",
-    "marketCap": 16872.0,
-    "peRatio": 131.0,
-    "description": "Incorporated in 2007, SEDEMAC Mechatronics Ltd is a Pune-based technology company specializing in control electronics. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285913: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -2565,6 +2566,58 @@
         3264.584545810664,
         3330.83337697989,
         3366.791188799315,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        3646.5,
+        3647.60009765625,
+        3434.10009765625,
+        3568.5,
+        130479,
+        3401.171904678495,
+        3271.2322145104913,
+        3340.153636706169,
+        3366.791188799315,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        3573.39990234375,
+        3869.199951171875,
+        3573.39990234375,
+        3817.60009765625,
+        493371,
+        3419.525945717451,
+        3283.0819277588544,
+        3358.8770273316627,
+        3366.791188799315,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        3800.0,
+        3858.0,
+        3767.800048828125,
+        3831.199951171875,
+        144881,
+        3436.721006669708,
+        3302.090481526277,
+        3377.3994949332396,
+        3366.982254696328,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        3795.0,
+        3850.0,
+        3689.0,
+        3754.699951171875,
+        88823,
+        3452.928026015994,
+        3317.263403819364,
+        3392.1955912563235,
+        3366.982254696328,
         "UP"
       ]
     ]

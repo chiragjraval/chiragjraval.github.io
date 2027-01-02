@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286176",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "SSRETAIL",
     "companyName": "SS Retail",
     "screenerCompanyLink": "https://www.screener.in/company/SSRETAIL/",
-    "marketCap": 4509.0,
-    "peRatio": 58.3,
+    "marketCap": 4414.0,
+    "peRatio": 57.1,
     "description": "Incorporated in June 2016, SS Retail Ltd. is a multi-brand retail chain for mobile phones, accessories, and other electronic items, with operations across Maharashtra, Karnataka, Madhya Pradesh, Goa, and Gujarat. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -256,6 +257,22 @@
         null,
         null,
         847.4912155645752,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        595.6500244140625,
+        623.0,
+        623.0,
+        576.0499877929688,
+        595.6500244140625,
+        null,
+        466427,
+        null,
+        null,
+        null,
+        null,
+        828.2520915667114,
         "DOWN"
       ]
     ]

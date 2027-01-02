@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285758",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "PINELABS",
     "companyName": "Pine Labs",
     "screenerCompanyLink": "https://www.screener.in/company/PINELABS/consolidated/",
-    "marketCap": 18298.0,
-    "peRatio": 113.0,
-    "description": "Incorporated in 1998, Pine Labs is a leading Indian merchant commerce platform that provides point-of-sale (POS) solutions, payment processing, and merchant financing services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285758: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3605,6 +3607,58 @@
         164.9748234535658,
         157.55858070255198,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        157.83999633789062,
+        158.1300048828125,
+        153.9199981689453,
+        154.52999877929688,
+        3321590,
+        167.8459507102544,
+        161.90852622569912,
+        164.5652224859474,
+        172.5435370125765,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        154.60000610351562,
+        159.14999389648438,
+        154.60000610351562,
+        155.83999633789062,
+        2920334,
+        167.5049327959889,
+        161.62191759345666,
+        164.22305675465105,
+        172.5435370125765,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        155.55999755859375,
+        158.0,
+        151.80999755859375,
+        156.07000732421875,
+        4883829,
+        167.1321903334011,
+        161.23713641561892,
+        163.90332932600666,
+        171.38941193758444,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        154.89999389648438,
+        156.16000366210938,
+        152.8000030517578,
+        155.55999755859375,
+        2482086,
+        166.70190850315439,
+        160.90626844056555,
+        163.57613984493165,
+        170.32397538249788,
+        "DOWN"
       ]
     ]
   },

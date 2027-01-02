@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1040",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "FORTIS",
     "companyName": "Fortis Health.",
     "screenerCompanyLink": "https://www.screener.in/company/FORTIS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 68943.0,
+    "peRatio": 64.3,
+    "description": "FHL was incorporated in February 1996. The company’s first healthcare facility became operational in Mohali, Punjab in 2001. It is a leading integrated healthcare service provider in India. The healthcare verticals of the company primarily comprise hospitals, diagnostics and day care specialty facilities. Currently, the company operates its healthcare delivery services in India, Nepal, Dubai and Sri Lanka with 36 healthcare facilities with approximately 4,000 operational beds. [1] Company controls its diagnostics business through its 57% owned subsidiary SRL Limited. It is amongst the largest private diagnostics chains. It has a presence in over 600 cities and towns, with an established strength of 415 laboratories, 8,200 direct clients and 1,400 Collection Centers. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1040: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16434,6 +16434,22 @@
         890.9438274431601,
         837.6257991475786,
         738.3352455096651,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        910.25,
+        907.5999755859375,
+        932.0,
+        890.0,
+        910.25,
+        866.6631947795113,
+        7316699,
+        8045270.433765312,
+        25.875875875875877,
+        892.5538734257813,
+        839.6796893770853,
+        751.5742154655346,
         "UP"
       ]
     ]

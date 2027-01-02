@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2726",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RELIANCE",
     "companyName": "Reliance Industries",
     "screenerCompanyLink": "https://www.screener.in/company/RELIANCE/consolidated/",
-    "marketCap": 1657736.0,
-    "peRatio": 20.2,
+    "marketCap": 1665449.0,
+    "peRatio": 20.3,
     "description": "Reliance was founded by Dhirubhai Ambani and is now promoted and managed by his elder son, Mukesh Dhirubhai Ambani. Ambani's family has about 50% shareholding in the conglomerate.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for RELIANCE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -25906,6 +25907,22 @@
         1288.383403505424,
         1187.15068649164,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        1231.0,
+        1228.0,
+        1237.699951171875,
+        1201.0,
+        1231.0,
+        1313.3898343508747,
+        45184194,
+        69631926.68095271,
+        26.93524758453742,
+        1342.5667278663987,
+        1284.9566033679564,
+        1187.15068649164,
+        "UP"
       ]
     ]
   },
@@ -28279,6 +28296,12 @@
       "peakPrice": 1345.9000244140625,
       "status": "BROKEN",
       "breakoutDate": "2026-11-20"
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 1401.699951171875,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -30984,10 +31007,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 1228.800048828125,
-      "holdWeeks": 4,
-      "returnPct": -11.020995740179218,
+      "exitDate": "2027-01-01",
+      "exitPrice": 1231.0,
+      "holdWeeks": 5,
+      "returnPct": -10.861694424330192,
       "momentumScore": 37.51856392347496,
       "fundamentalsScore": 77.10843373493977,
       "fundamentalsQuarter": "2026-09-30",
@@ -31025,7 +31048,7 @@
       "boundaryDate": "1997-11-05",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9389543594533611,
-      "observedAdjCloseRatio": 1.9389545825466656,
+      "observedAdjCloseRatio": 1.9389539307312893,
       "symbol": "RELIANCE.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 482,

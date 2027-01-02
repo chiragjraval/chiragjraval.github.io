@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286015",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "VEDPOWER",
     "companyName": "Vedanta Power",
     "screenerCompanyLink": "https://www.screener.in/company/VEDPOWER/consolidated/",
-    "marketCap": 12564.0,
-    "peRatio": 34.3,
+    "marketCap": 13620.0,
+    "peRatio": 37.2,
     "description": "Vedanta Power is the power generation business of Vedanta Group. It operates large thermal power assets and supplies electricity to industries and state utilities across India.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1758,6 +1759,58 @@
         33.18027599573014,
         33.73357544904503,
         35.41428183631128,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        31.25,
+        31.780000686645508,
+        30.530000686645508,
+        31.09000015258789,
+        9202632,
+        34.42225305346933,
+        33.076343630668,
+        33.62990582957612,
+        35.03035382434153,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        31.06999969482422,
+        32.91999816894531,
+        30.799999237060547,
+        32.59000015258789,
+        25401162,
+        34.36334109721349,
+        32.98707522307555,
+        33.58912521479227,
+        35.03035382434153,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        32.400001525878906,
+        33.2400016784668,
+        31.90999984741211,
+        32.369998931884766,
+        16492642,
+        34.319288570988135,
+        32.94483697304953,
+        33.541316340952754,
+        35.03035382434153,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        32.369998931884766,
+        33.650001525878906,
+        32.29999923706055,
+        33.38999938964844,
+        13778498,
+        34.293042020199536,
+        32.91954921869702,
+        33.53538234286239,
+        35.03035382434153,
         "DOWN"
       ]
     ]

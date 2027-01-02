@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1792",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "KIRLOSENG",
     "companyName": "Kirloskar Oil",
     "screenerCompanyLink": "https://www.screener.in/company/KIRLOSENG/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 22861.0,
+    "peRatio": 42.4,
+    "description": "KOEL, one of the flagship companies of the Kirloskar group, manufactures and services diesel engines and diesel generator sets. The company also makes diesel, petrol and kerosene-based pump sets. It has manufacturing units in Pune, Kagal, and Nashik. The company caters to the agriculture, power generation, and industrial sectors. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 3 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KIRLOSENG.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1792: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for KIRLOSENG.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87483,6 +87482,58 @@
         1812.3561308621602,
         1736.2552661108407,
         1769.1464869559234,
+        1772.0936567333524,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        1631.550048828125,
+        1631.550048828125,
+        1603.949951171875,
+        1617.25,
+        13005,
+        1805.26569627259,
+        1731.066822387744,
+        1763.1897619772599,
+        1772.0936567333524,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        1615.0999755859375,
+        1675.0,
+        1615.0,
+        1651.5999755859375,
+        12209,
+        1800.1572375952337,
+        1726.515182294107,
+        1758.8136919226984,
+        1772.0936567333524,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        1639.3499755859375,
+        1646.0,
+        1536.0,
+        1585.800048828125,
+        48235,
+        1794.1118557287539,
+        1719.0439986747303,
+        1752.0288431738916,
+        1772.0936567333524,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        1580.0,
+        1595.9000244140625,
+        1550.1500244140625,
+        1571.199951171875,
+        11189,
+        1786.338842736021,
+        1712.4207055664688,
+        1744.9375140757734,
         1772.0936567333524,
         "DOWN"
       ]

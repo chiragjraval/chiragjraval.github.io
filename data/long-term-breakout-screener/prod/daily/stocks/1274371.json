@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274371",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "SOLARA",
     "companyName": "Solara Active",
     "screenerCompanyLink": "https://www.screener.in/company/SOLARA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3861.0,
+    "peRatio": 81.6,
+    "description": "Solara Active Pharma Sciences Ltd is engaged in business of manufacturing, production, processing, formulating, sale, import, export, merchandising, distributing, trading of APIs. [1] It was formed through demerger of API business from Strides Shasun Ltd (currently named as Stride Pharma Sciences). Subsequently, it also acquired the human API business from Sequent Scientific Ltd during the same time, making it a pure play API company. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1274371: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -27292,6 +27291,58 @@
         690.4430307021821,
         659.8200650020444,
         675.7627069903677,
+        683.9553424386961,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        760.9000244140625,
+        780.0,
+        745.0,
+        766.0999755859375,
+        273093,
+        693.9550687138614,
+        663.1604546098074,
+        679.3053449745078,
+        683.9553424386961,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        766.0999755859375,
+        769.25,
+        736.4000244140625,
+        744.5499877929688,
+        195847,
+        696.9078111172394,
+        666.0325946021312,
+        681.863958418369,
+        683.9553424386961,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        750.0,
+        751.0,
+        707.9000244140625,
+        716.0999755859375,
+        255199,
+        699.0290734263673,
+        667.6744545947561,
+        683.206547326901,
+        683.9553424386961,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        720.0,
+        745.1500244140625,
+        707.0,
+        737.2000122070312,
+        150683,
+        700.8377381709828,
+        669.2166328459422,
+        685.3239381065141,
         683.9553424386961,
         "UP"
       ]

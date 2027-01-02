@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284694",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "EXICOM",
     "companyName": "Exicom Tele-Sys.",
     "screenerCompanyLink": "https://www.screener.in/company/EXICOM/consolidated/",
-    "marketCap": null,
+    "marketCap": 1875.0,
     "peRatio": null,
-    "description": null,
+    "description": "Incorporated in 1994, Exicom Tele-Systems Ltd manufactures EV chargers and Critical Power components [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1284694: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -9038,6 +9038,58 @@
         143.94723172208754,
         136.82445985834093,
         139.61110272966738,
+        126.22834031566452,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        135.5500030517578,
+        135.72999572753906,
+        133.0,
+        134.25,
+        163005,
+        143.6249871732817,
+        136.67448104036677,
+        139.40086340693531,
+        126.22834031566452,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        134.25,
+        136.75999450683594,
+        132.0,
+        132.82000732421875,
+        195702,
+        143.35577177459757,
+        136.49116805839162,
+        139.1427906193778,
+        126.22834031566452,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        133.0,
+        134.89999389648438,
+        126.12000274658203,
+        126.75,
+        467997,
+        143.02417264212255,
+        136.08445569322262,
+        138.6567988303826,
+        126.22834031566452,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        127.0,
+        138.0,
+        125.36000061035156,
+        134.6300048828125,
+        474553,
+        142.8271462640001,
+        135.66388882722768,
+        138.4988853422426,
         126.22834031566452,
         "UP"
       ]

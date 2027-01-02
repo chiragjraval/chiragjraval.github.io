@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286068",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "JNPR",
     "companyName": "Juniper Green",
     "screenerCompanyLink": "https://www.screener.in/company/JNPR/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 14104.0,
+    "peRatio": 178.0,
+    "description": "Incorporated in 2011, Juniper Green Energy Limited is one of India's leading renewable energy independent power producers (IPPs), engaged in developing, building, operating, and maintaining utility-scale renewable energy projects. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1286068: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1278,6 +1277,58 @@
         254.20799724148586,
         244.44010729732915,
         249.25753537520905,
+        260.6011783744022,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        252.0,
+        252.6699981689453,
+        245.0500030517578,
+        247.22000122070312,
+        269705,
+        254.14768355236663,
+        244.464024777895,
+        249.17763207503234,
+        260.6011783744022,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        245.19000244140625,
+        247.13999938964844,
+        242.57000732421875,
+        244.7100067138672,
+        449912,
+        253.87287240873064,
+        244.3897495836332,
+        249.00243108047684,
+        260.6011783744022,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        252.0,
+        260.0,
+        247.5,
+        257.6499938964844,
+        1297897,
+        254.11315192211376,
+        244.51172018819662,
+        249.34155119090852,
+        260.6011783744022,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        256.70001220703125,
+        256.989990234375,
+        252.64999389648438,
+        253.38999938964844,
+        71842,
+        254.22596911082988,
+        244.83086817675695,
+        249.50031386536892,
         260.6011783744022,
         "DOWN"
       ]

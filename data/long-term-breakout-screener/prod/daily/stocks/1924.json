@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1924",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "LUPIN",
     "companyName": "Lupin",
     "screenerCompanyLink": "https://www.screener.in/company/LUPIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 96554.0,
+    "peRatio": 17.1,
+    "description": "Lupin is an innovation-led transnational pharmaceutical company headquartered in Mumbai. Lupin develops and commercializes a wide range of branded and generic formulations, biotechnology products, and APIs in over 100 markets in the U.S., India, South Africa, and across the Asia Pacific (APAC), Latin America (LATAM), Europe, and Middle East regions.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 2:1 on 2006-08-11 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for LUPIN.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1924: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for LUPIN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -81775,6 +81775,58 @@
         2111.6737239736353,
         2062.7746505815717,
         2087.9328924306387,
+        2078.2941661550794,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2119.0,
+        2127.10009765625,
+        2091.39990234375,
+        2110.39990234375,
+        588539,
+        2112.278679804326,
+        2063.897209474206,
+        2088.813951642918,
+        2078.2941661550794,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2107.0,
+        2122.800048828125,
+        2101.0,
+        2122.800048828125,
+        605642,
+        2112.6912825111417,
+        2065.3522208673744,
+        2090.146739767828,
+        2078.2941661550794,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2122.800048828125,
+        2157.10009765625,
+        2085.0,
+        2157.10009765625,
+        1563504,
+        2114.432804673695,
+        2066.1227220098303,
+        2092.772361645805,
+        2078.2941661550794,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2128.699951171875,
+        2128.699951171875,
+        2082.300048828125,
+        2114.199951171875,
+        835331,
+        2114.9923006148,
+        2066.757126983097,
+        2093.6126592742785,
         2078.2941661550794,
         "UP"
       ]

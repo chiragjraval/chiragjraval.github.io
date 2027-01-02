@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275229",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "EMUDHRA",
     "companyName": "eMudhra",
     "screenerCompanyLink": "https://www.screener.in/company/EMUDHRA/consolidated/",
-    "marketCap": 5141.0,
-    "peRatio": 42.0,
-    "description": "Emudhra is a licensed certifying authority involved in issuing digital signature certificates in India under its eMudhra brand. The company is licensed by the Controller of Certifying Authorities (CCA), Ministry of Information Technology, and operates under the guidelines set by the Information technology Act. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275229: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -14705,6 +14707,58 @@
         501.8647174893487,
         475.6065503174499,
         489.3640423069861,
+        549.9276591340904,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        578.75,
+        606.7999877929688,
+        550.4500122070312,
+        590.25,
+        536466,
+        505.97982612870635,
+        478.54158803861,
+        493.3203543733788,
+        549.9276591340904,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        594.75,
+        619.75,
+        593.0999755859375,
+        619.75,
+        141461,
+        510.4414015746394,
+        483.0340738247797,
+        498.27837969206985,
+        549.9276591340904,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        635.2999877929688,
+        650.7000122070312,
+        590.0,
+        597.4500122070312,
+        724344,
+        515.941739246498,
+        487.2288160277295,
+        502.1674633201075,
+        549.9276591340904,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        614.9000244140625,
+        627.2999877929688,
+        590.0,
+        619.4500122070312,
+        459675,
+        520.3087293855752,
+        491.259058536446,
+        506.76677896273196,
         549.9276591340904,
         "UP"
       ]

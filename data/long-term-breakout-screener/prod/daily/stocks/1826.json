@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1826",
     "type": "stock",
@@ -8,17 +8,18 @@
     "companyCode": "BSOFT",
     "companyName": "Birlasoft Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/BSOFT/consolidated/",
-    "marketCap": 7322.0,
-    "peRatio": 11.4,
-    "description": "Birlasoft is engaged in Computer programming, consultancy, and related activities. It provides software development and IT consulting to its customers predominantly in Banking, Financial Services, and Insurance, Life Sciences and Services, Energy Resources and Utilities, and Manufacturing. The Company’s registered office is in Pune. It is part of The CK Birla Group, Birlasoft, comprising over 10,000 plus professionals. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BSOFT.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BSOFT.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1826: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79085,6 +79086,58 @@
         289.18605705676356,
         292.9789747104508,
         294.5079804848003,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        265.25,
+        266.20001220703125,
+        260.25,
+        262.8500061035156,
+        1063040,
+        298.53950120368586,
+        288.0513097212042,
+        291.79744652978667,
+        290.5996949485273,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        261.3500061035156,
+        263.3999938964844,
+        260.95001220703125,
+        262.0,
+        954235,
+        297.1614813092858,
+        286.9885137402562,
+        290.6289192148931,
+        287.54721751910427,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        262.0,
+        264.5,
+        257.0,
+        259.75,
+        1857027,
+        295.8806389050001,
+        285.8124935935795,
+        289.4179812064659,
+        285.8349930206118,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        257.20001220703125,
+        262.6499938964844,
+        256.04998779296875,
+        261.3999938964844,
+        1066799,
+        294.5774763556466,
+        284.6453365033595,
+        288.3192366060745,
+        283.90648639433186,
         "DOWN"
       ]
     ]

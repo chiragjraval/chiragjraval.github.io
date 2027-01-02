@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2019",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "MARSONS",
     "companyName": "Marsons",
     "screenerCompanyLink": "https://www.screener.in/company/MARSONS/",
-    "marketCap": 1654.0,
-    "peRatio": 34.2,
-    "description": "Incorporated in 1976, Marsons Ltd is engaged in manufacturing of transformers in the capacity range of 100 MVA 132KV class [1]",
+    "marketCap": 1542.0,
+    "peRatio": 31.9,
+    "description": "Marsons Ltd is a Kolkata-based maker of power, distribution, and special-application transformers. It undertakes design, manufacturing, supply, erection, testing, commissioning, and repairs, and is the only Extra High Voltage transformer maker in Eastern and North-Eastern India. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.25:1 on 2011-03-04 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for MARSONS.BO; no automatic adjustment was applied.",
       "daily supertrend set to null on 4 date(s) (2004-10-14, 2004-10-15, 2004-10-18, and 1 more): calculated value must be positive (received -1.236436488990993); supertrendDirection cleared where present.",
       "daily supertrend set to null on 4 date(s) (2004-10-14, 2004-10-15, 2004-10-18, and 1 more): calculated value must be positive (received -1.236436488990993); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20485,6 +20486,22 @@
         134.33969433131708,
         204.3842474346688,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        91.05000305175781,
+        106.75,
+        111.0999984741211,
+        91.05000305175781,
+        91.05000305175781,
+        141.03014079514818,
+        1675004,
+        916365.8292344325,
+        35.29317617219927,
+        153.99176789562154,
+        132.6420593791775,
+        186.26668749739824,
+        "DOWN"
       ]
     ]
   },
@@ -23828,11 +23845,11 @@
       "weeksToBreak": 32,
       "isLongTerm": false,
       "isAth": false,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 118.5999984741211,
-      "holdWeeks": 0,
-      "returnPct": -41.63385814206969,
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
+      "exitPrice": 106.75,
+      "holdWeeks": 1,
+      "returnPct": -47.46555039211409,
       "momentumScore": 84.29978866474545,
       "fundamentalsScore": 57.27509778357236,
       "fundamentalsQuarter": "2026-09-30",
@@ -23867,11 +23884,11 @@
       "weeksToBreak": 7,
       "isLongTerm": false,
       "isAth": false,
-      "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 118.5999984741211,
-      "holdWeeks": 7,
-      "returnPct": -21.664462843234578,
+      "status": "CLOSED",
+      "exitDate": "2027-01-01",
+      "exitPrice": 106.75,
+      "holdWeeks": 8,
+      "returnPct": -29.49141063176831,
       "momentumScore": 53.76919258485819,
       "fundamentalsScore": 57.27509778357236,
       "fundamentalsQuarter": "2026-09-30",

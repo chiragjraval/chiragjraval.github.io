@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274917",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "MOL",
     "companyName": "Meghmani Organi.",
     "screenerCompanyLink": "https://www.screener.in/company/MOL/consolidated/",
-    "marketCap": 1242.0,
-    "peRatio": 14.4,
-    "description": "Founded in 1986 as M/s Gujarat Industries, the company was incorporated in 1995 as Meghmani Organics Limited. The company manufactures Pigments and Agrochemicals through its 6 manufacturing facilities located in Gujarat. The company is amongst the top 3 Phthalocyanine based pigment players in the world and amongst the top 10 producers of pesticides in India. [1] Meghmani Organics Ltd (MOL) manufactures green and blue pigment products, which are used to manufacture printing ink, plastic, paints, textiles, leather, and rubber. It also manufactures a wide variety of commonly used pesticides for crop and non-crop applications, this include insect control in wood preservation and food grain storage.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274917: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -17228,6 +17230,58 @@
         52.4695763938725,
         53.22969827260338,
         53.754780139681216,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        50.209999084472656,
+        50.33000183105469,
+        48.5,
+        49.02000045776367,
+        375408,
+        54.411748833158136,
+        52.313906731367695,
+        53.06461208378614,
+        53.754780139681216,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        48.790000915527344,
+        49.38999938964844,
+        47.630001068115234,
+        47.86000061035156,
+        332131,
+        54.21481748243227,
+        52.13022415633819,
+        52.86050967306321,
+        53.754780139681216,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        47.84000015258789,
+        48.599998474121094,
+        46.75,
+        46.95000076293945,
+        334373,
+        53.99462850171418,
+        51.91923497373669,
+        52.628725009921105,
+        53.47672370367774,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        46.75,
+        47.529998779296875,
+        46.189998626708984,
+        47.189998626708984,
+        314401,
+        53.741113610639,
+        51.69455903855914,
+        52.41544162234416,
+        52.48355076873477,
         "DOWN"
       ]
     ]

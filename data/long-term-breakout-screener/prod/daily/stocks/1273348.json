@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273348",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "BAJAJHCARE",
     "companyName": "Bajaj Healthcare",
     "screenerCompanyLink": "https://www.screener.in/company/BAJAJHCARE/",
-    "marketCap": 1678.0,
-    "peRatio": 28.8,
+    "marketCap": 1722.0,
+    "peRatio": 29.6,
     "description": "Incorporated in 1993, Bajaj Healthcare Ltd manufactures a wide range of Active Pharmaceutical Ingredients and Formulations [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for BAJAJHCARE.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -34169,6 +34170,58 @@
         361.08621679462044,
         370.963680571842,
         399.5000543375079,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        474.0,
+        490.45001220703125,
+        463.0,
+        485.3999938964844,
+        33647,
+        383.4409667157687,
+        365.082835743851,
+        375.4513791335927,
+        400.27004859858135,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        489.1000061035156,
+        569.3499755859375,
+        485.79998779296875,
+        543.3499755859375,
+        631729,
+        390.73151608322627,
+        369.8168417065615,
+        382.0356378179984,
+        433.5805254281763,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        527.75,
+        530.7000122070312,
+        481.79998779296875,
+        489.8999938964844,
+        255649,
+        396.2204767155324,
+        374.20833763151865,
+        386.26561256617435,
+        433.5805254281763,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        487.20001220703125,
+        497.0,
+        481.54998779296875,
+        489.5,
+        40740,
+        400.17261488355075,
+        378.4178141084383,
+        390.31401991652046,
+        433.5805254281763,
         "UP"
       ]
     ]

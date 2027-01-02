@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3720",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "ZFCVINDIA",
     "companyName": "ZF Commercial",
     "screenerCompanyLink": "https://www.screener.in/company/ZFCVINDIA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 21963.0,
+    "peRatio": 43.2,
+    "description": "Operating under the ZF WABCO brand and part of ZF Group Commercial Vehicle Control Systems Division, WABCO INDIA Limited is India’s market leader for advanced braking systems, conventional braking products and related air assisted technologies and systems in India. It also provides software development and other services. Its headquarter is in Chennai, India",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ZFCVINDIA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3720: HTTP Error 429: Too Many Requests"
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ZFCVINDIA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20866,6 +20866,22 @@
         2395.246171215256,
         2236.034575047138,
         2435.3129643393404,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1956.8499755859375,
+        1949.699951171875,
+        2001.550048828125,
+        1895.75,
+        1956.8499755859375,
+        2287.927355801273,
+        13830,
+        113281.91061979382,
+        12.807581217671475,
+        2379.807107592231,
+        2222.6900819080347,
+        2389.046706967906,
         "DOWN"
       ]
     ]

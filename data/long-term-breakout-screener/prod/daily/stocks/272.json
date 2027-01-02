@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:272",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "ASHIANA",
     "companyName": "Ashiana Housing",
     "screenerCompanyLink": "https://www.screener.in/company/ASHIANA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3425.0,
+    "peRatio": 24.2,
+    "description": "Ashiana Housing is principal business activity of the company is Real Estate Development.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ASHIANA.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 272: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ASHIANA.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80137,6 +80136,58 @@
         362.10814389360866,
         351.4912289913119,
         355.946003999374,
+        330.33266051859016,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        348.70001220703125,
+        348.70001220703125,
+        338.6000061035156,
+        338.79998779296875,
+        1116,
+        361.5823348078605,
+        350.98569083884934,
+        355.27361120696594,
+        330.33266051859016,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        341.5,
+        342.95001220703125,
+        338.0,
+        338.3999938964844,
+        710,
+        360.8516554901809,
+        350.47644806085526,
+        354.611900724202,
+        330.33266051859016,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        341.95001220703125,
+        344.20001220703125,
+        336.75,
+        337.3999938964844,
+        498,
+        360.19864987123384,
+        349.9381559800374,
+        353.9369239858601,
+        330.33266051859016,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        337.29998779296875,
+        343.6000061035156,
+        336.1000061035156,
+        339.3999938964844,
+        1353,
+        359.54772266465665,
+        349.39548343586006,
+        353.3668482960807,
         330.33266051859016,
         "UP"
       ]

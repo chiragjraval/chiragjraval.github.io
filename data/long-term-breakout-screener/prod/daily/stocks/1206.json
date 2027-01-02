@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1206",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "GREAVESCOT",
     "companyName": "Greaves Cotton",
     "screenerCompanyLink": "https://www.screener.in/company/GREAVESCOT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 8446.0,
+    "peRatio": 93.4,
+    "description": "Greaves Cotton is engaged in manufacturing of engines, engine applications and trading of power tillers, spares related to engines, electric vehicles and infrastructure equipment etc.(Source : 202003 Annual Report Page No:98)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for GREAVESCOT.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1206: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for GREAVESCOT.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -78668,6 +78667,58 @@
         304.5931437617881,
         287.18963635496533,
         296.6825572440447,
+        322.61560167929133,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        371.20001220703125,
+        376.70001220703125,
+        362.29998779296875,
+        365.75,
+        1767989,
+        307.4208640929741,
+        290.13514033292626,
+        299.3910844109449,
+        322.61560167929133,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        366.8999938964844,
+        371.0,
+        350.04998779296875,
+        354.45001220703125,
+        1255990,
+        309.9141635403085,
+        292.4847421941044,
+        301.55025805000713,
+        322.61560167929133,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        352.0,
+        359.20001220703125,
+        346.1000061035156,
+        354.0,
+        1508579,
+        311.8469419193957,
+        294.5873015631009,
+        303.60711067549704,
+        322.61560167929133,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        354.0,
+        364.79998779296875,
+        347.3500061035156,
+        361.95001220703125,
+        1126845,
+        313.9235319536535,
+        296.65642723135244,
+        305.8950675983023,
         322.61560167929133,
         "UP"
       ]

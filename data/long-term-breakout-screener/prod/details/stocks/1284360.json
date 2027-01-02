@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284360",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "NXST",
     "companyName": "Nexus Select",
     "screenerCompanyLink": "https://www.screener.in/company/NXST/consolidated/",
-    "marketCap": 24949.0,
-    "peRatio": 42.9,
-    "description": "Nexus Select Trust (NST) is the owner of India's leading consumption center platform of high-quality assets that serve as essential consumption infrastructure and is the first publicly listed consumption center REIT in India. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284360: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -3057,6 +3058,22 @@
         157.74086532090843,
         157.3408486315721,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        165.25,
+        163.0,
+        169.1999969482422,
+        161.30999755859375,
+        165.25,
+        160.4744033519587,
+        1525812,
+        2332874.684739598,
+        40.49079754601227,
+        163.2509325178794,
+        157.88083129101375,
+        157.3408486315721,
+        "UP"
       ]
     ]
   },
@@ -3530,10 +3547,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 163.92999267578125,
-      "holdWeeks": 64,
-      "returnPct": -1.5139707531773294,
+      "exitDate": "2027-01-01",
+      "exitPrice": 165.25,
+      "holdWeeks": 65,
+      "returnPct": -0.7209353981636468,
       "momentumScore": 97.42268041237114,
       "fundamentalsScore": 70.0,
       "fundamentalsQuarter": "2025-06-30",
@@ -3569,10 +3586,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 163.92999267578125,
-      "holdWeeks": 65,
-      "returnPct": 5.150737070989675,
+      "exitDate": "2027-01-01",
+      "exitPrice": 165.25,
+      "holdWeeks": 66,
+      "returnPct": 5.997438402546651,
       "momentumScore": 97.91666666666666,
       "fundamentalsScore": 70.0,
       "fundamentalsQuarter": "2025-06-30",
@@ -3608,10 +3625,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 163.92999267578125,
-      "holdWeeks": 23,
-      "returnPct": -0.6424709267778828,
+      "exitDate": "2027-01-01",
+      "exitPrice": 165.25,
+      "holdWeeks": 24,
+      "returnPct": 0.15758197356186,
       "momentumScore": 54.34782608695652,
       "fundamentalsScore": 77.77777777777777,
       "fundamentalsQuarter": "2026-06-30",

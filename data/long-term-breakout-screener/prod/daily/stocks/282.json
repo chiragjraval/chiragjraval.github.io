@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:282",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ASHOKA",
     "companyName": "Ashoka Buildcon",
     "screenerCompanyLink": "https://www.screener.in/company/ASHOKA/consolidated/",
-    "marketCap": 2856.0,
-    "peRatio": 4.53,
-    "description": "Ashoka Buildcon Ltd is engaged in the business of construction and infrastructure facilities on EPC and BOT basis. It is also involved in the sale of RMC (ready mix and making switchgear concrete). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ASHOKA.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ASHOKA.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 282: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -51966,6 +51967,58 @@
         106.11309266137383,
         107.63014079596631,
         112.39575053199488,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        102.75,
+        102.77999877929688,
+        101.30000305175781,
+        101.73999786376953,
+        300057,
+        109.23095139776454,
+        105.92434404923203,
+        107.39915479862526,
+        111.59267373929345,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        101.55000305175781,
+        102.5,
+        100.25,
+        101.76000213623047,
+        465923,
+        108.96699251942083,
+        105.70182075318372,
+        107.17801155696273,
+        110.64740554138949,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        108.0,
+        110.0,
+        102.5,
+        105.30999755859375,
+        27723935,
+        109.00750261669845,
+        105.57625915501966,
+        107.10475610604631,
+        110.64740554138949,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        104.0,
+        105.0,
+        102.5199966430664,
+        104.16000366210938,
+        949600,
+        108.85034565133773,
+        105.45640572317835,
+        106.9892756180488,
+        110.64740554138949,
         "DOWN"
       ]
     ]

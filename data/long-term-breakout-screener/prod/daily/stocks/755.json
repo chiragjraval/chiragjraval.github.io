@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:755",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "DBREALTY",
     "companyName": "Valor Estate",
     "screenerCompanyLink": "https://www.screener.in/company/DBREALTY/consolidated/",
-    "marketCap": null,
+    "marketCap": 3990.0,
     "peRatio": null,
-    "description": null,
+    "description": "The Company was incorporated in 2007, the co. is engaged primarily in the business of real estate construction, development and other related activities. Most of the projects are based in and around Mumbai and are under various stages of planning and construction. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 755: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -54060,6 +54059,58 @@
         81.6466164727727,
         83.0982777891862,
         86.55706363906467,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        76.69000244140625,
+        76.73999786376953,
+        75.0,
+        75.16000366210938,
+        543205,
+        85.04802299196221,
+        81.38596484638946,
+        82.7869729214577,
+        85.54685364356641,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        75.33000183105469,
+        76.16999816894531,
+        75.0,
+        75.08000183105469,
+        490385,
+        84.69986515576547,
+        81.1355348524134,
+        82.48473876104974,
+        84.64516777566973,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        75.25,
+        75.69000244140625,
+        72.0,
+        72.18000030517578,
+        1065635,
+        84.34653720618276,
+        80.77727858369131,
+        82.08063137062332,
+        83.10615377520236,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        72.0,
+        74.86000061035156,
+        71.47000122070312,
+        73.75,
+        656643,
+        83.97451616320899,
+        80.41228731455452,
+        81.75393994432437,
+        82.51703803147119,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2809",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "RECLTD",
     "companyName": "REC Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/RECLTD/consolidated/",
-    "marketCap": 74007.0,
-    "peRatio": 4.85,
+    "marketCap": 73546.0,
+    "peRatio": 4.87,
     "description": "REC is a Central Public Sector Undertaking under the Ministry of Power involved in financing projects in the complete power sector value chain from generation to distribution. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for RECLTD.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -60220,6 +60221,58 @@
         291.97362303633304,
         294.96391050749077,
         295.5168366779681,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        279.8500061035156,
+        281.95001220703125,
+        277.29998779296875,
+        280.8500061035156,
+        2831101,
+        298.1118878772868,
+        291.39818636012274,
+        294.41042406027606,
+        295.5168366779681,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        280.79998779296875,
+        281.95001220703125,
+        278.25,
+        279.5,
+        1705348,
+        297.4780888313944,
+        290.8825712087454,
+        293.8257015481083,
+        295.5168366779681,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        279.5,
+        284.29998779296875,
+        271.3500061035156,
+        275.0,
+        3218350,
+        296.96130055537776,
+        290.1165882634423,
+        293.0874387423002,
+        295.5168366779681,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        274.0,
+        277.5,
+        272.54998779296875,
+        277.5,
+        1423137,
+        296.1981122983041,
+        289.42770197048253,
+        292.476166634759,
+        294.86225011097974,
         "DOWN"
       ]
     ]

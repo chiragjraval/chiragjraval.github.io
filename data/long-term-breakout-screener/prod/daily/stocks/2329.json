@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2329",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "OMAXE",
     "companyName": "Omaxe",
     "screenerCompanyLink": "https://www.screener.in/company/OMAXE/consolidated/",
-    "marketCap": null,
+    "marketCap": 1488.0,
     "peRatio": null,
-    "description": null,
+    "description": "Omaxe Limited is a real-estate developer operating across 31 cities in 8 states, mainly in North and Central India. It develops integrated townships, group housing, plotted projects, villas, commercial high streets, malls, offices and mixed-use/PPP projects; it has delivered 145.5 million sq. ft. since inception. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.25641:1 on 2013-11-11 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for OMAXE.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2329: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for OMAXE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -62147,6 +62146,58 @@
         93.76935984117156,
         95.54181631570953,
         97.72683472670192,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        84.4800033569336,
+        84.4800033569336,
+        78.93000030517578,
+        79.95999908447266,
+        232711,
+        98.07625037250425,
+        93.1874241730933,
+        94.9307646595826,
+        94.57714969380525,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        79.05999755859375,
+        83.73999786376953,
+        79.05999755859375,
+        81.0199966430664,
+        165172,
+        97.51404439176956,
+        92.63340744311293,
+        94.3852443452094,
+        94.38893087920988,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        81.05000305175781,
+        82.94999694824219,
+        77.41999816894531,
+        78.41000366210938,
+        134137,
+        96.94290527633711,
+        92.03680315785147,
+        93.75876431842117,
+        93.53403704360824,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        79.05000305175781,
+        80.4000015258789,
+        76.5,
+        78.77999877929688,
+        84407,
+        96.29416395278973,
+        91.42751675950436,
+        93.17136174825944,
+        91.63413675721615,
         "DOWN"
       ]
     ]

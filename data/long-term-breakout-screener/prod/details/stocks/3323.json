@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3323",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "HLEGLAS",
     "companyName": "HLE Glascoat",
     "screenerCompanyLink": "https://www.screener.in/company/HLEGLAS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3519.0,
+    "peRatio": 87.8,
+    "description": "HLE Glascoat Ltd is in the business of manufacturing and sales of glass lined equipment and filters and dryers equipment for various industries in the country. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HLEGLAS.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3323: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for HLEGLAS.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -16948,6 +16947,22 @@
         379.7886721856138,
         367.0193182516603,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        509.0,
+        516.5,
+        520.0,
+        473.1000061035156,
+        509.0,
+        407.4914620087226,
+        34904,
+        101182.38486545146,
+        77.78855480116391,
+        431.8661277169334,
+        383.44794018239423,
+        367.0193182516603,
+        "UP"
       ]
     ]
   },
@@ -20334,10 +20349,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 516.25,
-      "holdWeeks": 0,
-      "returnPct": -3.0971374941342056,
+      "exitDate": "2027-01-01",
+      "exitPrice": 509.0,
+      "holdWeeks": 1,
+      "returnPct": -4.458000938526519,
       "momentumScore": 80.41788143828961,
       "fundamentalsScore": 68.07228915662651,
       "fundamentalsQuarter": "2026-09-30",

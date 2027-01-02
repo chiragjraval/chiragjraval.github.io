@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284492",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "ZAGGLE",
     "companyName": "Zaggle Prepaid",
     "screenerCompanyLink": "https://www.screener.in/company/ZAGGLE/",
-    "marketCap": 2155.0,
-    "peRatio": 18.6,
-    "description": "Zaggle builds world-class financial solutions and products to manage the business expenses of corporates, SMEs, & Startups through automated and innovative workflows. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284492: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -10468,6 +10470,58 @@
         168.31118737077685,
         161.50058543151016,
         164.2570284821939,
+        148.94046682081733,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        161.60000610351562,
+        161.60000610351562,
+        157.5500030517578,
+        158.82000732421875,
+        559551,
+        168.04800379166855,
+        161.3456606323042,
+        164.04381196619488,
+        148.94046682081733,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        160.92999267578125,
+        164.39999389648438,
+        159.0,
+        160.22000122070312,
+        1064096,
+        167.90494458009272,
+        161.2536739408413,
+        163.89385860362657,
+        148.94046682081733,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        159.5,
+        160.9600067138672,
+        152.97999572753906,
+        154.58999633789062,
+        637020,
+        167.63259407553485,
+        160.9292159716922,
+        163.52900125987222,
+        148.94046682081733,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        154.4499969482422,
+        155.0,
+        151.0,
+        153.30999755859375,
+        528887,
+        167.13719822943546,
+        160.5398349531945,
+        163.12825601668484,
         148.94046682081733,
         "UP"
       ]

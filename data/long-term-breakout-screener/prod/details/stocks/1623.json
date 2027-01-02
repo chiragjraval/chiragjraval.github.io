@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1623",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "JINDALPOLY",
     "companyName": "Jindal Poly Film",
     "screenerCompanyLink": "https://www.screener.in/company/JINDALPOLY/consolidated/",
-    "marketCap": null,
+    "marketCap": 2752.0,
     "peRatio": null,
-    "description": null,
+    "description": "Jindal Poly Films Limited is a part of the B.C. Jindal group. It is the largest manufacturer of BOPET and BOPP films in India. The company produces BOPET, BOPP, CPP, Thermal, Metalized and Coated Films. [1] [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for JINDALPOLY.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1623: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for JINDALPOLY.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20483,6 +20482,22 @@
         696.1601328813623,
         629.0106185283821,
         827.4669228302575,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        621.0,
+        637.5999755859375,
+        647.0,
+        616.0,
+        621.0,
+        654.2041274037006,
+        31990,
+        724901.229643224,
+        52.87635660220732,
+        694.2322845330737,
+        628.5003981939358,
+        814.7307415869984,
         "DOWN"
       ]
     ]

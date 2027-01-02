@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284943",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PREMIERENE",
     "companyName": "Premier Energies",
     "screenerCompanyLink": "https://www.screener.in/company/PREMIERENE/consolidated/",
-    "marketCap": 31922.0,
-    "peRatio": 18.0,
+    "marketCap": 30959.0,
+    "peRatio": 17.5,
     "description": "Incorporated in April 1995, Premier Energies Limited specializes in manufacturing integrated solar cells and solar panels. Its product portfolio includes solar cells, solar modules, monofacial and bifacial modules, as well as EPC and O&M solutions. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -7479,6 +7480,58 @@
         816.203885506056,
         827.1657342699609,
         786.6660984560621,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        703.0,
+        715.6500244140625,
+        698.0,
+        710.0,
+        1008319,
+        838.6207851126986,
+        811.5684390156225,
+        822.5709995927076,
+        786.6660984560621,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        710.0,
+        710.0499877929688,
+        697.5499877929688,
+        697.8499755859375,
+        865426,
+        833.5787930609445,
+        807.0971272029695,
+        817.6799790434225,
+        783.4047626828622,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        704.4500122070312,
+        706.7999877929688,
+        684.0499877929688,
+        692.4000244140625,
+        2267304,
+        828.6070752072983,
+        802.271749186891,
+        812.7670396461928,
+        773.8942851938727,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        690.5,
+        698.0,
+        675.0,
+        694.0,
+        1645463,
+        823.4852291207376,
+        797.2807001991699,
+        808.1095086796754,
+        764.0223676608136,
         "DOWN"
       ]
     ]

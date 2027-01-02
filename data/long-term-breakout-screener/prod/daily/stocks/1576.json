@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1576",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "JISLJALEQS",
     "companyName": "Jain Irrigation",
     "screenerCompanyLink": "https://www.screener.in/company/JISLJALEQS/consolidated/",
-    "marketCap": 1721.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Jain Irrigation Systems Limited is engaged in providing solutions in agriculture, piping and infrastructure through manufacturing of Micro Irrigation Systems, PVC Pipes, HDPE Pipes, Plastic Sheets, Agro Processed Products, Renewable Energy Solutions, Tissue Culture Plants, Financial Services and other agricultural inputs. [1]",
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 1.05:1 on 2011-11-08 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for JISLJALEQS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for JISLJALEQS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1576: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80579,6 +80581,58 @@
         25.698079957405596,
         26.169071215666758,
         27.003990219072552,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        23.600000381469727,
+        24.170000076293945,
+        23.59000015258789,
+        23.940000534057617,
+        1717817,
+        26.772103439052778,
+        25.615410161138236,
+        26.08165667913307,
+        26.92409166637306,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        23.850000381469727,
+        24.520000457763672,
+        23.850000381469727,
+        24.299999237060547,
+        1145128,
+        26.683785675080657,
+        25.546178405072805,
+        26.011787759836107,
+        26.92409166637306,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        24.299999237060547,
+        24.459999084472656,
+        20.700000762939453,
+        22.219999313354492,
+        16952237,
+        26.59657835780191,
+        25.35613222302836,
+        25.863090173699575,
+        26.354613597830415,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        22.3799991607666,
+        22.440000534057617,
+        20.760000228881836,
+        21.979999542236328,
+        7280336,
+        26.43357530589037,
+        25.175891752669674,
+        25.710812109720624,
+        25.501152779734387,
         "DOWN"
       ]
     ]

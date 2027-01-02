@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285762",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "PWL",
     "companyName": "Physicswallah",
     "screenerCompanyLink": "https://www.screener.in/company/PWL/consolidated/",
-    "marketCap": 41021.0,
-    "peRatio": 274.0,
-    "description": "Physicswallah is an edtech company offering test preparation courses for various competitive examinations like JEE, NEET, UPSC, etc., and upskilling courses like Data science and analytics, banking and finance, software development, etc [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285762: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -960,6 +962,22 @@
         130.73893276549404,
         117.53579402737093,
         104.94114982671442,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        141.86000061035156,
+        143.10000610351562,
+        149.11000061035156,
+        139.27999877929688,
+        141.86000061035156,
+        124.76035096799575,
+        29742759,
+        66578923.51171893,
+        29.6875,
+        131.45936679862572,
+        118.38850793921117,
+        106.30903206694337,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3810",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "ZYDUSWELL",
     "companyName": "Zydus Wellness",
     "screenerCompanyLink": "https://www.screener.in/company/ZYDUSWELL/consolidated/",
-    "marketCap": 13932.0,
-    "peRatio": 55.4,
-    "description": "Zydus Wellness operates as an integrated consumer Company with business encompassing the entire value chain in the development, production, marketing and distribution of health and wellness products. The product portfolio of the Company includes brands like Sugar free, Everyuth and Nutralite.(Source : 202003 Annual Report Page No: 83)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ZYDUSWELL.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for ZYDUSWELL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3810: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87495,6 +87497,58 @@
         455.4982039189357,
         462.0521022650637,
         463.958161096961,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        433.3500061035156,
+        434.5,
+        430.0,
+        432.04998779296875,
+        2687,
+        469.0231969882481,
+        454.49827435348726,
+        460.87554875635414,
+        463.958161096961,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        433.79998779296875,
+        438.75,
+        428.0,
+        432.25,
+        8406,
+        467.8360127926305,
+        453.4591263396251,
+        459.7529782168893,
+        463.958161096961,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        435.3999938964844,
+        435.3999938964844,
+        411.1000061035156,
+        414.70001220703125,
+        8303,
+        466.56401205160523,
+        451.79798436958157,
+        457.9861952361106,
+        463.958161096961,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        413.75,
+        424.6000061035156,
+        413.75,
+        423.3500061035156,
+        8308,
+        464.91836475952334,
+        450.30590655116663,
+        456.62791330934215,
+        459.2589328021587,
         "DOWN"
       ]
     ]

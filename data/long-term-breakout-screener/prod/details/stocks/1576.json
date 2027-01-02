@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1576",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "JISLJALEQS",
     "companyName": "Jain Irrigation",
     "screenerCompanyLink": "https://www.screener.in/company/JISLJALEQS/consolidated/",
-    "marketCap": 1721.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Jain Irrigation Systems Limited is engaged in providing solutions in agriculture, piping and infrastructure through manufacturing of Micro Irrigation Systems, PVC Pipes, HDPE Pipes, Plastic Sheets, Agro Processed Products, Renewable Energy Solutions, Tissue Culture Plants, Financial Services and other agricultural inputs. [1]",
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Yahoo split 1.05:1 on 2011-11-08 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for JISLJALEQS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for JISLJALEQS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1576: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20866,6 +20868,22 @@
         33.99073577142706,
         30.77893244853959,
         32.47080184118724,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        21.979999542236328,
+        23.600000381469727,
+        24.520000457763672,
+        20.700000762939453,
+        21.979999542236328,
+        31.6429065907359,
+        27095518,
+        28568674.906534284,
+        8.071649479888315,
+        33.61933438657751,
+        30.383680225574878,
+        31.213221798212317,
         "DOWN"
       ]
     ]

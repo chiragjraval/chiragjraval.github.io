@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273172",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "LALPATHLAB",
     "companyName": "Dr Lal Pathlabs",
     "screenerCompanyLink": "https://www.screener.in/company/LALPATHLAB/consolidated/",
-    "marketCap": 32497.0,
-    "peRatio": 53.6,
-    "description": "Dr. Lal PathLabs Limited is one of India’s leading consumer healthcare brand in diagnostic services. It has an integrated nationwide network, where patients and healthcare providers are offered a broad range of diagnostic and related healthcare tests and services for use in: core testing, patient diagnosis and the prevention, monitoring and treatment of disease and other health conditions. The services of DLPL are aimed at individual patients, hospitals and other healthcare providers and corporates. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for LALPATHLAB.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for LALPATHLAB.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273172: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -35364,6 +35365,58 @@
         2004.0103959213732,
         1946.5250712725992,
         1968.7697985518603,
+        1873.2005303424503,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1941.199951171875,
+        1942.300048828125,
+        1906.5,
+        1939.0,
+        175273,
+        2001.5903823098733,
+        1944.9554606344582,
+        1967.6023554713952,
+        1873.2005303424503,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1934.9000244140625,
+        1955.5999755859375,
+        1924.4000244140625,
+        1942.4000244140625,
+        148649,
+        1999.7868369481503,
+        1944.1493650964035,
+        1966.6140287632645,
+        1873.2005303424503,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1942.4000244140625,
+        1977.5,
+        1930.4000244140625,
+        1964.5999755859375,
+        250979,
+        1998.9128433423405,
+        1943.6101752657235,
+        1966.5350462857223,
+        1873.2005303424503,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1964.5999755859375,
+        1985.5,
+        1940.0999755859375,
+        1980.199951171875,
+        97682,
+        1998.3868494857782,
+        1943.47252037632,
+        1967.0709249087088,
         1873.2005303424503,
         "UP"
       ]

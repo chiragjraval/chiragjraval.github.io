@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:486604",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "ABFRL",
     "companyName": "Aditya Bir. Fas.",
     "screenerCompanyLink": "https://www.screener.in/company/ABFRL/consolidated/",
-    "marketCap": 3998.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Aditya Birla Fashion and Retail Ltd. (ABFRL) emerged after the consolidation of the branded apparel businesses of Aditya Birla Group comprising ABNL's Madura Fashion division and ABNL's subsidiaries Pantaloons Fashion and Retail (PFRL) and Madura Fashion & Lifestyle (MFL) in 2015. ABFRL is a part of the Aditya Birla Group, a US$ 48.3 billion Indian multinational, in the league of Fortune 500. Anchored by an extraordinary force of over 120,000 employees, belonging to 42 nationalities, the Aditya Birla Group operates in 34 countries across the globe. [1]",
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 486604: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -11264,6 +11266,22 @@
         56.93657096719314,
         52.58126018722219,
         44.92809821476817,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        32.91999816894531,
+        33.0099983215332,
+        34.09000015258789,
+        31.760000228881836,
+        32.91999816894531,
+        53.32909831878882,
+        15155916,
+        27752198.051161475,
+        0.8136094674556213,
+        56.04062701367921,
+        51.7647401888559,
+        43.38728862980258,
         "DOWN"
       ]
     ]

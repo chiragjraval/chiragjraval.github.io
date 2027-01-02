@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2478",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "PIDILITIND",
     "companyName": "Pidilite Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/PIDILITIND/consolidated/",
-    "marketCap": 162613.0,
-    "peRatio": 60.6,
+    "marketCap": 161503.0,
+    "peRatio": 60.2,
     "description": "Pidilite Industries Limited is a leading manufacturer of adhesives and sealants, construction chemicals, craftsmen products, DIY  products and polymer emulsions in India. Most of the products have been developed through strong in-house R&D. Our brand name Fevicol has become synonymous with adhesives to millions in India and is ranked amongst the most trusted brands in the country. Some of our other major brands are M-Seal, Fevikwik, Fevistik, Roff, Dr. Fixit, Fevicryl, Motomax, Hobby Ideas, Araldite. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20482,22 @@
         1494.7290726141027,
         1640.177246426572,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        1589.0999755859375,
+        1579.5,
+        1614.0,
+        1569.0,
+        1589.0999755859375,
+        1535.8851545173875,
+        1561851,
+        3815257.9983679326,
+        26.00299731359834,
+        1569.451851958637,
+        1497.641658001785,
+        1640.177246426572,
+        "DOWN"
       ]
     ]
   },
@@ -24988,7 +25005,7 @@
       "boundaryDate": "2005-09-20",
       "splitRatio": 0.4999643791747647,
       "observedCloseRatio": 0.4682880342660537,
-      "observedAdjCloseRatio": 0.4682878183212523,
+      "observedAdjCloseRatio": 0.468288173731144,
       "symbol": "PIDILITIND.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 832,

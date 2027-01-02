@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2461",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "PETRONET",
     "companyName": "Petronet LNG",
     "screenerCompanyLink": "https://www.screener.in/company/PETRONET/consolidated/",
-    "marketCap": 50722.0,
-    "peRatio": 10.9,
+    "marketCap": 49155.0,
+    "peRatio": 10.6,
     "description": "Petronet LNG Ltd was formed to develop, design, construct, own and operate Liquefied Natural Gas (LNG) Import and regasification terminals in India. [1] It was incorporated in 1998 as a Joint Venture among GAIL, Indian Oil, Bharat Petroleum & ONGC holding 12.5% each. [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for PETRONET.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -73167,6 +73168,58 @@
         325.8885212479416,
         318.7232097776324,
         323.2102770116289,
+        325.20670506397084,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        339.20001220703125,
+        344.79998779296875,
+        336.0,
+        344.79998779296875,
+        1420017,
+        326.6301473869623,
+        319.40073096282333,
+        324.0569323363873,
+        325.20670506397084,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        343.95001220703125,
+        345.0,
+        337.70001220703125,
+        343.1499938964844,
+        1684173,
+        327.35053376394416,
+        320.1183498351452,
+        324.805679848548,
+        325.20670506397084,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        342.29998779296875,
+        346.8999938964844,
+        335.1000061035156,
+        335.1000061035156,
+        6981707,
+        328.1171792593379,
+        320.70586576723815,
+        325.20937891737026,
+        325.20670506397084,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        336.1000061035156,
+        337.8500061035156,
+        331.25,
+        336.95001220703125,
+        2934487,
+        328.4988587434233,
+        321.1193612273465,
+        325.66979590912166,
         325.20670506397084,
         "UP"
       ]

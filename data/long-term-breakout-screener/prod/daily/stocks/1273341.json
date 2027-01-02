@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273341",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "THYROCARE",
     "companyName": "Thyrocare Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/THYROCARE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 7952.0,
+    "peRatio": 45.4,
+    "description": "Thyrocare Technologies is engaged in the business of healthcare industry and is involved in providing quality diagnostic services at affordable costs to patients, laboratories and hospitals in India.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 3:1 on 2025-11-28 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for THYROCARE.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1273341: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for THYROCARE.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -34196,6 +34195,58 @@
         522.1195825766075,
         504.36567367924624,
         512.4169969631897,
+        476.7739717529814,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        482.29998779296875,
+        487.5,
+        474.25,
+        486.6499938964844,
+        161890,
+        520.7619518873288,
+        503.18466686829544,
+        511.40652625469147,
+        476.7739717529814,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        487.0,
+        503.0,
+        485.6499938964844,
+        499.20001220703125,
+        193949,
+        520.0654047544924,
+        502.49703263410674,
+        510.92783942929304,
+        476.7739717529814,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        499.25,
+        527.7999877929688,
+        486.0,
+        491.0,
+        611891,
+        520.3687217363935,
+        501.8500901778673,
+        510.1463555301051,
+        476.7739717529814,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        490.1000061035156,
+        494.45001220703125,
+        482.29998779296875,
+        492.0,
+        105722,
+        519.3523017548498,
+        501.08341949610656,
+        509.4347337446108,
         476.7739717529814,
         "UP"
       ]

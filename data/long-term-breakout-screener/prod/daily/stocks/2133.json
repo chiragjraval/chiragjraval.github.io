@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2133",
     "type": "stock",
@@ -8,8 +8,8 @@
     "companyCode": "MOTILALOFS",
     "companyName": "Motil.Oswal.Fin.",
     "screenerCompanyLink": "https://www.screener.in/company/MOTILALOFS/consolidated/",
-    "marketCap": 78346.0,
-    "peRatio": 29.0,
+    "marketCap": 84025.0,
+    "peRatio": 31.1,
     "description": "Motilal Oswal Financial Services Ltd. was founded in 1987 is a well-diversified financial services firm. The company has a network spread 550+ cities and towns comprising 2,500+ Business Locations operated by their Business Partners and 16,00,000+ customers. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
@@ -18,7 +18,7 @@
       "Screener weekly closes did not confirm a stable price-scale change for MOTILALOFS.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -61861,6 +61861,58 @@
         1187.7218985810173,
         1182.7612602730808,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1290.0,
+        1299.5999755859375,
+        1268.5999755859375,
+        1295.5,
+        636354,
+        1209.5845382795221,
+        1169.7145236411168,
+        1191.9484907935264,
+        1182.7612602730808,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1293.800048828125,
+        1327.300048828125,
+        1281.800048828125,
+        1325.0,
+        1388291,
+        1214.20083281084,
+        1174.1100344327642,
+        1197.1661970369175,
+        1186.3028903393422,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1326.199951171875,
+        1358.9000244140625,
+        1318.699951171875,
+        1325.0,
+        2438422,
+        1219.875310912927,
+        1179.7802272460626,
+        1202.1792873491954,
+        1220.317523180408,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1316.300048828125,
+        1355.9000244140625,
+        1305.300048828125,
+        1352.0,
+        1095290,
+        1225.2096134031676,
+        1184.702573190457,
+        1208.054609413933,
+        1220.317523180408,
+        "UP"
       ]
     ]
   },
@@ -61876,7 +61928,7 @@
       "boundaryDate": "2024-01-01",
       "splitRatio": 4.0,
       "observedCloseRatio": 3.9390498075531397,
-      "observedAdjCloseRatio": 3.9390495904666167,
+      "observedAdjCloseRatio": 3.939049193612716,
       "symbol": "MOTILALOFS.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 4019,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1143",
     "type": "stock",
@@ -18,7 +18,7 @@
       "Failed to fetch Screener market cap for company 1143: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20484,6 +20484,22 @@
         2550.331777179201,
         3018.360799580607,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        2898.800048828125,
+        2751.39990234375,
+        2977.0,
+        2725.60009765625,
+        2898.800048828125,
+        2638.844429687539,
+        1301875,
+        520661.56691591133,
+        81.33946376114612,
+        2729.3021177013134,
+        2557.205044648889,
+        3018.360799580607,
+        "DOWN"
       ]
     ]
   },
@@ -24511,7 +24527,7 @@
       "boundaryDate": "2004-10-14",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9947576666749405,
-      "observedAdjCloseRatio": 1.9947576921153884,
+      "observedAdjCloseRatio": 1.99475785481664,
       "symbol": "GLAXO.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 596,

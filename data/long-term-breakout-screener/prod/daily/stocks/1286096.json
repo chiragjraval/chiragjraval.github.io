@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286096",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SHIPROCKET",
     "companyName": "Shiprocket",
     "screenerCompanyLink": "https://www.screener.in/company/SHIPROCKET/consolidated/",
-    "marketCap": 8203.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Shiprocket Ltd is an API-led, merchant- first e-commerce enablement platform for Indian MSMEs and large retailers, spanning domestic/cross-border shipping, fulfilment, checkout, marketing, omnichannel commerce, hyperlocal delivery and finance facilitation. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286096: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1160,6 +1161,58 @@
         123.40523862335178,
         117.81355892180292,
         120.0083668596616,
+        124.38372083636686,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        116.9000015258789,
+        117.25,
+        112.55999755859375,
+        113.12999725341797,
+        873799,
+        123.16385671655367,
+        117.60753690755944,
+        119.73862687510304,
+        124.38372083636686,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        112.72000122070312,
+        113.62000274658203,
+        111.61000061035156,
+        112.56999969482422,
+        515160,
+        122.78958793341752,
+        117.37233940570815,
+        119.4575042405823,
+        124.38372083636686,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        113.0,
+        114.75,
+        111.0,
+        111.18000030517578,
+        814118,
+        122.4743099752443,
+        117.12244374273921,
+        119.13289624311537,
+        124.38372083636686,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        111.0,
+        118.38999938964844,
+        110.94999694824219,
+        117.94999694824219,
+        2535888,
+        122.3141409326719,
+        116.88038700570011,
+        119.08650803547329,
         124.38372083636686,
         "DOWN"
       ]

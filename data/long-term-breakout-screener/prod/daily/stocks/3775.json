@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3775",
     "type": "stock",
@@ -8,18 +8,19 @@
     "companyCode": "XPROINDIA",
     "companyName": "XPRO India",
     "screenerCompanyLink": "https://www.screener.in/company/XPROINDIA/consolidated/",
-    "marketCap": 3109.0,
-    "peRatio": 88.2,
-    "description": "XPRO India Ltd incorporated in 1997, is a diversified multi-divisional company in the polymer processing industry. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3775: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 3 date(s) (2003-03-14, 2003-03-21, 2003-03-28): calculated value must be positive (received -1.5102664947509794); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 3 date(s) (2003-03-14, 2003-03-21, 2003-03-28): calculated value must be positive (received -1.5102664947509794); supertrendDirection cleared where present."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -77241,6 +77242,58 @@
         1194.544888774227,
         1138.0987324415219,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        1370.9000244140625,
+        1396.0,
+        1328.0,
+        1332.199951171875,
+        6427,
+        1230.4281049797567,
+        1172.475619369202,
+        1199.9431265153112,
+        1152.538233165328,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1332.25,
+        1368.0,
+        1280.0,
+        1292.699951171875,
+        3242,
+        1235.8230812550605,
+        1176.6922617468804,
+        1203.5806490508626,
+        1152.538233165328,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1305.050048828125,
+        1305.050048828125,
+        1247.699951171875,
+        1263.75,
+        2350,
+        1238.5378642971414,
+        1179.4768770184487,
+        1205.9402314410247,
+        1152.538233165328,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1254.300048828125,
+        1272.550048828125,
+        1243.25,
+        1252.949951171875,
+        1950,
+        1239.8716754552192,
+        1181.977783802039,
+        1207.7837498618424,
+        1152.538233165328,
+        "UP"
       ]
     ]
   },
@@ -77256,7 +77309,7 @@
       "boundaryDate": "2003-06-20",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.3366550785255644,
-      "observedAdjCloseRatio": 1.3366554611291372,
+      "observedAdjCloseRatio": 1.33665519748583,
       "symbol": "XPROINDIA.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 117,

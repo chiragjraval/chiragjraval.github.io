@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3127",
     "type": "stock",
@@ -14,12 +14,13 @@
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
+      "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.33333:1 on 2022-09-08 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for SONATSOFTW.BO; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 3127: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -23379,6 +23380,22 @@
         13.466059576019473,
         294.644671877478,
         269.36779051458257,
+        275.04035700341296,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        194.14999389648438,
+        231.1999969482422,
+        231.1999969482422,
+        189.10000610351562,
+        194.14999389648438,
+        275.0576986977174,
+        236464,
+        533526.2708921437,
+        10.77856631021016,
+        292.15664540966486,
+        266.2200342631682,
         275.04035700341296,
         "DOWN"
       ]

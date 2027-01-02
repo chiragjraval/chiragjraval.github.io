@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286025",
     "type": "stock",
@@ -8,16 +8,16 @@
     "companyCode": "CORDELIA",
     "companyName": "Waterways Leisur",
     "screenerCompanyLink": "https://www.screener.in/company/CORDELIA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 6213.0,
+    "peRatio": 86.2,
+    "description": "Waterways Leisure Tourism Limited (WLTL) is the pioneer in delivering luxury cruise holidays for Indians in India. A multi-destination cruise operator, WLTL brings the international cruising experience to India through excellence in service and niche itineraries. India’s finest entertainment shows, exquisite cuisines, and unmatched hospitality have been curated for Indian and international travellers. WLTL operates Cordelia Cruises in India. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 97 of 125 irregular observations); no inferred adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1286025: HTTP Error 429: Too Many Requests"
+      "Potential price-scale issue could not be corroborated against Screener weekly closes (ScreenerParseError: Screener stock observations are not weekly: dropped 100 of 128 irregular observations); no inferred adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -1618,6 +1618,58 @@
         89.82833351701824,
         81.40341556866841,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        89.0,
+        89.69999694824219,
+        86.01000213623047,
+        86.5199966430664,
+        254023,
+        92.07141830934539,
+        87.94889162296057,
+        89.69859481607895,
+        81.40341556866841,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        85.6500015258789,
+        88.20999908447266,
+        84.25,
+        84.69000244140625,
+        262307,
+        91.91999010444842,
+        87.80383704951113,
+        89.50217942883688,
+        81.40341556866841,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        84.5,
+        85.23999786376953,
+        80.0,
+        81.0199966430664,
+        1683491,
+        91.6580296244218,
+        87.49780422404011,
+        89.16954480978706,
+        94.20839839761462,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        83.16000366210938,
+        85.5,
+        80.66999816894531,
+        84.94999694824219,
+        1635518,
+        91.41653826660135,
+        87.23004712384032,
+        89.00407234462844,
+        94.20839839761462,
+        "DOWN"
       ]
     ]
   },

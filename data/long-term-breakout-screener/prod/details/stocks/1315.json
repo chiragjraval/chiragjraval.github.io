@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1315",
     "type": "stock",
@@ -8,7 +8,7 @@
     "companyCode": "HIKAL",
     "companyName": "Hikal",
     "screenerCompanyLink": "https://www.screener.in/company/HIKAL/consolidated/",
-    "marketCap": 2860.0,
+    "marketCap": 2864.0,
     "peRatio": 40.2,
     "description": "Hikal is a partner to companies in the Pharmaceuticals, Crop Protection, and Specialty Chemicals industry. The company is in the business of supplying research services, active ingredients and intermediates for its customers. Hikal's manufacturing facilities have been inspected and approved by leading multinational companies in the Crop protection and Pharmaceutical sectors. The Crop protection facilities are located at Taloja and Mahad {Maharashtra). The Pharmaceutical manufacturing facilities are situated in Jigani (Bengaluru) and Panoli (Gujarat). Hikal's R & D facilities are located in Pune. [1]",
     "dataQualityWarnings": [
@@ -16,7 +16,7 @@
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20482,6 +20482,22 @@
         215.50490871868897,
         179.47595843392904,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        225.82000732421875,
+        235.63999938964844,
+        238.11000061035156,
+        216.32000732421875,
+        225.82000732421875,
+        225.8115421894993,
+        952571,
+        5466304.145114791,
+        50.50381518046676,
+        237.68107024075493,
+        215.53687336988622,
+        179.47595843392904,
+        "UP"
       ]
     ]
   },
@@ -24051,10 +24067,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 235.63999938964844,
-      "holdWeeks": 23,
-      "returnPct": -3.426229758340804,
+      "exitDate": "2027-01-01",
+      "exitPrice": 225.82000732421875,
+      "holdWeeks": 24,
+      "returnPct": -7.4508166704021495,
       "momentumScore": 69.85371703789812,
       "fundamentalsScore": 65.2439024390244,
       "fundamentalsQuarter": "2026-06-30",
@@ -24092,7 +24108,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.4967820230946272,
-      "observedAdjCloseRatio": 1.4967819001502842,
+      "observedAdjCloseRatio": 1.496781315400662,
       "symbol": "HIKAL.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 798,
@@ -24105,7 +24121,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.6666059998694909,
       "observedCloseRatio": 0.6666666428946398,
-      "observedAdjCloseRatio": 0.666666825942943,
+      "observedAdjCloseRatio": 0.6666670431379635,
       "symbol": "HIKAL.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 797,

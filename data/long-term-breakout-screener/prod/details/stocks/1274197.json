@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274197",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HDFCLIFE",
     "companyName": "HDFC Life Insur.",
     "screenerCompanyLink": "https://www.screener.in/company/HDFCLIFE/consolidated/",
-    "marketCap": 128287.0,
-    "peRatio": 62.6,
-    "description": "HDFC Life Insurance Company is engaged in carrying on the business of life insurance. The Company offers a range of individual and group insurance solutions. The portfolio comprises of various insurance and investment products such as Protection, Pension, Savings,(Source : 202003 Annual Report Page No: 175)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274197: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7648,6 +7649,22 @@
         51.89309576837417,
         614.7107382304414,
         582.8746440684313,
+        608.1412036064221,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        581.8499755859375,
+        583.1500244140625,
+        596.0,
+        569.2000122070312,
+        581.8499755859375,
+        598.1583273543772,
+        6162007,
+        15484939.855012378,
+        60.55555555555556,
+        613.9769837900319,
+        582.3383839954353,
         608.1412036064221,
         "DOWN"
       ]

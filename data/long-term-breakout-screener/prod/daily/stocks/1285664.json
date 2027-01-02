@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285664",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SAATVIKGL",
     "companyName": "Saatvik Green",
     "screenerCompanyLink": "https://www.screener.in/company/SAATVIKGL/consolidated/",
-    "marketCap": 4954.0,
-    "peRatio": 26.3,
-    "description": "Incorporated in 2015, Saatvik Green Energy Limited manufactures modules and offers engineering, procurement, and construction. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285664: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -4020,6 +4021,58 @@
         407.8827779999469,
         390.5031025116181,
         398.99353597075014,
+        381.3461179822617,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        385.0,
+        402.0,
+        382.0,
+        396.1499938964844,
+        29005,
+        407.6520808234784,
+        390.16964751116257,
+        398.88202451685737,
+        381.3461179822617,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        396.1499938964844,
+        398.45001220703125,
+        387.0,
+        392.8500061035156,
+        32271,
+        407.2912153875393,
+        390.0453476087641,
+        398.6454747751577,
+        381.3461179822617,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        404.0,
+        410.0,
+        392.0,
+        400.75,
+        72821,
+        407.39744223508677,
+        390.1220006437145,
+        398.7280051761319,
+        381.3461179822617,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        404.3999938964844,
+        404.3999938964844,
+        390.0,
+        392.8500061035156,
+        12444,
+        407.27989524141606,
+        390.11721630474534,
+        398.49749540857835,
         381.3461179822617,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285664",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SAATVIKGL",
     "companyName": "Saatvik Green",
     "screenerCompanyLink": "https://www.screener.in/company/SAATVIKGL/consolidated/",
-    "marketCap": 4954.0,
-    "peRatio": 26.3,
-    "description": "Incorporated in 2015, Saatvik Green Energy Limited manufactures modules and offers engineering, procurement, and construction. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285664: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1088,6 +1089,22 @@
         11.53846153846154,
         433.63007731870505,
         394.1884534016793,
+        442.6507529493098,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        392.8500061035156,
+        385.0,
+        410.0,
+        382.0,
+        392.8500061035156,
+        411.0674195952186,
+        146541,
+        1029386.1044095836,
+        32.5,
+        432.7034076199323,
+        393.71047483690757,
         442.6507529493098,
         "DOWN"
       ]

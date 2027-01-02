@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275376",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SULA",
     "companyName": "Sula Vineyards",
     "screenerCompanyLink": "https://www.screener.in/company/SULA/consolidated/",
-    "marketCap": 1064.0,
-    "peRatio": 38.0,
-    "description": "Incorporated in 2003, Sula Vineyards Limited is India's largest wine producer and seller as of March 31, 2022. The company also distributes wines under a bouquet of popular brands including \"RASA,\" \"Dindori\", \"The source,\" \"Satori\", \"Madera\" & \"Dia\" with its flagship brand \"Sula\" being the \"category creator\" of wine in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275376: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -12887,6 +12888,58 @@
         132.923858501459,
         134.3596830115549,
         137.81177435256427,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        128.02000427246094,
+        128.02000427246094,
+        126.0999984741211,
+        127.19000244140625,
+        189745,
+        136.60055478811674,
+        132.65625614744576,
+        134.0785190676275,
+        137.81177435256427,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        126.80999755859375,
+        127.0,
+        124.91000366210938,
+        125.06999969482422,
+        188622,
+        136.2240624434847,
+        132.35248154017768,
+        133.72524379810582,
+        137.11629509969904,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        125.08000183105469,
+        126.87000274658203,
+        121.5,
+        121.87000274658203,
+        191477,
+        135.85723657301793,
+        131.92689402879816,
+        133.26033238432058,
+        135.84116613904555,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        121.5,
+        123.5999984741211,
+        120.26000213623047,
+        123.04000091552734,
+        172789,
+        135.37656056913963,
+        131.4693688565406,
+        132.8595350718189,
+        133.42254749572206,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274649",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "RVNL",
     "companyName": "Rail Vikas",
     "screenerCompanyLink": "https://www.screener.in/company/RVNL/consolidated/",
-    "marketCap": 37885.0,
-    "peRatio": 41.2,
-    "description": "Rail Vikas Nigam Ltd was Incorporated in 2003 by the Govt. of India, it is engaged in the business of implementing various types of Rail infrastructure projects assigned by MoR including doubling, gauge conversion, new lines, railway electrification, major bridges, workshops, Production Units and sharing of freight revenue with Railways as per the concession agreement entered into with Ministry of Railway. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274649: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -6480,6 +6482,22 @@
         248.03715323539723,
         231.0991954827243,
         222.3374354213754,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        173.89999389648438,
+        183.5,
+        184.3699951171875,
+        170.3000030517578,
+        173.89999389648438,
+        235.8687232041333,
+        25423329,
+        31734712.81479626,
+        9.283819628647215,
+        245.54040193664392,
+        228.71491342660798,
+        217.9496872100484,
         "DOWN"
       ]
     ]

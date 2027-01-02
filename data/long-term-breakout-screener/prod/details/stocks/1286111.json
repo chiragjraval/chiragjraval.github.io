@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1286111",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "HORIZONIND",
     "companyName": "Horizon Industrial",
     "screenerCompanyLink": "https://www.screener.in/company/HORIZONIND/consolidated/",
-    "marketCap": 12541.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2009, Horizon Industrial Parks, backed by Blackstone Group, is India’s largest industrial and logistics infrastructure developer, owner, and operator by total network. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286111: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -321,6 +322,22 @@
         null,
         null,
         55.537764132915186,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        43.11000061035156,
+        45.0,
+        45.08000183105469,
+        41.279998779296875,
+        43.11000061035156,
+        null,
+        9892274,
+        null,
+        null,
+        null,
+        null,
+        55.0414889403268,
         "DOWN"
       ]
     ]

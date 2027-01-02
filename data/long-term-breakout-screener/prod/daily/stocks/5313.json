@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:5313",
     "type": "stock",
@@ -8,17 +8,17 @@
     "companyCode": "VSSL",
     "companyName": "Vardhman Special",
     "screenerCompanyLink": "https://www.screener.in/company/VSSL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 3970.0,
+    "peRatio": 24.6,
+    "description": "Vardhman Special Steels is engaged in manufacturing of Billets, Steel bars & Rods and Bright Bars of various categories of special and alloy steels.",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VSSL.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 5313: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for VSSL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -46871,6 +46871,58 @@
         374.4155766882318,
         383.4581720850781,
         373.0506647128167,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        426.8999938964844,
+        430.0,
+        417.1499938964844,
+        424.04998779296875,
+        93530,
+        392.7047290607672,
+        376.0914361865947,
+        385.0500079951915,
+        373.9780933587225,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        427.0,
+        427.0,
+        404.25,
+        414.95001220703125,
+        91077,
+        394.0496416466195,
+        377.195693591042,
+        386.22255717996956,
+        373.9780933587225,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        415.0,
+        419.45001220703125,
+        401.8500061035156,
+        405.54998779296875,
+        167644,
+        395.0457346097729,
+        378.1625293758449,
+        386.9804956353813,
+        373.9780933587225,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        406.0,
+        421.5,
+        400.20001220703125,
+        418.25,
+        189098,
+        396.08315678193867,
+        379.02674438883264,
+        388.2067507085036,
+        373.9780933587225,
         "UP"
       ]
     ]

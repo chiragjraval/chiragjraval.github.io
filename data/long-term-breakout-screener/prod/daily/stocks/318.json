@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:318",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ATULAUTO",
     "companyName": "Atul Auto",
     "screenerCompanyLink": "https://www.screener.in/company/ATULAUTO/consolidated/",
-    "marketCap": 1039.0,
-    "peRatio": 22.7,
-    "description": "Incorporated in 1986, Atul Auto Ltd manufactures and exports Auto rickshaws [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for ATULAUTO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ATULAUTO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 318: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -43307,6 +43308,58 @@
         405.96380099828116,
         391.98737910683076,
         398.2206105203255,
+        337.3605923202516,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        384.95001220703125,
+        384.95001220703125,
+        371.29998779296875,
+        374.5,
+        162361,
+        405.1397308496047,
+        391.1761088592283,
+        397.2903904999206,
+        337.3605923202516,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        379.95001220703125,
+        397.3999938964844,
+        379.95001220703125,
+        386.0,
+        283853,
+        404.8362117534039,
+        390.7358697748284,
+        396.847630088159,
+        337.3605923202516,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        384.8500061035156,
+        385.0,
+        365.0,
+        366.6499938964844,
+        104891,
+        404.0583210964077,
+        389.7266199797371,
+        395.66340906103454,
+        337.3605923202516,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        376.45001220703125,
+        380.0,
+        360.1000061035156,
+        369.70001220703125,
+        100335,
+        403.11485752399955,
+        388.5647919845912,
+        394.64523663538733,
         337.3605923202516,
         "UP"
       ]

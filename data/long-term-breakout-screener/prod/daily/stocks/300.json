@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:300",
     "type": "stock",
@@ -8,17 +8,16 @@
     "companyCode": "526433",
     "companyName": "ASM Technologies",
     "screenerCompanyLink": "https://www.screener.in/company/526433/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 11200.0,
+    "peRatio": 132.0,
+    "description": "ASM Technologies is engaged in the business of providing consulting and Product development services in the areas of Engineering Services and Product R&D. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 4 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ASMTEC.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 300: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for ASMTEC.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -82178,6 +82177,58 @@
         6627.218265172413,
         6323.040728919904,
         6470.642651797367,
+        6547.2574230634,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        6879.4501953125,
+        6929.35009765625,
+        6359.7998046875,
+        6720.7998046875,
+        10687,
+        6639.066572328642,
+        6324.482261302947,
+        6480.452736224431,
+        6547.2574230634,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        6720.7998046875,
+        6900.0,
+        6659.60009765625,
+        6839.7998046875,
+        6716,
+        6649.299255766735,
+        6337.624137238371,
+        6494.544778124944,
+        6547.2574230634,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        6761.0,
+        6964.75,
+        6755.0,
+        6819.35009765625,
+        6589,
+        6661.669873187648,
+        6353.991818130984,
+        6507.282241635976,
+        6547.2574230634,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        6750.0,
+        6880.7001953125,
+        6703.0,
+        6852.35009765625,
+        2817,
+        6670.259297584701,
+        6367.678413498396,
+        6520.814314421084,
         6547.2574230634,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:274",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ASHIKAG",
     "companyName": "Ashika Global Securities.",
     "screenerCompanyLink": "https://www.screener.in/company/ASHIKAG/consolidated/",
-    "marketCap": 2828.0,
-    "peRatio": 35.4,
-    "description": "Ashika Global Securities Ltd (AGSL; formerly Ashika Credit Capital Ltd) is the listed holding company of the Ashika financial services group and an RBI-registered, non-deposit- taking Middle Layer NBFC-ICC. Subsidiaries span broking/MTF, distribution, investment /merchant banking, AIFs and emerging wealth/insurance services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 274: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -12673,6 +12674,22 @@
         55.70117955439056,
         409.139797580885,
         376.0987923970979,
+        452.0244108583505,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        371.70001220703125,
+        387.79998779296875,
+        390.0,
+        371.0,
+        371.70001220703125,
+        391.55455219294464,
+        3963,
+        117503.24940929205,
+        40.83769633507853,
+        408.3892172835954,
+        375.89883975407446,
         452.0244108583505,
         "DOWN"
       ]

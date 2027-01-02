@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284401",
     "type": "stock",
@@ -8,12 +8,14 @@
     "companyCode": "543925",
     "companyName": "Maple Inf. Trust",
     "screenerCompanyLink": "https://www.screener.in/company/543925/consolidated/",
-    "marketCap": 9981.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2019, Maple Infrastructure Trust invests in infrastructure assets in the Indian road sector and will hold road projects through special purpose vehicles [1]",
-    "dataQualityWarnings": []
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1284401: HTTP Error 429: Too Many Requests"
+    ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1998,6 +2000,22 @@
         144.2185574481353,
         144.0728268469163,
         144.757551531719,
+        "UP"
+      ],
+      [
+        "2027-01-01",
+        145.0,
+        145.0,
+        145.0,
+        145.0,
+        145.0,
+        144.20752450644383,
+        0,
+        155787.5003487567,
+        69.0721649484536,
+        144.2492022540908,
+        144.1091865784098,
+        144.78179637854709,
         "UP"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:281",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "ASHOKLEY",
     "companyName": "Ashok Leyland",
     "screenerCompanyLink": "https://www.screener.in/company/ASHOKLEY/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 78986.0,
+    "peRatio": 20.9,
+    "description": "Ashok Leyland is the flagship Company of the Hinduja group, having a long-standing presence in the domestic medium and heavy commercial vehicle (M&HCV) segment. The company has a strong brand and well-diversified distribution and service network across the country and has a presence in 50 countries, it is one of the most fully-integrated manufacturing companies. Its headquarter is in Chennai [1] They manage driver training institutes across India and have trained over 8,00,000 drivers since inception. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 281: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79059,6 +79058,58 @@
         152.80162314834848,
         151.837915614358,
         "DOWN"
+      ],
+      [
+        "2026-12-28",
+        140.50999450683594,
+        140.89999389648438,
+        138.0,
+        138.89999389648438,
+        20488270,
+        154.6165382990374,
+        150.66020956221737,
+        152.25646121690284,
+        149.70511587421126,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        138.8000030517578,
+        139.6999969482422,
+        134.25,
+        134.25,
+        26829100,
+        154.03157589312386,
+        150.0166719323265,
+        151.55032548290663,
+        147.8396045919659,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        135.11000061035156,
+        136.89999389648438,
+        130.72000122070312,
+        130.89999389648438,
+        36871161,
+        153.3597491481576,
+        149.25993974755696,
+        150.7405085579489,
+        145.44214086738845,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        131.5,
+        134.85000610351562,
+        130.8300018310547,
+        133.44000244140625,
+        34824803,
+        152.63387687189714,
+        148.53719708416472,
+        150.06205733769232,
+        144.51493422693866,
+        "DOWN"
       ]
     ]
   },
@@ -79074,7 +79125,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9083191615282675,
-      "observedAdjCloseRatio": 1.9083188345491275,
+      "observedAdjCloseRatio": 1.9083194567503625,
       "symbol": "ASHOKLEY.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 799,

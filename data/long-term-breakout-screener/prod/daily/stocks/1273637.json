@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273637",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "PRICOLLTD",
     "companyName": "Pricol Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/PRICOLLTD/consolidated/",
-    "marketCap": 7305.0,
-    "peRatio": 25.3,
-    "description": "Pricol Limited is engaged in the business of manufacturing and selling of instrument clusters and other allied automobile components to OEMs and replacement markets. [1] The business was started in 1974 and is headquartered in Coimbatore, Tamil Nadu. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 2:1 on 2004-07-08 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for PRICOLLTD.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PRICOLLTD.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273637: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79045,6 +79047,58 @@
         637.6757940741338,
         647.3755248710152,
         651.2962924388406,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        599.0,
+        609.5999755859375,
+        588.0,
+        605.0999755859375,
+        668310,
+        655.5017473424522,
+        635.7277237182853,
+        645.717660193169,
+        649.6691381705425,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        603.0,
+        608.0,
+        585.5,
+        589.9000244140625,
+        808913,
+        653.6389337211796,
+        633.7580090626664,
+        643.5287332998707,
+        649.2822353398165,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        589.9000244140625,
+        596.5,
+        573.7000122070312,
+        575.8499755859375,
+        548287,
+        651.3981912223098,
+        631.4027934997002,
+        640.8746643699126,
+        639.219014247241,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        581.6500244140625,
+        584.3499755859375,
+        565.0,
+        570.0,
+        640979,
+        648.7688494326483,
+        628.798762382065,
+        638.095265767171,
+        629.1870877981029,
         "DOWN"
       ]
     ]

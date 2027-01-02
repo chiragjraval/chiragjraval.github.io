@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3521",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "UCOBANK",
     "companyName": "UCO Bank",
     "screenerCompanyLink": "https://www.screener.in/company/UCOBANK/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 27650.0,
+    "peRatio": 9.27,
+    "description": "UCO Bank is engaged in providing wide range of banking and financial services including Retail Banking, Corporate Banking and Treasury Operations. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 3521: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -74715,6 +74715,58 @@
         23.588172127911676,
         23.81213421726858,
         24.21973795628335,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        22.600000381469727,
+        22.6200008392334,
+        22.260000228881836,
+        22.549999237060547,
+        3261651,
+        24.104575283187877,
+        23.5360869554007,
+        23.762638727848657,
+        24.010265495799057,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        22.600000381469727,
+        22.610000610351562,
+        22.190000534057617,
+        22.229999542236328,
+        2557588,
+        24.045964511704103,
+        23.483299252602933,
+        23.702535230373663,
+        23.93923906066007,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        22.18000030517578,
+        22.489999771118164,
+        21.5,
+        21.639999389648438,
+        4607327,
+        23.984946286583085,
+        23.40552281132439,
+        23.62165147191385,
+        23.67731445650446,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        21.479999542236328,
+        21.84000015258789,
+        21.440000534057617,
+        21.760000228881836,
+        2978102,
+        23.900830751916608,
+        23.328443506333535,
+        23.548645540814558,
+        23.27408334273268,
         "DOWN"
       ]
     ]

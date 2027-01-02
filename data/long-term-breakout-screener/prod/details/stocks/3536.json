@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3536",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "UNIONBANK",
     "companyName": "Union Bank (I)",
     "screenerCompanyLink": "https://www.screener.in/company/UNIONBANK/consolidated/",
-    "marketCap": 149810.0,
-    "peRatio": 6.81,
-    "description": "Union Bank of India is engaged in the Business of Banking Services, Government Business ,Merchant Banking, Agency Business  Insurance, Mutual Funds, Wealth Management etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 3536: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20290,6 +20292,22 @@
         173.10496339625217,
         178.97124093324612,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        197.14999389648438,
+        195.0,
+        200.27000427246094,
+        191.52000427246094,
+        197.14999389648438,
+        180.10971306673105,
+        44717860,
+        67869172.86491436,
+        75.46871617233168,
+        185.02690815301855,
+        173.82712186198586,
+        178.97124093324612,
+        "UP"
       ]
     ]
   },
@@ -22507,6 +22525,12 @@
       "peakPrice": 192.3300018310547,
       "status": "BROKEN",
       "breakoutDate": "2026-11-13"
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 219.72000122070312,
+      "status": "UNBROKEN",
+      "breakoutDate": null
     }
   ],
   "breakouts": [
@@ -23535,10 +23559,10 @@
       "isLongTerm": true,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 196.44000244140625,
-      "holdWeeks": 4,
-      "returnPct": -10.509768412714005,
+      "exitDate": "2027-01-01",
+      "exitPrice": 197.14999389648438,
+      "holdWeeks": 5,
+      "returnPct": -10.186324618424258,
       "momentumScore": 84.04390079224294,
       "fundamentalsScore": 80.72289156626506,
       "fundamentalsQuarter": "2026-09-30",
@@ -24315,10 +24339,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 196.44000244140625,
-      "holdWeeks": 5,
-      "returnPct": -3.3220138387204834,
+      "exitDate": "2027-01-01",
+      "exitPrice": 197.14999389648438,
+      "holdWeeks": 6,
+      "returnPct": -2.972591403291913,
       "momentumScore": 77.18739333702837,
       "fundamentalsScore": 80.72289156626506,
       "fundamentalsQuarter": "2026-09-30",

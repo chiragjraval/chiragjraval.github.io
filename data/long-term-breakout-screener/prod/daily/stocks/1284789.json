@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1284789",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "AWFIS",
     "companyName": "AWFIS Space",
     "screenerCompanyLink": "https://www.screener.in/company/AWFIS/consolidated/",
-    "marketCap": 1712.0,
-    "peRatio": 17.2,
-    "description": "Incorporated in 2014, Awfis Space Solutions Ltd is a workspace solution provider in India [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284789: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -8325,6 +8326,58 @@
         256.12360199949643,
         260.73154240123233,
         269.119142446644,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        238.75,
+        248.1999969482422,
+        234.75,
+        241.8000030517578,
+        321805,
+        265.98707220014865,
+        255.28542152892797,
+        259.9891290934098,
+        269.119142446644,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        241.0,
+        241.0,
+        237.10000610351562,
+        240.0500030517578,
+        87206,
+        265.0071870158291,
+        254.57226798283338,
+        259.20720258197247,
+        267.0300104019232,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        240.0,
+        243.85000610351562,
+        235.5,
+        237.0,
+        259120,
+        264.1774936467188,
+        253.8243359050752,
+        258.3363318924834,
+        267.0300104019232,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        237.25,
+        237.25,
+        231.5,
+        232.75,
+        224849,
+        263.1215135037102,
+        252.94887175193503,
+        257.3329463280723,
+        261.0183076015832,
         "DOWN"
       ]
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1275227",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ETHOSLTD",
     "companyName": "Ethos",
     "screenerCompanyLink": "https://www.screener.in/company/ETHOSLTD/consolidated/",
-    "marketCap": 7186.0,
-    "peRatio": 65.0,
-    "description": "Ethos Limited (“Ethos”) was incorporated on November 5, 2007 and promoted by KDDL Limited. Ethos is India’s largest luxury and premium watch retail player",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275227: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -14732,6 +14733,58 @@
         2741.5804321098294,
         2658.7242377744637,
         2693.7388681056204,
+        2550.826724869223,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2626.0,
+        2740.0,
+        2626.0,
+        2723.800048828125,
+        15782,
+        2741.5184543800324,
+        2657.440934332328,
+        2694.9177379378757,
+        2550.826724869223,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2723.800048828125,
+        2723.800048828125,
+        2630.0,
+        2639.60009765625,
+        13812,
+        2740.8236149466243,
+        2656.3648192604724,
+        2692.7484187111454,
+        2550.826724869223,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2642.300048828125,
+        2675.0,
+        2576.39990234375,
+        2612.39990234375,
+        9777,
+        2738.2422967134235,
+        2653.228940165699,
+        2689.5974965006594,
+        2550.826724869223,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2619.699951171875,
+        2663.800048828125,
+        2586.10009765625,
+        2623.60009765625,
+        10377,
+        2735.322992874784,
+        2650.5964365378773,
+        2687.009363212643,
         2550.826724869223,
         "UP"
       ]

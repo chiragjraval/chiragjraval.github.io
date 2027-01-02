@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285169",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "544291",
     "companyName": "Rajesh Power",
     "screenerCompanyLink": "https://www.screener.in/company/544291/",
-    "marketCap": 1306.0,
-    "peRatio": 8.25,
-    "description": "Established in 1971, Rajesh Power Services Limited provides consultancy to state transmission and distribution companies,  private utilities, and industries. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285169: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -1759,6 +1760,22 @@
         51.851851851851855,
         909.5303100589659,
         831.7688180052888,
+        898.5236463715728,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        739.9500122070312,
+        739.0,
+        766.0,
+        713.0,
+        739.9500122070312,
+        860.101226972766,
+        183500,
+        215282.51207698873,
+        54.8780487804878,
+        903.9016704488104,
+        827.1112172991991,
         898.5236463715728,
         "DOWN"
       ]

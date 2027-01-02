@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1537",
     "type": "stock",
@@ -8,19 +8,18 @@
     "companyCode": "IOLCP",
     "companyName": "IOL Chemicals",
     "screenerCompanyLink": "https://www.screener.in/company/IOLCP/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 4522.0,
+    "peRatio": 21.4,
+    "description": "IOL Chemicals & Pharmaceuticals Ltd is a leading pharmaceutical (APIs) company and is a significant player in the specialty chemicals space. It serves the domestic and export market. [1] It is the largest player of Ibuprofen (pain killer) globally with a world market share of 35%. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for IOLCP.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1537: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for IOLCP.BO; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79971,6 +79970,58 @@
         172.5030130814151,
         175.59265424182007,
         176.04409629394638,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        155.35000610351562,
+        161.89999389648438,
+        154.0,
+        158.8000030517578,
+        175352,
+        179.76069451639762,
+        171.77740472528117,
+        174.93411890103334,
+        176.04409629394638,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        162.0,
+        162.0,
+        155.75,
+        156.10000610351562,
+        71425,
+        179.06419669222515,
+        171.14887904977994,
+        174.19552624230715,
+        176.04409629394638,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        160.0500030517578,
+        161.85000610351562,
+        149.14999389648438,
+        150.1999969482422,
+        193429,
+        178.38913039462872,
+        170.28617767121935,
+        173.2545250935203,
+        176.04409629394638,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        151.0,
+        151.89999389648438,
+        147.4499969482422,
+        150.89999389648438,
+        59667,
+        177.35034072803484,
+        169.3906411722791,
+        172.3778768112836,
+        171.12055413342674,
         "DOWN"
       ]
     ]

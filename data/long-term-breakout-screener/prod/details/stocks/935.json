@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:935",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "ENGINERSIN",
     "companyName": "Engineers India",
     "screenerCompanyLink": "https://www.screener.in/company/ENGINERSIN/consolidated/",
-    "marketCap": 19174.0,
+    "marketCap": 19180.0,
     "peRatio": 21.4,
     "description": "EIL is a CPSU with majority ownership of the GoI operating under the administrative control of MoPNG. The Co. provides consultancy and engineering services and undertakes turnkey contracts. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Screener weekly closes did not confirm a stable price-scale change for ENGINERSIN.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -24482,6 +24483,22 @@
         244.85648116043657,
         240.58763193272983,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        338.79998779296875,
+        333.95001220703125,
+        347.3999938964844,
+        327.0,
+        338.79998779296875,
+        259.97580362491084,
+        19102156,
+        23365084.87183646,
+        86.74812618011396,
+        271.6107906075886,
+        248.07779562473317,
+        256.9763785050818,
+        "UP"
       ]
     ]
   },
@@ -28969,16 +28986,16 @@
       "peakDate": "2026-10-01",
       "peakPrice": 321.3999938964844,
       "breakoutDate": "2026-12-24",
-      "entryDate": null,
-      "entryPrice": null,
+      "entryDate": "2027-01-01",
+      "entryPrice": 333.95001220703125,
       "weeksToBreak": 12,
       "isLongTerm": false,
       "isAth": true,
-      "status": "PENDING_ENTRY",
-      "exitDate": null,
-      "exitPrice": null,
-      "holdWeeks": null,
-      "returnPct": null,
+      "status": "OPEN",
+      "exitDate": "2027-01-01",
+      "exitPrice": 338.79998779296875,
+      "holdWeeks": 0,
+      "returnPct": 1.4523058567612157,
       "momentumScore": 80.2559010563655,
       "fundamentalsScore": 59.036144578313255,
       "fundamentalsQuarter": "2026-09-30",
@@ -29016,7 +29033,7 @@
       "boundaryDate": "1999-11-04",
       "splitRatio": 3.0,
       "observedCloseRatio": 2.777432442764231,
-      "observedAdjCloseRatio": 2.7774320427803905,
+      "observedAdjCloseRatio": 2.7774328599329956,
       "symbol": "ENGINERSIN.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 557,

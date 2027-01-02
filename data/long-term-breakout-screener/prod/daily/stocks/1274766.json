@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274766",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "ROSSARI",
     "companyName": "Rossari Biotech",
     "screenerCompanyLink": "https://www.screener.in/company/ROSSARI/consolidated/",
-    "marketCap": 2519.0,
-    "peRatio": 16.5,
-    "description": "Rossari Biotech was started in 2003. They are among the largest manufacturers of textile specialty chemicals in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274766: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -20713,6 +20714,58 @@
         443.24852231623856,
         429.08498076627893,
         435.94166166607715,
+        422.749214016942,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        458.75,
+        463.20001220703125,
+        451.95001220703125,
+        455.04998779296875,
+        19476,
+        444.03093368450493,
+        429.9816486659163,
+        436.69100778870035,
+        422.749214016942,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        450.6499938964844,
+        456.8999938964844,
+        440.25,
+        443.1000061035156,
+        50811,
+        444.53560271242566,
+        430.3843291103901,
+        436.942341055948,
+        422.749214016942,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        443.1000061035156,
+        448.0,
+        430.0,
+        430.3999938964844,
+        49063,
+        444.67146142958546,
+        430.36925738057096,
+        436.6857784222436,
+        422.749214016942,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        430.95001220703125,
+        432.1499938964844,
+        424.20001220703125,
+        429.6499938964844,
+        47677,
+        444.18042348711094,
+        430.1273261972949,
+        436.40986530358634,
         422.749214016942,
         "UP"
       ]

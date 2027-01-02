@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1274128",
     "type": "stock",
@@ -8,14 +8,16 @@
     "companyCode": "ABCAPITAL",
     "companyName": "Aditya Birla Cap",
     "screenerCompanyLink": "https://www.screener.in/company/ABCAPITAL/consolidated/",
-    "marketCap": 111075.0,
-    "peRatio": 24.9,
-    "description": "Aditya Birla Capital Limited, the holding company for the financial services businesses of the Aditya Birla Group, is a universal financial solutions group catering to the diverse financial needs of its customers across their life stages. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274128: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -7825,6 +7827,22 @@
         359.12996648217927,
         428.7217449970153,
         "DOWN"
+      ],
+      [
+        "2027-01-01",
+        408.20001220703125,
+        401.0,
+        415.8999938964844,
+        394.6000061035156,
+        408.20001220703125,
+        373.3872480838369,
+        11160263,
+        18175494.705413938,
+        47.83080260303687,
+        382.64958395199875,
+        360.520948428114,
+        428.7217449970153,
+        "DOWN"
       ]
     ]
   },
@@ -8846,6 +8864,12 @@
     {
       "peakDate": "2026-08-07",
       "peakPrice": 430.70001220703125,
+      "status": "UNBROKEN",
+      "breakoutDate": null
+    },
+    {
+      "peakDate": "2026-11-27",
+      "peakPrice": 427.45001220703125,
       "status": "UNBROKEN",
       "breakoutDate": null
     }

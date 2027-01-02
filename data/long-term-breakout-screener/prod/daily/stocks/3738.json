@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3738",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "WELCORP",
     "companyName": "Welspun Corp",
     "screenerCompanyLink": "https://www.screener.in/company/WELCORP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 61210.0,
+    "peRatio": 25.8,
+    "description": "WCL is one of the largest manufacturers of large diameter pipes globally. The company also manufactures BIS-certified Steel Billets, TMT (Thermo-Mechanically Treated) Rebars, Ductile Iron (DI) Pipes, Stainless Steel Pipes, and Tubes & Bars.  The company acquired Sintex-BAPL, a market leader in water tanks and other plastic products, to expand its building materials portfolio. It has also made strategic acquisition of specified assets of ABG Shipyard. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 0.7:1 on 2005-04-20 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for WELCORP.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 3738: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for WELCORP.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -85884,6 +85883,58 @@
         2366.400351744251,
         2269.443948670207,
         2314.006698023439,
+        2459.0573736731158,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        2266.0,
+        2300.5,
+        2254.0,
+        2294.199951171875,
+        136716,
+        2363.8160242248687,
+        2268.8383036243167,
+        2313.22996285279,
+        2459.0573736731158,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        2297.0,
+        2378.39990234375,
+        2280.300048828125,
+        2353.0,
+        376852,
+        2364.3879410138443,
+        2269.2877838283875,
+        2314.7895721526806,
+        2459.0573736731158,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        2357.0,
+        2400.0,
+        2307.0,
+        2379.800048828125,
+        1054858,
+        2365.7844923466346,
+        2270.76669426649,
+        2317.3390026105412,
+        2459.0573736731158,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        2344.60009765625,
+        2369.89990234375,
+        2294.5,
+        2345.0,
+        306388,
+        2365.945880973972,
+        2271.6974121383923,
+        2318.4237476062062,
         2459.0573736731158,
         "DOWN"
       ]

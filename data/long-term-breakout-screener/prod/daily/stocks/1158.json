@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1158",
     "type": "stock",
@@ -8,16 +8,18 @@
     "companyCode": "GMMPFAUDLR",
     "companyName": "GMM Pfaudler",
     "screenerCompanyLink": "https://www.screener.in/company/GMMPFAUDLR/consolidated/",
-    "marketCap": 6478.0,
-    "peRatio": 55.0,
-    "description": "GMM Pfaudler manufactures corrosion resistant glass-lined equipments [1] . It is a leading supplier of process equipments to the pharmaceutical and chemical industries [2] . Over the years GMMP has diversified its product portfolio to include Mixing Systems, Filtration & Drying Equipment, Engineered Systems and Heavy Engineering Equipments.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GMMPFAUDLR.BO; no automatic adjustment was applied."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Screener weekly closes did not confirm a stable price-scale change for GMMPFAUDLR.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1158: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -79018,6 +79020,58 @@
         1422.1291438037674,
         1354.0778685005255,
         1393.4098201396473,
+        1406.8690336584182,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        1608.9000244140625,
+        1610.0,
+        1440.199951171875,
+        1448.300048828125,
+        44286,
+        1429.4966283604826,
+        1357.4552050758725,
+        1395.5623781274307,
+        1406.8690336584182,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        1441.0,
+        1518.0,
+        1427.199951171875,
+        1511.550048828125,
+        21925,
+        1432.9673488169344,
+        1360.1902931580687,
+        1400.1109142333405,
+        1406.8690336584182,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        1514.0,
+        1514.0,
+        1440.0,
+        1447.8499755859375,
+        11925,
+        1436.1450998437213,
+        1363.3200855832426,
+        1401.9830342863836,
+        1406.8690336584182,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        1441.0999755859375,
+        1467.0999755859375,
+        1423.0,
+        1445.5,
+        3027,
+        1437.3590165394944,
+        1365.6604743838998,
+        1403.6895819614274,
         1406.8690336584182,
         "UP"
       ]

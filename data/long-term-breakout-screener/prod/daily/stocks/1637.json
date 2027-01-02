@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1637",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "JMFINANCIL",
     "companyName": "JM Financial",
     "screenerCompanyLink": "https://www.screener.in/company/JMFINANCIL/consolidated/",
-    "marketCap": 10230.0,
-    "peRatio": 9.98,
+    "marketCap": 10869.0,
+    "peRatio": 10.6,
     "description": "JM Financial Ltd is an integrated and diversified financial services group. Its primary businesses include mortgage lending, distressed credit, asset management. It is also engaged in investment banking and the management of private equity funds. [1]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for JMFINANCIL.NS; no automatic adjustment was applied."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -64822,6 +64823,58 @@
         110.61583164473635,
         112.22728793144974,
         115.28684943500195,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        106.75,
+        107.69999694824219,
+        105.80000305175781,
+        107.29000091552734,
+        799247,
+        113.55565555937375,
+        110.42697562148228,
+        112.03366883278612,
+        114.92216252311798,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        106.75,
+        110.04000091552734,
+        106.5,
+        109.36000061035156,
+        1913652,
+        113.41778674981114,
+        110.27297657750259,
+        111.928819098573,
+        114.92216252311798,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        109.30000305175781,
+        112.5,
+        107.91999816894531,
+        110.62000274658203,
+        4575721,
+        113.38179511256365,
+        110.18070291442191,
+        111.87749296712238,
+        114.92216252311798,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        109.9000015258789,
+        111.75,
+        109.9000015258789,
+        111.41000366210938,
+        1621955,
+        113.31780314736507,
+        110.169695016832,
+        111.8591600532003,
+        114.92216252311798,
         "DOWN"
       ]
     ]

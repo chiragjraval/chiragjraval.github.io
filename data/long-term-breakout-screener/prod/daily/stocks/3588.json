@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3588",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "VADILALIND",
     "companyName": "Vadilal Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/VADILALIND/consolidated/",
-    "marketCap": 5694.0,
-    "peRatio": 23.7,
-    "description": "Vadilal was started as a soda company in 1907, the founder Vadilal Gandhi used to make ice cream by the traditional Kothi method. Vadilal Gandhi passed on the business to his son, Ranchod Lal Gandhi, who ran a one-man operation with a hand-cranked machine, started a small retail outlet in 1926. [1] The Company is engaged in the business of manufacturing Ice-cream, Frozen Dessert, Juicy, and Candy and processing and exporting Processed Food products, such as Frozen Fruits and Vegetables, Canned Fruit Pulp, Ready-to-eat and Ready-to serve products, etc. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3588: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -80721,6 +80722,58 @@
         7158.973263411832,
         7278.011821769165,
         7113.025969386655,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        7849.9501953125,
+        7904.4501953125,
+        7716.5,
+        7851.5498046875,
+        324,
+        7405.736159655495,
+        7180.837057003525,
+        7300.503507373806,
+        7113.025969386655,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        7884.9501953125,
+        8230.9501953125,
+        7815.25,
+        8182.25,
+        1429,
+        7438.097494387142,
+        7205.7159959445635,
+        7335.081801202285,
+        7245.411182415293,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        8200.0,
+        8224.099609375,
+        8035.89990234375,
+        8106.10009765625,
+        812,
+        7468.921106739608,
+        7238.272227568062,
+        7365.3178128279305,
+        7373.619820033139,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        8159.75,
+        8224.7001953125,
+        7983.5,
+        8156.89990234375,
+        363,
+        7498.559502369918,
+        7267.496846094805,
+        7396.360247710904,
+        7373.619820033139,
         "UP"
       ]
     ]

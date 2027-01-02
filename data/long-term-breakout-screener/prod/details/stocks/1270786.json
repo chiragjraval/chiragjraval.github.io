@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1270786",
     "type": "stock",
@@ -8,15 +8,15 @@
     "companyCode": "MANAKCOAT",
     "companyName": "Manaksia Coated",
     "screenerCompanyLink": "https://www.screener.in/company/MANAKCOAT/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1547.0,
+    "peRatio": 34.0,
+    "description": "Incorporated in 2010, Manaksia Coated Metals & Industries Ltd specializes in manufacturing and exporting high-performance coated metal products. [1]",
     "dataQualityWarnings": [
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1270786: HTTP Error 429: Too Many Requests"
+      "Dropped 1 incomplete daily row(s).",
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -9842,6 +9842,22 @@
         124.84399597984326,
         132.44089337633116,
         "UP"
+      ],
+      [
+        "2027-01-01",
+        128.5,
+        140.0,
+        140.97000122070312,
+        124.26000213623047,
+        128.5,
+        132.9493785544939,
+        9369896,
+        6039920.396513505,
+        44.889267461669505,
+        142.9231179191505,
+        124.82109426048589,
+        208.60728066204675,
+        "DOWN"
       ]
     ]
   },
@@ -12094,10 +12110,10 @@
       "isLongTerm": true,
       "isAth": true,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 143.02999877929688,
-      "holdWeeks": 0,
-      "returnPct": -30.388865562100754,
+      "exitDate": "2027-01-01",
+      "exitPrice": 128.5,
+      "holdWeeks": 1,
+      "returnPct": -37.460456885882195,
       "momentumScore": 83.33333333333333,
       "fundamentalsScore": 69.14893617021276,
       "fundamentalsQuarter": "2026-09-30",
@@ -12133,10 +12149,10 @@
       "isLongTerm": false,
       "isAth": false,
       "status": "OPEN",
-      "exitDate": "2026-12-24",
-      "exitPrice": 143.02999877929688,
-      "holdWeeks": 7,
-      "returnPct": -1.3586215315193995,
+      "exitDate": "2027-01-01",
+      "exitPrice": 128.5,
+      "holdWeeks": 8,
+      "returnPct": -11.379310344827587,
       "momentumScore": 62.9757785467128,
       "fundamentalsScore": 69.14893617021276,
       "fundamentalsQuarter": "2026-09-30",

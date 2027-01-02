@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1224",
     "type": "stock",
@@ -8,15 +8,17 @@
     "companyCode": "GUJALKALI",
     "companyName": "Gujarat Alkalies",
     "screenerCompanyLink": "https://www.screener.in/company/GUJALKALI/consolidated/",
-    "marketCap": 4162.0,
-    "peRatio": 31.4,
-    "description": "Incorporated in 1973, Gujarat Alkalies and Chemicals Ltd is promoted by the Government of Gujarat, with promoter-group shareholding of 47.28% as of FY26. The company operates manufacturing complexes at Vadodara and Dahej, Gujarat, and has 50+ years of operating history in chlor-alkali and allied chemicals. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GUJALKALI.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GUJALKALI.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1224: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -90899,6 +90901,58 @@
         593.2073955469886,
         572.9727676047318,
         581.8004990910487,
+        533.4282909228278,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        564.0999755859375,
+        572.9500122070312,
+        557.5499877929688,
+        566.7000122070312,
+        48021,
+        592.4129883571864,
+        572.3679527101528,
+        581.2083231348126,
+        533.4282909228278,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        566.9000244140625,
+        575.4500122070312,
+        553.7000122070312,
+        570.5999755859375,
+        17324,
+        591.7477736061999,
+        571.6358766119912,
+        580.792309505445,
+        533.4282909228278,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        574.2000122070312,
+        576.0,
+        548.4500122070312,
+        552.1500244140625,
+        29130,
+        591.1302138569372,
+        570.7266270274829,
+        579.6690826391164,
+        533.4282909228278,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        548.2000122070312,
+        565.75,
+        543.0499877929688,
+        558.4000244140625,
+        46335,
+        590.1349113527435,
+        569.6412686261294,
+        578.8350019244084,
         533.4282909228278,
         "UP"
       ]

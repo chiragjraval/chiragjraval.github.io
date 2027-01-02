@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:3154",
     "type": "stock",
@@ -8,16 +8,15 @@
     "companyCode": "SPMLINFRA",
     "companyName": "SPML Infra",
     "screenerCompanyLink": "https://www.screener.in/company/SPMLINFRA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1166.0,
+    "peRatio": 12.7,
+    "description": "Incorporated in 1981, SPML Infra Ltd is in the business of infrastructure development [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3154: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "weekly": {
     "columns": [
       "date",
@@ -20481,6 +20480,22 @@
         24.522301544560897,
         183.81720817824126,
         165.37868709469976,
+        177.28737312095794,
+        "DOWN"
+      ],
+      [
+        "2027-01-01",
+        136.75999450683594,
+        139.83999633789062,
+        150.0,
+        135.00999450683594,
+        136.75999450683594,
+        171.25674096608947,
+        5795290,
+        2805052.145736383,
+        25.34763170872912,
+        182.49104315164357,
+        164.18775797360706,
         177.28737312095794,
         "DOWN"
       ]

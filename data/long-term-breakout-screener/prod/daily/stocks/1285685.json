@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285685",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "EPACKPEB",
     "companyName": "EPack PrefabTech",
     "screenerCompanyLink": "https://www.screener.in/company/EPACKPEB/consolidated/",
-    "marketCap": 2014.0,
-    "peRatio": 21.2,
-    "description": "Incorporated in February 1999, Epack Prefab Technologies Limited is one of India’s leading players in the pre-engineered building (PEB) and prefabricated construction industry. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285685: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3968,6 +3969,58 @@
         217.31093206072148,
         206.99022577596438,
         212.1611040259977,
+        187.24919265521334,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        209.0,
+        209.0,
+        199.3000030517578,
+        201.8000030517578,
+        6636,
+        216.98501315637947,
+        206.68864841423078,
+        211.7547863407334,
+        187.24919265521334,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        203.89999389648438,
+        203.89999389648438,
+        199.0,
+        199.6999969482422,
+        6490,
+        216.4718751461875,
+        206.3871327901433,
+        211.28204950181217,
+        187.24919265521334,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        199.6999969482422,
+        199.6999969482422,
+        192.85000610351562,
+        193.75,
+        13762,
+        215.81415443254258,
+        205.85626507694224,
+        210.59451814879992,
+        187.24919265521334,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        193.6999969482422,
+        193.75,
+        189.0500030517578,
+        191.5500030517578,
+        12741,
+        214.94889347440366,
+        205.19719597791538,
+        209.84767441950416,
         187.24919265521334,
         "UP"
       ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1273482",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "MBAPL",
     "companyName": "M B Agro Prod.",
     "screenerCompanyLink": "https://www.screener.in/company/MBAPL/",
-    "marketCap": 8964.0,
-    "peRatio": 44.3,
-    "description": "Madhya Bharat Agro Products Ltd, part of Ostwal Group, is engaged in the business of manufacturing fertiliser and chemical products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Screener weekly closes did not confirm a stable price-scale change for MBAPL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for MBAPL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273482: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -33051,6 +33052,58 @@
         184.17531219194964,
         186.60922577403466,
         181.5541038639254,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        192.10000610351562,
+        195.2100067138672,
+        191.36000061035156,
+        194.2100067138672,
+        1069636,
+        189.81318532054178,
+        184.4570646789458,
+        186.90729561481243,
+        181.5541038639254,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        194.52999877929688,
+        199.7899932861328,
+        193.75999450683594,
+        198.2899932861328,
+        1180182,
+        190.20443269174143,
+        184.82188545651013,
+        187.35367591564852,
+        183.27475906555742,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        198.6999969482422,
+        200.27999877929688,
+        194.0,
+        195.1699981689453,
+        1004069,
+        190.5995529304691,
+        185.18181151703914,
+        187.6601983569543,
+        183.27475906555742,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        195.0,
+        205.99000549316406,
+        194.0500030517578,
+        204.6999969482422,
+        2258258,
+        191.20310008979047,
+        185.52958373408694,
+        188.32842575269112,
+        183.80721365657809,
         "UP"
       ]
     ]

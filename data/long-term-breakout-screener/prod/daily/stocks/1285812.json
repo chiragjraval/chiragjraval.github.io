@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1285812",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "SKFINDUS",
     "companyName": "SKF India Indus.",
     "screenerCompanyLink": "https://www.screener.in/company/SKFINDUS/",
-    "marketCap": 13681.0,
-    "peRatio": 34.3,
-    "description": "SKF India Industrial Ltd is in the business of manufacturing and dealing in products, solutions, and services related to rolling bearings, seals, mechatronics, and lubrication systems. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285812: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -3383,6 +3384,58 @@
         2689.2429628989894,
         2594.606281931256,
         2640.8405554741357,
+        2544.393888426526,
+        "UP"
+      ],
+      [
+        "2026-12-28",
+        2709.10009765625,
+        2740.0,
+        2672.199951171875,
+        2730.60009765625,
+        30604,
+        2691.2334349421662,
+        2597.649170921084,
+        2644.3605375204934,
+        2544.393888426526,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        2741.5,
+        2780.800048828125,
+        2686.800048828125,
+        2721.300048828125,
+        53575,
+        2694.7458511729883,
+        2601.145283780184,
+        2647.377773258048,
+        2544.393888426526,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        2715.0,
+        2749.699951171875,
+        2616.0,
+        2629.5,
+        14997,
+        2696.9009139180425,
+        2601.727821671157,
+        2646.6766841106732,
+        2544.393888426526,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        2635.0,
+        2651.89990234375,
+        2550.0,
+        2574.300048828125,
+        33645,
+        2695.13616836611,
+        2599.699279644837,
+        2643.8383846878282,
         2544.393888426526,
         "UP"
       ]

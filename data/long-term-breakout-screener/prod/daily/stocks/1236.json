@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1236",
     "type": "stock",
@@ -8,16 +8,17 @@
     "companyCode": "GIPCL",
     "companyName": "Guj Inds. Power",
     "screenerCompanyLink": "https://www.screener.in/company/GIPCL/",
-    "marketCap": 2198.0,
-    "peRatio": 4.22,
-    "description": "Incorporated in 1985, Gujarat Industries is a Public Limited company of the Government of Gujarat. The company is engaged in the business of Electrical Power Generation with a present installed generation capacity of 1184.40MW. The Company has a diversified portfolio of Thermal (Gas and Lignite), Wind, and Solar Power Plant Assets in the State of Gujarat. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1236: HTTP Error 429: Too Many Requests"
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -87469,6 +87470,58 @@
         154.88962730364113,
         156.57627123887923,
         151.81169243694424,
+        "DOWN"
+      ],
+      [
+        "2026-12-28",
+        141.14999389648438,
+        142.10000610351562,
+        140.14999389648438,
+        141.64999389648438,
+        5638,
+        158.1782286834193,
+        154.31160246414478,
+        155.99092702937355,
+        150.02302731312287,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        141.64999389648438,
+        142.35000610351562,
+        140.3000030517578,
+        140.39999389648438,
+        4587,
+        157.55751407244267,
+        153.7621279773845,
+        155.37951788690734,
+        149.94823007497465,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        140.89999389648438,
+        142.10000610351562,
+        136.5,
+        137.0500030517578,
+        6776,
+        156.9513372893475,
+        153.08518178219293,
+        154.66071338356815,
+        148.74090783041663,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        137.35000610351562,
+        140.14999389648438,
+        136.64999389648438,
+        139.75,
+        5479,
+        156.29246107786267,
+        152.44066461020438,
+        154.075979525389,
+        147.9468081972773,
         "DOWN"
       ]
     ]

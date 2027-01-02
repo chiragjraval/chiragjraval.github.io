@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:2849",
     "type": "stock",
@@ -8,18 +8,17 @@
     "companyCode": "SALSTEEL",
     "companyName": "S.A.L Steel",
     "screenerCompanyLink": "https://www.screener.in/company/SALSTEEL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1299.0,
+    "peRatio": 318.0,
+    "description": "Incorporated in 2003, SAL Steel Ltd does manufacturing of Sponge Iron, Ferro Alloys and Power [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 2849: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 malformed or conflicting daily row(s)."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -70897,6 +70896,58 @@
         87.59324933557491,
         83.58016102398243,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        85.0,
+        85.37999725341797,
+        81.30999755859375,
+        83.56999969482422,
+        213823,
+        90.27788616914404,
+        85.39972103579916,
+        87.4354748398592,
+        97.91320763023325,
+        "DOWN"
+      ],
+      [
+        "2026-12-29",
+        83.25,
+        84.0,
+        82.5,
+        82.95999908447266,
+        55712,
+        90.03169455466781,
+        85.28600648537567,
+        87.25996598670679,
+        96.81138920180464,
+        "DOWN"
+      ],
+      [
+        "2026-12-30",
+        83.0,
+        83.9000015258789,
+        81.0,
+        81.69000244140625,
+        176231,
+        89.79123600451923,
+        85.11792779967466,
+        87.04153604375384,
+        95.52525150232731,
+        "DOWN"
+      ],
+      [
+        "2026-12-31",
+        81.9000015258789,
+        89.19999694824219,
+        80.4800033569336,
+        88.2300033569336,
+        351351,
+        89.76805015917503,
+        84.93604840976325,
+        87.088142605055,
+        95.52525150232731,
+        "DOWN"
       ]
     ]
   },

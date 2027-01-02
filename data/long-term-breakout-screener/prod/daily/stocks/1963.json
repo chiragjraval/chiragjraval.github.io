@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-29T13:28:01",
+  "generatedAt": "2027-01-02T07:09:55",
   "entity": {
     "id": "stock:1963",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "MTNL",
     "companyName": "M T N L",
     "screenerCompanyLink": "https://www.screener.in/company/MTNL/consolidated/",
-    "marketCap": 1458.0,
+    "marketCap": 1438.0,
     "peRatio": null,
     "description": "Mahanagar Telephone Nigam Ltd is a Government of India-controlled telecom and infrastructure-asset company serving Delhi and Mumbai through landline, broadband/FTTH, mobile, leased-line and enterprise services. [1] [2]",
     "dataQualityWarnings": [
+      "Dropped 1 incomplete daily row(s).",
       "Dropped 34 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short."
     ]
   },
-  "asOfWeek": "2026-12-24",
+  "asOfWeek": "2027-01-01",
   "daily": {
     "columns": [
       "date",
@@ -100638,6 +100639,58 @@
         24.603460901551525,
         22.469777399527295,
         "UP"
+      ],
+      [
+        "2026-12-28",
+        23.549999237060547,
+        23.700000762939453,
+        23.100000381469727,
+        23.239999771118164,
+        616120,
+        25.23863031394328,
+        24.167253756902877,
+        24.549991837612964,
+        22.469777399527295,
+        "UP"
+      ],
+      [
+        "2026-12-29",
+        23.229999542236328,
+        23.489999771118164,
+        23.010000228881836,
+        23.06999969482422,
+        566706,
+        25.170056567165823,
+        24.121871265607933,
+        24.491952930052623,
+        22.469777399527295,
+        "UP"
+      ],
+      [
+        "2026-12-30",
+        23.079999923706055,
+        23.5,
+        22.229999542236328,
+        22.489999771118164,
+        793020,
+        25.104564152767164,
+        24.047680217632575,
+        24.413444963035584,
+        22.469777399527295,
+        "UP"
+      ],
+      [
+        "2026-12-31",
+        22.549999237060547,
+        22.59000015258789,
+        22.0,
+        22.3700008392334,
+        712707,
+        25.005953799818958,
+        23.967379032627377,
+        24.33330989935707,
+        25.039448244712872,
+        "DOWN"
       ]
     ]
   },
