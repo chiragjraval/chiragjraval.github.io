@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2906",
@@ -9,9 +9,9 @@
     "companyCode": "AEROENTER",
     "companyName": "Aeroflex Enter.",
     "screenerCompanyLink": "https://www.screener.in/company/AEROENTER/consolidated/",
-    "marketCap": 1366.0,
-    "peRatio": 8.25,
-    "description": "Incorporated in 1985, Aeroflex Enterprises Ltd, is in the business of general trading of merchandise, manufacturing of goods, leasing of assets, and financing [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "AEROENTER.BO",
   "selectedExchange": "BSE",
@@ -100710,7 +100710,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "Dropped 4 malformed or conflicting daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s)."
+    "NSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 2906: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

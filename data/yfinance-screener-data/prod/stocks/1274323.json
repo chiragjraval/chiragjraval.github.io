@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274323",
@@ -9,9 +9,9 @@
     "companyCode": "LEMONTREE",
     "companyName": "Lemon Tree Hotel",
     "screenerCompanyLink": "https://www.screener.in/company/LEMONTREE/consolidated/",
-    "marketCap": 9021.0,
-    "peRatio": 33.8,
-    "description": "Lemon Tree Hotels Ltd is largest mid-priced and the third largest overall hotel chain in India. It operate in the upscale segment and in the mid-priced sector, consisting of the upper-midscale, midscale and economy segments. It delivers differentiated yet superior service offerings, with a value-for-money proposition. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "LEMONTREE.NS",
   "selectedExchange": "NSE",
@@ -36201,7 +36201,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1274323: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

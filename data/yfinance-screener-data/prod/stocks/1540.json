@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1540",
@@ -9,9 +9,9 @@
     "companyCode": "IPCALAB",
     "companyName": "Ipca Labs.",
     "screenerCompanyLink": "https://www.screener.in/company/IPCALAB/consolidated/",
-    "marketCap": 45723.0,
-    "peRatio": 31.7,
-    "description": "Ipca Laboratories is an integrated pharmaceutical company manufacturing branded and generic formulations, APIs and intermediates. Indian branded formulations are its core profit engine, complemented by formulation exports across Europe, Africa, the Americas, Asia, CIS and Australasia. The consolidated business includes Unichem Laboratories and its US, Brazil, Europe and South Africa operations. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "IPCALAB.BO",
   "selectedExchange": "BSE",
@@ -135797,7 +135797,8 @@
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 25 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for IPCALAB.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for IPCALAB.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1540: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

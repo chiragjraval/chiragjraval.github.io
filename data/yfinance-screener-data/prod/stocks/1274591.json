@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274591",
@@ -9,9 +9,9 @@
     "companyCode": "ATGL",
     "companyName": "Adani Total Gas",
     "screenerCompanyLink": "https://www.screener.in/company/ATGL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 49728.0,
+    "peRatio": 81.1,
+    "description": "AGL is engaged in City Gas Distribution (CGD) business and supplies natural gas to domestic, commercial, industrial and vehicle users."
   },
   "selectedSymbol": "ATGL.NS",
   "selectedExchange": "NSE",
@@ -33803,8 +33803,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s).",
-    "Failed to fetch Screener market cap for company 1274591: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 malformed or conflicting daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:517",
@@ -9,9 +9,9 @@
     "companyCode": "BLUEDART",
     "companyName": "Blue Dart Expres",
     "screenerCompanyLink": "https://www.screener.in/company/BLUEDART/consolidated/",
-    "marketCap": 10654.0,
-    "peRatio": 30.7,
-    "description": "Blue Dart Express Limited, incorporated in 1988, is involved in transportation and door-to-door distribution of time-sensitive shipments, through an integrated ground and air transportation network. The company is regarded as South Asia’s leading courier and integrated air express package distribution company. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "BLUEDART.BO",
   "selectedExchange": "BSE",
@@ -109598,7 +109598,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for BLUEDART.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for BLUEDART.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 517: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

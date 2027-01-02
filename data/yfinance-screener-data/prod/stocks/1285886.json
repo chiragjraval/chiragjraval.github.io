@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285886",
@@ -9,9 +9,9 @@
     "companyCode": "FRACTAL",
     "companyName": "Fractal Analyt.",
     "screenerCompanyLink": "https://www.screener.in/company/FRACTAL/consolidated/",
-    "marketCap": 14658.0,
-    "peRatio": 39.0,
-    "description": "Incorporated in 2000, Fractal Analytics Ltd is in the business of offering Analytics and AI based solutions [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "FRACTAL.NS",
   "selectedExchange": "NSE",
@@ -3795,7 +3795,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1285886: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

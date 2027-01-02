@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285805",
@@ -9,9 +9,9 @@
     "companyCode": "WAKEFIT",
     "companyName": "Wakefit Innovati",
     "screenerCompanyLink": "https://www.screener.in/company/WAKEFIT/",
-    "marketCap": 4977.0,
-    "peRatio": 25.3,
-    "description": "Incorporated in 2016, Wakefit Innovations Limited is a Indian D2C (Direct-to-Consumer) home and sleep solutions company. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "WAKEFIT.NS",
   "selectedExchange": "NSE",
@@ -4465,7 +4465,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1285805: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

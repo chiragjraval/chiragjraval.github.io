@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1667",
@@ -9,9 +9,9 @@
     "companyCode": "JYOTHYLAB",
     "companyName": "Jyothy Labs",
     "screenerCompanyLink": "https://www.screener.in/company/JYOTHYLAB/",
-    "marketCap": 6779.0,
-    "peRatio": 32.8,
-    "description": "Jyothy Labs Limited was founded in 1983 by Mr. M. P. Ramachandran in Thrissur, Kerala.  JLL is renowned brand in the domestic FMCG industry.It has a diversified product portfolio spanning four major categories of fabric care, dishwashing, household insecticides (HI) and personal care and an established market position in the post-wash (under Ujala brand) and the dishwashing segments (under Pril and Exo brands). [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JYOTHYLAB.NS",
   "selectedExchange": "NSE",
@@ -78473,7 +78473,8 @@
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for JYOTHYLAB.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for JYOTHYLAB.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1667: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

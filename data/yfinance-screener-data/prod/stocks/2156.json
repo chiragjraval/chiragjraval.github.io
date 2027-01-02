@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2156",
@@ -9,9 +9,9 @@
     "companyCode": "MCX",
     "companyName": "Multi Comm. Exc.",
     "screenerCompanyLink": "https://www.screener.in/company/MCX/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 102583.0,
+    "peRatio": 57.0,
+    "description": "The MCX) commenced operation in Nov,03 is India’s first listed, national-level, electronic exchange, and India’s leading commodity derivatives exchange which offers the benefits of fair price discovery and price risk management to the Indian commodity market ecosystem. The Exchange operates under SEBI. [1]"
   },
   "selectedSymbol": "MCX.NS",
   "selectedExchange": "NSE",
@@ -60906,8 +60906,7 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for MCX.NS; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 2156: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for MCX.NS; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:3590",
@@ -9,9 +9,9 @@
     "companyCode": "VAIBHAVGBL",
     "companyName": "Vaibhav Global",
     "screenerCompanyLink": "https://www.screener.in/company/VAIBHAVGBL/consolidated/",
-    "marketCap": 2532.0,
-    "peRatio": 9.08,
-    "description": "Vaibhav Global Limited (VGL), through its distinctive business model, has created a niche for itself in the global retail space, especially in the jewellery, accessories and lifestyle product segments of two of the largest economies of the world - the US and UK. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "VAIBHAVGBL.BO",
   "selectedExchange": "BSE",
@@ -111393,7 +111393,8 @@
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 2 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for VAIBHAVGBL.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for VAIBHAVGBL.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 3590: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

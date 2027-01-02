@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285570",
@@ -9,9 +9,9 @@
     "companyCode": "CPPLUS",
     "companyName": "Aditya Infotech",
     "screenerCompanyLink": "https://www.screener.in/company/CPPLUS/consolidated/",
-    "marketCap": 55144.0,
-    "peRatio": 89.3,
-    "description": "Aditya Infotech Limited (AIL) manufactures and provides video security and surveillance products, solutions, and services under the brand name 'CP Plus'. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "CPPLUS.NS",
   "selectedExchange": "NSE",
@@ -5980,7 +5980,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s)."
+    "BSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 1285570: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

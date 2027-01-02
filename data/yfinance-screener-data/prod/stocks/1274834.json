@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274834",
@@ -9,9 +9,9 @@
     "companyCode": "RAILTEL",
     "companyName": "Railtel Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/RAILTEL/",
-    "marketCap": 6847.0,
-    "peRatio": 18.4,
-    "description": "RailTel was incorporated in 2000, with the objective of creating nationwide broadband and VPN services, telecom, and multimedia network, to modernize the train control operation and safety system of Indian Railways. It is a **\"Navratna\" **PSU of the Government of India. At present, RailTel's network passes through around 6,000 stations across the country, covering all major commercial centers. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "RAILTEL.NS",
   "selectedExchange": "NSE",
@@ -24080,7 +24080,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s)."
+    "BSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 1274834: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

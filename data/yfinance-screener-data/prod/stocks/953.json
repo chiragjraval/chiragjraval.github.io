@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:953",
@@ -9,9 +9,9 @@
     "companyCode": "ESABINDIA",
     "companyName": "Esab India",
     "screenerCompanyLink": "https://www.screener.in/company/ESABINDIA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 7618.0,
+    "peRatio": 37.9,
+    "description": "ESAB India Ltd is a leading supplier of welding and cutting products in India. It is a subsidiary of ESAB Group which was ultimately owned by the Colfax Corporation of USA. [1]"
   },
   "selectedSymbol": "ESABINDIA.NS",
   "selectedExchange": "NSE",
@@ -101328,8 +101328,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE history quality issue: too_short.",
-    "Failed to fetch Screener market cap for company 953: HTTP Error 429: Too Many Requests"
+    "BSE history quality issue: too_short."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

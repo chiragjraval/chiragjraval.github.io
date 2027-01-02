@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2243",
@@ -9,9 +9,9 @@
     "companyCode": "MONARCH",
     "companyName": "Monarch Networth",
     "screenerCompanyLink": "https://www.screener.in/company/MONARCH/consolidated/",
-    "marketCap": 2499.0,
-    "peRatio": 13.0,
-    "description": "Monarch Networth Capital is an integrated financial-services group offering retail and institutional broking, margin-trading and loan-against-securities facilities, wealth and financial-product distribution, investment banking, AIF and PMS fund management and emerging mutual-fund and IFSC asset-management services. [1] [2]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "MONARCH.BO",
   "selectedExchange": "BSE",
@@ -102408,7 +102408,8 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for MONARCH.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for MONARCH.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 2243: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:615823",
@@ -9,9 +9,9 @@
     "companyCode": "JPOLYINVST",
     "companyName": "Jindal Poly Inve",
     "screenerCompanyLink": "https://www.screener.in/company/JPOLYINVST/consolidated/",
-    "marketCap": 1263.0,
-    "peRatio": 1.64,
-    "description": "Incorporated in 2012, Jindal Poly Investment and Finance Company Ltd is in the business of investment and holding investment mainly in its group companies [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JPOLYINVST.NS",
   "selectedExchange": "NSE",
@@ -54247,7 +54247,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 615823: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

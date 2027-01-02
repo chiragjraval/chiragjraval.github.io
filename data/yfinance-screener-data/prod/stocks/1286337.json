@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286337",
@@ -9,9 +9,9 @@
     "companyCode": "LALBABA",
     "companyName": "Lalbaba Engineering",
     "screenerCompanyLink": "https://www.screener.in/company/LALBABA/consolidated/",
-    "marketCap": 6654.0,
-    "peRatio": 112.0,
-    "description": "Incorporated in 2006, Lalbaba Engineering is an engineering solutions company, specializing in high-performance seamless tubes, precision forgings, and integrated rail systems. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "LALBABA.BO",
   "selectedExchange": "BSE",
@@ -269,7 +269,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE history quality issue: too_short."
+    "NSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1286337: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

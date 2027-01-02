@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1697",
@@ -9,9 +9,9 @@
     "companyCode": "KICL",
     "companyName": "Kalyani Invest.",
     "screenerCompanyLink": "https://www.screener.in/company/KICL/consolidated/",
-    "marketCap": 1778.0,
-    "peRatio": 32.1,
-    "description": "Kalyani Investment Co. Ltd. is a part of the Kalyani Group and is a Core Investment Company holding more than 60% of its net assets in the form of investments in equity shares of Group Companies, while more than 90% of its net assets in the form of investments in equity/preference shares of or debentures/debts in Group Companies. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "KICL.BO",
   "selectedExchange": "BSE",
@@ -111238,7 +111238,8 @@
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 11 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for KICL.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for KICL.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1697: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

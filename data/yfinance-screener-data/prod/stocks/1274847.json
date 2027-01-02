@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274847",
@@ -9,9 +9,9 @@
     "companyCode": "ANURAS",
     "companyName": "Anupam Rasayan",
     "screenerCompanyLink": "https://www.screener.in/company/ANURAS/consolidated/",
-    "marketCap": 14871.0,
-    "peRatio": 82.4,
-    "description": "Anupam Rasayan India Ltd is engaged in manufacturing of specialty chemicals, which are sold in local as well as exported to other countries. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "ANURAS.NS",
   "selectedExchange": "NSE",
@@ -24014,7 +24014,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1274847: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1082",
@@ -9,9 +9,9 @@
     "companyCode": "GALLANTT",
     "companyName": "Gallantt Ispat L",
     "screenerCompanyLink": "https://www.screener.in/company/GALLANTT/consolidated/",
-    "marketCap": 12707.0,
-    "peRatio": 31.2,
-    "description": "Incorporated in 2005,Gallantt Ispat Limited is a leading Iron and Steel manufacturing Company located in Eastern Uttar Pradesh. The Co is engaged in the business of Iron & Steel, Agro, Power and Real Estate. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "GALLANTT.NS",
   "selectedExchange": "NSE",
@@ -85580,7 +85580,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE history quality issue: too_short."
+    "BSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1082: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

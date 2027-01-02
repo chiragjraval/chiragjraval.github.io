@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1340",
@@ -9,9 +9,9 @@
     "companyCode": "ALGOQUANT",
     "companyName": "Algoquant Fin",
     "screenerCompanyLink": "https://www.screener.in/company/ALGOQUANT/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 1850.0,
+    "peRatio": 41.8,
+    "description": "Incorporated in 1983, Algoquant Fintech Ltd is in the business of trading in financial instruments [1]"
   },
   "selectedSymbol": "ALGOQUANT.BO",
   "selectedExchange": "BSE",
@@ -101290,8 +101290,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "Dropped 5 malformed or conflicting daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1340: HTTP Error 429: Too Many Requests"
+    "NSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

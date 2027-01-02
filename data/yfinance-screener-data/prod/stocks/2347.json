@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2347",
@@ -9,9 +9,9 @@
     "companyCode": "ORCHPHARMA",
     "companyName": "Orchid Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/ORCHPHARMA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 6002.0,
+    "peRatio": 115.0,
+    "description": "Orchid Pharma is a pharmaceutical company engaged in the development and manufacture of active pharmaceutical ingredients (APIs) and finished dosage forms. It is also engaged in research of new drugs. [1]"
   },
   "selectedSymbol": "ORCHPHARMA.BO",
   "selectedExchange": "BSE",
@@ -102693,8 +102693,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for ORCHPHARMA.BO; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 2347: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for ORCHPHARMA.BO; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

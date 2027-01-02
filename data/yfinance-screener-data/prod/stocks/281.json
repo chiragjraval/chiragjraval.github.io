@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:281",
@@ -101369,7 +101369,7 @@
         "boundaryDate": "2005-07-29",
         "splitRatio": 2.0,
         "observedCloseRatio": 1.9083191615282675,
-        "observedAdjCloseRatio": 1.9083194567503625,
+        "observedAdjCloseRatio": 1.9083190484875356,
         "symbol": "ASHOKLEY.NS",
         "source": "Yahoo Stock Splits",
         "affectedBars": 799,
@@ -101406,7 +101406,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE history quality issue: too_short."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

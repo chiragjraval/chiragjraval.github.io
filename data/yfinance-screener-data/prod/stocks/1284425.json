@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284425",
@@ -9,9 +9,9 @@
     "companyCode": "KHAZANCHI",
     "companyName": "Khazanchi Jewell",
     "screenerCompanyLink": "https://www.screener.in/company/KHAZANCHI/",
-    "marketCap": 1547.0,
-    "peRatio": 14.4,
-    "description": "Incorporated in 1996, Khazanchi Jewellers Ltd is in the business of buying and selling of Gold ornaments, Gold bullion and Silver bullion [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "KHAZANCHI.BO",
   "selectedExchange": "BSE",
@@ -14095,7 +14095,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "Dropped 2 malformed or conflicting daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s)."
+    "NSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1284425: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

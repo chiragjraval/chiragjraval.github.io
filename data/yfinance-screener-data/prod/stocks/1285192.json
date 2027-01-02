@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285192",
@@ -9,9 +9,9 @@
     "companyCode": "IGIL",
     "companyName": "International Gemological",
     "screenerCompanyLink": "https://www.screener.in/company/IGIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 20385.0,
+    "peRatio": 30.6,
+    "description": "International Gemological Institute Ltd is world's largest independent certification and acccreditation services provider in the fields of diamond, gemstone and jewellery [1]"
   },
   "selectedSymbol": "IGIL.BO",
   "selectedExchange": "BSE",
@@ -8536,8 +8536,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1285192: HTTP Error 429: Too Many Requests"
+    "NSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274192",
@@ -9,9 +9,9 @@
     "companyCode": "NIACL",
     "companyName": "New India Assura",
     "screenerCompanyLink": "https://www.screener.in/company/NIACL/consolidated/",
-    "marketCap": null,
+    "marketCap": 22228.0,
     "peRatio": null,
-    "description": null
+    "description": "New India Assurance Company Ltd is India's largest non-life insurance company. It is promoted by the Government of India (GoI) holding ~86% stake. It was established by Sir Dorabji Tata in 1919 and was nationalised in 1973. Post nationalisation, it became one of 4 subsidiaries of General Insurance Company of India (GIC) but gained autonomy after GIC became a re-insurance company in 1999. [1]"
   },
   "selectedSymbol": "NIACL.NS",
   "selectedExchange": "NSE",
@@ -37885,8 +37885,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for NIACL.NS; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 1274192: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for NIACL.NS; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

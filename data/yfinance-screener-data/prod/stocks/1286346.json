@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286346",
@@ -9,9 +9,9 @@
     "companyCode": "SILLVERTON",
     "companyName": "Sillverton Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/SILLVERTON/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 1888.0,
+    "peRatio": 18.6,
+    "description": "Incorporated on May 15, 1995, Silverton Industries is engaged in the manufacturing and marketing of eco-friendly specialty paper and paper-based packaging solutions. [1]"
   },
   "selectedSymbol": "SILLVERTON.BO",
   "selectedExchange": "BSE",
@@ -201,8 +201,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE history quality issue: too_short.",
-    "Failed to fetch Screener market cap for company 1286346: HTTP Error 429: Too Many Requests"
+    "NSE history quality issue: too_short."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

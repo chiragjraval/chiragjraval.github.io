@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:891",
@@ -9,9 +9,9 @@
     "companyCode": "EIHOTEL",
     "companyName": "EIH",
     "screenerCompanyLink": "https://www.screener.in/company/EIHOTEL/consolidated/",
-    "marketCap": 21972.0,
-    "peRatio": 29.1,
-    "description": "EIH is primarily engaged in owning and managing premium luxury hotels and cruisers under the luxury Oberoi, Trident and Maidens brands. The Company is also engaged in flight catering, airport restaurants, project management and corporate air charters.(Source : 202003 Annual Report Page No:124)"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "EIHOTEL.NS",
   "selectedExchange": "NSE",
@@ -128243,7 +128243,7 @@
         "boundaryDate": "1996-11-06",
         "splitRatio": 1.5,
         "observedCloseRatio": 1.5013919216826737,
-        "observedAdjCloseRatio": 1.5013916600169388,
+        "observedAdjCloseRatio": 1.5013920843420285,
         "symbol": "EIHOTEL.NS",
         "source": "Yahoo Stock Splits",
         "affectedBars": 176,
@@ -128257,7 +128257,8 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 46 malformed or conflicting daily row(s).",
     "BSE history quality issue: too_short.",
-    "Screener weekly closes did not confirm a stable price-scale change for EIHOTEL.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for EIHOTEL.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 891: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

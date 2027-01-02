@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1443",
@@ -9,9 +9,9 @@
     "companyCode": "INDHOTEL",
     "companyName": "Indian Hotels Co",
     "screenerCompanyLink": "https://www.screener.in/company/INDHOTEL/consolidated/",
-    "marketCap": 129675.0,
-    "peRatio": 64.5,
-    "description": "IHCL is one of India’s leading hospitality companies. IHCL and its subsidiaries comprise diversified portfolio across luxury, upscale/upper upscale and lean luxury/midscale  segments. IHCL’s operations are spread across four continents, 12 countries and over 100 cities. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "INDHOTEL.NS",
   "selectedExchange": "NSE",
@@ -101381,7 +101381,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE history quality issue: too_short.",
-    "Screener weekly closes did not confirm a stable price-scale change for INDHOTEL.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for INDHOTEL.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1443: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

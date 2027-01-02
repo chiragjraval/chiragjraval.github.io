@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285737",
@@ -9,9 +9,9 @@
     "companyCode": "CANHLIFE",
     "companyName": "Canara HSBC",
     "screenerCompanyLink": "https://www.screener.in/company/CANHLIFE/",
-    "marketCap": 11250.0,
-    "peRatio": 84.2,
-    "description": "Canara HSBC Life Insurance is an Indian life insurance company, headquartered in Gurugram. In 2008, Canara HSBC Life Insurance  was a JV between Canara Bank (51%), HSBC Insurance (Asia Pacific) Holdings Limited (26%) and PNB (23%). In 2022, the company renamed itself as Canara HSBC Life Insurance after the exit of its third partner, PNB. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "CANHLIFE.NS",
   "selectedExchange": "NSE",
@@ -5149,7 +5149,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1285737: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

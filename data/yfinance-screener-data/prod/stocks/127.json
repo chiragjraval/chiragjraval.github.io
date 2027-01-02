@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:127",
@@ -9,9 +9,9 @@
     "companyCode": "ALICON",
     "companyName": "Alicon Cast.",
     "screenerCompanyLink": "https://www.screener.in/company/ALICON/consolidated/",
-    "marketCap": 1795.0,
-    "peRatio": 43.9,
-    "description": "Alicon Castalloy manufactures aluminium castings including cylinder heads, support brackets, intake manifolds, crankshafts, and engine brackets for the auto industry. It has a presence in 18 countries and is a part of Alicon Group. The co. was established as Enkei Castalloy Ltd, a joint venture between Pegasus Castalloy Ltd and Enkei Corporation (now Alicon Castalloy), in Japan; one of the largest manufacturers of alloy wheels in the world. [1] [2] [3]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "ALICON.BO",
   "selectedExchange": "BSE",
@@ -101331,7 +101331,8 @@
     "Dropped 1 malformed or conflicting daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 4 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for ALICON.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for ALICON.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 127: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

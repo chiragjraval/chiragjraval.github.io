@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286290",
@@ -9,9 +9,9 @@
     "companyCode": "IGLSPIRITS",
     "companyName": "IGL Spirits",
     "screenerCompanyLink": "https://www.screener.in/company/IGLSPIRITS/",
-    "marketCap": 3946.0,
-    "peRatio": 15.9,
-    "description": "Incorporated in 2024, IGL Spirits Ltd is in the potable spirits and biofuels business. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "IGLSPIRITS.NS",
   "selectedExchange": "NSE",
@@ -795,7 +795,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1286290: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

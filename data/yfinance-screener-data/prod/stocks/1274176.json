@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274176",
@@ -9,9 +9,9 @@
     "companyCode": "GODREJAGRO",
     "companyName": "Godrej Agrovet",
     "screenerCompanyLink": "https://www.screener.in/company/GODREJAGRO/consolidated/",
-    "marketCap": 11452.0,
-    "peRatio": 23.3,
-    "description": "Godrej Agrovet Limited is a diversified, Research & Development focused agri-business company, dedicated to improving the productivity of Indian farmers by innovating products and services that sustainably increase crop and livestock yields. It holds leading market positions in the different businesses in which it operates - Animal Feed, Crop Protection, Oil Palm, Dairy and Poultry and Processed Foods. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "GODREJAGRO.NS",
   "selectedExchange": "NSE",
@@ -38196,7 +38196,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s)."
+    "BSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 1274176: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

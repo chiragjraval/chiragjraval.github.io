@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1039",
@@ -9,9 +9,9 @@
     "companyCode": "FORCEMOT",
     "companyName": "Force Motors",
     "screenerCompanyLink": "https://www.screener.in/company/FORCEMOT/consolidated/",
-    "marketCap": 37025.0,
-    "peRatio": 35.5,
-    "description": "Force Motors Ltd was established in 1958, is the flagship company of the Abhay Firodia group. The company is in the business of manufacturing fully vertically integrated small and light CVs, multi-utility vehicles, and agricultural tractors, which it supplies to various countries in the Middle East, Asia, Latin America, and Africa. It was known as Bajaj Tempo till 2005 [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "FORCEMOT.BO",
   "selectedExchange": "BSE",
@@ -103707,7 +103707,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s)."
+    "NSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1039: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

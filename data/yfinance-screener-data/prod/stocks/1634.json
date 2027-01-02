@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1634",
@@ -9,9 +9,9 @@
     "companyCode": "JKPAPER",
     "companyName": "JK Paper",
     "screenerCompanyLink": "https://www.screener.in/company/JKPAPER/consolidated/",
-    "marketCap": 6454.0,
-    "peRatio": 18.3,
-    "description": "Established in 1962, JK Paper is the leading player in Office papers, Coated papers and Packaging boards. It is one of the most respected paper companies today. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JKPAPER.BO",
   "selectedExchange": "BSE",
@@ -111385,7 +111385,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s)."
+    "NSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1634: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

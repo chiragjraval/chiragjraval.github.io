@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285688",
@@ -9,9 +9,9 @@
     "companyCode": "JAINREC",
     "companyName": "Jain Resource",
     "screenerCompanyLink": "https://www.screener.in/company/JAINREC/consolidated/",
-    "marketCap": 10592.0,
-    "peRatio": 29.7,
-    "description": "Incorporated in 2022, Jain Resource Recycling and its subsidiaries specialize in recycling non-ferrous metal scrap and producing lead, copper, and aluminium alloys. Its lead ingots are London Metal Exchange-registered, ensuring international quality standards. The company also trades non-ferrous metals and commodities. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JAINREC.BO",
   "selectedExchange": "BSE",
@@ -5331,7 +5331,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s)."
+    "NSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1285688: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

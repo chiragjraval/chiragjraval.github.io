@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:3642",
@@ -9,9 +9,9 @@
     "companyCode": "VESUVIUS",
     "companyName": "Vesuvius India",
     "screenerCompanyLink": "https://www.screener.in/company/VESUVIUS/",
-    "marketCap": 7080.0,
-    "peRatio": 28.1,
-    "description": "Incorporated in 1991, Vesuvius India Ltd manufactures and   trades refractory goods [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "VESUVIUS.BO",
   "selectedExchange": "BSE",
@@ -111898,7 +111898,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for VESUVIUS.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for VESUVIUS.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 3642: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

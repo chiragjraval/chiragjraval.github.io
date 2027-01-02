@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285540",
@@ -9,9 +9,9 @@
     "companyCode": "SMARTWORKS",
     "companyName": "Smartworks Cowor",
     "screenerCompanyLink": "https://www.screener.in/company/SMARTWORKS/consolidated/",
-    "marketCap": 5354.0,
-    "peRatio": 94.5,
-    "description": "Incorporated in 2015, Smartworks Coworking Spaces Limited is engaged in the business of customized managed workspace solutions, offering fully serviced, tech-enabled office environments. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "SMARTWORKS.NS",
   "selectedExchange": "NSE",
@@ -6183,7 +6183,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1285540: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

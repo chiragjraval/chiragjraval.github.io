@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1397",
@@ -9,9 +9,9 @@
     "companyCode": "IGARASHI",
     "companyName": "Igarashi Motors",
     "screenerCompanyLink": "https://www.screener.in/company/IGARASHI/",
-    "marketCap": 1024.0,
-    "peRatio": 56.1,
-    "description": "Incorporated in 1992, Igarashi Motors India manufactures DC motors and sub assemblies for automotive applications and BLDC motors for consumer products such as fans. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "IGARASHI.BO",
   "selectedExchange": "BSE",
@@ -110457,7 +110457,8 @@
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "Yahoo split 1.12376:1 on 2018-09-27 matched multiple price boundaries; left unchanged.",
-    "Screener weekly closes did not confirm a stable price-scale change for IGARASHI.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for IGARASHI.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1397: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

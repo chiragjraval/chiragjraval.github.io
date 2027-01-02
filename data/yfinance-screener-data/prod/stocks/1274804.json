@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274804",
@@ -9,9 +9,9 @@
     "companyCode": "HEMIPROP",
     "companyName": "Hemisphere Prop",
     "screenerCompanyLink": "https://www.screener.in/company/HEMIPROP/",
-    "marketCap": 2936.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2005, Hemisphere Properties is a real estate entity with the mandate to hold, manage, and monetize surplus land identified during the disinvestment of Videsh Sanchar Nigam Limited (VSNL), presently known as Tata Communications Limited (TCL). These surplus land parcels were earmarked for transfer to a separate company to ensure their optimal utilization in a transparent and structured manner. [1]"
+    "description": null
   },
   "selectedSymbol": "HEMIPROP.NS",
   "selectedExchange": "NSE",
@@ -25751,7 +25751,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1274804: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

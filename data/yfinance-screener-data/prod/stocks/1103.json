@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1103",
@@ -9,9 +9,9 @@
     "companyCode": "GARFIBRES",
     "companyName": "Garware Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/GARFIBRES/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 6764.0,
+    "peRatio": 27.4,
+    "description": "Established in 1976, Garware-Wall Ropes (GWRL) is one of India's leading players in the technical textiles sector, providing specialized solutions to the cordage and infrastructure industry worldwide. The company manufactures and provides world class solutions in high performance polymer ropes, fishing nets, sports nets, safety nets, aquaculture cages, coated fabrics, agricultural netting and geosynthetics."
   },
   "selectedSymbol": "GARFIBRES.BO",
   "selectedExchange": "BSE",
@@ -111766,7 +111766,7 @@
         "boundaryDate": "2025-01-02",
         "splitRatio": 5.0,
         "observedCloseRatio": 4.9994620823921085,
-        "observedAdjCloseRatio": 4.99946173517877,
+        "observedAdjCloseRatio": 4.999462068145183,
         "symbol": "GARFIBRES.BO",
         "source": "Yahoo Stock Splits",
         "affectedBars": 6240,
@@ -111804,8 +111804,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "NSE: Dropped 1 malformed or conflicting daily row(s).",
-    "Failed to fetch Screener market cap for company 1103: HTTP Error 429: Too Many Requests"
+    "NSE: Dropped 1 malformed or conflicting daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

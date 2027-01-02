@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2461",
@@ -9,9 +9,9 @@
     "companyCode": "PETRONET",
     "companyName": "Petronet LNG",
     "screenerCompanyLink": "https://www.screener.in/company/PETRONET/consolidated/",
-    "marketCap": 49155.0,
-    "peRatio": 10.6,
-    "description": "Petronet LNG Ltd was formed to develop, design, construct, own and operate Liquefied Natural Gas (LNG) Import and regasification terminals in India. [1] It was incorporated in 1998 as a Joint Venture among GAIL, Indian Oil, Bharat Petroleum & ONGC holding 12.5% each. [2]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "PETRONET.NS",
   "selectedExchange": "NSE",
@@ -94039,7 +94039,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for PETRONET.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for PETRONET.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 2461: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

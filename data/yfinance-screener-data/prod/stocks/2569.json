@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2569",
@@ -9,9 +9,9 @@
     "companyCode": "PRSMJOHNSN",
     "companyName": "Prism Johnson",
     "screenerCompanyLink": "https://www.screener.in/company/PRSMJOHNSN/consolidated/",
-    "marketCap": 4771.0,
-    "peRatio": 30.0,
-    "description": "Prism Johnson Limited was incorporated in 1992 and is amongst the largest integrated building materials companies in India, with a wide range of products, namely cement, ready-mixed concrete, tiles, sanitaryware and bath fittings. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "PRSMJOHNSN.BO",
   "selectedExchange": "BSE",
@@ -103274,7 +103274,8 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "NSE: Dropped 1 malformed or conflicting daily row(s)."
+    "NSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 2569: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1569",
@@ -9,9 +9,9 @@
     "companyCode": "JAGSNPHARM",
     "companyName": "Jagsonpal Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/JAGSNPHARM/",
-    "marketCap": 1478.0,
-    "peRatio": 31.3,
-    "description": "Incorporated in 1978, Jagsonpal Pharmaceuticals Ltd manufactures and trades pharmaceutical products and active pharmaceutical ingredients [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JAGSNPHARM.NS",
   "selectedExchange": "NSE",
@@ -101369,7 +101369,7 @@
         "boundaryDate": "2005-07-29",
         "splitRatio": 2.5,
         "observedCloseRatio": 2.5371287368276683,
-        "observedAdjCloseRatio": 2.5371291010992723,
+        "observedAdjCloseRatio": 2.537129263249557,
         "symbol": "JAGSNPHARM.NS",
         "source": "Yahoo Stock Splits",
         "affectedBars": 799,
@@ -101382,7 +101382,7 @@
         "boundaryDate": "2005-07-28",
         "splitRatio": 0.40000000733384095,
         "observedCloseRatio": 0.4000000062027598,
-        "observedAdjCloseRatio": 0.39999995631129254,
+        "observedAdjCloseRatio": 0.39999993009808027,
         "symbol": "JAGSNPHARM.NS",
         "source": "Screener weekly close correlation",
         "affectedBars": 798,
@@ -101406,7 +101406,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1569: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

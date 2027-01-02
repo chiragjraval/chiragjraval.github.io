@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286086",
@@ -9,9 +9,9 @@
     "companyCode": "LEAPIND",
     "companyName": "Leap India",
     "screenerCompanyLink": "https://www.screener.in/company/LEAPIND/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 6117.0,
+    "peRatio": 89.7,
+    "description": "Incorporated in 2013, LEAP India Ltd specializes in sustainable supply chain and asset-pooling solutions. [1]"
   },
   "selectedSymbol": "LEAPIND.NS",
   "selectedExchange": "NSE",
@@ -1742,8 +1742,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1286086: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

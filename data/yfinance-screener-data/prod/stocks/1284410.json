@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284410",
@@ -9,9 +9,9 @@
     "companyCode": "SENCO",
     "companyName": "Senco Gold",
     "screenerCompanyLink": "https://www.screener.in/company/SENCO/consolidated/",
-    "marketCap": 4416.0,
-    "peRatio": 7.26,
-    "description": "Incorporated in 1994, Senco Gold Limited is a Pan-India jewelry retailer and is the largest organized jewelry retail player in the Eastern region of India based on the number of stores [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "SENCO.NS",
   "selectedExchange": "NSE",
@@ -14472,7 +14472,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for SENCO.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for SENCO.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1284410: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

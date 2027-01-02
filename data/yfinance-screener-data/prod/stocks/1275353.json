@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1275353",
@@ -9,9 +9,9 @@
     "companyCode": "BIKAJI",
     "companyName": "Bikaji Foods",
     "screenerCompanyLink": "https://www.screener.in/company/BIKAJI/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 11712.0,
+    "peRatio": 44.0,
+    "description": "Bikaji Foods International Limited is one of India's largest fast-moving consumer goods (\"FMCG\") brands. The company's product range includes six principal categories: bhujia, namkeen, packaged sweets, papad, western snacks as well as other snacks which primarily include gift packs (assortment), frozen food, mathri range, and cookies. [1]"
   },
   "selectedSymbol": "BIKAJI.NS",
   "selectedExchange": "NSE",
@@ -17228,8 +17228,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s).",
-    "Failed to fetch Screener market cap for company 1275353: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 malformed or conflicting daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

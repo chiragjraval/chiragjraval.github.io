@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286252",
@@ -9,9 +9,9 @@
     "companyCode": "HDFIRE",
     "companyName": "HD Fire Protect",
     "screenerCompanyLink": "https://www.screener.in/company/HDFIRE/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 5684.0,
+    "peRatio": 49.3,
+    "description": "Incorporated in 1997, HD Fire Protect Ltd is an Indian manufacturer and supplier of fire protection equipment and systems [1]"
   },
   "selectedSymbol": "HDFIRE.NS",
   "selectedExchange": "NSE",
@@ -957,8 +957,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE history quality issue: too_short.",
-    "Failed to fetch Screener market cap for company 1286252: HTTP Error 429: Too Many Requests"
+    "BSE history quality issue: too_short."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

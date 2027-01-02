@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:841",
@@ -9,9 +9,9 @@
     "companyCode": "DLF",
     "companyName": "DLF",
     "screenerCompanyLink": "https://www.screener.in/company/DLF/consolidated/",
-    "marketCap": 193074.0,
-    "peRatio": 42.0,
-    "description": "DLF Ltd with its subsidiaries, associates and JVs is engaged in real estate development, from the identification and acquisition of land to planning, execution, construction and marketing of projects. It is also engaged in business of leasing, generation of power, provision of maintenance services, hospitality and recreational services which are related to the overall development of real estate business. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "DLF.NS",
   "selectedExchange": "NSE",
@@ -80424,7 +80424,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s)."
+    "BSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 841: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

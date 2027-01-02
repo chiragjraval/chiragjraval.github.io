@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2168",
@@ -9,9 +9,9 @@
     "companyCode": "MUTHOOTFIN",
     "companyName": "Muthoot Finance",
     "screenerCompanyLink": "https://www.screener.in/company/MUTHOOTFIN/consolidated/",
-    "marketCap": 100327.0,
-    "peRatio": 8.22,
-    "description": "Muthoot Finance is NBFC engaged in the business of providing gold loans. The company predominately operates in Southern India [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "MUTHOOTFIN.NS",
   "selectedExchange": "NSE",
@@ -64685,7 +64685,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 2168: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

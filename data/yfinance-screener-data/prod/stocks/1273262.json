@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1273262",
@@ -9,9 +9,9 @@
     "companyCode": "HITECH",
     "companyName": "Hi-Tech Pipes",
     "screenerCompanyLink": "https://www.screener.in/company/HITECH/consolidated/",
-    "marketCap": 1443.0,
-    "peRatio": 17.5,
-    "description": "Hi-Tech Pipes business of manufacturing of ERW Steel Round & Section Pipes, cold Rolled Strips & Engineering Products and distribution of the same across india."
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "HITECH.NS",
   "selectedExchange": "NSE",
@@ -44731,7 +44731,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE history quality issue: too_short.",
-    "Screener weekly closes did not confirm a stable price-scale change for HITECH.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for HITECH.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1273262: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

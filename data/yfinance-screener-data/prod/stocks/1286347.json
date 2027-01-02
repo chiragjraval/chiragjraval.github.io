@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286347",
@@ -9,9 +9,9 @@
     "companyCode": "APPLCONTNR",
     "companyName": "APPL Containers",
     "screenerCompanyLink": "https://www.screener.in/company/APPLCONTNR/consolidated/",
-    "marketCap": 1306.0,
-    "peRatio": 84.7,
-    "description": "Founded in October 2021, APPL Containers is an Indian container manufacturer based in Bhavnagar, Gujarat. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "APPLCONTNR.BO",
   "selectedExchange": "BSE",
@@ -172,7 +172,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE history quality issue: too_short."
+    "NSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1286347: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

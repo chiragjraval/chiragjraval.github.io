@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2579",
@@ -9,9 +9,9 @@
     "companyCode": "PGHH",
     "companyName": "P & G Hygiene",
     "screenerCompanyLink": "https://www.screener.in/company/PGHH/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 21620.0,
+    "peRatio": 27.8,
+    "description": "Procter & Gamble Hygiene and Health Care Limited is engaged in the manufacturing and selling of branded packaged fast moving consumer goods in the femcare and healthcare businesses. Its portfolio includes WHISPER – India’s leading Feminine Hygiene brand, and VICKS – India’s No. 1 Health Care brand and Old Spice."
   },
   "selectedSymbol": "PGHH.NS",
   "selectedExchange": "NSE",
@@ -100855,8 +100855,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE history quality issue: too_short.",
-    "Failed to fetch Screener market cap for company 2579: HTTP Error 429: Too Many Requests"
+    "BSE history quality issue: too_short."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1786",
@@ -9,9 +9,9 @@
     "companyCode": "KIRIINDUS",
     "companyName": "Kiri Industries",
     "screenerCompanyLink": "https://www.screener.in/company/KIRIINDUS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 3050.0,
+    "peRatio": 4.0,
+    "description": "Kiri Industries Limited (KIL) is engaged in the business of manufacturing and exporting a wide range of Dyes, Dye Intermediates, and Basic Chemicals from India. [1]"
   },
   "selectedSymbol": "KIRIINDUS.NS",
   "selectedExchange": "NSE",
@@ -77117,8 +77117,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1786: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

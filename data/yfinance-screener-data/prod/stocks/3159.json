@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:3159",
@@ -9,9 +9,9 @@
     "companyCode": "TGVSL",
     "companyName": "TGV Sraac",
     "screenerCompanyLink": "https://www.screener.in/company/TGVSL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 1171.0,
+    "peRatio": 7.44,
+    "description": "Incorporated in 1981, TGV Sraac Ltd is a producer of Chlor-Alkali products, Chloromethane and also manufactures Castor Derivatives and Fatty Acids [1]"
   },
   "selectedSymbol": "TGVSL.BO",
   "selectedExchange": "BSE",
@@ -108836,8 +108836,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for TGVSL.BO; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 3159: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for TGVSL.BO; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

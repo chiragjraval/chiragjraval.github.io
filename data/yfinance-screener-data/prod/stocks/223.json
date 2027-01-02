@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:223",
@@ -9,9 +9,9 @@
     "companyCode": "544786",
     "companyName": "Schneider APW",
     "screenerCompanyLink": "https://www.screener.in/company/544786/",
-    "marketCap": 1408.0,
-    "peRatio": 44.9,
-    "description": "Incorporated in 1994, Schneider Electric President Systems Ltd deals in standard and customized enclosure systems for IT environments. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "SELECTRIC.BO",
   "selectedExchange": "BSE",
@@ -2383,7 +2383,8 @@
     "appliedSplitAdjustments": []
   },
   "dataQualityWarnings": [
-    "Dropped 1 incomplete daily row(s)."
+    "Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 223: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

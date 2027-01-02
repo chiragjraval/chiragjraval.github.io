@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2905",
@@ -9,9 +9,9 @@
     "companyCode": "SASKEN",
     "companyName": "Sasken Technol.",
     "screenerCompanyLink": "https://www.screener.in/company/SASKEN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 3444.0,
+    "peRatio": 38.9,
+    "description": "Established in 1989, Sasken is a specialist in Product Engineering and Digital Transformation providing concept-to-market, chip-to-cognition R&D services to global leaders in Semiconductor, Automotive, Industrials, Consumer Electronics, Enterprise Devices, SatCom, and Transportation industries, etc. Located in India, the company has presence all over the world"
   },
   "selectedSymbol": "SASKEN.NS",
   "selectedExchange": "NSE",
@@ -87948,8 +87948,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 2 malformed or conflicting daily row(s).",
-    "Failed to fetch Screener market cap for company 2905: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 2 malformed or conflicting daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:312",
@@ -9,9 +9,9 @@
     "companyCode": "511144",
     "companyName": "Axis Solution",
     "screenerCompanyLink": "https://www.screener.in/company/511144/",
-    "marketCap": 2343.0,
-    "peRatio": 76.9,
-    "description": "Incorporated in 1985, Axis Solutions Ltd manufactures various engineering products. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "AXISOL.BO",
   "selectedExchange": "BSE",
@@ -87553,7 +87553,7 @@
         "boundaryDate": "2024-09-04",
         "splitRatio": 0.05,
         "observedCloseRatio": 0.0500000006604393,
-        "observedAdjCloseRatio": 0.05000000471121542,
+        "observedAdjCloseRatio": 0.049999999326969295,
         "symbol": "AXISOL.BO",
         "source": "Yahoo Stock Splits",
         "affectedBars": 4720,
@@ -87566,7 +87566,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for AXISOL.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for AXISOL.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 312: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

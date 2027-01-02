@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2589",
@@ -9,9 +9,9 @@
     "companyCode": "PTC",
     "companyName": "PTC India",
     "screenerCompanyLink": "https://www.screener.in/company/PTC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 3860.0,
+    "peRatio": 8.32,
+    "description": "PTC India Limited was established in 1999 by the Government of India as a Public-Private Initiative and is in the power trading business. It is promoted by Power Grid Corporation of India Limited (PGCIL), NTPC Limited (NTPC), Power Finance Corporation Limited (PFC) and NHPC Limited (NHPC). [1] [2]"
   },
   "selectedSymbol": "PTC.NS",
   "selectedExchange": "NSE",
@@ -93876,8 +93876,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 2589: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

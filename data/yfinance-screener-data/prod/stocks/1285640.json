@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285640",
@@ -9,9 +9,9 @@
     "companyCode": "SHRINGARMS",
     "companyName": "Shringar House",
     "screenerCompanyLink": "https://www.screener.in/company/SHRINGARMS/",
-    "marketCap": 1844.0,
-    "peRatio": 13.4,
-    "description": "Incorporated in January 2009, Shringar House of Mangalsutra Limited manufactures and designs Mangalsutra in India. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "SHRINGARMS.NS",
   "selectedExchange": "NSE",
@@ -5493,7 +5493,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1285640: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

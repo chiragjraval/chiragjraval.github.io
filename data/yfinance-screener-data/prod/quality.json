@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "skippedStocks": [
     {
@@ -35,16 +35,21 @@
     },
     {
       "screenerCompanyId": "1286363",
-      "companyCode": "id",
+      "companyCode": "TRANSLINE",
+      "reason": "NSE: symbol/history not found; BSE: symbol/history not found"
+    },
+    {
+      "screenerCompanyId": "1286365",
+      "companyCode": "OSWALCABLE",
       "reason": "NSE: symbol/history not found; BSE: symbol/history not found"
     }
   ],
   "stocksWithMissingFundamentals": 2,
   "mapping": {
-    "total": 1634,
+    "total": 1635,
     "verified": 1627,
-    "failed": 7,
-    "failureRate": 0.004284,
-    "lastRetryableCount": 7
+    "failed": 8,
+    "failureRate": 0.004893,
+    "lastRetryableCount": 8
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:3421",
@@ -9,9 +9,9 @@
     "companyCode": "TI",
     "companyName": "Tilaknagar Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/TI/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 12953.0,
+    "peRatio": 62.7,
+    "description": "Tilaknagar Industries Ltd. is primarily involved in manufacturing and sale of Indian Made Foreign Liquor (IMFL). [1]"
   },
   "selectedSymbol": "TI.BO",
   "selectedExchange": "BSE",
@@ -101342,8 +101342,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for TI.BO; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 3421: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for TI.BO; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286327",
@@ -9,9 +9,9 @@
     "companyCode": "MILEGEARS",
     "companyName": "Milestone Gears",
     "screenerCompanyLink": "https://www.screener.in/company/MILEGEARS/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 3286.0,
+    "peRatio": 80.4,
+    "description": "Milestone Gears Limited is a leading manufacturer of high-precision transmission components used in tractors, construction equipment, electric vehicles (EVs), locomotives, windmills and other heavy industries. [1]"
   },
   "selectedSymbol": "MILEGEARS.BO",
   "selectedExchange": "BSE",
@@ -355,8 +355,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE history quality issue: too_short.",
-    "Failed to fetch Screener market cap for company 1286327: HTTP Error 429: Too Many Requests"
+    "NSE history quality issue: too_short."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

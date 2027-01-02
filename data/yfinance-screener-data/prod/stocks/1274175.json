@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274175",
@@ -9,9 +9,9 @@
     "companyCode": "BETA",
     "companyName": "Beta Drugs Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/BETA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 2037.0,
+    "peRatio": 39.2,
+    "description": "Beta Drugs Ltd is engaged in manufacturing of a wide range of oncology (anti-cancer) drugs in India. It has operations in the domestic and export markets. [1]"
   },
   "selectedSymbol": "BETA.NS",
   "selectedExchange": "NSE",
@@ -37773,8 +37773,7 @@
     "Dropped 1 incomplete daily row(s).",
     "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
     "Yahoo split 1.05:1 on 2025-03-26 matched multiple price boundaries; left unchanged.",
-    "Screener weekly closes did not confirm a stable price-scale change for BETA.NS; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 1274175: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for BETA.NS; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

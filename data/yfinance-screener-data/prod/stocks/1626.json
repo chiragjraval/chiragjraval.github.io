@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1626",
@@ -9,9 +9,9 @@
     "companyCode": "JSL",
     "companyName": "Jindal Stain.",
     "screenerCompanyLink": "https://www.screener.in/company/JSL/consolidated/",
-    "marketCap": 57666.0,
-    "peRatio": 17.4,
-    "description": "Jindal Stainless Ltd is one of the largest manufacturers of Stainless Steel flat products, in Austenitic, Ferritic, Martensitic and Duplex grades in India used in a variety of industries like automobile, railways, construction, consumer goods etc. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JSL.BO",
   "selectedExchange": "BSE",
@@ -95514,7 +95514,7 @@
         "boundaryDate": "2015-11-19",
         "splitRatio": 2.4570766015285126,
         "observedCloseRatio": 2.3326403431927,
-        "observedAdjCloseRatio": 2.33264030031161,
+        "observedAdjCloseRatio": 2.3326404892325967,
         "symbol": "JSL.BO",
         "source": "Screener weekly close correlation",
         "affectedBars": 2979,
@@ -95539,7 +95539,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "Dropped 2 malformed or conflicting daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s)."
+    "NSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1626: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

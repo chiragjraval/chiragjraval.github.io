@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284497",
@@ -9,9 +9,9 @@
     "companyCode": "JSWINFRA",
     "companyName": "JSW Infrast",
     "screenerCompanyLink": "https://www.screener.in/company/JSWINFRA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 77438.0,
+    "peRatio": 51.4,
+    "description": "JSW Infrastructure Limited provides maritime-related services including, cargo handling, storage solutions, and logistics services. [1]"
   },
   "selectedSymbol": "JSWINFRA.NS",
   "selectedExchange": "NSE",
@@ -13598,8 +13598,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s).",
-    "Failed to fetch Screener market cap for company 1284497: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 malformed or conflicting daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

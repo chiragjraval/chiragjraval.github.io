@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286297",
@@ -9,9 +9,9 @@
     "companyCode": "JKSHAH",
     "companyName": "J.K. Shah Commerce Education",
     "screenerCompanyLink": "https://www.screener.in/company/JKSHAH/consolidated/",
-    "marketCap": 1422.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 2026, J.K. Shah Commerce Education Ltd offers commerce education programmes. [1]"
+    "description": null
   },
   "selectedSymbol": "JKSHAH.NS",
   "selectedExchange": "NSE",
@@ -172,7 +172,8 @@
     "appliedSplitAdjustments": []
   },
   "dataQualityWarnings": [
-    "BSE history quality issue: too_short."
+    "BSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1286297: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

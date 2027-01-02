@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1973",
@@ -9,9 +9,9 @@
     "companyCode": "M&M",
     "companyName": "M & M",
     "screenerCompanyLink": "https://www.screener.in/company/M&M/consolidated/",
-    "marketCap": 431169.0,
-    "peRatio": 21.5,
-    "description": "Mahindra & Mahindra Ltd is one of the most diversified automobile company in India with presence across 2-wheelers, 3-wheelers, PVs, CVs, tractors & earthmovers. It also has presence across financial services, auto components, hospitality, infrastructure, retail, logistics, steel trading and processing, IT businesses, agri, aerospace, consulting services, defence, energy and industrial equipment through its subsidiaries and group companies. It was incorporated in 1945 by Ghulam Mohammad and two Mahindra Brothers (KC & JC Mahindra) and was later renamed as Mahindra & Mahindra in 1948. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "M&M.NS",
   "selectedExchange": "NSE",
@@ -128360,7 +128360,8 @@
     "Yahoo split 2:1 on 2005-09-01 matched multiple price boundaries; left unchanged.",
     "Yahoo split 2:1 on 2010-03-29 matched multiple price boundaries; left unchanged.",
     "Yahoo split 2:1 on 2017-12-21 matched multiple price boundaries; left unchanged.",
-    "Screener weekly closes did not confirm a stable price-scale change for M&M.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for M&M.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1973: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

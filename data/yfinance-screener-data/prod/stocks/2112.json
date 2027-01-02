@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2112",
@@ -9,9 +9,9 @@
     "companyCode": "MOIL",
     "companyName": "MOIL",
     "screenerCompanyLink": "https://www.screener.in/company/MOIL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 4694.0,
+    "peRatio": 15.9,
+    "description": "MOIL Ltd is primarily engaged in mining of manganese ore and is the largest manganese ore producer in the country. [1] It is a miniratna state-owned company owned by Govt. of India. [2]"
   },
   "selectedSymbol": "MOIL.NS",
   "selectedExchange": "NSE",
@@ -65894,8 +65894,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for MOIL.NS; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 2112: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for MOIL.NS; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

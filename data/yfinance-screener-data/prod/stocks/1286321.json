@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286321",
@@ -9,9 +9,9 @@
     "companyCode": "TMCINDIA",
     "companyName": "Tmc Transformers India",
     "screenerCompanyLink": "https://www.screener.in/company/TMCINDIA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 6220.0,
+    "peRatio": 57.2,
+    "description": "TMC Transformers (India) Limited is an Indian manufacturer of power and distribution transformers. [1]"
   },
   "selectedSymbol": "TMCINDIA.BO",
   "selectedExchange": "BSE",
@@ -390,8 +390,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1286321: HTTP Error 429: Too Many Requests"
+    "NSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284477",
@@ -9,9 +9,9 @@
     "companyCode": "JLHL",
     "companyName": "Jupiter Life Lin",
     "screenerCompanyLink": "https://www.screener.in/company/JLHL/consolidated/",
-    "marketCap": 10161.0,
-    "peRatio": 53.5,
-    "description": "Incorporated in 2007, Jupiter Life Line Hospitals Limited is a multi-specialty tertiary and quaternary healthcare provider in the Mumbai Metropolitan Area (MMR) and western region of India. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JLHL.NS",
   "selectedExchange": "NSE",
@@ -13727,7 +13727,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for JLHL.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for JLHL.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1284477: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

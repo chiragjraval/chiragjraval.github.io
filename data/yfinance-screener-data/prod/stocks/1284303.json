@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284303",
@@ -9,9 +9,9 @@
     "companyCode": "543787",
     "companyName": "Macfos",
     "screenerCompanyLink": "https://www.screener.in/company/543787/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 1222.0,
+    "peRatio": 42.5,
+    "description": "Macfos Ltd operates Robu.in, a specialised e-commerce platform for electronic and mechanical parts. Portfolio covers robotic parts, drone parts, e-bike parts, IoT & wire less products, 3D printers & parts, DIY kits, development boards, Raspberry Pi products, sensors, motors, motor drivers, pumps, batteries & chargers, electronic modules, displays and other components. The company launched its **website **in 2014 , **Android app **in **2017 **and **iOS app **in Jan-23 [1]"
   },
   "selectedSymbol": "ROBU.BO",
   "selectedExchange": "BSE",
@@ -15906,8 +15906,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "Yahoo split 1.1:1 on 2026-03-10 matched multiple price boundaries; left unchanged.",
-    "Screener weekly closes did not confirm a stable price-scale change for ROBU.BO; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 1284303: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for ROBU.BO; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

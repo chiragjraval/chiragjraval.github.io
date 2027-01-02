@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2395",
@@ -9,9 +9,9 @@
     "companyCode": "PANAMAPET",
     "companyName": "Panama Petrochem",
     "screenerCompanyLink": "https://www.screener.in/company/PANAMAPET/consolidated/",
-    "marketCap": 2509.0,
-    "peRatio": 3.75,
-    "description": "Panama Petrochem Ltd. was incorporated in 1982 by Amirali E Rayani and is engaged in the conversion and manufacturing of crude oil derivatives to 80+ specialty products across segments. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "PANAMAPET.BO",
   "selectedExchange": "BSE",
@@ -103449,7 +103449,8 @@
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 3 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for PANAMAPET.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for PANAMAPET.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 2395: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

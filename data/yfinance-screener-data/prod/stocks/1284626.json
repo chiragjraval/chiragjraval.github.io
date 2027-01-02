@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284626",
@@ -9,9 +9,9 @@
     "companyCode": "JYOTICNC",
     "companyName": "Jyoti CNC Auto.",
     "screenerCompanyLink": "https://www.screener.in/company/JYOTICNC/consolidated/",
-    "marketCap": 27489.0,
-    "peRatio": 89.0,
-    "description": "Jyoti CNC Automation is a leading manufacturer of simultaneous 5-axis CNC machines in India, with a 10% market share in the country. It has years of expertise in designing & manufacturing tools for companies in Aerospace, Defence, Auto Components, General Engineering and other industries. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JYOTICNC.NS",
   "selectedExchange": "NSE",
@@ -12375,7 +12375,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s)."
+    "BSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 1284626: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

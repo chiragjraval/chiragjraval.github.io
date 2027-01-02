@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:3521",
@@ -9,9 +9,9 @@
     "companyCode": "UCOBANK",
     "companyName": "UCO Bank",
     "screenerCompanyLink": "https://www.screener.in/company/UCOBANK/",
-    "marketCap": 27650.0,
-    "peRatio": 9.27,
-    "description": "UCO Bank is engaged in providing wide range of banking and financial services including Retail Banking, Corporate Banking and Treasury Operations. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "UCOBANK.NS",
   "selectedExchange": "NSE",
@@ -95849,7 +95849,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 3521: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

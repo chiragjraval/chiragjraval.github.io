@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2389",
@@ -9,9 +9,9 @@
     "companyCode": "PAGEIND",
     "companyName": "Page Industries",
     "screenerCompanyLink": "https://www.screener.in/company/PAGEIND/",
-    "marketCap": 32062.0,
-    "peRatio": 40.6,
-    "description": "Incorporated in 1995, Page Industries Limited is the exclusive licensee of JOCKEY International Inc. for manufacturing, distribution, and marketing of the JOCKEY® brand in India, Sri Lanka, Bangladesh, Nepal, and the UAE. Page Industries is also the exclusive licensee of Speedo International Ltd. for the manufacturing, marketing, and distribution of the Speedo brand in India."
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "PAGEIND.NS",
   "selectedExchange": "NSE",
@@ -81641,7 +81641,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 2389: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

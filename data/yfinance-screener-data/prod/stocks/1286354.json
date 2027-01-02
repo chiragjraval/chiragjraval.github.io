@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286354",
@@ -9,9 +9,9 @@
     "companyCode": "CARLINDIA",
     "companyName": "Carlsberg India",
     "screenerCompanyLink": "https://www.screener.in/company/CARLINDIA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 29252.0,
+    "peRatio": 52.6,
+    "description": "The company manufactures and markets popular mild and strong beer brands across India, including Carlsberg, Tuborg, and the super-premium 1664 Blanc. It holds roughly a 19–20% share of India's mainstream beer market, backed by 7 owned breweries, 8 co-manufacturing units, and around 80,000 retail outlets."
   },
   "selectedSymbol": "CARLINDIA.BO",
   "selectedExchange": "BSE",
@@ -192,8 +192,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE history quality issue: too_short.",
-    "Failed to fetch Screener market cap for company 1286354: HTTP Error 429: Too Many Requests"
+    "NSE history quality issue: too_short."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

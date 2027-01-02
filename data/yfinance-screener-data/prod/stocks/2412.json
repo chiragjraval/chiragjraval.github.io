@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2412",
@@ -9,9 +9,9 @@
     "companyCode": "PARACABLES",
     "companyName": "Paramount Comm.",
     "screenerCompanyLink": "https://www.screener.in/company/PARACABLES/consolidated/",
-    "marketCap": 1767.0,
-    "peRatio": 24.6,
-    "description": "Paramount Communications Ltd is engaged in manufacturing of Wires and Cables comprising of power cables, telecom cables, railway cables and specialised cables. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "PARACABLES.NS",
   "selectedExchange": "NSE",
@@ -82551,7 +82551,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE history quality issue: too_short."
+    "BSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 2412: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

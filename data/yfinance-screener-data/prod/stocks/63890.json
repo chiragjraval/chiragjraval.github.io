@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:63890",
@@ -9,9 +9,9 @@
     "companyCode": "JTLIND",
     "companyName": "JTL Industries",
     "screenerCompanyLink": "https://www.screener.in/company/JTLIND/",
-    "marketCap": 2460.0,
-    "peRatio": 22.3,
-    "description": "JTL Infra Ltd is an integrated manufacturer and supplier of steel tubes, pipes and allied products with manufacturing facilities in India. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JTLIND.BO",
   "selectedExchange": "BSE",
@@ -59629,7 +59629,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for JTLIND.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for JTLIND.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 63890: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

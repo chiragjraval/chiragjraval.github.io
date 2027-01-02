@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1552",
@@ -9,9 +9,9 @@
     "companyCode": "ITC",
     "companyName": "ITC",
     "screenerCompanyLink": "https://www.screener.in/company/ITC/consolidated/",
-    "marketCap": 372543.0,
-    "peRatio": 19.7,
-    "description": "Established in 1910, ITC is the largest cigarette manufacturer and seller in the country. ITC operates in four business segments at present — FMCG Cigarettes, FMCG Others, Paperboards, Paper and Packaging, and Agri Business. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "ITC.NS",
   "selectedExchange": "NSE",
@@ -128581,7 +128581,8 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 17 malformed or conflicting daily row(s).",
     "BSE history quality issue: too_short.",
-    "Screener weekly closes did not confirm a stable price-scale change for ITC.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for ITC.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1552: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

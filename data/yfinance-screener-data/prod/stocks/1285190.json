@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285190",
@@ -9,9 +9,9 @@
     "companyCode": "IKS",
     "companyName": "Inventurus Knowl",
     "screenerCompanyLink": "https://www.screener.in/company/IKS/consolidated/",
-    "marketCap": 25216.0,
-    "peRatio": 31.5,
-    "description": "Incorporated in 2006, Inventurus Knowledge Solutions Ltd provides healthcare solutions through its care enablement platform [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "IKS.NS",
   "selectedExchange": "NSE",
@@ -8582,7 +8582,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1285190: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

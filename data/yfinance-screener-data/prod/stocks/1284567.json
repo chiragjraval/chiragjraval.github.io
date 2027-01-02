@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284567",
@@ -9,9 +9,9 @@
     "companyCode": "IREDA",
     "companyName": "Indian Renewable",
     "screenerCompanyLink": "https://www.screener.in/company/IREDA/",
-    "marketCap": 31989.0,
-    "peRatio": 16.2,
-    "description": "Indian Renewable Energy Development Agency Ltd was incorporated as a fully owned Govt. of India enterprise under the administrative control of the MNRE. Furthermore, the company was notified as a public financial institution and is also registered as a non-deposit taking NBFC with the RBI. The company was established for the promotion, development and commercialisation of new and renewable sources of energy and provides financial assistance to energy efficiency and conservation projects. The Ministry of New and Renewable Energy, Government of India has given IREDA the 'Navaratna Status. RBI classified company as “Infrastructure Finance Company”. [1] [2]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "IREDA.NS",
   "selectedExchange": "NSE",
@@ -12935,7 +12935,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1284567: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

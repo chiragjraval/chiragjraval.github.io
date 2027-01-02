@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1692",
@@ -9,9 +9,9 @@
     "companyCode": "KPIL",
     "companyName": "Kalpataru Proj.",
     "screenerCompanyLink": "https://www.screener.in/company/KPIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 21365.0,
+    "peRatio": 18.4,
+    "description": "Kalpataru Power Transmission Ltd is a global EPC player with diversified interest in power transmission and distribution, oil and gas pipeline, railways and biomass based power generation. [1]"
   },
   "selectedSymbol": "KPIL.BO",
   "selectedExchange": "BSE",
@@ -109333,8 +109333,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for KPIL.BO; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 1692: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for KPIL.BO; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

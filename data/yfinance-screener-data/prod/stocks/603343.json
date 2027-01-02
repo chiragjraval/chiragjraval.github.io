@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:603343",
@@ -9,9 +9,9 @@
     "companyCode": "504346",
     "companyName": "RRPSemiconductor",
     "screenerCompanyLink": "https://www.screener.in/company/504346/",
-    "marketCap": 10634.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 1989, RRP Semiconductor Ltd is in the business of Semiconductor & digital chips, etc. [1]"
+    "description": null
   },
   "selectedSymbol": "RRP.BO",
   "selectedExchange": "BSE",
@@ -12873,7 +12873,9 @@
     "appliedOverrides": [],
     "appliedSplitAdjustments": []
   },
-  "dataQualityWarnings": [],
+  "dataQualityWarnings": [
+    "Failed to fetch Screener market cap for company 603343: HTTP Error 429: Too Many Requests"
+  ],
   "indicatorMetadata": {
     "emaPeriod": 50,
     "supertrendAtrPeriod": 10,

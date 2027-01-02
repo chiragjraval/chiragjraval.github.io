@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1688",
@@ -9,9 +9,9 @@
     "companyCode": "ACCELYA",
     "companyName": "Accelya Solution",
     "screenerCompanyLink": "https://www.screener.in/company/ACCELYA/consolidated/",
-    "marketCap": 1391.0,
-    "peRatio": 13.9,
-    "description": "Accelya Kale Solutions Is a Software solutions provider to the global Airline and Travel Industry."
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "ACCELYA.BO",
   "selectedExchange": "BSE",
@@ -111560,7 +111560,8 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for ACCELYA.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for ACCELYA.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1688: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

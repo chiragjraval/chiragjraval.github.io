@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286319",
@@ -9,9 +9,9 @@
     "companyCode": "TRAVELPLUS",
     "companyName": "Travelstack Tech",
     "screenerCompanyLink": "https://www.screener.in/company/TRAVELPLUS/",
-    "marketCap": 2242.0,
-    "peRatio": 187.0,
-    "description": "Incorporated in 2014, Travelstack Tech Ltd is a B2B corporate travel-tech company [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "TRAVELPLUS.BO",
   "selectedExchange": "BSE",
@@ -361,7 +361,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE history quality issue: too_short."
+    "NSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 1286319: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

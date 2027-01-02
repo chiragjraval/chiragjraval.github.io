@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285730",
@@ -9,9 +9,9 @@
     "companyCode": "LGEINDIA",
     "companyName": "LG Electronics",
     "screenerCompanyLink": "https://www.screener.in/company/LGEINDIA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 112296.0,
+    "peRatio": 58.4,
+    "description": "Incorporated in 1997, LG Electronics India Limited is a manufacturer and distributor of home appliances and consumer electronics. [1] LG Corporation, formerly known as Lucky-Goldstar, is a South Korean multinational conglomerate founded by Koo In-hwoi in 1947 and managed by successive generations of his family. It is the fourth-largest company in South Korea."
   },
   "selectedSymbol": "LGEINDIA.NS",
   "selectedExchange": "NSE",
@@ -5188,8 +5188,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1285730: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

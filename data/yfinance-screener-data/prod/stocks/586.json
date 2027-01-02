@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:586",
@@ -9,9 +9,9 @@
     "companyCode": "CARBORUNIV",
     "companyName": "Carborundum Uni.",
     "screenerCompanyLink": "https://www.screener.in/company/CARBORUNIV/consolidated/",
-    "marketCap": 20240.0,
-    "peRatio": 90.8,
-    "description": "Carborundum Universal Ltd, a part of the Chennai-based Murugappa group, is engaged in the manufacturing of abrasives, ceramics, refractories, and electro-minerals. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "CARBORUNIV.NS",
   "selectedExchange": "NSE",
@@ -101355,7 +101355,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE history quality issue: too_short.",
-    "Screener weekly closes did not confirm a stable price-scale change for CARBORUNIV.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for CARBORUNIV.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 586: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

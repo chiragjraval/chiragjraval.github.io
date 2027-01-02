@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1698",
@@ -9,9 +9,9 @@
     "companyCode": "KSL",
     "companyName": "Kalyani Steels",
     "screenerCompanyLink": "https://www.screener.in/company/KSL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 3238.0,
+    "peRatio": 11.4,
+    "description": "Kalyani Steels Ltd, a Kalyani Group specialty-steel company, manufactures forging and engineering-quality carbon /alloy-steel long products through the blast-furnace route. Its integrated Ginigera, Karnataka plant supplies critical grades for automotive, bearings, energy, oil & gas, engineering, seamless tube, defence and railway applications, with group forging companies as key customers. [1]"
   },
   "selectedSymbol": "KSL.NS",
   "selectedExchange": "NSE",
@@ -75183,8 +75183,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE history quality issue: too_short.",
-    "Screener weekly closes did not confirm a stable price-scale change for KSL.NS; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 1698: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for KSL.NS; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

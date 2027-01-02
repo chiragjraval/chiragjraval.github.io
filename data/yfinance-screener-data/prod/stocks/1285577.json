@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285577",
@@ -9,9 +9,9 @@
     "companyCode": "MBEL",
     "companyName": "M & B Engineer.",
     "screenerCompanyLink": "https://www.screener.in/company/MBEL/consolidated/",
-    "marketCap": 1651.0,
-    "peRatio": 15.8,
-    "description": "Incorporated in 1981, M&B Engineering Ltd is a design-led engineering solutions provider. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "MBEL.NS",
   "selectedExchange": "NSE",
@@ -5966,7 +5966,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1285577: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

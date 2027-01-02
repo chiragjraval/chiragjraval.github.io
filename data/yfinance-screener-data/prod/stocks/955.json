@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:955",
@@ -9,9 +9,9 @@
     "companyCode": "ESCORTS",
     "companyName": "Escorts Kubota",
     "screenerCompanyLink": "https://www.screener.in/company/ESCORTS/consolidated/",
-    "marketCap": 27507.0,
-    "peRatio": 20.3,
-    "description": "Escorts Ltd. is one of India’s leading engineering conglomerates engaged in the manufacturing of Agri-machinery, Construction & Material Handling Equipment and Railway Equipment. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "ESCORTS.NS",
   "selectedExchange": "NSE",
@@ -127346,7 +127346,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "Dropped 35 malformed or conflicting daily row(s).",
-    "BSE history quality issue: too_short."
+    "BSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 955: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

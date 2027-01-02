@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285918",
@@ -9,9 +9,9 @@
     "companyCode": "RSL",
     "companyName": "Rajputana Stain.",
     "screenerCompanyLink": "https://www.screener.in/company/RSL/",
-    "marketCap": 1388.0,
-    "peRatio": 20.0,
-    "description": "Incorporated in 1991, Rajputana Stainless Ltd is a special steel manufacturer. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "RSL.NS",
   "selectedExchange": "NSE",
@@ -3425,7 +3425,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1285918: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

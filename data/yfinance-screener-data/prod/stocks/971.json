@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:971",
@@ -9,9 +9,9 @@
     "companyCode": "EVEREADY",
     "companyName": "Eveready Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/EVEREADY/consolidated/",
-    "marketCap": 2174.0,
-    "peRatio": 12.4,
-    "description": "Incorporated in 1934, Eveready Industries India Limited is one of the leading manufacturers of dry cell batteries in India and offers products such as batteries, flashlights, lighting solutions, and home appliances. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "EVEREADY.NS",
   "selectedExchange": "NSE",
@@ -100487,7 +100487,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE history quality issue: too_short."
+    "BSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 971: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

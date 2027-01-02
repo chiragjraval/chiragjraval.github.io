@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1449",
@@ -9,9 +9,9 @@
     "companyCode": "IOB",
     "companyName": "I O B",
     "screenerCompanyLink": "https://www.screener.in/company/IOB/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 52474.0,
+    "peRatio": 8.15,
+    "description": "Indian Overseas Bank was founded in 1937 by Chidambaram Chettyar. It was one of the 14 major banks that were nationalized in 1969. [1]"
   },
   "selectedSymbol": "IOB.BO",
   "selectedExchange": "BSE",
@@ -105229,8 +105229,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1449: HTTP Error 429: Too Many Requests"
+    "NSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

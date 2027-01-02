@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284885",
@@ -9,9 +9,9 @@
     "companyCode": "FIRSTCRY",
     "companyName": "Brainbees Solut.",
     "screenerCompanyLink": "https://www.screener.in/company/FIRSTCRY/consolidated/",
-    "marketCap": 8215.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Founded in 2010, Brainbees Solutions Limited offers products for mothers, babies, and kids through its online platform 'FirstCry'. [1]"
+    "description": null
   },
   "selectedSymbol": "FIRSTCRY.NS",
   "selectedExchange": "NSE",
@@ -10047,7 +10047,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1284885: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

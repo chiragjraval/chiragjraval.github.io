@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1870",
@@ -101382,7 +101382,7 @@
         "boundaryDate": "2006-09-27",
         "splitRatio": 2.0,
         "observedCloseRatio": 2.022937820294034,
-        "observedAdjCloseRatio": 2.022937930837004,
+        "observedAdjCloseRatio": 2.022937662819861,
         "symbol": "LT.NS",
         "source": "Yahoo Stock Splits",
         "affectedBars": 1088,
@@ -101395,7 +101395,7 @@
         "boundaryDate": "2004-05-19",
         "splitRatio": 2.0,
         "observedCloseRatio": 1.821964497324831,
-        "observedAdjCloseRatio": 1.8219647524669051,
+        "observedAdjCloseRatio": 1.8219641857043012,
         "symbol": "LT.NS",
         "source": "Yahoo Stock Splits",
         "affectedBars": 492,
@@ -101408,7 +101408,7 @@
         "boundaryDate": "2006-09-28",
         "splitRatio": 0.5000039578475857,
         "observedCloseRatio": 0.5125688126960573,
-        "observedAdjCloseRatio": 0.512568735133757,
+        "observedAdjCloseRatio": 0.5125687377690802,
         "symbol": "LT.NS",
         "source": "Screener weekly close correlation",
         "affectedBars": 1089,
@@ -101432,7 +101432,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s).",
+    "BSE history quality issue: too_short.",
     "Failed to fetch Screener market cap for company 1870: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {

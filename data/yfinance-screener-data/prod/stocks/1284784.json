@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284784",
@@ -9,9 +9,9 @@
     "companyCode": "GODIGIT",
     "companyName": "Go Digit General",
     "screenerCompanyLink": "https://www.screener.in/company/GODIGIT/",
-    "marketCap": 23063.0,
-    "peRatio": 28.4,
-    "description": "Incorporated in 2016, Go Digit General Insurance Ltd provides motor, health, and other insurances [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "GODIGIT.NS",
   "selectedExchange": "NSE",
@@ -10975,7 +10975,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s)."
+    "BSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 1284784: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

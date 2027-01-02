@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1745",
@@ -9,9 +9,9 @@
     "companyCode": "506528",
     "companyName": "Keltech Energies",
     "screenerCompanyLink": "https://www.screener.in/company/506528/",
-    "marketCap": 1746.0,
-    "peRatio": 61.8,
-    "description": "Incorporated in 1977, Keltech Energies Ltd manufactures explosives and perlite related products [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "KELENRG.BO",
   "selectedExchange": "BSE",
@@ -111870,7 +111870,8 @@
     "appliedSplitAdjustments": []
   },
   "dataQualityWarnings": [
-    "Dropped 1 incomplete daily row(s)."
+    "Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1745: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

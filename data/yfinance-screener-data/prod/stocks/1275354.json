@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1275354",
@@ -9,9 +9,9 @@
     "companyCode": "FUSION",
     "companyName": "Fusion Finance",
     "screenerCompanyLink": "https://www.screener.in/company/FUSION/",
-    "marketCap": 2229.0,
-    "peRatio": 8.04,
-    "description": "Incorporated in 1994, Fusion Finance Ltd is primarily engaged in microfinance lending activities [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "FUSION.NS",
   "selectedExchange": "NSE",
@@ -17187,7 +17187,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1275354: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

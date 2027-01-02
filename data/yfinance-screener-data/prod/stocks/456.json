@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:456",
@@ -9,9 +9,9 @@
     "companyCode": "BEL",
     "companyName": "Bharat Electron",
     "screenerCompanyLink": "https://www.screener.in/company/BEL/consolidated/",
-    "marketCap": 295863.0,
-    "peRatio": 46.2,
-    "description": "Incorporated in 1954, Bharat Electronics Ltd manufactures and supplies electronic equipment and systems to the defence sector. Company also has a limited presence in the civilian market [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "BEL.NS",
   "selectedExchange": "NSE",
@@ -101344,6 +101344,7 @@
     "BSE history quality issue: too_short.",
     "Yahoo split 1.1:1 on 2017-09-28 matched multiple price boundaries; left unchanged.",
     "Screener weekly closes did not confirm a stable price-scale change for BEL.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 456: HTTP Error 429: Too Many Requests",
     "weekly supertrend set to null on 4 date(s) (2005-12-02, 2005-12-09, 2005-12-16, and 1 more): calculated value must be positive (received -3.5328382442550783); supertrendDirection cleared where present."
   ],
   "indicatorMetadata": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1275368",
@@ -9,9 +9,9 @@
     "companyCode": "UNIPARTS",
     "companyName": "Uniparts India",
     "screenerCompanyLink": "https://www.screener.in/company/UNIPARTS/consolidated/",
-    "marketCap": 2868.0,
-    "peRatio": 14.5,
-    "description": "Incorporatedin1994, Uniparts India provides engineering systems and solutions catering to international OEMs across the off-highway vehicle, agricultural machinery, and construction equipment sectors [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "UNIPARTS.NS",
   "selectedExchange": "NSE",
@@ -16876,7 +16876,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1275368: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

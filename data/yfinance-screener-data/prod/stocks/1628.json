@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1628",
@@ -9,9 +9,9 @@
     "companyCode": "JINDWORLD",
     "companyName": "Jindal Worldwide",
     "screenerCompanyLink": "https://www.screener.in/company/JINDWORLD/consolidated/",
-    "marketCap": 3364.0,
-    "peRatio": 36.8,
-    "description": "Jindal Worldwide Ltd is engaged in the Textiles Sector and the main business activities are related to the manufacturing of Denim fabric, premium shirtings, yarn dyeing, bottom weights and home textiles through its various internal divisions [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JINDWORLD.BO",
   "selectedExchange": "BSE",
@@ -102750,7 +102750,7 @@
         "boundaryDate": "2017-12-07",
         "splitRatio": 2.0,
         "observedCloseRatio": 1.9892038248472386,
-        "observedAdjCloseRatio": 1.9892038086183395,
+        "observedAdjCloseRatio": 1.9892039708714884,
         "symbol": "JINDWORLD.BO",
         "source": "Yahoo Stock Splits",
         "affectedBars": 3972,
@@ -102763,7 +102763,7 @@
         "boundaryDate": "2017-12-06",
         "splitRatio": 0.5010239066566247,
         "observedCloseRatio": 0.49846152767705554,
-        "observedAdjCloseRatio": 0.4984615414895841,
+        "observedAdjCloseRatio": 0.4984615004847996,
         "symbol": "JINDWORLD.BO",
         "source": "Screener weekly close correlation",
         "affectedBars": 3971,
@@ -102789,6 +102789,7 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1628: HTTP Error 429: Too Many Requests",
     "weekly supertrend set to null on 3 date(s) (2002-03-08, 2002-03-15, 2002-03-22): calculated value must be positive (received -4.79517995656556); supertrendDirection cleared where present.",
     "daily supertrend set to null on 12 date(s) (2002-01-17, 2002-01-18, 2002-01-21, and 9 more): calculated value must be positive (received -0.26445773421209395); supertrendDirection cleared where present."
   ],

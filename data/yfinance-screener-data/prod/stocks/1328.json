@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1328",
@@ -9,9 +9,9 @@
     "companyCode": "HINDALCO",
     "companyName": "Hindalco Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/HINDALCO/consolidated/",
-    "marketCap": 203599.0,
-    "peRatio": 8.74,
-    "description": "Incorporated in 1958, Hindalco Industries Ltd. is a flagship company of the Aditya Birla Group. The Co and its subsidiaries are primarily engaged in the production of Aluminium and Copper. It is also engaged in the manufacturing of aluminium sheet, extrusion and light gauge products for use in packaging markets like beverage and food, can and foil products, etc. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "HINDALCO.NS",
   "selectedExchange": "NSE",
@@ -128438,7 +128438,8 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 31 malformed or conflicting daily row(s).",
     "BSE history quality issue: too_short.",
-    "Screener weekly closes did not confirm a stable price-scale change for HINDALCO.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for HINDALCO.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1328: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

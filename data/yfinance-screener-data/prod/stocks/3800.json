@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:3800",
@@ -9,9 +9,9 @@
     "companyCode": "ZENSARTECH",
     "companyName": "Zensar Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/ZENSARTECH/consolidated/",
-    "marketCap": 12813.0,
-    "peRatio": 16.0,
-    "description": "Zensar Technologies is a leading digital solutions and technology services company. It is a part of the Mumbai-based RPG group and is headquartered in Pune, India. It operates in two segments: Application Management Service and Infrastructure management service. It is focused on industry verticals, such as Hitech & manufacturing, consumer services, and banking, financial services, and insurance. They have offices located in India, the USA, UK, Europe, and Africa. [1] [2]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "ZENSARTECH.NS",
   "selectedExchange": "NSE",
@@ -101343,7 +101343,7 @@
         "boundaryDate": "2009-02-19",
         "splitRatio": 2.0,
         "observedCloseRatio": 1.9602940514425937,
-        "observedAdjCloseRatio": 1.960293774215131,
+        "observedAdjCloseRatio": 1.9602937701747198,
         "symbol": "ZENSARTECH.NS",
         "source": "Yahoo Stock Splits",
         "affectedBars": 1675,
@@ -101356,7 +101356,7 @@
         "boundaryDate": "2005-07-29",
         "splitRatio": 5.0,
         "observedCloseRatio": 5.110125817361107,
-        "observedAdjCloseRatio": 5.110127511704931,
+        "observedAdjCloseRatio": 5.110126082460681,
         "symbol": "ZENSARTECH.NS",
         "source": "Yahoo Stock Splits",
         "affectedBars": 797,
@@ -101369,7 +101369,7 @@
         "boundaryDate": "2005-07-28",
         "splitRatio": 0.1999999951823553,
         "observedCloseRatio": 0.200000004270582,
-        "observedAdjCloseRatio": 0.19999993134521724,
+        "observedAdjCloseRatio": 0.20000005230841617,
         "symbol": "ZENSARTECH.NS",
         "source": "Screener weekly close correlation",
         "affectedBars": 796,
@@ -101394,7 +101394,7 @@
         "boundaryDate": "2009-02-24",
         "splitRatio": 0.5050504977156773,
         "observedCloseRatio": 0.5259203440507169,
-        "observedAdjCloseRatio": 0.5259204911268461,
+        "observedAdjCloseRatio": 0.5259201738124863,
         "symbol": "ZENSARTECH.NS",
         "source": "Screener weekly close correlation",
         "affectedBars": 1677,
@@ -101418,7 +101418,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE history quality issue: too_short."
+    "BSE history quality issue: too_short.",
+    "Failed to fetch Screener market cap for company 3800: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

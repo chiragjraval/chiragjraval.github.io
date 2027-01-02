@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1070548",
@@ -9,9 +9,9 @@
     "companyCode": "MIIL",
     "companyName": "Meghna Infracon",
     "screenerCompanyLink": "https://www.screener.in/company/MIIL/consolidated/",
-    "marketCap": 1587.0,
-    "peRatio": 408.0,
-    "description": "Incorporated in 2007, Meghna Infracon Infrastructure Ltd is in the business of builders and running hotels [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "MIIL.BO",
   "selectedExchange": "BSE",
@@ -50094,7 +50094,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for MIIL.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for MIIL.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1070548: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274830",
@@ -9,9 +9,9 @@
     "companyCode": "BIRET",
     "companyName": "Brookfield India",
     "screenerCompanyLink": "https://www.screener.in/company/BIRET/consolidated/",
-    "marketCap": 26550.0,
-    "peRatio": 41.7,
-    "description": "Brookfield India Real Estate Trust REIT is an India-based commercial real estate vehicle. The investment trust's portfolio consists of campus-format office parks. Its commercial assets are located in Mumbai, Gurgaon, Noida and Kolkata. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "BIRET.NS",
   "selectedExchange": "NSE",
@@ -24345,7 +24345,8 @@
     "appliedSplitAdjustments": []
   },
   "dataQualityWarnings": [
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1274830: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

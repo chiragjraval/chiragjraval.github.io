@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:272",
@@ -9,9 +9,9 @@
     "companyCode": "ASHIANA",
     "companyName": "Ashiana Housing",
     "screenerCompanyLink": "https://www.screener.in/company/ASHIANA/consolidated/",
-    "marketCap": 3425.0,
-    "peRatio": 24.2,
-    "description": "Ashiana Housing is principal business activity of the company is Real Estate Development."
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "ASHIANA.BO",
   "selectedExchange": "BSE",
@@ -102719,7 +102719,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for ASHIANA.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for ASHIANA.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 272: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

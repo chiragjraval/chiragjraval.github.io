@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2133",
@@ -9,9 +9,9 @@
     "companyCode": "MOTILALOFS",
     "companyName": "Motil.Oswal.Fin.",
     "screenerCompanyLink": "https://www.screener.in/company/MOTILALOFS/consolidated/",
-    "marketCap": 84025.0,
-    "peRatio": 31.1,
-    "description": "Motilal Oswal Financial Services Ltd. was founded in 1987 is a well-diversified financial services firm. The company has a network spread 550+ cities and towns comprising 2,500+ Business Locations operated by their Business Partners and 16,00,000+ customers. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "MOTILALOFS.NS",
   "selectedExchange": "NSE",
@@ -79734,7 +79734,7 @@
         "boundaryDate": "2024-01-01",
         "splitRatio": 4.0,
         "observedCloseRatio": 3.9390498075531397,
-        "observedAdjCloseRatio": 3.939049193612716,
+        "observedAdjCloseRatio": 3.9390495904666167,
         "symbol": "MOTILALOFS.NS",
         "source": "Yahoo Stock Splits",
         "affectedBars": 4019,
@@ -79748,7 +79748,8 @@
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for MOTILALOFS.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for MOTILALOFS.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 2133: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

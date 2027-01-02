@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274682",
@@ -9,9 +9,9 @@
     "companyCode": "WEL",
     "companyName": "Wonder Electric.",
     "screenerCompanyLink": "https://www.screener.in/company/WEL/consolidated/",
-    "marketCap": 1242.0,
-    "peRatio": 102.0,
-    "description": "Established in 2014, Wonder Fibromats Ltd, is a fully integrated end-to-end manufacturer and supplier of Ceiling fans, Exhaust fans, Pedestal fans and brushless DC (BLDC) fans. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "WEL.NS",
   "selectedExchange": "NSE",
@@ -30420,7 +30420,8 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
     "BSE history quality issue: too_short.",
-    "Screener weekly closes did not confirm a stable price-scale change for WEL.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for WEL.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1274682: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

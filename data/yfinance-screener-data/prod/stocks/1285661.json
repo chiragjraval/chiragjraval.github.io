@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285661",
@@ -9,9 +9,9 @@
     "companyCode": "IVALUE",
     "companyName": "Ivalue Infosolut",
     "screenerCompanyLink": "https://www.screener.in/company/IVALUE/consolidated/",
-    "marketCap": 1928.0,
-    "peRatio": 19.0,
-    "description": "Incorporated in 2008, iValue Infosolutions Limited is a Strategic Technology Advisor, secures and manages enterprises’ digital assets in hybrid-cloud environments. With 500+ experts, the company offers custom solutions and services, partnering with top OEMs across India, SAARC and SEA. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "IVALUE.NS",
   "selectedExchange": "NSE",
@@ -5412,7 +5412,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1285661: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

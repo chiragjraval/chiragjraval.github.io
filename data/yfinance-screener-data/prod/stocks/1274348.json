@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274348",
@@ -9,9 +9,9 @@
     "companyCode": "INDOSTAR",
     "companyName": "Indostar Capital",
     "screenerCompanyLink": "https://www.screener.in/company/INDOSTAR/consolidated/",
-    "marketCap": 2844.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in July 2009, ICFL is registered with the Reserve Bank of India (RBI) as a systemically-important non-deposit taking NBFC. [1]"
+    "description": null
   },
   "selectedSymbol": "INDOSTAR.NS",
   "selectedExchange": "NSE",
@@ -35708,7 +35708,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1274348: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

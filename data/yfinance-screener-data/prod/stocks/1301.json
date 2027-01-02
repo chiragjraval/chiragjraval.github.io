@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1301",
@@ -9,9 +9,9 @@
     "companyCode": "HEGAM",
     "companyName": "HEG Advanced Materials",
     "screenerCompanyLink": "https://www.screener.in/company/HEGAM/consolidated/",
-    "marketCap": 10220.0,
-    "peRatio": 28.3,
-    "description": "HEG Ltd is a leading manufacturer and exporter of graphite electrodes in India. It operates the largest single-site integrated graphite electrodes plant in the world. [1] It is a part of LNJ Bhilwara Group which also has presence across IT Enabled services, power generation & textiles. [2]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "HEGAM.BO",
   "selectedExchange": "BSE",
@@ -111615,7 +111615,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s)."
+    "NSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1301: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

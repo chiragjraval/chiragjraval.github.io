@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285825",
@@ -9,9 +9,9 @@
     "companyCode": "KSHINTL",
     "companyName": "KSH International",
     "screenerCompanyLink": "https://www.screener.in/company/KSHINTL/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 7784.0,
+    "peRatio": 52.2,
+    "description": "Incorporated in 1979, KSH International Limited is the third-largest manufacturer and the largest exporter of magnet winding wires in India. [1]"
   },
   "selectedSymbol": "KSHINTL.NS",
   "selectedExchange": "NSE",
@@ -4404,8 +4404,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1285825: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

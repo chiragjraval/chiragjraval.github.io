@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1571",
@@ -9,9 +9,9 @@
     "companyCode": "JAIBALAJI",
     "companyName": "Jai Balaji Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/JAIBALAJI/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 5664.0,
+    "peRatio": 28.7,
+    "description": "Incorporated in 1999, Jai Balaji Industries Limited is engaged in the manufacturing of Iron and Steel products [1]"
   },
   "selectedSymbol": "JAIBALAJI.NS",
   "selectedExchange": "NSE",
@@ -95188,7 +95188,7 @@
         "boundaryDate": "2005-07-29",
         "splitRatio": 5.0,
         "observedCloseRatio": 5.1057827903891155,
-        "observedAdjCloseRatio": 5.105781208193761,
+        "observedAdjCloseRatio": 5.105783310094253,
         "symbol": "JAIBALAJI.NS",
         "source": "Yahoo Stock Splits",
         "affectedBars": 422,
@@ -95201,7 +95201,7 @@
         "boundaryDate": "2005-07-28",
         "splitRatio": 0.1999999949255409,
         "observedCloseRatio": 0.19999998946216246,
-        "observedAdjCloseRatio": 0.20000001131515863,
+        "observedAdjCloseRatio": 0.19999995756816957,
         "symbol": "JAIBALAJI.NS",
         "source": "Screener weekly close correlation",
         "affectedBars": 421,
@@ -95226,8 +95226,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 2 malformed or conflicting daily row(s).",
-    "Failed to fetch Screener market cap for company 1571: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 2 malformed or conflicting daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

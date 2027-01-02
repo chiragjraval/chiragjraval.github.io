@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2474",
@@ -9,9 +9,9 @@
     "companyCode": "PIIND",
     "companyName": "P I Industries",
     "screenerCompanyLink": "https://www.screener.in/company/PIIND/consolidated/",
-    "marketCap": 19208.0,
-    "peRatio": 24.2,
-    "description": "PI Industries Ltd is a leading player in the agro-chemicals space having strong presence in both Domestic and Export markets. It has state-of-art facilities in Gujarat having integrated process development teams with in-house engineering capabilities. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "PIIND.BO",
   "selectedExchange": "BSE",
@@ -111174,7 +111174,8 @@
     "Dropped 2 malformed or conflicting daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for PIIND.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for PIIND.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 2474: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

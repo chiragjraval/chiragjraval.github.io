@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:3385",
@@ -9,9 +9,9 @@
     "companyCode": "TDPOWERSYS",
     "companyName": "TD Power Systems",
     "screenerCompanyLink": "https://www.screener.in/company/TDPOWERSYS/consolidated/",
-    "marketCap": 18793.0,
-    "peRatio": 55.5,
-    "description": "TD Power Systems Ltd is engaged in manufacturing AC generators and Electric motors for various applications which are specifically designed to suit the needs of the customers based on their requirements and specifications. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "TDPOWERSYS.BO",
   "selectedExchange": "BSE",
@@ -63188,7 +63188,8 @@
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 3 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for TDPOWERSYS.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for TDPOWERSYS.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 3385: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

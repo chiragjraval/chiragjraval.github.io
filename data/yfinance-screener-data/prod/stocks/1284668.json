@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284668",
@@ -9,9 +9,9 @@
     "companyCode": "JSFB",
     "companyName": "Jana Small Finan",
     "screenerCompanyLink": "https://www.screener.in/company/JSFB/",
-    "marketCap": 3811.0,
-    "peRatio": 8.02,
-    "description": "Incorporated in 2006, Jana Small Finance Bank Ltd provides a wide range of banking and financial services [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JSFB.NS",
   "selectedExchange": "NSE",
@@ -12243,7 +12243,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1284668: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

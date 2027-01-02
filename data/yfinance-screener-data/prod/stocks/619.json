@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:619",
@@ -9,9 +9,9 @@
     "companyCode": "CLSEL",
     "companyName": "Chamanlal Setia",
     "screenerCompanyLink": "https://www.screener.in/company/CLSEL/",
-    "marketCap": 1280.0,
-    "peRatio": 7.88,
-    "description": "Chaman Lal Setia Exports Limited (CLSE) was incorporated in Amritsar, Punjab in 1994 by Mr. Chaman Lal Setia and his sons. [1] It’s one of the oldest Rice Millers cum Exporters of Basmati rice of all varieties from India. [2] The company is engaged in the business of milling and processing basmati rice. The company has been involved in export operations since 1982 and was recognized as an export house by the Ministry of Commerce in 1989, at present the company is a ‘Star Export House’. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "CLSEL.BO",
   "selectedExchange": "BSE",
@@ -104881,7 +104881,8 @@
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "Yahoo split 1.1:1 on 2016-10-14 matched multiple price boundaries; left unchanged.",
-    "Screener weekly closes did not confirm a stable price-scale change for CLSEL.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for CLSEL.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 619: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

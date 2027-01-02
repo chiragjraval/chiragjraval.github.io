@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2640",
@@ -9,9 +9,9 @@
     "companyCode": "RAJESHEXPO",
     "companyName": "Rajesh Exports",
     "screenerCompanyLink": "https://www.screener.in/company/RAJESHEXPO/consolidated/",
-    "marketCap": 1153.0,
-    "peRatio": 12.8,
-    "description": "Incorporated in 1989, Rajesh Exports Ltd is a manufacturer of Gold and Gold Products [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "RAJESHEXPO.NS",
   "selectedExchange": "NSE",
@@ -101382,7 +101382,7 @@
         "boundaryDate": "2005-09-09",
         "splitRatio": 0.16668485606902408,
         "observedCloseRatio": 0.1622583672190397,
-        "observedAdjCloseRatio": 0.1622584004135413,
+        "observedAdjCloseRatio": 0.16225835206576197,
         "symbol": "RAJESHEXPO.NS",
         "source": "Screener weekly close correlation",
         "affectedBars": 828,
@@ -101406,7 +101406,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 2640: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

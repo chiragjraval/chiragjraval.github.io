@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284547",
@@ -9,9 +9,9 @@
     "companyCode": "HONASA",
     "companyName": "Honasa Consumer",
     "screenerCompanyLink": "https://www.screener.in/company/HONASA/consolidated/",
-    "marketCap": 19733.0,
-    "peRatio": 68.9,
-    "description": "Incorporated in 2016, Honasa Consumer Limited (HCL) provides beauty and personal care products through its digital platform. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "HONASA.NS",
   "selectedExchange": "NSE",
@@ -13173,7 +13173,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s)."
+    "BSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 1284547: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

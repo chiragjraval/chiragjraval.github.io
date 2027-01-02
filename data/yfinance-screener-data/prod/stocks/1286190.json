@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1286190",
@@ -9,9 +9,9 @@
     "companyCode": "ARMEE",
     "companyName": "Armee Infotech",
     "screenerCompanyLink": "https://www.screener.in/company/ARMEE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 1100.0,
+    "peRatio": 24.6,
+    "description": "Incorporated in 2011, Armee Infotech Ltd provides information technology and renewable energy solutions. [1]"
   },
   "selectedSymbol": "ARMEE.NS",
   "selectedExchange": "NSE",
@@ -1214,8 +1214,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1286190: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274900",
@@ -9,9 +9,9 @@
     "companyCode": "GCSL",
     "companyName": "Gretex Corporate",
     "screenerCompanyLink": "https://www.screener.in/company/GCSL/consolidated/",
-    "marketCap": 1025.0,
-    "peRatio": 48.0,
-    "description": "Gretex Corporate Services Ltd (GCSL; formerly Dynamic Tradeserv Pvt Ltd) is a SEBI-registered Category-I merchant banker providing capital-market and corporate-finance advisory, led by SME/Mainboard IPO execution. The consolidated group also includes broking, market-making and depository services through material subsidiary Gretex Share Broking Ltd (GSBL). [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "GCSL.BO",
   "selectedExchange": "BSE",
@@ -22282,7 +22282,8 @@
     "Dropped 2 malformed or conflicting daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 2 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for GCSL.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for GCSL.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1274900: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

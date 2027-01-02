@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285614",
@@ -9,9 +9,9 @@
     "companyCode": "ANONDITA",
     "companyName": "Anondita Medi.",
     "screenerCompanyLink": "https://www.screener.in/company/ANONDITA/consolidated/",
-    "marketCap": 1673.0,
-    "peRatio": 41.6,
-    "description": "Founded in March 2024, Anondita Medicare Limited manufactures flavored male condoms, with its flagship product branded as “COBRA.” [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "ANONDITA-SM.NS",
   "selectedExchange": "NSE",
@@ -211,7 +211,9 @@
     "appliedOverrides": [],
     "appliedSplitAdjustments": []
   },
-  "dataQualityWarnings": [],
+  "dataQualityWarnings": [
+    "Failed to fetch Screener market cap for company 1285614: HTTP Error 429: Too Many Requests"
+  ],
   "indicatorMetadata": {
     "emaPeriod": 50,
     "supertrendAtrPeriod": 10,

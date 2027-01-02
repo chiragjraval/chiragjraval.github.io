@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:634",
@@ -9,9 +9,9 @@
     "companyCode": "CHEMPLASTS",
     "companyName": "Chemplast Sanmar",
     "screenerCompanyLink": "https://www.screener.in/company/CHEMPLASTS/consolidated/",
-    "marketCap": 5437.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "It is a major manufacturer of Speciality Chemicals such as Specialty Paste PVC resin and Custom Manufactured Chemicals for agro-chemical, pharmaceutical and fine chemicals sector. The company also produces other chemicals such as Caustic Soda, Chlorochemicals, Hydrogen Peroxide, Refrigerant gas and Industrial Salt. The manufacturing facilities are located at Mettur, Berigai and Vedaranyam in Tamil Nadu and Karaikal in the Union Territory of Puducherry."
+    "description": null
   },
   "selectedSymbol": "CHEMPLASTS.NS",
   "selectedExchange": "NSE",
@@ -22277,7 +22277,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s)."
+    "BSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 634: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

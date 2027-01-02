@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284580",
@@ -9,9 +9,9 @@
     "companyCode": "DOMS",
     "companyName": "DOMS Industries",
     "screenerCompanyLink": "https://www.screener.in/company/DOMS/consolidated/",
-    "marketCap": 12749.0,
-    "peRatio": 62.6,
-    "description": "Incorporated in 2006, DOMS Industries Limited is a stationery and art product company primarily engaged in designing, developing, manufacturing, and selling a wide range of these products under the flagship brand, DOMS. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "DOMS.NS",
   "selectedExchange": "NSE",
@@ -12672,7 +12672,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1284580: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

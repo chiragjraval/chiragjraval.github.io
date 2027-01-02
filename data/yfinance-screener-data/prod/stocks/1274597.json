@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274597",
@@ -9,9 +9,9 @@
     "companyCode": "TECHNOE",
     "companyName": "Techno Elec.Engg",
     "screenerCompanyLink": "https://www.screener.in/company/TECHNOE/",
-    "marketCap": 10534.0,
-    "peRatio": 20.0,
-    "description": "Techno Electric & Engineering Company Ltd (TEECL) is engaged in providing Engineering, Procurement and Construction (EPC), asset ownership and operations and maintenance services in the power infrastructure industry. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "TECHNOE.BO",
   "selectedExchange": "BSE",
@@ -84625,7 +84625,8 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for TECHNOE.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for TECHNOE.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1274597: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

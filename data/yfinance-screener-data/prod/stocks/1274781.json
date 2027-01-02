@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274781",
@@ -9,9 +9,9 @@
     "companyCode": "543225",
     "companyName": "Altius Telecom",
     "screenerCompanyLink": "https://www.screener.in/company/543225/consolidated/",
-    "marketCap": 54244.0,
-    "peRatio": 43.7,
-    "description": "Data Infrastructure Trust is enaged in the business to carry on the activities of an infrastructure investment trust, as permissible under the SEBI InvIT Regulations and to raise funds and making investments in accordance with the SEBI InvIT Regulations and Indenture of Trust."
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "ALTIUSINVIT.BO",
   "selectedExchange": "BSE",
@@ -13983,7 +13983,8 @@
     "appliedSplitAdjustments": []
   },
   "dataQualityWarnings": [
-    "Dropped 1 malformed or conflicting daily row(s)."
+    "Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 1274781: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

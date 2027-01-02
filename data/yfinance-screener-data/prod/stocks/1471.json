@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1471",
@@ -9,9 +9,9 @@
     "companyCode": "IGL",
     "companyName": "Indraprastha Gas",
     "screenerCompanyLink": "https://www.screener.in/company/IGL/consolidated/",
-    "marketCap": 19601.0,
-    "peRatio": 19.6,
-    "description": "Incorporated in the year 1998, Indraprastha Gas Limited (IGL) is in the business of city gas distribution in the National Capital Territory of Delhi. IGL also supplies the gas to the near by regions of Noida, Greater Noida, Ghaziabad, Hapur, Gurugram, Meerut, Shamli, Kanpur, Muzaffarnagar, Karnal and Rewari, Hamirpur, Fatehpur, Ajmer, Pali, Rajasmand. IGL is formed as a JV promoted by GAIL (India) Limited and Bharat Petroleum Corporation (BPCL). Government of NCT of Delhi is holding 5% equity. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "IGL.NS",
   "selectedExchange": "NSE",
@@ -95065,8 +95065,9 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE history quality issue: too_short.",
-    "Screener weekly closes did not confirm a stable price-scale change for IGL.NS; no automatic adjustment was applied."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Screener weekly closes did not confirm a stable price-scale change for IGL.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1471: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

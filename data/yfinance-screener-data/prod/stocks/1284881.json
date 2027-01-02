@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284881",
@@ -9,9 +9,9 @@
     "companyCode": "OLAELEC",
     "companyName": "Ola Electric",
     "screenerCompanyLink": "https://www.screener.in/company/OLAELEC/consolidated/",
-    "marketCap": 13536.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Founded in 2017, Ola Electric Mobility Limited is an electric vehicle company that primarily manufactures electric vehicles and core components for electric vehicles. These components include battery packs, motors, and vehicle frames, all produced at the Ola Futurefactory. [1]"
+    "description": null
   },
   "selectedSymbol": "OLAELEC.NS",
   "selectedExchange": "NSE",
@@ -10089,7 +10089,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1284881: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

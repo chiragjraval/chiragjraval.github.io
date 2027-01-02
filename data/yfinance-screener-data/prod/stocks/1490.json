@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1490",
@@ -9,9 +9,9 @@
     "companyCode": "CYIENT",
     "companyName": "Cyient",
     "screenerCompanyLink": "https://www.screener.in/company/CYIENT/consolidated/",
-    "marketCap": 15919.0,
-    "peRatio": 38.7,
-    "description": "Cyient (formerly Infotech Enterprises Limited) is an Indian multinational technology company that is focused on engineering, manufacturing, data analytics, and networks and operations. Infotech Enterprises Ltd. was established in 1991 in Hyderabad. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "CYIENT.BO",
   "selectedExchange": "BSE",
@@ -101342,7 +101342,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for CYIENT.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for CYIENT.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1490: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

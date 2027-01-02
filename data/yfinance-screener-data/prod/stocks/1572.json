@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1572",
@@ -9,9 +9,9 @@
     "companyCode": "JAICORPLTD",
     "companyName": "Jai Corp",
     "screenerCompanyLink": "https://www.screener.in/company/JAICORPLTD/consolidated/",
-    "marketCap": 1339.0,
-    "peRatio": 13.6,
-    "description": "Jai Corp Ltd, incorporated in 1985, is engaged in the manufacturing businesses of Steel, Plastic Processing and Spinning yarn. It is also involved in Investment Advisory Services, Development of Land and Buildings. [1] [2]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "JAICORPLTD.NS",
   "selectedExchange": "NSE",
@@ -101382,7 +101382,7 @@
         "boundaryDate": "2006-12-18",
         "splitRatio": 19.890463389447703,
         "observedCloseRatio": 19.04738968989742,
-        "observedAdjCloseRatio": 19.047391004243124,
+        "observedAdjCloseRatio": 19.047387264367377,
         "symbol": "JAICORPLTD.NS",
         "source": "Screener weekly close correlation",
         "affectedBars": 1143,
@@ -101407,7 +101407,7 @@
         "boundaryDate": "2007-10-05",
         "splitRatio": 0.09998096957481505,
         "observedCloseRatio": 0.09523608956969987,
-        "observedAdjCloseRatio": 0.09523605166694753,
+        "observedAdjCloseRatio": 0.09523607400319146,
         "symbol": "JAICORPLTD.NS",
         "source": "Screener weekly close correlation",
         "affectedBars": 1341,
@@ -101433,6 +101433,7 @@
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 1572: HTTP Error 429: Too Many Requests",
     "weekly supertrend set to null on 1 date(s) (2003-12-12): calculated value must be positive (received -0.1826089778612623); supertrendDirection cleared where present."
   ],
   "indicatorMetadata": {

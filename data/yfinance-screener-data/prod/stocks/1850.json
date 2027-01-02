@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1850",
@@ -9,9 +9,9 @@
     "companyCode": "LTF",
     "companyName": "L&T Finance Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/LTF/consolidated/",
-    "marketCap": 66376.0,
-    "peRatio": 19.3,
-    "description": "L&T Finance Ltd. is a NBFC, offering a range of financial products and services. [1] Company has filed requisite application for necessary registration as Systemically Important Non- Deposit Accepting Core Investment Company (NBFC-CIC) [2]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "LTF.NS",
   "selectedExchange": "NSE",
@@ -63511,7 +63511,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1850: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

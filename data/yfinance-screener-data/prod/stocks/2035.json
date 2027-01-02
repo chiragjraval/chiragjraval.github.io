@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2035",
@@ -9,9 +9,9 @@
     "companyCode": "MFSL",
     "companyName": "Max Financial",
     "screenerCompanyLink": "https://www.screener.in/company/MFSL/consolidated/",
-    "marketCap": 48085.0,
-    "peRatio": 261.0,
-    "description": "Max Financial Services Limited incorporated on 24 February, 1988 is part of India’s leading business conglomerate – the Max Group. Company is primarily engaged in growing and nurturing business investments and providing management advisory services to Indian group companies. [1] It owns and actively manages an 81.83% majority stake in Max Life Insurance, India’s largest non-bank life insurer and 4th largest private life insurance company. [2]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "MFSL.BO",
   "selectedExchange": "BSE",
@@ -144402,7 +144402,7 @@
         "boundaryDate": "1998-06-22",
         "splitRatio": 2.0,
         "observedCloseRatio": 1.9431319765070725,
-        "observedAdjCloseRatio": 1.925634240065458,
+        "observedAdjCloseRatio": 1.9256338050643238,
         "symbol": "MFSL.BO",
         "source": "Yahoo Stock Splits",
         "affectedBars": 1645,
@@ -144416,7 +144416,8 @@
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 32 malformed or conflicting daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for MFSL.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for MFSL.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 2035: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entities": [
     {
@@ -5533,8 +5533,8 @@
       "companyCode": "EVONILE",
       "companyName": "Evonile Pharma",
       "screenerCompanyLink": "https://www.screener.in/company/EVONILE/",
-      "selectedExchange": "BSE",
-      "selectedSymbol": "EVONILE.BO",
+      "selectedExchange": "NSE",
+      "selectedSymbol": "EVONILE.NS",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -15850,8 +15850,8 @@
       "companyCode": "SSRETAIL",
       "companyName": "SS Retail",
       "screenerCompanyLink": "https://www.screener.in/company/SSRETAIL/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "SSRETAIL.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "SSRETAIL.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -15860,8 +15860,8 @@
       "companyCode": "AONESTEELS",
       "companyName": "A-One Steels",
       "screenerCompanyLink": "https://www.screener.in/company/AONESTEELS/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "AONESTEELS.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "AONESTEELS.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -15890,8 +15890,8 @@
       "companyCode": "ELEVATE",
       "companyName": "Elevate Campuses",
       "screenerCompanyLink": "https://www.screener.in/company/ELEVATE/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "ELEVATE.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "ELEVATE.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -15910,8 +15910,8 @@
       "companyCode": "ACEVECTOR",
       "companyName": "AceVector",
       "screenerCompanyLink": "https://www.screener.in/company/ACEVECTOR/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "ACEVECTOR.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "ACEVECTOR.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -15920,8 +15920,8 @@
       "companyCode": "ORIENTCABL",
       "companyName": "Orient Cables",
       "screenerCompanyLink": "https://www.screener.in/company/ORIENTCABL/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "ORIENTCABL.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "ORIENTCABL.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -15960,8 +15960,8 @@
       "companyCode": "FUSIONCX",
       "companyName": "Fusion CX Ltd",
       "screenerCompanyLink": "https://www.screener.in/company/FUSIONCX/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "FUSIONCX.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "FUSIONCX.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -15970,8 +15970,8 @@
       "companyCode": "SMT",
       "companyName": "Sahajanand Medi",
       "screenerCompanyLink": "https://www.screener.in/company/SMT/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "SMT.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "SMT.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -15980,8 +15980,8 @@
       "companyCode": "ZETWERK",
       "companyName": "Zetwerk Manufacturing",
       "screenerCompanyLink": "https://www.screener.in/company/ZETWERK/consolidated/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "ZETWERK.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "ZETWERK.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -15990,8 +15990,8 @@
       "companyCode": "BONFIG",
       "companyName": "Bonfiglioli Tran",
       "screenerCompanyLink": "https://www.screener.in/company/BONFIG/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "BONFIG.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "BONFIG.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -16000,8 +16000,8 @@
       "companyCode": "TONBO",
       "companyName": "Tonbo Imaging",
       "screenerCompanyLink": "https://www.screener.in/company/TONBO/",
-      "selectedExchange": "NSE",
-      "selectedSymbol": "TONBO.NS",
+      "selectedExchange": "BSE",
+      "selectedSymbol": "TONBO.BO",
       "included": true,
       "mappingStatus": "verified"
     },
@@ -16360,8 +16360,19 @@
     },
     {
       "screenerCompanyId": "1286363",
-      "companyCode": "id",
+      "companyCode": "TRANSLINE",
       "companyName": "Transline Tech.",
+      "screenerCompanyLink": null,
+      "selectedExchange": null,
+      "selectedSymbol": null,
+      "included": false,
+      "mappingStatus": "unresolved",
+      "lastError": "NSE: symbol/history not found; BSE: symbol/history not found"
+    },
+    {
+      "screenerCompanyId": "1286365",
+      "companyCode": "OSWALCABLE",
+      "companyName": "Oswal Cables",
       "screenerCompanyLink": null,
       "selectedExchange": null,
       "selectedSymbol": null,

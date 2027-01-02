@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285887",
@@ -9,9 +9,9 @@
     "companyCode": "AYE",
     "companyName": "Aye Finance",
     "screenerCompanyLink": "https://www.screener.in/company/AYE/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 2846.0,
+    "peRatio": 9.82,
+    "description": "Incorporated in 1993, Aye Finance Limited is an NBFC offers secured and unsecured small business loans for working capital, including mortgage loans, Property Loans, secured and unsecured hypothecation loans, primarily to micro-scale MSMEs. [1]"
   },
   "selectedSymbol": "AYE.NS",
   "selectedExchange": "NSE",
@@ -3795,8 +3795,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1285887: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

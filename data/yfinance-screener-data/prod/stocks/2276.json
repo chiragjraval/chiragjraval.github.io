@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2276",
@@ -9,9 +9,9 @@
     "companyCode": "NIRLON",
     "companyName": "Nirlon",
     "screenerCompanyLink": "https://www.screener.in/company/NIRLON/",
-    "marketCap": 5696.0,
-    "peRatio": 20.3,
-    "description": "Nirlon Ltd is in business of development and management of the Industrial Park / Information Technology (IT) Park, i.e. Nirlon Knowledge Park (NKP) - Goregaon (East), Mumbai [1] It was a pioneer in manufacturing of synthetic yarns and industrial rubber products. However, from 1988 to 2006, Nirlon successfully underwent bankruptcy restructuring.  Nirlon commenced development of Nirlon Knowledge Park in 2006. [2]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "NIRLON.BO",
   "selectedExchange": "BSE",
@@ -111293,6 +111293,7 @@
     "Dropped 1 incomplete daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
     "Screener weekly closes did not confirm a stable price-scale change for NIRLON.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 2276: HTTP Error 429: Too Many Requests",
     "weekly supertrend set to null on 12 date(s) (2000-04-28, 2000-05-05, 2000-05-12, and 9 more): calculated value must be positive (received -3.245000028610229); supertrendDirection cleared where present."
   ],
   "indicatorMetadata": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1284824",
@@ -9,9 +9,9 @@
     "companyCode": "DPEL",
     "companyName": "Divine Power",
     "screenerCompanyLink": "https://www.screener.in/company/DPEL/consolidated/",
-    "marketCap": 1094.0,
-    "peRatio": 36.0,
-    "description": "Incorporated in 2001, Divine Power Energy Limited is engaged in manufacturing of insulated wire,cable wire, cable and other insulated conductors. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "DPEL.NS",
   "selectedExchange": "NSE",
@@ -10294,7 +10294,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 2 malformed or conflicting daily row(s).",
-    "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+    "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+    "Failed to fetch Screener market cap for company 1284824: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

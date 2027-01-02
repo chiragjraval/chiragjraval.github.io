@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285136",
@@ -9,9 +9,9 @@
     "companyCode": "OBSCP",
     "companyName": "OBSC Perfection",
     "screenerCompanyLink": "https://www.screener.in/company/OBSCP/",
-    "marketCap": 2233.0,
-    "peRatio": 58.3,
-    "description": "Incorporated in 2017, OBSC Perfection Ltd manufactures a wide range of precision metal components [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "OBSCP-SM.NS",
   "selectedExchange": "NSE",
@@ -331,7 +331,9 @@
     "appliedOverrides": [],
     "appliedSplitAdjustments": []
   },
-  "dataQualityWarnings": [],
+  "dataQualityWarnings": [
+    "Failed to fetch Screener market cap for company 1285136: HTTP Error 429: Too Many Requests"
+  ],
   "indicatorMetadata": {
     "emaPeriod": 50,
     "supertrendAtrPeriod": 10,

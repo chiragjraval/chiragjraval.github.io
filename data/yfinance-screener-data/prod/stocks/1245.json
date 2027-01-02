@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1245",
@@ -9,9 +9,9 @@
     "companyCode": "GNRL",
     "companyName": "Guj.Nat.Resour.",
     "screenerCompanyLink": "https://www.screener.in/company/GNRL/consolidated/",
-    "marketCap": 1651.0,
-    "peRatio": 83.7,
-    "description": "Incorporated in 1991, Gujarat Natural Resources Ltd is in the business of Oil & Gas exploration and trading of goods [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "GNRL.BO",
   "selectedExchange": "BSE",
@@ -82173,7 +82173,8 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for GNRL.BO; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for GNRL.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1245: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

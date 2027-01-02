@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1439",
@@ -9,9 +9,9 @@
     "companyCode": "INDIANB",
     "companyName": "Indian Bank",
     "screenerCompanyLink": "https://www.screener.in/company/INDIANB/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 112404.0,
+    "peRatio": 8.5,
+    "description": "Indian Bank is a medium-sized bank which was started in 1907. It offers deposits, loans and services. The Bank's segments include Treasury, Corporate/Wholesale Banking, Retail Banking and Other Banking Operations. [1]"
   },
   "selectedSymbol": "INDIANB.NS",
   "selectedExchange": "NSE",
@@ -82010,8 +82010,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s).",
-    "Failed to fetch Screener market cap for company 1439: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 malformed or conflicting daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

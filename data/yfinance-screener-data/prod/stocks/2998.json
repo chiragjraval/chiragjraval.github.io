@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2998",
@@ -9,9 +9,9 @@
     "companyCode": "SHREECEM",
     "companyName": "Shree Cement",
     "screenerCompanyLink": "https://www.screener.in/company/SHREECEM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 79738.0,
+    "peRatio": 50.4,
+    "description": "Shree Cement is engaged in manufacturing and selling of cement and cement related products and is ** one of the lowest cost producers** in the country. It is the 3rd largest cement producer in India with an installed capacity of 46.4 MTPA. [1]"
   },
   "selectedSymbol": "SHREECEM.NS",
   "selectedExchange": "NSE",
@@ -105553,8 +105553,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 2998: HTTP Error 429: Too Many Requests"
+    "BSE history quality issue: too_short."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

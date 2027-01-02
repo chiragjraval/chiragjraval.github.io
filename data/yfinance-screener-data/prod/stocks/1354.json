@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1354",
@@ -9,9 +9,9 @@
     "companyCode": "501945",
     "companyName": "Dhenu Buildcon",
     "screenerCompanyLink": "https://www.screener.in/company/501945/",
-    "marketCap": 1917.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 1909, Dhenu Buildcon Infra Ltd is in the business of providing investment services [1]"
+    "description": null
   },
   "selectedSymbol": "DHENUBUILD.BO",
   "selectedExchange": "BSE",
@@ -115985,6 +115985,7 @@
     "Dropped 11 malformed or conflicting daily row(s).",
     "Yahoo split 10:1 on 2012-10-25 matched multiple price boundaries; left unchanged.",
     "Screener weekly closes did not confirm a stable price-scale change for DHENUBUILD.BO; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 1354: HTTP Error 429: Too Many Requests",
     "weekly supertrend set to null on 122 date(s) (2003-05-30, 2006-01-27, 2007-01-25, and 119 more): calculated value must be positive (received -0.24874660977856244); supertrendDirection cleared where present.",
     "daily supertrend set to null on 13 date(s) (2007-09-26, 2007-09-27, 2008-03-17, and 10 more): calculated value must be positive (received -1.4165637022408024); supertrendDirection cleared where present."
   ],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1275325",
@@ -9,9 +9,9 @@
     "companyCode": "EMIL",
     "companyName": "Electronics Mart",
     "screenerCompanyLink": "https://www.screener.in/company/EMIL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 5228.0,
+    "peRatio": 22.7,
+    "description": "Incorporated in 1980, Electronics Mart India Limited is the 4th largest consumer durable and electronics retailer in India. The company offers a diversified range of products with a focus on large appliances (air conditioners, televisions, washing machines, and refrigerators), mobiles and small appliances, IT, and others. The company's offering includes more than 6,000 SKUs (stock keeping units) across product categories from more than 70 consumer durable and electronic brands. [1]"
   },
   "selectedSymbol": "EMIL.NS",
   "selectedExchange": "NSE",
@@ -17532,8 +17532,7 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s).",
-    "Failed to fetch Screener market cap for company 1275325: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 malformed or conflicting daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

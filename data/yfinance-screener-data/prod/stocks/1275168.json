@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1275168",
@@ -9,9 +9,9 @@
     "companyCode": "MANYAVAR",
     "companyName": "Vedant Fashions",
     "screenerCompanyLink": "https://www.screener.in/company/MANYAVAR/",
-    "marketCap": 11399.0,
-    "peRatio": 29.5,
-    "description": "Vedant Fashions Limited caters to the Indian celebration wear market with a diverse portfolio of brands. The company offers its customers a one-stop destination for every celebratory occasion and the largest men's Indian wedding and celebration wear by revenue.VFL commands a dominant position in conventionally unorganized market segment. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "MANYAVAR.NS",
   "selectedExchange": "NSE",
@@ -20143,7 +20143,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1275168: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2550",
@@ -9,9 +9,9 @@
     "companyCode": "PREMEXPLN",
     "companyName": "Prem. Explosives",
     "screenerCompanyLink": "https://www.screener.in/company/PREMEXPLN/consolidated/",
-    "marketCap": 3022.0,
-    "peRatio": 109.0,
-    "description": "Premier Explosives Limited is engaged in the manufacturing of industrial explosives and detonators. It also undertakes operation and maintenance (O&M) services of solid propellant plants at the Sriharikota Centre of ISRO and Solid Fuel Complex at Jagdalpur under the umbrella of DRDO. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "PREMEXPLN.BO",
   "selectedExchange": "BSE",
@@ -108944,7 +108944,7 @@
         "boundaryDate": "2002-07-01",
         "splitRatio": 5.0,
         "observedCloseRatio": 4.81927720533779,
-        "observedAdjCloseRatio": 4.819278144165161,
+        "observedAdjCloseRatio": 4.81927716209857,
         "symbol": "PREMEXPLN.BO",
         "source": "Yahoo Stock Splits",
         "affectedBars": 468,
@@ -108956,7 +108956,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s)."
+    "NSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 2550: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

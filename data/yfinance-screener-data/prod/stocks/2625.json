@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2625",
@@ -9,9 +9,9 @@
     "companyCode": "RAIN",
     "companyName": "Rain Industries",
     "screenerCompanyLink": "https://www.screener.in/company/RAIN/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 4729.0,
+    "peRatio": 7.37,
+    "description": "Rain Industries Limited (RAIN) is a leading vertically integrated producer of carbon, cement and Advanced materials products. Headquartered in India, RAIN has manufacturing facilities in eight countries across three continents. [1]"
   },
   "selectedSymbol": "RAIN.BO",
   "selectedExchange": "BSE",
@@ -111807,8 +111807,7 @@
     "Dropped 1 incomplete daily row(s).",
     "Dropped 3 malformed or conflicting daily row(s).",
     "NSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for RAIN.BO; no automatic adjustment was applied.",
-    "Failed to fetch Screener market cap for company 2625: HTTP Error 429: Too Many Requests"
+    "Screener weekly closes did not confirm a stable price-scale change for RAIN.BO; no automatic adjustment was applied."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

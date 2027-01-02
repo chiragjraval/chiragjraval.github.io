@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:2230",
@@ -9,9 +9,9 @@
     "companyCode": "NELCAST",
     "companyName": "Nelcast",
     "screenerCompanyLink": "https://www.screener.in/company/NELCAST/consolidated/",
-    "marketCap": 1897.0,
-    "peRatio": 36.1,
-    "description": "Incorporated in 1982, Nelcast Ltd is in the business of manufacturing Iron Castings [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "NELCAST.NS",
   "selectedExchange": "NSE",
@@ -80585,7 +80585,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "Screener weekly closes did not confirm a stable price-scale change for NELCAST.NS; no automatic adjustment was applied."
+    "Screener weekly closes did not confirm a stable price-scale change for NELCAST.NS; no automatic adjustment was applied.",
+    "Failed to fetch Screener market cap for company 2230: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

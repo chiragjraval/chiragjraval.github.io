@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:792",
@@ -9,9 +9,9 @@
     "companyCode": "DEN",
     "companyName": "Den Networks",
     "screenerCompanyLink": "https://www.screener.in/company/DEN/consolidated/",
-    "marketCap": 1117.0,
-    "peRatio": 7.47,
-    "description": "Den network ltd is a mass media & entertainment company that provides visual entertainment to its customers through cable TV, over-the-top (OTT) entertainment, and broadband services. It has curated media content from Various broadcasters across a wide range of genres and entertains 13 million+ households in India across 13 key states and 433 cities and is the Largest Subscriber Base amongst all cable players in India. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "DEN.NS",
   "selectedExchange": "NSE",
@@ -70632,7 +70632,8 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s)."
+    "BSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 792: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

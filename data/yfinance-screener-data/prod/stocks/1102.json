@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1102",
@@ -9,9 +9,9 @@
     "companyCode": "GRWRHITECH",
     "companyName": "Garware Hi Tech",
     "screenerCompanyLink": "https://www.screener.in/company/GRWRHITECH/consolidated/",
-    "marketCap": 16454.0,
-    "peRatio": 38.6,
-    "description": "Garware Hi Tech is the world's No.1 vertically integrated ''Chip to Film'' manufacturing company. [1]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "GRWRHITECH.BO",
   "selectedExchange": "BSE",
@@ -109390,7 +109390,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "Dropped 1 malformed or conflicting daily row(s).",
-    "NSE: Dropped 1 incomplete daily row(s)."
+    "NSE: Dropped 1 incomplete daily row(s).",
+    "Failed to fetch Screener market cap for company 1102: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

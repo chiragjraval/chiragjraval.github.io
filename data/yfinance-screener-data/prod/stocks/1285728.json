@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1285728",
@@ -9,9 +9,9 @@
     "companyCode": "TATACAP",
     "companyName": "Tata Capital",
     "screenerCompanyLink": "https://www.screener.in/company/TATACAP/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null
+    "marketCap": 145450.0,
+    "peRatio": 24.2,
+    "description": "Tata Capital Limited (\"TCL\"), the flagship financial services company of the Tata Group, is a subsidiary of Tata Sons Private Limited and is carrying on business as a NBFC. It is engaged in providing/supplying a wide array of services/products in the financial services sector and operates across various areas of business: Commercial Finance, Consumer Loans, Wealth Services and distribution and marketing of Tata Cards. [1]"
   },
   "selectedSymbol": "TATACAP.NS",
   "selectedExchange": "NSE",
@@ -5221,8 +5221,7 @@
   },
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 incomplete daily row(s).",
-    "Failed to fetch Screener market cap for company 1285728: HTTP Error 429: Too Many Requests"
+    "BSE: Dropped 1 incomplete daily row(s)."
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,

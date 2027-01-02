@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T01:39:55",
+  "generatedAt": "2027-01-02T05:20:42",
   "asOfWeek": "2027-01-01",
   "entity": {
     "id": "stock:1274259",
@@ -9,9 +9,9 @@
     "companyCode": "GALAXYSURF",
     "companyName": "Galaxy Surfact.",
     "screenerCompanyLink": "https://www.screener.in/company/GALAXYSURF/consolidated/",
-    "marketCap": 7506.0,
-    "peRatio": 18.0,
-    "description": "Galaxy Surfactants Ltd was Incorporated in 1986. It’s a leading manufacturer of Performance Surfactants and Specialty Care products with over 205 product grades. These products are used in consumer-centric Home and Personal care products like hair care, oral care, skin care, cosmetics, soap, shampoo, lotion, detergent, cleaning products, etc. Preferred suppliers to leading MNC’s, Regional and Local FMCG brands. [1] The company is India’s Largest Manufacturer of Oleo chemical-based Surfactants and Specialty Care Products for Home Care and Personal Care Industries [2]"
+    "marketCap": null,
+    "peRatio": null,
+    "description": null
   },
   "selectedSymbol": "GALAXYSURF.NS",
   "selectedExchange": "NSE",
@@ -36827,7 +36827,8 @@
   "dataQualityWarnings": [
     "Dropped 1 incomplete daily row(s).",
     "BSE: Dropped 1 incomplete daily row(s).",
-    "BSE: Dropped 1 malformed or conflicting daily row(s)."
+    "BSE: Dropped 1 malformed or conflicting daily row(s).",
+    "Failed to fetch Screener market cap for company 1274259: HTTP Error 429: Too Many Requests"
   ],
   "indicatorMetadata": {
     "emaPeriod": 50,
