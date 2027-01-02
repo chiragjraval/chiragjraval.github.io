@@ -17,7 +17,8 @@ from .config import (
 )
 from .models import BenchmarkDefinition, BenchmarkSeries, IndexObservation
 
-INDEX_WEEKLY_COLUMNS = ["date", "price", "ema50", "momentumScore"]
+# NHB only needs date + price. Schema v2 added weekStartDate as the second column.
+REQUIRED_INDEX_WEEKLY_COLUMNS = ("date", "price")
 
 
 class SharedIndexInputError(ValueError):
@@ -114,24 +115,30 @@ def _load_index_record(root: Path, index_id: str) -> dict[str, Any]:
     weekly = record.get("weekly")
     _require(isinstance(weekly, dict), f"index {index_id}: weekly must be an object")
     columns = weekly.get("columns")
-    _require(columns == INDEX_WEEKLY_COLUMNS, f"index {index_id}: weekly.columns must be {INDEX_WEEKLY_COLUMNS}")
+    _require(isinstance(columns, list) and all(isinstance(c, str) for c in columns), f"index {index_id}: weekly.columns must be a list of strings")
+    missing = [name for name in REQUIRED_INDEX_WEEKLY_COLUMNS if name not in columns]
+    _require(not missing, f"index {index_id}: weekly.columns missing required fields: {missing}")
     rows = weekly.get("rows")
     _require(isinstance(rows, list) and rows, f"index {index_id}: weekly.rows must be a non-empty list")
     return record
 
 
 def _adapt_observations(record: Mapping[str, Any], index_id: str) -> tuple[IndexObservation, ...]:
-    rows = record["weekly"]["rows"]
+    weekly = record["weekly"]
+    columns = weekly["columns"]
+    date_idx = columns.index("date")
+    price_idx = columns.index("price")
+    rows = weekly["rows"]
     observations: list[IndexObservation] = []
     seen_dates: set[date] = set()
     previous: date | None = None
     for i, row in enumerate(rows):
         _require(isinstance(row, list), f"index {index_id}: weekly.rows[{i}] must be a list")
-        _require(len(row) == len(INDEX_WEEKLY_COLUMNS), f"index {index_id}: weekly.rows[{i}] length must match columns")
-        obs_date = _parse_date(row[0], f"index {index_id}: weekly.rows[{i}].date")
+        _require(len(row) == len(columns), f"index {index_id}: weekly.rows[{i}] length must match columns")
+        obs_date = _parse_date(row[date_idx], f"index {index_id}: weekly.rows[{i}].date")
         _require(previous is None or obs_date > previous, f"index {index_id}: weekly dates must be strictly ascending")
         _require(obs_date not in seen_dates, f"index {index_id}: duplicate weekly date {obs_date.isoformat()}")
-        price = _parse_price(row[1], f"index {index_id}: weekly.rows[{i}].price")
+        price = _parse_price(row[price_idx], f"index {index_id}: weekly.rows[{i}].price")
         observations.append(IndexObservation(date=obs_date, value=price))
         seen_dates.add(obs_date)
         previous = obs_date

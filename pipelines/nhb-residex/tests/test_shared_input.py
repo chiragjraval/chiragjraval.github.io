@@ -134,3 +134,33 @@ def test_load_shared_index_dataset_rejects_non_ascending_dates(tmp_path: Path) -
 def test_load_shared_index_dataset_rejects_missing_directory(tmp_path: Path) -> None:
     with pytest.raises(SharedIndexInputError, match="does not exist"):
         load_shared_index_dataset(tmp_path / "missing")
+
+
+def test_load_shared_index_dataset_accepts_schema_v2_week_start_date_column(tmp_path: Path) -> None:
+    manifest = _manifest(schema_version=2)
+    rows = {
+        "nifty-50": [["2026-12-18", "2026-12-14", 100.0, None, None], ["2026-12-25", "2026-12-21", 110.5, None, None]],
+        "nifty-500": [["2026-12-18", "2026-12-14", 200.0, None, None], ["2026-12-25", "2026-12-21", 220.0, None, None]],
+        "nifty-midcap-150": [["2026-12-18", "2026-12-14", 300.0, None, None], ["2026-12-25", "2026-12-21", 330.0, None, None]],
+        "nifty-smallcap-250": [["2026-12-18", "2026-12-14", 400.0, None, None], ["2026-12-25", "2026-12-21", 440.0, None, None]],
+    }
+    root = tmp_path / "shared"
+    _write_json(root / "manifest.json", manifest)
+    for index_id, index_rows in rows.items():
+        _write_json(
+            root / "indices" / f"{index_id}.json",
+            {
+                "schemaVersion": 2,
+                "entity": {"indexId": index_id, "name": index_id.upper()},
+                "weekly": {
+                    "columns": ["date", "weekStartDate", "price", "ema50", "momentumScore"],
+                    "rows": index_rows,
+                },
+            },
+        )
+
+    dataset = load_shared_index_dataset(root)
+
+    assert dataset.manifest["schemaVersion"] == 2
+    assert [s.definition.id for s in dataset.benchmarks] == list(APPROVED_BENCHMARK_IDS)
+    assert str(dataset.benchmarks[0].observations[1].value) == "110.5"

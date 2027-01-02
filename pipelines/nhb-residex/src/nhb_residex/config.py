@@ -19,4 +19,5 @@ APPROVED_BENCHMARK_IDS: tuple[str, ...] = tuple(b.id for b in APPROVED_BENCHMARK
 BENCHMARKS_BY_ID: dict[str, BenchmarkDefinition] = {b.id: b for b in APPROVED_BENCHMARKS}
 
 SHARED_DATASET_NAME = "yfinance-screener-data"
-SUPPORTED_SHARED_SCHEMA_VERSIONS = {1}
+# v2 added weekStartDate to index weekly rows (date, weekStartDate, price, ema50, momentumScore).
+SUPPORTED_SHARED_SCHEMA_VERSIONS = {1, 2}
