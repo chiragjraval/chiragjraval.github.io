@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2522",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "PFC",
     "companyName": "Power Fin.Corpn.",
     "screenerCompanyLink": "https://www.screener.in/company/PFC/consolidated/",
-    "marketCap": 102468.0,
-    "peRatio": 3.89,
-    "description": "Power Finance Corporation Limited is a Systemically Important Non-Deposit taking NBFC registered with the RBI as an Infrastructure Finance Company. It is engaged in extending financial assistance to the Indian power sector. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.25:1 on 2023-09-21 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for PFC.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PFC.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2522: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1285696",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "TRUALT",
     "companyName": "TruAlt Bioenergy",
     "screenerCompanyLink": "https://www.screener.in/company/TRUALT/consolidated/",
-    "marketCap": 2616.0,
-    "peRatio": 11.4,
-    "description": "Incorporated in 2021, Trualt Bioenergy Limited is engaged in the production of biofuels, with a primary focus on the ethanol sector. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285696: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

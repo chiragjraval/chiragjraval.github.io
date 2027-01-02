@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274653",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "POLYCAB",
     "companyName": "Polycab India",
     "screenerCompanyLink": "https://www.screener.in/company/POLYCAB/consolidated/",
-    "marketCap": 108436.0,
-    "peRatio": 34.4,
-    "description": "Polycab is India’s leading manufacturers of cables and wires and allied products such as uPVC conduits and lugs and glands. We have a range of cables and wires for practically every application. More recently Polycab has also launched a wide range of consumer electrical products like Fans, Switches, Switchgear, LED lights and Luminaries, Solar Inverters, and Pumps.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274653: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

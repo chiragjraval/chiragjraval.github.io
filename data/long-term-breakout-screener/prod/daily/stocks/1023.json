@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1023",
     "type": "stock",
@@ -8,13 +8,12 @@
     "companyCode": "FINPIPE",
     "companyName": "Finolex Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/FINPIPE/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 8000.0,
+    "peRatio": 13.2,
+    "description": "Finolex Industries Limited (FIL) is a leading manufacturer of PVC Resin and the largest producer of PVC Pipes & Fittings in India. The Company offers the latest range of superior quality and durable PVC-U pipes and fittings used in agriculture, construction and industrial operations. Its product portfolio consists of two major divisions: PVC Resin PVC Pipes & Fittings [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 1023: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 1 incomplete daily row(s)."
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -79087,7 +79086,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 5.194105017437637,
-      "observedAdjCloseRatio": 5.194104273959994,
+      "observedAdjCloseRatio": 5.194104463672084,
       "symbol": "FINPIPE.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -79100,7 +79099,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.20000000935812906,
       "observedCloseRatio": 0.19999999736007112,
-      "observedAdjCloseRatio": 0.20000003625731017,
+      "observedAdjCloseRatio": 0.19999998187134985,
       "symbol": "FINPIPE.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

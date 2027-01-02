@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1286084",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "TECHNOCRAF",
     "companyName": "Technocraft Ven.",
     "screenerCompanyLink": "https://www.screener.in/company/TECHNOCRAF/",
-    "marketCap": 1334.0,
-    "peRatio": 27.7,
-    "description": "Incorporated in October 1998, Technocraft Ventures Ltd., is a public infrastructure development company that undertakes turnkey Engineering, Procurement, and Construction (EPC) projects. The company works across multiple infrastructure sectors, delivering projects mainly for state governments and government agencies in northern India, including Uttar Pradesh, Uttara khand, Rajasthan, and the National Capital Territory of Delhi.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286084: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

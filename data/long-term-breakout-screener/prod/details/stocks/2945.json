@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2945",
     "type": "stock",
@@ -14,7 +14,7 @@
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
       "Failed to fetch Screener market cap for company 2945: HTTP Error 429: Too Many Requests"
     ]
   },
@@ -24335,7 +24335,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.926365829299812,
-      "observedAdjCloseRatio": 4.926366211108748,
+      "observedAdjCloseRatio": 4.926366422559241,
       "symbol": "SESHAPAPER.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -24348,7 +24348,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.2000000013460355,
       "observedCloseRatio": 0.20000000367858956,
-      "observedAdjCloseRatio": 0.20000001955050375,
+      "observedAdjCloseRatio": 0.19999998324242724,
       "symbol": "SESHAPAPER.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1792",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "KIRLOSENG",
     "companyName": "Kirloskar Oil",
     "screenerCompanyLink": "https://www.screener.in/company/KIRLOSENG/consolidated/",
-    "marketCap": 22861.0,
-    "peRatio": 42.4,
-    "description": "KOEL, one of the flagship companies of the Kirloskar group, manufactures and services diesel engines and diesel generator sets. The company also makes diesel, petrol and kerosene-based pump sets. It has manufacturing units in Pune, Kagal, and Nashik. The company caters to the agriculture, power generation, and industrial sectors. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 3 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KIRLOSENG.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KIRLOSENG.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1792: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

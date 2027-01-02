@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284479",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "EMSLIMITED",
     "companyName": "EMS",
     "screenerCompanyLink": "https://www.screener.in/company/EMSLIMITED/consolidated/",
-    "marketCap": 1258.0,
-    "peRatio": 19.9,
-    "description": "EMS Limited is a multi-disciplinary EPC company, headquartered in Delhi that specializes in providing turnkey services in water and wastewater collection, treatment and disposal. EMS provides complete, single-source services from engineering and design to construction and installation of water, wastewater and domestic waste treatment facilities. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284479: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

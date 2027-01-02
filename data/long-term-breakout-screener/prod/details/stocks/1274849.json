@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274849",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "CRAFTSMAN",
     "companyName": "Craftsman Auto",
     "screenerCompanyLink": "https://www.screener.in/company/CRAFTSMAN/consolidated/",
-    "marketCap": 36062.0,
-    "peRatio": 68.0,
-    "description": "Craftsman Automation started the journey in the year 1986 as a small scale industry in the southern Indian city of Coimbatore, has grown to become a leader in precision manufacturing in diverse fields. The co. manufactures several components and sub-assemblies on a supply and job-work basis according to client specifications in the automotive, industrial, and engineering segments. Headquartered in Coimbatore with 12 plants including 10 satellite units across India. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274849: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

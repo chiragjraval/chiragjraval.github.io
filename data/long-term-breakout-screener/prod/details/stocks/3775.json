@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:3775",
     "type": "stock",
@@ -8,14 +8,13 @@
     "companyCode": "XPROINDIA",
     "companyName": "XPRO India",
     "screenerCompanyLink": "https://www.screener.in/company/XPROINDIA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2910.0,
+    "peRatio": 82.6,
+    "description": "XPRO India Ltd incorporated in 1997, is a diversified multi-divisional company in the polymer processing industry. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Failed to fetch Screener market cap for company 3775: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 3 date(s) (2003-03-14, 2003-03-21, 2003-03-28): calculated value must be positive (received -1.5102664947509794); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 3 date(s) (2003-03-14, 2003-03-21, 2003-03-28): calculated value must be positive (received -1.5102664947509794); supertrendDirection cleared where present."
     ]
@@ -23425,7 +23424,7 @@
       "boundaryDate": "2003-06-20",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.3366550785255644,
-      "observedAdjCloseRatio": 1.33665519748583,
+      "observedAdjCloseRatio": 1.3366553031006376,
       "symbol": "XPROINDIA.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 117,

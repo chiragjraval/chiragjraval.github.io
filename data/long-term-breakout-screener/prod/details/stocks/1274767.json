@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274767",
     "type": "stock",
@@ -8,15 +8,16 @@
     "companyCode": "NDRAUTO",
     "companyName": "NDR Auto Compon.",
     "screenerCompanyLink": "https://www.screener.in/company/NDRAUTO/consolidated/",
-    "marketCap": 1887.0,
-    "peRatio": 26.8,
-    "description": "Incorporated in 2019, NDR Auto Components manufacturing seat frames and seat trims for passenger cars and utility vehicles [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NDRAUTO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NDRAUTO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274767: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

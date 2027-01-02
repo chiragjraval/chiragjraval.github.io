@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:408",
     "type": "stock",
@@ -13,7 +13,7 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s).",
+      "BSE history quality issue: too_short.",
       "Screener weekly closes did not confirm a stable price-scale change for BATAINDIA.NS; no automatic adjustment was applied.",
       "Failed to fetch Screener market cap for company 408: HTTP Error 429: Too Many Requests"
     ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:3436",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "524717",
     "companyName": "Titan Biotech",
     "screenerCompanyLink": "https://www.screener.in/company/524717/consolidated/",
-    "marketCap": 1724.0,
-    "peRatio": 44.6,
-    "description": "Incorporated in 1992, Titan Biotech Ltd manufacturer and exporter of the Biological products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "Yahoo split 1.25:1 on 2026-10-23 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for TITANBIO.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for TITANBIO.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 3436: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

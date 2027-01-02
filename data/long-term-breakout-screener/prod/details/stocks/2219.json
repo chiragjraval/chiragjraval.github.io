@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2219",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "NAVNETEDUL",
     "companyName": "Navneet Educat.",
     "screenerCompanyLink": "https://www.screener.in/company/NAVNETEDUL/consolidated/",
-    "marketCap": 2812.0,
-    "peRatio": 20.8,
-    "description": "Navneet Education Limited is primarily into manufacturing and trading of education books, reference books, technical & professional books in paper form and e-learning form, and also paper and non-paper based stationery products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NAVNETEDUL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for NAVNETEDUL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2219: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

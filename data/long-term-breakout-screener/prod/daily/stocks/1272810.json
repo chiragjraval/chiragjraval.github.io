@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1272810",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "THEJO",
     "companyName": "Thejo Engg.",
     "screenerCompanyLink": "https://www.screener.in/company/THEJO/consolidated/",
-    "marketCap": 2198.0,
-    "peRatio": 35.7,
-    "description": "Thejo Engineering Ltd., incorporated in 1986, is an Engineering Solutions provider for Bulk Material Handling, Mineral Processing and Corrosion Protection to the Core Sector Industries like mining, power, steel, cement, ports and fertilisers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
-      "Screener weekly closes did not confirm a stable price-scale change for THEJO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for THEJO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1272810: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

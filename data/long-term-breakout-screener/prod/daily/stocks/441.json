@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:441",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "BGRENERGY",
     "companyName": "BGR Energy Sys.",
     "screenerCompanyLink": "https://www.screener.in/company/BGRENERGY/consolidated/",
-    "marketCap": 1890.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Incorporated in 1985, BGR Energy Systems Ltd in the business of Supply of systems and Equipment and Turnkey Engineering project contracting [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 441: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

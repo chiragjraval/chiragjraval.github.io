@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1311",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "HEXT",
     "companyName": "Hexaware Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/HEXT/consolidated/",
-    "marketCap": 27977.0,
-    "peRatio": 18.4,
-    "description": "Incoprorated in 1992, Hexaware Technologies Ltd provides AI based digital & technology solutions [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1311: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

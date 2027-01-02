@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2017",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "MARKSANS",
     "companyName": "Marksans Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/MARKSANS/consolidated/",
-    "marketCap": 12355.0,
-    "peRatio": 22.1,
-    "description": "Marksans Pharma is engaged in the Business of Formulation of pharmaceutical products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for MARKSANS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for MARKSANS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2017: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

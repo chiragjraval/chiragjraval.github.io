@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:5313",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "VSSL",
     "companyName": "Vardhman Special",
     "screenerCompanyLink": "https://www.screener.in/company/VSSL/",
-    "marketCap": 3970.0,
-    "peRatio": 24.6,
-    "description": "Vardhman Special Steels is engaged in manufacturing of Billets, Steel bars & Rods and Bright Bars of various categories of special and alloy steels.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for VSSL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for VSSL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 5313: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

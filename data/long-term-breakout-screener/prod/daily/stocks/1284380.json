@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284380",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "HMAAGRO",
     "companyName": "HMA Agro Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/HMAAGRO/consolidated/",
-    "marketCap": 1777.0,
-    "peRatio": 7.75,
-    "description": "Incorporated in 2008, HMA Agro Industries Limited is a food trade organization for handled food and agro products including frozen fresh buffalo meat, prepared/frozen natural products, vegetables, and cereals in India. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HMAAGRO.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HMAAGRO.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1284380: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

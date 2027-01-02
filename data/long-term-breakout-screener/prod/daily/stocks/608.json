@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:608",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "CENTUM",
     "companyName": "Centum Electron",
     "screenerCompanyLink": "https://www.screener.in/company/CENTUM/consolidated/",
-    "marketCap": 7613.0,
-    "peRatio": 74.6,
-    "description": "Founded in 1993, Centum Electronics Limited is one of the largest Electronics System Design and Manufacturing (ESDM) companies in India. It offers entire spectrum of design services and manufacturing of systems, subsystems for mission critical products in Defence, Space, Aerospace, Industrial, Transportation and Medical sectors. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 608: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

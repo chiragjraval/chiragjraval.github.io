@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274890",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "CLEAN",
     "companyName": "Clean Science",
     "screenerCompanyLink": "https://www.screener.in/company/CLEAN/consolidated/",
-    "marketCap": 6509.0,
-    "peRatio": 27.9,
-    "description": "Incorporated in 2003, Clean Science and Technology Ltd is one of the leading chemical manufacturers globally. It manufactures functionally critical specialty chemicals such as Performance Chemicals (MEHQ, BHA, and AP), Pharmaceutical Intermediates (Guaiacol and DCC), and FMCG Chemicals (4-MAP and Anisole). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274890: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

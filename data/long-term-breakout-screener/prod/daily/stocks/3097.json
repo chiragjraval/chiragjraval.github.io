@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:3097",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "SKMEGGPROD",
     "companyName": "SKM Egg Prod.",
     "screenerCompanyLink": "https://www.screener.in/company/SKMEGGPROD/consolidated/",
-    "marketCap": 1174.0,
-    "peRatio": 11.2,
-    "description": "Incorporated in 1996, SKM Egg Products Export (India) Ltd is an Export Oriented Undertaking engaged in the production and sale of eggs and manufacture and sale of Egg Products [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 malformed or conflicting daily row(s)."
+      "NSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 3097: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -79608,7 +79609,7 @@
       "boundaryDate": "2017-03-30",
       "splitRatio": 0.07947144653665349,
       "observedCloseRatio": 0.0821590328888517,
-      "observedAdjCloseRatio": 0.08215902707351508,
+      "observedAdjCloseRatio": 0.08215902503746833,
       "symbol": "SKMEGGPROD.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 3711,

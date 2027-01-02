@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2200",
     "type": "stock",
@@ -8,15 +8,14 @@
     "companyCode": "NATCOPHARM",
     "companyName": "Natco Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/NATCOPHARM/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 17289.0,
+    "peRatio": 20.9,
+    "description": "NATCO Pharma Limited (NATCO) is a vertically integrated, research and development focused pharmaceutical company engaged in developing, manufacturing, and marketing complex products for niche therapeutic areas. [1] NATCO has established its presence in all three business segments viz. finished dosage formulations (“FDF”), active pharmaceutical ingredients (“APIs”), Contract Manufacturing Business. [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 10 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for NATCOPHARM.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2200: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NATCOPHARM.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2027-01-01",

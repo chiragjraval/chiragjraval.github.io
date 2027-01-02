@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1436",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "IBULLSLTD",
     "companyName": "Indiabulls",
     "screenerCompanyLink": "https://www.screener.in/company/IBULLSLTD/consolidated/",
-    "marketCap": 5935.0,
-    "peRatio": 9.36,
-    "description": "Incorporated in 2007, Indiabulls Ltd is in the business of Real Estate and Financial Services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1436: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 14 date(s) (2011-10-21, 2011-10-28, 2011-11-04, and 11 more): calculated value must be positive (received -8.10843107700348); supertrendDirection cleared where present.",
       "daily supertrend set to null on 14 date(s) (2011-09-02, 2011-09-05, 2011-09-06, and 11 more): calculated value must be positive (received -6.426323056221008); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 14 date(s) (2011-10-21, 2011-10-28, 2011-11-04, and 11 more): calculated value must be positive (received -8.10843107700348); supertrendDirection cleared where present.",

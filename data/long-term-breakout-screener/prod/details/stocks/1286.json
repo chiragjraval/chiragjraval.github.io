@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1286",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "HATHWAY",
     "companyName": "Hathway Cable",
     "screenerCompanyLink": "https://www.screener.in/company/HATHWAY/consolidated/",
-    "marketCap": 1535.0,
-    "peRatio": 22.7,
-    "description": "Hathway Cable & Datacom is engaged in distribution of internet services through cable and has strategic stake in entities engaged in Cable Television business.(Source : 202003-01 Annual Report Page No:103)",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HATHWAY.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HATHWAY.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1286: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

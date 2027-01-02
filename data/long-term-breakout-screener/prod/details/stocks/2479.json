@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2479",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "PILANIINVS",
     "companyName": "Pilani Invest.",
     "screenerCompanyLink": "https://www.screener.in/company/PILANIINVS/consolidated/",
-    "marketCap": 4287.0,
-    "peRatio": 12.7,
-    "description": "Pilani Investment and Industries Corporation Limited is registered as a non-deposit-taking NBFC with the Reserve Bank of India. It functions as a core investment company with main activity being investment in shares and securities of the Birla group companies and providing finance to them. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 2479: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -15552,7 +15553,7 @@
       "boundaryDate": "2020-03-23",
       "splitRatio": 1.4,
       "observedCloseRatio": 1.2450906129374275,
-      "observedAdjCloseRatio": 1.2450905977160909,
+      "observedAdjCloseRatio": 1.2450904779512058,
       "symbol": "PILANIINVS.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2066,

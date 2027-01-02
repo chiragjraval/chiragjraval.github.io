@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1119",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "GENESYS",
     "companyName": "Genesys Intl.",
     "screenerCompanyLink": "https://www.screener.in/company/GENESYS/consolidated/",
-    "marketCap": 1040.0,
-    "peRatio": 35.6,
-    "description": "Genesys International Corporation Ltd provides end-to-end geospatial data capture, processing, analytics, platforms and APIs. Its proprietary content spans pan-India 2D navigation/HD maps, street imagery and 3D digital twins for urban governance, infrastructure, utilities, mobility and location intelligence in India and overseas. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 5 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for GENESYS.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GENESYS.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1119: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

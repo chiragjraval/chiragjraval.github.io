@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:211",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "APARINDS",
     "companyName": "Apar Inds.",
     "screenerCompanyLink": "https://www.screener.in/company/APARINDS/consolidated/",
-    "marketCap": 60593.0,
-    "peRatio": 43.2,
-    "description": "Apar, founded by Mr. Dharmsinh D. Desai in 1958, is a market leader in India with a global presence. Contributing to India’s process of electrification it started from manufacturing power transmission cables to having three broad business segments, which are Conductors, Transformer and specialty oils (TSO), and Power/telecom Cables. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 1.33333:1 on 2007-01-11 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for APARINDS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for APARINDS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 211: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:3366",
     "type": "stock",
@@ -13,7 +13,7 @@
     "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
+      "BSE: Dropped 1 incomplete daily row(s).",
       "Failed to fetch Screener market cap for company 3366: HTTP Error 429: Too Many Requests"
     ]
   },
@@ -79100,7 +79100,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.997525365046038,
-      "observedAdjCloseRatio": 1.9975254073237618,
+      "observedAdjCloseRatio": 1.9975251771570095,
       "symbol": "TATAELXSI.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,

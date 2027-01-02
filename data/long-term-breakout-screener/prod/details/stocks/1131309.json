@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1131309",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "PDSL",
     "companyName": "PDS",
     "screenerCompanyLink": "https://www.screener.in/company/PDSL/consolidated/",
-    "marketCap": 6279.0,
-    "peRatio": 48.3,
-    "description": "PDS Ltd is engaged in trading of garments, investment holding, design, development, marketing, sourcing and distribution of readymade garments of all kinds and other consumer products worldwide. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for PDSL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for PDSL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1131309: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

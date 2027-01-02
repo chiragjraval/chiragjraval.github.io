@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2994",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "SHOPERSTOP",
     "companyName": "Shoppers Stop",
     "screenerCompanyLink": "https://www.screener.in/company/SHOPERSTOP/consolidated/",
-    "marketCap": 4845.0,
-    "peRatio": 1099.0,
-    "description": "Company Overview Shoppers Stop Ltd. is the nation's leading premier retailer of fashion and beauty brands established in 1991. [1] It has 800+ Brands under its portfolio and 271 Stores spread across 50 cities in India as of 31st Dec 2022. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SHOPERSTOP.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SHOPERSTOP.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2994: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

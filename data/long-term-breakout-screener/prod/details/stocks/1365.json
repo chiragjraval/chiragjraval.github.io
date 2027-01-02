@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1365",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "HONDAPOWER",
     "companyName": "Honda India",
     "screenerCompanyLink": "https://www.screener.in/company/HONDAPOWER/",
-    "marketCap": 1795.0,
-    "peRatio": 19.1,
-    "description": "Honda India Power Products Ltd is engaged in manufacturing and marketing of portable gensets, water pumps, general purpose engines, lawn mowers, brush cutters and tillers. [1] In July 2020, the company changed its name from 'Honda Siel power Products Ltd' to 'Honda India Power Products Ltd'. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1365: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

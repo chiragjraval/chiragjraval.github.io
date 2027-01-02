@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:3752",
     "type": "stock",
@@ -8,13 +8,12 @@
     "companyCode": "WHIRLPOOL",
     "companyName": "Whirlpool India",
     "screenerCompanyLink": "https://www.screener.in/company/WHIRLPOOL/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 9460.0,
+    "peRatio": 36.0,
+    "description": "Whirlpool of India Ltd is one of the leading manufacturers and marketers of major home appliances in the country. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3752: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -78736,7 +78735,7 @@
       "boundaryDate": "2010-01-08",
       "splitRatio": 0.15035713129360398,
       "observedCloseRatio": 0.14918496333456976,
-      "observedAdjCloseRatio": 0.1491849731878112,
+      "observedAdjCloseRatio": 0.14918495923708028,
       "symbol": "WHIRLPOOL.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1862,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274700",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "IRCTC",
     "companyName": "I R C T C",
     "screenerCompanyLink": "https://www.screener.in/company/IRCTC/",
-    "marketCap": 34156.0,
-    "peRatio": 24.8,
-    "description": "Incorporated in 1999, IRCTC is a Navratna (Category 1, Central Public Sector Enterprises ) and the only company authorized by the Indian government to provide online railway tickets, catering services, and packaged drinking water at railway stations and trains in India [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for IRCTC.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for IRCTC.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274700: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2604",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "PVRINOX",
     "companyName": "PVR Inox",
     "screenerCompanyLink": "https://www.screener.in/company/PVRINOX/consolidated/",
-    "marketCap": 15473.0,
-    "peRatio": 32.6,
-    "description": "PVR Limited (PVR) is India’s largest and most premium film exhibition company. It pioneered the multiplex revolution in India by establishing the first multiplex cinema in 1997 at New Delhi and continues to lead the market with relentless focus on innovation and operational excellence to democratise big‑screen movie experience. It currently operates a cinema network of 1763 screens across 111 cities and 355 cinemas with ~1.8 lakh seats. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2604: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

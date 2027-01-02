@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1275381",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "KFINTECH",
     "companyName": "KFin Technolog.",
     "screenerCompanyLink": "https://www.screener.in/company/KFINTECH/consolidated/",
-    "marketCap": 17276.0,
-    "peRatio": 48.3,
-    "description": "KFin Technologies Limited is a leading technology-driven financial services platform. The company provides services and solutions to asset managers and corporate issuers across asset classes in India and provides several investor solutions including transaction origination and processing for mutual funds and private retirement schemes in Malaysia, the Philippines and Hong Kong. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275381: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

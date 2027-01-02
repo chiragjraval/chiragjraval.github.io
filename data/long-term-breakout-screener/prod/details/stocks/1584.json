@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1584",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "J&KBANK",
     "companyName": "J & K Bank",
     "screenerCompanyLink": "https://www.screener.in/company/J&KBANK/consolidated/",
-    "marketCap": 14453.0,
-    "peRatio": 6.12,
-    "description": "Jammu & Kashmir Bank (J&K Bank), incorporated in Jammu & Kashmir, India, is a publicly held banking company engaged in providing a wide range of banking services including Retail Banking, Corporate Banking & Treasury Operations. [1] It is the only Private Sector Bank in the country assigned with responsibility of convening State/UT Level Bankers’ Committee (SLBC/UTLBC) meetings. The Bank continued to discharge its lead bank responsibility satisfactorily in 12 districts of UT of J&K, i.e. Srinagar, Ganderbal, Budgam, Baramulla, Bandipora, Kupwara, Anantnag, Kulgam, Pulwama, Shopian, Poonch and Rajouri. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1584: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -24259,7 +24260,7 @@
       "boundaryDate": "2017-02-27",
       "splitRatio": 2.2123948617717004,
       "observedCloseRatio": 2.1624228574770674,
-      "observedAdjCloseRatio": 2.162423187249707,
+      "observedAdjCloseRatio": 2.1624229508228985,
       "symbol": "J&KBANK.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 3617,

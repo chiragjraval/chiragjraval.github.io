@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2701",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "RAYMOND",
     "companyName": "Raymond",
     "screenerCompanyLink": "https://www.screener.in/company/RAYMOND/consolidated/",
-    "marketCap": 7733.0,
-    "peRatio": 145.0,
-    "description": "Raymond Limited incorporated in 1925 is a diversified group with interests in Textile & Apparel sectors as well as presence across diverse segments such as Real Estate, FMCG, Engineering in national and international markets 55+ Countries including the USA, Europe, Japan & Middle East. The Company has a retail network of 1,638 stores, including 1,589 stores in about 600 towns and cities in India and 49 overseas stores in nine countries. It is one of the largest vertically and horizontally integrated manufacturers of worsted suiting fabric in the world. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 28 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 2701: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

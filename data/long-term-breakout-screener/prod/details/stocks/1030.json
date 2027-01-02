@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1030",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "FISCHER",
     "companyName": "Fischer Medical",
     "screenerCompanyLink": "https://www.screener.in/company/FISCHER/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1568.0,
+    "peRatio": 138.0,
+    "description": "Fischer Medical Ventures Ltd, earlier known as Fischer Chemic Ltd, leads a healthcare-technology group. It makes and services medical-imaging equipment and provides AI-based health screening and digital-health solutions. Its MRI manufacturing plant is located at Andhra Pradesh MedTech Zone (AMTZ), Visakhapatnam. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 11 malformed or conflicting daily row(s).",
@@ -18,7 +18,6 @@
       "Yahoo split 0.05:1 on 2017-11-27 matched multiple price boundaries; left unchanged.",
       "Yahoo split 10:1 on 2025-09-12 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for FISCHER.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1030: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 120 date(s) (2003-05-30, 2005-02-04, 2005-02-11, and 117 more): calculated value must be positive (received -6.141395683976448); supertrendDirection cleared where present.",
       "daily supertrend set to null on 23 date(s) (2007-08-29, 2007-08-30, 2007-08-31, and 20 more): calculated value must be positive (received -0.7917461221458808); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 120 date(s) (2003-05-30, 2005-02-04, 2005-02-11, and 117 more): calculated value must be positive (received -6.141395683976448); supertrendDirection cleared where present.",

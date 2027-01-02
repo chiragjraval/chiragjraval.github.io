@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284513",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "UDS",
     "companyName": "Updater Services",
     "screenerCompanyLink": "https://www.screener.in/company/UDS/consolidated/",
-    "marketCap": 1525.0,
-    "peRatio": 14.7,
-    "description": "UDS offes integrated facilities management services and other services. Its service portfolio caters to the needs of diverse customer segments across a range of sectors including FMCG, manufacturing and engineering, banking, financial services, and insurance (BFSI), healthcare, information technology / information technology enabled services (IT / ITeS), automobiles, logistics and warehousing, airports, ports, infrastructure and retail, among others. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284513: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

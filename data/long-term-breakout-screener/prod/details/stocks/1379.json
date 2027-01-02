@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1379",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "IGPL",
     "companyName": "I G Petrochems",
     "screenerCompanyLink": "https://www.screener.in/company/IGPL/consolidated/",
-    "marketCap": 1406.0,
-    "peRatio": 8.34,
-    "description": "I G Petrochemicals Ltd, incorporated in 1988, manufactures Phthalic Anhydride (PAN), Maleic Anhydride (MAN) and Benzoic Acid which are used in manufacturing of dyes, polyester resins etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1379: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

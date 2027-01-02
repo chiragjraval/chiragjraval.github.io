@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284340",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "AVALON",
     "companyName": "Avalon Tech",
     "screenerCompanyLink": "https://www.screener.in/company/AVALON/consolidated/",
-    "marketCap": 13801.0,
-    "peRatio": 93.0,
-    "description": "Incorporated in 1999, Avalon Technologies Limited is a leading fully integrated Electronic Manufacturing Services (\"EMS\") company with end-to-end capabilities in delivering box-build solutions, focusing on high-value precision-engineered products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284340: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

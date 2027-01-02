@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1275340",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "SIGNATURE",
     "companyName": "SignatureGlobal",
     "screenerCompanyLink": "https://www.screener.in/company/SIGNATURE/consolidated/",
-    "marketCap": 11427.0,
-    "peRatio": 110.0,
-    "description": "Incorporated in 2000, Signatureglobal (India) Limited is a real estate development company operating in the National Capital Region of Delhi (\"Delhi NCR\") focussed on offering affordable and mid-segment housing. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275340: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

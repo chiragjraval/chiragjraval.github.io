@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284708",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "GOPAL",
     "companyName": "Gopal Snacks",
     "screenerCompanyLink": "https://www.screener.in/company/GOPAL/",
-    "marketCap": 3390.0,
-    "peRatio": 52.6,
-    "description": "Founded in 1999, Gopal Snacks is an FMCG company dealing in ethnic snacks, western snacks, and other products. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284708: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

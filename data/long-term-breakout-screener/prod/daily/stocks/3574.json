@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:3574",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "USHAMART",
     "companyName": "Usha Martin",
     "screenerCompanyLink": "https://www.screener.in/company/USHAMART/consolidated/",
-    "marketCap": 13185.0,
-    "peRatio": 23.8,
-    "description": "Usha Martin Ltd is primarily engaged in manufacture and sale of steel wires, strands, wire ropes, cords, related accessories, etc. It is also involved in sale of other products such as wire drawing and allied machines. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3574: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

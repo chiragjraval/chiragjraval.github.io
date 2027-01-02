@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1286015",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "VEDPOWER",
     "companyName": "Vedanta Power",
     "screenerCompanyLink": "https://www.screener.in/company/VEDPOWER/consolidated/",
-    "marketCap": 13620.0,
-    "peRatio": 37.2,
-    "description": "Vedanta Power is the power generation business of Vedanta Group. It operates large thermal power assets and supplies electricity to industries and state utilities across India.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286015: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

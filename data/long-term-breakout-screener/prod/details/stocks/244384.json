@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:244384",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "INDUSTOWER",
     "companyName": "Indus Towers",
     "screenerCompanyLink": "https://www.screener.in/company/INDUSTOWER/consolidated/",
-    "marketCap": 93734.0,
-    "peRatio": 13.2,
-    "description": "Indus Towers Limited is engaged in the business of object of, inter-alia, setting up, operating and maintaining wireless communication towers. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 244384: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

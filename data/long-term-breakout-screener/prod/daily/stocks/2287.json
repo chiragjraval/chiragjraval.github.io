@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2287",
     "type": "stock",
@@ -8,14 +8,13 @@
     "companyCode": "NMDC",
     "companyName": "NMDC",
     "screenerCompanyLink": "https://www.screener.in/company/NMDC/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 55591.0,
+    "peRatio": 7.48,
+    "description": "NMDC is engaged in exploration and production of Iron Ore along with Diamond, production and sale of Sponge Iron and generation and sale of Wind Power.(Source : 202003 Annual Report Page No:119)",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for NMDC.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 2287: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for NMDC.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -95520,7 +95519,7 @@
       "boundaryDate": "2002-05-20",
       "splitRatio": 10.0,
       "observedCloseRatio": 9.757486051497986,
-      "observedAdjCloseRatio": 9.757486141975237,
+      "observedAdjCloseRatio": 9.757486616598506,
       "symbol": "NMDC.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1232,
@@ -95533,7 +95532,7 @@
       "boundaryDate": "1997-08-29",
       "splitRatio": 3.0,
       "observedCloseRatio": 3.3684209582831137,
-      "observedAdjCloseRatio": 3.3684209965546996,
+      "observedAdjCloseRatio": 3.3684205479397322,
       "symbol": "NMDC.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1,

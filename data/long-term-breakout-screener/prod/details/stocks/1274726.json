@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274726",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "ARTEMISMED",
     "companyName": "Artemis Medicare",
     "screenerCompanyLink": "https://www.screener.in/company/ARTEMISMED/",
-    "marketCap": 5166.0,
-    "peRatio": 44.4,
-    "description": "Artemis Medicare Services Ltd (AMSL) was incorporated in 2004, operates a 541-bedded multi-specialty tertiary care hospital in Gurgaon. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for ARTEMISMED.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ARTEMISMED.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274726: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

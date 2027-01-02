@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1029",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "FSL",
     "companyName": "Firstsour.Solu.",
     "screenerCompanyLink": "https://www.screener.in/company/FSL/consolidated/",
-    "marketCap": 19836.0,
-    "peRatio": 23.2,
-    "description": "Firstsource Solutions Limited is a leading player in the Business Process Management (BPM) industry. Part of the RP-Sanjiv Goenka Group , Firstsource provides bespoke services and solutions to its customers across Banking and Financial Services, Healthcare, Communications, Media and Technology, and other diverse industries. The company has the philosophy of 'Digital First, Digital Now' [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1029: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

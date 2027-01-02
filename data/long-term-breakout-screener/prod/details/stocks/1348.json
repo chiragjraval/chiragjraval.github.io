@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1348",
     "type": "stock",
@@ -8,15 +8,14 @@
     "companyCode": "HINDPETRO",
     "companyName": "H P C L",
     "screenerCompanyLink": "https://www.screener.in/company/HINDPETRO/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 82347.0,
+    "peRatio": 57.3,
+    "description": "Hindustan Petroleum Corporation Ltd is mainly engaged in the business of refining of crude oil and marketing of petroleum products, production of hydrocarbons as well as providing services for management of E&P Blocks. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 28 malformed or conflicting daily row(s).",
       "BSE history quality issue: too_short.",
-      "Screener weekly closes did not confirm a stable price-scale change for HINDPETRO.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1348: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for HINDPETRO.NS; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -30360,7 +30359,7 @@
       "boundaryDate": "2002-09-09",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.3438509516875135,
-      "observedAdjCloseRatio": 1.343850915079368,
+      "observedAdjCloseRatio": 1.3438509721553997,
       "symbol": "HINDPETRO.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 1716,

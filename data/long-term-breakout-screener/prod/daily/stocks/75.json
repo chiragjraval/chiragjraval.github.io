@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:75",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "ADOR",
     "companyName": "Ador Welding",
     "screenerCompanyLink": "https://www.screener.in/company/ADOR/",
-    "marketCap": 2376.0,
-    "peRatio": 19.7,
-    "description": "Ador Welding Ltd is a  leading player in the field of Welding Products, Technologies and Services. It is also engaged in providing customized solutions for multi-disciplinary projects and contracts related to refineries, oil and gas, petrochemicals and other sectors. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 75: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

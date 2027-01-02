@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1286174",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "HEROMOTORS",
     "companyName": "Hero Motors",
     "screenerCompanyLink": "https://www.screener.in/company/HEROMOTORS/consolidated/",
-    "marketCap": 4469.0,
-    "peRatio": 87.1,
-    "description": "Incorporated in April 1998, Hero Motors Limited is an automotive technology company engaged in designing, developing, manufacturing, and supplying engineered powertrain solutions to automotive original equipment manufacturers (OEMs). [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1286174: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

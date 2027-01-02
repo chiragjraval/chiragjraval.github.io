@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:3119",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "TECHNVISN",
     "companyName": "Technvision Ven.",
     "screenerCompanyLink": "https://www.screener.in/company/TECHNVISN/consolidated/",
-    "marketCap": 2296.0,
-    "peRatio": 841.0,
-    "description": "Incorporated in 1980, TechNVision Ventures Ltd is in the business of providing Information Technology Products and Services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3119: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

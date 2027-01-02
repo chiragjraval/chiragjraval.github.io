@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274316",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "MIDHANI",
     "companyName": "Mishra Dhatu Nig",
     "screenerCompanyLink": "https://www.screener.in/company/MIDHANI/",
-    "marketCap": 7218.0,
-    "peRatio": 48.4,
-    "description": "Mishra Dhatu Nigam Ltd (MIDHANI) manufactures superalloys, titanium, special purpose steel and other special metals. [1] It was incorporated in 1973 at Hyderabad as a Government of India Enterprise under the Ministry of Defence. [2] GoI still owns ~74% stake in the company after its IPO in 2018. [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274316: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

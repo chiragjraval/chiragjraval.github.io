@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1670",
     "type": "stock",
@@ -8,15 +8,14 @@
     "companyCode": "JYOTIRES",
     "companyName": "Jyoti Resins",
     "screenerCompanyLink": "https://www.screener.in/company/JYOTIRES/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1086.0,
+    "peRatio": 16.5,
+    "description": "Jyoti Resins And Adhesives Ltd. is a manufacturer of synthetic resin adhesives. The company manufactures various types of wood adhesives (white glue), under the brand name of EURO 7000 , which was launched in 2006, and is now the second largest selling wood adhesive brand in India in the retail segment.",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for JYOTIRES.BO; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1670: HTTP Error 429: Too Many Requests"
+      "Screener weekly closes did not confirm a stable price-scale change for JYOTIRES.BO; no automatic adjustment was applied."
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -25127,7 +25126,7 @@
       "boundaryDate": "2002-07-01",
       "splitRatio": 3.0,
       "observedCloseRatio": 2.7750029303164054,
-      "observedAdjCloseRatio": 2.775003238637294,
+      "observedAdjCloseRatio": 2.7750021583116697,
       "symbol": "JYOTIRES.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 250,

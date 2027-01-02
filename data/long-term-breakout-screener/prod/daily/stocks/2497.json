@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2497",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "PNBGILTS",
     "companyName": "PNB Gilts",
     "screenerCompanyLink": "https://www.screener.in/company/PNBGILTS/",
-    "marketCap": 1451.0,
-    "peRatio": 7.57,
-    "description": "The Co’s primary activities include supporting government borrowing program via underwriting of government securities issuances and trading in a gamut of fixed income instruments such as Government securities, Treasury Bills, State Development Loans, Corporate Bonds, Interest Rate Swaps and various money market instruments such as Certificates of Deposits, Commercial Papers etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2497: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -85079,7 +85080,7 @@
       "boundaryDate": "2001-09-25",
       "splitRatio": 1.3333333333333333,
       "observedCloseRatio": 1.2500000227064756,
-      "observedAdjCloseRatio": 1.2500002748443164,
+      "observedAdjCloseRatio": 1.2500001766856181,
       "symbol": "PNBGILTS.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 261,

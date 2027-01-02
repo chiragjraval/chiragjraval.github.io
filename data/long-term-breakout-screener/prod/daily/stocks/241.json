@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:241",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "BNAGROCHEM",
     "companyName": "BN Agrochem",
     "screenerCompanyLink": "https://www.screener.in/company/BNAGROCHEM/consolidated/",
-    "marketCap": 1070.0,
-    "peRatio": 144.0,
-    "description": "Incorporated in 1991, BN Holdings Ltd manufactures & trades different kinds of edible oil, oil seeds, solvent extraction, extracted oil-cakes, refined oil, etc. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for BNAGROCHEM.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for BNAGROCHEM.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 241: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

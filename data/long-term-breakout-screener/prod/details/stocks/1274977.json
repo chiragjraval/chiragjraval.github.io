@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274977",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "543373",
     "companyName": "Shri Venkatesh",
     "screenerCompanyLink": "https://www.screener.in/company/543373/",
-    "marketCap": 1458.0,
-    "peRatio": 27.7,
-    "description": "Incorporated in 2003, Shri Venkatesh Refineries Ltd manufactures and trades Refined Oil and Raw Oil [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SVRL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SVRL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274977: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

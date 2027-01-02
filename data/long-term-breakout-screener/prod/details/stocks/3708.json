@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:3708",
     "type": "stock",
@@ -8,13 +8,12 @@
     "companyCode": "VOLTAS",
     "companyName": "Voltas",
     "screenerCompanyLink": "https://www.screener.in/company/VOLTAS/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 35613.0,
+    "peRatio": 73.4,
+    "description": "Voltas is engaged in the business of air conditioning, refrigeration, electro - mechanical projects as an EPC contractor both in domestic and international geographies (Middle East and Singapore) and engineering product services for mining, water management and treatment, construction equipments and textile industry. Voltas was created 6 decades ago when Tata Sons joined hands with a swiss company Volkart Brothers. Voltas is also one of the most reputed engineering solution providers specializing in project management. [1] The company has 5,000+ Customer sites actively managed across India [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 3708: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -24646,7 +24645,7 @@
       "boundaryDate": "2006-09-22",
       "splitRatio": 0.09999999804334589,
       "observedCloseRatio": 0.09690433366123204,
-      "observedAdjCloseRatio": 0.09690434112990308,
+      "observedAdjCloseRatio": 0.09690434904150974,
       "symbol": "VOLTAS.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 1085,

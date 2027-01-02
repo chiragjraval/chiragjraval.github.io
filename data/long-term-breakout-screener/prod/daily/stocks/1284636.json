@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284636",
     "type": "stock",
@@ -8,10 +8,12 @@
     "companyCode": "SEITINVIT",
     "companyName": "Sustainable Ener",
     "screenerCompanyLink": "https://www.screener.in/company/SEITINVIT/consolidated/",
-    "marketCap": 4048.0,
-    "peRatio": 37.7,
-    "description": "Incorporated in 2023, Sustainable Energy  Infra Trust operates as an infrastructure investment trust [1]",
-    "dataQualityWarnings": []
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
+    "dataQualityWarnings": [
+      "Failed to fetch Screener market cap for company 1284636: HTTP Error 429: Too Many Requests"
+    ]
   },
   "asOfWeek": "2027-01-01",
   "daily": {

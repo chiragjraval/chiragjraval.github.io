@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284662",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "ALPEXSOLAR",
     "companyName": "Alpex Solar",
     "screenerCompanyLink": "https://www.screener.in/company/ALPEXSOLAR/consolidated/",
-    "marketCap": 1629.0,
-    "peRatio": 9.68,
-    "description": "Incorporated in 2008, Alpex Solar Ltd manufactures photovoltaic modules and provides all-inclusive solar energy solutions [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1284662: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

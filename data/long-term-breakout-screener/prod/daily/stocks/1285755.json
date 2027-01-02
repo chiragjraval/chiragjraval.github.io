@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1285755",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "GROWW",
     "companyName": "Billionbrains",
     "screenerCompanyLink": "https://www.screener.in/company/GROWW/consolidated/",
-    "marketCap": 156181.0,
-    "peRatio": 58.0,
-    "description": "Incorporated in 2017, Groww is a Bengaluru-based fintech company that provides retail investors direct-to-customer digital investment platform, providing multiple financial products and services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285755: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

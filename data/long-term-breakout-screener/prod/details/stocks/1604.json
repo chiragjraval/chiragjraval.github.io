@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1604",
     "type": "stock",
@@ -8,13 +8,12 @@
     "companyCode": "JBMA",
     "companyName": "JBM Auto",
     "screenerCompanyLink": "https://www.screener.in/company/JBMA/consolidated/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 10786.0,
+    "peRatio": 45.7,
+    "description": "Incorporated in 1983, JBM Auto Ltd is in automotive business that manufactures and sells sheet metal components, tools, dies & moulds, and buses including sale of spare parts, accessories and maintenance contract for Buses [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1604: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -22220,7 +22219,7 @@
       "boundaryDate": "2006-12-18",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.5431628315273784,
-      "observedAdjCloseRatio": 1.543162665615467,
+      "observedAdjCloseRatio": 1.5431629629344195,
       "symbol": "JBMA.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 499,
@@ -22233,7 +22232,7 @@
       "boundaryDate": "2007-10-24",
       "splitRatio": 0.25041860603294785,
       "observedCloseRatio": 0.22956672695698324,
-      "observedAdjCloseRatio": 0.22956671136337517,
+      "observedAdjCloseRatio": 0.22956675317971417,
       "symbol": "JBMA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 710,

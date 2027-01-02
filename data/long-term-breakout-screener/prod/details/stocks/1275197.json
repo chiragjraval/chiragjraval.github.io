@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1275197",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "GMRP&UI",
     "companyName": "GMR Urban",
     "screenerCompanyLink": "https://www.screener.in/company/GMRP&UI/consolidated/",
-    "marketCap": 6511.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "GMR Power and Urban Infra Limited (GPUIL), a subsidiary of GEPL holds expertise in the sectors of Energy, Urban Infrastructure, and Transportation. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275197: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

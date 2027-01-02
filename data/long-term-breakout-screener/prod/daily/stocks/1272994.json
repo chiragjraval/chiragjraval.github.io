@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1272994",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "ARVSMART",
     "companyName": "Arvind SmartSp.",
     "screenerCompanyLink": "https://www.screener.in/company/ARVSMART/consolidated/",
-    "marketCap": 3032.0,
-    "peRatio": 16.1,
-    "description": "Arvind Smarspaces Ltd was incorporated as \"Arvind Infrastructure Limited\" in 2008 in Ahmedabad as a wholly-owned subsidiary of Arvind Limited. The company was incorporated with the objective of doing a real estate/infrastructure development business. Arvind Smartspaces is the real estate arm of the Lalbhai Group, a $2 billion dollar conglomerate. ASL is currently executing 9 projects through its own land, JVs and Joint Development model. ASL has also successfully executed 9 projects to date. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1272994: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

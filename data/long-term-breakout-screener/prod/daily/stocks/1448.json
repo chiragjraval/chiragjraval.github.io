@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1448",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "IOC",
     "companyName": "I O C L",
     "screenerCompanyLink": "https://www.screener.in/company/IOC/consolidated/",
-    "marketCap": 204348.0,
-    "peRatio": 4.33,
-    "description": "Indian Oil Corporation Ltd is a Maharatna Company controlled by GOI [1] that has business interests straddling the entire hydrocarbon value chain - from Refining, Pipeline transportation and marketing of Petroleum products to R&D, Exploration & production, marketing of natural gas and petrochemicals. It has the leadership position in the Oil refining & petroleum marketing sector of India. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 3 malformed or conflicting daily row(s)."
+      "NSE: Dropped 3 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1448: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -102474,7 +102475,7 @@
       "boundaryDate": "1995-08-11",
       "splitRatio": 1.5,
       "observedCloseRatio": 1.600000036621096,
-      "observedAdjCloseRatio": 1.5999996278255861,
+      "observedAdjCloseRatio": 1.6000007443489535,
       "symbol": "IOC.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2,
@@ -102487,7 +102488,7 @@
       "boundaryDate": "2017-12-07",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.985942414560827,
-      "observedAdjCloseRatio": 1.9859419173142137,
+      "observedAdjCloseRatio": 1.9859425598189633,
       "symbol": "IOC.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 5644,

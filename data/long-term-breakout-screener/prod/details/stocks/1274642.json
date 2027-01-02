@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274642",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "MSTCLTD",
     "companyName": "MSTC",
     "screenerCompanyLink": "https://www.screener.in/company/MSTCLTD/consolidated/",
-    "marketCap": 4230.0,
-    "peRatio": 16.2,
-    "description": "MSTC (Metal Scrap Trade Corporation) Ltd is a Mini-Ratna Category-I PSU of GoI and was set up in September 1964 for regulating export of ferrous scrap from India. Currently, the company is under the Ministry of Steel, GoI and is engaged in trading items and e-commerce services, e-auctions and e-procurement services. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274642: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

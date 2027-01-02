@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1444",
     "type": "stock",
@@ -8,14 +8,13 @@
     "companyCode": "INDIANHUME",
     "companyName": "Indian Hume Pipe",
     "screenerCompanyLink": "https://www.screener.in/company/INDIANHUME/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 1537.0,
+    "peRatio": 18.8,
+    "description": "The Indian Hume Pipe Co. Ltd. was incorporated in 1926. The Company is in the business of manufacturing, laying and joining of pipelines. The Company has also been undertaking infrastructure development programmes by way of execution on turnkey basis the combined water supply projects. The company also manufactures and supplies Concrete Railway Sleepers to Indian Railways. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 3 malformed or conflicting daily row(s).",
-      "Failed to fetch Screener market cap for company 1444: HTTP Error 429: Too Many Requests"
+      "BSE: Dropped 3 malformed or conflicting daily row(s)."
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -79114,7 +79113,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.022315756109986,
-      "observedAdjCloseRatio": 2.0223156264087296,
+      "observedAdjCloseRatio": 2.0223154499724045,
       "symbol": "INDIANHUME.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 799,

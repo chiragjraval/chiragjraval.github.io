@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1554",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "ITI",
     "companyName": "ITI",
     "screenerCompanyLink": "https://www.screener.in/company/ITI/",
-    "marketCap": 22591.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "ITI Limited is engaged in manufacturing, trading and servicing of telecommunication equipment, and rendering other associated and ancillary services. The Company focuses on offering telephone communication services. [1]",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ITI.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ITI.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1554: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

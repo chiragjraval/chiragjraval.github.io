@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274812",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "GLAND",
     "companyName": "Gland Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/GLAND/consolidated/",
-    "marketCap": 55747.0,
-    "peRatio": 44.5,
-    "description": "Established in Hyderabad, India in 1978, Gland Pharma has grown over the years from a contract manufacturer of small volume liquid parenteral products, to become one of the largest and fastest growing injectable-focused companies, with a global footprint across 60 countries, including the United States, Europe, Canada, Australia, India and other markets. We operate primarily under a business to business (B2B) model and have an excellent track record in the development, manufacturing and marketing of complex injectables. This presence across the value chain has helped us witness exponential growth. We are promoted by Shanghai Fosun Pharma, a global pharmaceutical major.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274812: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

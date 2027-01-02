@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:910",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "ELGIEQUIP",
     "companyName": "Elgi Equipments",
     "screenerCompanyLink": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
-    "marketCap": 16806.0,
-    "peRatio": 35.5,
-    "description": "Incorporated in 1960, Elgi Equipments Limited along with its subsidiaries, is in the business of manufacturing and supplying **Air Compressors ** & Automotive Equipments . It is also providing related after sales services [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for ELGIEQUIP.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for ELGIEQUIP.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 910: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1286350",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "UJINPHARMA",
     "companyName": "Ujin Pharma",
     "screenerCompanyLink": "https://www.screener.in/company/UJINPHARMA/consolidated/",
-    "marketCap": 1685.0,
-    "peRatio": 27.8,
-    "description": "* The pros and cons are machine generated. Pros / cons are based on a checklist to highlight important points. Please exercise caution and do your own analysis.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE history quality issue: too_short."
+      "NSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286350: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

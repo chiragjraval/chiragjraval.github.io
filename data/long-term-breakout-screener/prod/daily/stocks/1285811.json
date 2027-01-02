@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1285811",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "NEPHROPLUS",
     "companyName": "Nephrocare Health Services",
     "screenerCompanyLink": "https://www.screener.in/company/NEPHROPLUS/consolidated/",
-    "marketCap": 6914.0,
-    "peRatio": 54.0,
-    "description": "Incorporated in 2010, Nephrocare Health Services Ltd. provides end-to-end dialysis care through a wide network of clinics across India and select international markets. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285811: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

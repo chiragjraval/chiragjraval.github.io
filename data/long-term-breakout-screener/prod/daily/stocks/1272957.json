@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1272957",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "SPORTKING",
     "companyName": "Sportking India",
     "screenerCompanyLink": "https://www.screener.in/company/SPORTKING/",
-    "marketCap": 3066.0,
-    "peRatio": 13.4,
-    "description": "Sportking India Limited, a part of the Sportking Group, is a textile manufacturing company engaged in the production of Yarns (Cotton Yarn, Synthetic Yarn, Blended Yarn), fabrics and garments. [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SPORTKING.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SPORTKING.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1272957: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

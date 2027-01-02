@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1346",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "HINDOILEXP",
     "companyName": "Hind.Oil Explor.",
     "screenerCompanyLink": "https://www.screener.in/company/HINDOILEXP/consolidated/",
-    "marketCap": 2696.0,
-    "peRatio": 65.5,
-    "description": "Hindustan Oil Exploration Company Limited was incorporated in 1983, It is engaged in the exploration, development and production of crude oil and natural gas in India, both onshore and offshore. The company is India's first private E&P company and its assets are geographically spread across Tamil Nadu, Maharashtra, Gujarat, Assam and Arunachal Pradesh (both offshore and onshore). [1] [2] [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 20 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1346: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

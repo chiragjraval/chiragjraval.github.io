@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1273330",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "RPEL",
     "companyName": "Raghav Product.",
     "screenerCompanyLink": "https://www.screener.in/company/RPEL/consolidated/",
-    "marketCap": 9320.0,
-    "peRatio": 132.0,
-    "description": "Incorporated in 2009, Raghav Productivity Enhancers Ltd manufactures ramming mass for induction furnaces and quartz powder. It sells its products under the brand name of “Raghav” . [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for RPEL.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for RPEL.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273330: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1128",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "GHCL",
     "companyName": "GHCL",
     "screenerCompanyLink": "https://www.screener.in/company/GHCL/",
-    "marketCap": 4052.0,
-    "peRatio": 8.02,
-    "description": "Established 1983, GHCL Limited is engaged in the business of manufacturing and trading of Inorganic Chemicals (Soda Ash). [1] [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 26 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1128: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

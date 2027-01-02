@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1428",
     "type": "stock",
@@ -8,13 +8,12 @@
     "companyCode": "INDNIPPON",
     "companyName": "India Nipp.Elec.",
     "screenerCompanyLink": "https://www.screener.in/company/INDNIPPON/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 2513.0,
+    "peRatio": 24.7,
+    "description": "India Nippon Electricals is a manufacturer of Ignition Systems for two-wheelers, three-wheelers, and portable engines [1] It was incorporated in 1984 and was converted into a joint venture in 1986 between Lucas Indian Service Ltd, a wholly-owned subsidiary of Lucas-TVS Ltd and MAHLE Electric Drives Japan Corporation(Japan) – a company of MAHLE Group [2]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short.",
-      "Failed to fetch Screener market cap for company 1428: HTTP Error 429: Too Many Requests"
+      "BSE history quality issue: too_short."
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -24420,7 +24419,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 1.9762761693040258,
-      "observedAdjCloseRatio": 1.9762759172058941,
+      "observedAdjCloseRatio": 1.9762761991119115,
       "symbol": "INDNIPPON.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 798,

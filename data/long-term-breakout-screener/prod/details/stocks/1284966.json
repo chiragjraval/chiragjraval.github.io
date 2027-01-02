@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284966",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "BAJAJHFL",
     "companyName": "Bajaj Housing",
     "screenerCompanyLink": "https://www.screener.in/company/BAJAJHFL/",
-    "marketCap": 64217.0,
-    "peRatio": 22.8,
-    "description": "Founded in 2008, Bajaj Housing Finance is a non-deposit-taking Housing Finance Company (HFC) registered with the National Housing Bank (NHB) since 2015 and has been offering mortgage loans. [1] It is a 100% subsidiary of Bajaj Finance Limited — one of the most diversified NBFCs in the Indian market. BHFL offers finance to individuals as well as corporate entities for the purchase and renovation of homes, or commercial spaces. It also provides loans against property for business or personal needs as well as working capital for business expansion purposes. BHFL also offers finance to developers engaged in the construction of residential and commercial properties as well as lease rental discounting to developers and HNIs. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1284966: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

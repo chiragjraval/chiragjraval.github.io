@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1275204",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "MSUMI",
     "companyName": "Motherson Wiring",
     "screenerCompanyLink": "https://www.screener.in/company/MSUMI/",
-    "marketCap": 25605.0,
-    "peRatio": 37.4,
-    "description": "Motherson Sumi Wiring India, a JV between Sumitomo Wiring System and Motherson Group, is a market leader in the Indian wiring harness industry with a market share of over 40%. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for MSUMI.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for MSUMI.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1275204: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

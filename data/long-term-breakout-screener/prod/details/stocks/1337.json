@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1337",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "HCC",
     "companyName": "Hind.Construct.",
     "screenerCompanyLink": "https://www.screener.in/company/HCC/consolidated/",
-    "marketCap": 3633.0,
-    "peRatio": 33.0,
-    "description": "Incorporated  in  1926,  Hindustan  Construction  Company  Limited  (HCC)  is  the  flagship  company  of  Hindustan  Construction Company Group (HCC Group) and is involved in engineering and construction of infrastructure projects such as dams, tunnels, bridges, hydro,nuclear and thermal power plants, expressways and roads, marine works, water supply, irrigation systems and industrial buildings across the country. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 18 malformed or conflicting daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1337: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -30307,7 +30308,7 @@
       "boundaryDate": "2005-11-08",
       "splitRatio": 10.0,
       "observedCloseRatio": 9.947974499272124,
-      "observedAdjCloseRatio": 9.94797292057009,
+      "observedAdjCloseRatio": 9.947973092836365,
       "symbol": "HCC.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 2544,
@@ -30320,7 +30321,7 @@
       "boundaryDate": "2005-11-07",
       "splitRatio": 0.10001778459100466,
       "observedCloseRatio": 0.09592175406832139,
-      "observedAdjCloseRatio": 0.09592175621147288,
+      "observedAdjCloseRatio": 0.09592177192274032,
       "symbol": "HCC.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 2543,

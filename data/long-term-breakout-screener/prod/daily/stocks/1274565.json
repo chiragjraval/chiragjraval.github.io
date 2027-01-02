@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274565",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "SKYGOLD",
     "companyName": "Sky Gold & Diam.",
     "screenerCompanyLink": "https://www.screener.in/company/SKYGOLD/consolidated/",
-    "marketCap": 15267.0,
-    "peRatio": 38.0,
-    "description": "Sky Gold Limited is engaged in the business of designing, manufacturing, and marketing gold jewellery. The co. follows a B2B model where the products are mainly sold to mid-range jewellers and boutique stores who sell these products through online platforms and retail stores. [1] [2] [3]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SKYGOLD.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SKYGOLD.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274565: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

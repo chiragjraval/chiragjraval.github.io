@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1825",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "KOVAI",
     "companyName": "Kovai Medical",
     "screenerCompanyLink": "https://www.screener.in/company/KOVAI/",
-    "marketCap": 7985.0,
-    "peRatio": 29.1,
-    "description": "Kovai Medical Center & Hospital Ltd is a Coimbatore-based company which is in the business of advanced healthcare services. It also forayed into education services in 2019 with the commencement of its new Medical College in Coimbatore. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 1 malformed or conflicting daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1825: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

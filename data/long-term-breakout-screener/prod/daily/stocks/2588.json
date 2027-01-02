@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2588",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "PFS",
     "companyName": "PTC India Fin",
     "screenerCompanyLink": "https://www.screener.in/company/PFS/consolidated/",
-    "marketCap": 1462.0,
-    "peRatio": 8.09,
-    "description": "PTC India Financial Services Limited (PFS) is a NBFC registered with RBI which holds the status of  Infrastructure Finance Company. It provides equity/debt financing solutions to the energy value chain. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2588: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

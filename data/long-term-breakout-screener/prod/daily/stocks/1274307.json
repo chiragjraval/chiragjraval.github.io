@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274307",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "HAL",
     "companyName": "Hind.Aeronautics",
     "screenerCompanyLink": "https://www.screener.in/company/HAL/consolidated/",
-    "marketCap": 359834.0,
-    "peRatio": 37.5,
-    "description": "Hindustan Aeronautics Ltd (HAL), a 71.64% Government-owned Maha-Ratna CPSE, designs, manufactures, upgrades and provides lifecycle MRO for aircraft, helicopters, aero -engines, avionics /accessories and aerostructures, principally for India’s armed forces. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for HAL.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for HAL.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1274307: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

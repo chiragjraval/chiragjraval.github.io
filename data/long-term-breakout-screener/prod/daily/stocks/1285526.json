@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1285526",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "CRIZAC",
     "companyName": "Crizac",
     "screenerCompanyLink": "https://www.screener.in/company/CRIZAC/consolidated/",
-    "marketCap": 2361.0,
-    "peRatio": 11.3,
-    "description": "Incorporated in 2011, Crizac Ltd is an education platform that offers international student recruitment solutions to higher education institutions in various countries [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285526: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

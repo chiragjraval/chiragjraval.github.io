@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1275144",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "CMSINFO",
     "companyName": "CMS Info Systems",
     "screenerCompanyLink": "https://www.screener.in/company/CMSINFO/consolidated/",
-    "marketCap": 3358.0,
-    "peRatio": 10.9,
-    "description": "CMS Info Systems Limited is India's largest cash management company in terms of the number of ATM points and retail pick-up points as of March 31, 2021. The company is engaged in installing, maintaining, and managing assets and technology solutions on an end-to-end outsourced basis for banks, financial institutions, organized retail and e-commerce companies in India.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1275144: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

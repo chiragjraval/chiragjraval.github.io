@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1018",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "63MOONS",
     "companyName": "63 Moons Tech.",
     "screenerCompanyLink": "https://www.screener.in/company/63MOONS/consolidated/",
-    "marketCap": 3869.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "63 Moons Techs is engaged in Computer Programming, Consultancy and related services.",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for 63MOONS.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for 63MOONS.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1018: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

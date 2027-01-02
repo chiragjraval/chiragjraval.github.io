@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2128",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "523160",
     "companyName": "Foseco Crucible (India)",
     "screenerCompanyLink": "https://www.screener.in/company/523160/",
-    "marketCap": 1013.0,
-    "peRatio": 22.6,
-    "description": "Incorporated in 1986, Foseco Crucible (India) Ltd manufactures and sells silicon carbide and clay graphite crucibles and their accessories. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for FOSECOC.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for FOSECOC.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 2128: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

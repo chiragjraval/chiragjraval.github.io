@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284432",
     "type": "stock",
@@ -8,11 +8,12 @@
     "companyCode": "ORIANA",
     "companyName": "Oriana Power Ltd",
     "screenerCompanyLink": "https://www.screener.in/company/ORIANA/consolidated/",
-    "marketCap": 1868.0,
-    "peRatio": 7.01,
-    "description": "Incorporated in 2013, Oriana Power Limited is engaged in two main business verticals: providing of EPC and operations of solar power projects, and offering solar energy solutions on a BOOT (build, own, operate, transfer) basis. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
-      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited."
+      "BSE: Yahoo split-action metadata was unavailable; historical price-scale changes could not be audited.",
+      "Failed to fetch Screener market cap for company 1284432: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

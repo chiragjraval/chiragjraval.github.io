@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1273506",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "GNA",
     "companyName": "GNA Axles",
     "screenerCompanyLink": "https://www.screener.in/company/GNA/consolidated/",
-    "marketCap": 2318.0,
-    "peRatio": 16.0,
-    "description": "GNA Axles is engaged in the Business of manufacturing auto components for the four-wheeler industry, primary product being Rear Axles, Shafts, Spindles & other Automobiles Components for sale in domestic and foreign market.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for GNA.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GNA.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1273506: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

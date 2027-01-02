@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1285665",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "GKENERGY",
     "companyName": "GK Energy",
     "screenerCompanyLink": "https://www.screener.in/company/GKENERGY/",
-    "marketCap": 1566.0,
-    "peRatio": 6.9,
-    "description": "Incorporated in 2008, GK Energy Limited provides EPC services for solar-powered agricultural water pump systems under Component B of PM-KUSUM Scheme.",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1285665: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

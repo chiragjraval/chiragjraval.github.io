@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2468",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "PCBL",
     "companyName": "PCBL Chemical",
     "screenerCompanyLink": "https://www.screener.in/company/PCBL/consolidated/",
-    "marketCap": 8867.0,
-    "peRatio": 32.0,
-    "description": "Incorporated in 1960, Company is a part of RP‑Sanjiv Goenka Group and is in the business of production of Carbon Black, speciality chemical and generation of electricity for the purpose of captive consumptions and sale of surplus to outsiders. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 1 incomplete daily row(s)."
+      "NSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 2468: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -87549,7 +87550,7 @@
       "boundaryDate": "2017-12-07",
       "splitRatio": 5.0,
       "observedCloseRatio": 4.965339449640584,
-      "observedAdjCloseRatio": 4.965339587681939,
+      "observedAdjCloseRatio": 4.9653392609842975,
       "symbol": "PCBL.BO",
       "source": "Yahoo Stock Splits",
       "affectedBars": 4496,
@@ -87562,7 +87563,7 @@
       "boundaryDate": "2017-12-06",
       "splitRatio": 0.19957202810501895,
       "observedCloseRatio": 0.20098485575093852,
-      "observedAdjCloseRatio": 0.20098486362239296,
+      "observedAdjCloseRatio": 0.20098489848343065,
       "symbol": "PCBL.BO",
       "source": "Screener weekly close correlation",
       "affectedBars": 4495,

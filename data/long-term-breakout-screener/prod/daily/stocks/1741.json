@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1741",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "KEC",
     "companyName": "KEC International",
     "screenerCompanyLink": "https://www.screener.in/company/KEC/consolidated/",
-    "marketCap": 8083.0,
-    "peRatio": 17.2,
-    "description": "KEC International is a global infrastructure EPC major. It has presence in the verticals of Power Transmission and Distribution, Railways, Civil, Urban Infrastructure, Solar, Oil & Gas Pipelines, and Cables. It is the flagship Company of the RPG Group. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 2 malformed or conflicting daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for KEC.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for KEC.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1741: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

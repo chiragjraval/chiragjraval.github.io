@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284419",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "NETWEB",
     "companyName": "Netweb Technol.",
     "screenerCompanyLink": "https://www.screener.in/company/NETWEB/",
-    "marketCap": 23944.0,
-    "peRatio": 65.4,
-    "description": "Incorporated in 1999, Netweb Technologies India (NTI) is one of India‘s leading high-end computing solutions (HCS) providers, with fully integrated design and manufacturing capabilities. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284419: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

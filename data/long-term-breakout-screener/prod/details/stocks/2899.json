@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2899",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "SAREGAMA",
     "companyName": "Saregama India",
     "screenerCompanyLink": "https://www.screener.in/company/SAREGAMA/consolidated/",
-    "marketCap": 10188.0,
-    "peRatio": 40.9,
-    "description": "Saregama is the oldest music label company from India (established 1902, erstwhile \"Gramophone Company of India\" & then \"HMV\"). The company is aiming to be a pure-play content company supported by the global consumption boom. [1] Since 2017, Saregama has been making headlines again owing to the launch of two unique initiatives, Saregama Carvaan and Yoodlee Films. [2]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE history quality issue: too_short."
+      "BSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 2899: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -24597,7 +24598,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 10.0,
       "observedCloseRatio": 10.404272942271312,
-      "observedAdjCloseRatio": 10.404271212171341,
+      "observedAdjCloseRatio": 10.404272115538905,
       "symbol": "SAREGAMA.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,
@@ -24610,7 +24611,7 @@
       "boundaryDate": "2005-07-28",
       "splitRatio": 0.09997688777004575,
       "observedCloseRatio": 0.09720080626742814,
-      "observedAdjCloseRatio": 0.09720081222817303,
+      "observedAdjCloseRatio": 0.09720079293523222,
       "symbol": "SAREGAMA.NS",
       "source": "Screener weekly close correlation",
       "affectedBars": 796,

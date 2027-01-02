@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1285971",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "KISSHT",
     "companyName": "Onemi Technology",
     "screenerCompanyLink": "https://www.screener.in/company/KISSHT/consolidated/",
-    "marketCap": 6642.0,
-    "peRatio": 17.5,
-    "description": "Incorporated in 2016, OnEMI Technology Solutions Limited is a technology-enabled lender in India, primarily offering digital loans through its mobile application for various consumption and business needs. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1285971: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

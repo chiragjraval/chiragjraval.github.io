@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1204",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "GESHIP",
     "companyName": "GE Shipping Co",
     "screenerCompanyLink": "https://www.screener.in/company/GESHIP/consolidated/",
-    "marketCap": 21264.0,
-    "peRatio": 4.79,
-    "description": "Great Eastern Shipping Company Ltd, along with its subsidiaries is a major player in the Indian shipping and Oil drilling services industry. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "Yahoo split 0.8:1 on 2006-10-16 matched multiple price boundaries; left unchanged.",
-      "Screener weekly closes did not confirm a stable price-scale change for GESHIP.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for GESHIP.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1204: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

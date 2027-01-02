@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274826",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "INDIGOPNTS",
     "companyName": "Indigo Paints",
     "screenerCompanyLink": "https://www.screener.in/company/INDIGOPNTS/",
-    "marketCap": 5108.0,
-    "peRatio": 33.2,
-    "description": "Incorporated in 2000, Indigo Paints Ltd manufactures and sells decorative paints [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1274826: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

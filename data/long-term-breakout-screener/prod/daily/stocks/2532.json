@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:2532",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "PRAKASH",
     "companyName": "Prakash Industri",
     "screenerCompanyLink": "https://www.screener.in/company/PRAKASH/",
-    "marketCap": 1651.0,
-    "peRatio": 5.21,
-    "description": "Prakash Industries Ltd is engaged in the business of manufacturing and sale of Steel Products and generation of Power. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "NSE: Dropped 6 malformed or conflicting daily row(s)."
+      "NSE: Dropped 6 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 2532: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

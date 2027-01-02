@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1274569",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "AAVAS",
     "companyName": "AAVAS Financiers",
     "screenerCompanyLink": "https://www.screener.in/company/AAVAS/",
-    "marketCap": 9058.0,
-    "peRatio": 12.9,
-    "description": "Incorporated in 2011, Aavas Financiers Ltd provides housing loans & advances [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 1274569: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

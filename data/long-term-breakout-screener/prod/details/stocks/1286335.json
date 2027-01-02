@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1286335",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "ATOMBERG",
     "companyName": "Atomberg Tech",
     "screenerCompanyLink": "https://www.screener.in/company/ATOMBERG/consolidated/",
-    "marketCap": 9521.0,
+    "marketCap": null,
     "peRatio": null,
-    "description": "Business Overview: [1] Founded in 2012 Atomberg is a deep-tech, research and development led company that builds next-generation consumer appliances for Indian households. It also designs, manufactures and supply proprietary and critical components such as motors and controllers to enterprise customers, with applications across, through its subsidiary Atomberg Innovation Pvt. Ltd.",
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "NSE history quality issue: too_short."
+      "NSE history quality issue: too_short.",
+      "Failed to fetch Screener market cap for company 1286335: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

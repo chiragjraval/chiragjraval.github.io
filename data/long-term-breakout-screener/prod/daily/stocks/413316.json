@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:413316",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "SHARDAMOTR",
     "companyName": "Sharda Motor",
     "screenerCompanyLink": "https://www.screener.in/company/SHARDAMOTR/consolidated/",
-    "marketCap": 6527.0,
-    "peRatio": 18.1,
-    "description": "Sharda Motor Industries Ltd is primarily engaged in the manufacturing and assembly of Auto Components and White Goods Components. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "NSE: Dropped 1 incomplete daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for SHARDAMOTR.BO; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for SHARDAMOTR.BO; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 413316: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1284585",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "INDIASHLTR",
     "companyName": "INDIA SHELTE FIN",
     "screenerCompanyLink": "https://www.screener.in/company/INDIASHLTR/",
-    "marketCap": 5784.0,
-    "peRatio": 10.5,
-    "description": "Incorporated in 1998, India Shelter Finance Corporation Limited is engaged in the business of housing finance. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 2 malformed or conflicting daily row(s)."
+      "BSE: Dropped 2 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1284585: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

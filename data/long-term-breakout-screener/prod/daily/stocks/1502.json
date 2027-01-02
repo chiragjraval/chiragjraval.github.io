@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1502",
     "type": "stock",
@@ -8,14 +8,15 @@
     "companyCode": "INSECTICID",
     "companyName": "Insecticid.India",
     "screenerCompanyLink": "https://www.screener.in/company/INSECTICID/consolidated/",
-    "marketCap": 1590.0,
-    "peRatio": 13.0,
-    "description": "Insecticides India is into manufacturing of agrochemicals (technicals and formulations) and biological and household products. They cater to Indian market where they directly sell to the end consumer and also sell technicals and formulations to the companies who are in the business of formulation. They also export to 30 countries with more than 100 customers through registrations. IIL has more than 75 registrations so far. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 malformed or conflicting daily row(s).",
-      "Screener weekly closes did not confirm a stable price-scale change for INSECTICID.NS; no automatic adjustment was applied."
+      "Screener weekly closes did not confirm a stable price-scale change for INSECTICID.NS; no automatic adjustment was applied.",
+      "Failed to fetch Screener market cap for company 1502: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",

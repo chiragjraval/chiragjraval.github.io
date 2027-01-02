@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1724",
     "type": "stock",
@@ -8,9 +8,9 @@
     "companyCode": "KARURVYSYA",
     "companyName": "Karur Vysya Bank",
     "screenerCompanyLink": "https://www.screener.in/company/KARURVYSYA/",
-    "marketCap": null,
-    "peRatio": null,
-    "description": null,
+    "marketCap": 29519.0,
+    "peRatio": 9.98,
+    "description": "Karur Vysya Bank is engaged in providing a wide range of banking and financial services including commercial banking and treasury operations. [1]",
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "Dropped 36 malformed or conflicting daily row(s).",
@@ -18,7 +18,6 @@
       "Yahoo split 1.1:1 on 2018-08-14 matched multiple price boundaries; left unchanged.",
       "Yahoo split 1.2:1 on 2025-08-26 matched multiple price boundaries; left unchanged.",
       "Screener weekly closes did not confirm a stable price-scale change for KARURVYSYA.NS; no automatic adjustment was applied.",
-      "Failed to fetch Screener market cap for company 1724: HTTP Error 429: Too Many Requests",
       "weekly supertrend set to null on 1 date(s) (2005-09-16): calculated value must be positive (received -0.1581927836829511); supertrendDirection cleared where present.",
       "weekly supertrend set to null on 1 date(s) (2005-09-16): calculated value must be positive (received -0.1581927836829511); supertrendDirection cleared where present."
     ]

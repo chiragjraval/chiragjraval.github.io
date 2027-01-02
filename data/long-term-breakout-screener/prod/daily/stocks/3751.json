@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:3751",
     "type": "stock",
@@ -8,12 +8,13 @@
     "companyCode": "WHEELS",
     "companyName": "Wheels India",
     "screenerCompanyLink": "https://www.screener.in/company/WHEELS/consolidated/",
-    "marketCap": 5164.0,
-    "peRatio": 26.9,
-    "description": "Wheels India is engaged in the Business of Manufacture of Road Wheels , Parts & Accessories for Machinery / Equipments used by construction and mining industries and Wind Turbine Parts. [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 incomplete daily row(s)."
+      "BSE: Dropped 1 incomplete daily row(s).",
+      "Failed to fetch Screener market cap for company 3751: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",
@@ -79099,7 +79100,7 @@
       "boundaryDate": "2005-07-29",
       "splitRatio": 2.0,
       "observedCloseRatio": 2.053440821338842,
-      "observedAdjCloseRatio": 2.0534404752489634,
+      "observedAdjCloseRatio": 2.0534404811683618,
       "symbol": "WHEELS.NS",
       "source": "Yahoo Stock Splits",
       "affectedBars": 797,

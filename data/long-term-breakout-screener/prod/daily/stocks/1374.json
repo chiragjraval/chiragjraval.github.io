@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T07:09:55",
+  "generatedAt": "2027-01-02T10:50:42",
   "entity": {
     "id": "stock:1374",
     "type": "stock",
@@ -8,13 +8,14 @@
     "companyCode": "AGI",
     "companyName": "AGI Greenpac",
     "screenerCompanyLink": "https://www.screener.in/company/AGI/",
-    "marketCap": 4186.0,
-    "peRatio": 11.7,
-    "description": "Incorporated in 1960, AGI Greenpac Ltd manufactures and sells Container Glass bottles, PET bottles and Security Caps and Closures under Packaging Products segment [1]",
+    "marketCap": null,
+    "peRatio": null,
+    "description": null,
     "dataQualityWarnings": [
       "Dropped 1 incomplete daily row(s).",
       "BSE: Dropped 1 incomplete daily row(s).",
-      "BSE: Dropped 1 malformed or conflicting daily row(s)."
+      "BSE: Dropped 1 malformed or conflicting daily row(s).",
+      "Failed to fetch Screener market cap for company 1374: HTTP Error 429: Too Many Requests"
     ]
   },
   "asOfWeek": "2027-01-01",
