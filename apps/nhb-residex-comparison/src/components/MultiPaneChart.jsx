@@ -1,4 +1,4 @@
-import React, { useMemo, useRef } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import EChart from './EChart.jsx';
 import { formatQuarterLabel } from '../utils/echartsOptions.js';
 
@@ -83,63 +83,113 @@ function buildPaneOption({ paneId, paneLabel, quarters, data, seriesList, benchm
   };
 }
 
-function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkName, benchmarkColor, formatRawValue, selection, onSelectIndex, onSelectRange }) {
+function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkName, benchmarkColor, formatRawValue, selection, onSelectIndex, onSelectRange, onDragPreview }) {
   const chartRef = useRef(null);
   const dragRef = useRef(null);
+  const listenersRef = useRef(null);
+  const callbacksRef = useRef({ onSelectIndex, onSelectRange, onDragPreview, quarters });
+  callbacksRef.current = { onSelectIndex, onSelectRange, onDragPreview, quarters };
 
   const option = useMemo(() => buildPaneOption({ paneId, paneLabel, quarters, data, seriesList, benchmarkName, benchmarkColor, formatRawValue, selection }), [paneId, paneLabel, quarters, data, seriesList, benchmarkName, benchmarkColor, formatRawValue, selection]);
   const onEvents = useMemo(() => ({}), []);
+
+  const toIndex = (chart, xPixel) => {
+    let p = chart.convertFromPixel({ xAxisIndex: 0 }, xPixel);
+    if (p == null) p = chart.convertFromPixel({ xAxisIndex: 0 }, [xPixel, 0]);
+    if (Array.isArray(p)) p = p[0];
+    const idx = Number(p);
+    if (!Number.isFinite(idx)) return null;
+    return Math.round(idx);
+  };
+
+  const clampIndex = (idx, len) => Math.max(0, Math.min(len - 1, idx));
+
+  const detachWindowListeners = () => {
+    const l = listenersRef.current;
+    if (!l) return;
+    window.removeEventListener('mousemove', l.move);
+    window.removeEventListener('mouseup', l.up);
+    window.removeEventListener('pointermove', l.move);
+    window.removeEventListener('pointerup', l.up);
+    listenersRef.current = null;
+  };
+
+  useEffect(() => () => detachWindowListeners(), []);
 
   return (
     <div
       className="nhb-pane-chart-wrap"
       style={{touchAction:'manipulation', userSelect:'none'}}
       onMouseDown={(e)=>{
-        const chart=chartRef.current; if(!chart) return;
-        const dom = typeof chart.getDom === 'function' ? chart.getDom() : e.currentTarget;
-        const rect=dom.getBoundingClientRect();
-        dragRef.current={startX:e.clientX-rect.left, rectLeft:rect.left, active:false, moved:false};
-      }}
-      onMouseMove={(e)=>{
-        const drag = dragRef.current; if(!drag) return;
-        const dx = Math.abs((e.clientX-drag.rectLeft) - drag.startX);
-        if (dx > 4) drag.moved = drag.active = true;
-      }}
-      onMouseUp={(e)=>{
-        const drag = dragRef.current; const chart=chartRef.current;
-        if(!drag || !chart) { dragRef.current=null; return; }
+        if (e.button !== 0) return;
+        const chart = chartRef.current; if(!chart) return;
         const dom = typeof chart.getDom === 'function' ? chart.getDom() : e.currentTarget;
         const rect = dom.getBoundingClientRect();
-        const toIndex = (xPixel) => {
-          let p = chart.convertFromPixel({xAxisIndex:0}, xPixel);
-          if (p == null) p = chart.convertFromPixel({xAxisIndex:0}, [xPixel, 0]);
-          if (Array.isArray(p)) p = p[0];
-          const idx = Number(p);
-          return Number.isFinite(idx) ? Math.round(idx) : -1;
+        const startX = e.clientX - rect.left;
+        dragRef.current = { startX, active:false, moved:false, previewStart:null, previewEnd:null };
+        detachWindowListeners();
+
+        const onMove = (ev) => {
+          const drag = dragRef.current; const ch = chartRef.current;
+          if (!drag || !ch) return;
+          const domNow = typeof ch.getDom === 'function' ? ch.getDom() : null;
+          if (!domNow) return;
+          const r = domNow.getBoundingClientRect();
+          const x2 = ev.clientX - r.left;
+          const dx = Math.abs(x2 - drag.startX);
+          if (dx > 4) { drag.moved = true; drag.active = true; }
+          const { onDragPreview, quarters: qs } = callbacksRef.current;
+          if (!drag.active || !onDragPreview || !qs || !qs.length) return;
+          const i1 = toIndex(ch, drag.startX);
+          const i2 = toIndex(ch, x2);
+          if (i1 == null || i2 == null) return;
+          const sIdx = clampIndex(Math.min(i1, i2), qs.length);
+          const eIdx = clampIndex(Math.max(i1, i2), qs.length);
+          if (drag.previewStart === sIdx && drag.previewEnd === eIdx) return;
+          drag.previewStart = sIdx;
+          drag.previewEnd = eIdx;
+          onDragPreview({ mode: 'range', index: null, startIndex: sIdx, endIndex: eIdx });
         };
-        const x2 = e.clientX-rect.left;
-        const moved = Math.abs(x2 - drag.startX) > 4;
-        if (moved && onSelectRange) {
-          const i1 = toIndex(drag.startX);
-          const i2 = toIndex(x2);
-          if (i1 >= 0 && i2 >= 0) {
-            const sIdx = Math.max(0, Math.min(quarters.length-1, Math.min(i1,i2)));
-            const eIdx = Math.max(0, Math.min(quarters.length-1, Math.max(i1,i2)));
-            onSelectRange(sIdx,eIdx);
+
+        const onUp = (ev) => {
+          detachWindowListeners();
+          const drag = dragRef.current; const ch = chartRef.current;
+          const { onDragPreview, onSelectRange: onRange, onSelectIndex: onIndex, quarters: qs } = callbacksRef.current;
+          if (onDragPreview) onDragPreview(null);
+          if (!drag || !ch || !qs || !qs.length) { dragRef.current = null; return; }
+          const domNow = typeof ch.getDom === 'function' ? ch.getDom() : null;
+          if (!domNow) { dragRef.current = null; return; }
+          const r = domNow.getBoundingClientRect();
+          const x2 = ev.clientX - r.left;
+          const moved = Math.abs(x2 - drag.startX) > 4;
+          if (moved && onRange) {
+            const i1 = toIndex(ch, drag.startX);
+            const i2 = toIndex(ch, x2);
+            if (i1 != null && i2 != null) {
+              const sIdx = clampIndex(Math.min(i1, i2), qs.length);
+              const eIdx = clampIndex(Math.max(i1, i2), qs.length);
+              onRange(sIdx, eIdx);
+            }
+          } else if (!moved && onIndex) {
+            const idx = toIndex(ch, drag.startX);
+            if (idx != null && idx >= 0 && idx < qs.length) onIndex(idx);
           }
-        } else if (!moved && onSelectIndex) {
-          const idx = toIndex(drag.startX);
-          if (idx>=0 && idx<quarters.length) onSelectIndex(idx);
-        }
-        dragRef.current=null;
+          dragRef.current = null;
+        };
+
+        listenersRef.current = { move: onMove, up: onUp };
+        window.addEventListener('mousemove', onMove);
+        window.addEventListener('mouseup', onUp);
+        window.addEventListener('pointermove', onMove);
+        window.addEventListener('pointerup', onUp);
       }}
-      onMouseLeave={()=>{ dragRef.current=null; }}
     >
       <EChart
         option={option}
         style={{ width:'100%', height:'100%' }}
         ariaLabel={`${paneLabel} chart`}
         notMerge={false}
+        lazyUpdate={false}
         replaceMerge={['series']}
         onChartReady={(chart)=>{ chartRef.current = chart; }}
         onEvents={onEvents}
@@ -151,6 +201,8 @@ function PaneChart({ paneId, paneLabel, quarters, data, seriesList, benchmarkNam
 export default function MultiPaneChart({ data, housingSeries, series, benchmarkName, benchmarkColor = '#1f2937', formatRawValue, selection, onSelectIndex, onSelectRange }) {
   const seriesList = housingSeries || series || [];
   const quarters = useMemo(()=> (data||[]).map(r=>r.quarterEnd), [data]);
+  const [dragPreview, setDragPreview] = useState(null);
+  const effectiveSelection = dragPreview ?? selection;
 
   return (
     <div className="nhb-multi-pane-chart">
@@ -171,15 +223,15 @@ export default function MultiPaneChart({ data, housingSeries, series, benchmarkN
 
       <div className="nhb-chart-panel">
         <div className="nhb-chart-panel-head"><h3>Rebased (start = 100)</h3></div>
-        <PaneChart paneId="rebased" paneLabel="Rebased (start = 100)" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} benchmarkColor={benchmarkColor} formatRawValue={formatRawValue} selection={selection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} />
+        <PaneChart paneId="rebased" paneLabel="Rebased (start = 100)" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} benchmarkColor={benchmarkColor} formatRawValue={formatRawValue} selection={effectiveSelection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} onDragPreview={setDragPreview} />
       </div>
       <div className="nhb-chart-panel">
         <div className="nhb-chart-panel-head"><h3>Relative (housing / index)</h3></div>
-        <PaneChart paneId="relative" paneLabel="Relative ratio" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} benchmarkColor={benchmarkColor} formatRawValue={formatRawValue} selection={selection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} />
+        <PaneChart paneId="relative" paneLabel="Relative ratio" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} benchmarkColor={benchmarkColor} formatRawValue={formatRawValue} selection={effectiveSelection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} onDragPreview={setDragPreview} />
       </div>
       <div className="nhb-chart-panel">
         <div className="nhb-chart-panel-head"><h3>Raw values</h3></div>
-        <PaneChart paneId="raw" paneLabel="Raw value" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} benchmarkColor={benchmarkColor} formatRawValue={formatRawValue} selection={selection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} />
+        <PaneChart paneId="raw" paneLabel="Raw value" quarters={quarters} data={data} seriesList={seriesList} benchmarkName={benchmarkName} benchmarkColor={benchmarkColor} formatRawValue={formatRawValue} selection={effectiveSelection} onSelectIndex={onSelectIndex} onSelectRange={onSelectRange} onDragPreview={setDragPreview} />
       </div>
     </div>
   );
